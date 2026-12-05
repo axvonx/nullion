@@ -1,0 +1,65 @@
+{
+ "prompt": "Name an electronic toy",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Probably asking for a consumer gadget or toy that runs on electronics, like a game console or robot toy; they read 'toy' loosely and lean toward familiar tech gadgets rather than children's toys specifically.",
+   "answers": [
+    "Nintendo Switch",
+    "Raspberry Pi",
+    "drone",
+    "Tamagotchi",
+    "Game Boy",
+    "robot"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Thinks of hobbyist or kid-oriented gadgets built around circuits and microcontrollers, so they widen to kits and devices and narrow toward things with visible electronics.",
+   "answers": [
+    "Arduino",
+    "RC car",
+    "Raspberry Pi",
+    "Tamagotchi",
+    "Simon",
+    "drone"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Takes it as a literal request for a toy that is electronic, such as a classic handheld or programmable toy, and reaches for historically notable examples.",
+   "answers": [
+    "Tamagotchi",
+    "Speak & Spell",
+    "Furby",
+    "Game Boy",
+    "Lego Mindstorms",
+    "Simon"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Hears 'electronic toy' as handheld games, RC gear and gadgets, and widens to anything fun and battery-powered, including consoles.",
+   "answers": [
+    "Game Boy",
+    "RC car",
+    "drone",
+    "Tamagotchi",
+    "Nintendo Switch",
+    "Furby"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Children's battery-powered toys specifically (talking dolls, toy robots, electronic pets), excluding consoles and hobby boards",
+  "Handheld electronic games (Simon, Game & Watch, LCD games, Tamagotchi)",
+  "Remote-controlled toys (RC cars, drones, toy helicopters)",
+  "Brand-name toys specifically (Furby, Tamagotchi, Speak & Spell, Teddy Ruxpin)",
+  "Electronics kits and programmable toys for learning (Arduino, Raspberry Pi, Lego Mindstorms, Snap Circuits)",
+  "Adult gadgets treated as toys (drones, fidget electronics, game consoles, VR headsets)",
+  "Video game consoles and gaming devices as electronic toys",
+  "Retro or vintage electronic toys only (Speak & Spell, Merlin, Simon, Atari handhelds)",
+  "Toys with electronic components such as light-up or sound-making toys (LED spinners, electronic keyboards)"
+ ]
+}

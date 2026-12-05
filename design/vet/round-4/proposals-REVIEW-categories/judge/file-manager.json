@@ -1,0 +1,136 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Windows Explorer",
+   "verdict": "unclear",
+   "why": "Former name of File Explorer; the proposal lists only File Explorer, so the spec must say whether the old name is an accepted alias."
+  },
+  {
+   "guess": "Files",
+   "verdict": "unclear",
+   "why": "Names a real app (Files by Google, GNOME Files, Files for Windows), but the generic word is ambiguous and mobile apps are not addressed; GNOME Files is also Nautilus's display name."
+  },
+  {
+   "guess": "Files by Google",
+   "verdict": "unclear",
+   "why": "Mobile file manager; the proposal's scope is desktop-centric and does not say whether mobile apps count."
+  },
+  {
+   "guess": "Solid Explorer",
+   "verdict": "unclear",
+   "why": "Mobile file manager; a sensible reading of the prompt includes it, but the proposal does not mention mobile."
+  },
+  {
+   "guess": "ES File Explorer",
+   "verdict": "unclear",
+   "why": "Mobile file manager; same gap as other Android apps."
+  },
+  {
+   "guess": "mc",
+   "verdict": "unclear",
+   "why": "Command name for Midnight Commander; alias handling is not stated."
+  },
+  {
+   "guess": "vifm",
+   "verdict": "unclear",
+   "why": "Terminal file manager of the same kind as ranger and nnn, which are accepted; likely in the tail but not listed, so the spec should confirm it falls under the 'terminal file managers are fine' rule."
+  },
+  {
+   "guess": "Windows File Manager",
+   "verdict": "unclear",
+   "why": "Winfile, the Windows 3.x file manager; a genuine file manager, but the proposal lists only Program Manager (a launcher) from that era."
+  },
+  {
+   "guess": "DOS Shell",
+   "verdict": "unclear",
+   "why": "Included a file-management front end in MS-DOS 5; the proposal does not say whether it counts."
+  },
+  {
+   "guess": "Program Manager",
+   "verdict": "scope-out",
+   "why": "The proposal lists it in the tail yet flags it as a launcher, not a file manager. Players who remember Windows 3.x may type it, and it should not be both listed and doubted."
+  },
+  {
+   "guess": "FileZilla",
+   "verdict": "unclear",
+   "why": "FTP client with a two-pane file view; a sensible reading includes it, but the proposal does not cover file-transfer clients."
+  },
+  {
+   "guess": "WinSCP",
+   "verdict": "unclear",
+   "why": "SFTP/SCP client with a Commander-style two-pane interface; borderline, so the spec must rule on it."
+  },
+  {
+   "guess": "Dropbox",
+   "verdict": "fair",
+   "why": "Cloud sync service, not a file manager."
+  },
+  {
+   "guess": "Google Drive",
+   "verdict": "fair",
+   "why": "Cloud storage service, not a file manager."
+  },
+  {
+   "guess": "ls",
+   "verdict": "fair",
+   "why": "Shell command, not a file manager program; the systems reading counts shell utilities, but the proposal should exclude them explicitly."
+  },
+  {
+   "guess": "cp",
+   "verdict": "fair",
+   "why": "Single-purpose shell command, not a file manager."
+  },
+  {
+   "guess": "GParted",
+   "verdict": "fair",
+   "why": "Partition editor operating on disks, not files."
+  },
+  {
+   "guess": "Explorer",
+   "verdict": "unclear",
+   "why": "Shortened form of File Explorer or Windows Explorer; the spec must state alias tolerance."
+  },
+  {
+   "guess": "Nemo",
+   "verdict": "unclear",
+   "why": "Cinnamon's file manager; a real, well-known Linux file manager that should be accepted but is not listed, so the spec should confirm that all Wikipedia-listed file managers count."
+  },
+  {
+   "guess": "Files (GNOME)",
+   "verdict": "unclear",
+   "why": "Nautilus's current display name in GNOME; the spec must say whether it is an alias."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Wants a daily-use GUI or terminal file manager; every guess is in the head or tail."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Leans on Linux and terminal tools, which the proposal accepts, but may also count shell utilities, which it should exclude."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of default OS file managers only; every guess is accepted, and the proposal's tail goes far beyond what they expect."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes phone apps such as Files, which the proposal does not address; their desktop guesses are accepted."
+  }
+ ],
+ "issue": "The prompt is open-ended, but the proposal does not rule on mobile apps, FTP/SFTP clients, historical shells like DOS Shell and Windows File Manager, or name aliases, and it lists Program Manager while doubting it.",
+ "reword": "Name a file manager: a program for browsing and managing files and folders (desktop, terminal or mobile).",
+ "rulings": [
+  "In: desktop, terminal and mobile file managers (Explorer, Finder, Nautilus, Dolphin, ranger, nnn, vifm, Files by Google, Solid Explorer); every entry in Wikipedia's 'Comparison of file managers' counts.",
+  "In: historical file managers, including Windows File Manager (Winfile), DOS Shell, XTree and Norton Commander.",
+  "Out: Program Manager is a launcher, not a file manager; remove it from the tail and reject it as a guess.",
+  "Out: shell commands (ls, cp, mv), disk and partition tools (GParted, fsck), and cloud storage services (Dropbox, Google Drive).",
+  "Aliases accepted: Explorer and Windows Explorer for File Explorer, mc for Midnight Commander, and Files for GNOME Files (Nautilus). FTP/SFTP clients (FileZilla, WinSCP) need an explicit ruling; recommend Out unless they are marketed as file managers."
+ ]
+}

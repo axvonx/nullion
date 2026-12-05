@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a PHP function",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any built-in PHP standard library function, probably a common one they use daily like array or string helpers.",
+   "answers": [
+    "echo",
+    "isset",
+    "array_map",
+    "count",
+    "json_encode",
+    "strlen"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name any function from PHP's standard library, and they would reach for ones that resemble C library calls like string or file functions.",
+   "answers": [
+    "strlen",
+    "printf",
+    "fopen",
+    "memory_get_usage",
+    "strcmp",
+    "malloc"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a built-in function in the PHP language, likely from the manual's string and array sections, though they might wonder whether language constructs like echo count.",
+   "answers": [
+    "strlen",
+    "array_push",
+    "explode",
+    "str_replace",
+    "sort",
+    "print_r"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name some PHP command they have seen in tutorials or on forums and WordPress sites, with little knowledge of what counts as a function versus a statement.",
+   "answers": [
+    "echo",
+    "print",
+    "include",
+    "mysql_connect",
+    "var_dump",
+    "die"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only true functions, excluding language constructs such as echo, isset, print, include and die",
+  "Any callable including user-defined functions, class methods, or framework functions such as Laravel helpers",
+  "Functions from a specific PHP extension, such as mysqli, PDO, cURL or GD functions",
+  "Deprecated or removed functions, such as mysql_connect or ereg",
+  "Magic methods such as __construct and __toString",
+  "Wider reading: any function that exists in PHP or PHP-related ecosystems like WordPress (e.g. get_header, wp_enqueue_script)"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a coherent category, but 'boot parameter' invites the GRUB-line reading, where userspace words like splash and single feel valid. The parenthetical points players to what the kernel itself parses; disable_ipv6 goes because the bare name is the sysctl (the kernel-parameters list gives ipv6.disable). The developer-only objections are about obscurity, not kind, so those answers stay.",
+ "prompt": "Name a Linux kernel boot parameter (one the kernel itself reads)",
+ "scope_in": [
+  "A keyword typed with a value (console=ttyS0, root=/dev/sda1, mitigations=off) counts as that keyword."
+ ],
+ "scope_out": [
+  "A value typed without its keyword: ttyS0, /dev/sda1, 2-5, off.",
+  "Words on the GRUB line that the kernel ignores and passes to init or userspace: splash, single, and runlevel numbers."
+ ],
+ "remove": [
+  "disable_ipv6"
+ ]
+}

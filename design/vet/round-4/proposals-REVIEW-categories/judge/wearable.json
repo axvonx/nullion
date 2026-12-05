@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Wear OS",
+   "verdict": "fair",
+   "why": "It is a smartwatch operating system, not a device line. Only a reading that includes platforms would accept it, and the proposal does not."
+  },
+  {
+   "guess": "Pixel Watch",
+   "verdict": "unclear",
+   "why": "It is a mainstream smartwatch line, but it is missing from the draft head and tail. The spec must confirm it is included."
+  },
+  {
+   "guess": "Mi Band",
+   "verdict": "unclear",
+   "why": "It is a major fitness-band line (Xiaomi). The draft lists no Xiaomi or Huawei bands, so a player would feel cheated if it were turned away."
+  },
+  {
+   "guess": "Polar",
+   "verdict": "unclear",
+   "why": "It is a sports-watch brand with lines such as Vantage and Ignite. The proposal does not say whether a bare brand counts, although Garmin and Fitbit are accepted that way."
+  },
+  {
+   "guess": "PineTime",
+   "verdict": "unclear",
+   "why": "It is an open-hardware smartwatch. The proposal does not say whether hobbyist or open devices count."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Wants to include platforms such as Wear OS, which are an OS rather than a device line."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Extends the scope to sport-watch brands and open-hardware MCU devices such as PineTime."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Mainstream commercial brands and lines fit the head list."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Expects Chinese-market bands from Xiaomi and Huawei, which the draft does not list."
+  }
+ ],
+ "issue": "The prompt does not say whether brand-level names, sub-lines, operating systems, or non-Western and open-hardware devices count, and the draft head mixes brands (Garmin, Fitbit) with true lines (Apple Watch).",
+ "reword": "Name a smartwatch or fitness tracker brand or product line (not an operating system).",
+ "rulings": [
+  "In: brand-level names that double as the line (Garmin, Fitbit, Polar, Withings, Amazfit, Xiaomi Mi Band, Huawei Watch/Band). Alias 'Samsung Galaxy Watch' = Galaxy Watch.",
+  "In: Pixel Watch and other major current mainstream lines, as well as historical or discontinued lines (Pebble, Jawbone UP, Microsoft Band).",
+  "Out: smartwatch operating systems and platforms (Wear OS, watchOS, Tizen).",
+  "Decide explicitly on sub-lines (Garmin Forerunner/Fenix, Fitbit Charge, Polar Vantage). Recommended: accept as an alias of the parent brand or line, and don't list them as separate answers.",
+  "Decide explicitly on smart rings (Oura is already in the tail, so Galaxy Ring and similar are In) and on open-hardware devices (PineTime). Recommended: In if on Wikipedia's Smartwatch or Activity tracker categories."
+ ]
+}

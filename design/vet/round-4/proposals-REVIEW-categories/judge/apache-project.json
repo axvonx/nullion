@@ -1,0 +1,46 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Apache",
+   "why": "The proposal does not say whether a bare 'Apache' counts. Many players mean the HTTP Server, but others mean the foundation, which is a misreading.",
+   "verdict": "unclear"
+  },
+  {
+   "guess": "Apache web server",
+   "why": "This is a common alias of Apache HTTP Server, and the proposal gives no alias list. Rejecting it would feel cheated, since it is the same project.",
+   "verdict": "unclear"
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "They think of the web server and big-name tools. Every guess (HTTP Server, Kafka, Tomcat, Maven, Spark, Cassandra) is accepted."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "They lean toward infrastructure but accept any ASF project. NuttX and Arrow are active top-level projects, and Mesos is retired to the Attic, which the source covers."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "They favor big-data and distributed-systems projects, a subset of the bank. All their guesses are accepted."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "They are unsure what is officially ASF and will type the bare brand 'Apache' or the alias 'Apache web server'. OpenOffice, Tomcat, Kafka and Hadoop are accepted."
+  }
+ ],
+ "issue": "The scope does not say how to handle bare 'Apache', alias and 'Apache X' name forms, or podlings, so reasonable answers could be rejected.",
+ "reword": null,
+ "rulings": [
+  "In: 'Apache web server', 'httpd' and 'Apache HTTP Server' as aliases of one answer; 'Apache Kafka' and 'Kafka' are the same answer (the 'Apache ' prefix is optional).",
+  "Out: bare 'Apache' alone, the foundation itself, the Apache License, and non-ASF Apache-licensed projects.",
+  "In: retired Attic projects (e.g., Mesos, OpenOffice, Wave) and active top-level projects (e.g., NuttX, Arrow).",
+  "Podlings (incubator-only projects): state yes or no explicitly. Recommend In once listed on projects.apache.org, otherwise Out.",
+  "In: spelling and case variants such as ZooKeeper/Zookeeper, and subprojects that are themselves listed top-level projects."
+ ]
+}

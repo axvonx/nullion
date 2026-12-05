@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a browser extension",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any popular add-on for Chrome/Firefox, mostly developer tools or well-known consumer extensions.",
+   "answers": [
+    "uBlock Origin",
+    "React Developer Tools",
+    "Adblock Plus",
+    "Grammarly",
+    "Redux DevTools",
+    "LastPass"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a web browser add-on, though they might also wonder if it means some browser plugin; they'd pick the few they actually use for privacy and tooling.",
+   "answers": [
+    "uBlock Origin",
+    "NoScript",
+    "Privacy Badger",
+    "HTTPS Everywhere",
+    "Wappalyzer",
+    "Bitwarden"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a software add-on that extends a web browser's functionality, possibly including older plugin types like Flash or Java applets.",
+   "answers": [
+    "adblock",
+    "Flash",
+    "Grammarly",
+    "Postman",
+    "Vimium",
+    "Java applet"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a popular add-on installed in Chrome or Firefox, especially for ads, video, games and customization.",
+   "answers": [
+    "ublock origin",
+    "adblock plus",
+    "Dark Reader",
+    "SponsorBlock",
+    "Honey",
+    "Steam Inventory Helper"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Browser plugin in the older sense (Flash, Java applet, Silverlight, QuickTime), distinct from modern WebExtensions",
+  "File extension handled by a browser (e.g. .html, .pdf), reading 'browser extension' loosely",
+  "Developer-tool extensions only (React DevTools, Redux DevTools, Vue devtools)",
+  "Extensions for a specific browser only (Chrome Web Store, Firefox Add-ons, Edge, Safari)",
+  "Extensions for non-web browsers, such as file browsers, code browsers, or IDE class browsers",
+  "Browser-specific features or protocol extensions (e.g. web platform API extensions, HTTP extensions)",
+  "Theme or userscript managers (Tampermonkey, Greasemonkey, Stylus) counted as extensions"
+ ]
+}

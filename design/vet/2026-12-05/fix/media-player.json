@@ -1,0 +1,22 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a sound category, but a bare 'media player' invites streaming services, web player libraries and frameworks. A brief parenthetical steers players to file-playing applications. Several bank entries are streaming aggregators, PVR systems or a 3D plugin that even file-player readers reject, so they are trimmed.",
+ "prompt": "Name a media player app (one that plays audio or video files, not a streaming service or device)",
+ "scope_in": [
+  "Media-center suites whose main job is playing local media files (Kodi, XBMC, Boxee, Windows Media Center)."
+ ],
+ "scope_out": [
+  "Streaming-source aggregators and online-catalog clients (Stremio, Nuclear, Tomahawk).",
+  "PVR/DVR recording systems and their backends (MythTV, Freevo).",
+  "Browser plugins for non-audio/video content (Viewpoint Media Player)."
+ ],
+ "remove": [
+  "Stremio",
+  "Nuclear",
+  "Tomahawk",
+  "MythTV",
+  "Freevo",
+  "Viewpoint Media Player"
+ ]
+}

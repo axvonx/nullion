@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a self-hosted app",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a web/server application you can run on your own server instead of using a SaaS, like open-source alternatives to cloud services, mostly thought of as homelab apps.",
+   "answers": [
+    "Nextcloud",
+    "Gitea",
+    "Bitwarden",
+    "Plausible",
+    "Ghost",
+    "Mattermost"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a server daemon or service you run on your own hardware at home or in a lab, leaning towards infrastructure and networking tools rather than polished end-user apps.",
+   "answers": [
+    "Pi-hole",
+    "Nextcloud",
+    "Home Assistant",
+    "Gitea",
+    "Syncthing",
+    "Proxmox"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name software you deploy and operate yourself on your own infrastructure rather than using a hosted service; the concept is vague so they reach for well-known open-source examples like git hosting and email/web servers.",
+   "answers": [
+    "GitLab",
+    "Nextcloud",
+    "Mastodon",
+    "WordPress",
+    "Gitea",
+    "Jellyfin"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a media, game or home app you can host on your own PC, NAS or Raspberry Pi, like a streaming server or game server, narrowing it to what they use at home.",
+   "answers": [
+    "Plex",
+    "Jellyfin",
+    "Pi-hole",
+    "Home Assistant",
+    "Minecraft server",
+    "Nextcloud"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Self-hosted as in the game server a player hosts themselves (Minecraft, Valheim, Terraria dedicated server), not a SaaS replacement",
+  "Self-hosted compiler/language: a compiler written in the language it compiles (GCC, rustc, Go), the 'self-hosting' sense",
+  "Self-hosted as in on-premises enterprise software (Jira Data Center, Exchange, Confluence Server) versus cloud",
+  "Self-hosted as a webserver or infrastructure component (nginx, Apache, PostgreSQL, Docker) rather than an end-user app",
+  "Self-hosted runner/agent (GitHub Actions self-hosted runner, Jenkins) in CI/CD contexts",
+  "Self-hosted app in the Docker/homelab sense only, for instance things in the awesome-selfhosted list",
+  "Self-hosted meaning an app the user wrote and hosts themselves, such as a personal project or custom tool"
+ ]
+}

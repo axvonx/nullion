@@ -1,0 +1,101 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "gb",
+   "verdict": "unclear",
+   "why": "Abbreviations/symbols (GB, MB, TB, KB) are not addressed; the spec must say whether symbols are accepted as aliases of the named units."
+  },
+  {
+   "guess": "mb",
+   "verdict": "unclear",
+   "why": "Same symbol-alias question as GB."
+  },
+  {
+   "guess": "tb",
+   "verdict": "unclear",
+   "why": "Same symbol-alias question as GB."
+  },
+  {
+   "guess": "kb",
+   "verdict": "unclear",
+   "why": "Same symbol-alias question; also ambiguous between kilobyte and kilobit."
+  },
+  {
+   "guess": "kib",
+   "verdict": "unclear",
+   "why": "Symbol for kibibyte; the tail lists kibibyte, but symbol aliases are unspecified."
+  },
+  {
+   "guess": "mib",
+   "verdict": "unclear",
+   "why": "Symbol for mebibyte; same alias question."
+  },
+  {
+   "guess": "petabyte",
+   "verdict": "scope-out",
+   "why": "A player naming the large-scale SI units would feel cheated; the tail lists yottabyte and quettabyte but skips petabyte, exabyte, zettabyte, ronnabyte unless prefixes count separately, as the risks line admits."
+  },
+  {
+   "guess": "dword",
+   "verdict": "unclear",
+   "why": "Architecture-level units (dword, qword) are not listed; whether they count as units of information is unstated."
+  },
+  {
+   "guess": "gibibyte",
+   "verdict": "unclear",
+   "why": "Only kibibyte and mebibyte are listed; the rest of the IEC series is unspecified."
+  },
+  {
+   "guess": "kilobit",
+   "verdict": "unclear",
+   "why": "Bit multiples (kilobit, megabit) are not covered, though bit-based prefixes appear on bandwidth and are sensible answers."
+  },
+  {
+   "guess": "bps",
+   "verdict": "fair",
+   "why": "A rate, not a unit of information; the risks line already excludes rates."
+  },
+  {
+   "guess": "mbps",
+   "verdict": "fair",
+   "why": "A rate, excluded by the stated scope, though the web developer reading shows players may type it."
+  },
+  {
+   "guess": "sector",
+   "verdict": "fair",
+   "why": "Storage-layout structures are a different category from units of information, and the proposal does not claim them."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of file-size units (bit, byte and their SI multiples), so the information-theory tail (nat, hartley, shannon) falls outside their reading."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Adds word, nibble and the binary-prefixed IEC units, and may include transfer rates; the proposal covers most of this but only lists kibibyte and mebibyte."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Information-theory units (shannon, nat, hartley) plus the storage units are exactly the proposal's span."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as file-size and storage-capacity units, typing mostly abbreviations (GB, MB, TB), which depends on the symbol-alias ruling."
+  }
+ ],
+ "issue": "The proposal does not say whether symbols (GB, KiB), the full SI and IEC prefix series, and bit multiples count, so ordinary guesses may be rejected while the tail leans on obscure units.",
+ "reword": "Name a unit of digital information or data size (e.g. bit, byte, gigabyte).",
+ "rulings": [
+  "In: every SI byte prefix from kilobyte through quettabyte, counted as separate answers.",
+  "In: the full IEC binary series (kibibyte through yobibyte).",
+  "In: standard symbols and abbreviations (KB, MB, GB, TB, KiB, MiB) as aliases of their units.",
+  "In: architecture units (nibble, octet, word, dword, qword) and information-theory units (shannon, nat, hartley, ban).",
+  "Out: transfer rates (bps, Mbps), and storage-layout structures (sector, block, page, cluster)."
+ ]
+}

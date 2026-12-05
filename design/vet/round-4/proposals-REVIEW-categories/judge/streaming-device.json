@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Google TV Streamer",
+   "verdict": "unclear",
+   "why": "Current Google product; the proposal lists Google TV (platform/older box) and Chromecast but not this model. Needs a ruling on model names vs product lines and on Google TV as platform vs device."
+  },
+  {
+   "guess": "Raspberry Pi",
+   "verdict": "unclear",
+   "why": "General-purpose SBC, not a dedicated media player; proposal is silent on DIY/hobbyist media centers."
+  },
+  {
+   "guess": "Kodi box",
+   "verdict": "unclear",
+   "why": "Generic term for pre-loaded Android TV box running Kodi; proposal does not say whether generic/unbranded boxes or software-defined devices count."
+  },
+  {
+   "guess": "Xbox",
+   "verdict": "scope-out",
+   "why": "Consoles are a sensible wider reading (they stream video to TVs) but the proposal's dedicated-device list excludes them with no rule stated."
+  },
+  {
+   "guess": "Amazon Fire Stick",
+   "verdict": "unclear",
+   "why": "Alias of Fire TV Stick; the bank must accept brand-prefix and shortened variants (Fire Stick, Amazon Fire TV, Firestick)."
+  },
+  {
+   "guess": "Fire Stick",
+   "verdict": "unclear",
+   "why": "Alias of Fire TV Stick; needs an alias rule, otherwise a correct answer is turned away on spelling."
+  },
+  {
+   "guess": "Chromecast",
+   "verdict": "unclear",
+   "why": "Listed as head, so accepted; included only to note Chromecast with Google TV and the Google TV Streamer successor need to be folded in or ruled on."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Retail streaming sticks and boxes, with some widening; fits the head list, though the proposal's tail of dead devices is a broader reading than the one they hold."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes single-board computers like Raspberry Pi, which the proposal does not address."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Only big-brand current devices; they would hit the head list but miss most of the tail (Sezmi, Popcorn Hour, ReplayTV)."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes consoles, HTPCs and generic Android TV boxes, none of which the proposal states a position on."
+  }
+ ],
+ "issue": "The prompt reads as current consumer streaming sticks, but the bank is heavy on defunct DVRs, startups and set-top oddities (TiVo, ReplayTV, Moxi, Sezmi, Kaleidescape), and it takes no stated position on consoles, smart TVs, DIY boxes, model names or aliases.",
+ "reword": "Name a TV streaming box or stick (past or present), like Roku or Apple TV",
+ "rulings": [
+  "In: dedicated streaming sticks, boxes and media-player appliances, past or present, including DVR/set-top media players already listed (TiVo, Slingbox, Google TV boxes).",
+  "Out: game consoles (Xbox, PlayStation), smart-TV OSes and TVs, Blu-ray/DVD players, and software-only players (Plex, Kodi, VLC) unless sold as a branded box.",
+  "In: brand aliases and model names that resolve to a listed product line (Fire Stick, Amazon Fire TV, Firestick, Apple TV 4K, Roku Ultra, Chromecast with Google TV, Google TV Streamer).",
+  "Out: general-purpose SBCs and PCs (Raspberry Pi, HTPC); In: commercially sold Android TV boxes (Xiaomi Mi Box, Nvidia Shield); decide whether generic 'Kodi box' is accepted.",
+  "Out: portable media players (iPod, Zune) and operator cable/satellite boxes (Comcast X1, Sky Q, DirecTV) unless the spec explicitly adds them."
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "BLUETOOTH_CONNECT",
+   "verdict": "unclear",
+   "why": "Real android.permission constant, but the proposal lists only ~170 answers and the head/tail don't include it; whether the bank covers all Manifest.permission constants (including newer ones) is unstated."
+  },
+  {
+   "guess": "NFC",
+   "verdict": "unclear",
+   "why": "Real constant (android.permission.NFC), but not listed; the proposal does not say if the bank is the full constants list or a curated ~170."
+  },
+  {
+   "guess": "WRITE_EXTERNAL_STORAGE",
+   "verdict": "unclear",
+   "why": "Real but deprecated/ineffective on modern Android; the proposal does not say whether deprecated permissions count."
+  },
+  {
+   "guess": "READ_EXTERNAL_STORAGE",
+   "verdict": "unclear",
+   "why": "Real but deprecated since API 33; the proposal does not rule on deprecated permissions."
+  },
+  {
+   "guess": "camera",
+   "verdict": "scope-out",
+   "why": "Plain-word Settings-style name for CAMERA; the proposal only says match ignores prefix and case, not that it accepts plain words, so a non-programmer is turned away on the most obvious answer."
+  },
+  {
+   "guess": "location",
+   "verdict": "scope-out",
+   "why": "Settings permission group name, not a constant. Maps to ACCESS_FINE_LOCATION/ACCESS_COARSE_LOCATION, but the proposal gives no group-to-constant rule."
+  },
+  {
+   "guess": "microphone",
+   "verdict": "scope-out",
+   "why": "Settings group label for RECORD_AUDIO; not accepted by a constant-only match."
+  },
+  {
+   "guess": "contacts",
+   "verdict": "scope-out",
+   "why": "Settings group label for READ_CONTACTS/WRITE_CONTACTS; ambiguous which constant it maps to."
+  },
+  {
+   "guess": "storage",
+   "verdict": "unclear",
+   "why": "Group label spanning READ/WRITE_EXTERNAL_STORAGE, MANAGE_EXTERNAL_STORAGE and the media permissions; the proposal does not say whether it is accepted."
+  },
+  {
+   "guess": "notifications",
+   "verdict": "scope-out",
+   "why": "Plain-word form of POST_NOTIFICATIONS; a plausible answer that the constants-only match would reject."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Manifest permission string by short or full name is exactly the intended scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans toward hardware-level permissions, but ordinary ones also count; it is the same namespace, so it only shifts what they would type (Bluetooth, NFC)."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Thinks of the manifest permission model and common constants; deprecated storage permissions are the only risk."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as 'what does an app ask to access' and types plain words (camera, location, microphone), not constants; the proposal's match rule would reject all six."
+  }
+ ],
+ "issue": "The prompt does not say whether answers are manifest constants or plain-language permission names, so non-programmers type Settings labels the constant-only bank would reject.",
+ "reword": "Name an Android manifest permission (e.g. INTERNET or android.permission.CAMERA)",
+ "rulings": [
+  "In: any android.permission.* constant from the Manifest.permission reference, with or without the android.permission. prefix, case-insensitive, including deprecated ones (READ_/WRITE_EXTERNAL_STORAGE).",
+  "In: plain Settings-style names that map one-to-one to a single constant (camera, microphone, notifications); Out or alias-only: group labels that span several constants (location, contacts, storage), decide per label and list the aliases.",
+  "Out: special-access toggles by Settings name (Draw over other apps, Modify system settings), unless listed as aliases of SYSTEM_ALERT_WINDOW or WRITE_SETTINGS.",
+  "Out: third-party and OEM namespaces (com.google.android.c2dm.permission.RECEIVE, Samsung permissions), Linux concepts (rwx, SELinux, inet group), and MDM policies.",
+  "In: signature/privileged constants documented in Manifest.permission (BIND_ACCESSIBILITY_SERVICE, INSTALL_PACKAGES, WRITE_SECURE_SETTINGS); Out: any restriction to runtime/dangerous-only, so INTERNET stays valid."
+ ]
+}

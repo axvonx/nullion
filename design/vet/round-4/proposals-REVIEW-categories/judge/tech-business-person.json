@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Satya Nadella",
+   "verdict": "unclear",
+   "why": "Hired CEO, not a founder. The prompt says 'or CEO', so players will type him, but the proposal never says whether non-founder CEOs of Microsoft, Google or Apple are in."
+  },
+  {
+   "guess": "Sundar Pichai",
+   "verdict": "unclear",
+   "why": "Same as Nadella: a hired CEO of Google/Alphabet. Whether he is in the bank depends on category membership, which the proposal doesn't state."
+  },
+  {
+   "guess": "Tim Cook",
+   "verdict": "unclear",
+   "why": "Hired CEO of Apple, an obvious answer for the prompt as worded. The proposal doesn't say whether current non-founder CEOs count."
+  },
+  {
+   "guess": "Larry Page",
+   "verdict": "unclear",
+   "why": "Google co-founder, so a sensible answer. The source is 'computer industry' businesspeople, and internet and search founders may sit in other Wikipedia categories. Scope must state whether internet companies count."
+  },
+  {
+   "guess": "Sergey Brin",
+   "verdict": "unclear",
+   "why": "Same as Larry Page: an internet/search founder whose inclusion depends on whether the scope covers internet companies."
+  },
+  {
+   "guess": "Gordon Moore",
+   "verdict": "unclear",
+   "why": "Intel co-founder and CEO, so a sensible answer. He may be filed under engineers or scientists rather than businesspeople, and the proposal lists Andy Grove but not Moore or Noyce."
+  },
+  {
+   "guess": "Robert Noyce",
+   "verdict": "unclear",
+   "why": "Intel and Fairchild co-founder. Same risk as Moore: the engineer/founder overlap with the pioneer categories is flagged but not ruled on."
+  },
+  {
+   "guess": "Gabe Newell",
+   "verdict": "scope-out",
+   "why": "Valve founder. Gaming people sit in video-game businesspeople categories, not 'computer industry'. A gamer will feel cheated if he is turned away, since Valve and Steam are tech."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Expects big consumer and software founders and CEOs. The head matches, but current hired CEOs (Nadella, Pichai) are unaddressed."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Hardware and semiconductor names like Huang, Su and Grove are in the tail. Moore is the only guess at risk."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Adds Page, Brin, Moore and Noyce. The proposal's history-heavy tail fits this reading, but the internet and semiconductor-founder boundary is unstated."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Adds gaming founders (Newell) and consumer-brand CEOs (Cook), which the computer-industry source may not cover."
+  }
+ ],
+ "issue": "The prompt says 'founder or CEO' of a 'tech company', but the bank is built from one Wikipedia category and doesn't say whether hired CEOs, internet and search founders, semiconductor engineers or gaming founders count.",
+ "reword": "Name a founder or CEO (past or present) of a major computer, software, internet or semiconductor company",
+ "rulings": [
+  "In: hired CEOs of major tech firms, past and present (Satya Nadella, Sundar Pichai, Tim Cook), since the prompt says 'or CEO'.",
+  "In: founders of internet and search companies (Larry Page, Sergey Brin) and of semiconductor firms (Gordon Moore, Robert Noyce), whatever their Wikipedia category, so the bank matches what players type.",
+  "In: founders and CEOs of non-US tech firms (Huawei, Samsung, Alibaba, SoftBank), as the tail already includes Ren Zhengfei and Masayoshi Son.",
+  "Out: pure investors and venture capitalists, and executives of non-tech firms. Gaming founders (Gabe Newell) are in only if the company is a software or hardware platform; state the cutoff explicitly.",
+  "Accept surname-only or full-name typing for a unique person. Answers are people, not companies, and no 'current CEO only' or 'founder only' restriction applies."
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "trim",
+ "why": "The prompt and scope agree; only the bank and the Accepts line wrongly admit cryptographic hashes and keyed MACs, so remove those and change the Accepts line to 'Any named function mapping arbitrary byte input to a fixed-size value without a security claim; cryptographic hashes, MACs and keyed PRFs do not count.' The textbook schemes are not named functions and should stay out, and checksums used as hashes are a deliberate In line (CRC32 tops the bank), so neither needs a reword.",
+ "prompt": null,
+ "scope_in": [],
+ "scope_out": [
+  "Keyed PRFs and MACs (HMAC, SipHash, KMAC, VMAC, Chaskey).",
+  "Cryptographic hash designs and competition candidates (SHA-1, SHA-2, SHA-3, RIPEMD, BLAKE2, MD5, Edon-R).",
+  "Textbook hashing schemes that are not a single named function (division method, multiplication method, universal hashing)."
+ ],
+ "remove": [
+  "SHA-1",
+  "SHA-256",
+  "MD5",
+  "SHA-3",
+  "RIPEMD",
+  "BLAKE2",
+  "SipHash",
+  "VMAC",
+  "Chaskey",
+  "Edon-R"
+ ]
+}

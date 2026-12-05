@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a console or phone jailbreak exploit",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a known jailbreak tool or exploit for phones (mostly iPhone) or consoles, treating well-known jailbreak names as acceptable answers.",
+   "answers": [
+    "checkra1n",
+    "unc0ver",
+    "Dirty COW",
+    "palera1n",
+    "Pegasus",
+    "Taurine"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a specific low-level exploit (bootrom, kernel or hypervisor bug) used to break the security of a console or phone, so they lean toward the named vulnerabilities rather than the tools.",
+   "answers": [
+    "checkm8",
+    "limera1n",
+    "fusee gelee",
+    "Dirty COW",
+    "SHAtter",
+    "Trident"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a famous exploit or vulnerability used to jailbreak or root a device, and they widen it to include well-known privilege escalation bugs and rootkits, leaning on the best-known iPhone and Android cases.",
+   "answers": [
+    "checkm8",
+    "Dirty COW",
+    "Pegasus",
+    "Stagefright",
+    "unc0ver",
+    "Spectre"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a jailbreak or homebrew-enabling hack for consoles or phones, mostly thinking of the tool or exploit names people use to run custom firmware and pirated games.",
+   "answers": [
+    "checkra1n",
+    "fusee gelee",
+    "unc0ver",
+    "PSJailbreak",
+    "Trinity",
+    "Twilight Hack"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only phone jailbreaks (iOS), excluding consoles and Android rooting",
+  "Only console exploits (Switch, PS3/PS4, Wii, 3DS, Xbox 360 etc.), with phones excluded",
+  "Jailbreak tool or app names (checkra1n, unc0ver, Odyssey) rather than the underlying vulnerabilities (checkm8, limera1n)",
+  "Underlying vulnerability or CVE names only (checkm8, Dirty COW), not user-facing tools",
+  "Android rooting exploits (Dirty COW, Towelroot, KingRoot, Magisk) counted as phone jailbreaks",
+  "LLM or AI chatbot jailbreak prompts (DAN), reading jailbreak as bypassing model safety",
+  "Spyware or zero-click exploits used against phones (Pegasus, FORCEDENTRY, Triangulation) not intended as user jailbreaks",
+  "Softmods and homebrew launchers or entry points for consoles (Wii Twilight Hack, Wilbrand, Smash Stack, Browserhax)",
+  "Modchips and hardware mods for consoles (Wii modchips, Xecuter, SX Core) counted as jailbreaks",
+  "Specific exploit named by device or firmware (e.g. iOS 7 evasi0n, PS4 5.05 webkit exploit)"
+ ]
+}

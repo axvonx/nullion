@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a C++ standard library component",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any commonly used class, container or function from the C++ STL/std namespace, probably thinking of containers and strings first.",
+   "answers": [
+    "vector",
+    "string",
+    "map",
+    "unique_ptr",
+    "cout",
+    "set"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a std:: facility from the C++ standard library, leaning toward memory, concurrency and low-level utilities rather than just containers.",
+   "answers": [
+    "vector",
+    "unique_ptr",
+    "atomic",
+    "mutex",
+    "array",
+    "thread"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a STL component in the formal sense (containers, iterators, algorithms, function objects), though they may widen to the whole standard library including iostream.",
+   "answers": [
+    "vector",
+    "map",
+    "sort",
+    "iterator",
+    "list",
+    "iostream"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something that comes with C++ that they have vaguely seen in code samples, unsure of the exact boundary of the standard library.",
+   "answers": [
+    "iostream",
+    "string",
+    "vector",
+    "cout",
+    "math",
+    "stdio"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only the STL proper (containers, algorithms, iterators, functors), excluding iostream, threads, and the like",
+  "Header names, such as <vector>, <algorithm>, <iostream>, rather than the types or functions inside them",
+  "Only classes and class templates, excluding free functions like sort or move",
+  "Specific functions or algorithms, such as std::sort, std::find, std::move",
+  "Only the C++ standard library names exactly as written with the std:: prefix",
+  "Any library commonly used with C++ (Boost, Qt, Eigen), reading standard library loosely",
+  "Components inherited from the C standard library (cstdio, cstring, cmath)",
+  "Newer C++11/17/20/23 additions only, such as optional, variant, ranges, jthread",
+  "Language-support or concept-level components such as iterators, allocators, exceptions or smart pointers"
+ ]
+}

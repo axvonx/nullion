@@ -1,0 +1,86 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "amazon",
+   "verdict": "unclear",
+   "why": "Amazon IPO'd in 1997, so the membership rule admits it, but every example is a failure or acquisition and the proposal never says whether survivors count."
+  },
+  {
+   "guess": "yahoo",
+   "verdict": "unclear",
+   "why": "Yahoo IPO'd in 1996 and fits the date rule, but the proposal is silent on survivors."
+  },
+  {
+   "guess": "ebay",
+   "verdict": "unclear",
+   "why": "eBay IPO'd in 1998 and fits the date rule, but the proposal is silent on survivors."
+  },
+  {
+   "guess": "aol",
+   "verdict": "scope-out",
+   "why": "AOL was central to the bubble (AOL Time Warner, 2000), but it was founded in 1983 and IPO'd in 1992, so the date rule turns it away."
+  },
+  {
+   "guess": "cisco",
+   "verdict": "scope-out",
+   "why": "Cisco was the bubble's most valuable company, but it is a networking hardware maker founded in 1984, not an internet business, and the proposal's scope turns it away."
+  },
+  {
+   "guess": "sun microsystems",
+   "verdict": "scope-out",
+   "why": "A wider reading counts Sun as a bubble beneficiary, but it is a hardware company founded in 1982 and fails both the internet-business and date tests."
+  },
+  {
+   "guess": "lucent",
+   "verdict": "scope-out",
+   "why": "Lucent is a telecom equipment maker that a wider reading includes, but the proposal's internet-business rule excludes it."
+  },
+  {
+   "guess": "worldcom",
+   "verdict": "scope-out",
+   "why": "WorldCom is a telecom firm and accounting-fraud case that a wider reading includes, but it is not an internet business and the proposal excludes it."
+  },
+  {
+   "guess": "napster",
+   "verdict": "unclear",
+   "why": "Napster was founded in 1999 so it fits the date rule, but it is a file-sharing service that never IPO'd and the proposal does not say whether it counts as a bubble company."
+  },
+  {
+   "guess": "myspace",
+   "verdict": "fair",
+   "why": "MySpace was founded in 2003, after the bubble, so it is outside every sensible reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes survivors (Amazon, Yahoo, eBay, AOL) that the proposal's examples imply are out."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Extends to infrastructure, networking and telecom (Cisco, Sun, Lucent, WorldCom), which the proposal excludes."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Famous collapses first, which fits the head list, though they also type survivors like Amazon and AOL."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits themselves to consumer brands they know, and adds Napster, MySpace and AOL, which are off-era or outside the date rule."
+  }
+ ],
+ "issue": "The prompt does not say whether survivors (Amazon, Yahoo, eBay), pre-1995 firms like AOL, or telecom and hardware bubble firms count, so players will type many guesses the scope rejects or leaves undefined.",
+ "reword": "Name an internet company from the late-1990s dot-com bubble (founded or IPO'd 1995-2001), whether it crashed or survived.",
+ "rulings": [
+  "In: dot-com survivors that were founded or IPO'd 1995-2001 (Amazon, Yahoo, eBay, Google), so the bank accepts them.",
+  "In: AOL as a named exception, since it was central to the bubble despite its 1992 IPO.",
+  "In: Napster (founded 1999), as an internet business founded in the window.",
+  "Out: telecom, networking and hardware firms (Cisco, Sun, Lucent, WorldCom, Global Crossing), which belong to the defunct-computer-company overlap, not this category.",
+  "Out: companies founded after 2001 (MySpace, Facebook) and companies from other bubbles (crypto, AI)."
+ ]
+}

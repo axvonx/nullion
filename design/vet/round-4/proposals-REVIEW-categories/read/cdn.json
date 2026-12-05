@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a content delivery network",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a commercial CDN provider/service that serves static assets and caches content at the edge for websites, which is the sense they use daily.",
+   "answers": [
+    "Cloudflare",
+    "Akamai",
+    "Fastly",
+    "CloudFront",
+    "jsDelivr",
+    "Bunny CDN"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a CDN company or network that caches and distributes content close to users, possibly including the infrastructure operators and ISP-level caches, not just the web-developer brands.",
+   "answers": [
+    "Akamai",
+    "Cloudflare",
+    "Fastly",
+    "Netflix Open Connect",
+    "Edgio",
+    "Limelight"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known CDN as given in networking textbooks as the canonical examples of content distribution, which means the classic big providers.",
+   "answers": [
+    "Akamai",
+    "Cloudflare",
+    "CloudFront",
+    "Fastly",
+    "Limelight",
+    "Netflix"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a company they have seen in browser error pages, game launchers or download servers that speeds up delivery of websites and game files.",
+   "answers": [
+    "Cloudflare",
+    "Akamai",
+    "Steam",
+    "Amazon",
+    "Google",
+    "Fastly"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a CDN used specifically for JavaScript/CSS libraries (public library CDNs such as cdnjs, unpkg, jsDelivr, Google Hosted Libraries).",
+  "Name a video streaming CDN or a first-party content network run by a streaming or game company (Netflix Open Connect, Steam content servers, Riot, Blizzard/Battle.net).",
+  "Name a cloud provider's CDN product (Azure CDN, Google Cloud CDN, Alibaba Cloud CDN, AWS CloudFront).",
+  "Name a CDN-adjacent edge or security service (DDoS protection, edge compute) such as Cloudflare, Imperva, Sucuri, Stackpath.",
+  "Name a peer-to-peer or decentralized content delivery network (BitTorrent, IPFS, Filecoin).",
+  "Name a historical or defunct CDN (Limelight, MaxCDN, Edgecast, Verizon Digital Media, Level 3).",
+  "Name a regional CDN (Tencent Cloud CDN, ChinaCache, Yandex CDN, CDN77, KeyCDN)."
+ ]
+}

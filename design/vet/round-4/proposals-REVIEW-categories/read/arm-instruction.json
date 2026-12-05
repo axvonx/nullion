@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an ARM instruction",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name an assembly mnemonic for ARM processors (like on a phone or Apple Silicon Mac), probably the basic ones they've seen in disassembly or compiler output, treating it as a general-purpose CPU instruction rather than a specific ARM version.",
+   "answers": [
+    "MOV",
+    "ADD",
+    "LDR",
+    "STR",
+    "B",
+    "BL"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an instruction mnemonic from the ARM ISA (ARMv7/Thumb or AArch64), and they would start with the common load/store and branch ops, then move to more specific system or barrier instructions.",
+   "answers": [
+    "LDR",
+    "STR",
+    "MOV",
+    "BL",
+    "PUSH",
+    "CMP"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an instruction in the ARM instruction set as in a computer architecture textbook (RISC load/store architecture), so they would start with classic data-processing and memory-access instructions.",
+   "answers": [
+    "ADD",
+    "LDR",
+    "STR",
+    "SUB",
+    "MOV",
+    "B"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an instruction (a command the CPU runs) for ARM chips like those in phones and Raspberry Pis; they know few by name and would guess from assembly snippets they have seen, or from general CPU terms.",
+   "answers": [
+    "MOV",
+    "ADD",
+    "NOP",
+    "LDR",
+    "JMP",
+    "PUSH"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name an instruction set extension or feature of ARM (NEON, Thumb, SVE, TrustZone) rather than a single instruction",
+  "Name an instruction in the sense of a specific ARM architecture version or variant (ARMv8, AArch64, Cortex-M) rather than a mnemonic",
+  "Name an ARM instruction in the sense of the encoded machine code or opcode (hex) rather than the assembly mnemonic",
+  "Name an ARM instruction class or category (data processing, load/store, branch, SIMD)",
+  "Name an instruction that is ARM-specific, i.e. one that does not exist on x86 (such as CBZ, BIC, ORN, or conditional execution forms)",
+  "Name an instruction in the ARM Holdings sense of a licensable architecture or core design (Cortex-A, Neoverse)",
+  "Name any instruction that works on ARM including pseudo-instructions and assembler directives (NOP, ADR, .word)"
+ ]
+}

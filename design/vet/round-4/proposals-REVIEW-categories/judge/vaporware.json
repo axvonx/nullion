@@ -1,0 +1,81 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Google Glass",
+   "verdict": "unclear",
+   "why": "It shipped (Explorer, Enterprise) and was later discontinued. It is a cancelled product, not vaporware, and the scope doesn't say whether shipped-then-killed products count."
+  },
+  {
+   "guess": "Itanium",
+   "verdict": "fair",
+   "why": "It shipped and sold, so it is a commercial flop, not vaporware, though delays gave it the 'Itanic' nickname."
+  },
+  {
+   "guess": "Project Ara",
+   "verdict": "scope-out",
+   "why": "A hyped modular phone announced and cancelled before consumer release. Players reading 'announced then cancelled' would expect it, and the proposal's hardware items (AirPower, Ubuntu Edge) support it."
+  },
+  {
+   "guess": "Transmeta Crusoe",
+   "verdict": "fair",
+   "why": "It shipped in real products, so it is a failed company or chip, not vaporware."
+  },
+  {
+   "guess": "Hurd",
+   "verdict": "unclear",
+   "why": "GNU Hurd is long-promised and still not production-ready, but it has releases. The scope must rule on perpetually unfinished software."
+  },
+  {
+   "guess": "Half-Life 3",
+   "verdict": "unclear",
+   "why": "The proposal lists Half-Life 2: Episode Three in the head and Half-Life 3 only as a joke Bit Flip pick. Players will type Half-Life 3, so an alias is needed."
+  },
+  {
+   "guess": "Star Citizen",
+   "verdict": "unclear",
+   "why": "It is still in development and unreleased, so it is a plausible 'perpetual vaporware' pick, but it is not in the proposal and the scope is silent on in-development products."
+  },
+  {
+   "guess": "Team Fortress 2 sequel",
+   "verdict": "unclear",
+   "why": "The tail lists Team Fortress 2, which is the long-delayed 1998 announcement that was later reworked and released. The player's phrasing is ambiguous, so the entry needs aliases and a clarifying note."
+  },
+  {
+   "guess": "Daikatana",
+   "verdict": "unclear",
+   "why": "It was famously hyped and years late, but it shipped. Whether it counts depends on the 'shipped very late' ruling, and the proposal only hints at this for DNF."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Broad software and product reading that includes hardware, which the proposal also allows. Google Glass is the edge case."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes chips and commercial flops (Itanium, Crusoe) that shipped, which are not vaporware."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Historic and academic examples (Xanadu, Copland, Longhorn, Chandler) fit the proposal. Hurd is the borderline case."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Narrows to games and consoles, so the OS and software half of the bank would surprise them, though their guesses mostly land in the head."
+  }
+ ],
+ "issue": "The prompt does not say whether late-but-shipped, cancelled-after-shipping, or still-in-development products count, so players' guesses (Glass, Itanium, Hurd, Star Citizen, Daikatana) fall in unruled territory.",
+ "reword": "Name a famous piece of vaporware: a product announced with great fanfare that shipped years late or never",
+ "rulings": [
+  "In: announced-but-never-released products across software, games and hardware (Copland, Xanadu, Phantom, AirPower, Ubuntu Edge, Project Ara).",
+  "In: famously years-late products that eventually shipped, such as Duke Nukem Forever, and Daikatana only if it is on the Wikipedia list; give them Accepts.",
+  "Out: products that shipped and sold but flopped or were discontinued (Itanium, Transmeta Crusoe, Google Glass).",
+  "Alias: Half-Life 3 and Half-Life 2: Episode Three are one entry, and Team Fortress 2 sequel maps to Team Fortress 2.",
+  "Decide explicitly on in-development or perpetually unfinished projects (Star Citizen, GNU Hurd): recommend In only if the Wikipedia list includes them."
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Khan Academy",
+   "verdict": "scope-out",
+   "why": "Plainly learning software for kids and students, and Duolingo is already in the tail; turning it away would feel arbitrary."
+  },
+  {
+   "guess": "Quizlet",
+   "verdict": "scope-out",
+   "why": "A student-facing study app in the same class as Duolingo; the scope never says whether study and flashcard apps count."
+  },
+  {
+   "guess": "Codecademy",
+   "verdict": "scope-out",
+   "why": "A consumer learning app like Duolingo that players will type; the scope must say whether modern learning apps and sites count."
+  },
+  {
+   "guess": "Anki",
+   "verdict": "unclear",
+   "why": "Flashcard software built for study, but not a kid-oriented or nostalgic title; the proposal doesn't rule on it."
+  },
+  {
+   "guess": "Coursera",
+   "verdict": "unclear",
+   "why": "An online course platform or MOOC; the proposal doesn't say whether platforms count as software."
+  },
+  {
+   "guess": "Udemy",
+   "verdict": "unclear",
+   "why": "A course marketplace rather than a program; the proposal doesn't rule on it."
+  },
+  {
+   "guess": "Moodle",
+   "verdict": "unclear",
+   "why": "A learning management system; the proposal doesn't say whether institutional LMSs count."
+  },
+  {
+   "guess": "Blackboard",
+   "verdict": "unclear",
+   "why": "A learning management system; the proposal doesn't say whether institutional LMSs count."
+  },
+  {
+   "guess": "Canvas",
+   "verdict": "unclear",
+   "why": "A learning management system, and the name is ambiguous with other products; the proposal doesn't rule on it."
+  },
+  {
+   "guess": "Scratch",
+   "verdict": "unclear",
+   "why": "A learning-to-code environment made for kids; it overlaps the pending programming-game category and the proposal doesn't rule on it."
+  },
+  {
+   "guess": "Logisim",
+   "verdict": "unclear",
+   "why": "A teaching simulator for digital logic; the proposal doesn't say whether educational simulators count."
+  },
+  {
+   "guess": "Minecraft Education",
+   "verdict": "scope-out",
+   "why": "An explicitly educational product that many players will type; the scope doesn't say whether educational editions of general games count."
+  },
+  {
+   "guess": "The Typing of the Dead",
+   "verdict": "unclear",
+   "why": "It appears only as a Bit Flip joke pick and is a typing-practice game; the proposal doesn't say whether it is a valid answer here."
+  },
+  {
+   "guess": "MATLAB",
+   "verdict": "fair",
+   "why": "A professional numerical computing tool, not educational software per se, even though it is used in teaching."
+  },
+  {
+   "guess": "Arduino IDE",
+   "verdict": "fair",
+   "why": "A development environment, not educational software; it falls outside every sensible reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Reads it as modern e-learning apps and platforms (Khan Academy, Coursera, Udemy, Quizlet), not the nostalgic school-lab scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Reads it as technical teaching tools, LMSs and simulators (Moodle, Logisim, MATLAB); only Scratch and Khan Academy overlap the intended scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Reads it as LMSs, tutoring systems and coding environments, so Blackboard, Moodle, Canvas and Anki would all be typed and not accepted."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Reads it as nostalgic school-computer titles plus language apps; most guesses (Oregon Trail, Duolingo, Mavis Beacon, Carmen Sandiego) are accepted."
+  }
+ ],
+ "issue": "The bare term 'educational software' invites LMSs, MOOCs, simulators and study apps, while the bank is aimed at nostalgic school-lab edutainment with a few consumer apps like Duolingo.",
+ "reword": "Name a classic educational game or learning program (like Oregon Trail or Duolingo)",
+ "rulings": [
+  "In: edutainment games and learning programs made for students or kids, 1980s to today (Oregon Trail, Math Blaster, Kid Pix, Zoombinis, Brain Age).",
+  "In: consumer learning and study apps aimed at individuals (Duolingo, Khan Academy, Quizlet, Codecademy, Anki).",
+  "Decide and state: LMSs (Moodle, Canvas, Blackboard) and MOOC platforms (Coursera, Udemy, edX). Recommended Out, since they are institutional platforms rather than learning programs.",
+  "In: Scratch and Minecraft Education as made-for-learning products; Out: general professional or dev tools used in teaching (MATLAB, Arduino IDE, Excel, Wikipedia, YouTube).",
+  "Decide and state: The Typing of the Dead and Logisim. Recommended Out for The Typing of the Dead (Bit Flip joke only) and In for Logisim only if teaching simulators are admitted."
+ ]
+}

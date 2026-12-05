@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a unit of information",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Units of digital data size, like bytes and the multiples they see in file sizes and bandwidth, without worrying about information theory.",
+   "answers": [
+    "byte",
+    "kilobyte",
+    "megabyte",
+    "gigabyte",
+    "bit",
+    "terabyte"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Units for data quantity at the hardware level, from bits and bytes up to words, including binary-prefixed units, and possibly transfer rates.",
+   "answers": [
+    "bit",
+    "byte",
+    "word",
+    "nibble",
+    "kib",
+    "mib"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Units of information in the information-theory sense as well as storage, so Shannon's bit and its relatives count along with bytes.",
+   "answers": [
+    "bit",
+    "byte",
+    "nat",
+    "nibble",
+    "shannon",
+    "hartley"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Everyday units of file size and storage capacity that show up on drives, downloads and game installs.",
+   "answers": [
+    "gb",
+    "mb",
+    "tb",
+    "kb",
+    "byte",
+    "bit"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Units of data transfer rate or bandwidth, such as bps, Mbps, Gbps",
+  "Information-theory units only, such as bit, nat, hartley, shannon",
+  "Storage capacity units only, such as KB, MB, GB, TB",
+  "Binary-prefixed (IEC) units only, such as KiB, MiB, GiB",
+  "Architecture-level data units only, such as bit, nibble, byte, word, dword, qword",
+  "Wider sense of 'information' beyond computing, such as the physical entropy unit J/K, or units of knowledge or news",
+  "Large data-scale units only, such as petabyte, exabyte, zettabyte, yottabyte",
+  "Units of memory or a data structure, such as page, block, sector, cluster, or record"
+ ]
+}

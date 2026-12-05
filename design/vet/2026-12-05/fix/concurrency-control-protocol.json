@@ -1,0 +1,16 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope, limited to transaction-level protocols, is a good category, but the bare prompt invites the thread-synchronization reading (mutex, semaphore, spinlock), so the prompt should name transactions explicitly. LogTM and TCC are hardware transactional memory architectures, which fall outside the spec's database, STM and index-structure domains.",
+ "prompt": "Name a transaction concurrency control protocol (database or transactional memory)",
+ "scope_in": [],
+ "scope_out": [
+  "Thread synchronization primitives: mutex, semaphore, monitor, condition variable, barrier.",
+  "Cache coherence protocols: MESI, MOESI, MSI.",
+  "Hardware transactional memory architectures and designs: LogTM, TCC, Intel TSX."
+ ],
+ "remove": [
+  "LogTM",
+  "TCC"
+ ]
+}

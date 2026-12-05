@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an arcade system board",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "They think it means a famous arcade machine or hardware platform, probably naming classic arcade games or cabinets since they don't know board names, and would widen it to anything arcade-related.",
+   "answers": [
+    "Pac-Man",
+    "Space Invaders",
+    "Donkey Kong",
+    "Neo Geo",
+    "Street Fighter",
+    "Raspberry Pi"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "They read it as the PCB/hardware platform that arcade games run on, e.g. a named board family from a manufacturer, and would narrow it to the hardware, not the game.",
+   "answers": [
+    "Neo Geo MVS",
+    "CPS-2",
+    "Sega System 16",
+    "Namco System 22",
+    "Taito F3",
+    "Sega Model 2"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "They think it means a hardware platform that arcade games ran on, but have only vague knowledge, so they would name well-known ones and fall back on famous consoles or games.",
+   "answers": [
+    "Neo Geo",
+    "Sega Model 3",
+    "CPS-1",
+    "Namco System 22",
+    "Atari",
+    "Pac-Man"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They read it as an arcade hardware platform or system board, like the ones used in cabinets and MAME, and would name board families by brand.",
+   "answers": [
+    "Neo Geo",
+    "CPS2",
+    "CPS1",
+    "Sega Naomi",
+    "Sega Model 2",
+    "Namco System 12"
+   ]
+  }
+ ],
+ "other_readings": [
+  "An arcade game title (Pac-Man, Galaga) mistaken for the board",
+  "A specific arcade cabinet model or brand (e.g. Atari Cabaret, Cocktail cabinet)",
+  "A home console derived from arcade hardware (e.g. Neo Geo AES, Dreamcast from Naomi)",
+  "A single-board computer or dev board used for building DIY arcade machines (Raspberry Pi, Arduino)",
+  "A manufacturer or company name (Sega, Taito, Capcom, Namco) rather than a board",
+  "A JAMMA-standard board or the JAMMA harness/connector standard",
+  "A system board in MAME's driver/emulation list (any emulated board)",
+  "Pinball or redemption machine platform boards (e.g. Williams WPC, Stern SAM)"
+ ]
+}

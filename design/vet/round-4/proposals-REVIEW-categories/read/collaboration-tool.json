@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a project management or team collaboration tool",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a software tool teams use to track tasks, tickets and sprints, so mostly issue trackers and boards, plus chat tools if they widen it.",
+   "answers": [
+    "Jira",
+    "Trello",
+    "Asana",
+    "GitHub",
+    "Slack",
+    "Linear"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a tool for tracking work and issues across a team, leaning toward issue trackers and version-control hosting rather than general business software.",
+   "answers": [
+    "Jira",
+    "GitLab",
+    "GitHub",
+    "Bugzilla",
+    "Redmine",
+    "Confluence"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a software tool for managing projects and team work, like what is used in agile or software engineering courses, and they may also think of classic scheduling tools.",
+   "answers": [
+    "Jira",
+    "Trello",
+    "GitHub",
+    "Slack",
+    "MS Project",
+    "Asana"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an app or website a group uses to organize tasks and communicate, which widens it to chat and community tools like Discord.",
+   "answers": [
+    "Trello",
+    "Discord",
+    "Notion",
+    "Slack",
+    "Asana",
+    "Google Docs"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only dedicated project management software (task boards, Gantt charts), excluding chat and code hosting tools.",
+  "Narrow: only agile or software issue trackers (Jira, Bugzilla, Redmine).",
+  "Wide: any team communication or collaboration tool, including chat, video calls and shared documents (Slack, Teams, Zoom, Google Workspace).",
+  "Wide: any tool used for project management, including methodologies or frameworks (Scrum, Kanban) or version control (Git).",
+  "Narrow: open-source or self-hosted project management tools (Redmine, Taiga, OpenProject).",
+  "Wide: includes non-software tools such as whiteboards, sticky notes or Gantt charts as techniques."
+ ]
+}

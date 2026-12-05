@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a webcomic",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any well-known webcomic, probably one with nerdy or programming humor, but general webcomics like The Oatmeal count too.",
+   "answers": [
+    "xkcd",
+    "Dilbert",
+    "The Oatmeal",
+    "CommitStrip",
+    "Penny Arcade",
+    "Questionable Content"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "A webcomic in the geeky/tech-humor space, since this is a computing trivia game, so xkcd-style comics first.",
+   "answers": [
+    "xkcd",
+    "User Friendly",
+    "Dilbert",
+    "Penny Arcade",
+    "CommitStrip",
+    "Order of the Stick"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "A comic published on the web, most likely a tech or science-themed one they have seen cited in lectures or slides.",
+   "answers": [
+    "xkcd",
+    "SMBC",
+    "Dilbert",
+    "PhD Comics",
+    "The Oatmeal",
+    "Abstruse Goose"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Any popular webcomic, leaning toward gaming and geek culture ones, not limited to tech humor.",
+   "answers": [
+    "xkcd",
+    "Penny Arcade",
+    "The Oatmeal",
+    "VG Cats",
+    "Homestuck",
+    "Cyanide and Happiness"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only computing/programming-themed webcomics (xkcd, CommitStrip, User Friendly, Geek and Poke)",
+  "Any webcomic at all, including mainstream, manga-style, and non-geek ones (Webtoon series, Cyanide and Happiness, Hyperbole and a Half)",
+  "Webcomics hosted on a specific platform such as Webtoon, Tapas, or Webcomic.name",
+  "Comic strips that also appear on the web, including newspaper strips (Dilbert, Garfield, Calvin and Hobbes)",
+  "Webcomic as a format/tool, such as a webcomic engine or hosting software (ComicPress, Webtoon, Smackjeeves)",
+  "Webcomic artists or creators (Randall Munroe, Matthew Inman) rather than titles"
+ ]
+}

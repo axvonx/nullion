@@ -419,6 +419,37 @@ def stage_schedule() -> None:
 
 # ---------------------------------------------------------------- report
 
+def risk_of(j: dict, rv: dict | None) -> int:
+    """The model's clarity score put 200 of 222 at 2+ (2026-12-05), so it ranks nothing. Mild objections are
+    near-universal (the gamer objects to most banks). What separates: guesses a sensible reading includes but the scope
+    turns away (2 each), strong reveal objections (3), readings of another question (4), and non-gamer players
+    objecting to 3+ revealed answers (1). A proposal has no bank yet, so rv is None and only the first and third count."""
+    out = sum(1 for x in j["rejected"] if x["verdict"] == "scope-out")
+    diff = sum(1 for q in j["readings"] if q["relation"] == "different")
+    if rv is None:
+        return out * 2 + diff * 4
+    strong = sum(1 for q in rv["players"] if q["bothered"] == "strong")
+    objectors = sum(1 for q in rv["players"] if "gamer" not in q["who"] and len(q["objects_to"]) >= 3)
+    return out * 2 + strong * 3 + diff * 4 + objectors
+
+
+# Gate for a draft before approval and a proposal before the owner sees it (owner, 2026-12-05: only the turned-away
+# and different-reading signals gate; the reveal only ranks). Placeholder values, set from the first full pass: the
+# approved set's median turned-away count was 1, 34 of 222 had 4 or more, 32 had a reading of another question.
+GATE_TURNED_AWAY = 4
+GATE_DIFFERENT = 1
+
+
+def gate_failures(j: dict) -> list[str]:
+    out = [x["guess"] for x in j["rejected"] if x["verdict"] == "scope-out"]
+    diff = [q["who"] for q in j["readings"] if q["relation"] == "different"]
+    bad = []
+    if len(out) >= GATE_TURNED_AWAY:
+        bad.append(f"{len(out)} sensible guesses turned away ({', '.join(out[:6])})")
+    if len(diff) >= GATE_DIFFERENT:
+        bad.append(f"read as another question by {', '.join(diff)}")
+    return bad
+
 def stage_report(cats: dict) -> None:
     match = json.loads((OUT / "match.json").read_text())
     nb = json.loads((OUT / "neighbours.json").read_text()) if (OUT / "neighbours.json").exists() else None
@@ -440,13 +471,7 @@ def stage_report(cats: dict) -> None:
         stats[f"clarity {j['clarity']}"] += 1
         stats[j["sourcing"]] += 1
         bother = collections.Counter(p["bothered"] for p in rv["players"])
-        # The model's clarity score put 200 of 222 at 2+ (2026-12-05), so it ranks nothing. Mild objections are
-        # near-universal (the gamer objects to most banks). What separates: guesses a sensible reading includes but
-        # the scope turns away, strong reveal objections, readings of another question, and non-gamer players
-        # objecting to 3+ revealed answers.
-        diff = sum(1 for q in j["readings"] if q["relation"] == "different")
-        objectors = sum(1 for q in rv["players"] if "gamer" not in q["who"] and len(q["objects_to"]) >= 3)
-        risk = len(out) * 2 + bother["strong"] * 3 + diff * 4 + objectors
+        risk = risk_of(j, rv)
         items.append(dict(cid=cid, b=b, j=j, r=r, rv=rv, bother=bother, acc=acc, typed=len(typed), out=out, gap=gap, risk=risk))
     items.sort(key=lambda x: (-x["risk"], x["cid"]))
     flagged = items[:TOP]
@@ -464,15 +489,30 @@ def stage_report(cats: dict) -> None:
          "bothered at the reveal, 4 per player reading another question, 1 per non-gamer player objecting to 3+ revealed "
          "answers. The model's own clarity score is shown but not used: it put almost every prompt at 2. "
          "A turned-away guess can be fixed two ways: reword the prompt to the scope, or widen the scope to the guess "
-         "(`microprocessor` turning away Ryzen is probably the second). **Hand back:** tick a reword to accept it (or write your own under it); Claude applies the ticked "
-         "ones to the bank's prompt line. Nothing is ticked yet: these are model judgements, check each.", "",
+         "(`microprocessor` turning away Ryzen is probably the second). **Hand back:** each of the top 40 carries a recommended fix (Opus, given the scope, the bank and the "
+         "findings): widen (accept the turned-away kind; a pipeline rerun), reword (change the prompt), trim (remove "
+         "answers that are not that kind) or keep. Tick the ones you accept, or write your own under the item, then tell "
+         "Claude: it applies the ticked ones. Nothing is ticked yet: these are model judgements, check each.", "",
          f"## 1. The {len(flagged)} highest-risk prompts", ""]
     for n, x in enumerate(flagged, 1):
         j = x["j"]
         L.append(f"- [ ] **{n}. {x['b']['prompt']}** · `{x['cid']}` · risk {x['risk']} · clarity {j['clarity']} · players' guesses accepted "
                  f"{x['acc']}/{x['typed']} · sourcing {j['sourcing']}")
         L.append(f"  - issue: {j['issue']}")
-        L.append(f"  - reword: \"{j['reword']}\"")
+        fp = OUT / "fix" / f"{x['cid']}.json"
+        if fp.exists():
+            f = json.loads(fp.read_text())
+            L.append(f"  - **recommended fix: {f['fix']}**: {f['why']}")
+            if f.get("prompt"):
+                L.append(f"    - prompt → \"{f['prompt']}\"")
+            for line in f.get("scope_in") or []:
+                L.append(f"    - scope In: {line}")
+            for line in f.get("scope_out") or []:
+                L.append(f"    - scope Out: {line}")
+            if f.get("remove"):
+                L.append(f"    - remove from the bank: {', '.join(f['remove'])}")
+        else:
+            L.append(f"  - reword: \"{j['reword']}\"")
         reads = "; ".join(f"{p['who'].split(' ')[1] if p['who'].startswith('a ') else p['who']}: {p['reads_as']}" for p in x["r"]["players"])
         L.append(f"  - cold reads: {reads}")
         if x["out"]:
@@ -521,18 +561,257 @@ def stage_report(cats: dict) -> None:
     print(f"wrote {SHEET.relative_to(REPO)}: top {len(flagged)} of {len(items)}")
 
 
+# ---------------------------------------------------------------- fix (top of the sheet: reword, widen or trim)
+
+FIX_TOP = 40
+
+
+def fix_prompt(cid: str, b: dict, j: dict, rv: dict) -> str:
+    out = "\n".join(f"- {x['guess']}: {x['why']}" for x in j["rejected"] if x["verdict"] == "scope-out") or "- (none)"
+    seen = "\n".join(f"- {q['who']} ({q['bothered']}): " + "; ".join(f"{o['answer']} ({o['why']})" for o in q["objects_to"])
+                     for q in rv["players"] if q["objects_to"]) or "- (none)"
+    return f"""A daily computing-trivia game's prompt reads differently to players than the answer bank behind it.
+Recommend the fix. The owner ticks it; nothing is applied without that.
+
+PROMPT: "{b['prompt']}"
+ACCEPTS LINE: {b['accepts'] or '(none)'}
+SCOPE SPEC:
+{pipeline.scope_text(cid) or '(none)'}
+
+BANK (by tier):
+{bank_sample(b)}
+
+THE VET FOUND: {j['issue']}
+Guesses a sensible reading includes but the scope turns away:
+{out}
+Bank answers simulated players objected to at the reveal (some objections are simply wrong: ignore those):
+{seen}
+The vet's suggested rewording: {j.get('reword')}
+
+Choose ONE primary fix:
+- "widen": the turned-away guesses are what players obviously mean (e.g. a CPU product line for "microprocessor"):
+  accept that kind; the prompt stays.
+- "reword": the scope is a good category but the prompt invites another reading: change the prompt (short, "Name
+  a/an ...", a brief parenthetical allowed) so the common reading matches the scope.
+- "trim": the prompt is right but the bank holds answers that are not that kind of thing: remove them.
+- "keep": the vet's finding does not hold up.
+Secondary changes may come with it (a reword that also trims two answers). Be concrete: exact prompt text, exact
+In/Out lines for the scope spec, exact bank answer names to remove (only names from the bank above). Prefer the
+smallest fix that removes the mismatch. Widening needs a pipeline rerun; say what kind of answers it adds.
+
+Reply with JSON only:
+{{"fix": "widen|reword|trim|keep", "why": "<one or two sentences>", "prompt": "<new prompt or null>",
+ "scope_in": ["<new In line>"], "scope_out": ["<new Out line>"], "remove": ["<bank answer>"]}}"""
+
+
+def stage_fix(cats: dict, top: list[str], jobs: int) -> None:
+    def one(cid: str) -> None:
+        path = OUT / "fix" / f"{cid}.json"
+        if path.exists():
+            return
+        b = cats[cid]
+        j = json.loads((OUT / "judge" / f"{cid}.json").read_text())
+        rv = json.loads((OUT / "reveal" / f"{cid}.json").read_text())
+        names = {a["name"] for t in b["tiers"].values() for a in t}
+
+        def check(o) -> None:
+            if o.get("fix") not in ("widen", "reword", "trim", "keep"):
+                raise ValueError("fix must be widen, reword, trim or keep")
+            if o["fix"] == "reword" and not (o.get("prompt") or "").startswith("Name "):
+                raise ValueError('a reword needs a prompt starting "Name "')
+            if o["fix"] == "trim" and not o.get("remove"):
+                raise ValueError("a trim needs answers to remove")
+            bad = [x for x in o.get("remove") or [] if x not in names]
+            if bad:
+                raise ValueError(f"remove must name bank answers exactly; not in the bank: {bad[:5]}")
+            if o["fix"] == "widen" and not o.get("scope_in"):
+                raise ValueError("a widen needs the In lines it adds")
+        o = llm.call("opus", fix_prompt(cid, b, j, rv), check, log=OUT / "logs" / f"fix-{cid}.log")
+        write(path, {"model": llm.model_id("opus"), **o})
+    fan(one, top, jobs, "fix")
+
+
+def top_ids(cats: dict) -> list[str]:
+    scored = []
+    for cid in cats:
+        j = json.loads((OUT / "judge" / f"{cid}.json").read_text())
+        rv = json.loads((OUT / "reveal" / f"{cid}.json").read_text())
+        scored.append((-risk_of(j, rv), cid))
+    return [cid for _, cid in sorted(scored)[:FIX_TOP]]
+
+
+# ---------------------------------------------------------------- proposals (before the owner sees a category sheet)
+
+ITEM = re.compile(r"^- \[(x| )\] \*\*(\d+)\. (.+?)\*\* · `([^`]+)`")
+
+
+def sheet_items(path: pathlib.Path) -> list[dict]:
+    """Items of a category proposal sheet (docs/review-sheets.md, "Category proposal item"): the item line and its
+    indented detail lines, which stand in for the scope spec a proposal does not have yet."""
+    items, cur = [], None
+    for line in path.read_text().splitlines():
+        m = ITEM.match(line)
+        if m:
+            cur = {"ticked": m.group(1) == "x", "n": int(m.group(2)), "prompt": m.group(3), "id": m.group(4), "detail": [line]}
+            items.append(cur)
+        elif cur and line.startswith("  "):
+            cur["detail"].append(line)
+        else:
+            cur = None
+    if not items:
+        raise SystemExit(f"{path}: no proposal items found (format changed? see docs/review-sheets.md)")
+    return items
+
+
+def proposal_judge_prompt(item: dict, read: dict) -> str:
+    rows = "\n".join(f"- {p['who']}: reads it as \"{p['reads_as']}\"\n  would type: {'; '.join(p['answers'])}"
+                     for p in read["players"])
+    other = "\n".join(f"- {o}" for o in read["other_readings"]) or "- (none)"
+    detail = "\n".join(item["detail"])
+    return f"""A daily computing-trivia game is about to build a new category. Players will see only the prompt. Vet how
+players READ it, before the bank exists. The proposal below is the intended scope (examples are drafts from memory).
+
+PROPOSAL:
+{detail}
+
+COLD READS (simulated players saw only the prompt):
+{rows}
+Other readings the prompt allows:
+{other}
+
+Judge strictly:
+1. Every guess the players would type that the PROPOSAL as written would not accept, or leaves unclear: "fair"
+   (wrong, or outside every sensible reading), "scope-out" (a sensible reading includes it but the proposal's scope
+   would turn it away: the player will feel cheated), or "unclear" (the proposal does not say; the scope spec must
+   rule on it). Accepted guesses need no entry.
+2. Each player's reading against the proposal: matches / narrower / wider / different (another question entirely).
+3. issue: one sentence ("" when there is none).
+4. reword: a better prompt when the readings and the proposal diverge, else null.
+5. rulings: the In/Out lines the scope spec must state so the bank matches what players type (up to 5; [] if none).
+
+Reply with JSON only:
+{{"rejected": [{{"guess": "...", "verdict": "fair|scope-out|unclear", "why": "..."}}],
+ "readings": [{{"who": "<player>", "relation": "matches|narrower|wider|different", "note": "..."}}],
+ "issue": "", "reword": null, "rulings": ["..."]}}"""
+
+
+def stage_proposals(sheet: pathlib.Path, jobs: int, everything: bool) -> None:
+    items = [i for i in sheet_items(sheet) if everything or i["ticked"]]
+    base = OUT / f"proposals-{sheet.stem}"
+
+    def one(item: dict) -> None:
+        rp, jp = base / "read" / f"{item['id']}.json", base / "judge" / f"{item['id']}.json"
+        if not rp.exists():
+            o = llm.call("sonnet", read_prompt(item["prompt"]), check_read, log=base / "logs" / f"read-{item['id']}.log")
+            write(rp, {"prompt": item["prompt"], "model": llm.model_id("sonnet"), **o})
+        if jp.exists():
+            return
+        read = json.loads(rp.read_text())
+
+        def check(o) -> None:
+            if any(r.get("verdict") not in ("fair", "scope-out", "unclear") for r in o.get("rejected", [])):
+                raise ValueError("verdict must be fair, scope-out or unclear")
+            rs = o.get("readings")
+            if not isinstance(rs, list) or len(rs) != len(PERSONAS) or any(r.get("relation") not in ("matches", "narrower", "wider", "different") for r in rs):
+                raise ValueError(f"readings: one per player ({len(PERSONAS)}), relation matches|narrower|wider|different")
+            if not isinstance(o.get("rulings"), list):
+                raise ValueError("rulings must be a list")
+        o = llm.call("sonnet", proposal_judge_prompt(item, read), check, log=base / "logs" / f"judge-{item['id']}.log")
+        write(jp, {"model": llm.model_id("sonnet"), **o})
+
+    by_id = {i["id"]: i for i in items}
+    fan(lambda cid: one(by_id[cid]), list(by_id), jobs, "proposals")
+    rows = []
+    for item in items:
+        j = json.loads((base / "judge" / f"{item['id']}.json").read_text())
+        rows.append((risk_of(j, None), item, j, gate_failures(j)))
+    rows.sort(key=lambda r: (-r[0], r[1]["n"]))
+    flagged = [r for r in rows if r[3]]
+    L = [f"# Prompt vet of {sheet.name} ({DATE})", "",
+         f"{len(items)} {'items' if everything else 'ticked items'} read cold by four simulated players, then judged against "
+         f"each proposal's own text (`scripts/bank/vet.py proposals`). Gate (placeholder): {GATE_TURNED_AWAY}+ sensible "
+         f"guesses turned away, or {GATE_DIFFERENT}+ player reading another question. **{len(flagged)} flagged.** The "
+         "rulings are lines the scope spec must state; the build's scope draft should take them.", ""]
+    for risk, item, j, bad in rows:
+        mark = "FLAG" if bad else "ok"
+        L.append(f"- **{mark} · {item['n']}. {item['prompt']}** · `{item['id']}` · risk {risk}")
+        if j["issue"]:
+            L.append(f"  - issue: {j['issue']}")
+        for b in bad:
+            L.append(f"  - gate: {b}")
+        if j.get("reword"):
+            L.append(f"  - reword: \"{j['reword']}\"")
+        unclear = [x["guess"] for x in j["rejected"] if x["verdict"] == "unclear"]
+        if unclear:
+            L.append(f"  - the scope must rule on: {', '.join(unclear[:8])}")
+        for r in j["rulings"][:5]:
+            L.append(f"  - ruling: {r}")
+    report = base / "report.md"
+    report.write_text("\n".join(L) + "\n")
+    print(f"wrote {report.relative_to(REPO)}: {len(flagged)} of {len(items)} flagged")
+
+
+# ---------------------------------------------------------------- the build reads the proposal vet
+
+def proposal_judgement(cid: str, root: pathlib.Path | None = None) -> dict | None:
+    """The newest proposal-vet judgement for a category (design/vet/<run>/proposals-<sheet>/judge/<cid>.json), or None
+    when it was never on a vetted sheet (expected: older categories, `build.py new`)."""
+    root = root or REPO / "design" / "vet"
+    found = sorted(root.glob(f"*/proposals-*/judge/{cid}.json"), key=lambda f: f.stat().st_mtime)
+    return json.loads(found[-1].read_text()) if found else None
+
+
+def scope_brief(cid: str, root: pathlib.Path | None = None) -> str:
+    """What the scope draft must take from the proposal vet (build.draft_scope): the rulings, the guesses the scope
+    must decide, and the guesses a sensible reading includes. Empty when there is no vet."""
+    j = proposal_judgement(cid, root)
+    if j is None:
+        return ""
+    unclear = [x["guess"] for x in j["rejected"] if x["verdict"] == "unclear"]
+    out = [x["guess"] for x in j["rejected"] if x["verdict"] == "scope-out"]
+    lines = ["", "PLAYERS' READINGS (a prompt vet: simulated players read the bare prompt and typed what came to mind):"]
+    if j.get("issue"):
+        lines.append(f"- finding: {j['issue']}")
+    if out:
+        lines.append(f"- guesses a sensible reading includes: {', '.join(out)}. Accept them unless the kind is truly "
+                     "different; when you exclude one, put it under ## Out by name with the reason.")
+    if unclear:
+        lines.append(f"- guesses the spec must rule on (In or Out, by name): {', '.join(unclear)}")
+    for r in j.get("rulings") or []:
+        lines.append(f"- ruling the spec must state: {r}")
+    return "\n".join(lines) + "\n"
+
+
 def main() -> int:
+    global OUT
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["read", "match", "reveal", "judge", "neighbours", "schedule", "report", "all"])
-    ap.add_argument("--ids", help="comma-separated category ids (default: every approved one)")
+    ap.add_argument("stage", choices=["read", "match", "reveal", "judge", "neighbours", "schedule", "report", "all",
+                                      "fix", "draft", "proposals"])
+    ap.add_argument("--ids", help="comma-separated category ids (default: every approved one; draft: required)")
+    ap.add_argument("--sheet", help="proposals: the category proposal sheet (REVIEW-categories.md)")
+    ap.add_argument("--all-items", action="store_true", help="proposals: vet unticked items too")
+    ap.add_argument("--run", help="output folder under design/vet/ (default: today's date); fix and report reuse a run")
     ap.add_argument("--jobs", type=int, default=6)
     a = ap.parse_args()
+    if a.run:
+        OUT = REPO / "design" / "vet" / a.run
+    st = a.stage
+    if st == "proposals":
+        if not a.sheet:
+            raise SystemExit("proposals needs --sheet")
+        stage_proposals(REPO / a.sheet, a.jobs, a.all_items)
+        return 0
+    if st == "draft":
+        return draft(a)
     cats = approved()
     ids = a.ids.split(",") if a.ids else list(cats)
     bad = [i for i in ids if i not in cats]
     if bad:
-        raise SystemExit(f"not approved: {bad}")
-    st = a.stage
+        raise SystemExit(f"not approved: {bad} (a draft goes through `vet.py draft --ids`)")
+    if st == "fix":
+        stage_fix(cats, top_ids(cats), a.jobs)
+        stage_report(cats)
+        return 0
     if st in ("read", "all"):
         stage_read(cats, ids, a.jobs)
     if st in ("match", "all"):
@@ -548,6 +827,33 @@ def main() -> int:
     if st in ("report", "all"):
         stage_report(cats)
     return 0
+
+
+def draft(a) -> int:
+    """Vet built drafts before approval: the same cold read, matcher, reveal and judge as the approved pass, into
+    design/vet/drafts/. Exits 1 when a draft fails the gate: the owner sees why before approving it."""
+    global OUT
+    if not a.ids:
+        raise SystemExit("draft needs --ids")
+    OUT = REPO / "design" / "vet" / "drafts"
+    ids = a.ids.split(",")
+    live = overlap.live_banks()
+    missing = [i for i in ids if i not in live]
+    if missing:
+        raise SystemExit(f"no bank file for {missing}")
+    cats = {i: pipeline.parse_bank(live[i]) for i in ids}
+    stage_read(cats, ids, a.jobs)
+    stage_match(ids)
+    stage_reveal(cats, ids, a.jobs)
+    stage_judge(cats, ids, a.jobs)
+    failed = 0
+    for cid in ids:
+        j = json.loads((OUT / "judge" / f"{cid}.json").read_text())
+        bad = gate_failures(j)
+        failed += bool(bad)
+        print(f"{'FLAG' if bad else 'ok  '} {cid}: " + ("; ".join(bad) if bad else "reads as its scope")
+              + (f" · reword: {j['reword']}" if bad and j.get("reword") else ""))
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":

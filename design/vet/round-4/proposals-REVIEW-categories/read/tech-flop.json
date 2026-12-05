@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a tech product flop",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a famous failed consumer tech product or service, mostly from big companies like Google, Microsoft or Facebook, including apps and platforms.",
+   "answers": [
+    "Google Glass",
+    "Google+",
+    "Windows Phone",
+    "Zune",
+    "Quibi",
+    "Juicero"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a failed hardware product or chip, widening to commercial flops like processors and devices that didn't sell or were architecturally doomed.",
+   "answers": [
+    "Itanium",
+    "Pentium FDIV bug",
+    "Intel Optane",
+    "Virtual Boy",
+    "Zune",
+    "Google Glass"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a historically notable failed technology product or platform, widening to classic business-school and computing-history cases.",
+   "answers": [
+    "Itanium",
+    "Apple Newton",
+    "Google Glass",
+    "Windows Vista",
+    "Betamax",
+    "Segway"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a failed consumer gadget or game console, narrowing toward gaming hardware and devices they have bought or heard about.",
+   "answers": [
+    "Virtual Boy",
+    "Ouya",
+    "Google Stadia",
+    "Nokia N-Gage",
+    "Zune",
+    "Fire Phone"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only software flops (apps, operating systems, services, such as Windows Vista, Windows 8, Google+)",
+  "Only hardware or devices that failed commercially (Virtual Boy, Zune, Fire Phone)",
+  "Only video game consoles and gaming products (Virtual Boy, Ouya, Stadia, Nokia N-Gage, Wii U)",
+  "Only products from a single company, such as Apple (Newton, Pippin), Microsoft (Zune, Kin, Clippy) or Google (Glass, Stadia)",
+  "Safety or quality failures like recalls and defects (Galaxy Note 7, Pentium FDIV bug)",
+  "Overhyped startup flops and scams (Juicero, Theranos Edison, Quibi, Humane AI Pin)",
+  "Failed formats and standards (Betamax, HD DVD, MiniDisc, Laserdisc)",
+  "Historical or retro flops (Apple Lisa, Newton, Commodore CDTV, IBM PCjr)",
+  "Recent AI-era gadget flops (Humane AI Pin, Rabbit R1)",
+  "Failed mobile phones and platforms (Windows Phone, BlackBerry, Fire Phone, Nokia N-Gage)",
+  "Failed VR/AR and wearables (Google Glass, Virtual Boy, Magic Leap)"
+ ]
+}

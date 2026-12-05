@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a smartphone line",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a product family of phones, like iPhone or Galaxy, probably also accepting the mobile OS-era brands they test apps on.",
+   "answers": [
+    "iPhone",
+    "Galaxy",
+    "Pixel",
+    "OnePlus",
+    "Xiaomi",
+    "Nothing Phone"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a phone product line (series/brand family), and they'd lean toward silicon-relevant lines and widen to older or niche makers.",
+   "answers": [
+    "iPhone",
+    "Galaxy S",
+    "Pixel",
+    "Snapdragon",
+    "Nokia Lumia",
+    "Fairphone"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known smartphone product line, and they'd lean to historically notable ones including pre-iPhone and dead platforms.",
+   "answers": [
+    "iPhone",
+    "Android",
+    "Galaxy",
+    "BlackBerry",
+    "Nexus",
+    "Pixel"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a smartphone series from any maker, including gaming and enthusiast phones.",
+   "answers": [
+    "iPhone",
+    "Galaxy S",
+    "ROG Phone",
+    "Pixel",
+    "OnePlus",
+    "RedMagic"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A carrier or service plan line (e.g. a mobile plan lineup) rather than a device line",
+  "A sub-series within one brand (e.g. Galaxy S, Galaxy Note, Galaxy Z, Redmi Note, Pixel a-series)",
+  "A manufacturer/brand name (Samsung, Apple, Huawei) rather than a product line",
+  "A specific model or generation (iPhone 15, Galaxy S24)",
+  "A mobile OS or platform (Android, iOS, Windows Phone)",
+  "A chipset line used in smartphones (Snapdragon, Exynos, Tensor, A-series)",
+  "Only currently sold lines versus any historical line (Nexus, Lumia, BlackBerry, Palm Pre)"
+ ]
+}

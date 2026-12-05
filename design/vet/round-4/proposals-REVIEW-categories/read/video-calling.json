@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a voice or video calling app",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any app or service for voice or video calls, mainstream consumer or workplace products, probably including WebRTC-based ones.",
+   "answers": [
+    "Zoom",
+    "Skype",
+    "Google Meet",
+    "Microsoft Teams",
+    "Discord",
+    "WhatsApp"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Software for voice or video calls, including VoIP clients and open-source or protocol-level tools, not just the popular consumer apps.",
+   "answers": [
+    "Skype",
+    "Zoom",
+    "Teams",
+    "Mumble",
+    "Asterisk",
+    "Jitsi"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Any application that does voice or video calling over the internet (VoIP), starting from the well-known examples used in networking courses.",
+   "answers": [
+    "Skype",
+    "Zoom",
+    "WhatsApp",
+    "FaceTime",
+    "Google Meet",
+    "Teams"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Apps for talking to people by voice or video, including gaming voice chat, not just business meeting tools.",
+   "answers": [
+    "Discord",
+    "Skype",
+    "TeamSpeak",
+    "Zoom",
+    "FaceTime",
+    "Telegram"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only video-calling apps (voice-only apps like Mumble or TeamSpeak would not count)",
+  "Only voice calling apps, such as phone dialers, VoIP or softphone apps (Zoom or FaceTime might feel off)",
+  "Only business or conferencing tools (Zoom, Teams, Webex, Meet)",
+  "Only mobile apps, as in phone app stores",
+  "Messaging apps that happen to have calling features (WhatsApp, Telegram, Messenger, Signal, Viber, WeChat, Line)",
+  "Protocols or technologies rather than apps (VoIP, SIP, WebRTC, H.323)",
+  "Game-embedded or gaming voice chat (Discord, TeamSpeak, Steam voice, Xbox party chat, Ventrilo)",
+  "Hardware or telephony services (landline, Cisco phones, Polycom) rather than apps",
+  "Open-source or self-hosted apps only (Jitsi, Mumble, Linphone, Element)"
+ ]
+}

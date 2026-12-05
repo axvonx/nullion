@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an Android permission",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a permission string an app declares in AndroidManifest.xml, like those requested in apps (INTERNET, CAMERA), typed by short name or full android.permission name.",
+   "answers": [
+    "INTERNET",
+    "CAMERA",
+    "ACCESS_FINE_LOCATION",
+    "READ_CONTACTS",
+    "RECORD_AUDIO",
+    "POST_NOTIFICATIONS"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a manifest permission from the android.permission namespace, leaning toward hardware and system-level ones like Bluetooth, NFC, or low-level device access, though ordinary ones count too.",
+   "answers": [
+    "BLUETOOTH_CONNECT",
+    "CAMERA",
+    "ACCESS_FINE_LOCATION",
+    "READ_PHONE_STATE",
+    "NFC",
+    "WRITE_EXTERNAL_STORAGE"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an Android permission, thinking of the permission model in the manifest (normal vs dangerous) and the common examples from lectures or docs.",
+   "answers": [
+    "INTERNET",
+    "CAMERA",
+    "READ_CONTACTS",
+    "ACCESS_FINE_LOCATION",
+    "READ_EXTERNAL_STORAGE",
+    "RECORD_AUDIO"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something an app asks to access on the phone, like the permission prompts they see and the settings page lists, in plain words rather than constant names.",
+   "answers": [
+    "camera",
+    "location",
+    "microphone",
+    "contacts",
+    "storage",
+    "notifications"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Plain-language permission groups as shown in the Settings UI (Camera, Location, Microphone, Nearby devices) rather than manifest constants",
+  "Any permission including signature/privileged ones such as INSTALL_PACKAGES, BIND_ACCESSIBILITY_SERVICE, or WRITE_SECURE_SETTINGS",
+  "Special app access toggles like Draw over other apps, Display over other apps, Modify system settings, or Usage access",
+  "Linux-level concepts underlying Android such as UID/file permissions (rwx), SELinux contexts, or Linux groups like inet",
+  "Permissions from third-party or OEM/Google-specific namespaces (com.google.android.c2dm.permission.RECEIVE, Samsung permissions)",
+  "Device admin or enterprise (Android Enterprise/MDM) permissions and policies",
+  "Only runtime (dangerous) permissions that prompt the user, excluding normal install-time permissions like INTERNET"
+ ]
+}

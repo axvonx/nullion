@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a CPU register",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asks for a named processor register, likely thinking of the common x86 ones they have seen in debuggers or stack traces, or just the general idea of a register in a CPU.",
+   "answers": [
+    "eax",
+    "rax",
+    "program counter",
+    "stack pointer",
+    "rsp",
+    "instruction pointer"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asks for any named CPU register on any architecture, and they would start with the most universal ones (PC, SP) and then architecture-specific names like x86-64 or ARM registers.",
+   "answers": [
+    "pc",
+    "sp",
+    "rax",
+    "rsp",
+    "r0",
+    "status register"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asks for a register from the textbook model of a CPU, so the classic architectural registers like program counter, accumulator and instruction register, plus the x86 general-purpose ones.",
+   "answers": [
+    "program counter",
+    "accumulator",
+    "instruction register",
+    "stack pointer",
+    "eax",
+    "memory address register"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for the name of one of the small fast storage slots inside a processor, and they would narrow it to what they have heard of, such as the x86 names or the program counter, and might wonder if cache counts.",
+   "answers": [
+    "eax",
+    "program counter",
+    "rax",
+    "cache",
+    "accumulator",
+    "stack pointer"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Registers of one specific architecture only (x86, x86-64, ARM, RISC-V, 6502, Z80, MIPS), so the answer must belong to the chosen architecture",
+  "Only general-purpose registers (EAX, EBX, R0 to R31), excluding special-purpose ones like PC or flags",
+  "Only special-purpose or control registers (program counter, stack pointer, status/flags register, CR0, MSRs)",
+  "Textbook or von Neumann model registers (MAR, MDR, PC, IR, ACC)",
+  "Sub-register names such as AL, AH, AX, EAX, RAX counted as separate answers or as aliases of one register",
+  "Vector or floating-point registers (XMM, YMM, ZMM, ST0, v0)",
+  "Segment registers (CS, DS, SS, ES)",
+  "Debug or model-specific registers (DR0, MSRs, CR3)",
+  "Memory-mapped hardware registers on peripherals or microcontrollers (GPIO, UART, timer registers), not strictly CPU registers",
+  "Registers on a GPU or other non-CPU processor",
+  "Cache or memory levels (L1, L2) mistakenly counted as register-like CPU storage"
+ ]
+}

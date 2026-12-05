@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a smartwatch or fitness tracker line",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a consumer wearable product family, like the big-brand smartwatches and bands, and I'd lean toward ones I've seen APIs or apps for.",
+   "answers": [
+    "Apple Watch",
+    "Fitbit",
+    "Galaxy Watch",
+    "Garmin",
+    "Pixel Watch",
+    "Wear OS"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a wearable product line, and I'd widen it to include sports watches and hobbyist or open hardware devices built on low-power MCUs, not just mainstream brands.",
+   "answers": [
+    "Apple Watch",
+    "Garmin",
+    "Fitbit",
+    "Pebble",
+    "Polar",
+    "PineTime"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known commercial smartwatch or fitness band brand, and I'd stick to the obvious mainstream names rather than niche ones.",
+   "answers": [
+    "Apple Watch",
+    "Fitbit",
+    "Samsung Galaxy Watch",
+    "Garmin",
+    "Pebble",
+    "Pixel Watch"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a wearable line I could buy, and I'd include fitness bands and sport watches from brands like Xiaomi and Huawei as well as the famous smartwatches.",
+   "answers": [
+    "Apple Watch",
+    "Fitbit",
+    "Garmin",
+    "Galaxy Watch",
+    "Mi Band",
+    "Whoop"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a specific model or series within a line (Apple Watch Series 9, Garmin Forerunner, Fitbit Charge, Galaxy Watch 6) rather than the brand",
+  "Name a brand or manufacturer (Garmin, Polar, Huawei, Xiaomi) rather than a product line",
+  "Name a smartwatch operating system or platform (Wear OS, watchOS, Tizen, Garmin OS)",
+  "Name only fitness-focused trackers or bands (Whoop, Oura, Mi Band, Fitbit Charge), excluding full smartwatches",
+  "Include smart rings and other non-wrist wearables (Oura Ring, Galaxy Ring)",
+  "Include historical or discontinued lines (Pebble, Microsoft Band, Jawbone UP, Nike FuelBand)",
+  "Include sub-lines of sport watches (Garmin Fenix, Suunto Core, Polar Vantage, Casio G-Shock Move)",
+  "Include kids' or niche smartwatches (Garmin Vivofit Jr., Amazfit, Withings ScanWatch, Fossil Gen)"
+ ]
+}

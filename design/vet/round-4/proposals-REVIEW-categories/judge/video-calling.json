@@ -1,0 +1,91 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Discord",
+   "verdict": "unclear",
+   "why": "Head-level answer for gamers and developers, but the proposal lists only Ventrilo/TeamSpeak/Mumble in the tail; it does not say whether gaming voice chat with video and calls counts, or whether Discord is a chat platform."
+  },
+  {
+   "guess": "WhatsApp",
+   "verdict": "scope-out",
+   "why": "Three players type it and it has voice and video calling, but the proposal only hints at accepting messengers and leaves WhatsApp out of the head and tail."
+  },
+  {
+   "guess": "Telegram",
+   "verdict": "unclear",
+   "why": "Messaging app with voice and video calls; the instant-messenger twin edge is unresolved, so acceptance is undefined."
+  },
+  {
+   "guess": "Asterisk",
+   "verdict": "unclear",
+   "why": "A PBX server, not a calling app. Players read the prompt as including VoIP tools, but the proposal does not say whether servers and infrastructure count."
+  },
+  {
+   "guess": "Teams",
+   "verdict": "unclear",
+   "why": "Short form of Microsoft Teams. Needs an alias rule so the bare name is accepted."
+  },
+  {
+   "guess": "Meet",
+   "verdict": "unclear",
+   "why": "Likely typed as 'Google Meet' but could be shortened; alias handling should be stated."
+  },
+  {
+   "guess": "Messenger",
+   "verdict": "scope-out",
+   "why": "Facebook Messenger is a widely used calling app and a sensible reading includes it, but it is not in the list and falls under the unresolved messenger edge."
+  },
+  {
+   "guess": "Signal",
+   "verdict": "scope-out",
+   "why": "Has voice and video calls and is a plausible answer under the messaging-app reading; excluded implicitly unless the dual-purpose rule says otherwise."
+  },
+  {
+   "guess": "Viber",
+   "verdict": "scope-out",
+   "why": "Began as a VoIP calling app and is clearly a calling app, but is absent from the list."
+  },
+  {
+   "guess": "WeChat",
+   "verdict": "unclear",
+   "why": "Super-app with calling; same messenger edge."
+  },
+  {
+   "guess": "Linphone",
+   "verdict": "scope-out",
+   "why": "Open-source SIP softphone that is plainly a VoIP calling app; fits the VoIP reading but is not listed."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Expects mainstream consumer and workplace apps including Discord and WhatsApp, while the proposal's list leans toward dedicated conferencing and legacy tools."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes VoIP clients and server or protocol tools like Asterisk, which the proposal does not address, although Mumble and Jitsi match."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Reads it as any VoIP calling app, including WhatsApp, which the proposal leaves undecided."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Expects gaming voice chat to be central (Discord, Telegram), but the proposal only covers the older tail apps (TeamSpeak, Ventrilo, Mumble)."
+  }
+ ],
+ "issue": "The prompt reads as any app people use to make voice or video calls, but the proposal is vague on messengers and chat platforms (Discord, WhatsApp, Telegram, Messenger), so many typical guesses would be rejected or left undecided.",
+ "reword": "Name an app or service used to make voice or video calls over the internet",
+ "rulings": [
+  "In: messaging and chat apps with built-in voice or video calling (WhatsApp, Discord, Telegram, Messenger, Signal, Viber, WeChat); accept in both video-calling and instant-messenger.",
+  "In: voice-only apps and gaming voice chat (TeamSpeak, Ventrilo, Mumble, Discord) as well as video apps.",
+  "In: VoIP softphone clients and open-source apps (Linphone, Jitsi, Ekiga).",
+  "Out: protocols and standards (VoIP, SIP, WebRTC, H.323), servers and PBX infrastructure (Asterisk), and hardware (Polycom phones, landlines) unless it is a named calling app or service.",
+  "Alias rule: accept bare short names (Teams, Meet, Hangouts) and old product names (Skype for Business, Lync) as matches for the listed apps."
+ ]
+}

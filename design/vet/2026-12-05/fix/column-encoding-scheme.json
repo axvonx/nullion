@@ -1,0 +1,11 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope and bank are a coherent category (columnar compression encodings). The bare word 'encoding' invites the charset reading (UTF-8, Latin1), so the prompt should name compression and anchor on Parquet/ORC. Widening to charsets would merge two unrelated categories.",
+ "prompt": "Name a columnar compression encoding (as in Parquet or ORC)",
+ "scope_in": [],
+ "scope_out": [
+  "Character sets and text encodings (UTF-8, UTF-16, ASCII, Latin1), including a column's declared charset or collation in SQL databases: these say how characters map to bytes, not how a column's values are compacted."
+ ],
+ "remove": []
+}

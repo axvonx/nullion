@@ -1,0 +1,86 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "up up down down left right left right B A",
+   "verdict": "unclear",
+   "why": "The proposal says button-combo codes need a typed form (Konami Code by name), but does not say whether the literal button sequence string is also accepted."
+  },
+  {
+   "guess": "aspirine",
+   "verdict": "unclear",
+   "why": "It is a real Sims cheat (restores moods), but the proposal caps entries at codes notable enough for a wiki mention and does not say whether minor Sims codes qualify."
+  },
+  {
+   "guess": "Game Genie",
+   "verdict": "scope-out",
+   "why": "A sensible reading includes cheat devices, but the proposal only accepts codes, so the player would be turned away on a plausible answer."
+  },
+  {
+   "guess": "iddt",
+   "verdict": "unclear",
+   "why": "It is in the tail list, so it is accepted. The risk is that its obscurity (Doom automap cheat) and its status as a cheat rather than a god-mode code are not defined by the scope."
+  },
+  {
+   "guess": "hesoyam",
+   "verdict": "unclear",
+   "why": "It is in the head list, so it is accepted, but the case and spelling variants (HESOYAM) must be normalised by the matcher. The spec does not state case-insensitivity."
+  },
+  {
+   "guess": "noclip",
+   "verdict": "unclear",
+   "why": "It is in the tail, but it is a console command shared by many games, not a code tied to one game. The proposal does not say whether developer-console commands (god, give all, sv_cheats 1) are in scope."
+  },
+  {
+   "guess": "god",
+   "verdict": "unclear",
+   "why": "A console command that enables god mode in many games. The scope does not say whether generic console commands count as cheat codes."
+  },
+  {
+   "guess": "Doom",
+   "verdict": "fair",
+   "why": "A game title answers a different question (the game, not the code). The prompt asks for a code."
+  },
+  {
+   "guess": "infinite lives",
+   "verdict": "fair",
+   "why": "An effect description, not a code string. The proposal can reasonably reject it."
+  },
+  {
+   "guess": "GameShark",
+   "verdict": "scope-out",
+   "why": "Same as Game Genie: a plausible reading counts cheat devices, but the proposal accepts only codes."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Expects Konami code and Doom/GTA/Sims codes, which fit the proposal. The literal button string is the only unclear guess."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Also thinks of hardware cheat devices like Game Genie, which the proposal does not accept."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Typed PC codes from Doom, Sims and Age of Empires-style games fit the head and tail lists."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Expects codes across console and PC eras including minor Sims codes and button sequences, so the cap on notability and the typed-form rule decide whether they are accepted."
+  }
+ ],
+ "issue": "The prompt is open-ended about which games, code types and forms count, so players will type button sequences, console commands, minor codes and cheat devices that the scope does not clearly accept or reject.",
+ "reword": "Name a video game cheat code (the word or phrase you type, or a famous button-sequence code by name).",
+ "rulings": [
+  "In: typed cheat words and phrases from specific games (IDDQD, HESOYAM, motherlode, rosebud, power overwhelming), accepted case-insensitively and ignoring spaces.",
+  "In: famous button-sequence codes by name (Konami Code) and the literal sequence (up up down down left right left right B A) as an alias.",
+  "In: developer-console cheat commands that are documented as cheats (noclip, god, impulse 101); Out: generic console variables such as sv_cheats 1 unless listed.",
+  "Out: cheat devices and tools (Game Genie, GameShark, Action Replay, Cheat Engine), game titles, and effect descriptions (god mode, infinite lives).",
+  "Unclear to settle: whether minor codes with a wiki mention (aspirine, iddt) count; state the notability cap explicitly, e.g. any code with a wiki-documented entry is accepted."
+ ]
+}

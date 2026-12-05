@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a sound category, but \"consensus protocol\" invites the blockchain-mechanism reading (proof of work/stake) and the atomic-commit reading (2PC). Naming the anchor and the two exclusions in the prompt fixes both. ABA is a generic problem class, not a named protocol, so it is trimmed.",
+ "prompt": "Name a consensus algorithm (like Paxos; not proof of work or 2PC)",
+ "scope_in": [],
+ "scope_out": [
+  "Problem names rather than algorithms: the Byzantine generals problem, the consensus problem, asynchronous binary agreement (ABA) as a generic class."
+ ],
+ "remove": [
+  "ABA"
+ ]
+}

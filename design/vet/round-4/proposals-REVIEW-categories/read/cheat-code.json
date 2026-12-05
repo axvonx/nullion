@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a video game cheat code",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asks for famous cheat codes from classic video games, probably the Konami code first, and they'd treat it as general gaming trivia rather than anything technical.",
+   "answers": [
+    "Konami code",
+    "up up down down left right left right B A",
+    "IDDQD",
+    "IDKFA",
+    "motherlode",
+    "hesoyam"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asks for well-known cheat codes or code-entry cheats from games, and they might also think of hardware cheat devices like Game Genie, but would mostly type classic codes like the Konami code and Doom's god mode.",
+   "answers": [
+    "Konami code",
+    "IDDQD",
+    "IDKFA",
+    "iddt",
+    "Game Genie",
+    "hesoyam"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asks for a named cheat code or console command from a well-known game, and they'd lean on classic PC shooters and the Konami code, possibly counting the Doom codes as a historical example.",
+   "answers": [
+    "Konami code",
+    "IDDQD",
+    "IDKFA",
+    "iddt",
+    "motherlode",
+    "rosebud"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for cheat codes from any video game, such as GTA, Doom, Sims and console games, and they'd happily list codes and button sequences from across the console and PC eras.",
+   "answers": [
+    "Konami code",
+    "IDDQD",
+    "hesoyam",
+    "motherlode",
+    "rosebud",
+    "aspirine"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a game that has a famous cheat code (answering with a game title like Doom, GTA San Andreas, The Sims) rather than the code string itself",
+  "Cheat devices or tools as the answer (Game Genie, GameShark, Action Replay, Cheat Engine) rather than typed codes",
+  "Cheat codes in the sense of console commands or developer console commands (noclip, god, give all, sv_cheats 1)",
+  "Cheating methods in general (aimbots, wallhacks, trainers, exploits, glitches) rather than codes",
+  "Only button-sequence cheats for consoles (Konami code, NES/SNES/Genesis codes) rather than typed PC cheat words",
+  "Only codes typed in PC games (Doom, SimCity, The Sims, GTA) rather than console controller sequences",
+  "Cheat code described by its effect (god mode, infinite lives, unlock all, infinite ammo) rather than the literal string"
+ ]
+}

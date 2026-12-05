@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Dirty COW",
+   "verdict": "unclear",
+   "why": "A Linux kernel privilege escalation widely used for Android rooting. Whether Android root exploits count as 'phone jailbreaks' is not stated, and three of four players typed it."
+  },
+  {
+   "guess": "Pegasus",
+   "verdict": "fair",
+   "why": "NSO spyware delivered by zero-click chains, not a user-run jailbreak of one's own device."
+  },
+  {
+   "guess": "Trident",
+   "verdict": "fair",
+   "why": "The iOS 9.3.5 zero-day chain used to deliver Pegasus. It is an attack on victims, not a user jailbreak."
+  },
+  {
+   "guess": "Stagefright",
+   "verdict": "fair",
+   "why": "An Android media-library remote-code-execution bug family. It is a vulnerability, not a jailbreak or root method."
+  },
+  {
+   "guess": "Spectre",
+   "verdict": "fair",
+   "why": "A CPU speculative-execution side channel that does not jailbreak a console or phone."
+  },
+  {
+   "guess": "Trinity",
+   "verdict": "unclear",
+   "why": "Probably the Xbox 360 Slim motherboard (the Trinity RGH variant) or a similar console hack. It is a hardware revision rather than a named exploit, and the proposal does not say whether such names count."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Adds Android root (Dirty COW) and spyware (Pegasus) and thinks mostly of iPhone tools. The checkra1n, unc0ver, palera1n and Taurine tools do fit."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants only named low-level vulnerabilities (checkm8, limera1n, SHAtter, fusee gelee) and drops user-facing tools. Also includes Dirty COW and Trident, which are outside the proposal."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Widens to any famous privilege-escalation bug or spyware, such as Pegasus, Stagefright and Spectre, so much of the list is out of scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Thinks of tool and exploit names for custom firmware and homebrew, which is the proposal's core (fusee gelee, PSJailbreak, Twilight Hack, unc0ver, checkra1n). Only Trinity is uncertain."
+  }
+ ],
+ "issue": "'Jailbreak exploit' blurs exploit versus tool and leaves Android rooting and spyware undefined, so players with wider readings will type names the bank rejects.",
+ "reword": "Name a jailbreak for a game console or iPhone: an exploit or the tool built on it (e.g. checkm8, Fusée Gelée, unc0ver).",
+ "rulings": [
+  "In: user-run jailbreak/homebrew exploits AND the named tools built on them, for consoles and iPhone/iOS (checkm8, limera1n, SHAtter, checkra1n, unc0ver, palera1n, Taurine, evasi0n, Pangu, Fusée Gelée, PSJailbreak, HEN, Twilight Hack, Letterbomb, Smash Stack).",
+  "Out: spyware and attack chains used against victims (Pegasus, Trident, FORCEDENTRY, Triangulation), plus generic vulnerabilities not used to jailbreak (Spectre, Stagefright).",
+  "Android rooting exploits: state explicitly. Recommend In only if the exploit is a named root method (Towelroot, Dirty COW), otherwise Out; the prompt must say 'console or iPhone' if they are Out.",
+  "Out: LLM/AI chatbot jailbreak prompts (DAN) and hardware modchips (Xecuter, SX Core). Hardware glitch hacks (Reset Glitch Hack, JTAG hack) stay In, since they are already in the tail.",
+  "Accept ASCII/alias spellings (fusee gelee, Fusee Gelee, checkra1n, evasi0n) and bare launcher names only if they name the exploit entry. Homebrew Channel itself is Out, but Letterbomb and Bannerbomb are In."
+ ]
+}

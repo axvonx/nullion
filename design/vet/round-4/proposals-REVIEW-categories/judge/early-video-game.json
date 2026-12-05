@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Pac-Man",
+   "verdict": "fair",
+   "why": "Released May 1980, so it fails 'before 1980'. A player reading the cutoff as 'up to 1980' will feel cheated, so the spec should say 1980 is out."
+  },
+  {
+   "guess": "Tetris",
+   "verdict": "fair",
+   "why": "Created 1984-85, well outside every sensible reading."
+  },
+  {
+   "guess": "Galaxian",
+   "verdict": "scope-out",
+   "why": "Namco arcade release in 1979. A sensible reading accepts it, but it is not in the listed head or tail, and the proposal defers 1970s arcade titles to arcade-game, so it may be turned away."
+  },
+  {
+   "guess": "Adventure",
+   "verdict": "unclear",
+   "why": "Ambiguous. Players use it as the short name for Colossal Cave Adventure (1976), but it is also Atari 2600 Adventure (1980, out). The spec must rule on the alias."
+  },
+  {
+   "guess": "Spacewar",
+   "verdict": "unclear",
+   "why": "The bank entry is 'Spacewar!'. The spec must state that punctuation and the missing exclamation mark are normalised."
+  },
+  {
+   "guess": "The Oregon Trail",
+   "verdict": "unclear",
+   "why": "The original was written in 1971 and distributed to schools in 1974-75, but the famous Apple II version is from 1985. The spec must rule on the dating and whether the title is accepted."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "They ignore the cutoff and would type 1980s titles such as Pac-Man and Tetris, which are out."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as mainframe plus early arcade with a careful cutoff, which is what the proposal says. The only friction is the 'Adventure' alias."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of academic and mainframe-era games, but the proposal also admits commercial arcade titles such as Pong and Space Invaders."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Arcade and console games before 1980 are in scope. They may type 1979 arcade titles beyond the listed tail, such as Galaxian, and the 'Adventure' alias is ambiguous."
+  }
+ ],
+ "issue": "The prompt does not say whether arcade cabinets, home consoles and academic experiments count, and it overlaps arcade-game and interactive-fiction, so valid 1979 arcade titles and short names like 'Adventure' risk being rejected.",
+ "reword": "Name a video game released before 1980 (on a mainframe, arcade cabinet or home console)",
+ "rulings": [
+  "In: any video game first released or demonstrated before 1 Jan 1980, on any platform (mainframe, arcade, console, lab hardware), including academic or experimental ones such as Tennis for Two, OXO and Spacewar!.",
+  "Out: anything first released in 1980 or later, including Pac-Man, Defender, Atari 2600 Adventure and Tetris.",
+  "In: 1970s arcade titles such as Galaxian, Space Race and Gran Trak 10 count here even though arcade-game overlaps; the bank must list them rather than defer them.",
+  "Alias: 'Adventure' maps to Colossal Cave Adventure; 'Spacewar' to Spacewar!; 'Oregon Trail' to The Oregon Trail (1971 origin); punctuation, case and 'The' are ignored.",
+  "Out: non-video games such as board, card or purely mechanical games; Bertie the Brain is accepted only as the 1950 electronic Bit Flip entry."
+ ]
+}

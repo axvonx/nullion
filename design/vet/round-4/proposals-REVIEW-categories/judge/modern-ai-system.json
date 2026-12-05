@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Claude",
+   "verdict": "unclear",
+   "why": "Modern LLM chatbot with a Wikipedia article; head list names only ChatGPT. The scope must say whether all major LLM products (Claude, Gemini, Copilot, Grok, Llama) count; players will certainly type them."
+  },
+  {
+   "guess": "Gemini",
+   "verdict": "unclear",
+   "why": "Same as Claude: a major LLM product/model family not listed; the 'has a Wikipedia article' bar implies yes but it is unstated."
+  },
+  {
+   "guess": "Copilot",
+   "verdict": "unclear",
+   "why": "Ambiguous product (GitHub Copilot vs Microsoft Copilot); the spec must say whether coding assistants and assistant-branded products count and which variants are accepted."
+  },
+  {
+   "guess": "Siri",
+   "verdict": "scope-out",
+   "why": "Voice assistant launched 2011 but evolved after 2012; the 'from 2012 on' wording and the stated sequel to classic-ai-program make it ambiguous, and the web dev and gamer readings include it. Players will feel cheated if rejected."
+  },
+  {
+   "guess": "Alexa",
+   "verdict": "scope-out",
+   "why": "Launched 2014, so it is plainly within 'from 2012 on' and an AI system by the common reading, but the proposal's landmark/research focus has no place for voice assistants."
+  },
+  {
+   "guess": "TensorFlow",
+   "verdict": "fair",
+   "why": "A framework/library, not an AI system; the 'AI system' reading does not sensibly include it (it belongs in deep learning software)."
+  },
+  {
+   "guess": "Watson",
+   "verdict": "unclear",
+   "why": "Watson won Jeopardy! in 2011 (pre-2012), so it likely belongs to classic-ai-program; only 'Watson Health' is listed in the tail. The spec must rule on bare 'Watson' and its post-2012 offshoots."
+  },
+  {
+   "guess": "ResNet",
+   "verdict": "unclear",
+   "why": "Neural network architecture, 2015, with a Wikipedia article; the proposal lists AlexNet and BERT but the cross-tag with neural-network-architecture means the spec must say whether architectures count and how the twin category handles them."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes consumer assistants such as Siri and a broad set of LLM products; the proposal is a mixed landmark list with only some products."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Adds frameworks (TensorFlow) and treats models and architectures as systems; frameworks fall outside."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Landmark research systems from the deep learning era; matches the tail well (AlexNet, AlphaFold, BERT, GPT-3). ResNet is the only gap."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Expects voice assistants like Siri and Alexa alongside chatbots, image generators and game AIs; the proposal omits assistants."
+  }
+ ],
+ "issue": "'AI system' is open-ended: players will type voice assistants, current LLM products, frameworks and architectures, and 'from 2012 on' can be read as a start year, so the scope as written leaves many likely guesses unruled and overlaps three sibling categories.",
+ "reword": "Name a notable AI model, system or product first released since 2012 (e.g. a chatbot, image generator, game-playing AI or landmark research model; not a framework or company)",
+ "rulings": [
+  "In: major LLM chatbots and model families with Wikipedia articles (ChatGPT, Claude, Gemini, Copilot, Grok, Llama, GPT-3/4); accept product and model names as equivalent.",
+  "In: voice and virtual assistants released 2012 or later (Alexa, Google Assistant, Cortana); Siri accepted as 2011 launch with later AI overhauls, or explicitly Out, but state which.",
+  "In: landmark deep learning models and architectures from 2012 on (AlexNet, ResNet, BERT, Transformer), cross-tagged with neural-network-architecture.",
+  "Out: frameworks, libraries, hardware, companies and labs (TensorFlow, PyTorch, TPU, OpenAI, DeepMind); Watson accepted only for post-2012 products such as Watson Health, bare 'Watson' belongs to classic-ai-program.",
+  "Out: robotics and autonomous-driving systems (Waymo, Tesla Autopilot, Atlas) unless a separate category claims them; state this so players are not surprised."
+ ]
+}

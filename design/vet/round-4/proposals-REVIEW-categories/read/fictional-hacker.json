@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a fictional hacker or programmer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any fictional character from film, TV or books who hacks or codes, with a lean toward famous movie/TV hackers; I'd accept either hackers or programmers.",
+   "answers": [
+    "Elliot Alderson",
+    "Neo",
+    "Mr. Robot",
+    "Richard Hendricks",
+    "Gilfoyle",
+    "Lisbeth Salander"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "A fictional character who hacks or programs, drawn from movies, TV and sci-fi; I'd narrow toward ones with some technical credibility and widen to cinematic hackers.",
+   "answers": [
+    "Neo",
+    "Elliot Alderson",
+    "Gilfoyle",
+    "Dade Murphy",
+    "David Lightman",
+    "Hackerman"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Any fictional character known for hacking or programming, including classic films and cyberpunk literature, plus well-known TV engineers.",
+   "answers": [
+    "Neo",
+    "David Lightman",
+    "Case",
+    "Elliot Alderson",
+    "Richard Hendricks",
+    "Lisbeth Salander"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A fictional hacker character from games, anime, movies or TV; I'd widen to game characters and lean toward the 'hacker' half of the prompt more than the 'programmer' half.",
+   "answers": [
+    "Aiden Pearce",
+    "Elliot Alderson",
+    "Neo",
+    "Watch Dogs",
+    "Lain",
+    "Hackerman"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only characters from movies and TV, excluding books and games",
+  "Only characters from video games (e.g., Watch Dogs, Cyberpunk, Deus Ex)",
+  "Only black-hat or criminal hackers, excluding ordinary programmers",
+  "Only characters whose job is programming (developers, engineers), excluding intruders",
+  "Fictional AIs or programs that write or run code (e.g., Skynet, Tron, Clu) counted as programmers",
+  "Characters from books and literature only (cyberpunk novels)",
+  "Real-life hackers or programmers mistakenly typed, or actors who played hackers (e.g., Rami Malek)",
+  "Character names given as the show or film title (e.g., Mr. Robot, Hackers, WarGames) rather than the character",
+  "Pseudonyms or handles of fictional hackers (e.g., Zero Cool, Acid Burn, Crash Override)"
+ ]
+}

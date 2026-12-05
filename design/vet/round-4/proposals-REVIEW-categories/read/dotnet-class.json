@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a .NET class",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any class from the .NET base class library or common frameworks like ASP.NET Core or Entity Framework, the types they use daily.",
+   "answers": [
+    "List",
+    "String",
+    "Dictionary",
+    "HttpClient",
+    "DbContext",
+    "Task"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a core class in the .NET runtime/BCL, leaning toward low-level or system-oriented types like I/O, threading and memory.",
+   "answers": [
+    "Thread",
+    "Stream",
+    "FileStream",
+    "GC",
+    "Marshal",
+    "Span"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a standard class in the .NET Framework class library, such as the fundamental types from System and System.Collections taught in courses.",
+   "answers": [
+    "Object",
+    "String",
+    "Console",
+    "List",
+    "Exception",
+    "Math"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something from .NET, likely thinking of the framework installed for games and apps, and guessing at class names they have seen in code or error messages.",
+   "answers": [
+    "Console",
+    "String",
+    "System",
+    "Thread",
+    "Form",
+    "Random"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a class from only the System namespace (core BCL), excluding framework-specific types",
+  "Name a class from ASP.NET Core / web stack specifically",
+  "Name a class from Windows Forms or WPF (UI classes)",
+  "Name a class from the legacy .NET Framework 4.x specifically, not modern .NET",
+  "Name any .NET type including structs, interfaces, enums, not strictly classes",
+  "Name a .NET namespace or assembly rather than a class (e.g. System.Linq)",
+  "Name a .NET language (C#, F#, VB.NET) or a class in the object-oriented sense of an abstract concept",
+  "Name a class from a third-party .NET library (Newtonsoft.Json, Serilog)",
+  "Name a class a user would write in a typical .NET app (Program, Startup, Controller)"
+ ]
+}

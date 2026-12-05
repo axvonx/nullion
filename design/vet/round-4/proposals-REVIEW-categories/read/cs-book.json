@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a classic computer science book",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a famous, widely recommended programming or software engineering book, widening it to include career and craft books rather than strict academic CS textbooks.",
+   "answers": [
+    "Clean Code",
+    "The Pragmatic Programmer",
+    "Design Patterns",
+    "Code Complete",
+    "Refactoring",
+    "Designing Data-Intensive Applications"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a canonical systems or low-level book, narrowing toward C, operating systems, architecture and compilers, while still accepting general CS classics.",
+   "answers": [
+    "The C Programming Language",
+    "Computer Systems: A Programmer's Perspective",
+    "Operating System Concepts",
+    "Computer Architecture: A Quantitative Approach",
+    "Computer Organization and Design",
+    "Modern Operating Systems"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a standard academic CS textbook or famous theory/algorithms text used in university courses.",
+   "answers": [
+    "CLRS",
+    "Introduction to Algorithms",
+    "The Art of Computer Programming",
+    "SICP",
+    "Compilers: Principles, Techniques, and Tools",
+    "Artificial Intelligence: A Modern Approach"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a famous, widely known tech book, widening it to hacker culture, tech history and popular computing books, not necessarily a textbook.",
+   "answers": [
+    "The Cuckoo's Egg",
+    "Hackers: Heroes of the Computer Revolution",
+    "The Soul of a New Machine",
+    "Code: The Hidden Language of Computer Hardware and Software",
+    "The Mythical Man-Month",
+    "The Pragmatic Programmer"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only strict academic textbooks (algorithms, theory, OS), excluding practitioner and craft books",
+  "Only programming-language books (K&R C, Learn Python the Hard Way, Effective Java)",
+  "Only software engineering and practice books (Mythical Man-Month, Clean Code, Peopleware)",
+  "Only popular-history or hacker-culture nonfiction (Hackers, Soul of a New Machine, The Cuckoo's Egg)",
+  "Any book in the broad computing field, including AI, security, networking and database books",
+  "Computer science fiction or classic tech-themed novels (Neuromancer, Snow Crash)",
+  "Famous books by a specific author, such as Knuth's TAOCP volumes, as a single answer or multiple answers",
+  "Books about the history of computing and its people (The Innovators, Turing biographies)"
+ ]
+}

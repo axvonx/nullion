@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a certificate authority",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a public TLS/SSL certificate authority that issues HTTPS certificates for websites, like the ones they use for their own domains.",
+   "answers": [
+    "Let's Encrypt",
+    "DigiCert",
+    "Sectigo",
+    "GlobalSign",
+    "Comodo",
+    "GoDaddy"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a CA that issues X.509 certificates, widely or in a PKI context, including private or device-identity CAs and root CAs, though they will start with the familiar public ones.",
+   "answers": [
+    "DigiCert",
+    "Let's Encrypt",
+    "Sectigo",
+    "GlobalSign",
+    "Entrust",
+    "Microsoft AD CS"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a trusted third-party CA in the public key infrastructure sense, the classic example from networking and security courses.",
+   "answers": [
+    "VeriSign",
+    "DigiCert",
+    "Let's Encrypt",
+    "Comodo",
+    "Entrust",
+    "GlobalSign"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a company that issues the certificates behind the HTTPS padlock, which they may only know from browser warnings or hosting and Cloudflare setups.",
+   "answers": [
+    "Let's Encrypt",
+    "Cloudflare",
+    "DigiCert",
+    "Comodo",
+    "GoDaddy",
+    "Norton"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Private or internal CA software or instance, such as Microsoft AD CS, EJBCA, HashiCorp Vault PKI, step-ca, or an enterprise root CA",
+  "Code-signing or document-signing certificate authority, not just TLS",
+  "Government or national CA, such as a country's eID or national root CA",
+  "Email S/MIME certificate authority",
+  "Wider sense including resellers and CDN-bundled certificate providers, like Cloudflare or AWS Certificate Manager",
+  "Specific CA names or root certificates, such as ISRG Root X1 or the intermediate CA names, rather than company names",
+  "Historical or defunct CAs, such as DigiNotar, StartCom, WoSign, Symantec, or Thawte",
+  "Non-web PKI, such as IoT, 5G, or automotive V2X certificate authorities"
+ ]
+}

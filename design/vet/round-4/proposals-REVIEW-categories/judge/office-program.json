@@ -1,0 +1,116 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Teams",
+   "verdict": "unclear",
+   "why": "Bundled with Microsoft 365 and typed by two of four players, but it is not a classic Office program and the proposal's head and tail omit it; the spec must rule on it."
+  },
+  {
+   "guess": "OneDrive",
+   "verdict": "unclear",
+   "why": "Wide reading (Microsoft 365 services) includes it, but it is a storage service rather than an Office program; the proposal does not say."
+  },
+  {
+   "guess": "SharePoint",
+   "verdict": "unclear",
+   "why": "A server/service product shipped alongside Office; a plausible wide-reading guess that the proposal does not address."
+  },
+  {
+   "guess": "Planner",
+   "verdict": "unclear",
+   "why": "A Microsoft 365 app that the wide reading includes; the proposal does not address it."
+  },
+  {
+   "guess": "Forms",
+   "verdict": "unclear",
+   "why": "A Microsoft 365 app that the wide reading includes; the proposal does not address it."
+  },
+  {
+   "guess": "Copilot",
+   "verdict": "unclear",
+   "why": "Now branded as the Microsoft 365 Copilot app and often called the Office app; the proposal is silent."
+  },
+  {
+   "guess": "Power BI",
+   "verdict": "unclear",
+   "why": "Sold separately and not part of the suite; the proposal's scope does not say whether it is accepted."
+  },
+  {
+   "guess": "Sticky Notes",
+   "verdict": "unclear",
+   "why": "Windows and Microsoft 365-adjacent utility, not Office proper; the proposal does not rule on it."
+  },
+  {
+   "guess": "Office Lens",
+   "verdict": "unclear",
+   "why": "Mobile utility app (now Microsoft Lens) from the tools reading; the proposal does not say whether it counts."
+  },
+  {
+   "guess": "Microsoft 365",
+   "verdict": "fair",
+   "why": "It is the suite/app name itself, not a program within it."
+  },
+  {
+   "guess": "Microsoft Works",
+   "verdict": "unclear",
+   "why": "The proposal lists Works in the tail while its own risks note Works was never part of Office, so the ruling is unresolved; players may type it."
+  },
+  {
+   "guess": "Office Picture Manager",
+   "verdict": "unclear",
+   "why": "Listed in the tail only as 'Picture Manager'; the exact title and variants (Microsoft Office Picture Manager, Document Imaging, Document Scanning, SharePoint Designer, Office Tools like Clip Organizer) need alias rules."
+  },
+  {
+   "guess": "SharePoint Designer",
+   "verdict": "scope-out",
+   "why": "A real, discontinued Office-family program (successor to FrontPage) that the historical reading includes, but it is absent from the tail, so players would feel cheated."
+  },
+  {
+   "guess": "Clip Organizer",
+   "verdict": "scope-out",
+   "why": "Microsoft Clip Organizer was a real bundled Office tool (Office 2000-2010), falling under the historical reading but absent from the tail."
+  },
+  {
+   "guess": "Skype for Business",
+   "verdict": "scope-out",
+   "why": "Lync's renamed successor; a player naming the later name would be rejected if only 'Lync' is listed."
+  },
+  {
+   "guess": "Office Lens",
+   "verdict": "unclear",
+   "why": "See above; Microsoft Lens rename also needs alias handling."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Reads it as the Microsoft 365 app set and would type Teams, which the proposal's classic-desktop scope does not include."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Sticks to the classic desktop suite and excludes cloud services, but their guesses (including Visio) are all covered by the proposal."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "The standard bundle plus Professional edition components (Access, Publisher) lines up with the proposal's head and tail."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats anything bundled with Office or Microsoft 365 as counting, so Teams and similar apps would be typed."
+  }
+ ],
+ "issue": "The prompt 'Microsoft Office program' is ambiguous between the classic desktop suite and the Microsoft 365 app set, and the proposal mixes in separately sold products (Visio, Project), a non-Office product (Works), and renamed or utility apps without stating scope.",
+ "reword": "Name a program from the Microsoft Office suite (any version, current or discontinued)",
+ "rulings": [
+  "In: apps that shipped in any Office edition or version (Word through Publisher, Binder, FrontPage, InfoPath, Groove, Picture Manager, SharePoint Designer, Clip Organizer), including renamed forms (Lync/Skype for Business, Entourage).",
+  "In: Visio and Project as Office-family programs, accepted as separately sold family members; Microsoft 365 apps that are core desktop or web Office programs (OneNote, Sway, Delve, Loop).",
+  "Out: Microsoft Works (never part of Office; remove it from the tail or reclassify it), Power BI, and cloud services or platforms (OneDrive, SharePoint, Exchange).",
+  "Decide explicitly on Teams, Planner, Forms, Copilot, Clipchamp, and Sticky Notes: Microsoft 365-bundled apps that are not classic Office (recommend accept Teams, Planner, Forms, Clipchamp as Microsoft 365 apps, or reject them all and drop Clipchamp from the tail).",
+  "Alias rules: accept 'Microsoft X' and 'X' forms and renames (Office Lens = Microsoft Lens, Lync = Skype for Business, Office Picture Manager = Picture Manager)."
+ ]
+}

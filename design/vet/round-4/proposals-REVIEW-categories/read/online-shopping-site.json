@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an online shopping site",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any e-commerce site or marketplace where you can buy goods online; they'd think of the big general retailers first and might later widen to Shopify-powered stores or platforms.",
+   "answers": [
+    "amazon",
+    "ebay",
+    "etsy",
+    "shopify",
+    "walmart",
+    "aliexpress"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "A website for buying stuff online, which for them leans toward electronics and component suppliers alongside the general giants.",
+   "answers": [
+    "amazon",
+    "newegg",
+    "digikey",
+    "mouser",
+    "ebay",
+    "aliexpress"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Any well-known online retailer or marketplace, with the classic e-commerce examples from lectures and case studies coming to mind first.",
+   "answers": [
+    "amazon",
+    "ebay",
+    "alibaba",
+    "walmart",
+    "etsy",
+    "target"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A place to buy things online, with PC parts, games and hobby gear as the natural first picks before general retailers.",
+   "answers": [
+    "amazon",
+    "newegg",
+    "steam",
+    "ebay",
+    "best buy",
+    "g2a"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only general-purpose marketplaces (Amazon, eBay, Alibaba), excluding single-brand or niche stores",
+  "Any site that sells anything online, including niche or specialty retailers (Chewy, Wayfair, Sephora)",
+  "Digital storefronts for software and games (Steam, Epic Games Store, GOG, App Store) counted as shopping sites",
+  "Computing-themed: sites for buying tech and hardware (Newegg, B&H, Micro Center, Digi-Key)",
+  "E-commerce platforms or software for building stores (Shopify, WooCommerce, Magento, BigCommerce) rather than shops themselves",
+  "Non-US or regional shopping sites (Taobao, Flipkart, Rakuten, Mercado Libre, Zalando)",
+  "Price-comparison or deal sites (Google Shopping, PriceGrabber, Slickdeals) as shopping sites",
+  "Social or live-commerce shopping (TikTok Shop, Instagram Shopping, Temu, Shein)"
+ ]
+}

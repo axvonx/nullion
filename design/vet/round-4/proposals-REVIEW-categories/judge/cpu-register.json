@@ -1,0 +1,91 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "rax",
+   "verdict": "unclear",
+   "why": "Proposal lists EAX and RIP but never says whether 64-bit RAX/RSP/RBX are accepted; a player would assume yes, so the spec must say so."
+  },
+  {
+   "guess": "rsp",
+   "verdict": "unclear",
+   "why": "Same as RAX: 64-bit names are not stated, though 'stack pointer' is the head answer and RSP is its x86-64 name."
+  },
+  {
+   "guess": "pc",
+   "verdict": "unclear",
+   "why": "Abbreviation of program counter; the proposal says same name on several ISAs is one answer but does not say abbreviations count as aliases."
+  },
+  {
+   "guess": "sp",
+   "verdict": "unclear",
+   "why": "Abbreviation of stack pointer; risks line mentions SP as a cross-ISA name but not whether it is accepted alongside the long form."
+  },
+  {
+   "guess": "instruction pointer",
+   "verdict": "unclear",
+   "why": "The x86 name for the program counter (RIP/EIP/IP); the proposal lists RIP and program counter but does not say whether these merge or whether 'instruction pointer' is accepted."
+  },
+  {
+   "guess": "r0",
+   "verdict": "unclear",
+   "why": "Numbered general-purpose registers (ARM R0, many ISAs) are not covered; tail lists only named registers, so it is unclear if R0-R31 count and as one answer or many."
+  },
+  {
+   "guess": "status register",
+   "verdict": "unclear",
+   "why": "Generic role like accumulator; flags/status appear only as EFLAGS and CPSR, and the Accepts line for generic roles is not written."
+  },
+  {
+   "guess": "instruction register",
+   "verdict": "scope-out",
+   "why": "A textbook von Neumann register that a CS student would type; proposal sources are real-ISA manuals, so it would be turned away although a sensible reading includes it."
+  },
+  {
+   "guess": "memory address register",
+   "verdict": "scope-out",
+   "why": "Textbook MAR (also MDR) is not in any ISA manual and not in the proposal's sources, yet a sensible textbook reading accepts it."
+  },
+  {
+   "guess": "cache",
+   "verdict": "fair",
+   "why": "Cache is not a register; the prompt does not allow it under any sensible reading."
+  },
+  {
+   "guess": "accumulator",
+   "verdict": "unclear",
+   "why": "Listed in the head, but the risks line says generic roles versus named registers needs an Accepts line that does not exist yet."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks mostly of x86 names (EAX, RAX, RSP) and the general idea of a register; fits the head but expects 64-bit names to count."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as any named register on any architecture, as the proposal intends, starting with PC and SP and then ISA-specific names."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "different",
+   "note": "Anchors on the textbook model (program counter, accumulator, instruction register, MAR) rather than real-ISA registers, so some typed answers fall outside the proposal's sources."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Knows only a few x86 names and the program counter and may wonder about cache; most of the proposed tail is unreachable to them."
+  }
+ ],
+ "issue": "The scope never says how 64-bit/32-bit/16-bit sub-register names, abbreviations (PC, SP) and numbered registers (R0) are grouped, nor whether textbook registers (IR, MAR, MDR) and generic roles count, so common player guesses are unclear or would be turned away.",
+ "reword": "Name a register found inside a CPU (a named register on any processor architecture)",
+ "rulings": [
+  "In: sub-register and width variants of one register (EAX, RAX, AX, AL, EIP, RIP) accepted as the same answer, and PC/SP/IP abbreviations alias their long forms (program counter, stack pointer, instruction pointer).",
+  "In: textbook registers (instruction register, memory address register, memory data register, accumulator) and generic roles (status/flags register, link register) accepted as answers.",
+  "In: numbered registers (R0-R31, X0-X30, $t0) accepted as general-purpose register answers, with the numbered family grouped as a single answer.",
+  "In: segment, control (CR0-CR4), debug (DR0), and vector/FPU registers (XMM0, ST0) accepted; Out: MSRs, peripheral/GPIO/UART registers, GPU registers, and caches (L1/L2).",
+  "Same name on several ISAs (SP, PC, HL) is one answer regardless of architecture."
+ ]
+}

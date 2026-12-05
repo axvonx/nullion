@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a law about computers or the internet",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "They think it means named adages/laws of computing and software engineering (eponymous laws, rules of thumb), and they'd mostly ignore legal statutes, though they might later widen to internet legislation.",
+   "answers": [
+    "Moore's law",
+    "Murphy's law",
+    "Conway's law",
+    "Godwin's law",
+    "Postel's law",
+    "Goodhart's law"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "They think it means an empirical or engineering law of computing and hardware (scaling, performance, and architecture laws), narrowing to hardware and systems rather than legal statutes.",
+   "answers": [
+    "Moore's law",
+    "Amdahl's law",
+    "Dennard scaling",
+    "Metcalfe's law",
+    "Kryder's law",
+    "Gustafson's law"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "They think it means a named law or principle from computer science theory and textbooks (computing laws and principles), not legislation.",
+   "answers": [
+    "Moore's law",
+    "Amdahl's law",
+    "Conway's law",
+    "Brooks's law",
+    "Hofstadter's law",
+    "Little's law"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They think it means famous internet laws and memes (named internet adages), and they might also consider real laws such as DMCA, though they'd lead with the well-known named ones.",
+   "answers": [
+    "Moore's law",
+    "Godwin's law",
+    "Rule 34",
+    "Poe's law",
+    "DMCA",
+    "Murphy's law"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Actual legislation or legal statutes about computers and the internet (DMCA, CFAA, GDPR, CAN-SPAM, COPPA, Section 230, SOPA)",
+  "Internet rules and memes treated as laws (Rule 34, Cunningham's law, Poe's law, Betteridge's law of headlines)",
+  "Laws of physics or math underlying computing (Ohm's law, Kirchhoff's laws, De Morgan's laws, Shannon's theorem)",
+  "Network and economic effect laws (Metcalfe's law, Reed's law, Zipf's law)",
+  "Software engineering adages (Conway's law, Brooks's law, Hyrum's law, Linus's law, Postel's law, Parkinson's law, Wirth's law)",
+  "Regulatory or privacy regulations and frameworks by region (GDPR, CCPA, HIPAA, Digital Services Act)",
+  "Laws of robotics or AI-related laws (Asimov's laws, EU AI Act)",
+  "Protocol or standard rules called laws (Nagle's algorithm, Law of Demeter)"
+ ]
+}

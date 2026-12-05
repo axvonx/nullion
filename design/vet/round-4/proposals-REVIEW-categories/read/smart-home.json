@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a smart home device or platform",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any consumer smart home product or ecosystem, mostly the big-brand voice assistants, hubs and platforms with apps and APIs.",
+   "answers": [
+    "Alexa",
+    "Google Home",
+    "Nest",
+    "HomeKit",
+    "Philips Hue",
+    "Ring"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a smart home device or the protocol/platform stack it runs on, including open-source hubs and radio standards, not just consumer brands.",
+   "answers": [
+    "Home Assistant",
+    "Zigbee",
+    "Z-Wave",
+    "Matter",
+    "ESP32",
+    "Raspberry Pi"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known IoT-style home product or platform, thinking of the textbook examples of IoT and ubiquitous computing.",
+   "answers": [
+    "Alexa",
+    "Nest thermostat",
+    "Google Home",
+    "Amazon Echo",
+    "smart thermostat",
+    "Philips Hue"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a smart home gadget or hub that someone could buy and set up at home, including DIY and self-hosted options.",
+   "answers": [
+    "Alexa",
+    "Philips Hue",
+    "Home Assistant",
+    "Google Nest",
+    "Ring doorbell",
+    "Echo Dot"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only physical devices (bulbs, plugs, thermostats, locks, cameras, speakers), excluding platforms and protocols",
+  "Only platforms/ecosystems (Alexa, HomeKit, SmartThings, Home Assistant), excluding individual devices",
+  "Voice assistants specifically (Alexa, Siri, Google Assistant)",
+  "Generic device categories (smart bulb, smart lock, robot vacuum) rather than branded products",
+  "Connectivity protocols and standards (Zigbee, Z-Wave, Matter, Thread, MQTT) as the platform layer",
+  "DIY hardware and firmware (ESP32, Tasmota, ESPHome, Raspberry Pi, Arduino) used to build smart home devices",
+  "Any IoT device, including wearables, smart TVs, and appliances, not limited to the home"
+ ]
+}

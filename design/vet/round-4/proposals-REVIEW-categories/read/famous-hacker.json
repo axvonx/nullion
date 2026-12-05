@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a famous hacker",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a well-known hacker in the popular sense, meaning someone famous for breaking into systems, plus a few well-known security figures and whistleblowers.",
+   "answers": [
+    "Kevin Mitnick",
+    "Edward Snowden",
+    "Julian Assange",
+    "Anonymous",
+    "Adrian Lamo",
+    "Gary McKinnon"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a famous hacker in the original sense, meaning a skilled programmer or tinkerer, while also accepting famous intruders and kernel or hardware people.",
+   "answers": [
+    "Richard Stallman",
+    "Linus Torvalds",
+    "Kevin Mitnick",
+    "Ken Thompson",
+    "Steve Wozniak",
+    "George Hotz"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a famous hacker, covering both the MIT-style hacker culture of the original sense and the well-known criminal and security intruders from textbooks.",
+   "answers": [
+    "Kevin Mitnick",
+    "Richard Stallman",
+    "Robert Morris",
+    "Kevin Poulsen",
+    "Dennis Ritchie",
+    "Eric Raymond"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a famous hacker as in the media or popular culture sense, covering real people and fictional characters from movies and games, and also including hacker groups.",
+   "answers": [
+    "Anonymous",
+    "Kevin Mitnick",
+    "Edward Snowden",
+    "Lizard Squad",
+    "Neo",
+    "Elliot Alderson"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Famous fictional hackers from movies, TV, or games (Neo, Elliot Alderson, Lisbeth Salander, Aiden Pearce)",
+  "Hacker groups or collectives rather than individuals (Anonymous, LulzSec, Lizard Squad, Lazarus Group)",
+  "Only malicious or criminal intruders (black hats)",
+  "Only ethical or white-hat hackers and security researchers (Charlie Miller, Tavis Ormandy, Marcus Hutchins)",
+  "Only the original MIT hacker-culture sense: gifted programmers or tinkerers (Stallman, Richard Greenblatt, Bill Gosper)",
+  "Hardware, jailbreak, or console hackers (George Hotz, Geohot, Kevin Poulsen, Captain Crunch)",
+  "Only living hackers or only historical figures",
+  "Whistleblowers and leakers treated as hackers (Snowden, Chelsea Manning, Assange)",
+  "Nation-state or ransomware hackers, including those wanted by the FBI"
+ ]
+}

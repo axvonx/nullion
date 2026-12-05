@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a program that came with a Mac",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a bundled macOS app or utility that ships preinstalled with a Mac, mostly thinking of everyday apps and dev-adjacent tools like Terminal, rather than hardware or old software.",
+   "answers": [
+    "Safari",
+    "Terminal",
+    "Finder",
+    "Xcode",
+    "Notes",
+    "Preview"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a program (a binary or utility) included in macOS, and they lean toward command-line tools and system daemons as well as GUI apps, widening it to the Unix layer underneath.",
+   "answers": [
+    "Terminal",
+    "Activity Monitor",
+    "Disk Utility",
+    "launchd",
+    "Console",
+    "diskutil"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a program bundled with macOS, possibly including historic Mac software, and they widen it to Unix tools and the original Mac apps they read about in textbooks.",
+   "answers": [
+    "Finder",
+    "Safari",
+    "Terminal",
+    "TextEdit",
+    "MacPaint",
+    "Mail"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an app that comes preinstalled on a Mac, thinking of the consumer apps they see in the Dock and not of command-line tools.",
+   "answers": [
+    "Safari",
+    "Photos",
+    "Music",
+    "Chess",
+    "Messages",
+    "FaceTime"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only classic Mac OS-era software that shipped with early Macs (MacWrite, MacPaint, HyperCard, Calculator)",
+  "Only the iLife/iWork suites (GarageBand, iMovie, Pages, Keynote, Numbers), which came free with new Macs",
+  "Only Unix command-line programs and daemons that ship in macOS (ls, bash, zsh, launchd, ssh)",
+  "Only system utilities from the Utilities folder (Activity Monitor, Disk Utility, Keychain Access, Console)",
+  "Only third-party or trial software that was preinstalled or bundled on a Mac (e.g. Microsoft Office trial, Adobe)",
+  "Anything that came with a Mac, counting the operating system itself (macOS, Mac OS X) or the firmware/boot software as a program",
+  "Only the very first Mac of 1984, so MacWrite and MacPaint",
+  "Only programs that were shipped on the install disc or came bundled with the Mac's accessories and not part of the standard OS install",
+  "Only bundled games (Chess, Stickies-like extras, Pinball-like novelties) as programs"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a graphics setting in a PC game",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any option in a game's video settings menu that changes visuals, so they think of the common ones like resolution and vsync.",
+   "answers": [
+    "resolution",
+    "vsync",
+    "fps limit",
+    "anti-aliasing",
+    "shadows",
+    "texture quality"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "A rendering or GPU-related option exposed in a game's video settings, so they lean toward technical terms tied to GPU load and the rendering pipeline.",
+   "answers": [
+    "anti-aliasing",
+    "vsync",
+    "resolution",
+    "anisotropic filtering",
+    "texture quality",
+    "ray tracing"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "A rendering technique or parameter that a game lets the user toggle or tune, so they think of the standard graphics-course terms.",
+   "answers": [
+    "anti-aliasing",
+    "ray tracing",
+    "texture filtering",
+    "shadow quality",
+    "resolution",
+    "vsync"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Anything in the in-game graphics or video options menu, and they list the settings they actually tweak when tuning performance.",
+   "answers": [
+    "resolution",
+    "shadows",
+    "texture quality",
+    "vsync",
+    "ray tracing",
+    "dlss"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Presets or quality levels such as low, medium, high, ultra",
+  "Display-mode options such as fullscreen, windowed, borderless",
+  "Driver or GPU control-panel settings (NVIDIA/AMD) rather than in-game ones",
+  "Upscaling and frame-generation technologies such as DLSS, FSR, XeSS",
+  "Post-processing effects such as motion blur, bloom, depth of field, film grain",
+  "Field of view, brightness, gamma, or other display-calibration options",
+  "Config-file or console-variable names rather than menu labels",
+  "Hardware requirements or specs rather than settings"
+ ]
+}

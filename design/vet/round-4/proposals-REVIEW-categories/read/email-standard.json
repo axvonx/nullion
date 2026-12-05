@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an email standard or anti-spam scheme",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any email-related protocol or spam/authentication mechanism, so mostly the protocols (SMTP, IMAP) plus the DNS-based sender checks they have set up for domains.",
+   "answers": [
+    "SMTP",
+    "SPF",
+    "DKIM",
+    "DMARC",
+    "IMAP",
+    "POP3"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Mail transport protocols and sender-authentication records, with a leaning toward network-level protocols and the spam-filtering tools they have run on servers.",
+   "answers": [
+    "SMTP",
+    "SPF",
+    "DKIM",
+    "DMARC",
+    "POP3",
+    "IMAP"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Formal email standards from RFCs and message formats, plus anti-spam schemes, so they widen to MIME and RFC 5322 and also to techniques like greylisting and Bayesian filtering.",
+   "answers": [
+    "SMTP",
+    "MIME",
+    "POP3",
+    "IMAP",
+    "SPF",
+    "DKIM"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Anything that sounds like email technology or spam protection, so they type well-known protocol names and half-remembered anti-spam terms, and may also offer things like CAPTCHA or spam filter.",
+   "answers": [
+    "SMTP",
+    "IMAP",
+    "POP3",
+    "SPF",
+    "DKIM",
+    "spam filter"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only anti-spam and sender-authentication schemes (SPF, DKIM, DMARC, greylisting, DNSBL), with plain transport protocols excluded",
+  "Only email transport and retrieval protocols (SMTP, POP3, IMAP), with anti-spam excluded",
+  "Email message format standards (RFC 5322, MIME, S/MIME, UTF-8 headers) as the standards",
+  "Email security and encryption standards (PGP, S/MIME, STARTTLS, MTA-STS, DANE) counted as email standards",
+  "Anti-spam techniques that are not named standards (Bayesian filtering, greylisting, CAPTCHA, blocklists, honeypots, rate limiting)",
+  "Brand or product names such as SpamAssassin, Gmail, or Outlook taken as schemes",
+  "Historical or legacy mail systems and protocols (X.400, UUCP mail, Sendmail, Exim) counted as standards",
+  "Email branding and reputation standards (BIMI, ARC, DNSBL) as the intended answer set"
+ ]
+}

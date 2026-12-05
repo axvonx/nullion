@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Azure CDN / Microsoft Azure CDN",
+   "verdict": "scope-out",
+   "why": "A cloud provider's CDN product is a sensible reading and CloudFront is already accepted, but the list has no Azure, Google Cloud CDN or Alibaba Cloud CDN entries."
+  },
+  {
+   "guess": "Google Cloud CDN",
+   "verdict": "scope-out",
+   "why": "It is a real named CDN product, and Google Global Cache is accepted as a sibling. The list omits it, so players will feel cheated."
+  },
+  {
+   "guess": "Alibaba Cloud CDN / Tencent Cloud CDN",
+   "verdict": "scope-out",
+   "why": "These are major regional CDNs that fit the regional reading. Only ChinaCache and CDNetworks are listed."
+  },
+  {
+   "guess": "MaxCDN / EdgeCast / Verizon Digital Media",
+   "verdict": "scope-out",
+   "why": "These are well-known defunct or merged CDNs that fit the historical reading, yet none is on the list. Limelight, Edgio and Level 3 are listed."
+  },
+  {
+   "guess": "KeyCDN / CDN77 / Sucuri / Yandex CDN",
+   "verdict": "scope-out",
+   "why": "These are genuine small CDN providers, and the ~40 answers target only reaches 18 names with a thin tail. They fall under the 'any real CDN' reading."
+  },
+  {
+   "guess": "Google Hosted Libraries",
+   "verdict": "scope-out",
+   "why": "It is a public JS library CDN like cdnjs and unpkg, which are accepted."
+  },
+  {
+   "guess": "Netflix",
+   "verdict": "unclear",
+   "why": "The CDN is Open Connect, and the bare parent company name is not listed. The spec must say whether a parent-company alias counts."
+  },
+  {
+   "guess": "Steam",
+   "verdict": "unclear",
+   "why": "Steam content servers are a first-party game CDN, but only Netflix Open Connect and Google Global Cache are listed as first-party. The spec must rule on first-party game or streaming networks."
+  },
+  {
+   "guess": "Amazon / AWS",
+   "verdict": "unclear",
+   "why": "CloudFront is accepted, but the parent company or platform name alone is not a CDN name. The spec must say whether it aliases to CloudFront."
+  },
+  {
+   "guess": "Google",
+   "verdict": "unclear",
+   "why": "It is ambiguous between Google Cloud CDN and Google Global Cache, and the bare company name is not a CDN."
+  },
+  {
+   "guess": "Microsoft",
+   "verdict": "fair",
+   "why": "A bare company name is not a CDN, unlike a named product such as Azure CDN."
+  },
+  {
+   "guess": "BitTorrent / IPFS / Filecoin",
+   "verdict": "fair",
+   "why": "These are peer-to-peer protocols or networks, not CDN providers, and few players would read 'a CDN' that way."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Head names and jsDelivr, cdnjs and unpkg cover them. Only Bunny CDN needs an alias to Bunny.net."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Netflix Open Connect, Google Global Cache, Edgio and Limelight are all in the tail."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Akamai, Limelight and the other classic examples are covered, but bare 'Netflix' is unresolved."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "They type brand and platform names (Steam, Amazon, Google) rather than CDN product names, so they will miss unless aliases are ruled on."
+  }
+ ],
+ "issue": "The scope is silent on cloud-provider CDN products, defunct or rebranded CDNs, first-party networks (Steam, Riot) and bare parent-company names, so many legitimate guesses would be rejected.",
+ "reword": "Name a CDN (content delivery network) provider or service",
+ "rulings": [
+  "In: cloud-provider CDN products by their product name (Azure CDN, Google Cloud CDN, Alibaba Cloud CDN, Tencent Cloud CDN, CloudFront); bare 'Amazon', 'Google' or 'Microsoft' is Out.",
+  "In: defunct, merged or rebranded CDNs (MaxCDN, EdgeCast, Verizon Digital Media, Limelight/Edgio, Level 3), with old and new names as aliases.",
+  "In: first-party content networks only when they are named as a CDN (Netflix Open Connect, Google Global Cache, Steam content servers); alias bare 'Netflix' to Open Connect.",
+  "In: regional and small providers that sell CDN service (KeyCDN, CDN77, Yandex CDN, ChinaCache, CDNetworks) and public library CDNs (cdnjs, unpkg, jsDelivr, Google Hosted Libraries); alias Bunny CDN to Bunny.net.",
+  "Out: P2P or decentralized protocols (BitTorrent, IPFS, Filecoin) and pure security or DNS vendors with no CDN product."
+ ]
+}

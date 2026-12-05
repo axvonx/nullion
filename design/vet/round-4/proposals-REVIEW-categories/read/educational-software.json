@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a piece of educational software",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a well-known learning app or online learning platform, like something a student or kid would use to learn, treating 'educational software' as e-learning products.",
+   "answers": [
+    "Duolingo",
+    "Khan Academy",
+    "Coursera",
+    "Udemy",
+    "Codecademy",
+    "Quizlet"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a learning or teaching tool, probably something technical like a simulator or LMS, though they would widen it to any classic educational program.",
+   "answers": [
+    "Moodle",
+    "Scratch",
+    "MATLAB",
+    "Logisim",
+    "Arduino IDE",
+    "Khan Academy"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a program used in teaching and learning, including LMSs, tutoring systems and learning-to-code environments, not just consumer apps.",
+   "answers": [
+    "Blackboard",
+    "Moodle",
+    "Scratch",
+    "Canvas",
+    "Khan Academy",
+    "Anki"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an old-school or popular educational game or learning program, leaning toward nostalgic school-computer titles and language apps.",
+   "answers": [
+    "Oregon Trail",
+    "Duolingo",
+    "Typing of the Dead",
+    "Mavis Beacon",
+    "Minecraft Education",
+    "Carmen Sandiego"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: learning management systems (Moodle, Canvas, Blackboard) only",
+  "Narrow: classic 1980s-90s school-computer edutainment titles (Oregon Trail, Math Blaster, Reader Rabbit)",
+  "Narrow: language-learning apps",
+  "Narrow: programming-education tools (Scratch, Codecademy, Alice)",
+  "Narrow: K-12 children's learning software",
+  "Wide: any software used for learning, including general tools like Wikipedia, YouTube, Google Classroom, or Excel",
+  "Wide: includes simulators and STEM tools (PhET, GeoGebra, MATLAB, Logisim)",
+  "Wide: includes typing tutors and test-prep or flashcard software (Mavis Beacon, Anki, Quizlet)",
+  "Wide: includes online course platforms and MOOCs (Coursera, edX, Udemy)",
+  "Wide: includes educational video games (Minecraft Education, Kerbal Space Program)"
+ ]
+}

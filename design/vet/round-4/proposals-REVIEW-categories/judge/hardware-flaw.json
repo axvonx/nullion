@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Spectre",
+   "verdict": "scope-out",
+   "why": "Three of four readers type it and it is a CPU design flaw. The proposal sends it to cpu-side-channel-attack, so players will feel cheated unless the prompt says so."
+  },
+  {
+   "guess": "Meltdown",
+   "verdict": "scope-out",
+   "why": "The proposal explicitly excludes it, yet most readers treat it as a CPU design flaw."
+  },
+  {
+   "guess": "Rowhammer",
+   "verdict": "unclear",
+   "why": "It is a physical DRAM design weakness that is exploited as an attack. The proposal does not say whether it counts as a defect or as a security attack, and it is not clearly a side channel."
+  },
+  {
+   "guess": "Heartbleed",
+   "verdict": "fair",
+   "why": "It is an OpenSSL software bug, not hardware."
+  },
+  {
+   "guess": "Cache side channel",
+   "verdict": "fair",
+   "why": "It is a generic attack class, not a named defect, and it belongs to the side-channel category."
+  },
+  {
+   "guess": "Nvidia 12VHPWR melting connector",
+   "verdict": "unclear",
+   "why": "It is a well-known consumer design flaw (connector and mechanics), but it is not in the head or tail, and the 'silicon, solder, battery, mechanics' split does not clearly cover connectors."
+  },
+  {
+   "guess": "Xbox 360 overheating",
+   "verdict": "unclear",
+   "why": "It is the cause of the Red Ring of Death, but it is a generic symptom and the proposal does not say whether it is an alias of RRoD or a separate answer."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Reads it as chip bugs plus security flaws and would type Spectre, Meltdown, Rowhammer and even Heartbleed, which are excluded or software."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as errata and silicon bugs, which fits the tail well, but would still type Rowhammer, Meltdown and Spectre."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Reads it as classic CPU and memory flaws, including microarchitectural vulnerabilities and side channels that the proposal excludes."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Reads it as consumer hardware failures and product defects, which matches the head (RRoD, Bendgate, Antennagate). The 12VHPWR connector is a gap."
+  }
+ ],
+ "issue": "The prompt does not exclude security vulnerabilities, so many players will type Spectre, Meltdown or Rowhammer, which the scope turns away or leaves undefined.",
+ "reword": "Name a famous hardware defect or design flaw (a faulty chip, part or device, not a security attack or software bug)",
+ "rulings": [
+  "Out: speculative-execution and side-channel attacks (Spectre, Meltdown, cache side channels) belong to cpu-side-channel-attack, and the prompt wording should say so.",
+  "Decide on Rowhammer: in as a physical DRAM design flaw, or out as an attack. Recommended: in, accepted under a stated 'DRAM cell-disturbance flaw' rule.",
+  "In: consumer product defects (connectors such as 12VHPWR, overheating, swelling batteries, bending, antenna) if they affected many units; one broken unit does not count.",
+  "In: named chip errata and silicon bugs (FDIV, F00F, Cyrix coma, Cougar Point, Raptor Lake Vmin), with aliases such as 'Intel 6-series SATA bug' and '13th/14th gen instability'.",
+  "Out: pure software bugs (Heartbleed) and system disasters (Therac-25, Ariane 5); generic symptoms count only as aliases of a named incident (Xbox 360 overheating = Red Ring of Death)."
+ ]
+}

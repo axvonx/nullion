@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a Sysinternals tool",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any tool from Microsoft's Sysinternals suite for Windows, the famous ones they've used when debugging a process, file lock, or network issue.",
+   "answers": [
+    "Process Explorer",
+    "Process Monitor",
+    "PsExec",
+    "TCPView",
+    "Autoruns",
+    "Procdump"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any utility from the Sysinternals suite of Windows system administration and diagnostic tools, leaning toward low-level ones for processes, drivers, and memory.",
+   "answers": [
+    "Process Monitor",
+    "Process Explorer",
+    "PsExec",
+    "Autoruns",
+    "RAMMap",
+    "WinObj"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a tool from the Sysinternals suite by Mark Russinovich, known from Windows Internals, for inspecting OS internals like processes, handles, and the registry.",
+   "answers": [
+    "Process Explorer",
+    "Process Monitor",
+    "Autoruns",
+    "PsExec",
+    "VMMap",
+    "Handle"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a Sysinternals utility, the free Microsoft tools used for troubleshooting a PC, finding startup programs, malware, or hardware stress.",
+   "answers": [
+    "Process Explorer",
+    "Autoruns",
+    "TCPView",
+    "Process Monitor",
+    "BgInfo",
+    "RAMMap"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only the most famous or GUI tools (Process Explorer, Process Monitor, Autoruns) count, excluding command-line utilities",
+  "Only PsTools suite members (PsExec, PsList, PsKill, PsInfo, PsLoggedOn, PsService, etc.) count",
+  "Includes legacy or retired tools (e.g. Filemon, Regmon, NewSID, DiskMon) as well as current ones",
+  "Includes Sysinternals tools for other platforms (ProcDump for Linux, Sysmon for Linux)",
+  "Includes Sysinternals-adjacent utilities, such as Windows built-ins (Task Manager, Resource Monitor) or Mark Russinovich's other work",
+  "Spelling or spacing variants are allowed, e.g. 'procexp', 'procmon', 'ps exec', as the executable names rather than the display names"
+ ]
+}

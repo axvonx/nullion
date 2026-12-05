@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a mobile game",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They take it as asking for any popular video game available on phones (iOS/Android), mostly well-known commercial titles, possibly ones built with Unity.",
+   "answers": [
+    "Candy Crush",
+    "Flappy Bird",
+    "Angry Birds",
+    "Clash of Clans",
+    "Pokemon Go",
+    "Among Us"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as a game that runs on a phone, widening to include classic simple phone games like Snake, and not caring about genre or platform store.",
+   "answers": [
+    "Snake",
+    "Angry Birds",
+    "Candy Crush",
+    "Flappy Bird",
+    "Tetris",
+    "Clash of Clans"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They take it as naming any well-known game designed for or popular on smartphones, perhaps including early or classic examples.",
+   "answers": [
+    "Angry Birds",
+    "Flappy Bird",
+    "Candy Crush",
+    "Snake",
+    "Temple Run",
+    "Fruit Ninja"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They read it as any game playable on a mobile device, widening to include big gacha and esports titles and ports, not just casual hits.",
+   "answers": [
+    "Genshin Impact",
+    "PUBG Mobile",
+    "Clash Royale",
+    "Call of Duty Mobile",
+    "Honkai Star Rail",
+    "Brawl Stars"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only games originally made for mobile (excluding ports of PC/console games)",
+  "Only classic feature-phone games such as Snake or Space Impact",
+  "Only currently top-grossing or most-downloaded mobile games",
+  "Mobile as in mobile-first or free-to-play games specifically",
+  "Mobile games on a specific platform, such as iOS App Store only or Google Play only",
+  "Mobile game as a genre label, such as casual or hyper-casual games",
+  "Handheld gaming devices counted as mobile, such as Nintendo Switch or Game Boy titles",
+  "Mobile game as a term for a game framework or engine used for mobile development, such as Unity or Cocos2d"
+ ]
+}

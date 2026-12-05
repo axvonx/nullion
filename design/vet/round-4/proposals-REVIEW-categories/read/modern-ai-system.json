@@ -1,0 +1,66 @@
+{
+ "prompt": "Name an AI system from 2012 on",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any notable AI product or model released since 2012, mostly the modern LLM/chatbot kind, though I'd happily include older ones like Siri.",
+   "answers": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Copilot",
+    "Siri",
+    "Midjourney"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "A named AI system or model since 2012, widening it to include deep learning models and neural network architectures as well as products.",
+   "answers": [
+    "AlexNet",
+    "ChatGPT",
+    "AlphaGo",
+    "TensorFlow",
+    "BERT",
+    "Watson"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "A landmark AI system or model from the deep learning era onward, so I'd lean toward research milestones over consumer products.",
+   "answers": [
+    "AlexNet",
+    "AlphaGo",
+    "GPT-3",
+    "BERT",
+    "ResNet",
+    "AlphaFold"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Any AI product or assistant I've seen or used since 2012, including chatbots, image generators, and game-playing AIs.",
+   "answers": [
+    "ChatGPT",
+    "Siri",
+    "Alexa",
+    "Midjourney",
+    "AlphaGo",
+    "Stable Diffusion"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only generative AI or LLM chatbots (the post-2022 boom), excluding older systems",
+  "Only research models or neural network architectures (AlexNet, ResNet, Transformer), not consumer products",
+  "Only voice or virtual assistants (Siri, Alexa, Google Assistant, Cortana)",
+  "Only game-playing AI systems (AlphaGo, AlphaZero, OpenAI Five, AlphaStar)",
+  "AI systems first released in 2012 specifically, reading 'from 2012 on' as a start year (e.g. Google Now, AlexNet)",
+  "AI frameworks and libraries (TensorFlow, PyTorch, Keras) counted as AI systems",
+  "AI companies or labs (OpenAI, DeepMind, Anthropic) rather than systems",
+  "Image or media generators only (DALL-E, Midjourney, Stable Diffusion, Sora)",
+  "Hardware AI systems such as TPUs, Nvidia DGX, or Tesla Autopilot",
+  "Robotics or autonomous systems (Waymo, Tesla Autopilot, Boston Dynamics Atlas)"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a sound category, but the bare prompt also suggests CMSs, themes, site generators and macro processors; saying 'library' steers players to the engine itself. Template Attribute Language is a specification that engines implement (Chameleon, already banked), not an engine, so it should be trimmed too.",
+ "prompt": "Name a template engine (a library that fills text or HTML templates with data)",
+ "scope_in": [],
+ "scope_out": [
+  "Specifications and attribute languages that engines implement (Template Attribute Language): the implementing engine counts (Chameleon), the spec does not."
+ ],
+ "remove": [
+  "Template Attribute Language"
+ ]
+}

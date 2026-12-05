@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a volunteer computing project",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a BOINC-style project where ordinary people donate spare CPU time to science, likely thinking of the famous ones first and widening to anything crowd-donated.",
+   "answers": [
+    "SETI@home",
+    "Folding@home",
+    "BOINC",
+    "Rosetta@home",
+    "World Community Grid",
+    "Einstein@home"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a distributed computing project that runs on donated idle cycles of volunteers' machines, thinking of the middleware platforms and crunching projects, and possibly including GPU or prime-search efforts.",
+   "answers": [
+    "BOINC",
+    "SETI@home",
+    "Folding@home",
+    "GIMPS",
+    "distributed.net",
+    "Einstein@home"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a volunteer computing (distributed computing) project as covered in textbooks, i.e. a public-resource computing effort, leaning toward classic academic examples.",
+   "answers": [
+    "SETI@home",
+    "BOINC",
+    "Folding@home",
+    "GIMPS",
+    "distributed.net",
+    "Great Internet Mersenne Prime Search"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a project where you let your PC (or GPU) run in the background to help science, narrowing to the ones they have heard of or run themselves, and widening to anything @home.",
+   "answers": [
+    "Folding@home",
+    "SETI@home",
+    "BOINC",
+    "World Community Grid",
+    "Rosetta@home",
+    "Einstein@home"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Volunteer computing in the sense of human volunteers doing tasks, i.e. citizen science or crowdsourcing such as Zooniverse, Galaxy Zoo, or Foldit",
+  "Volunteer-run open source software projects (Linux, Debian, Wikipedia, Mozilla), reading 'volunteer' as unpaid contributors",
+  "Volunteer-run computing infrastructure or networks, such as Tor relays, BitTorrent, or Mastodon instances",
+  "Crowdsourced knowledge or data projects like Wikipedia, OpenStreetMap, or Wikidata",
+  "Cryptocurrency or blockchain mining and node networks where volunteers contribute compute",
+  "Volunteer-contributed compute for AI such as Petals, Hivemind, or LAION-style community efforts",
+  "Platforms and middleware only (BOINC, Condor, XtremWeb) rather than science projects running on them",
+  "Historical or defunct projects only (e.g. SETI@home, which went into hibernation in 2020)",
+  "Volunteer tech work such as civic tech, Code for America, or hackathon volunteering"
+ ]
+}

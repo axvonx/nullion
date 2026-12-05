@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an arcade video game",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any classic coin-op arcade game, and they'd go for the famous ones like Pac-Man, not worrying about the computing angle.",
+   "answers": [
+    "Pac-Man",
+    "Space Invaders",
+    "Donkey Kong",
+    "Asteroids",
+    "Galaga",
+    "Street Fighter II"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a coin-op arcade title, and they'd lean toward early hardware-era classics they associate with discrete logic, 6502/Z80 boards and sprite hardware, so they start with the historically significant ones.",
+   "answers": [
+    "Pong",
+    "Space Invaders",
+    "Pac-Man",
+    "Asteroids",
+    "Galaga",
+    "Donkey Kong"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known arcade game from computing history, and they'd begin with the earliest and most-cited ones, like Pong, and stick to canonical examples.",
+   "answers": [
+    "Pong",
+    "Pac-Man",
+    "Space Invaders",
+    "Asteroids",
+    "Tetris",
+    "Donkey Kong"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any arcade cabinet game, and they'd widen it to include fighters, racers and shooters from the 80s-90s arcade era and MAME-playable titles, going past the obvious ones fairly quickly.",
+   "answers": [
+    "Pac-Man",
+    "Street Fighter II",
+    "Mortal Kombat",
+    "Galaga",
+    "Time Crisis",
+    "Metal Slug"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Arcade-style games on home consoles or phones (arcade genre, e.g., Temple Run, Subway Surfers, Flappy Bird)",
+  "Only games that originated as coin-operated cabinets, excluding home-first titles like Tetris",
+  "Games on the Xbox Live Arcade or Apple Arcade service, since 'arcade' is a platform name",
+  "Games in the arcade racing genre, as opposed to simulation (e.g., Ridge Racer, OutRun)",
+  "Only classic golden-age (1978-1984) arcade games",
+  "Modern arcade games found in present-day amusement venues (e.g., Dance Dance Revolution, claw machines, Skee-Ball)",
+  "Games from an arcade emulator such as MAME, including obscure titles",
+  "Any video game at all, with 'arcade' read loosely as just 'a game'"
+ ]
+}

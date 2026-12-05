@@ -1,0 +1,20 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a sound front-end category, but the bare prompt also invites the firmware and FSM reading, so systems readers' guesses get turned away; saying 'front-end' fixes that. Whole UI frameworks are not state libraries even in front-end terms, so a small trim goes with it, while server-state caches stay because experts do use them as app state stores.",
+ "prompt": "Name a front-end state management library",
+ "scope_in": [
+  "Server-state caches that front-end apps use as their store (TanStack Query, Apollo Client, SWR, Relay, RTK Query).",
+  "State machine libraries built for front-end app state (XState, Robot)."
+ ],
+ "scope_out": [
+  "Back-end, embedded and general-purpose FSM libraries and generators (Boost.Statechart, QP, SMC).",
+  "Whole UI, MVC or MVVM frameworks (Backbone.js, Knockout.js, Cycle.js, Ampersand.js); their dedicated state packages (@cycle/state, ampersand-state) still count."
+ ],
+ "remove": [
+  "Backbone.js",
+  "Knockout.js",
+  "Cycle.js",
+  "Ampersand.js"
+ ]
+}

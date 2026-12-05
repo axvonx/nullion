@@ -1,0 +1,18 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a sound category, but the bare prompt also invites a reverse-engineering reading (Ghidra, IDA Pro) that the Accepts line's mention of binary code encourages; the parenthetical points players at linters, bug finders and verifiers. Two bank entries also fail the 'analyses code' test: rumdl lints Markdown prose and deptry checks dependency declarations.",
+ "prompt": "Name a static code analysis tool (linter, bug finder or verifier)",
+ "scope_in": [
+  "Tools that read compiled bytecode or binaries in order to find bugs or vulnerabilities (Infer on Java bytecode, SpotBugs)."
+ ],
+ "scope_out": [
+  "Reverse-engineering disassemblers and decompilers (Ghidra, IDA Pro, Binary Ninja, radare2) whose purpose is understanding a binary, not finding bugs in it.",
+  "A programming language or its own compiler named as a type checker (TypeScript, tsc); standalone checkers such as mypy, Pyright and Flow stay in.",
+  "Linters for prose or documents rather than code (Markdown, plain text), and tools that only check dependency manifests or declarations."
+ ],
+ "remove": [
+  "rumdl",
+  "deptry"
+ ]
+}

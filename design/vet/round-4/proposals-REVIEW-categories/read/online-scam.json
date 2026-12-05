@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a type of online scam",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asks for a kind of internet fraud or deception aimed at users, like what they see in email, SMS and fake sites; they read it broadly as any scam delivered online, not just security jargon.",
+   "answers": [
+    "phishing",
+    "ransomware",
+    "fake website",
+    "smishing",
+    "nigerian prince",
+    "tech support scam"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for a named attack or fraud type from security, and they lean toward the technical social-engineering side rather than consumer cons.",
+   "answers": [
+    "phishing",
+    "spear phishing",
+    "vishing",
+    "pharming",
+    "ransomware",
+    "man in the middle"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for a textbook-style category of online fraud or social engineering, so they give formal terms from security courses.",
+   "answers": [
+    "phishing",
+    "spear phishing",
+    "pharming",
+    "social engineering",
+    "vishing",
+    "whaling"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for a scam they might meet online or in games and chats, like fake giveaways and account theft, and they widen it to everyday cons.",
+   "answers": [
+    "phishing",
+    "fake giveaway",
+    "romance scam",
+    "nigerian prince",
+    "tech support scam",
+    "free robux"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only email-based scams (phishing variants, advance-fee fraud)",
+  "Narrow: only the formal security-taxonomy names ending in -ishing (phishing, vishing, smishing, whaling)",
+  "Wide: any online crime or attack, including malware, ransomware, DDoS and hacking, not only scams",
+  "Consumer-fraud reading: marketplace, shopping, investment, crypto, romance and job scams",
+  "Game-specific reading: scams in online games, such as trading scams, account trading and fake item giveaways",
+  "Social-media reading: fake accounts, catfishing, impersonation and giveaway scams",
+  "Financial reading: pump and dump, rug pull, Ponzi scheme, crypto and investment fraud"
+ ]
+}

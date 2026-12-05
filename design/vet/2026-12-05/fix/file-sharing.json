@@ -1,0 +1,20 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The P2P scope is a sound category, but the bare prompt invites the cloud, FTP, SMB and send-service reading, so naming peer-to-peer up front fixes most of the mismatch. A light trim then removes three bank entries that are anonymity, web-hosting or streaming layers rather than file sharing.",
+ "prompt": "Name a peer-to-peer file-sharing network or program",
+ "scope_in": [
+  "Peer-to-peer sync and direct device-to-device transfer tools that move files between peers without a central store (Syncthing, Resilio Sync, Warpinator, NitroShare).",
+  "BitTorrent-based clients whose front end streams media while still swarming files peer-to-peer (Popcorn Time)."
+ ],
+ "scope_out": [
+  "Network file systems and OS file sharing: SMB/Samba, NFS, AFP.",
+  "One-off upload/send and file-hosting services: WeTransfer, Mega, MediaFire, RapidShare.",
+  "Anonymity layers, P2P web-hosting platforms and live-streaming engines that are not mainly for sharing files (Bitblinder, ZeroNet, Ace Stream)."
+ ],
+ "remove": [
+  "ZeroNet",
+  "Bitblinder",
+  "Ace Stream"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "prompt": "Name a Go standard library package",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asked for any package from Go's built-in standard library, such as those imported in typical server code, so they lean toward the common web-oriented ones like net/http.",
+   "answers": [
+    "fmt",
+    "net/http",
+    "encoding/json",
+    "os",
+    "io",
+    "context"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asked for any package in Go's standard library, and they lean toward low-level and concurrency-related ones like syscall, sync and unsafe.",
+   "answers": [
+    "os",
+    "syscall",
+    "sync",
+    "unsafe",
+    "io",
+    "runtime"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asked for any package in Go's standard library, and they pick the ones covering classic topics such as strings, sorting, math, data structures and concurrency.",
+   "answers": [
+    "fmt",
+    "sort",
+    "math",
+    "strings",
+    "sync",
+    "container/list"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure what Go's standard library is, but guesses it means the built-in modules that come with the language, so they type the few names they may have glimpsed in code or tutorials.",
+   "answers": [
+    "fmt",
+    "os",
+    "math",
+    "time",
+    "net",
+    "http"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Top-level package names only (e.g. net) versus full import paths including subpackages (e.g. net/http, encoding/json).",
+  "Any Go package at all, including third-party ones such as gin, cobra or gorm, not just the standard library.",
+  "Packages from the golang.org/x extended repositories (x/crypto, x/net), which are maintained by the Go team but are not part of the standard library.",
+  "Internal or vendored standard-library packages, which are not importable by users, counted as part of the standard library."
+ ]
+}

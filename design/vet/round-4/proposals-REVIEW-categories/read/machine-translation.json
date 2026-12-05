@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a machine translation system",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a product or service that automatically translates human languages, like something they'd call via an API or use in a browser; they widen to include LLM-based tools.",
+   "answers": [
+    "Google Translate",
+    "DeepL",
+    "Bing Translator",
+    "ChatGPT",
+    "Amazon Translate",
+    "Microsoft Translator"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a software system that translates between natural languages automatically; they think of well-known open-source and commercial engines and might also wonder about the compiler sense of translation but settle on natural language.",
+   "answers": [
+    "Google Translate",
+    "DeepL",
+    "Moses",
+    "Apertium",
+    "Marian",
+    "OpenNMT"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a historical or research machine translation system or architecture for natural language translation, covering rule-based, statistical and neural approaches.",
+   "answers": [
+    "Google Translate",
+    "Systran",
+    "Moses",
+    "GNMT",
+    "Transformer",
+    "Georgetown-IBM experiment"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a consumer app or website that translates text or speech between languages, and they'd think of what's on their phone or browser.",
+   "answers": [
+    "Google Translate",
+    "DeepL",
+    "Bing Translator",
+    "Google Lens",
+    "ChatGPT",
+    "Babel Fish"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Translation of programming languages or code (compilers, transpilers, cross-assemblers, binary translators like Rosetta or QEMU), reading 'machine' as computer and 'translation' as code translation",
+  "Address translation in machines (MMU, TLB, NAT), reading 'translation system' as memory or network address translation",
+  "Underlying model or architecture families (neural MT, statistical MT, rule-based MT, seq2seq, Transformer) rather than named products",
+  "Hardware or physical devices that translate (handheld translator gadgets like Pocketalk, earbuds with live translation)",
+  "Speech-to-speech or voice translation systems specifically (Skype Translator, SeamlessM4T, Whisper-based)",
+  "Historical systems only (Systran, Georgetown-IBM, Babel Fish, METEO)",
+  "Large language models in general (GPT, Gemini, Claude) as general-purpose systems that can translate"
+ ]
+}

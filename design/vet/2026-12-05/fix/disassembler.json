@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a sound category, but the bare prompt lets players read it as native-only and count debuggers. A short parenthetical that names bytecode and rules out debuggers makes the common reading match the bank. The library and bytecode objections are covered by the scope, so nothing needs trimming.",
+ "prompt": "Name a disassembler or decompiler (for machine code or bytecode; debuggers don't count)",
+ "scope_in": [
+  "Bytecode tools count equally with native ones: JVM, Dalvik, CIL, Python, Lua and BEAM disassemblers and decompilers."
+ ],
+ "scope_out": [
+  "Debuggers named as such, even with a prominent disassembly view: gdb, lldb, OllyDbg, x64dbg, WinDbg."
+ ],
+ "remove": []
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an npm command",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asked for a subcommand of the npm CLI, such as the ones typed daily in a JS project, so they list the common ones first.",
+   "answers": [
+    "npm install",
+    "npm run",
+    "npm start",
+    "npm test",
+    "npm init",
+    "npm publish"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asked for an npm CLI subcommand; they know it only loosely as the Node package manager, so they give the obvious ones and guess at others.",
+   "answers": [
+    "npm install",
+    "npm init",
+    "npm run",
+    "npm update",
+    "npm test",
+    "npm list"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asked for a command of the Node Package Manager CLI, so they name the standard documented subcommands, likely from a tutorial or course.",
+   "answers": [
+    "npm install",
+    "npm init",
+    "npm start",
+    "npm run",
+    "npm update",
+    "npm uninstall"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asked for something typed after npm in a terminal, which they have seen in guides for installing mods, bots or tools; they know only a couple.",
+   "answers": [
+    "npm install",
+    "npm start",
+    "npm run build",
+    "npm init",
+    "npm update",
+    "npm i"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only the bare subcommand word is wanted (install, run, publish) rather than the full 'npm ...' string",
+  "Commands with flags or arguments count, such as npm install -g or npm install --save-dev",
+  "Aliases and short forms count as answers (npm i, npm ci, npm t, npm rm)",
+  "Package-specific commands run through npm, such as npm run build or npx create-react-app",
+  "Commands from the wider Node ecosystem (npx, yarn add, pnpm install) count as npm-related commands",
+  "Lifecycle scripts such as prestart, postinstall or prepublish count as npm commands",
+  "Less common admin commands count (npm audit, npm outdated, npm login, npm whoami, npm config, npm cache, npm link, npm pack, npm dedupe)"
+ ]
+}

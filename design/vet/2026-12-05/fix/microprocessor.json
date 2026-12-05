@@ -1,0 +1,14 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is coherent: chips and named core designs, with brands, SoCs and SKUs excluded. But 'microprocessor' invites the 'CPU I can buy' reading (Core i7, Ryzen, M1). The prompt should name the scope's actual kind and steer players away from brands and model numbers, without widening into an unbounded SKU space.",
+ "prompt": "Name a CPU chip or core design (not a brand or model number)",
+ "scope_in": [
+  "CPU core designs by their core name, including cores used inside SoCs and microcontrollers: Firestorm, Cortex-M3, Golden Cove."
+ ],
+ "scope_out": [
+  "SoC and consumer product names, even when they contain a named core: M1, Apple M2, Snapdragon, Snapdragon 8 Gen 3.",
+  "Brand tiers and buyable models: Core i5, Intel i9, Pentium, Ryzen 5 3600, Ryzen 7 5800X3D."
+ ],
+ "remove": []
+}

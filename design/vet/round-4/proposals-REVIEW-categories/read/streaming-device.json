@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a TV streaming box or media player device",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Consumer streaming sticks and set-top boxes that run apps I might build for, like Roku and Fire TV, widening to anything that plays video on a TV.",
+   "answers": [
+    "Roku",
+    "Chromecast",
+    "Apple TV",
+    "Fire TV Stick",
+    "Nvidia Shield",
+    "Google TV Streamer"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Hardware devices that decode and play streamed media on a TV, which includes set-top boxes and single-board-computer media players, not just retail brands.",
+   "answers": [
+    "Roku",
+    "Apple TV",
+    "Chromecast",
+    "Nvidia Shield",
+    "Raspberry Pi",
+    "Fire Stick"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Well-known consumer devices for streaming video to a TV; I narrow to the big brand names I have seen advertised.",
+   "answers": [
+    "Roku",
+    "Chromecast",
+    "Apple TV",
+    "Amazon Fire Stick",
+    "Nvidia Shield",
+    "Kodi box"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Any box or stick that streams to a TV, widening to consoles and home-theater PCs that double as media players, and including hobbyist Android TV boxes.",
+   "answers": [
+    "Nvidia Shield",
+    "Apple TV",
+    "Roku",
+    "Fire Stick",
+    "Chromecast",
+    "Xbox"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only current, in-production retail products rather than discontinued ones",
+  "Only dedicated streaming devices, excluding game consoles, smart TVs and Blu-ray players",
+  "Wider: anything that plays media, including game consoles (PlayStation, Xbox), smart TVs, Blu-ray players, and DVRs like TiVo",
+  "Software media players or apps (Plex, Kodi, VLC) rather than hardware devices",
+  "Portable media players such as iPod or Zune, reading 'media player device' as music or video players",
+  "Specific model names (Roku Ultra, Fire TV Cube) rather than product lines or brands",
+  "Hobbyist and DIY media centers: Raspberry Pi with Kodi, HTPC, Android TV boxes like Mi Box",
+  "Cable or satellite set-top boxes (Comcast X1, Sky Q, DirecTV)",
+  "Pre-streaming-era devices such as VCR, DVD player, LaserDisc, or Slingbox"
+ ]
+}

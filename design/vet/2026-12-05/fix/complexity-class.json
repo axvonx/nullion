@@ -1,0 +1,19 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a coherent category, but the bare prompt invites the Big-O reading, so a short parenthetical should steer players to theory classes without giving away P or NP. Computability classes with no resource bound (RE, coRE, R, AH, PR) are not complexity classes to a textbook reader, so trim them, and drop #P, which the existing Out line already excludes as a counting class.",
+ "prompt": "Name a complexity class (not Big-O notation)",
+ "scope_in": [],
+ "scope_out": [
+  "Computability classes with no resource bound (RE, coRE, R, the arithmetic hierarchy AH, primitive recursive PR, ALL): they are computability theory, not complexity classes.",
+  "Hardness and completeness labels (NP-complete, NP-hard, PSPACE-complete): they describe a problem's relation to a class and are not classes themselves."
+ ],
+ "remove": [
+  "RE",
+  "coRE",
+  "R",
+  "AH",
+  "PR",
+  "#P"
+ ]
+}

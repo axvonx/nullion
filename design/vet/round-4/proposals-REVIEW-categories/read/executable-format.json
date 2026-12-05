@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an executable file format",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Binary or packaged file types you run or install on a computer or phone, such as .exe or .apk, widened a bit to include scripts and bytecode like .jar.",
+   "answers": [
+    "exe",
+    "apk",
+    "jar",
+    "app",
+    "msi",
+    "bat"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Binary object/program image formats that a loader or bootloader understands, such as ELF or PE, widened to include raw firmware images.",
+   "answers": [
+    "ELF",
+    "PE",
+    "Mach-O",
+    "COFF",
+    "a.out",
+    "hex"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Formal binary formats for compiled programs that an OS loads, such as ELF and PE, narrowed away from scripts and widened a bit to include bytecode like Java class files.",
+   "answers": [
+    "ELF",
+    "PE",
+    "exe",
+    "Mach-O",
+    "a.out",
+    "class"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "File extensions of programs you double-click or install, such as .exe, widened to installers and mobile apps and narrowed to what they meet on PC, Mac and phones.",
+   "answers": [
+    "exe",
+    "msi",
+    "apk",
+    "bat",
+    "dmg",
+    "app"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any file extension that can be run, including scripts such as .sh, .py, .bat, .ps1, .js, .vbs",
+  "Only native machine-code formats loaded directly by an OS, excluding scripts and bytecode",
+  "Platform-specific formats by OS: Windows (.exe, .com, .msi), Linux (ELF), macOS (Mach-O, .app), Android (.apk, .dex)",
+  "Installer or package formats (.msi, .deb, .rpm, .dmg, .apk, .ipa, .AppImage)",
+  "Bytecode or virtual-machine formats (.class, .jar, .pyc, .wasm, .dex)",
+  "Legacy or retro executable formats (.com, MZ, NE, LE, a.out, PRG, XEX, Amiga Hunk, .bin)",
+  "Firmware or flashable image formats (.hex, .elf, .bin, .uf2, .srec)",
+  "Executable and linkable object formats strictly as named standards (ELF, PE/COFF, Mach-O)"
+ ]
+}

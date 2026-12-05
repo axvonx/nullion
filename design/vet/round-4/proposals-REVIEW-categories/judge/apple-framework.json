@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Cocoa",
+   "verdict": "unclear",
+   "why": "Cocoa is Apple's umbrella API layer (Cocoa.framework on macOS) and is the first word a textbook reader types, but the proposal never says whether umbrella or brand names count."
+  },
+  {
+   "guess": "MLX",
+   "verdict": "unclear",
+   "why": "MLX is an Apple-published open-source ML framework outside the developer.apple.com documentation index, so the stated source does not settle it."
+  },
+  {
+   "guess": "Darwin",
+   "verdict": "unclear",
+   "why": "Darwin is the OS core, not a framework, though a Darwin module exists. The proposal does not rule on OS or kernel names."
+  },
+  {
+   "guess": "Swift",
+   "verdict": "fair",
+   "why": "It is a programming language, not a framework."
+  },
+  {
+   "guess": "Xcode",
+   "verdict": "fair",
+   "why": "It is an IDE or tool, not a framework."
+  },
+  {
+   "guess": "Swift Package Manager",
+   "verdict": "fair",
+   "why": "It is a build and dependency tool, not a framework."
+  },
+  {
+   "guess": "App Tracking Transparency",
+   "verdict": "fair",
+   "why": "It is a policy and feature name. The AppTrackingTransparency framework exists, but the policy reading is a different question."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Types the head list, plus Combine, which the documentation index source would cover."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans to low-level frameworks (Core Foundation, IOKit, Accelerate, Core Bluetooth), all inside the scope if the index is accepted."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Also types Cocoa, an umbrella or brand name the proposal does not settle."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Gravitates to graphics, games, AR and ML frameworks (Metal, ARKit, SpriteKit, GameKit), all in scope."
+  }
+ ],
+ "issue": "The prompt reads as current developer SDK frameworks, but the tail mixes in historic Toolbox-era names (QuickDraw, Carbon, QuickTime) and non-framework technologies (Bonjour, GCD), while umbrella names like Cocoa and non-index projects like MLX are unaddressed.",
+ "reword": "Name an Apple framework or API (current or historic)",
+ "rulings": [
+  "In: any framework listed in Apple's current developer documentation technology index, including low-level ones (Core Foundation, IOKit, Accelerate, Core Bluetooth) and newer ones (Combine, Foundation Models, Create ML).",
+  "In: historic Apple frameworks and toolbox APIs from the Documentation Archive (Carbon, QuickTime, QuickDraw), accepted as answers even though the prompt does not say 'historic'.",
+  "In: Cocoa, as the umbrella framework and brand name for Foundation, AppKit and Core Data.",
+  "Out: programming languages, IDEs and build tools (Swift, Objective-C, Xcode, Swift Package Manager) and non-software 'frameworks' such as policies.",
+  "Decide on Bonjour, GCD, Darwin and Apple's open-source projects (MLX, swift-nio): accept named technologies with a public API, reject OS and kernel names, and list the ruling explicitly."
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope's feature-name category is sound, but both the prompt and the Accepts line invite raw CONFIG_ symbols, and six CONFIG_ spellings sit in the bank against the spec. Reword the prompt and Accepts line around features, map CONFIG_ spellings of in-scope features to the feature, and drop the CONFIG_ bank entries; removed historical options and protocol families stay because the spec explicitly allows them.",
+ "prompt": "Name a Linux kernel feature you can turn on or off at build time (e.g. a filesystem, protocol or subsystem)",
+ "scope_in": [
+  "A CONFIG_ symbol typed for an in-scope feature scores as that feature, not as its own answer (CONFIG_NAMESPACES scores as namespaces, CONFIG_CGROUPS as cgroups, CONFIG_BPF as BPF, CONFIG_NUMA as NUMA, CONFIG_SMP as SMP)."
+ ],
+ "scope_out": [
+  "Umbrella gate symbols, build options and value choices, even when typed as CONFIG_ symbols (CONFIG_NET, CONFIG_DEBUG_KERNEL, CONFIG_DEBUG_INFO, CONFIG_HZ, CONFIG_HZ_1000)."
+ ],
+ "remove": [
+  "CONFIG_SMP",
+  "CONFIG_MODULES",
+  "CONFIG_PRINTK",
+  "CONFIG_PREEMPT_RT",
+  "CONFIG_TRANSPARENT_HUGEPAGE",
+  "CONFIG_LOCKDEP"
+ ]
+}

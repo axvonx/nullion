@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a discontinued Microsoft product",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any Microsoft software product or service that has been retired, with a lean toward developer-facing and browser things like Internet Explorer, Silverlight, and Visual Basic 6; they widen it to consumer software too.",
+   "answers": [
+    "Internet Explorer",
+    "Silverlight",
+    "Windows Phone",
+    "Skype",
+    "Visual Basic 6",
+    "Microsoft Edge Legacy"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Any retired Microsoft product, software or hardware, with a lean toward operating systems and platforms like Windows versions, Windows CE and Windows Phone, and they readily include hardware such as Zune and Surface variants.",
+   "answers": [
+    "Windows Phone",
+    "Windows CE",
+    "Windows XP",
+    "Windows 7",
+    "Zune",
+    "Windows Vista"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "A Microsoft software product that has been formally retired, mostly operating systems and classic software like MS-DOS, Windows 95, and Visual Basic, and they narrow it to well-known historical ones.",
+   "answers": [
+    "MS-DOS",
+    "Windows XP",
+    "Internet Explorer",
+    "Windows 95",
+    "Visual Basic",
+    "Windows Vista"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Any Microsoft consumer product that was shut down, with emphasis on gaming and hardware such as Xbox 360, Kinect, and Zune, and they widen it to include apps and services like MSN Messenger.",
+   "answers": [
+    "Kinect",
+    "Zune",
+    "Xbox 360",
+    "Internet Explorer",
+    "Windows Phone",
+    "MSN Messenger"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only Windows versions that are out of support (Windows XP, Vista, 7, 8)",
+  "Only hardware products (Zune, Kinect, Surface RT, Lumia, Xbox 360)",
+  "Only products that were completely cancelled with no successor, excluding renamed or rebranded ones (e.g. Internet Explorer replaced by Edge, Windows Live Messenger replaced by Skype)",
+  "Only online services and apps that have been shut down (MSN Messenger, Encarta, Groove Music, Skype)",
+  "Only developer tools and frameworks (Silverlight, Visual Basic 6, Visual J++, Visual SourceSafe)",
+  "Only Office and productivity software (Clippy and Office Assistant, FrontPage, Publisher, Encarta, Microsoft Works)",
+  "Only games and game franchises (Microsoft Flight Simulator older versions, Age of Empires spin-offs, Halo Wars)",
+  "Only products discontinued recently, within the last few years (Skype, Internet Explorer, Windows Phone)"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a Windows system file",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a well-known file that is part of Windows itself, likely a core DLL or EXE or a file in System32, though a dev might also think of config files like the hosts file.",
+   "answers": [
+    "kernel32.dll",
+    "ntdll.dll",
+    "explorer.exe",
+    "hosts",
+    "cmd.exe",
+    "registry"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a core OS component file, kernel, driver, boot or registry hive file, mostly in System32 or the boot partition, and they widen it to include boot and driver files.",
+   "answers": [
+    "ntoskrnl.exe",
+    "hal.dll",
+    "ntdll.dll",
+    "bootmgr",
+    "pagefile.sys",
+    "SYSTEM"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a classic OS-level file that textbooks mention for Windows, such as the kernel image, virtual memory files or registry hives, and they widen it to anything shipped with the OS.",
+   "answers": [
+    "ntoskrnl.exe",
+    "pagefile.sys",
+    "kernel32.dll",
+    "hal.dll",
+    "registry",
+    "ntdll.dll"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a file in the Windows folder or System32 that people warn you not to delete, and they narrow it to famous files and the jokes about deleting them.",
+   "answers": [
+    "system32",
+    "pagefile.sys",
+    "hiberfil.sys",
+    "explorer.exe",
+    "dxdiag",
+    "task manager"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only files with the .sys extension (pagefile.sys, hiberfil.sys, swapfile.sys), i.e. system-attribute files.",
+  "Only DLLs, as in the shared libraries that make up the Windows API.",
+  "Files with the hidden and system attributes set, such as pagefile.sys, hiberfil.sys, and desktop.ini.",
+  "Only files in the C:\\Windows\\System32 directory.",
+  "Boot-related files only, such as bootmgr, BCD, winload.exe.",
+  "Registry hive files such as SAM, SYSTEM, SOFTWARE, NTUSER.DAT.",
+  "Any Windows executable or built-in program, including notepad.exe, regedit.exe, taskmgr.exe, and calc.exe.",
+  "Legacy or DOS-era Windows files such as win.ini, system.ini, autoexec.bat, config.sys, io.sys, and msdos.sys.",
+  "Configuration files only, such as the hosts file or the registry.",
+  "Windows log or event files such as .evtx, setupapi.log, and CBS.log.",
+  "Name a file that is the system folder itself (System32 or the Windows directory), reading 'system file' as including folders."
+ ]
+}

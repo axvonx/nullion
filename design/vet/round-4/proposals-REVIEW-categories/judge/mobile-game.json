@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Among Us",
+   "verdict": "unclear",
+   "why": "Cross-platform (PC origin, hugely popular on phones); the proposal's 'released on phones' rule is only a risk note, not a stated In/Out line."
+  },
+  {
+   "guess": "Tetris",
+   "verdict": "unclear",
+   "why": "Classic console/handheld game with many official mobile versions; the proposal does not say whether ports of non-mobile-origin games count."
+  },
+  {
+   "guess": "Genshin Impact",
+   "verdict": "scope-out",
+   "why": "Released on iOS/Android and among the top-grossing mobile games, but the source (best-selling mobile games, iOS/Android categories) and 'everyday' framing may omit gacha/multiplatform titles; players would feel cheated."
+  },
+  {
+   "guess": "PUBG Mobile",
+   "verdict": "scope-out",
+   "why": "A mobile-native title and one of the best-selling mobile games, yet it is absent from the draft head/tail and could be turned away as an esports or port title."
+  },
+  {
+   "guess": "Call of Duty Mobile",
+   "verdict": "unclear",
+   "why": "Made for mobile but based on a console franchise; the proposal does not say whether franchise spin-offs count."
+  },
+  {
+   "guess": "Clash Royale",
+   "verdict": "scope-out",
+   "why": "Mobile-native hit from the same publisher as Clash of Clans; a sensible reading includes it, and the ~400 answers should cover it."
+  },
+  {
+   "guess": "Brawl Stars",
+   "verdict": "scope-out",
+   "why": "Mobile-native, widely downloaded; a sensible reading includes it and the player would feel cheated if rejected."
+  },
+  {
+   "guess": "Honkai Star Rail",
+   "verdict": "unclear",
+   "why": "Multiplatform (PC/mobile) gacha game; the proposal does not say whether cross-platform releases count or how obscure titles are bounded."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Popular commercial phone games; fits the proposal's core, though it wanders toward cross-platform titles like Among Us."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes feature-phone classics like Snake, which the proposal covers, but also Tetris, a non-mobile-origin game."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Mix of classic and smartphone hits, aligning with the proposal's Nokia-to-now span."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Leans to current gacha, battle-royale and ports, which the proposal's classic and casual-hit examples do not cover."
+  }
+ ],
+ "issue": "The prompt is open about era and origin, so players type current gacha, esports and port titles that the proposal's casual-hit and Nokia-to-now scope does not clearly accept.",
+ "reword": "Name a game that was released for phones (feature phone, iOS or Android), including ports",
+ "rulings": [
+  "In: games released on iOS, Android or bundled with feature phones, including Snake and Space Impact, regardless of genre or monetization.",
+  "In: mobile-native hits of any era, including current gacha and shooter titles (Genshin Impact, PUBG Mobile, Clash Royale, Brawl Stars).",
+  "In: cross-platform games with an official iOS/Android release (Among Us, Tetris, Plants vs. Zombies).",
+  "In: official mobile editions of console or PC franchises (Call of Duty Mobile, Pokémon Go).",
+  "Out: handheld console games (Game Boy, Switch), engines such as Unity, and genre labels such as hyper-casual."
+ ]
+}

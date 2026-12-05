@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Babbage Difference Engine",
+   "verdict": "unclear",
+   "why": "A sensible reading includes it (Wikipedia files it under mechanical calculators), but the proposal never names it. The spec must say whether Babbage's engines count."
+  },
+  {
+   "guess": "Analytical Engine",
+   "verdict": "unclear",
+   "why": "It is a never-built, general-purpose mechanical computer, neither analog nor strictly a calculator. Textbook players will type it, and the proposal does not rule on it."
+  },
+  {
+   "guess": "Leibniz wheel",
+   "verdict": "scope-out",
+   "why": "The Leibniz Stepped Reckoner is a classic mechanical calculator, so players will feel cheated if it is rejected. The listed head and tail do not cover it, so it needs an alias or entry."
+  },
+  {
+   "guess": "Enigma",
+   "verdict": "fair",
+   "why": "It is an electromechanical cipher machine, not a calculating or analog computing device."
+  },
+  {
+   "guess": "mechanical calculator",
+   "verdict": "fair",
+   "why": "It is a generic category, not a specific named machine. Only named devices should be accepted."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads it as historical non-electronic calculating machines including the abacus, which the proposal covers. They also expect Babbage's engines, which the proposal leaves unclear."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes electronic op-amp analog computers, while the proposal leans on pre-WWII mechanical and hydraulic machines. Differential analyzer, slide rule, Curta and abacus all match."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Centres on the Babbage and Pascal lineage (Difference Engine, Analytical Engine, Leibniz), which the proposal does not name."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Reads it as any cool old gadget and would type Enigma or the generic 'mechanical calculator', neither of which should be accepted."
+  }
+ ],
+ "issue": "The prompt joins 'analog computer' and 'mechanical calculating device' without bounding the era or saying whether Babbage's engines, electromechanical machines and electronic analog computers count, and the overlap with the pending calculator category is unresolved.",
+ "reword": "Name a historical analog computer or mechanical calculating device (pre-electronic), such as a slide rule or the Antikythera mechanism.",
+ "rulings": [
+  "In: Babbage's Difference Engine and Analytical Engine, plus the Leibniz Stepped Reckoner / Leibniz wheel, as mechanical calculating machines (including designs never completed).",
+  "In: spelling variants and aliases (differential analyzer/analyser, Stepped Reckoner, Pascal's calculator for Pascaline).",
+  "Out: electromechanical or relay machines such as the Harvard Mark I and Z1, and cipher machines such as Enigma.",
+  "Out: generic device categories (mechanical calculator, cash register, odometer, adding machine). Only specific named machines count.",
+  "In: mechanical or hydraulic analog machines such as the Norden bombsight and MONIAC. Electronic analog computers (Heathkit EC-1, EAI PACE) are accepted only if listed explicitly."
+ ]
+}

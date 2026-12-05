@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a video game company",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any company that makes or publishes video games, widening it to big publishers and platform holders like Microsoft or Sony, and not narrowing to computing-specific firms.",
+   "answers": [
+    "Nintendo",
+    "Epic Games",
+    "Valve",
+    "EA",
+    "Ubisoft",
+    "Activision"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a company in the games industry, leaning toward console makers and engine or hardware-adjacent firms, so platform holders come to mind before pure studios.",
+   "answers": [
+    "Nintendo",
+    "Sony",
+    "Valve",
+    "Microsoft",
+    "Sega",
+    "Atari"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a company that makes video games, recalling historically notable firms from computing history and textbooks, such as early arcade and console pioneers.",
+   "answers": [
+    "Atari",
+    "Nintendo",
+    "id Software",
+    "Sega",
+    "Valve",
+    "Blizzard"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any studio or publisher whose games they play, widening to indie and well-known studios and not just platform holders.",
+   "answers": [
+    "Nintendo",
+    "Rockstar",
+    "Valve",
+    "Bethesda",
+    "CD Projekt Red",
+    "Capcom"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only platform holders or console makers (Nintendo, Sony, Microsoft)",
+  "Only publishers, not developers (EA, Activision, Ubisoft)",
+  "Only developer studios, such as FromSoftware or Naughty Dog",
+  "Only classic or retro-era companies (Atari, Sega, Midway)",
+  "Mobile game companies (Supercell, King, Zynga)",
+  "Hardware or peripheral makers tied to gaming (Nvidia, Razer, Logitech)",
+  "Engine or middleware companies (Unity, Epic Games)",
+  "Any company currently existing, vs. including defunct ones (Atari, Westwood, 3dfx)",
+  "Any company that has ever made a game, including non-game firms (Microsoft, Google, Tencent)"
+ ]
+}

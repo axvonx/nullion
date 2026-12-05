@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a system alert sound",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Names of the built-in notification/alert sounds on an operating system, like the default beeps and dings on Windows, macOS, Android or iOS.",
+   "answers": [
+    "ding",
+    "Glass",
+    "Ping",
+    "Tink",
+    "notification",
+    "beep"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "The audible signal a machine makes for an alert, such as the BIOS/POST beep or the terminal bell (BEL), rather than a named sound file.",
+   "answers": [
+    "beep",
+    "BEL",
+    "POST beep",
+    "system bell",
+    "buzzer",
+    "chime"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "The classic alert sound a system emits for errors or attention, such as the terminal bell character or the system beep, leaning toward the generic term.",
+   "answers": [
+    "beep",
+    "bell",
+    "BEL",
+    "\\a",
+    "chime",
+    "ding"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Named default alert sounds from operating systems the player has used, such as Windows' error ding or the Mac's startup chime and alert tones.",
+   "answers": [
+    "Windows error sound",
+    "Ping",
+    "Glass",
+    "chime",
+    "Hero",
+    "Sosumi"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Names of the specific alert sound files shipped with macOS (Basso, Blow, Bottle, Frog, Funk, Glass, Hero, Morse, Ping, Pop, Purr, Sosumi, Submarine, Tink).",
+  "Windows system sound scheme events (Default Beep, Critical Stop, Exclamation, Asterisk, Windows Ding, Notify).",
+  "Sound types or generic descriptors (beep, ding, chime, buzz, bell) rather than named files.",
+  "The ASCII BEL character (0x07) and terminal bell, as a programming/control-character answer.",
+  "PC speaker or BIOS POST beep codes (one short beep, long-short patterns) as hardware diagnostics.",
+  "Mobile ringtones and notification tones on Android or iOS (Tri-tone, Note, Chime, Pixie Dust).",
+  "Linux desktop sound theme event names (bell, complete, dialog-error, message-new-instant, freedesktop theme names).",
+  "Startup and shutdown sounds, such as the Mac chime and Windows 95 startup, if read as system sounds generally.",
+  "Sound alert commands or APIs (MessageBeep, NSBeep, afplay, paplay, tput bel, echo -e '\\a')."
+ ]
+}

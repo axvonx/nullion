@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a piece of vaporware",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any famous software or product announced but never shipped, so they lean toward software and web products, widening to well-known tech products in general.",
+   "answers": [
+    "Duke Nukem Forever",
+    "Windows Longhorn",
+    "Google Glass",
+    "Copland",
+    "Project Xanadu",
+    "Chandler"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "A hardware or low-level system product announced with fanfare but never delivered, which they read as including chips, devices and operating systems.",
+   "answers": [
+    "Duke Nukem Forever",
+    "Copland",
+    "Itanium",
+    "Project Ara",
+    "Phantom console",
+    "Transmeta Crusoe"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "The classic term for software or systems announced long before release and possibly never delivered, so they think of historic and academic examples.",
+   "answers": [
+    "Duke Nukem Forever",
+    "Xanadu",
+    "Copland",
+    "Longhorn",
+    "Hurd",
+    "Chandler"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A game or gadget that was hyped and promised but never came out, so they narrow it mostly to video games and consoles.",
+   "answers": [
+    "Duke Nukem Forever",
+    "Phantom",
+    "Half-Life 3",
+    "Star Citizen",
+    "Team Fortress 2 sequel",
+    "Daikatana"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only software, excluding hardware and physical products",
+  "Only video games",
+  "Only products that never shipped at all, excluding ones delayed but eventually released like Duke Nukem Forever",
+  "Any hyped announcement that never materialised, including non-product ones like promised features or standards",
+  "Only well-known historical examples from the 1990s and 2000s",
+  "Any product that was announced and later cancelled, including phones or consumer gadgets"
+ ]
+}

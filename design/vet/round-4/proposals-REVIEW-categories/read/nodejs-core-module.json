@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a Node.js core module",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "They believe it asks for any built-in module that ships with Node.js and can be required or imported without npm install, so they list the common ones like fs and path.",
+   "answers": [
+    "fs",
+    "path",
+    "http",
+    "os",
+    "events",
+    "crypto"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "They read it as built-in Node.js modules that wrap low-level OS facilities, so they lean toward I/O, process and networking modules rather than web-facing ones.",
+   "answers": [
+    "fs",
+    "os",
+    "child_process",
+    "net",
+    "stream",
+    "buffer"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "They take it as the standard library modules documented in the Node.js API docs, and they guess the ones they have seen in tutorials or course examples.",
+   "answers": [
+    "fs",
+    "http",
+    "path",
+    "events",
+    "util",
+    "stream"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They are unsure what a core module is and guess it means the built-in pieces of Node.js, so they type the few names they recognise from installing tools or bots.",
+   "answers": [
+    "fs",
+    "http",
+    "express",
+    "path",
+    "os",
+    "npm"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any popular Node.js module or package, including third-party npm packages such as express, lodash or react",
+  "Only modules that need an explicit require/import, excluding globals like process, Buffer and console",
+  "Modules with the node: prefix, such as node:fs or node:test",
+  "Modules in the Node.js source tree, including internal ones that are not public (internal/*, v8 bindings)",
+  "Core modules of a specific Node.js version, including deprecated ones such as punycode, sys or domain",
+  "Modules in the sense of the module system itself, such as CommonJS or ES modules, rather than named built-ins"
+ ]
+}

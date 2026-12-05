@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a software company, current or defunct",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any well-known tech company, mostly big names in web, cloud and app software, and probably including big tech generally.",
+   "answers": [
+    "Google",
+    "Microsoft",
+    "Meta",
+    "Amazon",
+    "Apple",
+    "Adobe"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a company that makes software, which they widen to include firms in systems, OS, compiler and chip-adjacent software, and they lean toward infrastructure vendors rather than consumer apps.",
+   "answers": [
+    "Microsoft",
+    "Red Hat",
+    "Oracle",
+    "IBM",
+    "Wind River",
+    "Canonical"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a software company, and the 'defunct' hint makes them think of historic firms, so they mix giants with famous dead ones from computing history.",
+   "answers": [
+    "Microsoft",
+    "Netscape",
+    "Borland",
+    "Sun Microsystems",
+    "Oracle",
+    "Digital Research"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a company whose products are software, and they narrow it to game developers, publishers, and platforms along with big consumer software names.",
+   "answers": [
+    "Valve",
+    "Microsoft",
+    "EA",
+    "Ubisoft",
+    "Activision",
+    "Blizzard"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only pure-play software makers, excluding hardware/internet giants like Apple, Amazon, Google, Meta",
+  "Only defunct companies (reading 'current or defunct' as emphasizing dead ones)",
+  "Only enterprise/B2B software companies (SAP, Oracle, Salesforce)",
+  "Only video game companies (software as games)",
+  "Only operating system or platform vendors",
+  "Any tech company, including hardware makers like Intel, Nvidia, Samsung",
+  "Startups or SaaS companies (Slack, Zoom, Stripe, Atlassian)",
+  "Open-source organizations or projects treated as companies (Mozilla, Canonical, Red Hat)"
+ ]
+}

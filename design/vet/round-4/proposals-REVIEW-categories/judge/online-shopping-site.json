@@ -1,0 +1,81 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "walmart",
+   "verdict": "scope-out",
+   "why": "Walmart.com is a major online shop, but the proposal only lists pure-online marketplaces and sellers, so omnichannel big-box retailers are unaddressed and likely to be turned away."
+  },
+  {
+   "guess": "target",
+   "verdict": "scope-out",
+   "why": "Same as Walmart: Target.com is a mainstream online shop, but the scope doesn't say whether brick-and-mortar chains' sites count."
+  },
+  {
+   "guess": "best buy",
+   "verdict": "scope-out",
+   "why": "A well-known online electronics retailer. It is excluded only if the scope limits answers to online-native shops, and players would feel cheated."
+  },
+  {
+   "guess": "alibaba",
+   "verdict": "unclear",
+   "why": "It is a major marketplace (B2B/wholesale) and is absent from the head and tail lists. Nothing says whether B2B marketplaces count."
+  },
+  {
+   "guess": "digikey",
+   "verdict": "unclear",
+   "why": "It is an electronics-component distributor with an online storefront. The proposal doesn't say whether specialty or B2B retailers count, though Newegg's inclusion suggests tech retailers do."
+  },
+  {
+   "guess": "mouser",
+   "verdict": "unclear",
+   "why": "Same as Digi-Key: a component distributor, and the scope is silent on niche, B2B-leaning sellers."
+  },
+  {
+   "guess": "steam",
+   "verdict": "unclear",
+   "why": "It is a digital storefront for games. The proposal doesn't say whether software or game stores count as shopping sites."
+  },
+  {
+   "guess": "g2a",
+   "verdict": "unclear",
+   "why": "It is a game-key marketplace, a grey-market niche. It is unclear whether digital-key resellers count."
+  },
+  {
+   "guess": "shopify",
+   "verdict": "fair",
+   "why": "Shopify is a store-building platform rather than a shop. It is a plausible slip, but it is outside the proposal's intent unless the scope explicitly admits platforms."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Would include e-commerce platforms (Shopify) and big-box retailers' sites (Walmart) beyond the marketplace-focused proposal."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Leans toward electronics and component suppliers (Digi-Key, Mouser), which the proposal's Newegg only partly covers."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Reads it as any well-known online retailer, so Walmart and Target come to mind. Alibaba is textbook-classic but absent from the lists."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Would add digital game storefronts (Steam, G2A) and big electronics chains (Best Buy) to the pure marketplace set."
+  }
+ ],
+ "issue": "The prompt is open-ended, so players will type big-box retailers, electronics distributors, digital game stores and store-builder platforms that the proposal's marketplace-flavoured scope never rules on.",
+ "reword": "Name an online store or marketplace where you can buy goods",
+ "rulings": [
+  "In: any website or app whose main business is selling goods to consumers online, including general marketplaces, regional giants, and defunct dot-com shops (Webvan, Pets.com).",
+  "In: online storefronts of big retail chains (Walmart, Target, Best Buy) and specialty or tech retailers (Newegg, Digi-Key, Mouser, B&H, Chewy), accepted by brand name.",
+  "In: Alibaba and other B2B or wholesale marketplaces.",
+  "Out: store-building platforms and software (Shopify, WooCommerce, Magento), price-comparison or deal aggregators, and payment systems.",
+  "Decide explicitly on digital game and app stores (Steam, G2A, App Store); recommended In for Steam and other first-party storefronts and Out for grey-market key resellers."
+ ]
+}

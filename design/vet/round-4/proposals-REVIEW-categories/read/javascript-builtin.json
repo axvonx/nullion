@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a JavaScript built-in",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asked for any standard global object, function, or method that ships with the JS language or runtime without imports; would think of built-in objects and methods like Array and JSON, widening to browser APIs such as fetch and console.",
+   "answers": [
+    "Array",
+    "Object",
+    "JSON",
+    "Promise",
+    "Map",
+    "parseInt"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Unsure whether this means language-spec global objects or built-in functions; picks the obvious core types and Math, not leaning on browser or Node specifics.",
+   "answers": [
+    "Math",
+    "Array",
+    "String",
+    "Object",
+    "Number",
+    "Date"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asked for a standard built-in object from the ECMAScript spec (global objects), so names constructors and namespace objects such as Array, Object, Function, Symbol, Math.",
+   "answers": [
+    "Array",
+    "Object",
+    "Function",
+    "Symbol",
+    "Math",
+    "Promise"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Vaguely knows JavaScript runs in browsers and has seen a few function names; narrows to things like alert, console.log, or Math functions they have seen in tutorials or mods.",
+   "answers": [
+    "alert",
+    "console.log",
+    "Math",
+    "Array",
+    "String",
+    "JSON"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Built-in methods on prototypes, such as map, push, filter, forEach, toString",
+  "Built-in global functions only, such as parseInt, eval, setTimeout, isNaN",
+  "Primitive data types, such as string, number, boolean, undefined, null, symbol, bigint",
+  "Browser or Web APIs supplied by the host, such as document, window, fetch, localStorage",
+  "Node.js built-in modules, such as fs, path, http, os",
+  "Keywords or operators built into the language, such as typeof, let, new, async",
+  "Built-in error types, such as TypeError, RangeError, SyntaxError",
+  "Global value properties, such as NaN, Infinity, undefined, globalThis"
+ ]
+}

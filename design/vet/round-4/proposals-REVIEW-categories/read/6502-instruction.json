@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a 6502 instruction",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any assembly mnemonic from the old 6502 CPU (Apple II/NES chip); they vaguely recall it resembles other assembly and would guess generic ones like load, store, jump.",
+   "answers": [
+    "LDA",
+    "JMP",
+    "STA",
+    "NOP",
+    "ADC",
+    "BRK"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an official documented 6502 opcode mnemonic, possibly including less common ones, and would likely avoid undocumented illegal opcodes unless going for rarity.",
+   "answers": [
+    "LDA",
+    "STA",
+    "JSR",
+    "RTS",
+    "BNE",
+    "INX"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name one of the 56 official 6502 instruction mnemonics, thinking of the canonical set of load/store, arithmetic, branch and stack operations.",
+   "answers": [
+    "LDA",
+    "ADC",
+    "JMP",
+    "STA",
+    "AND",
+    "CMP"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an instruction for the chip in the NES, C64 and Apple II, recalling retro-hacking or emulator material, and perhaps including cheat-code or illegal opcodes like LAX.",
+   "answers": [
+    "LDA",
+    "NOP",
+    "JMP",
+    "STA",
+    "BRK",
+    "LDX"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only official documented mnemonics count, excluding undocumented/illegal opcodes such as LAX, SAX, DCP, SLO",
+  "Numeric opcode bytes (e.g. $A9, $EA) rather than mnemonics",
+  "Full instruction with addressing mode or operand (e.g. LDA #$00, JMP ($FFFC))",
+  "Variants from successors, such as 65C02 (BRA, STZ, PHX, PHY) or 65816 (REP, SEP, XBA)",
+  "Any instruction in the 6502 family, including the 6510 (C64) and 2A03 (NES) chips",
+  "Addressing modes counted as instructions (immediate, zero page, indirect)",
+  "Assembler directives or pseudo-ops (.org, .byte, .word) as part of 6502 assembly source"
+ ]
+}

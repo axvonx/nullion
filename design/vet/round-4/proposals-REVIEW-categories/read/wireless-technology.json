@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a wireless technology (not cellular)",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any common wireless networking or connectivity standard they use or know of day to day, excluding mobile phone networks like 4G/5G.",
+   "answers": [
+    "WiFi",
+    "Bluetooth",
+    "NFC",
+    "Zigbee",
+    "AirDrop",
+    "LoRa"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "A short-range or low-power radio protocol or standard used in devices and embedded systems, with cellular explicitly excluded; they widen it to include any RF link or standard.",
+   "answers": [
+    "Bluetooth",
+    "WiFi",
+    "Zigbee",
+    "LoRa",
+    "NFC",
+    "Thread"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "A named wireless networking standard from the networking course, such as IEEE 802.11 or 802.15, rather than cellular generations.",
+   "answers": [
+    "802.11",
+    "WiFi",
+    "Bluetooth",
+    "WiMAX",
+    "Zigbee",
+    "RFID"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Any wireless thing they use with gadgets, consoles and a smart home, so they widen it to include wireless links beyond networking standards.",
+   "answers": [
+    "Bluetooth",
+    "WiFi",
+    "NFC",
+    "2.4GHz",
+    "Zigbee",
+    "Z-Wave"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any radio or wireless communication medium in general, including broadcast radio, TV and AM/FM",
+  "Wireless products or brands rather than standards, such as AirPlay, Chromecast, Miracast or AirDrop",
+  "Wireless charging technology such as Qi",
+  "Non-radio wireless like infrared (IrDA) or free-space optical Li-Fi",
+  "Satellite communication or GPS, and other long-range wireless like microwave links or Starlink",
+  "Narrower reading limited to short-range or personal-area protocols (Bluetooth, NFC, Zigbee)",
+  "Narrower reading limited to Wi-Fi generations or IEEE 802.11 variants (802.11ac, Wi-Fi 6)",
+  "Wireless in the sense of wireless peripherals, such as a wireless mouse or keyboard dongle",
+  "Legacy or historical wireless technology such as telegraph, packet radio, or AM/FM radio",
+  "Cellular-adjacent low-power wide-area networks like NB-IoT or LTE-M, which a player may consider non-cellular or cellular"
+ ]
+}

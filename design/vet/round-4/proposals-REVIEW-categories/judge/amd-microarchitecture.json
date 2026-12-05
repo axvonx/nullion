@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Zen 3",
+   "verdict": "unclear",
+   "why": "Head lists Zen, Zen 2, Zen 4 but not Zen 3 or Zen 5; the proposal doesn't say whether every numbered Zen generation is accepted (Zen 5c in the tail implies yes), so the spec must state it."
+  },
+  {
+   "guess": "Zen 5",
+   "verdict": "unclear",
+   "why": "Same as Zen 3: numbered generations are implied by Zen 5c in the tail but not stated; Zen 5 is also recent and must not be dropped."
+  },
+  {
+   "guess": "RDNA",
+   "verdict": "scope-out",
+   "why": "Risks line routes GPU architectures to gpu-microarchitecture, but the prompt says only 'AMD microarchitecture' and 3 of 4 players type RDNA/GCN; players will feel cheated if rejected."
+  },
+  {
+   "guess": "RDNA 2",
+   "verdict": "scope-out",
+   "why": "GPU microarchitecture excluded by the proposal, yet the prompt does not say CPU; a sensible reading includes it."
+  },
+  {
+   "guess": "RDNA 3",
+   "verdict": "scope-out",
+   "why": "Same GPU exclusion; the prompt gives no CPU-only signal."
+  },
+  {
+   "guess": "GCN",
+   "verdict": "scope-out",
+   "why": "GPU architecture excluded by scope despite the unqualified prompt."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Expects mainly Zen generations but would also type RDNA; the proposal is CPU-only and includes many older and die-level names they did not consider."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Reads it as CPU, GPU and compute lines; the proposal excludes GPU and compute architectures."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Expects CPU designs including K6, K7, K8, Zen and Bulldozer, which the proposal covers."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "Thinks of Ryzen and Radeon, so Zen generations plus RDNA; the proposal accepts only the CPU half."
+  }
+ ],
+ "issue": "The prompt does not say CPU, so players will type GPU architectures (RDNA, GCN) that the proposal rejects, and it is unclear whether every numbered Zen generation is accepted.",
+ "reword": "Name an AMD CPU microarchitecture",
+ "rulings": [
+  "In: every numbered Zen generation and variant (Zen through Zen 5, Zen 5c, Zen+), plus the K5 through K10 lines, the Bulldozer family (Piledriver, Steamroller, Excavator), and the low-power cores (Bobcat, Jaguar, Puma).",
+  "In: core and die codenames of older CPUs (Thunderbird, Barton, Clawhammer, Thuban), as the proposal intends.",
+  "Out: GPU and accelerator architectures (RDNA, GCN, TeraScale, CDNA), which belong to gpu-microarchitecture; the prompt must say CPU so this is not a surprise. If the prompt is not reworded, accept them instead.",
+  "Out: marketing or product-family names (Ryzen, Athlon, EPYC, Threadripper, Radeon) and ISA names (x86-64, AMD64) are not microarchitectures.",
+  "Out: per-product chip codenames (Vermeer, Raphael, Milan, Navi 21) unless listed as core or die codenames; the spec must say which."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Microsoft AD CS",
+   "verdict": "unclear",
+   "why": "The proposal's source is the Mozilla/CCADB public root program, so private or enterprise CAs fall outside it, yet the prompt 'Name a certificate authority' sensibly allows them; the spec must rule."
+  },
+  {
+   "guess": "Cloudflare",
+   "verdict": "unclear",
+   "why": "Cloudflare issues certificates (via Google Trust Services/Let's Encrypt/DigiCert) and is not a root CA in the Mozilla list; it is a CDN or reseller, so the spec must decide whether bundled or reseller providers count."
+  },
+  {
+   "guess": "Norton",
+   "verdict": "scope-out",
+   "why": "Norton SSL was the Symantec/VeriSign CA brand, so it is a sensible answer players know from the padlock seal, but the proposal lists only Symantec and VeriSign; it needs an alias or must be ruled out explicitly."
+  },
+  {
+   "guess": "Microsoft",
+   "verdict": "unclear",
+   "why": "Microsoft runs a Mozilla-included root program CA and AD CS, so a bare 'Microsoft' answer is ambiguous between the two and needs a ruling."
+  },
+  {
+   "guess": "Google Trust Services",
+   "verdict": "unclear",
+   "why": "It is a Mozilla-included CA that players may type, and it is not in the head or tail list, so it only gets in if the CCADB-based bank is complete (the listed ~80 answers may or may not cover it)."
+  },
+  {
+   "guess": "Amazon",
+   "verdict": "unclear",
+   "why": "Amazon Trust Services is a CCADB-listed CA but players will type 'Amazon' or 'AWS Certificate Manager'; the spec must say whether the parent or product name maps to it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Public TLS CAs from the web PKI are exactly what the Mozilla-based bank holds; GoDaddy and Comodo are covered."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Also thinks of private, device-identity, and root CAs in PKI, which the public-trust-store source excludes."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "The classic VeriSign-style trusted third party is in the bank; Entrust is also covered."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Thinks in terms of whoever provides the padlock, so CDN or hosting bundles like Cloudflare and brand seals like Norton get typed."
+  }
+ ],
+ "issue": "The prompt says only 'a certificate authority' while the source is the Mozilla public-trust program, so private/enterprise CAs, CDN or reseller providers, and legacy brand names (Norton) are ambiguous or turned away.",
+ "reword": "Name a publicly trusted certificate authority (a company whose certificates browsers accept for HTTPS)",
+ "rulings": [
+  "In: CAs in the Mozilla/CCADB included-roots list, plus formerly trusted removed CAs (DigiNotar, StartCom, WoSign, Symantec), accepted under their current, former, and parent-company names.",
+  "In: Brand aliases of included CAs (Norton SSL and Thawte/GeoTrust/RapidSSL under DigiCert or Symantec; Comodo under Sectigo; Amazon and AWS Certificate Manager under Amazon Trust Services; Google Trust Services).",
+  "Out: Private or enterprise CA software and instances (Microsoft AD CS, EJBCA, HashiCorp Vault, step-ca), because they are not publicly trusted.",
+  "Out: CDN or hosting resellers that do not operate their own trusted root (Cloudflare, cPanel), unless the answer bank decides to credit them as aliases of their issuing CA.",
+  "Out: Specific root or intermediate certificate names (ISRG Root X1) as answers, but accept them as an alias mapping to the operating CA (ISRG, Let's Encrypt)."
+ ]
+}

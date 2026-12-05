@@ -1,0 +1,106 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "robots.txt",
+   "verdict": "unclear",
+   "why": "A computing player reads 'robot' as web robots; the proposal covers physical robots only but never says robots.txt/web crawlers are out."
+  },
+  {
+   "guess": "googlebot",
+   "verdict": "unclear",
+   "why": "Software bot; the proposal does not say whether crawlers and bots count. A likely separate category."
+  },
+  {
+   "guess": "chatbot",
+   "verdict": "unclear",
+   "why": "Software bot or chatbot is a sensible reading in a computing game; scope does not rule on it."
+  },
+  {
+   "guess": "selenium",
+   "verdict": "fair",
+   "why": "A browser automation framework is not a robot under any physical-robot reading."
+  },
+  {
+   "guess": "R2-D2",
+   "verdict": "scope-out",
+   "why": "A famous robot that the proposal defers to the pending fictional-computer category; players will feel cheated unless the prompt says real robots."
+  },
+  {
+   "guess": "c-3po",
+   "verdict": "scope-out",
+   "why": "Fictional robot excluded by the real-only rule; the prompt does not tell players."
+  },
+  {
+   "guess": "wall-e",
+   "verdict": "scope-out",
+   "why": "Fictional robot excluded by the real-only rule; the prompt does not tell players."
+  },
+  {
+   "guess": "bender",
+   "verdict": "scope-out",
+   "why": "Fictional robot excluded by the real-only rule (named in the risks line)."
+  },
+  {
+   "guess": "glados",
+   "verdict": "scope-out",
+   "why": "Fictional game AI; excluded as fictional, and also arguably an AI rather than a robot body."
+  },
+  {
+   "guess": "HAL 9000",
+   "verdict": "scope-out",
+   "why": "Fictional computer, belongs to fictional-computer; also not a robot body."
+  },
+  {
+   "guess": "deep blue",
+   "verdict": "fair",
+   "why": "A chess computer with no robot body (apart from the arm that moved pieces); not a robot."
+  },
+  {
+   "guess": "ROS",
+   "verdict": "unclear",
+   "why": "Robot Operating System is robotics software, not a robot; the proposal does not rule on frameworks."
+  },
+  {
+   "guess": "arduino robot",
+   "verdict": "unclear",
+   "why": "The Arduino Robot is a real product, but the proposal does not say whether kits and hobby platforms count."
+  },
+  {
+   "guess": "R.U.R.",
+   "verdict": "fair",
+   "why": "The play where the word originated is not a robot; it is a calendar hook only."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "different",
+   "note": "Starts from software bots and crawlers, a different question from physical robots."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Mostly matches physical real robots, but also adds frameworks and kits that the proposal does not cover."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Historic landmark robots like Shakey and Unimate are the tail; the extra guesses (R.U.R., Deep Blue, HAL) are outside."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes fictional pop-culture robots, which the proposal excludes."
+  }
+ ],
+ "issue": "The bare prompt 'Name a robot' invites software bots and fictional robots, but the bank accepts only real, built physical robots, so many natural guesses would be turned away.",
+ "reword": "Name a real, physical robot (a specific built machine or model, not a fictional character or a software bot)",
+ "rulings": [
+  "Out: fictional robots (R2-D2, C-3PO, WALL-E, Bender) and fictional AIs (HAL 9000, GLaDOS); they belong to fictional-computer.",
+  "Out: software bots and crawlers (Googlebot, chatbots, RPA bots) and robots.txt; they are not physical robots.",
+  "Out: robotics frameworks and software (ROS, Selenium) and generic types (industrial arm, drone); only named robot models or individual machines count.",
+  "In: named real robots, including products (Roomba, Spot, Pepper), research and historic machines (Shakey, Unimate), and space robots (Curiosity, Canadarm, Dextre).",
+  "Rulings needed: individual rovers count by name (Curiosity, Sojourner); hobby kits and branded robot lines (LEGO Mindstorms, Arduino Robot) are a decision for the spec, and chess computers like Deep Blue are out."
+ ]
+}

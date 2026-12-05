@@ -1,0 +1,116 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "ls",
+   "verdict": "scope-out",
+   "why": "The prompt says 'a macOS command' and ls is a command on macOS; the proposal turns away BSD userland, so three of four players would type it and be rejected."
+  },
+  {
+   "guess": "cd",
+   "verdict": "scope-out",
+   "why": "Everyday Terminal command (a shell builtin) that players read as in scope; the proposal excludes generic Unix, and says nothing on shell builtins."
+  },
+  {
+   "guess": "grep",
+   "verdict": "scope-out",
+   "why": "Ships with macOS and is the CS student's first guess; the proposal explicitly names it as excluded, so the prompt promises more than the bank accepts."
+  },
+  {
+   "guess": "chmod",
+   "verdict": "scope-out",
+   "why": "Standard Unix command on macOS; excluded as BSD/POSIX though the prompt does not say Mac-only."
+  },
+  {
+   "guess": "ps",
+   "verdict": "scope-out",
+   "why": "Standard Unix command present on macOS; excluded as BSD userland."
+  },
+  {
+   "guess": "cat",
+   "verdict": "scope-out",
+   "why": "Standard Unix command present on macOS; excluded as BSD userland."
+  },
+  {
+   "guess": "sudo",
+   "verdict": "scope-out",
+   "why": "Ships with macOS and is the most commonly named Terminal command by casual users; it is neither Apple-authored nor in the BSD base, so the proposal's source rule is ambiguous about it."
+  },
+  {
+   "guess": "killall",
+   "verdict": "scope-out",
+   "why": "Ships with macOS and is a common tutorial command; it is BSD-derived and so excluded by the rule, though players see it as a Mac trick."
+  },
+  {
+   "guess": "brew",
+   "verdict": "fair",
+   "why": "Homebrew is third-party and not part of macOS; a reasonable exclusion, but it needs an explicit ruling since web developers type it first."
+  },
+  {
+   "guess": "sysctl",
+   "verdict": "unclear",
+   "why": "Present in BSD and Linux but with Darwin-specific keys; the 'minus BSD' rule is ambiguous about it."
+  },
+  {
+   "guess": "dtrace",
+   "verdict": "unclear",
+   "why": "Originated at Sun and ported by Apple; it is in /usr/sbin but is not Apple-original and exists on other systems, so the 'minus BSD and GNU' rule does not clearly decide it."
+  },
+  {
+   "guess": "lldb",
+   "verdict": "unclear",
+   "why": "Ships via Xcode Command Line Tools rather than the base OS, and is LLVM open source rather than Apple-only; the proposal does not say whether it is accepted."
+  },
+  {
+   "guess": "otool",
+   "verdict": "unclear",
+   "why": "Apple-specific, but ships with Xcode/Command Line Tools rather than the base OS; the proposal lists xcrun, so the toolchain scope is unclear."
+  },
+  {
+   "guess": "defaults write",
+   "verdict": "unclear",
+   "why": "A command plus subcommand; the proposal does not say whether it is matched to 'defaults' or rejected."
+  },
+  {
+   "guess": "Cmd+C",
+   "verdict": "fair",
+   "why": "Keyboard shortcuts are not commands typed in Terminal; the proposal's CLI scope is reasonable, though the prompt does not say so."
+  },
+  {
+   "guess": "Force Quit",
+   "verdict": "fair",
+   "why": "A GUI menu item, not a CLI command; outside the intended scope, though the prompt wording permits it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes general Unix commands and third-party tools such as brew alongside the Mac-specific ones; the proposal accepts only the Mac-specific part."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Leans Darwin-specific, which matches the proposal, but also accepts BSD commands and developer tools such as dtrace, otool and lldb, whose status is unclear."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Expects standard Unix commands, the very ones the proposal excludes; the proposal is the opposite of this reading."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Wants tutorial tricks (caffeinate, defaults, softwareupdate), which match, but also types sudo, killall and ls, and may drift to keyboard shortcuts."
+  }
+ ],
+ "issue": "The prompt 'Name a macOS command' reads as any Terminal command on a Mac, but the proposal accepts only Apple-specific tools, so common guesses like ls, grep and sudo would be rejected as wrong.",
+ "reword": "Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux)",
+ "rulings": [
+  "Out: standard Unix/POSIX/GNU commands that also exist on Linux (ls, cd, grep, chmod, ps, cat, sudo, killall); the reworded prompt must say Mac-only so they are fair rejections.",
+  "In: Apple-specific tools shipped with macOS or its Command Line Tools (diskutil, launchctl, otool, xcrun, codesign, lldb); decide and state the Xcode CLT boundary, and accept historic or removed ones such as airport.",
+  "Out: third-party tools and package managers (brew, mas) and non-CLI readings: keyboard shortcuts, GUI menu items, Spotlight/Siri, Shortcuts/Automator actions, recovery key combos.",
+  "Ruling on shared tools with Darwin-specific behaviour or ports (sysctl, dtrace): state whether they count as Mac-only; recommend Out unless Apple-original.",
+  "Ruling on subcommands and arguments: 'defaults write' matches the command 'defaults'; accept the base command with any subcommand or flags, and treat osascript/AppleScript as accepted only as the osascript command."
+ ]
+}

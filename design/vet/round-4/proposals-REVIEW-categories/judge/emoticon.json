@@ -1,0 +1,126 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": ":)",
+   "verdict": "unclear",
+   "why": "The bank lists :-) but the proposal does not say whether the nose-less form counts. Nearly every web or gamer player types this form."
+  },
+  {
+   "guess": ":P",
+   "verdict": "unclear",
+   "why": "The bank lists :-P only. Nose-less and case variants (:p) are not ruled on."
+  },
+  {
+   "guess": ":-(",
+   "verdict": "unclear",
+   "why": "The bank lists :( only. The nosed form is the classic Fahlman style, so the nose variant needs a ruling."
+  },
+  {
+   "guess": ":-D",
+   "verdict": "unclear",
+   "why": "The bank lists :D only. The nosed form is not covered."
+  },
+  {
+   "guess": ";-)",
+   "verdict": "unclear",
+   "why": "The bank lists ;) only. The nosed form is not covered."
+  },
+  {
+   "guess": ":/",
+   "verdict": "scope-out",
+   "why": "The undecided face is a very common emoticon, but neither :/ nor :-/ is in the head or tail."
+  },
+  {
+   "guess": ":-/",
+   "verdict": "scope-out",
+   "why": "The classic skeptical or undecided face is on Wikipedia's list but missing from the proposal."
+  },
+  {
+   "guess": ":'(",
+   "verdict": "scope-out",
+   "why": "The crying face is a staple of the Western table but not in the list."
+  },
+  {
+   "guess": ":|",
+   "verdict": "scope-out",
+   "why": "The neutral or straight face is a staple of the Western table but not in the list."
+  },
+  {
+   "guess": "-_-",
+   "verdict": "scope-out",
+   "why": "The common Eastern annoyed or deadpan face is not listed, although ^_^ and T_T are."
+  },
+  {
+   "guess": "(^_^)",
+   "verdict": "unclear",
+   "why": "The proposal lists ^_^ without parentheses. It does not say whether wrapped forms count as the same answer."
+  },
+  {
+   "guess": ">_<",
+   "verdict": "unclear",
+   "why": "The proposal lists (>_<) with parentheses. It does not say whether the bare form matches."
+  },
+  {
+   "guess": "B)",
+   "verdict": "scope-out",
+   "why": "The cool or sunglasses face is a standard Western emoticon, and 8-) is listed as its twin."
+  },
+  {
+   "guess": ":-O",
+   "verdict": "unclear",
+   "why": "The bank lists :O only. This is the same nose-variant question."
+  },
+  {
+   "guess": "smiley / frowny / winky",
+   "verdict": "unclear",
+   "why": "The prompt allows naming by description, but the proposal only accepts glyph strings."
+  },
+  {
+   "guess": "😀",
+   "verdict": "fair",
+   "why": "This is an emoji, a different thing that item 2 covers."
+  },
+  {
+   "guess": "Kappa",
+   "verdict": "fair",
+   "why": "A Twitch emote is an image, not a text emoticon."
+  },
+  {
+   "guess": "happy / sad",
+   "verdict": "fair",
+   "why": "An emotion word does not name an emoticon."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "May drift toward emoji, but would type nose-less Western faces. Those are likely accepted only if the bank normalizes the nose."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as Western sideways ASCII faces with noses. The proposal covers this, but its Eastern and symbol entries are beyond this reading."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Fahlman-origin Western faces plus some kaomoji, which the proposal's Western and Eastern scope includes."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Chat faces, Eastern faces and <3 are all in the proposal. Lenny and the shrug are included, but chat-only forms such as :'( and -_- are missing."
+  }
+ ],
+ "issue": "The proposal accepts only exact glyph strings, so nose-less versus nosed variants, wrapped Eastern faces and common unlisted faces (:/, :|, :'(, -_-, B)) will turn away guesses that players reasonably type.",
+ "reword": "Name a text emoticon (a face or symbol typed with keyboard characters, not an emoji).",
+ "rulings": [
+  "In: nose and no-nose variants of the same Western face are one answer (:) = :-), :( = :-(, :P = :-P, ;) = ;-)); matching is case-insensitive (:p = :P, xd = XD).",
+  "In: Eastern faces with or without wrapping parentheses (^_^ = (^_^), >_< = (>_<)); the shrug and Lenny count as emoticons.",
+  "In: add the core Western faces :/ (:-/), :| (:-|), :'( and B) (8-) as the cool-face twin) to the bank so the standard table is covered; add -_- to the Eastern faces.",
+  "Out: emoji (😀), Twitch-style emotes (Kappa, PogChamp), and stickers or reaction images.",
+  "Out: descriptive names (smiley, frowny) and emotion words; players must type the glyph string, and the prompt should say so."
+ ]
+}

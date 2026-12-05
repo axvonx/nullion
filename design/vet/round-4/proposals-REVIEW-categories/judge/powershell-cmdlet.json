@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Get-AppxPackage",
+   "verdict": "scope-out",
+   "why": "It lives in the Appx module, not Microsoft.PowerShell.*. It ships with Windows PowerShell 5.1 and is a very common troubleshooting cmdlet, so players would feel cheated if it were rejected."
+  },
+  {
+   "guess": "Remove-AppxPackage",
+   "verdict": "scope-out",
+   "why": "Same as Get-AppxPackage: it is a built-in Appx module cmdlet that the Microsoft.PowerShell.* source filter would drop."
+  },
+  {
+   "guess": "Get-WmiObject",
+   "verdict": "unclear",
+   "why": "It is in Microsoft.PowerShell.Management but exists only in 5.1 and was removed in PowerShell 7. The proposal says 5.1 and 7 are both in scope but does not say whether a cmdlet in only one of them counts."
+  },
+  {
+   "guess": "Get-EventLog",
+   "verdict": "unclear",
+   "why": "It is 5.1-only, removed in PowerShell 7. The proposal does not say whether version-specific cmdlets count."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Every guess (Get-Item, Get-ChildItem, Write-Host, Invoke-WebRequest, Get-Content, Set-Location) is a core-module cmdlet."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as sysadmin cmdlets. Get-Process, Get-Service and Restart-Service fit. Get-WmiObject and Get-EventLog depend on the 5.1-only ruling."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Get-Help, Get-Command, Get-Member, Select-Object, Where-Object and ForEach-Object are all core-module cmdlets."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Thinks of any copy-pasted fix command, including Appx and other Windows-module cmdlets outside Microsoft.PowerShell.*."
+  }
+ ],
+ "issue": "The scope contradicts itself: the source says Microsoft.PowerShell.* modules only, the risks line says all built-in modules, and the tail includes Test-NetConnection (NetTCPIP module), so common Windows-module cmdlets like Get-AppxPackage are in a gray zone.",
+ "reword": "Name a built-in PowerShell cmdlet (a Verb-Noun command that ships with Windows or PowerShell 7)",
+ "rulings": [
+  "In: any cmdlet shipped with Windows PowerShell 5.1 or PowerShell 7 by default, including Windows modules such as Appx, NetTCPIP, Storage and Defender, not just Microsoft.PowerShell.*; Out: add-on modules (Az, AzureAD, Microsoft Graph, ActiveDirectory/RSAT, Exchange).",
+  "In: cmdlets present in only one of 5.1 or 7 (Get-WmiObject, Get-EventLog); accept both.",
+  "In: aliases (ls, dir, gci, cat) accepted and mapped to their cmdlet; Out: external executables like ipconfig and ping.",
+  "In: guesses matched case-insensitively, with the Verb-Noun hyphen required; Out: bare nouns or verbs.",
+  "Out: user-defined or built-in functions that are not cmdlets (e.g. Get-Verb is a cmdlet, but prompt, mkdir and help are functions); decide explicitly and state it."
+ ]
+}

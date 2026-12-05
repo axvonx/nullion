@@ -794,6 +794,53 @@ class BuildDomains(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 BD.read_domains(p)
 
+class ScopeDraftTakesTheProposalVet(unittest.TestCase):
+    """2026-12-05: the proposal vet (vet.py proposals) found guesses players sensibly type that a proposal would turn
+    away (system-sound: BEL, POST beep, Tri-tone), but build.draft_scope saw only the prompt, so its rulings never
+    reached the scope spec every later stage obeys."""
+
+    JUDGE = {"rejected": [{"guess": "BEL", "verdict": "scope-out", "why": "w"},
+                          {"guess": "Hero", "verdict": "unclear", "why": "w"},
+                          {"guess": "moo", "verdict": "fair", "why": "w"}],
+             "readings": [], "issue": "reads wider", "reword": None, "rulings": ["Out: generic words such as beep"]}
+
+    def test_brief_carries_rulings_and_guesses(self):
+        VT = load("vet", "scripts/bank/vet.py")
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            self.assertEqual(VT.scope_brief("system-sound", root), "")  # never vetted: nothing added
+            j = root / "round-4" / "proposals-REVIEW-categories" / "judge" / "system-sound.json"
+            j.parent.mkdir(parents=True)
+            j.write_text(json.dumps(self.JUDGE))
+            brief = VT.scope_brief("system-sound", root)
+        self.assertIn("Out: generic words such as beep", brief)
+        self.assertIn("BEL", brief)
+        self.assertIn("Hero", brief)
+        self.assertNotIn("moo", brief)  # a fair rejection is not the spec's business
+
+    def test_draft_scope_prompt_includes_the_brief(self):
+        BD = load("bank_build", "scripts/bank/build.py")
+        asked = []
+
+        def fake_call_text(model, ask, check):
+            asked.append(ask)
+            return check("# Scope: x\nid: zz-vet-test\n\np\n\n## Sub-kinds\n- A: a\n- B: b\n\n## In\n- a\n\n## Out\n- b\n\n"
+                         "## Examples\n- off-by-one: a\nACCEPTS: anything")
+        fake_vet = mock.Mock(scope_brief=mock.Mock(return_value="\nVET-BRIEF-MARKER\n"))
+        with tempfile.TemporaryDirectory() as d, \
+                mock.patch.object(BD.pipeline, "load_module", return_value=fake_vet), \
+                mock.patch("llm.call_text", side_effect=fake_call_text):
+            scopes = pathlib.Path(d) / "scripts" / "bank" / "scopes"
+            scopes.mkdir(parents=True)
+            (scopes / "unix-daemon.md").write_text((ROOT / "scripts/bank/scopes/unix-daemon.md").read_text())
+            (pathlib.Path(d) / "bank").mkdir()
+            with mock.patch.object(BD, "REPO", pathlib.Path(d)):
+                self.assertEqual(BD.draft_scope("Name a zz", "zz-vet-test"), "anything")
+        self.assertEqual(len(asked), 1)
+        self.assertIn("VET-BRIEF-MARKER", asked[0])
+        fake_vet.scope_brief.assert_called_once_with("zz-vet-test")
+
+
 class CrossCategoryOverlap(unittest.TestCase):
     """2026-12-02: 105 proposed categories reached the owner with no cross-bank check (named-vulnerability had 29/49
     answers already in software-failure and the attack banks). overlap.py checks sheets (blocking on ticked

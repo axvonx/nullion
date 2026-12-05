@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an internet meme",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any widely known internet meme, leaning toward ones popular in dev and general web culture, not only programming memes.",
+   "answers": [
+    "doge",
+    "rickroll",
+    "distracted boyfriend",
+    "this is fine",
+    "grumpy cat",
+    "it works on my machine"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Any well-known internet meme, with a lean toward classic geek and tech-culture ones such as hardware or Linux jokes.",
+   "answers": [
+    "rickroll",
+    "doge",
+    "i use arch btw",
+    "all your base are belong to us",
+    "keyboard cat",
+    "trollface"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Any famous internet meme, probably treating it as the general cultural sense (Dawkins's coinage aside) and picking the most canonical, widely recognized ones.",
+   "answers": [
+    "rickroll",
+    "doge",
+    "pepe the frog",
+    "grumpy cat",
+    "distracted boyfriend",
+    "success kid"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Any internet meme, with a lean toward gaming and online-community memes, though mainstream ones come to mind too.",
+   "answers": [
+    "rickroll",
+    "pepe",
+    "doge",
+    "press f to pay respects",
+    "amogus",
+    "the cake is a lie"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Meme in Dawkins's original sense: any cultural idea or behavior that spreads by imitation, not just online",
+  "Only image macros / captioned image memes (e.g. Distracted Boyfriend, Success Kid)",
+  "Only memes about computing, programming or tech culture",
+  "Specific meme formats vs. meme characters/animals (Doge, Pepe) vs. catchphrases (all your base)",
+  "Viral videos, songs or challenges (Gangnam Style, Harlem Shake, ice bucket challenge)",
+  "Memecoins or meme stocks (Dogecoin, GameStop) as internet memes",
+  "Only currently circulating or recent memes (skibidi toilet, 67)"
+ ]
+}

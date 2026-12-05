@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an emoji",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any emoji character, so they type the glyph itself or its common name, starting with the most popular ones.",
+   "answers": [
+    "😂",
+    "❤️",
+    "👍",
+    "🔥",
+    "😊",
+    "🙏"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an emoji as a Unicode character, so they type a common one by glyph or short name without thinking about codepoints.",
+   "answers": [
+    "😀",
+    "👍",
+    "💩",
+    "❤️",
+    "😂",
+    "🙂"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name an emoji from the Unicode standard, so they give well-known ones by name or glyph, perhaps with an eye to ones that are a classic example.",
+   "answers": [
+    "😀",
+    "😂",
+    "👍",
+    "❤️",
+    "💩",
+    "🙂"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an emoji they use in chat or Discord, so they type popular reaction emojis by glyph or short name.",
+   "answers": [
+    "😂",
+    "💀",
+    "🔥",
+    "👍",
+    "😭",
+    "🗿"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name an emoji by its official Unicode name (e.g. 'grinning face', 'face with tears of joy')",
+  "Name an emoji by its shortcode (e.g. :smile:, :joy:, :thumbsup:)",
+  "Name an emoji by its codepoint (e.g. U+1F600)",
+  "Name an emoticon or text smiley (e.g. :-), :D, ¯\\_(ツ)_/¯), treating emoji and emoticon as the same thing",
+  "Name an emoji category or group (e.g. smileys, animals, flags)",
+  "Name an emoji-related platform or set (e.g. Apple Color Emoji, Noto Emoji, Twemoji)",
+  "Name a custom emoji from a specific platform (e.g. Discord, Slack, Twitch emotes like Kappa or PogChamp)",
+  "Name the Emoji movie character (e.g. Gene, Hi-5, Jailbreak)"
+ ]
+}

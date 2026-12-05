@@ -1,0 +1,101 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Google",
+   "verdict": "scope-out",
+   "why": "The proposal's 'mainly sold software' test would reject it, but a web/app developer sensibly reads Google as a software company (Chrome, Android, Workspace)."
+  },
+  {
+   "guess": "Meta",
+   "verdict": "unclear",
+   "why": "It is an ad-funded social platform that publishes software. The proposal does not say whether platform or internet giants count."
+  },
+  {
+   "guess": "Amazon",
+   "verdict": "unclear",
+   "why": "It is mainly retail and cloud. The 'mainly sold software' test suggests no, but AWS makes this arguable and the proposal is silent."
+  },
+  {
+   "guess": "Apple",
+   "verdict": "unclear",
+   "why": "It is named as scope fuzz but not ruled on. Its main revenue is hardware, but it also ships an OS and apps."
+  },
+  {
+   "guess": "IBM",
+   "verdict": "unclear",
+   "why": "It is a hardware, services and software hybrid, and the proposal does not say how to handle mixed firms. It overlaps defunct-computer-company."
+  },
+  {
+   "guess": "Wind River",
+   "verdict": "scope-out",
+   "why": "It is a pure embedded-software vendor and plainly sold software, but it is absent from the head and tail and would be rejected unless the bank is wide enough."
+  },
+  {
+   "guess": "Canonical",
+   "verdict": "scope-out",
+   "why": "Red Hat is in the tail, so a comparable open-source-based commercial vendor like Canonical should be accepted."
+  },
+  {
+   "guess": "Sun Microsystems",
+   "verdict": "unclear",
+   "why": "It was primarily a hardware maker, though it created Java and Solaris. It overlaps defunct-computer-company, and the proposal does not rule on it."
+  },
+  {
+   "guess": "EA",
+   "verdict": "scope-out",
+   "why": "A game publisher sells software, and Infocom and Brøderbund are already in the tail. Rejecting EA while accepting them is inconsistent."
+  },
+  {
+   "guess": "Activision",
+   "verdict": "scope-out",
+   "why": "A game publisher selling software, with the same inconsistency as EA given the Infocom and Brøderbund entries."
+  },
+  {
+   "guess": "Ubisoft",
+   "verdict": "scope-out",
+   "why": "A game publisher selling software, with the same inconsistency as EA given the Infocom and Brøderbund entries."
+  },
+  {
+   "guess": "Blizzard",
+   "verdict": "unclear",
+   "why": "It is a game studio and now a subsidiary of Microsoft. The proposal does not rule on studios versus publishers or subsidiaries."
+  },
+  {
+   "guess": "Valve",
+   "verdict": "unclear",
+   "why": "It is a game developer and a platform (Steam). The proposal does not say whether games or platforms count."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any well-known tech company, including big tech such as Google, Meta, Amazon and Apple that the proposal likely excludes."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as software vendors including infrastructure and OS firms. Only the IBM edge and the unlisted Wind River and Canonical need rulings."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "The mix of giants and famous dead firms matches the head and tail, except that Sun Microsystems is a hardware firm."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as game developers, publishers and platforms, which the proposal treats as fuzz. Only Microsoft would be accepted."
+  }
+ ],
+ "issue": "The prompt does not say whether hardware, internet or platform giants and game companies count, so many sensible guesses (Google, EA, Wind River, Canonical) would be rejected or are undefined.",
+ "reword": "Name a company whose main business is making or selling software (current or defunct)",
+ "rulings": [
+  "In: pure-play and enterprise software vendors, including open-source commercial vendors (Microsoft, Oracle, Adobe, Red Hat, Canonical) and embedded/OS software vendors (Wind River).",
+  "In: game publishers and developers whose product is software (EA, Activision, Ubisoft, Blizzard, Valve, Infocom, Brøderbund), consistent with the tail.",
+  "Out: internet and ad-funded giants (Google, Meta, Amazon) and chip makers (Intel, Nvidia, Samsung), unless the Accepts list names them explicitly. Decide on Google and say so.",
+  "Mixed hardware/software firms (Apple, IBM, Sun Microsystems): rule explicitly in or out and cross-reference defunct-computer-company so each firm lives in one category.",
+  "Subsidiaries and brands (Blizzard, GitHub, LinkedIn): accept them if they are named software makers, with the parent as an alias."
+ ]
+}

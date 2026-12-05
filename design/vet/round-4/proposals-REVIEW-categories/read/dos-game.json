@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an MS-DOS game",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it asks for a famous game that ran on MS-DOS, probably a classic they've heard of, and they'd lean on the big names like Doom rather than obscure titles.",
+   "answers": [
+    "Doom",
+    "Prince of Persia",
+    "Wolfenstein 3D",
+    "Oregon Trail",
+    "Duke Nukem 3D",
+    "Civilization"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as any game that ran natively on MS-DOS in the 80s/90s, and would think of id Software and early PC titles, including text and simple graphics games.",
+   "answers": [
+    "Doom",
+    "Wolfenstein 3D",
+    "Commander Keen",
+    "Prince of Persia",
+    "Nethack",
+    "Gorillas"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They take it as a game for the MS-DOS operating system, and would name the bundled and well-known ones, such as QBasic's Gorillas and Nibbles, plus Doom.",
+   "answers": [
+    "Doom",
+    "Gorillas",
+    "Nibbles",
+    "Zork",
+    "Oregon Trail",
+    "Tetris"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They read it as a classic DOS-era PC game, likely something they've played via DOSBox or GOG, and would list well-known 90s PC games.",
+   "answers": [
+    "Doom",
+    "Duke Nukem 3D",
+    "Commander Keen",
+    "Scorched Earth",
+    "SimCity",
+    "X-COM"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only games bundled with MS-DOS itself (e.g. Gorillas, Nibbles, Money Manager-era QBasic samples)",
+  "Only games developed exclusively for MS-DOS and not ported to other platforms",
+  "Games that still run in DOSBox or on modern re-releases, not just historical titles",
+  "Text-based or shareware games specifically (e.g. Zork, Commander Keen episode 1)",
+  "Games running on DOS-compatible variants such as PC-DOS or DR-DOS",
+  "Games from any era, including modern homebrew made for DOS"
+ ]
+}

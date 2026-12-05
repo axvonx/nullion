@@ -1,0 +1,28 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "Strong players read a bare 'profiler' as game or hardware monitoring, so the prompt should name software performance profiling. The bank and spec also count memory-error checkers, debugging mallocs, an allocator and a Kubernetes observability platform as profilers, which careful developers rightly reject; trim those and move that sub-kind to Out.",
+ "prompt": "Name a software profiler (a tool that shows where code spends time or memory)",
+ "scope_in": [
+  "Heap and allocation profilers that report where a program allocates memory (massif, heaptrack, DHAT, tcmalloc heap profiler), including an allocator's named heap-profiling mode when that mode is meant."
+ ],
+ "scope_out": [
+  "Memory-error and leak checkers and debugging allocators whose job is finding bugs, not measuring resource use (AddressSanitizer, LeakSanitizer, Memcheck, Purify, Insure++, Mudflap, Electric Fence, dmalloc, mtrace).",
+  "General-purpose memory allocators named as themselves (jemalloc, tcmalloc), as opposed to their heap profilers.",
+  "Hardware and game performance monitors and benchmarks (MSI Afterburner, FRAPS, 3DMark) and user or account profiles."
+ ],
+ "remove": [
+  "AddressSanitizer",
+  "LeakSanitizer",
+  "Memcheck",
+  "Purify",
+  "Insure++",
+  "Mudflap",
+  "Electric Fence",
+  "dmalloc",
+  "mtrace",
+  "memleak",
+  "jemalloc",
+  "Pixie"
+ ]
+}

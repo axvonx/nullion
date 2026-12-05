@@ -1,0 +1,126 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "IF",
+   "verdict": "unclear",
+   "why": "Core BASIC statement, but the proposal's head/tail lists never mention IF/THEN/ELSE; scope must state that control-flow words are accepted."
+  },
+  {
+   "guess": "FOR",
+   "verdict": "unclear",
+   "why": "Universal BASIC statement not listed; scope must confirm FOR/NEXT/TO/STEP are accepted as keywords."
+  },
+  {
+   "guess": "NEXT",
+   "verdict": "unclear",
+   "why": "Part of FOR...NEXT, not listed; scope must confirm."
+  },
+  {
+   "guess": "THEN",
+   "verdict": "unclear",
+   "why": "Clause keyword of IF...THEN, not a standalone statement; unclear whether clause words (THEN, TO, STEP, ELSE) count."
+  },
+  {
+   "guess": "LET",
+   "verdict": "unclear",
+   "why": "Classic Dartmouth statement, often optional; not listed but clearly a keyword, so it should be accepted."
+  },
+  {
+   "guess": "RUN",
+   "verdict": "scope-out",
+   "why": "Classic BASIC command on every home micro; if only program statements are accepted, players who type RUN, LIST, NEW, LOAD, SAVE would feel cheated."
+  },
+  {
+   "guess": "LIST",
+   "verdict": "scope-out",
+   "why": "Immediate-mode command in every dialect's keyword table; an obvious guess that a statements-only scope would reject."
+  },
+  {
+   "guess": "10 PRINT",
+   "verdict": "fair",
+   "why": "Includes a line number and is not a bare keyword; normalise to PRINT or reject. A typo-tolerant matcher could strip the number."
+  },
+  {
+   "guess": "DIM",
+   "verdict": "unclear",
+   "why": "Core keyword in Dartmouth and every classic dialect as well as VB; should be accepted, but nothing in the proposal says so."
+  },
+  {
+   "guess": "SUB",
+   "verdict": "scope-out",
+   "why": "QBasic/VB keyword; if scope is only line-numbered classic dialects it is rejected, but QBasic is a named source."
+  },
+  {
+   "guess": "SCREEN",
+   "verdict": "unclear",
+   "why": "QBasic/GW-BASIC keyword; fine if dialect-only words count, which the Accepts wording implies but does not state."
+  },
+  {
+   "guess": "CLS",
+   "verdict": "unclear",
+   "why": "GW-BASIC/QBasic keyword; same dialect-only question."
+  },
+  {
+   "guess": "LEN",
+   "verdict": "unclear",
+   "why": "Built-in function, not a statement; the proposal itself says functions need a yes/no."
+  },
+  {
+   "guess": "CHR$",
+   "verdict": "unclear",
+   "why": "Function with a $ suffix; needs a function ruling and a normalisation rule for the $ suffix."
+  },
+  {
+   "guess": "RND",
+   "verdict": "unclear",
+   "why": "Function; same ruling needed as other functions."
+  },
+  {
+   "guess": "END",
+   "verdict": "unclear",
+   "why": "Classic statement, not listed, but obviously valid."
+  },
+  {
+   "guess": "Dim / Sub / End Sub / Integer / As",
+   "verdict": "unclear",
+   "why": "Visual Basic/VB.NET reading; the proposal names VB.NET as sprawl but does not say whether these are accepted. Integer and As are VB-only and would be rejected under the 8/16-bit Microsoft BASIC scope."
+  },
+  {
+   "guess": "WHILE",
+   "verdict": "unclear",
+   "why": "Exists in GW-BASIC (WHILE...WEND, and WEND is in the tail) but is also a generic structured keyword; should be accepted."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any BASIC command word, mostly the obvious ones, with IF, FOR, and LET assumed to count; the proposal does not list these."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Classic line-numbered BASIC with machine-level words; PEEK, POKE, and SYS are in the tail, so this fits."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Expects any statement defined in Dartmouth BASIC and descendants, including clause words like THEN and TO; the proposal does not rule on clause words."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Expects interpreter commands (RUN, LIST) and the 10 PRINT idiom to count; the proposal is silent on immediate-mode commands and line numbers."
+  }
+ ],
+ "issue": "The prompt 'Name a BASIC keyword' is open to many readings (VB, generic 'basic keyword', SEO), and the proposal does not say whether immediate-mode commands, clause words, functions, or VB-only words are accepted.",
+ "reword": "Name a keyword (statement, command, or function) from a classic BASIC such as Dartmouth, Microsoft, Commodore, or Sinclair BASIC",
+ "rulings": [
+  "In: statements and control-flow words (PRINT, IF, FOR, NEXT, LET, DIM, END, GOTO), including clause words (THEN, TO, STEP, ELSE) and dialect-only words (SCREEN, CLS, SYS, BLOAD) from classic dialects: Dartmouth, Microsoft (GW-BASIC, QBasic), Commodore, Sinclair, Apple, BBC.",
+  "In: immediate-mode commands (RUN, LIST, NEW, LOAD, SAVE) and built-in functions (LEN, RND, CHR$), with the $ suffix optional in matching.",
+  "Out: VB.NET/Visual Basic-only words (Integer, As, End Sub, Imports) and generic non-BASIC keywords (return, int); Sub and Dim are accepted only because they exist in QBasic (Dim also in classic BASIC).",
+  "Matching: strip a leading line number so '10 PRINT' normalises to PRINT; case-insensitive.",
+  "Out: acronym-expansion words (Beginner's, Symbolic) and SEO 'keyword' readings; the prompt must say 'programming language' to exclude them."
+ ]
+}

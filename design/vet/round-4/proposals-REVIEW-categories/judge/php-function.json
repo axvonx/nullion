@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "echo",
+   "verdict": "unclear",
+   "why": "Language construct, not a function. The proposal's risks line says it needs a ruling but gives none, and it is the most likely guess."
+  },
+  {
+   "guess": "isset",
+   "verdict": "unclear",
+   "why": "Construct documented in the language reference, not the function index. The proposal does not rule on it."
+  },
+  {
+   "guess": "print",
+   "verdict": "unclear",
+   "why": "Construct, same unresolved ruling as echo."
+  },
+  {
+   "guess": "include",
+   "verdict": "unclear",
+   "why": "Construct, same unresolved ruling. Non-programmers type it often."
+  },
+  {
+   "guess": "die",
+   "verdict": "unclear",
+   "why": "Alias of the exit construct, so it needs a ruling on constructs and on aliases."
+  },
+  {
+   "guess": "malloc",
+   "verdict": "fair",
+   "why": "PHP has no malloc. The systems engineer is importing C knowledge."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Wants built-in library functions such as array_map and json_encode, which are in scope. echo and isset would be a small spillover."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reaches for C-like functions (strlen, fopen, strcmp), all in the php.net index. Only malloc is a miss."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Guesses manual functions and wonders about constructs, the same gap the proposal flags."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats any PHP command as a function, so echo, print, include and die come up. mysql_connect is fine because removed functions are in scope."
+  }
+ ],
+ "issue": "The prompt says 'function', but players, especially casual ones, will type language constructs (echo, print, isset, include, die), and the proposal leaves them unruled.",
+ "reword": "Name a built-in PHP function (or language construct)",
+ "rulings": [
+  "In: any function with a page in the php.net manual function reference, including removed or deprecated ones (mysql_connect, ereg) and bundled-extension functions (mysqli_*, curl_*, gd).",
+  "In: language constructs players commonly type (echo, print, isset, empty, include, require, die, exit, unset), with the prompt reworded to say so. Otherwise they are Out and the prompt must say 'function, not a language construct'.",
+  "In: documented aliases (die for exit, sizeof for count, join for implode), each accepted as its own answer.",
+  "Out: user-defined functions, framework or CMS helpers (Laravel, WordPress such as wp_enqueue_script), and third-party extensions not in the php.net manual (Imagick).",
+  "Out: class methods and magic methods (__construct, __toString) unless written as a documented procedural function."
+ ]
+}

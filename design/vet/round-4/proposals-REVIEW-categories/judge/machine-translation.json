@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Microsoft Translator",
+   "verdict": "scope-out",
+   "why": "Bing Translator is its renamed or sibling product, and a player would type the current name. It is not listed, so it needs to be an accepted alias or entry."
+  },
+  {
+   "guess": "Amazon Translate",
+   "verdict": "scope-out",
+   "why": "It is a named commercial MT service of the same kind as DeepL. The tail omits it, and cloud API services are not ruled on."
+  },
+  {
+   "guess": "Marian",
+   "verdict": "scope-out",
+   "why": "Marian NMT is an open-source MT engine like Moses and OpenNMT. The tail should include it, and the spec does not say whether toolkits count."
+  },
+  {
+   "guess": "ChatGPT",
+   "verdict": "unclear",
+   "why": "The risks line mentions LLM overlap with chatbots but the scope does not say whether general-purpose LLMs count when they translate."
+  },
+  {
+   "guess": "Google Lens",
+   "verdict": "unclear",
+   "why": "It is a camera feature that does translation but is not primarily an MT system, and the proposal does not say whether features inside a larger app count."
+  },
+  {
+   "guess": "Georgetown-IBM experiment",
+   "verdict": "unclear",
+   "why": "It is a historical MT demo, listed only as a Bit Flip. The proposal does not say whether experiments and demos count as answers."
+  },
+  {
+   "guess": "Transformer",
+   "verdict": "fair",
+   "why": "It is a model architecture, not a named translation system, and falls outside the product and engine reading."
+  },
+  {
+   "guess": "GNMT",
+   "verdict": "unclear",
+   "why": "The proposal lists only the long name 'Google Neural Machine Translation', so the abbreviation needs an explicit alias."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes cloud API services and LLM chatbots (Amazon Translate, Microsoft Translator, ChatGPT), which the proposal omits or leaves unclear."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Open-source and commercial engines (Moses, Apertium, OpenNMT) fit the proposal. Marian is missing, and the compiler sense of translation was dismissed."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Also offers architectures (Transformer) and historical experiments (Georgetown-IBM), which the proposal does not clearly accept."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of consumer apps only, and offers Google Lens and ChatGPT. The head covers their core guesses, but the borderline ones are unruled."
+  }
+ ],
+ "issue": "The proposal leaves open whether LLM chatbots, cloud API services, open-source toolkits, camera features and historical experiments count, and omits obvious aliases and siblings (Microsoft Translator, Amazon Translate, Marian, GNMT).",
+ "reword": "Name a machine translation product, service, or software engine (not a model architecture or technique)",
+ "rulings": [
+  "In: named MT products, services, APIs and engines, consumer or commercial, including Microsoft Translator (alias of Bing Translator), Amazon Translate, and open-source toolkits (Moses, Marian, OpenNMT, Apertium).",
+  "In: historical MT systems (SYSTRAN, Babel Fish, METEO) and the Georgetown-IBM system, plus abbreviations such as GNMT and NLLB as aliases.",
+  "Out: architectures and paradigms (Transformer, seq2seq, statistical MT, rule-based MT).",
+  "Out: compiler, transpiler, binary-translator and address-translation (NAT, MMU) senses; the prompt is natural-language only.",
+  "Unclear until decided: general-purpose LLM chatbots (ChatGPT, Gemini) and features inside a larger app (Google Lens). Recommend accepting only dedicated translation products and rejecting general chatbots."
+ ]
+}

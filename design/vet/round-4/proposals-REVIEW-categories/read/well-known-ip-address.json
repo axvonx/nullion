@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a well-known IP address",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a specific, famous IP address (IPv4 mostly) that people commonly know, like loopback or public DNS resolvers; they'd also include private-range defaults.",
+   "answers": [
+    "127.0.0.1",
+    "8.8.8.8",
+    "192.168.1.1",
+    "1.1.1.1",
+    "0.0.0.0",
+    "8.8.4.4"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a well-known specific IP address, thinking of reserved/special addresses and router or network defaults, and they'd include IPv6 equivalents and broadcast addresses.",
+   "answers": [
+    "127.0.0.1",
+    "192.168.1.1",
+    "192.168.0.1",
+    "10.0.0.1",
+    "255.255.255.255",
+    "::1"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known IP address, which they'd narrow to special-purpose addresses from networking courses (loopback, private ranges, broadcast), possibly widening to address ranges or IPv6.",
+   "answers": [
+    "127.0.0.1",
+    "localhost",
+    "192.168.0.1",
+    "10.0.0.1",
+    "255.255.255.255",
+    "8.8.8.8"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an IP address people know from home networking, router login pages, or DNS settings, widening to anything they've typed into a browser or console.",
+   "answers": [
+    "192.168.1.1",
+    "192.168.0.1",
+    "8.8.8.8",
+    "127.0.0.1",
+    "1.1.1.1",
+    "10.0.0.1"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a well-known IP address class, range, or CIDR block (e.g. 192.168.0.0/16, 10.0.0.0/8, 127.0.0.0/8)",
+  "Name a well-known IPv6 address or prefix (::1, fe80::, 2001:4860:4860::8888)",
+  "Name a well-known public DNS provider's address (8.8.8.8, 1.1.1.1, 9.9.9.9, 208.67.222.222)",
+  "Name an IP address of a specific famous service or website (e.g. Google, Cloudflare)",
+  "Name a well-known address by its role or alias (localhost, loopback, broadcast, default gateway)",
+  "Name a famous \"IP\" as in intellectual property (e.g. a franchise like Mickey Mouse, Pokémon, Star Wars)",
+  "Name a well-known IP (internet protocol) version or related protocol address type (IPv4, IPv6, multicast, link-local 169.254.x.x)"
+ ]
+}

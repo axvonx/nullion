@@ -1,0 +1,35 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "All six guesses (SETI@home, Folding@home, BOINC, Rosetta@home, World Community Grid, Einstein@home) are in the head or tail."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "BOINC, GIMPS and distributed.net are all accepted. GIMPS appears only as its full name, so the alias must be accepted."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "The classic examples are all covered, including the full name 'Great Internet Mersenne Prime Search' and its abbreviation."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Their @home projects are covered. Widening to unlisted @home projects is plausible, so the bank's tail needs to be complete."
+  }
+ ],
+ "issue": "No typed guess is turned away, but the scope spec must settle aliases and case variants, the platform-versus-project question, and the human-volunteer reading, since 'volunteer computing' could also mean crowdsourcing.",
+ "reword": null,
+ "rulings": [
+  "In: any project that runs on donated idle CPU/GPU time from volunteers' machines, whether BOINC-based or standalone (e.g. distributed.net, GIMPS), including hibernated or defunct ones such as SETI@home.",
+  "In: BOINC itself as the platform answer. Accept abbreviations, case and punctuation variants (GIMPS, Einstein@home vs Einstein@Home, Folding@home vs FAH).",
+  "Out: human-volunteer crowdsourcing and citizen science (Zooniverse, Galaxy Zoo, Foldit), volunteer-run open source and infrastructure (Linux, Wikipedia, Tor, Mastodon). Decide whether wrong-reading guesses get a specific 'not donated compute' rejection.",
+  "Out unless explicitly listed: cryptocurrency mining and node networks. Gridcoin stays in only as a BOINC-linked entry.",
+  "Unclear, so rule explicitly: other middleware (Condor, XtremWeb) and AI volunteer-compute efforts (Petals, Hivemind). Recommend Out unless they are given tail entries."
+ ]
+}

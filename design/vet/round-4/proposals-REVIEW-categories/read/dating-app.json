@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a dating app or site",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any well-known consumer dating app or website, since the prompt is general and not limited to tech-specific tools.",
+   "answers": [
+    "tinder",
+    "bumble",
+    "hinge",
+    "match.com",
+    "okcupid",
+    "grindr"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any popular dating app or site; they have little domain knowledge here so they give the mainstream names they have heard of.",
+   "answers": [
+    "tinder",
+    "bumble",
+    "hinge",
+    "okcupid",
+    "match",
+    "eharmony"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a dating app or site, probably a mainstream one, though they might think of ones with notable matching algorithms.",
+   "answers": [
+    "tinder",
+    "hinge",
+    "bumble",
+    "okcupid",
+    "eharmony",
+    "match.com"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any dating app or site, and they may include niche or gamer-oriented ones as well as the mainstream.",
+   "answers": [
+    "tinder",
+    "bumble",
+    "hinge",
+    "grindr",
+    "okcupid",
+    "plenty of fish"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only currently active services, excluding defunct ones like Ashley Madison's older versions or Zoosk's decline",
+  "Only mobile apps, excluding websites",
+  "Only websites, excluding apps",
+  "Niche or community-specific dating apps such as Grindr, Feeld, Her, Christian Mingle or JDate",
+  "Including dating-adjacent social apps or dating simulators and visual novels in games",
+  "Including historical or early online dating services such as Compatibility computer dating or Match.com's early days",
+  "Regional dating apps such as Tantan, Momo, Paktor or Aisle"
+ ]
+}

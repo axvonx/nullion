@@ -1,0 +1,81 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Notch",
+   "verdict": "unclear",
+   "why": "Proposal lists Markus Persson but not the alias; the spec must accept Notch as an alias of Markus Persson."
+  },
+  {
+   "guess": "Nolan Bushnell",
+   "verdict": "unclear",
+   "why": "Atari founder and Pong/Computer Space designer, but also a businessman; the designer vs. studio head line is not decided."
+  },
+  {
+   "guess": "Steve Wozniak",
+   "verdict": "unclear",
+   "why": "Designed Breakout hardware at Atari, but is known as a computer engineer; the spec must say whether incidental game work counts."
+  },
+  {
+   "guess": "Ken Thompson",
+   "verdict": "fair",
+   "why": "Unix co-creator who wrote the game Space Travel, but he is not a game developer under any sensible reading."
+  },
+  {
+   "guess": "Yuji Naka",
+   "verdict": "scope-out",
+   "why": "Sonic programmer, a canonical famous game programmer, and absent from both head and tail; the bank must be complete enough to include Japanese programmers."
+  },
+  {
+   "guess": "Ralph Baer",
+   "verdict": "unclear",
+   "why": "Inventor of the Magnavox Odyssey, a hardware or console inventor; the proposal does not say whether console inventors count."
+  },
+  {
+   "guess": "Steve Russell",
+   "verdict": "scope-out",
+   "why": "Spacewar! programmer, the textbook early game programmer, and a sensible reading includes him; he is missing from the tail."
+  },
+  {
+   "guess": "Todd Howard",
+   "verdict": "unclear",
+   "why": "Director and executive producer at Bethesda; the proposal flags designer vs. producer vs. studio head but gives no ruling."
+  },
+  {
+   "guess": "Gabe Newell",
+   "verdict": "unclear",
+   "why": "Valve co-founder and executive, a studio head and not a hands-on designer; he is likely to be typed and needs a ruling."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Treats it as any famous game creator, including indie creators such as Notch and Eric Barone. The proposal is mostly consistent with this."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Favours technical programmers and early-hardware figures. Hardware and console people (Bushnell, Wozniak, Thompson) would be typed, but the proposal is about game designers and programmers."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Brings in history-of-computing figures such as Ralph Baer and Steve Russell, who stretch into hardware inventors and pre-industry pioneers."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Designer or director as the main sense, with programmer as a bonus. This is close to the proposal, though executives and directors (Todd Howard, Gabe Newell) are unresolved."
+  }
+ ],
+ "issue": "The prompt is read as 'famous game creator', so its edges are unresolved: directors, producers and executives, console and hardware inventors, early pioneers, and aliases.",
+ "reword": "Name a famous video game designer, director or programmer",
+ "rulings": [
+  "In: hands-on designers, programmers and directors credited on a notable game, including solo and indie creators and pioneers such as Steve Russell, Yuji Naka and Ralph Baer's game work.",
+  "In: aliases and handles, e.g. Notch for Markus Persson.",
+  "Out: pure executives, producers, studio founders and hardware inventors with no credited game design or programming role. Borderline figures (Nolan Bushnell, Todd Howard, Gabe Newell) are in only if they are credited with designing or directing a specific game.",
+  "Out: figures known for non-game computing work (Ken Thompson, Steve Wozniak), unless they are credited on a notable game; fictional characters and non-person answers (engines, languages, game titles) are out.",
+  "Accept any gender, nationality or era; no studio, indie or Japanese-only restriction."
+ ]
+}

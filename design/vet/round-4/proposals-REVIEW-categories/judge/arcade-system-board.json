@@ -1,0 +1,111 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Pac-Man",
+   "verdict": "fair",
+   "why": "An arcade game title, not the board it runs on. The prompt's wording, 'system board', excludes it."
+  },
+  {
+   "guess": "Space Invaders",
+   "verdict": "fair",
+   "why": "An arcade game title, not a board."
+  },
+  {
+   "guess": "Donkey Kong",
+   "verdict": "fair",
+   "why": "An arcade game title, not a board. Game-specific PCBs without a system name are already out of scope."
+  },
+  {
+   "guess": "Street Fighter",
+   "verdict": "fair",
+   "why": "A game title. The board it ran on (CPS-1/CPS-2) is the answer."
+  },
+  {
+   "guess": "Raspberry Pi",
+   "verdict": "fair",
+   "why": "A DIY single-board computer, not an arcade system board."
+  },
+  {
+   "guess": "Atari",
+   "verdict": "fair",
+   "why": "A manufacturer name, not a board."
+  },
+  {
+   "guess": "Neo Geo",
+   "verdict": "unclear",
+   "why": "This is the most likely answer and the family name. The proposal lists only 'Neo Geo MVS', and the AES is the home console. The spec must say whether bare 'Neo Geo' is accepted."
+  },
+  {
+   "guess": "Sega System 16",
+   "verdict": "unclear",
+   "why": "The proposal lists 'System 16'. The spec must say that a manufacturer prefix (Sega, Namco, Taito, Konami) is accepted or ignored."
+  },
+  {
+   "guess": "Sega Model 3",
+   "verdict": "unclear",
+   "why": "The proposal lists 'Model 3'. This is the same prefix question as System 16."
+  },
+  {
+   "guess": "Sega Model 2",
+   "verdict": "unclear",
+   "why": "The head lists 'Sega Model 2', so it is accepted. It is included to show that prefixed and unprefixed forms must both match."
+  },
+  {
+   "guess": "Sega Naomi",
+   "verdict": "unclear",
+   "why": "The proposal lists 'NAOMI'. The prefix and capitalisation must be normalised."
+  },
+  {
+   "guess": "CPS2",
+   "verdict": "unclear",
+   "why": "The proposal lists 'CPS-2'. The spec must say that hyphen and space variants are normalised."
+  },
+  {
+   "guess": "CPS1",
+   "verdict": "unclear",
+   "why": "The proposal lists 'CPS-1'. This is the same normalisation question as CPS2."
+  },
+  {
+   "guess": "Taito F3",
+   "verdict": "unclear",
+   "why": "This is a real board family. It is not in the shown head or tail, and the proposal does not say whether the roughly 200 answers cover all Taito boards."
+  },
+  {
+   "guess": "Namco System 12",
+   "verdict": "unclear",
+   "why": "This is a real Namco board. It is not in the shown head or tail, so coverage of the Namco System 10, 11, 12 and 22 families is unstated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any famous arcade machine or game, and would type game titles. The word 'board' does not register with them."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as a named PCB platform family and types real boards. This is the intended reading."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Knows a few boards but fills out the answer with Atari and Pac-Man, so the reading drifts to consoles and games."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Reads it as board families by brand, as seen in MAME, and types CPS1, CPS2, Naomi and Model 2. The risk is naming and spelling variants."
+  }
+ ],
+ "issue": "Hardware-literate players read it correctly, but others drift to game titles or manufacturers, and even correct players will type unprefixed, unhyphenated or family-level names that the listed canonical forms may not match.",
+ "reword": "Name an arcade system board (the hardware platform games run on, not a game or a cabinet).",
+ "rulings": [
+  "In: a named system board or platform family (Neo Geo MVS, CPS-1/2/3, System 16, Model 2/3, NAOMI, Namco System 10/11/12/22, Taito F3/Type X). Match with or without the manufacturer prefix and ignore hyphens, spaces and case (CPS2 = CPS-2, Sega Model 2 = Model 2).",
+  "In: bare 'Neo Geo' is accepted as the family and counts as Neo Geo MVS. Out: Neo Geo AES, because it is a home console, and likewise Dreamcast and other consoles derived from arcade hardware.",
+  "Out: arcade game titles (Pac-Man, Street Fighter), cabinet types, manufacturer or company names alone (Sega, Capcom, Atari), and JAMMA, which is a wiring standard.",
+  "Out: DIY or general single-board computers (Raspberry Pi, Arduino) and pinball or redemption platforms (Williams WPC, Stern SAM), unless the spec deliberately includes pinball.",
+  "Decide and state the coverage rule: any named system board from the Wikipedia list or the MAME driver list is accepted, not only the head and tail shown here (for example Taito F3 and Namco System 12)."
+ ]
+}

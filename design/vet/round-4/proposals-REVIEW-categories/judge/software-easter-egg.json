@@ -1,0 +1,81 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Konami code",
+   "verdict": "unclear",
+   "why": "It is a cheat code, not a hidden message or joke. It is also the most common answer, so the spec must say whether cheat codes count, including web or app tributes to it."
+  },
+  {
+   "guess": "Google Gravity",
+   "verdict": "unclear",
+   "why": "It appears in Google Easter egg lists, but it is a third-party Mr.Doob experiment reached through a search trick, not something Google hid on purpose. The proposal's 'hidden on purpose by the developers' rule does not say how to treat it."
+  },
+  {
+   "guess": "Android version Easter egg",
+   "verdict": "unclear",
+   "why": "The egg is real (tap the version number), but each Android release has its own, and the proposal does not say whether the generic answer or only a specific version counts."
+  },
+  {
+   "guess": "Vim exit joke",
+   "verdict": "fair",
+   "why": "How to quit Vim is a meme, not a hidden feature placed by the developers."
+  },
+  {
+   "guess": "xeyes",
+   "verdict": "fair",
+   "why": "It is a normal bundled X11 utility, not hidden."
+  },
+  {
+   "guess": "Minecraft herobrine",
+   "verdict": "fair",
+   "why": "Herobrine is a fan creepypasta, not a developer-placed egg. The developers only added jokes about him afterward."
+  },
+  {
+   "guess": "Windows 95 Pinball",
+   "verdict": "fair",
+   "why": "It is a visible bundled game, not hidden. Word 97 pinball is the hidden one. A lenient ruling could still alias it to the Word egg."
+  },
+  {
+   "guess": "Warren Robinett Adventure room",
+   "verdict": "scope-out",
+   "why": "This is the Adventure secret room, which is in the head list, but it names the author rather than the egg. It needs aliases for the room, the game, the author and the platform (Atari 2600)."
+  },
+  {
+   "guess": "Adventure Atari",
+   "verdict": "scope-out",
+   "why": "Same egg as Adventure's secret room, typed as game plus platform. The alias list must accept it or players will feel cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Leans to websites and Google tricks, which the proposal's sources include. Only the 'website counts as software' boundary is unstated."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans to Unix and low-level tools. The proposal also accepts consumer apps and games, so this player's guesses are mostly accepted."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits to famous, well-cited history. This sits inside the proposal, and the tail items are well documented."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Brings in video-game secrets, cheat codes and myths such as Herobrine. The proposal accepts games only when the egg is deliberate and hidden, so some of their guesses are turned away."
+  }
+ ],
+ "issue": "The prompt does not say whether cheat codes, fan myths and third-party web toys count, so players who think of games or Google tricks will type guesses the spec rejects or leaves undefined.",
+ "reword": "Name a software Easter egg: a hidden joke, message or feature that developers put in on purpose.",
+ "rulings": [
+  "In: hidden jokes, messages or features deliberately placed by the developers in apps, operating systems, command-line tools, websites and video games (Adventure's secret room, Excel 97 flight simulator, apt-get moo).",
+  "Out: glitches, bugs, fan myths and creepypasta (Herobrine), memes (Vim exit joke), and visible bundled utilities or games (xeyes, Windows 95 Pinball).",
+  "Cheat codes: state a ruling on Konami code. Recommended: accept it only as the Konami Code Easter eggs that developers hid in apps and sites, not as a generic cheat code.",
+  "Third-party toys that appear under a Google search (Google Gravity): rule explicitly. Recommended: out unless Google itself built it.",
+  "Aliases: accept the egg by game or app plus platform or author (Adventure Atari, Warren Robinett room). For Android, accept the generic 'Android version Easter egg' alongside named releases."
+ ]
+}

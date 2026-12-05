@@ -1,0 +1,17 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a coherent category, but a bare \"emulator\" invites mobile-SDK, VM and frontend readings, so the prompt should name hardware emulation outright and avoid \"old\" because the bank includes current-console emulators. Virtual PC reads to most players as a Windows virtualiser, and Free42 is a from-scratch reimplementation of the HP-42S rather than an emulator of its hardware, so both are trimmed.",
+ "prompt": "Name a hardware emulator (for a computer, console or arcade machine)",
+ "scope_in": [
+  "Any hardware or game-console emulator a major distribution packages or that has a Wikipedia article, including emulators of calculators, network gear and mainframes."
+ ],
+ "scope_out": [
+  "Mobile SDK device emulators and Android app players: Android Emulator, iOS Simulator, Genymotion, BlueStacks.",
+  "Clean-room reimplementations that do not emulate the original hardware: Free42."
+ ],
+ "remove": [
+  "Virtual PC",
+  "Free42"
+ ]
+}

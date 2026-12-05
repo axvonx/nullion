@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an internet service provider",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a company that sells consumer internet access, likely a big US/global ISP like Comcast or AT&T, though they might also think of hosting or CDN companies and then discard them.",
+   "answers": [
+    "Comcast",
+    "AT&T",
+    "Verizon",
+    "Spectrum",
+    "Cox",
+    "Google Fiber"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a company that provides IP transit or last-mile connectivity, widening to include backbone/Tier 1 carriers as well as consumer ISPs.",
+   "answers": [
+    "AT&T",
+    "Comcast",
+    "Verizon",
+    "Lumen",
+    "Cogent",
+    "CenturyLink"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an ISP in the networking-textbook sense (tiered hierarchy of Tier 1/2/3 providers), but will type familiar consumer names first.",
+   "answers": [
+    "Comcast",
+    "AT&T",
+    "Verizon",
+    "Level 3",
+    "Spectrum",
+    "Sprint"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name the company that provides home internet service, the one they complain about for ping and data caps.",
+   "answers": [
+    "Comcast",
+    "Xfinity",
+    "Spectrum",
+    "AT&T",
+    "Verizon Fios",
+    "Cox"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Restrict to the player's own country: BT, Virgin Media, Sky, Vodafone, Telekom, Orange, Jio, Airtel, NTT, Rogers, Telstra",
+  "Include mobile carriers as ISPs (T-Mobile, Vodafone, Jio)",
+  "Include satellite ISPs (Starlink, HughesNet, Viasat)",
+  "Include Tier 1 backbone/transit providers (Lumen, Cogent, NTT, Telia, GTT)",
+  "Include hosting, cloud, or DNS providers that sell internet connectivity (AWS, Cloudflare, Hetzner)",
+  "Include historic dial-up/online services (AOL, EarthLink, CompuServe, NetZero, Prodigy)",
+  "Include regional, municipal or small ISPs (Frontier, Windstream, Mediacom, Sonic, local co-ops)",
+  "Include brand names for products (Xfinity, Fios, Google Fiber, U-verse) versus parent company names (Comcast, Verizon)"
+ ]
+}

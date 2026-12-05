@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Galaxy S",
+   "verdict": "unclear",
+   "why": "Sub-series within a brand; the proposal sets level at product-line (Galaxy) but does not say whether Galaxy S/Note/Z count or fold into Galaxy."
+  },
+  {
+   "guess": "Galaxy Note",
+   "verdict": "unclear",
+   "why": "Same sub-series question; not stated whether it is accepted as its own answer or as an alias of Galaxy."
+  },
+  {
+   "guess": "Redmi Note",
+   "verdict": "unclear",
+   "why": "Redmi is in the tail, but the Note sub-line is not addressed."
+  },
+  {
+   "guess": "Nokia Lumia",
+   "verdict": "unclear",
+   "why": "Brand-prefixed form of Lumia; the proposal does not say whether maker-prefixed names are accepted as aliases."
+  },
+  {
+   "guess": "Xiaomi",
+   "verdict": "scope-out",
+   "why": "Xiaomi is a major phone brand and a sensible reader may type it as a line; the proposal lists only Redmi and does not say if brand names are accepted or rejected."
+  },
+  {
+   "guess": "Nothing Phone",
+   "verdict": "scope-out",
+   "why": "A real, current, notable line the draft tail omits; players naming recent lines would be turned away if the bank is limited to 2007-2015."
+  },
+  {
+   "guess": "ROG Phone",
+   "verdict": "scope-out",
+   "why": "A well-known gaming phone line absent from the draft; sensible reading of 'smartphone line' includes it."
+  },
+  {
+   "guess": "RedMagic",
+   "verdict": "scope-out",
+   "why": "Gaming phone line (Nubia Red Magic) absent from the draft; same recency/niche gap."
+  },
+  {
+   "guess": "Android",
+   "verdict": "fair",
+   "why": "A mobile OS, not a phone line."
+  },
+  {
+   "guess": "Snapdragon",
+   "verdict": "fair",
+   "why": "A chipset line, not a phone line."
+  },
+  {
+   "guess": "Samsung",
+   "verdict": "fair",
+   "why": "A manufacturer, not a product line; should be rejected, ideally with a nudge."
+  },
+  {
+   "guess": "iPhone 15",
+   "verdict": "fair",
+   "why": "A specific model; the proposal sets the level at the product line, so the generation is out (consider accepting by normalizing to iPhone)."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Accepts current and testing-relevant brands (Xiaomi, Nothing Phone) beyond the 2007-2015 tail and may type brand names."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Types sub-series (Galaxy S), maker-prefixed names and a chipset (Snapdragon) the proposal does not accept or address."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Mostly matches the historical tail (BlackBerry, Nexus), but Android as an OS is a different category."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes gaming and enthusiast lines (ROG Phone, RedMagic) and sub-series, which the draft tail does not cover."
+  }
+ ],
+ "issue": "The prompt does not say whether the bank is all-time or 2007-2015, nor whether the answer is a brand family or a sub-series, so current lines (Nothing Phone, ROG Phone) and sub-series (Galaxy S) are ambiguous or turned away.",
+ "reword": "Name a smartphone product line or series (e.g. iPhone, Galaxy), current or discontinued.",
+ "rulings": [
+  "In: any smartphone product line or series from any maker, current or discontinued, including gaming and enthusiast lines (ROG Phone, RedMagic, Nothing Phone).",
+  "In: sub-series (Galaxy S, Galaxy Note, Redmi Note, Pixel a-series) and maker-prefixed forms (Nokia Lumia, Google Pixel) accepted as aliases of the parent line.",
+  "Out: manufacturer or brand names alone (Samsung, Apple, Xiaomi, Huawei) unless the brand is also the line name (BlackBerry, Fairphone, OnePlus).",
+  "Out: specific models or generations (iPhone 15, Galaxy S24) unless normalized to the line; OSes (Android, iOS) and chipsets (Snapdragon, Tensor) are rejected.",
+  "Out: carrier or service plans; Microsoft Kin counts as In (a Bit Flip answer) and Treo/BlackBerry overlap with pre-iphone-phone must be settled by one shared accept list."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "prompt": "Name an identity or single sign-on product",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a hosted authentication/SSO service or protocol-based identity provider that devs integrate into apps, so Auth0, Okta and the like; protocols like OAuth/SAML are borderline but they would still type them.",
+   "answers": [
+    "Okta",
+    "Auth0",
+    "Google Sign-In",
+    "Azure AD",
+    "Firebase Auth",
+    "Keycloak"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an enterprise directory or SSO system for logging into many machines and services, leaning toward LDAP, Kerberos and Active Directory rather than web SaaS.",
+   "answers": [
+    "Active Directory",
+    "Kerberos",
+    "LDAP",
+    "Okta",
+    "FreeIPA",
+    "RADIUS"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a standard, protocol or system for federated identity and single sign-on as taught in security courses, so they would widen it to protocols as well as products.",
+   "answers": [
+    "Kerberos",
+    "OAuth",
+    "SAML",
+    "OpenID Connect",
+    "Active Directory",
+    "LDAP"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a service where you log in once and use that account across many sites or apps, such as Google or Microsoft account logins or password-manager style products, with little sense of enterprise IdPs.",
+   "answers": [
+    "Google",
+    "Microsoft account",
+    "Okta",
+    "Apple ID",
+    "Steam",
+    "Facebook login"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only commercial enterprise IdP SaaS products (Okta, Ping Identity, OneLogin, Entra ID), excluding protocols and consumer logins",
+  "Only open protocols/standards (SAML, OAuth, OIDC, Kerberos, LDAP)",
+  "Open-source identity software only (Keycloak, Authentik, FreeIPA, Authelia, Gluu)",
+  "Consumer social login buttons (Sign in with Google, Apple, Facebook, GitHub)",
+  "Password managers or credential vaults (1Password, Bitwarden, LastPass) as identity products",
+  "Multi-factor authentication or privileged access products (Duo, YubiKey, CyberArk) counted as identity products",
+  "Gaming or platform accounts (Steam, Battle.net, Xbox Live, Epic account, PSN) as identity systems",
+  "Government or national digital identity schemes (Login.gov, eID, Aadhaar, Verified.me)",
+  "Cloud provider IAM services (AWS IAM, Google Cloud IAM, Azure Entra ID)",
+  "Older or historical systems (Microsoft Passport, Windows CardSpace, OpenID 1.0, Shibboleth)"
+ ]
+}

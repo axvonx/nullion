@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a personal computer from the 1970s",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any famous home/personal computer released in the 1970s, probably the well-known Apple and Commodore era machines; they would not worry whether it was a kit or a mass-market product.",
+   "answers": [
+    "Apple II",
+    "Commodore PET",
+    "Altair 8800",
+    "TRS-80",
+    "Apple I",
+    "IBM 5100"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Any microcomputer built around a microprocessor in the 1970s, including hobbyist kits and single-board machines, not only commercial home computers.",
+   "answers": [
+    "Altair 8800",
+    "Apple I",
+    "KIM-1",
+    "IMSAI 8080",
+    "Apple II",
+    "SOL-20"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A historically significant early personal computer; they might widen to pre-microprocessor machines like the Xerox Alto or Kenbak-1 and think of the Altair as the canonical first.",
+   "answers": [
+    "Altair 8800",
+    "Apple II",
+    "Xerox Alto",
+    "Kenbak-1",
+    "Apple I",
+    "Commodore PET"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A retro home computer or console-like machine from the late 1970s that they could play games on, probably a household-name brand.",
+   "answers": [
+    "Apple II",
+    "Commodore PET",
+    "Atari 400",
+    "TRS-80",
+    "Atari 800",
+    "Apple 1"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only machines literally called 'personal computer' or 'PC' (IBM PC is 1981, so this would narrow to very few or none)",
+  "Only mass-market consumer home computers, excluding hobbyist kits like the Altair 8800 and KIM-1",
+  "Only microprocessor-based machines, excluding minicomputer-like or discrete-logic early machines like the Kenbak-1 and Xerox Alto",
+  "Wider: include game consoles such as the Atari 2600 or Magnavox Odyssey as personal computing devices",
+  "Wider: include programmable calculators or pocket computers from the 1970s, such as the HP-65 or Sharp PC-1211",
+  "Include non-US machines such as the Sinclair MK14, Acorn System 1, or Sharp MZ-80K",
+  "Name by manufacturer or brand (Apple, Commodore, Tandy) rather than a specific model",
+  "Wider: include the whole 1970s family of models (e.g., 'Apple II' versus 'Apple II Plus')"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "svchost",
+   "verdict": "fair",
+   "why": "It is a host process that runs many services, not a service itself. It is not in services.msc as an entry."
+  },
+  {
+   "guess": "IIS",
+   "verdict": "unclear",
+   "why": "The real service is World Wide Web Publishing Service (W3SVC) or IIS Admin. Whether the product name 'IIS' counts as an alias is not stated."
+  },
+  {
+   "guess": "SQL Server",
+   "verdict": "unclear",
+   "why": "It runs as a Windows service (MSSQLSERVER), but it is an installed product rather than part of the OS. The proposal's source (a clean install) would exclude it."
+  },
+  {
+   "guess": "RPC",
+   "verdict": "unclear",
+   "why": "The service is 'Remote Procedure Call (RPC)' (RpcSs). Whether abbreviations and partial display names are accepted is not stated."
+  },
+  {
+   "guess": "Windows Firewall",
+   "verdict": "unclear",
+   "why": "The current display name is 'Windows Defender Firewall' (mpssvc), so the common player name is a former or colloquial name. The alias policy must rule on it."
+  },
+  {
+   "guess": "Event Log",
+   "verdict": "unclear",
+   "why": "The display name is 'Windows Event Log' (EventLog). The proposal does not say whether dropping the 'Windows' prefix is accepted."
+  },
+  {
+   "guess": "Windows Time",
+   "verdict": "unclear",
+   "why": "This is the display name of W32Time. The proposal lists only the short name W32Time, so display-name coverage must be confirmed for every entry."
+  },
+  {
+   "guess": "wuauserv",
+   "verdict": "unclear",
+   "why": "The proposal says short names are aliases, but a short name in the vein of 'Spooler' or 'wuauserv' must be accepted for every entry, which the bank must guarantee."
+  },
+  {
+   "guess": "Xbox Live Auth Manager",
+   "verdict": "scope-out",
+   "why": "It is a real consumer-client service that gamers disable, but the Server-focused source table and the clean-install list may omit it. A sensible reading includes it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Also expects IIS and SQL Server, which are server roles or products hosted as services, not core OS services."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as SCM-registered services with short or display names, which is what the proposal intends, but also tries svchost, which is a process, not a service."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Expects the classic OS services (Print Spooler, Windows Update, Task Scheduler, DHCP Client). Only the Firewall naming is uncertain."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Reads it as Services-app items they have toggled, including consumer and client services such as Xbox Live Auth Manager that the Server-based source may not list."
+  }
+ ],
+ "issue": "The proposal's source is a Server guidance table, but players read it as anything in services.msc, including client/consumer services, product-installed services and abbreviated or former names, so the scope and alias policy are unstated.",
+ "reword": "Name a built-in Windows service (as listed in services.msc)",
+ "rulings": [
+  "In: any service in services.msc on a default Windows 10/11 install (client and server), matched by display name or short name (Spooler, wuauserv, W32Time).",
+  "In: common abbreviations and former names as aliases (Windows Firewall for Windows Defender Firewall, Event Log, Windows Time, RPC, Superfetch for SysMain, Windows Defender).",
+  "Out: host or system processes that are not services (svchost, explorer.exe, lsass.exe, csrss.exe).",
+  "Out: server roles, products and third-party programs installed later (SQL Server, Steam Client Service, Nvidia, antivirus engines). IIS is accepted only as an alias of World Wide Web Publishing Service.",
+  "Out: non-service meanings (Service Packs, Microsoft 365, Azure, consumer apps like OneDrive). Include default-install client services such as Xbox Live Auth Manager and pin the version list."
+ ]
+}

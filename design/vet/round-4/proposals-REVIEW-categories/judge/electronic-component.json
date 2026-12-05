@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "microcontroller",
+   "verdict": "unclear",
+   "why": "An IC/chip; the proposal's list is discrete parts and says nothing on whether ICs count, and it overlaps the pending integrated-circuit category."
+  },
+  {
+   "guess": "MOSFET",
+   "verdict": "scope-out",
+   "why": "A transistor type from the Transistors category; tail lists JFET and IGBT but not MOSFET, so it must be accepted as a transistor subtype."
+  },
+  {
+   "guess": "op amp",
+   "verdict": "unclear",
+   "why": "A standard electronics part but an IC; depends on the IC ruling."
+  },
+  {
+   "guess": "logic gate",
+   "verdict": "fair",
+   "why": "An abstract logic concept, not a physical component, though it is built from transistors."
+  },
+  {
+   "guess": "GPU",
+   "verdict": "fair",
+   "why": "A PC hardware part, not an electronic component in the circuit-element sense; belongs to a computer-hardware category."
+  },
+  {
+   "guess": "CPU",
+   "verdict": "unclear",
+   "why": "An IC and a PC part; the proposal must say whether finished chips or PC parts count, and it overlaps integrated-circuit."
+  },
+  {
+   "guess": "RAM",
+   "verdict": "fair",
+   "why": "A PC module and memory device, outside the circuit-component reading; overlaps integrated-circuit."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Reads physical board parts and also types microcontroller, an IC the proposal leaves unruled; the five head items match."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes ICs such as op amps and MOSFET subtypes; the proposal is discrete-leaning and does not say whether ICs count."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Basic circuit elements match the head; logic gate is a concept, not a part, and CPU or RAM widening is possible."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Expects PC parts (GPU, CPU, RAM) and hobby boards, which the proposal does not cover."
+  }
+ ],
+ "issue": "The proposal never says whether ICs, chips and subtypes (MOSFET, op amp, microcontroller) count, so engineers and hobbyists will type answers it silently rejects, and the prompt does not rule out PC parts.",
+ "reword": "Name a discrete electronic component (a part you'd solder onto a circuit board)",
+ "rulings": [
+  "In: subtypes of listed families (MOSFET, BJT, Schottky diode, LED, electrolytic capacitor, photodiode) are accepted as their own answers.",
+  "In: common single-function ICs sold as parts (op amp, 555 timer, voltage regulator); Out: complex chips (CPU, GPU, RAM, microcontroller, FPGA), which belong to integrated-circuit.",
+  "Out: PC hardware and peripherals (motherboard, PSU, keyboard, monitor); put a note in the prompt text that these are not parts.",
+  "Out: abstract concepts (logic gate, circuit) and software components.",
+  "Decide on electromechanical and sensor parts (relay, switch, thermistor, photoresistor, battery, speaker): the tail already lists relay and thermistor, so accept them and say so in the spec; flux capacitor is rejected."
+ ]
+}

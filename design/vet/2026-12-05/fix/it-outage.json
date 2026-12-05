@@ -1,0 +1,17 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope deliberately covers telecom networks, exchanges, airline and bank systems, and launch overloads, but 'IT outage' reads as a cloud or web service failing, so the prompt should name the wider category. Fail Whale is a mascot rather than an incident, and the 2012 leap second bug hit many unrelated sites rather than one service, so both should go.",
+ "prompt": "Name a famous outage of a computer system, network or online service (a crash or overload that took it down)",
+ "scope_in": [
+  "Computer systems behind telephone networks, stock exchanges, airlines and banks count when their failure took the service down (AT&T 1990, NYSE 2015, Delta 2016)."
+ ],
+ "scope_out": [
+  "Malware outbreaks remembered for their spread, even when they slowed networks (the Morris worm, WannaCry).",
+  "Mascots, error pages and memes standing in for many incidents (Fail Whale), and bugs that hit many unrelated services at once rather than one service (the 2012 leap second bug)."
+ ],
+ "remove": [
+  "Fail Whale",
+  "Leap second outage 2012"
+ ]
+}

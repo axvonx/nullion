@@ -1,0 +1,101 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Jenkins",
+   "verdict": "unclear",
+   "why": "CI/CD server with cron-style triggers; a sensible reading includes it (two of four players type it) but the proposal's list and 'Job scheduling' source don't say; spec must rule."
+  },
+  {
+   "guess": "Celery",
+   "verdict": "unclear",
+   "why": "Distributed task queue with Celery beat scheduler; job queue vs scheduler boundary is unstated."
+  },
+  {
+   "guess": "Sidekiq",
+   "verdict": "unclear",
+   "why": "Background job queue (with scheduled jobs in enterprise); queue vs scheduler is unstated, likely scope-out risk."
+  },
+  {
+   "guess": "Kubernetes",
+   "verdict": "scope-out",
+   "why": "Bare 'Kubernetes' is the most typed container scheduler; proposal only lists Kubernetes CronJob, so players typing the product name would be turned away unless aliased."
+  },
+  {
+   "guess": "launchd",
+   "verdict": "scope-out",
+   "why": "macOS's built-in scheduler (StartCalendarInterval) and a standard OS scheduler; missing from head and tail yet a hobbyist's first guess."
+  },
+  {
+   "guess": "Hadoop YARN",
+   "verdict": "scope-out",
+   "why": "Cluster resource manager and job scheduler for Hadoop; fits 'workload manager' and Mesos is already in the tail, so YARN's omission is inconsistent."
+  },
+  {
+   "guess": "Task Scheduler",
+   "verdict": "unclear",
+   "why": "Short form of Windows Task Scheduler; alias handling must be stated."
+  },
+  {
+   "guess": "Docker",
+   "verdict": "fair",
+   "why": "Container runtime, not a scheduler."
+  },
+  {
+   "guess": "Kubernetes (bare)/Docker Swarm",
+   "verdict": "unclear",
+   "why": "Orchestrators that schedule containers; the orchestrator boundary (Nomad and Mesos are in, Swarm is not mentioned) is unstated."
+  },
+  {
+   "guess": "systemd",
+   "verdict": "unclear",
+   "why": "Bare 'systemd' vs 'systemd timers'; players may type the former and the alias is unstated."
+  },
+  {
+   "guess": "Prefect",
+   "verdict": "unclear",
+   "why": "Workflow orchestrator in the same class as Airflow, Dagster and Luigi; the proposal admits workflow fuzz but doesn't rule."
+  },
+  {
+   "guess": "AWS Batch / EventBridge Scheduler",
+   "verdict": "unclear",
+   "why": "Cloud scheduled-job services are a sensible reading but unaddressed."
+  },
+  {
+   "guess": "CFS",
+   "verdict": "fair",
+   "why": "CPU/process scheduler, not a job scheduler, though a CS student might widen to it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Reads it as app-level task runners and queues (Celery, Sidekiq, Jenkins) and leans away from HPC, so the HPC-heavy tail is off their mental map."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Batch/cluster workload managers plus timers; aligns with the proposal's head and tail, though RTOS schedulers are a widening."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Batch and cluster scheduling; YARN and Mesos fit, but the CPU-algorithm widening is out of scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of personal-computer timed-task tools (Task Scheduler, cron, launchd); the proposal covers them except launchd, but Jenkins and Docker are wrong guesses."
+  }
+ ],
+ "issue": "The prompt 'job scheduler or workload manager' spans OS timers, HPC batch, workflow orchestrators, CI, queues and container orchestrators, and the proposal doesn't say which of these count, so common guesses like Jenkins, Celery, bare Kubernetes, launchd and YARN are ambiguous or wrongly omitted.",
+ "reword": "Name software that runs jobs automatically on a schedule or queues and allocates them across machines (e.g. cron, Slurm, Airflow)",
+ "rulings": [
+  "In: OS-level timers and schedulers (cron, at, anacron, systemd timers, launchd, Windows Task Scheduler), with 'Task Scheduler' and bare 'systemd' accepted as aliases.",
+  "In: HPC/cluster batch schedulers and resource managers (Slurm, PBS, LSF, HTCondor, Grid Engine, Hadoop YARN, Mesos, Nomad), plus mainframe/enterprise (JCL, Control-M); bare 'Kubernetes' accepted as alias of CronJob.",
+  "In: Workflow orchestrators with a scheduling core (Airflow, Luigi, Dagster, Prefect, Oozie); Quartz as a library scheduler.",
+  "Out: CPU/process schedulers (CFS, round-robin), container runtimes (Docker), and message brokers (RabbitMQ, Kafka).",
+  "Decide explicitly: CI servers (Jenkins), job queues (Celery, Sidekiq, Resque), and cloud services (AWS Batch, EventBridge). Recommend accepting those with built-in schedulers (Jenkins, Celery beat) and rejecting plain queues."
+ ]
+}

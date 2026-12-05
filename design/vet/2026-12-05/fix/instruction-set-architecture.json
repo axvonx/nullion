@@ -1,0 +1,16 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "trim",
+ "why": "The prompt already names the scope's category. The real mismatch is that the bank holds virtual-machine and virtual-ISA entries the scope's Out list already excludes, so those should be removed. Apple Silicon is a chip brand that the precise term 'instruction set architecture' does not invite, and AArch64 already covers it. GPU, teaching and historic-machine ISAs (AMD GCN, MIX, MMIX, Cray-1) are named hardware or textbook ISAs the scope explicitly accepts, so those objections do not hold.",
+ "prompt": null,
+ "scope_in": [],
+ "scope_out": [
+  "Chip, SoC and processor brand names that implement an ISA: Apple Silicon, Snapdragon, Exynos."
+ ],
+ "remove": [
+  "WebAssembly",
+  "JVM bytecode",
+  "PTX",
+  "eBPF"
+ ]
+}

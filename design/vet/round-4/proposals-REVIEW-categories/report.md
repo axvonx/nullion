@@ -1,0 +1,924 @@
+# Prompt vet of REVIEW-categories.md (2026-12-05)
+
+100 ticked items read cold by four simulated players, then judged against each proposal's own text (`scripts/bank/vet.py proposals`). Gate (placeholder): 4+ sensible guesses turned away, or 1+ player reading another question. **25 flagged.** The rulings are lines the scope spec must state; the build's scope draft should take them.
+
+- **FLAG · 48. Name a system alert sound** · `system-sound` · risk 28
+  - issue: The prompt 'Name a system alert sound' is open to generic terms (beep, bell, BEL, POST beep) and mobile/Linux sounds, while the proposal only accepts named sound files from macOS, Windows and classic Mac OS.
+  - gate: 10 sensible guesses turned away (BEL, \a, POST beep, system bell, Tri-tone, Pixie Dust)
+  - gate: read as another question by systems, hardware or embedded engineer, CS student who reads textbooks
+  - reword: "Name a built-in alert sound shipped with macOS, Mac OS or Windows (e.g. a sound's file or scheme name)"
+  - the scope must rule on: beep, ding, chime, bell, Windows error sound, Hero, Glass
+  - ruling: In: file names in macOS /System/Library/Sounds (complete list incl. Blow, Morse, Pop), classic Mac OS alert sounds (e.g. Sosumi, Quack, Wild Eep), and Windows Media sound names per version (e.g. The Microsoft Sound, tada, Ding, Chord).
+  - ruling: Out: generic descriptors (beep, bell, chime, buzz, notification) and the ASCII BEL / \a / terminal bell, unless the word is itself an official sound name (e.g. 'Simple Beep', 'Chimes').
+  - ruling: Out: BIOS/PC-speaker POST beep codes and console startup sounds; Android, iOS and Linux freedesktop sound names (Tri-tone, Pixie Dust, dialog-error) unless the spec adds those platforms.
+  - ruling: In: Windows event/scheme labels (Critical Stop, Exclamation, Asterisk, Default Beep) only if the spec decides to accept them; otherwise state them Out.
+  - ruling: Matching: accept case-insensitive names with or without the file extension and with 'the' omitted (The Microsoft Sound), and singular/plural variants (Chime/Chimes).
+- **FLAG · 51. Name a law about computers or the internet** · `tech-law` · risk 22
+  - issue: The prompt 'a law about computers or the internet' is read by most players as named laws and adages of computing (Moore's, Amdahl's, Conway's), while the proposal intends only legislation, so most typed answers would be rejected.
+  - gate: 5 sensible guesses turned away (Amdahl's law, Metcalfe's law, Kryder's law, Gustafson's law, Brooks's law)
+  - gate: read as another question by web or app developer, systems, hardware or embedded engineer, CS student who reads textbooks
+  - reword: "Name a piece of legislation about computers or the internet (a statute, act, or regulation)"
+  - the scope must rule on: Moore's law, Conway's law, Godwin's law, Postel's law, Dennard scaling, Hofstadter's law, Little's law, Poe's law
+  - ruling: In: enacted statutes, acts, directives and regulations on computing, data, privacy, or the internet, from any country (GDPR, DMCA, CFAA, Digital Services Act).
+  - ruling: Out: eponymous adages and engineering laws (Moore's, Amdahl's, Conway's, Godwin's, Metcalfe's); route them to a separate named-laws category.
+  - ruling: In or out: bills that never became law (SOPA, PIPA) must be decided explicitly; recommended In, flagged as proposed bills.
+  - ruling: In: broad statutes that matter to tech but are not computer-specific (Patriot Act, HIPAA); decide whether Patriot Act stays given the 'about computers' framing.
+  - ruling: Out: court cases (reserved for tech-court-case) and non-binding frameworks or guidelines.
+- **FLAG · 25. Name a software company, current or defunct** · `software-company` · risk 16
+  - issue: The prompt does not say whether hardware, internet or platform giants and game companies count, so many sensible guesses (Google, EA, Wind River, Canonical) would be rejected or are undefined.
+  - gate: 6 sensible guesses turned away (Google, Wind River, Canonical, EA, Activision, Ubisoft)
+  - gate: read as another question by tech-savvy gamer and hobbyist who is not a programmer
+  - reword: "Name a company whose main business is making or selling software (current or defunct)"
+  - the scope must rule on: Meta, Amazon, Apple, IBM, Sun Microsystems, Blizzard, Valve
+  - ruling: In: pure-play and enterprise software vendors, including open-source commercial vendors (Microsoft, Oracle, Adobe, Red Hat, Canonical) and embedded/OS software vendors (Wind River).
+  - ruling: In: game publishers and developers whose product is software (EA, Activision, Ubisoft, Blizzard, Valve, Infocom, Brøderbund), consistent with the tail.
+  - ruling: Out: internet and ad-funded giants (Google, Meta, Amazon) and chip makers (Intel, Nvidia, Samsung), unless the Accepts list names them explicitly. Decide on Google and say so.
+  - ruling: Mixed hardware/software firms (Apple, IBM, Sun Microsystems): rule explicitly in or out and cross-reference defunct-computer-company so each firm lives in one category.
+  - ruling: Subsidiaries and brands (Blizzard, GitHub, LinkedIn): accept them if they are named software makers, with the parent as an alias.
+- **FLAG · 49. Name a product codename** · `product-codename` · risk 16
+  - issue: The prompt 'Name a product codename' does not signal that chip and GPU microarchitectures and public release names are out, so hardware-minded players will type many answers the bank rejects while sharing the same category word.
+  - gate: 6 sensible guesses turned away (Skylake, Zen, Haswell, Sandy Bridge, Raptor Lake, Ampere)
+  - gate: read as another question by systems, hardware or embedded engineer
+  - reword: "Name the internal codename of an operating system or game console (e.g. Longhorn, Revolution), not a chip architecture or public release name."
+  - the scope must rule on: Cupcake, Hummingbird, Whistler, Darwin, Dolphin
+  - ruling: Out: CPU/GPU microarchitecture codenames (Skylake, Zen, Haswell, Ampere), covered by intel-microarchitecture and gpu-microarchitecture.
+  - ruling: Out: public release names such as Android desserts (Cupcake), macOS names (Sierra, Big Sur) and Ubuntu/Debian releases, since they are marketed names rather than secret codenames.
+  - ruling: In: pre-release internal codenames of operating systems, consoles, phones and Apple/Microsoft/Sony/Nintendo/Sega products, including cancelled projects (Copland, Taligent, Cairo).
+  - ruling: Out: open-source or web project names (Chromium, Project Loom, Project Fugu) and military/government operation names (sigint-codename domain, Manhattan Project).
+  - ruling: Ruling needed on codenames that became public names (Darwin, Dolphin as the GameCube codename): In only if used as the pre-release development name.
+- **FLAG · 54. Name a robot** · `robot` · risk 16
+  - issue: The bare prompt 'Name a robot' invites software bots and fictional robots, but the bank accepts only real, built physical robots, so many natural guesses would be turned away.
+  - gate: 6 sensible guesses turned away (R2-D2, c-3po, wall-e, bender, glados, HAL 9000)
+  - gate: read as another question by a web or app developer
+  - reword: "Name a real, physical robot (a specific built machine or model, not a fictional character or a software bot)"
+  - the scope must rule on: robots.txt, googlebot, chatbot, ROS, arduino robot
+  - ruling: Out: fictional robots (R2-D2, C-3PO, WALL-E, Bender) and fictional AIs (HAL 9000, GLaDOS); they belong to fictional-computer.
+  - ruling: Out: software bots and crawlers (Googlebot, chatbots, RPA bots) and robots.txt; they are not physical robots.
+  - ruling: Out: robotics frameworks and software (ROS, Selenium) and generic types (industrial arm, drone); only named robot models or individual machines count.
+  - ruling: In: named real robots, including products (Roomba, Spot, Pepper), research and historic machines (Shakey, Unimate), and space robots (Curiosity, Canadarm, Dextre).
+  - ruling: Rulings needed: individual rovers count by name (Curiosity, Sojourner); hobby kits and branded robot lines (LEGO Mindstorms, Arduino Robot) are a decision for the spec, and chess computers like Deep Blue are out.
+- **FLAG · 70. Name a macOS command** · `macos-command` · risk 16
+  - issue: The prompt 'Name a macOS command' reads as any Terminal command on a Mac, but the proposal accepts only Apple-specific tools, so common guesses like ls, grep and sudo would be rejected as wrong.
+  - gate: 8 sensible guesses turned away (ls, cd, grep, chmod, ps, cat)
+  - reword: "Name a Mac-only Terminal command (one that ships with macOS and isn't standard on Linux)"
+  - the scope must rule on: sysctl, dtrace, lldb, otool, defaults write
+  - ruling: Out: standard Unix/POSIX/GNU commands that also exist on Linux (ls, cd, grep, chmod, ps, cat, sudo, killall); the reworded prompt must say Mac-only so they are fair rejections.
+  - ruling: In: Apple-specific tools shipped with macOS or its Command Line Tools (diskutil, launchctl, otool, xcrun, codesign, lldb); decide and state the Xcode CLT boundary, and accept historic or removed ones such as airport.
+  - ruling: Out: third-party tools and package managers (brew, mas) and non-CLI readings: keyboard shortcuts, GUI menu items, Spotlight/Siri, Shortcuts/Automator actions, recovery key combos.
+  - ruling: Ruling on shared tools with Darwin-specific behaviour or ports (sysctl, dtrace): state whether they count as Mac-only; recommend Out unless Apple-original.
+  - ruling: Ruling on subcommands and arguments: 'defaults write' matches the command 'defaults'; accept the base command with any subcommand or flags, and treat osascript/AppleScript as accepted only as the osascript command.
+- **FLAG · 50. Name a project management or team collaboration tool** · `collaboration-tool` · risk 14
+  - issue: The proposal mixes project management with chat and collaboration but omits Jira, Linear and Redmine and does not rule on issue trackers, code hosts, wikis or chat, so the most common guesses would be turned away.
+  - gate: read as another question by a web or app developer, a systems, hardware or embedded engineer
+  - reword: "Name a project management or team task-tracking tool (e.g. a task board, issue tracker or team workspace)"
+  - the scope must rule on: GitHub, GitLab, Bugzilla, Confluence, Discord
+  - ruling: In: dedicated project management and task-board tools, including issue trackers used as PM (Jira, Linear, Redmine, Trello, Asana, Monday.com, ClickUp, Basecamp, Microsoft Project).
+  - ruling: In: team workspace and collaboration suites (Notion, Microsoft Teams, Slack, Confluence, Airtable, Smartsheet), including defunct ones (Google Wave, HipChat, Lotus Notes).
+  - ruling: Out: code hosts and version control (GitHub, GitLab, Git) unless the answer is their PM product, and pure bug trackers (Bugzilla) go to the bug-tracker category.
+  - ruling: Out: general chat or voice apps (Discord, Zoom), document editors (Google Docs) and non-software methods (Scrum, Kanban, whiteboards).
+  - ruling: Decide the Slack and Teams overlap with instant-messenger: accept them here but state the double-tag explicitly.
+- **FLAG · 71. Name an Android permission** · `android-permission` · risk 14
+  - issue: The prompt does not say whether answers are manifest constants or plain-language permission names, so non-programmers type Settings labels the constant-only bank would reject.
+  - gate: 5 sensible guesses turned away (camera, location, microphone, contacts, notifications)
+  - gate: read as another question by a tech-savvy gamer and hobbyist who is not a programmer
+  - reword: "Name an Android manifest permission (e.g. INTERNET or android.permission.CAMERA)"
+  - the scope must rule on: BLUETOOTH_CONNECT, NFC, WRITE_EXTERNAL_STORAGE, READ_EXTERNAL_STORAGE, storage
+  - ruling: In: any android.permission.* constant from the Manifest.permission reference, with or without the android.permission. prefix, case-insensitive, including deprecated ones (READ_/WRITE_EXTERNAL_STORAGE).
+  - ruling: In: plain Settings-style names that map one-to-one to a single constant (camera, microphone, notifications); Out or alias-only: group labels that span several constants (location, contacts, storage), decide per label and list the aliases.
+  - ruling: Out: special-access toggles by Settings name (Draw over other apps, Modify system settings), unless listed as aliases of SYSTEM_ALERT_WINDOW or WRITE_SETTINGS.
+  - ruling: Out: third-party and OEM namespaces (com.google.android.c2dm.permission.RECEIVE, Samsung permissions), Linux concepts (rwx, SELinux, inet group), and MDM policies.
+  - ruling: In: signature/privileged constants documented in Manifest.permission (BIND_ACCESSIBILITY_SERVICE, INSTALL_PACKAGES, WRITE_SECURE_SETTINGS); Out: any restriction to runtime/dangerous-only, so INTERNET stays valid.
+- **FLAG · 90. Name an identity or single sign-on product** · `identity-provider` · risk 14
+  - issue: 'Identity or single sign-on product' is read as protocols, consumer logins and hosted developer auth services by three of four players, while the proposal covers only enterprise and directory products and leaves protocols and consumer accounts unruled.
+  - gate: 5 sensible guesses turned away (Google Sign-In, Microsoft account, Apple ID, Facebook login, Firebase Auth)
+  - gate: read as another question by a tech-savvy gamer and hobbyist who is not a programmer
+  - reword: "Name an enterprise identity, directory or single sign-on software product or service (not a protocol)"
+  - the scope must rule on: Kerberos, LDAP, SAML, OAuth, OpenID Connect, RADIUS, Google
+  - ruling: Out: protocols and standards (Kerberos, LDAP, SAML, OAuth, OpenID Connect, RADIUS); accept product names that implement them (MIT Kerberos, FreeRADIUS, OpenLDAP) and show a 'that's a protocol' message instead of a plain miss.
+  - ruling: In: hosted developer auth services and CIAM (Firebase Auth, Amazon Cognito, Clerk, Stytch, FusionAuth, Auth0) and cloud IAM directories (Entra ID, AWS IAM Identity Center, Google Cloud Identity).
+  - ruling: Decide on consumer accounts and social logins (Google Account, Microsoft account, Apple ID, Sign in with Apple/Facebook): either In as SSO products, or Out with an explicit message; recommend In for Google, Microsoft and Apple identity services, Out for platform accounts like Steam.
+  - ruling: Out: password managers (1Password, Bitwarden), standalone MFA hardware or tokens (YubiKey), and government eID schemes. In: Duo Security (already in tail) and PAM/MFA vendors only if they ship SSO or directory features.
+  - ruling: Alias rule: accept Azure AD, Microsoft Entra ID and Azure Active Directory as one answer, and accept vendor-only names (Okta, Ping) as the product.
+- **FLAG · 4. Name a file extension** · `file-extension` · risk 12
+  - issue: The bare prompt reads as 'any file suffix', but the scope narrows to program/system/config, and its own head (.txt, .iso) already breaks that narrowing, so many natural guesses would be rejected or are undecided.
+  - gate: 6 sensible guesses turned away (.png, .pdf, .zip, .mp3, .jpg, .mp4)
+  - reword: "Name a file extension for programs, installers or system files (like .exe)"
+  - the scope must rule on: .js, .html, .json, .css, .py, .c, .h, .so
+  - ruling: In: any listed extension typed with or without the leading dot, case-insensitive (exe = .exe = .EXE).
+  - ruling: In: compiled and system binaries beyond the tail (.so, .o, .elf, .bin, .sys, .dylib, .app).
+  - ruling: In: source and script files (.c, .h, .cpp, .java, .py, .js) and config/data files (.json, .xml, .yaml, .cfg).
+  - ruling: Out: image, audio, video, document and archive formats (.png, .jpg, .mp3, .mp4, .pdf, .zip), left to the sibling categories; if the prompt stays unreworded, accept them instead.
+  - ruling: Resolve the head: drop .txt and .iso, or explicitly admit plain text and disk images as in scope.
+- **FLAG · 10. Name an emoticon** · `emoticon` · risk 12
+  - issue: The proposal accepts only exact glyph strings, so nose-less versus nosed variants, wrapped Eastern faces and common unlisted faces (:/, :|, :'(, -_-, B)) will turn away guesses that players reasonably type.
+  - gate: 6 sensible guesses turned away (:/, :-/, :'(, :|, -_-, B))
+  - reword: "Name a text emoticon (a face or symbol typed with keyboard characters, not an emoji)."
+  - the scope must rule on: :), :P, :-(, :-D, ;-), (^_^), >_<, :-O
+  - ruling: In: nose and no-nose variants of the same Western face are one answer (:) = :-), :( = :-(, :P = :-P, ;) = ;-)); matching is case-insensitive (:p = :P, xd = XD).
+  - ruling: In: Eastern faces with or without wrapping parentheses (^_^ = (^_^), >_< = (>_<)); the shrug and Lenny count as emoticons.
+  - ruling: In: add the core Western faces :/ (:-/), :| (:-|), :'( and B) (8-) as the cool-face twin) to the bank so the standard table is covered; add -_- to the Eastern faces.
+  - ruling: Out: emoji (😀), Twitch-style emotes (Kappa, PogChamp), and stickers or reaction images.
+  - ruling: Out: descriptive names (smiley, frowny) and emotion words; players must type the glyph string, and the prompt should say so.
+- **FLAG · 20. Name a graphics setting in a PC game** · `game-graphics-setting` · risk 12
+  - issue: The prompt reads as 'any option in the video menu', but the proposal is a bank of named rendering techniques and vendor features, so the most common guesses (resolution, texture quality, shadows, fps limit) would be rejected.
+  - gate: 6 sensible guesses turned away (resolution, texture quality, shadows, shadow quality, fps limit, fullscreen / windowed / borderless)
+  - reword: "Name a graphics setting in a PC game's video options menu (e.g. anti-aliasing, V-Sync)."
+  - the scope must rule on: vsync, texture filtering, dlss, brightness / gamma, upscaling / render scale
+  - ruling: In: generic menu options (resolution, texture quality, shadow quality, fps limit/frame cap, render scale, fullscreen/windowed/borderless, brightness/gamma, field of view); players will type them first, so the bank must accept them.
+  - ruling: In: named techniques and vendor features (anti-aliasing and variants FXAA/SMAA/TAA, ray tracing, DLSS/FSR/XeSS, frame generation, Reflex, ambient occlusion, motion blur, bloom).
+  - ruling: In: umbrella terms and aliases map to the listed entries (vsync = V-Sync = vertical sync; texture filtering = anisotropic filtering; DLSS versions = DLSS; upscaling = accepted).
+  - ruling: Out: presets/values (low, medium, high, ultra), GPU control-panel-only options, config-file or console-variable names, and hardware specs.
+  - ruling: Resolve the shading-technique overlap by tagging only: ray tracing, ambient occlusion and parallax occlusion mapping stay in both categories.
+- **FLAG · 91. Name a content delivery network** · `cdn` · risk 12
+  - issue: The scope is silent on cloud-provider CDN products, defunct or rebranded CDNs, first-party networks (Steam, Riot) and bare parent-company names, so many legitimate guesses would be rejected.
+  - gate: 6 sensible guesses turned away (Azure CDN / Microsoft Azure CDN, Google Cloud CDN, Alibaba Cloud CDN / Tencent Cloud CDN, MaxCDN / EdgeCast / Verizon Digital Media, KeyCDN / CDN77 / Sucuri / Yandex CDN, Google Hosted Libraries)
+  - reword: "Name a CDN (content delivery network) provider or service"
+  - the scope must rule on: Netflix, Steam, Amazon / AWS, Google
+  - ruling: In: cloud-provider CDN products by their product name (Azure CDN, Google Cloud CDN, Alibaba Cloud CDN, Tencent Cloud CDN, CloudFront); bare 'Amazon', 'Google' or 'Microsoft' is Out.
+  - ruling: In: defunct, merged or rebranded CDNs (MaxCDN, EdgeCast, Verizon Digital Media, Limelight/Edgio, Level 3), with old and new names as aliases.
+  - ruling: In: first-party content networks only when they are named as a CDN (Netflix Open Connect, Google Global Cache, Steam content servers); alias bare 'Netflix' to Open Connect.
+  - ruling: In: regional and small providers that sell CDN service (KeyCDN, CDN77, Yandex CDN, ChinaCache, CDNetworks) and public library CDNs (cdnjs, unpkg, jsDelivr, Google Hosted Libraries); alias Bunny CDN to Bunny.net.
+  - ruling: Out: P2P or decentralized protocols (BitTorrent, IPFS, Filecoin) and pure security or DNS vendors with no CDN product.
+- **FLAG · 41. Name a voice or video calling app** · `video-calling` · risk 10
+  - issue: The prompt reads as any app people use to make voice or video calls, but the proposal is vague on messengers and chat platforms (Discord, WhatsApp, Telegram, Messenger), so many typical guesses would be rejected or left undecided.
+  - gate: 5 sensible guesses turned away (WhatsApp, Messenger, Signal, Viber, Linphone)
+  - reword: "Name an app or service used to make voice or video calls over the internet"
+  - the scope must rule on: Discord, Telegram, Asterisk, Teams, Meet, WeChat
+  - ruling: In: messaging and chat apps with built-in voice or video calling (WhatsApp, Discord, Telegram, Messenger, Signal, Viber, WeChat); accept in both video-calling and instant-messenger.
+  - ruling: In: voice-only apps and gaming voice chat (TeamSpeak, Ventrilo, Mumble, Discord) as well as video apps.
+  - ruling: In: VoIP softphone clients and open-source apps (Linphone, Jitsi, Ekiga).
+  - ruling: Out: protocols and standards (VoIP, SIP, WebRTC, H.323), servers and PBX infrastructure (Asterisk), and hardware (Polycom phones, landlines) unless it is a named calling app or service.
+  - ruling: Alias rule: accept bare short names (Teams, Meet, Hangouts) and old product names (Skype for Business, Lync) as matches for the listed apps.
+- **FLAG · 45. Name a dot-com bubble company** · `dot-com-company` · risk 10
+  - issue: The prompt does not say whether survivors (Amazon, Yahoo, eBay), pre-1995 firms like AOL, or telecom and hardware bubble firms count, so players will type many guesses the scope rejects or leaves undefined.
+  - gate: 5 sensible guesses turned away (aol, cisco, sun microsystems, lucent, worldcom)
+  - reword: "Name an internet company from the late-1990s dot-com bubble (founded or IPO'd 1995-2001), whether it crashed or survived."
+  - the scope must rule on: amazon, yahoo, ebay, napster
+  - ruling: In: dot-com survivors that were founded or IPO'd 1995-2001 (Amazon, Yahoo, eBay, Google), so the bank accepts them.
+  - ruling: In: AOL as a named exception, since it was central to the bubble despite its 1992 IPO.
+  - ruling: In: Napster (founded 1999), as an internet business founded in the window.
+  - ruling: Out: telecom, networking and hardware firms (Cisco, Sun, Lucent, WorldCom, Global Crossing), which belong to the defunct-computer-company overlap, not this category.
+  - ruling: Out: companies founded after 2001 (MySpace, Facebook) and companies from other bubbles (crypto, AI).
+- **FLAG · 62. Name a classic computer science book** · `cs-book` · risk 10
+  - issue: The prompt's word 'classic' and the phrase 'computer science book' invite popular-history, security, AI and systems titles that the two Wikipedia categories may not contain, while the scope text only says 'CS or programming book'.
+  - gate: 5 sensible guesses turned away (Artificial Intelligence: A Modern Approach, Code: The Hidden Language of Computer Hardware and Software, The Cuckoo's Egg, Hackers: Heroes of the Computer Revolution, The Soul of a New Machine)
+  - reword: "Name a famous book about computer science or programming"
+  - the scope must rule on: Designing Data-Intensive Applications, Computer Systems: A Programmer's Perspective, Operating System Concepts, Modern Operating Systems, Computer Organization and Design
+  - ruling: In: any published book on computer science or programming with a Wikipedia article, including textbooks (algorithms, OS, architecture, compilers, AI) and craft/practice books (Clean Code, Pragmatic Programmer, Mythical Man-Month).
+  - ruling: In: nicknames and initialisms (Dragon Book, Wizard Book, Camel Book, K&R, CLRS, GoF) as aliases, with volume, edition and subtitle variants accepted.
+  - ruling: Decide explicitly on popular computing nonfiction (Hackers, Soul of a New Machine, The Cuckoo's Egg, Code): recommend In if it has a Wikipedia article and is primarily about computing.
+  - ruling: Out: fiction (Neuromancer, Snow Crash), and biographies or histories of people (The Innovators, Turing biographies) unless they are in the in-scope categories.
+  - ruling: 'Classic' does not gate membership. Notable modern books without a Wikipedia article (Designing Data-Intensive Applications) are In only if a stated exception adds them; otherwise Out.
+- **FLAG · 95. Name a free or open-source software developer** · `open-source-developer` · risk 10
+  - issue: 'Developer' in the prompt invites organizations, projects and maintainers, while the proposal is a people-only list of famous creators, so many natural answers are ambiguous or rejected.
+  - gate: read as another question by a tech-savvy gamer and hobbyist who is not a programmer
+  - reword: "Name a person who created or leads a well-known free or open-source software project"
+  - the scope must rule on: Mozilla, GNU, Linux Foundation, Free Software Foundation, Evan You, Dan Abramov, Ryan Dahl, Greg Kroah-Hartman
+  - ruling: In: individual people who created, founded or lead/maintain a notable free or open-source project (Torvalds, Kroah-Hartman, Evan You, Ryan Dahl, Dan Abramov).
+  - ruling: Out: organizations, foundations, companies and teams (Mozilla, GNU, FSF, Linux Foundation, Valve, VS Code team); the prompt must say 'person'.
+  - ruling: Out: software or project names given in place of their authors (Blender, VLC, OBS, Linux); accept the creator instead (Ton Roosendaal, Jean-Baptiste Kempf).
+  - ruling: In: figures who also write code for free software even if known as advocates or academics (Stallman, ESR, Tanenbaum for Minix); exclude pure advocates with no authored software.
+  - ruling: In: language and tool creators (van Rossum, Wall, Lerdorf); allow the overlap with language-designer rather than excluding it.
+- **FLAG · 6. Name a smartphone line** · `smartphone-line` · risk 8
+  - issue: The prompt does not say whether the bank is all-time or 2007-2015, nor whether the answer is a brand family or a sub-series, so current lines (Nothing Phone, ROG Phone) and sub-series (Galaxy S) are ambiguous or turned away.
+  - gate: 4 sensible guesses turned away (Xiaomi, Nothing Phone, ROG Phone, RedMagic)
+  - reword: "Name a smartphone product line or series (e.g. iPhone, Galaxy), current or discontinued."
+  - the scope must rule on: Galaxy S, Galaxy Note, Redmi Note, Nokia Lumia
+  - ruling: In: any smartphone product line or series from any maker, current or discontinued, including gaming and enthusiast lines (ROG Phone, RedMagic, Nothing Phone).
+  - ruling: In: sub-series (Galaxy S, Galaxy Note, Redmi Note, Pixel a-series) and maker-prefixed forms (Nokia Lumia, Google Pixel) accepted as aliases of the parent line.
+  - ruling: Out: manufacturer or brand names alone (Samsung, Apple, Xiaomi, Huawei) unless the brand is also the line name (BlackBerry, Fairphone, OnePlus).
+  - ruling: Out: specific models or generations (iPhone 15, Galaxy S24) unless normalized to the line; OSes (Android, iOS) and chipsets (Snapdragon, Tensor) are rejected.
+  - ruling: Out: carrier or service plans; Microsoft Kin counts as In (a Bit Flip answer) and Treo/BlackBerry overlap with pre-iphone-phone must be settled by one shared accept list.
+- **FLAG · 11. Name a mobile game** · `mobile-game` · risk 8
+  - issue: The prompt is open about era and origin, so players type current gacha, esports and port titles that the proposal's casual-hit and Nokia-to-now scope does not clearly accept.
+  - gate: 4 sensible guesses turned away (Genshin Impact, PUBG Mobile, Clash Royale, Brawl Stars)
+  - reword: "Name a game that was released for phones (feature phone, iOS or Android), including ports"
+  - the scope must rule on: Among Us, Tetris, Call of Duty Mobile, Honkai Star Rail
+  - ruling: In: games released on iOS, Android or bundled with feature phones, including Snake and Space Impact, regardless of genre or monetization.
+  - ruling: In: mobile-native hits of any era, including current gacha and shooter titles (Genshin Impact, PUBG Mobile, Clash Royale, Brawl Stars).
+  - ruling: In: cross-platform games with an official iOS/Android release (Among Us, Tetris, Plants vs. Zombies).
+  - ruling: In: official mobile editions of console or PC franchises (Call of Duty Mobile, Pokémon Go).
+  - ruling: Out: handheld console games (Game Boy, Switch), engines such as Unity, and genre labels such as hyper-casual.
+- **FLAG · 22. Name a piece of educational software** · `educational-software` · risk 8
+  - issue: The bare term 'educational software' invites LMSs, MOOCs, simulators and study apps, while the bank is aimed at nostalgic school-lab edutainment with a few consumer apps like Duolingo.
+  - gate: 4 sensible guesses turned away (Khan Academy, Quizlet, Codecademy, Minecraft Education)
+  - reword: "Name a classic educational game or learning program (like Oregon Trail or Duolingo)"
+  - the scope must rule on: Anki, Coursera, Udemy, Moodle, Blackboard, Canvas, Scratch, Logisim
+  - ruling: In: edutainment games and learning programs made for students or kids, 1980s to today (Oregon Trail, Math Blaster, Kid Pix, Zoombinis, Brain Age).
+  - ruling: In: consumer learning and study apps aimed at individuals (Duolingo, Khan Academy, Quizlet, Codecademy, Anki).
+  - ruling: Decide and state: LMSs (Moodle, Canvas, Blackboard) and MOOC platforms (Coursera, Udemy, edX). Recommended Out, since they are institutional platforms rather than learning programs.
+  - ruling: In: Scratch and Minecraft Education as made-for-learning products; Out: general professional or dev tools used in teaching (MATLAB, Arduino IDE, Excel, Wikipedia, YouTube).
+  - ruling: Decide and state: The Typing of the Dead and Logisim. Recommended Out for The Typing of the Dead (Bit Flip joke only) and In for Logisim only if teaching simulators are admitted.
+- **FLAG · 58. Name a Windows system file** · `windows-system-file` · risk 8
+  - issue: The proposal lists only a hand-picked set of boot, process and DOS-era files, but 'system file' also invites core DLLs, built-in programs, registry hives, modern boot files and folders, and it never states which of these count.
+  - gate: 4 sensible guesses turned away (kernel32.dll, ntdll.dll, cmd.exe, bootmgr)
+  - reword: "Name a file that ships with Windows or MS-DOS (a core system file such as a DLL, EXE, driver, boot or config file)"
+  - the scope must rule on: hosts, SYSTEM, system32, dxdiag
+  - ruling: In: DLLs and EXEs that ship in C:\Windows or System32 (kernel32.dll, ntdll.dll, cmd.exe, taskmgr.exe) alongside the listed hal.dll and lsass.exe.
+  - ruling: In: modern and legacy boot files (bootmgr, BCD, winload.exe, NTLDR, IO.SYS) and system-attribute files like pagefile.sys, swapfile.sys.
+  - ruling: In: registry hive files (SYSTEM, SAM, SOFTWARE, NTUSER.DAT) and the hosts file; Out: the registry as a whole and bare program names without a file form (task manager).
+  - ruling: Out: folders, including System32 and the Windows directory (remove System32 from the head or rename the category to 'file or folder').
+  - ruling: Out: third-party apps in Program Files and log/event files unless the spec explicitly adds them; state whether built-in tools like regedit.exe and notepad.exe count.
+- **FLAG · 75. Name a CPU register** · `cpu-register` · risk 8
+  - issue: The scope never says how 64-bit/32-bit/16-bit sub-register names, abbreviations (PC, SP) and numbered registers (R0) are grouped, nor whether textbook registers (IR, MAR, MDR) and generic roles count, so common player guesses are unclear or would be turned away.
+  - gate: read as another question by a CS student who reads textbooks
+  - reword: "Name a register found inside a CPU (a named register on any processor architecture)"
+  - the scope must rule on: rax, rsp, pc, sp, instruction pointer, r0, status register, accumulator
+  - ruling: In: sub-register and width variants of one register (EAX, RAX, AX, AL, EIP, RIP) accepted as the same answer, and PC/SP/IP abbreviations alias their long forms (program counter, stack pointer, instruction pointer).
+  - ruling: In: textbook registers (instruction register, memory address register, memory data register, accumulator) and generic roles (status/flags register, link register) accepted as answers.
+  - ruling: In: numbered registers (R0-R31, X0-X30, $t0) accepted as general-purpose register answers, with the numbered family grouped as a single answer.
+  - ruling: In: segment, control (CR0-CR4), debug (DR0), and vector/FPU registers (XMM0, ST0) accepted; Out: MSRs, peripheral/GPIO/UART registers, GPU registers, and caches (L1/L2).
+  - ruling: Same name on several ISAs (SP, PC, HL) is one answer regardless of architecture.
+- **FLAG · 76. Name an AMD microarchitecture** · `amd-microarchitecture` · risk 8
+  - issue: The prompt does not say CPU, so players will type GPU architectures (RDNA, GCN) that the proposal rejects, and it is unclear whether every numbered Zen generation is accepted.
+  - gate: 4 sensible guesses turned away (RDNA, RDNA 2, RDNA 3, GCN)
+  - reword: "Name an AMD CPU microarchitecture"
+  - the scope must rule on: Zen 3, Zen 5
+  - ruling: In: every numbered Zen generation and variant (Zen through Zen 5, Zen 5c, Zen+), plus the K5 through K10 lines, the Bulldozer family (Piledriver, Steamroller, Excavator), and the low-power cores (Bobcat, Jaguar, Puma).
+  - ruling: In: core and die codenames of older CPUs (Thunderbird, Barton, Clawhammer, Thuban), as the proposal intends.
+  - ruling: Out: GPU and accelerator architectures (RDNA, GCN, TeraScale, CDNA), which belong to gpu-microarchitecture; the prompt must say CPU so this is not a surprise. If the prompt is not reworded, accept them instead.
+  - ruling: Out: marketing or product-family names (Ryzen, Athlon, EPYC, Threadripper, Radeon) and ISA names (x86-64, AMD64) are not microarchitectures.
+  - ruling: Out: per-product chip codenames (Vermeer, Raphael, Milan, Navi 21) unless listed as core or die codenames; the spec must say which.
+- **ok · 7. Name an online shopping site** · `online-shopping-site` · risk 6
+  - issue: The prompt is open-ended, so players will type big-box retailers, electronics distributors, digital game stores and store-builder platforms that the proposal's marketplace-flavoured scope never rules on.
+  - reword: "Name an online store or marketplace where you can buy goods"
+  - the scope must rule on: alibaba, digikey, mouser, steam, g2a
+  - ruling: In: any website or app whose main business is selling goods to consumers online, including general marketplaces, regional giants, and defunct dot-com shops (Webvan, Pets.com).
+  - ruling: In: online storefronts of big retail chains (Walmart, Target, Best Buy) and specialty or tech retailers (Newegg, Digi-Key, Mouser, B&H, Chewy), accepted by brand name.
+  - ruling: In: Alibaba and other B2B or wholesale marketplaces.
+  - ruling: Out: store-building platforms and software (Shopify, WooCommerce, Magento), price-comparison or deal aggregators, and payment systems.
+  - ruling: Decide explicitly on digital game and app stores (Steam, G2A, App Store); recommended In for Steam and other first-party storefronts and Out for grey-market key resellers.
+- **ok · 23. Name an arcade video game** · `arcade-game` · risk 6
+  - issue: The prompt says only 'arcade video game', so players will offer 1990s fighters, light-gun and racing cabinets, Pong and home-first titles like Tetris, while the proposal's head and tail lean toward golden-age titles and leave those cases unruled.
+  - reword: "Name a video game that was released as a coin-operated arcade cabinet."
+  - the scope must rule on: Pong, Tetris, Ridge Racer, OutRun, Dance Dance Revolution
+  - ruling: In: any video game released as a coin-operated arcade cabinet in any era, including 1990s fighters (Mortal Kombat), light-gun (Time Crisis), run-and-gun (Metal Slug) and racing (OutRun, Ridge Racer) titles.
+  - ruling: In: Pong and other 1970s coin-op video games; the early-video-game overlap is resolved by running only one of the two categories per month.
+  - ruling: In: Dance Dance Revolution and other rhythm or driving cabinets that run on a video display; Out: non-video amusements (Skee-Ball, claw machines, pinball).
+  - ruling: Out: games that began on home consoles, PCs or phones, including Tetris (home-first original), Temple Run, Subway Surfers, Flappy Bird, and Xbox Live Arcade or Apple Arcade titles.
+  - ruling: Ports and name variants: accept the arcade original under common aliases (Pac-Man/Puck Man, Street Fighter II/Street Fighter 2, Q*bert/Qbert); sequels count as separate answers only if they were separate arcade releases.
+- **ok · 26. Name an MS-DOS game** · `dos-game` · risk 6
+  - issue: The proposal does not say whether any game with a DOS release counts, including ports of games from other platforms, text adventures and QBasic samples, so common guesses like Civilization, Oregon Trail, Zork, Tetris and Nibbles could be wrongly rejected.
+  - reword: "Name a game that had a release for MS-DOS (PC games of the 1980s-90s)"
+  - the scope must rule on: Oregon Trail, Zork, Tetris
+  - ruling: In: any game with an official MS-DOS release, including ports from other platforms (SimCity, Civilization, Tetris, Oregon Trail).
+  - ruling: In: text adventures and interactive fiction released for DOS (Zork).
+  - ruling: In: games bundled with MS-DOS or QBasic (Gorillas, Nibbles), accepted as normal answers, not only as Bit Flips.
+  - ruling: In: shareware and freeware DOS games (Commander Keen, ZZT, Jill of the Jungle).
+  - ruling: Out: modern homebrew and engine ports made after the DOS era, and Windows-only or Windows 95+ releases with no DOS version.
+- **FLAG · 32. Name a part inside a computer** · `computer-component` · risk 6
+  - issue: The prompt invites GPU, hard drive and on-die units, but the proposal omits or excludes them (graphics-card overlap, no HDD, no sub-component ruling) while including borderline items such as thermal paste and jumper.
+  - gate: read as another question by a CS student who reads textbooks
+  - reword: "Name a physical component or part found inside a desktop computer case."
+  - the scope must rule on: hard drive, hard disk, dram, psu, alu, cache, northbridge
+  - ruling: In: GPU/graphics card, hard drive/HDD/hard disk, optical drive, and chipset, as main parts; accept abbreviations and aliases (PSU, DRAM, SSD) and treat them as the same answer as the full name; the GPU stays in this category despite overlapping graphics-card.
+  - ruling: Out: software and logical parts (kernel, OS, drivers, registers) and external peripherals (keyboard, mouse, monitor).
+  - ruling: Ruling needed: on-die sub-units (ALU, cache, control unit, transistors) are either In as parts of the CPU or Out as not discrete components; state which one.
+  - ruling: In: board-level parts (VRM, BIOS chip, CMOS battery, capacitor) and expansion cards (NIC, sound card, riser card); Out: ports and connectors covered by computer-port, unless they are internal headers.
+  - ruling: Out: consumables and non-parts (thermal paste, screws, cables) unless the bank explicitly accepts them; decide whether 'case fan' and 'heatsink' count as cooling parts, and drop thermal paste from the Bit Flip joke if it is not a part.
+- **ok · 35. Name a Microsoft Office program** · `office-program` · risk 6
+  - issue: The prompt 'Microsoft Office program' is ambiguous between the classic desktop suite and the Microsoft 365 app set, and the proposal mixes in separately sold products (Visio, Project), a non-Office product (Works), and renamed or utility apps without stating scope.
+  - reword: "Name a program from the Microsoft Office suite (any version, current or discontinued)"
+  - the scope must rule on: Teams, OneDrive, SharePoint, Planner, Forms, Copilot, Power BI, Sticky Notes
+  - ruling: In: apps that shipped in any Office edition or version (Word through Publisher, Binder, FrontPage, InfoPath, Groove, Picture Manager, SharePoint Designer, Clip Organizer), including renamed forms (Lync/Skype for Business, Entourage).
+  - ruling: In: Visio and Project as Office-family programs, accepted as separately sold family members; Microsoft 365 apps that are core desktop or web Office programs (OneNote, Sway, Delve, Loop).
+  - ruling: Out: Microsoft Works (never part of Office; remove it from the tail or reclassify it), Power BI, and cloud services or platforms (OneDrive, SharePoint, Exchange).
+  - ruling: Decide explicitly on Teams, Planner, Forms, Copilot, Clipchamp, and Sticky Notes: Microsoft 365-bundled apps that are not classic Office (recommend accept Teams, Planner, Forms, Clipchamp as Microsoft 365 apps, or reject them all and drop Clipchamp from the tail).
+  - ruling: Alias rules: accept 'Microsoft X' and 'X' forms and renames (Office Lens = Microsoft Lens, Lync = Skype for Business, Office Picture Manager = Picture Manager).
+- **ok · 38. Name an internet service provider** · `isp` · risk 6
+  - issue: The scope does not say whether brand names, transit/backbone carriers or mobile carriers count, and the sample head omits the biggest US consumer ISPs (AT&T, Spectrum) that players type first.
+  - reword: "Name an internet service provider (a company that sells internet access to customers, past or present)"
+  - the scope must rule on: Xfinity, Verizon Fios, Google Fiber, Lumen, Cogent, Level 3, Sprint
+  - ruling: In: major consumer ISPs by parent company and by consumer brand (Comcast and Xfinity, Charter and Spectrum, Verizon and Fios, AT&T, CenturyLink/Lumen, Google Fiber).
+  - ruling: In: historic and dial-up ISPs (AOL, EarthLink, NetZero, Juno, Demon Internet) and national incumbents or regional ISPs worldwide.
+  - ruling: In: satellite ISPs (Starlink, HughesNet, Viasat) and mobile carriers that sell home or mobile data (T-Mobile, Vodafone, Jio).
+  - ruling: Out: pure backbone/transit carriers with no retail customers (Cogent, GTT, Level 3 as a standalone), and hosting, cloud or CDN firms (AWS, Cloudflare, Hetzner).
+  - ruling: Accept brand and parent names as equivalent, so Xfinity counts as Comcast; scoring is by canonical entity, with no country restriction.
+- **ok · 42. Name a machine translation system** · `machine-translation` · risk 6
+  - issue: The proposal leaves open whether LLM chatbots, cloud API services, open-source toolkits, camera features and historical experiments count, and omits obvious aliases and siblings (Microsoft Translator, Amazon Translate, Marian, GNMT).
+  - reword: "Name a machine translation product, service, or software engine (not a model architecture or technique)"
+  - the scope must rule on: ChatGPT, Google Lens, Georgetown-IBM experiment, GNMT
+  - ruling: In: named MT products, services, APIs and engines, consumer or commercial, including Microsoft Translator (alias of Bing Translator), Amazon Translate, and open-source toolkits (Moses, Marian, OpenNMT, Apertium).
+  - ruling: In: historical MT systems (SYSTRAN, Babel Fish, METEO) and the Georgetown-IBM system, plus abbreviations such as GNMT and NLLB as aliases.
+  - ruling: Out: architectures and paradigms (Transformer, seq2seq, statistical MT, rule-based MT).
+  - ruling: Out: compiler, transpiler, binary-translator and address-translation (NAT, MMU) senses; the prompt is natural-language only.
+  - ruling: Unclear until decided: general-purpose LLM chatbots (ChatGPT, Gemini) and features inside a larger app (Google Lens). Recommend accepting only dedicated translation products and rejecting general chatbots.
+- **ok · 59. Name a BASIC keyword** · `basic-keyword` · risk 6
+  - issue: The prompt 'Name a BASIC keyword' is open to many readings (VB, generic 'basic keyword', SEO), and the proposal does not say whether immediate-mode commands, clause words, functions, or VB-only words are accepted.
+  - reword: "Name a keyword (statement, command, or function) from a classic BASIC such as Dartmouth, Microsoft, Commodore, or Sinclair BASIC"
+  - the scope must rule on: IF, FOR, NEXT, THEN, LET, DIM, SCREEN, CLS
+  - ruling: In: statements and control-flow words (PRINT, IF, FOR, NEXT, LET, DIM, END, GOTO), including clause words (THEN, TO, STEP, ELSE) and dialect-only words (SCREEN, CLS, SYS, BLOAD) from classic dialects: Dartmouth, Microsoft (GW-BASIC, QBasic), Commodore, Sinclair, Apple, BBC.
+  - ruling: In: immediate-mode commands (RUN, LIST, NEW, LOAD, SAVE) and built-in functions (LEN, RND, CHR$), with the $ suffix optional in matching.
+  - ruling: Out: VB.NET/Visual Basic-only words (Integer, As, End Sub, Imports) and generic non-BASIC keywords (return, int); Sub and Dim are accepted only because they exist in QBasic (Dim also in classic BASIC).
+  - ruling: Matching: strip a leading line number so '10 PRINT' normalises to PRINT; case-insensitive.
+  - ruling: Out: acronym-expansion words (Beginner's, Symbolic) and SEO 'keyword' readings; the prompt must say 'programming language' to exclude them.
+- **ok · 87. Name a Microsoft API or framework** · `microsoft-api` · risk 6
+  - issue: The prompt 'API or framework' invites the whole Microsoft developer ecosystem (.NET libraries, cloud, drivers, tools), while the proposal's source and tail are a Windows-platform API list, so many plausible guesses are undecided.
+  - reword: "Name a Microsoft API or framework for building Windows or .NET software (e.g. Win32, DirectX, WPF)"
+  - the scope must rule on: Entity Framework, ADO.NET, LINQ, WinAPI, WDK, Windows Driver Framework, Xbox Game Development Kit, Direct3D
+  - ruling: In: .NET family frameworks and libraries (ASP.NET, Blazor, WPF, WinForms, Entity Framework, ADO.NET, LINQ), since 'framework' invites them.
+  - ruling: In: DirectX family members including Direct3D, DirectInput, XInput, DirectWrite, plus common aliases (WinAPI = Win32).
+  - ruling: In: legacy Windows APIs and frameworks (COM, OLE, ActiveX, MFC, ATL, Silverlight, XNA).
+  - ruling: Out: cloud platforms and services (Azure, Microsoft Graph) unless they are a named SDK/API, and languages or tools (TypeScript, VS Code).
+  - ruling: Out: SDKs and kits that are not APIs (WDK, Xbox GDK), though named driver frameworks (WDF, KMDF) are In.
+- **ok · 93. Name a cryptographer** · `cryptographer` · risk 6
+  - issue: The scope is split between people who made ciphers, people who broke them, and cypherpunks. The draft examples skip core cipher designers (Adleman, Daemen, Rijmen, Koblitz) and give no rule for non-cryptographers who used ciphers (Poe, Jefferson, Zodiac).
+  - reword: "Name a real cryptographer or codebreaker (someone who designed or broke ciphers)"
+  - the scope must rule on: Koblitz
+  - ruling: In: designers of ciphers, hash functions and public-key schemes (Adleman, Daemen, Rijmen, Koblitz, Miller, Bernstein), including all RSA and Diffie-Hellman authors.
+  - ruling: In: codebreakers and cryptanalysts whose notable work was breaking ciphers (Turing, Rejewski, Friedman, Clarke, Driscoll), and cypherpunks with crypto-system work (Zimmermann, Chaum, Back); Nakamoto is accepted as a pseudonym.
+  - ruling: Out: leakers, hackers and privacy activists with no cipher work (Snowden, Assange); machines, ciphers and algorithms (Enigma, Rijndael); fictional characters.
+  - ruling: Out unless cryptography is their notable work: Poe, Zodiac Killer and general security engineers.
+  - ruling: Ambiguous case: Jefferson (wheel cipher) is accepted only if the bank explicitly adds him; otherwise the spec says Out. Pre-computer-era designers (Vigenère, Alberti, Babbage) are In if listed.
+- **ok · 96. Name a job scheduler or workload manager** · `job-scheduler` · risk 6
+  - issue: The prompt 'job scheduler or workload manager' spans OS timers, HPC batch, workflow orchestrators, CI, queues and container orchestrators, and the proposal doesn't say which of these count, so common guesses like Jenkins, Celery, bare Kubernetes, launchd and YARN are ambiguous or wrongly omitted.
+  - reword: "Name software that runs jobs automatically on a schedule or queues and allocates them across machines (e.g. cron, Slurm, Airflow)"
+  - the scope must rule on: Jenkins, Celery, Sidekiq, Task Scheduler, Kubernetes (bare)/Docker Swarm, systemd, Prefect, AWS Batch / EventBridge Scheduler
+  - ruling: In: OS-level timers and schedulers (cron, at, anacron, systemd timers, launchd, Windows Task Scheduler), with 'Task Scheduler' and bare 'systemd' accepted as aliases.
+  - ruling: In: HPC/cluster batch schedulers and resource managers (Slurm, PBS, LSF, HTCondor, Grid Engine, Hadoop YARN, Mesos, Nomad), plus mainframe/enterprise (JCL, Control-M); bare 'Kubernetes' accepted as alias of CronJob.
+  - ruling: In: Workflow orchestrators with a scheduling core (Airflow, Luigi, Dagster, Prefect, Oozie); Quartz as a library scheduler.
+  - ruling: Out: CPU/process schedulers (CFS, round-robin), container runtimes (Docker), and message brokers (RabbitMQ, Kafka).
+  - ruling: Decide explicitly: CI servers (Jenkins), job queues (Celery, Sidekiq, Resque), and cloud services (AWS Batch, EventBridge). Recommend accepting those with built-in schedulers (Jenkins, Celery beat) and rejecting plain queues.
+- **ok · 97. Name a Sysinternals tool** · `sysinternals-tool` · risk 6
+  - issue: The prompt and the scope broadly agree, but the proposal does not rule on retired tools, executable-name variants, PsTools membership, or Linux ports, and the drafted head/tail omits ProcDump and WinObj.
+  - the scope must rule on: Procdump, WinObj, procexp, procmon, ps exec, PsList, Sysmon for Linux
+  - ruling: In: every tool on the current Microsoft Learn Sysinternals index, including all PsTools members (PsList, PsInfo, PsLoggedOn, PsService, etc.), ProcDump and WinObj.
+  - ruling: In: retired tools documented on Wikipedia (Filemon, Regmon, NewSID, DiskMon) as accepted answers, tiered as rare.
+  - ruling: In: executable-name and spacing variants (procexp, procmon, psexec, 'ps exec', autorunsc) as aliases of the same tool.
+  - ruling: In: Linux ports (ProcDump for Linux, Sysmon for Linux) as aliases of ProcDump and Sysmon, not separate answers.
+  - ruling: Out: Windows built-ins (Task Manager, Resource Monitor) and Russinovich's non-Sysinternals work.
+- **ok · 99. Name a cartridge enhancement chip or mapper** · `cartridge-chip` · risk 6
+  - issue: The proposal does not say whether Game Boy MBCs and other named NES mappers count, even though 'mapper' invites them, and it lists CIC (a lockout chip) and sound-heavy mappers that fit neither 'enhancement' nor 'mapper' cleanly.
+  - reword: "Name a chip or memory mapper inside a game cartridge that extended the console (NES, SNES, Genesis/Mega Drive, Game Boy)"
+  - ruling: In: named mappers across NES, Game Boy and Genesis (MMC1, MMC3, UxROM, CNROM, AxROM, MBC1, MBC3, MBC5); bare iNES numbers stay out.
+  - ruling: In: coprocessors inside the cartridge (Super FX, SA-1, DSP-n, Cx4, S-DD1, SPC7110, SVP), with variants like Super FX 2 accepted.
+  - ruling: In: mappers that also carry sound (VRC6, VRC7, MMC5, Namco 163, Sunsoft 5B). Out: sound-only parts, which go to sound-chip.
+  - ruling: Out: pass-through and cheat devices (Game Genie, Action Replay, Super Game Boy) and generic terms like 'expansion chip'.
+  - ruling: Out: CIC, since it is a lockout chip and neither an enhancement nor a mapper, unless the scope spec explicitly accepts it. Also out: plain RAM or SRAM and console add-ons like the N64 Expansion Pak.
+- **ok · 1. Name an internet meme** · `internet-meme` · risk 4
+  - issue: The prompt is a broad 'any meme', but the spec does not say whether image macros, characters, game and dev catchphrases or recent memes are in, or whether the offensive filter removes Pepe.
+  - reword: "Name a well-known internet meme (a named image, character, catchphrase, video or joke that spread online)"
+  - the scope must rule on: grumpy cat, this is fine, success kid, keyboard cat, it works on my machine, i use arch btw, press f to pay respects, the cake is a lie
+  - ruling: In: image macros and reaction images (Grumpy Cat, Success Kid, This Is Fine, Distracted Boyfriend), characters and animals (Doge, Pepe, Nyan Cat, Keyboard Cat), catchphrases and quotes (all your base, the cake is a lie, Press F), and viral videos and dances (Rickroll, Harlem Shake).
+  - ruling: In: dev and tech-culture memes (it works on my machine, I use Arch btw) and gaming memes (amogus, Leeroy Jenkins), so long as each is a named, widely recognized meme.
+  - ruling: In: Pepe the Frog, accepted under the aliases Pepe and Pepe the Frog; the offensive filter must not drop the entry itself, only specific hateful variants.
+  - ruling: In: recent memes (skibidi toilet, 67, amogus) if Know Your Meme confirms them. Out: Dawkins-sense memes that are not internet-born, and memecoins or meme stocks (Dogecoin, GameStop).
+  - ruling: Edge: viral songs and challenges (Gangnam Style, ice bucket challenge) count only if Wikipedia's Internet phenomena lists include them as memes. Accept common aliases and spelling variants (Rickroll/rick roll, Doge/Shiba).
+- **ok · 5. Name a video game cheat code** · `cheat-code` · risk 4
+  - issue: The prompt is open-ended about which games, code types and forms count, so players will type button sequences, console commands, minor codes and cheat devices that the scope does not clearly accept or reject.
+  - reword: "Name a video game cheat code (the word or phrase you type, or a famous button-sequence code by name)."
+  - the scope must rule on: up up down down left right left right B A, aspirine, iddt, hesoyam, noclip, god
+  - ruling: In: typed cheat words and phrases from specific games (IDDQD, HESOYAM, motherlode, rosebud, power overwhelming), accepted case-insensitively and ignoring spaces.
+  - ruling: In: famous button-sequence codes by name (Konami Code) and the literal sequence (up up down down left right left right B A) as an alias.
+  - ruling: In: developer-console cheat commands that are documented as cheats (noclip, god, impulse 101); Out: generic console variables such as sv_cheats 1 unless listed.
+  - ruling: Out: cheat devices and tools (Game Genie, GameShark, Action Replay, Cheat Engine), game titles, and effect descriptions (god mode, infinite lives).
+  - ruling: Unclear to settle: whether minor codes with a wiki mention (aspirine, iddt) count; state the notability cap explicitly, e.g. any code with a wiki-documented entry is accepted.
+- **ok · 12. Name a type of online scam** · `online-scam` · risk 4
+  - issue: The prompt invites technical attacks (ransomware, pharming, man in the middle) and game/social giveaway cons that the proposal's scope neither accepts nor explicitly rejects.
+  - reword: "Name a type of online scam or con (a trick played on a person, not malware)"
+  - the scope must rule on: ransomware, fake website, nigerian prince, free robux
+  - ruling: In: pharming and fake/giveaway scams (fake giveaway, giveaway scam) as named scam types; add them to the bank.
+  - ruling: In (aliases): nigerian prince, nigerian scam and 419 email scam accepted as 419 scam / advance-fee fraud; fake website, spoofing and fake login page accepted as phishing variants only if the bank states them.
+  - ruling: Out: malware and pure attacks (ransomware, man in the middle, DDoS, hacking); ransomware stays in malware-type.
+  - ruling: Out: umbrella terms (social engineering, internet fraud, cybercrime) and specific instances or brand names (free robux, a named exchange); accept an instance only if listed as an alias of a type.
+  - ruling: In: phishing and its variants (spear phishing, whaling, vishing, smishing, quishing) live in this category, and web-attack must not claim them.
+- **ok · 17. Name a software Easter egg** · `software-easter-egg` · risk 4
+  - issue: The prompt does not say whether cheat codes, fan myths and third-party web toys count, so players who think of games or Google tricks will type guesses the spec rejects or leaves undefined.
+  - reword: "Name a software Easter egg: a hidden joke, message or feature that developers put in on purpose."
+  - the scope must rule on: Konami code, Google Gravity, Android version Easter egg
+  - ruling: In: hidden jokes, messages or features deliberately placed by the developers in apps, operating systems, command-line tools, websites and video games (Adventure's secret room, Excel 97 flight simulator, apt-get moo).
+  - ruling: Out: glitches, bugs, fan myths and creepypasta (Herobrine), memes (Vim exit joke), and visible bundled utilities or games (xeyes, Windows 95 Pinball).
+  - ruling: Cheat codes: state a ruling on Konami code. Recommended: accept it only as the Konami Code Easter eggs that developers hid in apps and sites, not as a generic cheat code.
+  - ruling: Third-party toys that appear under a Google search (Google Gravity): rule explicitly. Recommended: out unless Google itself built it.
+  - ruling: Aliases: accept the egg by game or app plus platform or author (Adventure Atari, Warren Robinett room). For Android, accept the generic 'Android version Easter egg' alongside named releases.
+- **ok · 24. Name a video game designer or programmer** · `game-developer` · risk 4
+  - issue: The prompt is read as 'famous game creator', so its edges are unresolved: directors, producers and executives, console and hardware inventors, early pioneers, and aliases.
+  - reword: "Name a famous video game designer, director or programmer"
+  - the scope must rule on: Notch, Nolan Bushnell, Steve Wozniak, Ralph Baer, Todd Howard, Gabe Newell
+  - ruling: In: hands-on designers, programmers and directors credited on a notable game, including solo and indie creators and pioneers such as Steve Russell, Yuji Naka and Ralph Baer's game work.
+  - ruling: In: aliases and handles, e.g. Notch for Markus Persson.
+  - ruling: Out: pure executives, producers, studio founders and hardware inventors with no credited game design or programming role. Borderline figures (Nolan Bushnell, Todd Howard, Gabe Newell) are in only if they are credited with designing or directing a specific game.
+  - ruling: Out: figures known for non-game computing work (Ken Thompson, Steve Wozniak), unless they are credited on a notable game; fictional characters and non-person answers (engines, languages, game titles) are out.
+  - ruling: Accept any gender, nationality or era; no studio, indie or Japanese-only restriction.
+- **FLAG · 34. Name a discontinued Microsoft product** · `killed-by-microsoft` · risk 4
+  - issue: The prompt says 'discontinued Microsoft product' but the proposal's examples are consumer flops, so it is unclear whether versioned Windows releases, dev tools and consoles count, and whether renamed or rebranded products and features such as Clippy qualify.
+  - gate: read as another question by a CS student who reads textbooks
+  - reword: "Name a Microsoft product, service or device that Microsoft has discontinued (any Windows version, app, game, console or gadget)"
+  - the scope must rule on: Windows XP, Windows 7, Windows Vista, Windows 95, MS-DOS, Windows CE, Visual Basic 6, Visual Basic
+  - ruling: In: retired Windows OS versions and lines (Windows XP, Vista, 7, 8, Windows Phone, Windows CE, MS-DOS), accepted by product name, with each version accepted individually.
+  - ruling: In: hardware and consoles that have been discontinued (Zune, Kinect, Microsoft Band, Xbox 360, Surface RT), and services and apps that have been shut down (MSN Messenger, Skype, Encarta).
+  - ruling: In: developer tools and frameworks that have been retired (Silverlight, Visual Basic 6, Visual J++, Visual SourceSafe); Out: products still supported or still sold under the same name (Visual Basic .NET, Edge, Xbox).
+  - ruling: In: renamed, replaced or rebranded products count as discontinued under their old name (Internet Explorer, Edge Legacy, Windows Live Messenger, MSN Messenger), with aliases mapped to one answer.
+  - ruling: Clippy / Office Assistant: accept as a discontinued feature of Office, or rule it out explicitly; do the same for other features, and decide whether Bit Flip answers must be standalone products.
+- **ok · 40. Name a cloud storage or file sync service** · `cloud-storage` · risk 4
+  - issue: The prompt is open to IaaS object storage, backup services, platform-bundled saves and self-hosted tools, but the proposal's scope is consumer file sync and hosting with undecided edges, so common guesses like S3, Backblaze and Steam Cloud are ambiguous or turned away.
+  - reword: "Name a cloud storage or file sync service for personal or team files (e.g. Dropbox)"
+  - the scope must rule on: S3, AWS S3, Steam Cloud, Nextcloud, Google Photos, Samsung Cloud, Megaupload, Baidu Netdisk
+  - ruling: In: consumer and business hosted storage and sync services, including privacy-focused and regional ones (Dropbox, Proton Drive, Mega, Baidu Netdisk).
+  - ruling: In: self-hosted sync or storage software with a product name (Nextcloud, ownCloud, Seafile, Syncthing).
+  - ruling: Decide on object storage (S3, GCS, Azure Blob, Backblaze B2): recommended In, since developers and students type S3 first.
+  - ruling: In: personal cloud backup services (Backblaze, Carbonite, iDrive, CrashPlan) and platform-bundled storage (iCloud, Samsung Cloud, Steam Cloud). Out: bare protocols and tools (rsync, FTP, WebDAV) and pure transfer services (WeTransfer).
+  - ruling: Rule on file lockers (Megaupload, RapidShare, MediaFire): recommended In if they offered persistent personal storage, Out if only one-off sharing.
+- **ok · 53. Name a hardware defect or design flaw** · `hardware-flaw` · risk 4
+  - issue: The prompt does not exclude security vulnerabilities, so many players will type Spectre, Meltdown or Rowhammer, which the scope turns away or leaves undefined.
+  - reword: "Name a famous hardware defect or design flaw (a faulty chip, part or device, not a security attack or software bug)"
+  - the scope must rule on: Rowhammer, Nvidia 12VHPWR melting connector, Xbox 360 overheating
+  - ruling: Out: speculative-execution and side-channel attacks (Spectre, Meltdown, cache side channels) belong to cpu-side-channel-attack, and the prompt wording should say so.
+  - ruling: Decide on Rowhammer: in as a physical DRAM design flaw, or out as an attack. Recommended: in, accepted under a stated 'DRAM cell-disturbance flaw' rule.
+  - ruling: In: consumer product defects (connectors such as 12VHPWR, overheating, swelling batteries, bending, antenna) if they affected many units; one broken unit does not count.
+  - ruling: In: named chip errata and silicon bugs (FDIV, F00F, Cyrix coma, Cougar Point, Raptor Lake Vmin), with aliases such as 'Intel 6-series SATA bug' and '13th/14th gen instability'.
+  - ruling: Out: pure software bugs (Heartbleed) and system disasters (Therac-25, Ariane 5); generic symptoms count only as aliases of a named incident (Xbox 360 overheating = Red Ring of Death).
+- **ok · 57. Name a personal computer from the 1970s** · `personal-computer-1970s` · risk 4
+  - issue: The proposal does not define what counts as a personal computer (kits, single-board trainers, pre-microprocessor machines, workstations, siblings in a model line) and its own lists contradict the minicomputer exclusion by including the Xerox Alto and Kenbak-1.
+  - reword: "Name a personal computer or microcomputer sold or released between 1970 and 1979 (kits and home computers both count)"
+  - the scope must rule on: IBM 5100, Kenbak-1, Xerox Alto, Apple 1, SOL-20, Apple II
+  - ruling: In: any computer sold or released 1970-1979 as a personal or hobbyist machine, whether kit or assembled (Altair 8800, IMSAI 8080, Apple I/II, Commodore PET, TRS-80, Atari 400 and 800).
+  - ruling: In: microprocessor-based single-board machines sold to hobbyists (KIM-1); Out: game consoles, programmable calculators, and pocket computers.
+  - ruling: Decide the pre-microprocessor and workstation cases explicitly: either accept Kenbak-1 and Xerox Alto as historical firsts, or remove them from the tail and treat them as Out (recommended: In for Kenbak-1, Out for Xerox Alto and IBM 5100 as non-personal).
+  - ruling: Release year is the first sale or announcement in 1970-1979; non-US machines (Sinclair MK14, Acorn System 1, Sharp MZ-80K) count if they meet that rule.
+  - ruling: Accept model-name normalisation (Apple 1 = Apple I, Sol-20 = SOL-20, hyphen and case variants) and count sub-models (Apple II Plus) as the same entry; brand-only answers (Apple, Commodore) are rejected.
+- **ok · 61. Name a self-hosted app** · `self-hosted-app` · risk 4
+  - issue: The prompt 'Name a self-hosted app' is open-ended, while the proposal's scope is tied to the awesome-selfhosted list and a homelab sense, so many sensible answers (GitLab, WordPress, Bitwarden, Mastodon, Proxmox) are unclear or would be turned away.
+  - reword: "Name an app people run on their own server instead of using a hosted service (e.g. a homelab app like Nextcloud or Jellyfin)"
+  - the scope must rule on: Bitwarden, Plausible, Ghost, Mattermost, GitLab, WordPress, nginx, Emby
+  - ruling: In: any app listed in awesome-selfhosted, including open-core and source-available ones (Plex, Emby, Mattermost, Ghost, Plausible).
+  - ruling: In: Bitwarden (and Vaultwarden), GitLab, Mastodon and WordPress as self-hostable apps, even though they overlap git-hosting-service and cms.
+  - ruling: Out: infrastructure and platform components (Docker, nginx, PostgreSQL, Proxmox) and CI runners; they are not end-user apps.
+  - ruling: Out: dedicated game servers such as a Minecraft server, unless they are explicitly added as a separate reading.
+  - ruling: Out: self-hosting compilers, on-premises enterprise editions (Jira Data Center, Exchange) and personal custom tools.
+- **ok · 63. Name a well-known IP address** · `well-known-ip-address` · risk 4
+  - issue: The most commonly typed answer, 192.168.1.1, is absent from the draft head, and the scope does not say whether CIDR blocks, hostnames/aliases, secondary DNS addresses, or IPv6 resolver addresses count.
+  - reword: "Name a well-known IP address (e.g. a reserved, special-purpose, or public DNS address)"
+  - the scope must rule on: 8.8.4.4, 127.0.0.0/8, 192.168.0.0/16, 10.0.0.0/8, fe80::, 2001:4860:4860::8888, 8.8.8.8 style variants such as 1.0.0.1
+  - ruling: In: 192.168.1.1 and other common router/gateway defaults (192.168.0.1, 10.0.0.1, 10.0.1.1, 192.168.2.1), plus secondary DNS addresses of listed resolvers (8.8.4.4, 1.0.0.1, 149.112.112.112, 208.67.220.220).
+  - ruling: In: IPv4 and IPv6 literal addresses, including 2001:4860:4860::8888 and fe80::/10-style well-known prefixes; match after normalising case, zero compression, and leading zeros.
+  - ruling: In: IANA special-purpose blocks written in CIDR (127.0.0.0/8, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 169.254.0.0/16); a bare block address such as 10.0.0.0 is accepted as the same entry.
+  - ruling: Out: hostnames and aliases (localhost, google.com, 'broadcast', 'default gateway'); accept 'localhost' only if the team decides to alias it to 127.0.0.1, otherwise reject.
+  - ruling: Out: IP as intellectual property, IP versions or protocol names (IPv4, multicast), and arbitrary addresses of specific websites that are not published resolvers or IANA entries.
+- **ok · 66. Name an AI system from 2012 on** · `modern-ai-system` · risk 4
+  - issue: 'AI system' is open-ended: players will type voice assistants, current LLM products, frameworks and architectures, and 'from 2012 on' can be read as a start year, so the scope as written leaves many likely guesses unruled and overlaps three sibling categories.
+  - reword: "Name a notable AI model, system or product first released since 2012 (e.g. a chatbot, image generator, game-playing AI or landmark research model; not a framework or company)"
+  - the scope must rule on: Claude, Gemini, Copilot, Watson, ResNet
+  - ruling: In: major LLM chatbots and model families with Wikipedia articles (ChatGPT, Claude, Gemini, Copilot, Grok, Llama, GPT-3/4); accept product and model names as equivalent.
+  - ruling: In: voice and virtual assistants released 2012 or later (Alexa, Google Assistant, Cortana); Siri accepted as 2011 launch with later AI overhauls, or explicitly Out, but state which.
+  - ruling: In: landmark deep learning models and architectures from 2012 on (AlexNet, ResNet, BERT, Transformer), cross-tagged with neural-network-architecture.
+  - ruling: Out: frameworks, libraries, hardware, companies and labs (TensorFlow, PyTorch, TPU, OpenAI, DeepMind); Watson accepted only for post-2012 products such as Watson Health, bare 'Watson' belongs to classic-ai-program.
+  - ruling: Out: robotics and autonomous-driving systems (Waymo, Tesla Autopilot, Atlas) unless a separate category claims them; state this so players are not surprised.
+- **ok · 68. Name a PowerShell cmdlet** · `powershell-cmdlet` · risk 4
+  - issue: The scope contradicts itself: the source says Microsoft.PowerShell.* modules only, the risks line says all built-in modules, and the tail includes Test-NetConnection (NetTCPIP module), so common Windows-module cmdlets like Get-AppxPackage are in a gray zone.
+  - reword: "Name a built-in PowerShell cmdlet (a Verb-Noun command that ships with Windows or PowerShell 7)"
+  - the scope must rule on: Get-WmiObject, Get-EventLog
+  - ruling: In: any cmdlet shipped with Windows PowerShell 5.1 or PowerShell 7 by default, including Windows modules such as Appx, NetTCPIP, Storage and Defender, not just Microsoft.PowerShell.*; Out: add-on modules (Az, AzureAD, Microsoft Graph, ActiveDirectory/RSAT, Exchange).
+  - ruling: In: cmdlets present in only one of 5.1 or 7 (Get-WmiObject, Get-EventLog); accept both.
+  - ruling: In: aliases (ls, dir, gci, cat) accepted and mapped to their cmdlet; Out: external executables like ipconfig and ping.
+  - ruling: In: guesses matched case-insensitively, with the Verb-Noun hyphen required; Out: bare nouns or verbs.
+  - ruling: Out: user-defined or built-in functions that are not cmdlets (e.g. Get-Verb is a cmdlet, but prompt, mkdir and help are functions); decide explicitly and state it.
+- **ok · 72. Name an executable file format** · `executable-format` · risk 4
+  - issue: The prompt says 'file format', but players split between binary loader formats (ELF, PE) and runnable or installable file extensions (.exe, .msi, .bat, .app), and the proposal does not say which side counts.
+  - reword: "Name a binary executable file format: the structure an operating system loads and runs (not a script or installer)."
+  - the scope must rule on: jar, app, msi, bat, hex
+  - ruling: In: .exe as an alias of PE, and Mach-O, ELF, a.out, COM and other native loader formats by their format names or common extensions.
+  - ruling: In: bytecode and VM executable formats that are already in scope (WebAssembly/.wasm, Java .class, .dex). APK stays in. Out: .jar, .msi, .dmg, .deb and .rpm unless explicitly listed.
+  - ruling: Out: interpreted scripts (.bat, .sh, .py, .ps1, .js, .vbs), because they have no binary format.
+  - ruling: Unclear cases to settle: .app bundles (suggest In as an alias of Mach-O only if the bundle is accepted as its wrapper) and firmware images (.hex, .bin, .uf2, .srec; suggest Out).
+  - ruling: Accept APE as an abbreviation of Actually Portable Executable, and 'Universal binary' and 'fat binary' as separate entries or aliases.
+- **ok · 74. Name a JavaScript built-in** · `javascript-builtin` · risk 4
+  - issue: The prompt says 'built-in' with no spec boundary, so players will type host-provided globals like console.log, setTimeout and alert and bare method names, which a strict ECMAScript-only scope rejects or leaves ambiguous.
+  - reword: "Name a built-in object, function, or method defined by the JavaScript (ECMAScript) language itself, not the browser or Node"
+  - the scope must rule on: setTimeout, map, push, toString, string, null, undefined, NaN
+  - ruling: In: global constructors and namespace objects from the ECMAScript spec (Array, Object, Function, Math, JSON, Promise, Symbol, Intl, error types such as TypeError); global functions (parseInt, eval, isNaN) and global value properties (NaN, Infinity, undefined, globalThis).
+  - ruling: In: prototype and static methods, accepted either qualified (Array.prototype.flat, Array.from) or as a bare unambiguous name (flat, push, map); a bare name matches if it exists on any spec built-in.
+  - ruling: Out: browser/DOM and host APIs (document, window, alert, fetch, localStorage) and Node modules (fs, path); decide explicitly on console and setTimeout (recommend In as de facto universal globals, or Out with a stated rule).
+  - ruling: Out: keywords, operators and literals (typeof, let, new, async, null); primitive type names are accepted only as aliases of their constructors (String, Number, Boolean, BigInt, Symbol).
+  - ruling: Annex B legacy items (escape, getYear, substr) are In.
+- **ok · 81. Name a .NET class** · `dotnet-class` · risk 4
+  - issue: The prompt says 'a .NET class' with no BCL limit, so players will type framework types (EF, ASP.NET, WinForms) and non-class types (structs, namespaces) that the bank would reject or leave unruled.
+  - reword: "Name a class from the .NET base class library (System namespaces)"
+  - the scope must rule on: Exception
+  - ruling: In: any public class in the BCL System.* namespaces, including static and abstract classes (Console, Math, Thread, Stream, GC, Marshal, Object).
+  - ruling: In/Out: structs, interfaces and enums. Recommended In for well-known structs (Span, DateTime, Guid) since players treat them as classes; Out for interfaces and enums.
+  - ruling: In: exception classes such as System.Exception and ArgumentException, in step with java-exception's decision.
+  - ruling: Out: ASP.NET Core, Entity Framework, WinForms/WPF and third-party libraries (Newtonsoft.Json, Serilog), accepted as a known scope-out with no partial credit.
+  - ruling: Out: namespaces, assemblies and languages (System, System.Linq, C#); user-written classes (Program, Startup).
+- **ok · 92. Name an email standard or anti-spam scheme** · `email-standard` · risk 4
+  - issue: The prompt mixes protocols, message formats, security standards and anti-spam techniques without saying whether unnamed techniques, products or generic terms count, so players will guess variously at the edges.
+  - reword: "Name an email protocol, message-format standard, or sender-authentication or anti-spam scheme (not a product)"
+  - the scope must rule on: Bayesian filtering, X.400
+  - ruling: In: transport and retrieval protocols (SMTP, IMAP, POP3), sender authentication (SPF, DKIM, DMARC, ARC, BIMI) and message formats (MIME, RFC 5322/822).
+  - ruling: In: email security standards (S/MIME, PGP, STARTTLS, MTA-STS, DANE) and legacy mail standards (X.400, UUCP mail).
+  - ruling: In: named anti-spam schemes and techniques (greylisting, Hashcash, DNSBL, Sender ID, DomainKeys, Bayesian filtering).
+  - ruling: Out: software and products (SpamAssassin, Sendmail, Exim, Gmail, Outlook) and generic terms (spam filter, CAPTCHA, firewall).
+  - ruling: SMTP, IMAP and POP3 are accepted here even though they are also tagged network-protocol and well-known-port.
+- **ok · 8. Name a browser extension** · `browser-extension` · risk 2
+  - issue: The scope doesn't state the user-count floor, whether developer-tool extensions count, how AdBlock relates to Adblock Plus, or whether legacy plugins are excluded, so many plausible guesses are left unclear.
+  - reword: "Name a browser extension (add-on) for Chrome, Firefox, Edge or Safari"
+  - the scope must rule on: React Developer Tools, Redux DevTools, Wappalyzer, Steam Inventory Helper
+  - ruling: In: any extension or add-on in the Chrome Web Store, addons.mozilla.org, Edge Add-ons or the Safari gallery above a stated user-count floor, including developer-tool extensions (React DevTools, Redux DevTools) and userscript managers (Tampermonkey, Greasemonkey, Stylus).
+  - ruling: In: AdBlock and Adblock Plus as separate answers, with 'adblock' alias-resolved or accepted as AdBlock. State which, and accept the case/spacing variants of each.
+  - ruling: Out: legacy plugins (Flash, Java applet, Silverlight, QuickTime) and standalone apps (Postman). They are not extensions.
+  - ruling: Out: file extensions, protocol or web-API extensions, and extensions for non-web browsers (file managers, IDE class browsers).
+  - ruling: State the numeric user-count floor and say whether password-manager extensions (LastPass, Bitwarden) are accepted here, given the overlap with the pending password-manager category.
+- **ok · 15. Name a webcomic** · `webcomic` · risk 2
+  - issue: The prompt reads as geek/tech webcomics to most players while the proposal accepts any webcomic on Wikipedia's list, and it leaves print-strip-with-web-version cases (Dilbert) and general-interest webcomics unruled.
+  - reword: "Name a webcomic (a comic first published on the web), any genre"
+  - the scope must rule on: Dilbert, The Oatmeal, PhD Comics, Abstruse Goose, VG Cats, Geek and Poke, Hyperbole and a Half
+  - ruling: In: any title in Wikipedia's 'List of webcomics' and category regardless of genre, tech-themed or not (The Oatmeal, Hyperbole and a Half, PhD Comics, Abstruse Goose, VG Cats, Geek and Poke).
+  - ruling: In: Dilbert, since it is widely read on the web and typed by most players; Out: other newspaper-first strips (Garfield, Calvin and Hobbes, Peanuts), or decide explicitly and state it.
+  - ruling: Out: creators and artists (Randall Munroe, Matthew Inman); the answer must be a comic title.
+  - ruling: Out: platforms, hosts and engines (Webtoon, Tapas, Smackjeeves, ComicPress); individual series hosted on them are In.
+  - ruling: Accept common variants: 'Cyanide and Happiness' for 'Cyanide & Happiness', 'xkcd' in any case, 'Order of the Stick' without 'The', and 'Ctrl+Alt+Del' / 'Control Alt Delete'.
+- **ok · 16. Name a tech product flop** · `tech-flop` · risk 2
+  - issue: "Tech product flop" does not say whether software, services, platforms, chips, formats or recalled/defective products count, so players type answers from all of these.
+  - reword: "Name a commercially failed consumer tech product (device, console, format, or service)"
+  - the scope must rule on: Google+, Windows Phone, Windows Vista, Itanium, Intel Optane, Betamax, Segway, Google Glass
+  - ruling: In: consumer hardware devices and consoles that failed commercially (Zune, Virtual Boy, Fire Phone, Ouya), even when also tagged in another category.
+  - ruling: In: failed consumer services and platforms with a product identity (Quibi, Google Stadia, Windows Phone, Google+); Out: ordinary software releases like Windows Vista unless the spec decides otherwise.
+  - ruling: In: failed media formats sold to consumers (Betamax, HD DVD, MiniDisc); Out: pure standards with no product.
+  - ruling: Out: chips and components (Itanium, Optane) and defects/recalls (Pentium FDIV bug, Galaxy Note 7), unless the spec widens to include them.
+  - ruling: Flop threshold: commercial failure or early discontinuation versus expectations, with a documented source; cross-category overlaps are accepted, not excluded.
+- **ok · 18. Name a program that came with a Mac** · `mac-bundled-app` · risk 2
+  - issue: The proposal's examples skew to classic and iLife apps, but players will mostly type current macOS Dock and Utilities apps (Notes, Preview, Photos, Mail, Terminal) and the scope never says whether these, CLI tools, or successor and renamed apps count.
+  - reword: "Name an app that came preinstalled on a Mac (any era, GUI apps only)"
+  - the scope must rule on: Terminal, Finder, Activity Monitor, Console, Notes, Preview, Photos, Music
+  - ruling: In: any GUI application bundled with the Mac OS or preinstalled on new Macs, any era, including Utilities-folder apps (Terminal, Activity Monitor, Console, Disk Utility) and classic desk accessories (Calculator, Key Caps).
+  - ruling: In: iLife/iWork and other Apple apps preinstalled on new Macs, plus renamed or successor apps (Music, Messages, Photos) accepted under their current and former names (iTunes, iChat, iPhoto).
+  - ruling: Out: Unix command-line tools and daemons (ls, zsh, launchd, diskutil), and the OS or firmware itself (macOS, Mac OS X).
+  - ruling: Out: apps needing a separate download (Xcode, App Store installs) and third-party trialware (Microsoft Office trial, Adobe).
+  - ruling: Decide on Finder explicitly: recommended In, since it is a visible bundled app despite being the shell.
+- **ok · 27. Name an electronic toy** · `electronic-toy` · risk 2
+  - issue: 'Electronic toy' lets players include consoles, RC toys, drones and hobby boards, but the proposal only covers named chip-driven toys and leaves consoles, RC and generic types unruled, with overlap against the video-game-console category.
+  - reword: "Name a toy with a built-in chip or program (a handheld, talking or robotic toy, not a game console or hobby board)"
+  - the scope must rule on: Nintendo Switch, Game Boy, drone, RC car, robot
+  - ruling: In: named, chip-driven consumer toys and handheld electronic games (Tamagotchi, Furby, Speak & Spell, Simon, Game & Watch-style LCD games, Lego Mindstorms).
+  - ruling: Out: home and handheld video game consoles (Nintendo Switch, Game Boy); they belong to video-game-console. Decide once whether toy-line handhelds like Leapster count as In.
+  - ruling: Out: hobbyist boards and kits not sold as toys (Raspberry Pi, Arduino).
+  - ruling: Out: generic type words (robot, drone, RC car); accept only named products or brands. Decide whether specific toy-branded RC models/drones are In.
+  - ruling: Out: purely mechanical or light-only toys without a chip or program.
+- **ok · 33. Name a file manager** · `file-manager` · risk 2
+  - issue: The prompt is open-ended, but the proposal does not rule on mobile apps, FTP/SFTP clients, historical shells like DOS Shell and Windows File Manager, or name aliases, and it lists Program Manager while doubting it.
+  - reword: "Name a file manager: a program for browsing and managing files and folders (desktop, terminal or mobile)."
+  - the scope must rule on: Windows Explorer, Files, Files by Google, Solid Explorer, ES File Explorer, mc, vifm, Windows File Manager
+  - ruling: In: desktop, terminal and mobile file managers (Explorer, Finder, Nautilus, Dolphin, ranger, nnn, vifm, Files by Google, Solid Explorer); every entry in Wikipedia's 'Comparison of file managers' counts.
+  - ruling: In: historical file managers, including Windows File Manager (Winfile), DOS Shell, XTree and Norton Commander.
+  - ruling: Out: Program Manager is a launcher, not a file manager; remove it from the tail and reject it as a guess.
+  - ruling: Out: shell commands (ls, cp, mv), disk and partition tools (GParted, fsck), and cloud storage services (Dropbox, Google Drive).
+  - ruling: Aliases accepted: Explorer and Windows Explorer for File Explorer, mc for Midnight Commander, and Files for GNOME Files (Nautilus). FTP/SFTP clients (FileZilla, WinSCP) need an explicit ruling; recommend Out unless they are marketed as file managers.
+- **ok · 36. Name a smart home device or platform** · `smart-home` · risk 2
+  - issue: The prompt says 'device or platform' but the proposal also includes protocols and defunct products, and it is silent on product-line/model names, generic categories and DIY hardware, which players will type often.
+  - reword: "Name a smart home product, platform or protocol (e.g. a brand, hub, voice assistant or wireless standard)"
+  - the scope must rule on: ESP32, Raspberry Pi, Nest thermostat, Ring doorbell, Echo Dot, Amazon Echo, Google Nest, Alexa
+  - ruling: In: branded devices, platforms/ecosystems, voice assistants and home-automation protocols (Zigbee, Z-Wave, Matter, Thread, X10), including defunct ones (Insteon, Wink, Revolv).
+  - ruling: In: product-line and model names (Echo Dot, Nest Thermostat, Ring Doorbell) accepted as aliases of their parent brand/platform, not as separate answers.
+  - ruling: Out: generic unbranded categories (smart bulb, smart thermostat, robot vacuum); the answer must be a named product, platform or standard.
+  - ruling: Out: general-purpose computers and MCUs (Raspberry Pi, Arduino, ESP32) unless the firmware/software is smart-home specific (ESPHome, Tasmota, Home Assistant, openHAB, which are In).
+  - ruling: Out: non-home IoT such as wearables, smart TVs and phones unless sold as a home-automation product; Alexa/Amazon Alexa and Google Home/Google Nest merge as aliases.
+- **ok · 37. Name an internet access technology** · `internet-access-technology` · risk 2
+  - issue: The scope mixes technologies (DSL), brands/projects (Starlink, Project Loon) and generations (4G, 5G) without ruling on Ethernet, 4G/3G, or spelling aliases that most players will type.
+  - reword: "Name a technology used to connect to the internet (e.g. dial-up, DSL, fibre, 5G)"
+  - the scope must rule on: Ethernet, Fiber, WiFi, Satellite, Cable
+  - ruling: In: last-mile and mobile access technologies (dial-up, ISDN, DSL variants, cable/DOCSIS, fibre/FTTx, satellite, fixed wireless, WiMAX, 3G/4G/5G/LTE) and Wi-Fi as an access method.
+  - ruling: In: aliases and spelling variants (fiber/fibre, WiFi/Wi-Fi/WLAN, cable internet, 4G = LTE, FTTH/FTTP/fiber to the home).
+  - ruling: Decide on Ethernet: recommend In, as it is how most wired users connect, with Out for generic LAN-only variants such as Fast Ethernet speeds and cabling categories.
+  - ruling: In: consumer satellite service brands that are themselves an access technology (Starlink, Project Loon, Ricochet); Out: ISPs and carriers (Comcast, Verizon, BT).
+  - ruling: Out: software/protocols (PPPoE, DHCP, VPN, Tor), devices (modem, router, smartphone), and generic speed classes (broadband, narrowband).
+- **ok · 39. Name a fictional hacker or programmer** · `fictional-hacker` · risk 2
+  - issue: The scope doesn't say whether video-game characters, civil names versus handles, or AIs and programs count, so players' sensible guesses could be rejected.
+  - reword: "Name a fictional hacker or programmer (a character from any film, TV show, book, anime or game)"
+  - the scope must rule on: Mr. Robot, Aiden Pearce, Lain
+  - ruling: In: a character's real name and hacker handle are the same answer (Dade Murphy = Zero Cool, Elliot Alderson = Mr. Robot as Elliot's alias).
+  - ruling: In: video-game and anime hackers (Aiden Pearce, Lain) alongside film, TV and book characters, or state explicitly that games are Out.
+  - ruling: In: both intruders and employed programmers (Neo, Hendricks, Gilfoyle, Moss); Out: characters who only use a computer without hacking or coding, with a stated rule for borderline cases like Tony Stark.
+  - ruling: Out: fictional AIs, programs and computers (HAL, Skynet, Clu), which belong to the fictional-computer prompt.
+  - ruling: Out: show or film titles (Mr. Robot as the show, Hackers, WarGames, Watch Dogs), real-life hackers, and actors.
+- **ok · 43. Name a TV streaming box or media player device** · `streaming-device` · risk 2
+  - issue: The prompt reads as current consumer streaming sticks, but the bank is heavy on defunct DVRs, startups and set-top oddities (TiVo, ReplayTV, Moxi, Sezmi, Kaleidescape), and it takes no stated position on consoles, smart TVs, DIY boxes, model names or aliases.
+  - reword: "Name a TV streaming box or stick (past or present), like Roku or Apple TV"
+  - the scope must rule on: Google TV Streamer, Raspberry Pi, Kodi box, Amazon Fire Stick, Fire Stick, Chromecast
+  - ruling: In: dedicated streaming sticks, boxes and media-player appliances, past or present, including DVR/set-top media players already listed (TiVo, Slingbox, Google TV boxes).
+  - ruling: Out: game consoles (Xbox, PlayStation), smart-TV OSes and TVs, Blu-ray/DVD players, and software-only players (Plex, Kodi, VLC) unless sold as a branded box.
+  - ruling: In: brand aliases and model names that resolve to a listed product line (Fire Stick, Amazon Fire TV, Firestick, Apple TV 4K, Roku Ultra, Chromecast with Google TV, Google TV Streamer).
+  - ruling: Out: general-purpose SBCs and PCs (Raspberry Pi, HTPC); In: commercially sold Android TV boxes (Xiaomi Mi Box, Nvidia Shield); decide whether generic 'Kodi box' is accepted.
+  - ruling: Out: portable media players (iPod, Zune) and operator cable/satellite boxes (Comcast X1, Sky Q, DirecTV) unless the spec explicitly adds them.
+- **ok · 44. Name a unit of information** · `information-unit` · risk 2
+  - issue: The proposal does not say whether symbols (GB, KiB), the full SI and IEC prefix series, and bit multiples count, so ordinary guesses may be rejected while the tail leans on obscure units.
+  - reword: "Name a unit of digital information or data size (e.g. bit, byte, gigabyte)."
+  - the scope must rule on: gb, mb, tb, kb, kib, mib, dword, gibibyte
+  - ruling: In: every SI byte prefix from kilobyte through quettabyte, counted as separate answers.
+  - ruling: In: the full IEC binary series (kibibyte through yobibyte).
+  - ruling: In: standard symbols and abbreviations (KB, MB, GB, TB, KiB, MiB) as aliases of their units.
+  - ruling: In: architecture units (nibble, octet, word, dword, qword) and information-theory units (shannon, nat, hartley, ban).
+  - ruling: Out: transfer rates (bps, Mbps), and storage-layout structures (sector, block, page, cluster).
+- **ok · 46. Name a video game made before 1980** · `early-video-game` · risk 2
+  - issue: The prompt does not say whether arcade cabinets, home consoles and academic experiments count, and it overlaps arcade-game and interactive-fiction, so valid 1979 arcade titles and short names like 'Adventure' risk being rejected.
+  - reword: "Name a video game released before 1980 (on a mainframe, arcade cabinet or home console)"
+  - the scope must rule on: Adventure, Spacewar, The Oregon Trail
+  - ruling: In: any video game first released or demonstrated before 1 Jan 1980, on any platform (mainframe, arcade, console, lab hardware), including academic or experimental ones such as Tennis for Two, OXO and Spacewar!.
+  - ruling: Out: anything first released in 1980 or later, including Pac-Man, Defender, Atari 2600 Adventure and Tetris.
+  - ruling: In: 1970s arcade titles such as Galaxian, Space Race and Gran Trak 10 count here even though arcade-game overlaps; the bank must list them rather than defer them.
+  - ruling: Alias: 'Adventure' maps to Colossal Cave Adventure; 'Spacewar' to Spacewar!; 'Oregon Trail' to The Oregon Trail (1971 origin); punctuation, case and 'The' are ignored.
+  - ruling: Out: non-video games such as board, card or purely mechanical games; Bertie the Brain is accepted only as the 1950 electronic Bit Flip entry.
+- **ok · 47. Name a piece of vaporware** · `vaporware` · risk 2
+  - issue: The prompt does not say whether late-but-shipped, cancelled-after-shipping, or still-in-development products count, so players' guesses (Glass, Itanium, Hurd, Star Citizen, Daikatana) fall in unruled territory.
+  - reword: "Name a famous piece of vaporware: a product announced with great fanfare that shipped years late or never"
+  - the scope must rule on: Google Glass, Hurd, Half-Life 3, Star Citizen, Team Fortress 2 sequel, Daikatana
+  - ruling: In: announced-but-never-released products across software, games and hardware (Copland, Xanadu, Phantom, AirPower, Ubuntu Edge, Project Ara).
+  - ruling: In: famously years-late products that eventually shipped, such as Duke Nukem Forever, and Daikatana only if it is on the Wikipedia list; give them Accepts.
+  - ruling: Out: products that shipped and sold but flopped or were discontinued (Itanium, Transmeta Crusoe, Google Glass).
+  - ruling: Alias: Half-Life 3 and Half-Life 2: Episode Three are one entry, and Team Fortress 2 sequel maps to Team Fortress 2.
+  - ruling: Decide explicitly on in-development or perpetually unfinished projects (Star Citizen, GNU Hurd): recommend In only if the Wikipedia list includes them.
+- **ok · 55. Name a tech company founder or CEO** · `tech-business-person` · risk 2
+  - issue: The prompt says 'founder or CEO' of a 'tech company', but the bank is built from one Wikipedia category and doesn't say whether hired CEOs, internet and search founders, semiconductor engineers or gaming founders count.
+  - reword: "Name a founder or CEO (past or present) of a major computer, software, internet or semiconductor company"
+  - the scope must rule on: Satya Nadella, Sundar Pichai, Tim Cook, Larry Page, Sergey Brin, Gordon Moore, Robert Noyce
+  - ruling: In: hired CEOs of major tech firms, past and present (Satya Nadella, Sundar Pichai, Tim Cook), since the prompt says 'or CEO'.
+  - ruling: In: founders of internet and search companies (Larry Page, Sergey Brin) and of semiconductor firms (Gordon Moore, Robert Noyce), whatever their Wikipedia category, so the bank matches what players type.
+  - ruling: In: founders and CEOs of non-US tech firms (Huawei, Samsung, Alibaba, SoftBank), as the tail already includes Ren Zhengfei and Masayoshi Son.
+  - ruling: Out: pure investors and venture capitalists, and executives of non-tech firms. Gaming founders (Gabe Newell) are in only if the company is a software or hardware platform; state the cutoff explicitly.
+  - ruling: Accept surname-only or full-name typing for a unique person. Answers are people, not companies, and no 'current CEO only' or 'founder only' restriction applies.
+- **ok · 56. Name an electronic component** · `electronic-component` · risk 2
+  - issue: The proposal never says whether ICs, chips and subtypes (MOSFET, op amp, microcontroller) count, so engineers and hobbyists will type answers it silently rejects, and the prompt does not rule out PC parts.
+  - reword: "Name a discrete electronic component (a part you'd solder onto a circuit board)"
+  - the scope must rule on: microcontroller, op amp, CPU
+  - ruling: In: subtypes of listed families (MOSFET, BJT, Schottky diode, LED, electrolytic capacitor, photodiode) are accepted as their own answers.
+  - ruling: In: common single-function ICs sold as parts (op amp, 555 timer, voltage regulator); Out: complex chips (CPU, GPU, RAM, microcontroller, FPGA), which belong to integrated-circuit.
+  - ruling: Out: PC hardware and peripherals (motherboard, PSU, keyboard, monitor); put a note in the prompt text that these are not parts.
+  - ruling: Out: abstract concepts (logic gate, circuit) and software components.
+  - ruling: Decide on electromechanical and sensor parts (relay, switch, thermistor, photoresistor, battery, speaker): the tail already lists relay and thermistor, so accept them and say so in the spec; flux capacitor is rejected.
+- **ok · 64. Name an analog computer or mechanical calculating device** · `analog-computer` · risk 2
+  - issue: The prompt joins 'analog computer' and 'mechanical calculating device' without bounding the era or saying whether Babbage's engines, electromechanical machines and electronic analog computers count, and the overlap with the pending calculator category is unresolved.
+  - reword: "Name a historical analog computer or mechanical calculating device (pre-electronic), such as a slide rule or the Antikythera mechanism."
+  - the scope must rule on: Babbage Difference Engine, Analytical Engine
+  - ruling: In: Babbage's Difference Engine and Analytical Engine, plus the Leibniz Stepped Reckoner / Leibniz wheel, as mechanical calculating machines (including designs never completed).
+  - ruling: In: spelling variants and aliases (differential analyzer/analyser, Stepped Reckoner, Pascal's calculator for Pascaline).
+  - ruling: Out: electromechanical or relay machines such as the Harvard Mark I and Z1, and cipher machines such as Enigma.
+  - ruling: Out: generic device categories (mechanical calculator, cash register, odometer, adding machine). Only specific named machines count.
+  - ruling: In: mechanical or hydraulic analog machines such as the Norden bombsight and MONIAC. Electronic analog computers (Heathkit EC-1, EAI PACE) are accepted only if listed explicitly.
+- **ok · 67. Name a Windows service** · `windows-service` · risk 2
+  - issue: The proposal's source is a Server guidance table, but players read it as anything in services.msc, including client/consumer services, product-installed services and abbreviated or former names, so the scope and alias policy are unstated.
+  - reword: "Name a built-in Windows service (as listed in services.msc)"
+  - the scope must rule on: IIS, SQL Server, RPC, Windows Firewall, Event Log, Windows Time, wuauserv
+  - ruling: In: any service in services.msc on a default Windows 10/11 install (client and server), matched by display name or short name (Spooler, wuauserv, W32Time).
+  - ruling: In: common abbreviations and former names as aliases (Windows Firewall for Windows Defender Firewall, Event Log, Windows Time, RPC, Superfetch for SysMain, Windows Defender).
+  - ruling: Out: host or system processes that are not services (svchost, explorer.exe, lsass.exe, csrss.exe).
+  - ruling: Out: server roles, products and third-party programs installed later (SQL Server, Steam Client Service, Nvidia, antivirus engines). IIS is accepted only as an alias of World Wide Web Publishing Service.
+  - ruling: Out: non-service meanings (Service Packs, Microsoft 365, Azure, consumer apps like OneDrive). Include default-install client services such as Xbox Live Auth Manager and pin the version list.
+- **ok · 83. Name an npm command** · `npm-command` · risk 2
+  - issue: The scope never says whether guesses are normalised (bare word vs full string, arguments, aliases), and the listed head omits the most common commands (start, update, list, uninstall), so most plausible guesses are unclear.
+  - reword: "Name a command of the npm CLI (the word you type after npm, like install)"
+  - the scope must rule on: npm start, npm update, npm list, npm uninstall, npm i, npm run build, npm install, npm outdated
+  - ruling: In: every subcommand in the npm docs index, including start, update, ls/list, uninstall and outdated, plus removed or joke commands such as xmas and unpublish.
+  - ruling: In: aliases (i, ci, t, rm, up, ls) and the 'npm ' prefix, all normalised to the canonical subcommand.
+  - ruling: In: a subcommand typed with flags or arguments (npm run build, npm install -g), normalised to the bare subcommand.
+  - ruling: Out: other tools (yarn, pnpm), package-specific scripts, and lifecycle hooks (prestart, postinstall, prepublish).
+  - ruling: Decide on npx: either In as a bundled npm CLI command or Out as a separate binary, and state which.
+- **ok · 88. Name a certificate authority** · `certificate-authority` · risk 2
+  - issue: The prompt says only 'a certificate authority' while the source is the Mozilla public-trust program, so private/enterprise CAs, CDN or reseller providers, and legacy brand names (Norton) are ambiguous or turned away.
+  - reword: "Name a publicly trusted certificate authority (a company whose certificates browsers accept for HTTPS)"
+  - the scope must rule on: Microsoft AD CS, Cloudflare, Microsoft, Google Trust Services, Amazon
+  - ruling: In: CAs in the Mozilla/CCADB included-roots list, plus formerly trusted removed CAs (DigiNotar, StartCom, WoSign, Symantec), accepted under their current, former, and parent-company names.
+  - ruling: In: Brand aliases of included CAs (Norton SSL and Thawte/GeoTrust/RapidSSL under DigiCert or Symantec; Comodo under Sectigo; Amazon and AWS Certificate Manager under Amazon Trust Services; Google Trust Services).
+  - ruling: Out: Private or enterprise CA software and instances (Microsoft AD CS, EJBCA, HashiCorp Vault, step-ca), because they are not publicly trusted.
+  - ruling: Out: CDN or hosting resellers that do not operate their own trusted root (Cloudflare, cPanel), unless the answer bank decides to credit them as aliases of their issuing CA.
+  - ruling: Out: Specific root or intermediate certificate names (ISRG Root X1) as answers, but accept them as an alias mapping to the operating CA (ISRG, Let's Encrypt).
+- **ok · 89. Name a GUI toolkit** · `gui-toolkit` · risk 2
+  - issue: The word 'toolkit' is ambiguous between desktop widget toolkits, cross-platform app frameworks, web UI libraries and desktop environments, and the proposal's scope leaves Flutter, Electron, embedded, terminal and binding cases unruled.
+  - reword: "Name a desktop GUI widget toolkit (a library for building windowed app interfaces)"
+  - the scope must rule on: Electron, Flutter, LVGL, PyQt, Kivy, UIKit, Win32, ncurses
+  - ruling: In: native and cross-platform desktop widget toolkits, including retro ones (Qt, GTK, Motif, Intuition) and language-bundled ones (Swing, Tkinter, AWT).
+  - ruling: In: OS-vendor UI frameworks (Win32, WPF, Cocoa, MFC) and cross-platform app toolkits with their own rendering (Flutter, Avalonia, JavaFX); mobile-only toolkits (UIKit, Jetpack Compose) are out unless they run on desktop.
+  - ruling: In: language bindings (PyQt, PySide, wxPython) count as their parent toolkit; the bank should accept Kivy, LVGL and other real toolkits not on the list.
+  - ruling: Out: web UI libraries and CSS frameworks (React, Bootstrap, Tailwind), game engines, and desktop environments or window managers (KDE, GNOME, Xfce).
+  - ruling: Decide explicitly on Electron and terminal UI libraries (ncurses, Textual); recommend Electron out as a web-runtime shell and terminal toolkits out, to be covered by a separate category.
+- **ok · 2. Name an emoji** · `emoji` · risk 0
+  - issue: Glyph guesses are all covered, but the proposal doesn't say how variation selectors, shortcodes, common-name aliases, codepoints, skin-tone pastes, and flags, ZWJ or keycap sequences are matched.
+  - the scope must rule on: ❤️ (typed with or without the invisible variation selector U+FE0F, i.e. ❤ vs ❤️), :joy: / :thumbsup: (chat shortcodes), crying laughing / thumbs up / poop / skull crying (common names), U+1F600 (codepoint), :) / :D / ¯\_(ツ)_/¯ (emoticons), 🇫🇷 / 👩‍💻 / 👨‍👩‍👧 / 1️⃣ (flags, ZWJ sequences, keycaps), 👍🏽 (skin-tone variant)
+  - ruling: In: the glyph with or without U+FE0F, the CLDR short name, and a curated set of common aliases (e.g. 'poop', 'crying laughing'), all case-insensitive.
+  - ruling: In: a skin-tone variant pasted by the player scores as its base emoji. Out: skin-tone variants as separate answers.
+  - ruling: Unclear → decide: chat shortcodes (:joy:) and codepoints (U+1F602) accepted as aliases, or explicitly Out. Recommended: In for shortcodes (GitHub/Slack gemoji set), Out for codepoints.
+  - ruling: Out: emoticons and text smileys (:), :D, ¯\_(ツ)_/¯), which belong to item 18, and platform custom emotes (Discord, Twitch, Slack).
+  - ruling: State explicitly whether flags, keycaps and ZWJ sequences are answers. Recommended: flags and keycaps In, ZWJ sequences accepted only as their listed base.
+- **ok · 3. Name a common password** · `common-password` · risk 0
+  - issue: The prompt allows a default-credential reading (admin, root, default) that a breach-list scope may reject, and the proposal leaves the cutoff and match normalisation undecided.
+  - reword: "Name a commonly used (and commonly leaked) password"
+  - the scope must rule on: root, default, admin
+  - ruling: In: any string on the chosen breach-derived list (SecLists/NordPass/SplashData), rank sets the tier; fix the cutoff at top 10,000 so admin, 1234 and password123 are accepted.
+  - ruling: In: admin, root and default only if they appear on the cutoff list; no separate device-default list.
+  - ruling: Out: password types and terms (passphrase, PIN, passkey), pattern categories (pet name, birthday) and advice answers (use a password manager).
+  - ruling: In: hunter2 and trustno1 must be on the list or explicitly whitelisted as Bit Flip entries.
+  - ruling: Matching: exact string after lowercasing and trimming whitespace; digits and leetspeak are matched literally (passw0rd is not password).
+- **ok · 9. Name a type of malware** · `malware-type` · risk 0
+  - issue: 'Name a type of malware' allows named families, delivery methods, platform categories and behavior categories, but the proposal covers only classic type and behavior names. It also omits aliases such as 'trojan' and common types such as backdoor and infostealer.
+  - reword: "Name a kind of malware (a category, not a specific named program like WannaCry)"
+  - the scope must rule on: trojan
+  - ruling: In: common short forms and aliases of listed types (trojan, RAT or remote access trojan, crypto miner, stealer).
+  - ruling: In: behavior-based categories (backdoor, infostealer, botnet, wiper, logic bomb, cryptojacker); add backdoor and infostealer to the tail.
+  - ruling: Out: named families and incidents (WannaCry, Stuxnet, Mirai, Emotet). State this in the prompt wording.
+  - ruling: Out: delivery methods and broader attacks that are not malware types (phishing, drive-by download, DDoS, SQL injection, malvertising).
+  - ruling: Out: defenses and tooling (antivirus, firewall); platform labels alone (mobile malware, macOS malware) are not accepted, but platform-specific types such as a banking trojan are.
+- **ok · 13. Name a dating app or site** · `dating-app` · risk 0
+  - issue: The typed guesses are covered apart from the bare 'match', but the proposal does not say whether defunct, historical, regional, or dating-adjacent services count.
+  - the scope must rule on: match
+  - ruling: In: bare 'match' and 'match.com' both map to Match.com, along with common aliases such as 'pof' for Plenty of Fish.
+  - ruling: In: both mobile apps and websites, so Tinder and Match.com count equally.
+  - ruling: In: defunct or historical services (Lavalife, Operation Match, Ashley Madison), consistent with the Bit Flip.
+  - ruling: In: regional and niche dating services (Tantan, Momo, Paktor, Aisle, Christian Mingle, JDate, Feeld, Her), if they appear on the source lists.
+  - ruling: Out: dating sims, visual novels, and general social apps that are not dating services.
+- **ok · 14. Name a smartwatch or fitness tracker line** · `wearable` · risk 0
+  - issue: The prompt does not say whether brand-level names, sub-lines, operating systems, or non-Western and open-hardware devices count, and the draft head mixes brands (Garmin, Fitbit) with true lines (Apple Watch).
+  - reword: "Name a smartwatch or fitness tracker brand or product line (not an operating system)."
+  - the scope must rule on: Pixel Watch, Mi Band, Polar, PineTime
+  - ruling: In: brand-level names that double as the line (Garmin, Fitbit, Polar, Withings, Amazfit, Xiaomi Mi Band, Huawei Watch/Band). Alias 'Samsung Galaxy Watch' = Galaxy Watch.
+  - ruling: In: Pixel Watch and other major current mainstream lines, as well as historical or discontinued lines (Pebble, Jawbone UP, Microsoft Band).
+  - ruling: Out: smartwatch operating systems and platforms (Wear OS, watchOS, Tizen).
+  - ruling: Decide explicitly on sub-lines (Garmin Forerunner/Fenix, Fitbit Charge, Polar Vantage). Recommended: accept as an alias of the parent brand or line, and don't list them as separate answers.
+  - ruling: Decide explicitly on smart rings (Oura is already in the tail, so Galaxy Ring and similar are In) and on open-hardware devices (PineTime). Recommended: In if on Wikipedia's Smartwatch or Activity tracker categories.
+- **ok · 19. Name a film or TV series about computers or hackers** · `computer-film` · risk 0
+  - issue: "About computers" is ambiguous at the edges: AI and sci-fi, anthology tech shows, tech-founder biopics, documentaries and animation are not ruled on, and Ex Machina's inclusion implies AI-centred films count, which conflicts with the fictional-computer category.
+  - reword: "Name a film or TV series centered on computers, hacking, or the tech industry"
+  - the scope must rule on: Black Mirror
+  - ruling: In: fiction, biopics and series where computers, hacking, or the tech industry/history is the central subject (WarGames, Mr. Robot, Silicon Valley, The Social Network, The Imitation Game).
+  - ruling: In: films where a computer or AI is the central plot driver (Tron, Colossus: The Forbin Project, Ex Machina). Decide explicitly whether 2001, Terminator, Her and Westworld are in, and share them with fictional-computer only if so.
+  - ruling: Out unless decided otherwise: anthologies and shows about technology's social effects rather than computers themselves (Black Mirror); computers merely appearing in the plot (Unfriended, Searching, Disconnect).
+  - ruling: Decide documentaries (Citizenfour, We Are Legion) and animation or anime (Ghost in the Shell, ReBoot): state In or Out.
+  - ruling: In: sitcoms set around computing work (The IT Crowd, Silicon Valley); Out: The Big Bang Theory, which is about scientists, unless ruled otherwise.
+- **ok · 21. Name an Apple product that isn't a Mac** · `apple-product` · risk 0
+  - issue: 'Product' does not say whether software, services and accessories count, and 'isn't a Mac' leaves Mac peripherals and historic non-Macintosh computers ambiguous.
+  - reword: "Name an Apple hardware product that isn't a Mac computer"
+  - the scope must rule on: Apple Pencil
+  - ruling: In: Apple hardware devices that are not Mac computers, including iPhone, iPad, iPod, Apple Watch, AirPods, HomePod, Apple TV and Vision Pro.
+  - ruling: In: historic non-Macintosh Apple computers (Apple I, II, III, Lisa) and discontinued or failed hardware (Newton, Pippin, iPod Hi-Fi).
+  - ruling: In: Apple-branded accessories and peripherals (Apple Pencil, AirTag, Magic Mouse, Magic Keyboard, LaserWriter, AirPort), and Apple displays such as Studio Display and Pro Display XDR.
+  - ruling: Out: Mac computers of every kind (MacBook, iMac, Mac mini, Mac Pro, Mac Studio).
+  - ruling: Out: software (macOS, iOS, Safari, Final Cut Pro, Xcode), services (iCloud, Apple Music, Apple Pay, Apple TV+) and bare chips (M1, A-series); accept 'Apple TV' only as the hardware box.
+- **ok · 28. Name an internet slang acronym** · `internet-acronym` · risk 0
+  - issue: The scope never states whether the bank covers all common chat acronyms (BTW, IDK, TBH, IMO) or only the Usenet/IRC and forum tail, and it does not rule on modern slang, punctuation normalization, or the acronym versus initialism distinction.
+  - reword: "Name a common internet or texting acronym (like LOL or BRB)"
+  - the scope must rule on: tldr, btw, idk, imo, tbh, ngl
+  - ruling: In: common texting and chat initialisms (BTW, IDK, TBH, IMO, OMG), not just the Usenet/IRC tail.
+  - ruling: In: gaming-origin acronyms that are widely used in general chat (GG, AFK, OP); Out: game-specific jargon (NPC, DPS).
+  - ruling: In: modern social-media acronyms (NGL, ICYMI, IYKYK, FOMO) if they are widely recognised; the spec must state a cut-off.
+  - ruling: Normalization: ignore case and punctuation, so 'tldr' matches 'TL;DR' and 'eli5' matches 'ELI5'.
+  - ruling: Out: non-acronym shorthand (pls, thx, ty), technical acronyms (HTTP, DNS, URL), numeric codes (143, 404), and spelled-out expansions.
+- **ok · 29. Name an e-reader** · `e-reader` · risk 0
+  - issue: The prompt does not say whether apps, general tablets or individual models count, so players' guesses split across brands, models and software.
+  - reword: "Name an e-ink e-reader (a dedicated ebook-reading device, brand or model)."
+  - the scope must rule on: Kindle Paperwhite, Adobe Digital Editions, iPad
+  - ruling: In: dedicated e-ink e-reader brands and product lines (Kindle, Kobo, Nook, reMarkable, PocketBook, Onyx Boox), with Boox accepted as an alias of Onyx Boox.
+  - ruling: In: named models of e-readers (Kindle Paperwhite, Kindle Oasis, Kobo Clara, Boox Note, Sony Librié), matched case-insensitively and with line-versus-model variants accepted.
+  - ruling: Out: reading software and apps (Libby, Calibre, KOReader, Apple Books, Adobe Digital Editions, Google Play Books).
+  - ruling: Out: general-purpose tablets and phones (iPad, Android tablets), which belong to the pending tablet category.
+  - ruling: Out: manufacturer names alone (Amazon, Sony, Barnes & Noble) and file formats (EPUB, MOBI, AZW). Name the device, not the maker or format.
+- **ok · 30. Name a video game company** · `game-company` · risk 0
+  - issue: The prompt reads as any game company, but the proposal's head and tail lean retro and PC and say nothing about platform-holder conglomerates, subsidiaries or labels versus parent companies, abbreviations, or modern publishers, so many natural guesses are unruled.
+  - reword: "Name a video game developer or publisher (past or present)"
+  - the scope must rule on: Sony, Microsoft, Ubisoft, Rockstar, Bethesda, CD Projekt Red, Capcom, EA
+  - ruling: In: both developers and publishers, current and defunct, including modern major publishers (Ubisoft, Capcom, Rockstar, CD Projekt).
+  - ruling: In: platform holders with a games business (Sony, Microsoft, Nintendo, Sega, Atari).
+  - ruling: In: subsidiaries and studio labels (Bethesda, Naughty Dog, Rockstar) alongside their parents, with common abbreviations and short names accepted (EA, Epic).
+  - ruling: Out: hardware or peripheral makers (Nvidia, Razer, Logitech) and engine or middleware firms (Unity) unless they also publish or develop games.
+  - ruling: Out: non-game conglomerates that have only incidentally made a game (Google, Tencent as a mere investor); decide on mobile firms (Supercell, King, Zynga) and state them In.
+- **ok · 31. Name a wireless technology (not cellular)** · `wireless-technology` · risk 0
+  - issue: The prompt says 'wireless technology' but the bank is named standards and protocols, so the boundary with brands (AirDrop, AirPlay, Miracast), IEEE numbers, bands, LPWAN (NB-IoT, LTE-M), satellite, and broadcast radio is undefined, and the list mixes non-radio (IrDA, Li-Fi) and power transfer (Qi) without saying so.
+  - reword: "Name a wireless standard or protocol (not cellular, not broadcast radio)"
+  - the scope must rule on: AirDrop, 802.11, WiFi
+  - ruling: In: named short- and long-range wireless data standards and protocols, including non-radio (IrDA, Li-Fi), RFID/NFC, Qi, and LPWAN such as LoRa and Sigfox; accept spelling variants (WiFi, Wi Fi).
+  - ruling: In: IEEE designations (802.11, 802.15.4) as aliases of Wi-Fi/Zigbee-family answers; Out: 802.11 sub-variants and Wi-Fi generations (802.11ac, Wi-Fi 6) as separate answers.
+  - ruling: Out: vendor features and brands (AirDrop, AirPlay, Chromecast, Miracast), frequency bands (2.4GHz), and generic media (radio, TV, AM/FM).
+  - ruling: Out: cellular including 3GPP IoT (NB-IoT, LTE-M, 4G, 5G); also Out: satellite, GPS and services like Starlink.
+  - ruling: Decide explicitly: Qi and wireless peripheral dongles (Logitech Unifying); recommend Qi In and generic dongles Out.
+- **ok · 52. Name a volunteer computing project** · `volunteer-computing` · risk 0
+  - issue: No typed guess is turned away, but the scope spec must settle aliases and case variants, the platform-versus-project question, and the human-volunteer reading, since 'volunteer computing' could also mean crowdsourcing.
+  - ruling: In: any project that runs on donated idle CPU/GPU time from volunteers' machines, whether BOINC-based or standalone (e.g. distributed.net, GIMPS), including hibernated or defunct ones such as SETI@home.
+  - ruling: In: BOINC itself as the platform answer. Accept abbreviations, case and punctuation variants (GIMPS, Einstein@home vs Einstein@Home, Folding@home vs FAH).
+  - ruling: Out: human-volunteer crowdsourcing and citizen science (Zooniverse, Galaxy Zoo, Foldit), volunteer-run open source and infrastructure (Linux, Wikipedia, Tor, Mastodon). Decide whether wrong-reading guesses get a specific 'not donated compute' rejection.
+  - ruling: Out unless explicitly listed: cryptocurrency mining and node networks. Gridcoin stays in only as a BOINC-linked entry.
+  - ruling: Unclear, so rule explicitly: other middleware (Condor, XtremWeb) and AI volunteer-compute efforts (Petals, Hivemind). Recommend Out unless they are given tail entries.
+- **ok · 60. Name a console or phone jailbreak exploit** · `device-jailbreak` · risk 0
+  - issue: 'Jailbreak exploit' blurs exploit versus tool and leaves Android rooting and spyware undefined, so players with wider readings will type names the bank rejects.
+  - reword: "Name a jailbreak for a game console or iPhone: an exploit or the tool built on it (e.g. checkm8, Fusée Gelée, unc0ver)."
+  - the scope must rule on: Dirty COW, Trinity
+  - ruling: In: user-run jailbreak/homebrew exploits AND the named tools built on them, for consoles and iPhone/iOS (checkm8, limera1n, SHAtter, checkra1n, unc0ver, palera1n, Taurine, evasi0n, Pangu, Fusée Gelée, PSJailbreak, HEN, Twilight Hack, Letterbomb, Smash Stack).
+  - ruling: Out: spyware and attack chains used against victims (Pegasus, Trident, FORCEDENTRY, Triangulation), plus generic vulnerabilities not used to jailbreak (Spectre, Stagefright).
+  - ruling: Android rooting exploits: state explicitly. Recommend In only if the exploit is a named root method (Towelroot, Dirty COW), otherwise Out; the prompt must say 'console or iPhone' if they are Out.
+  - ruling: Out: LLM/AI chatbot jailbreak prompts (DAN) and hardware modchips (Xecuter, SX Core). Hardware glitch hacks (Reset Glitch Hack, JTAG hack) stay In, since they are already in the tail.
+  - ruling: Accept ASCII/alias spellings (fusee gelee, Fusee Gelee, checkra1n, evasi0n) and bare launcher names only if they name the exploit entry. Homebrew Channel itself is Out, but Letterbomb and Bannerbomb are In.
+- **ok · 65. Name a famous hacker** · `famous-hacker` · risk 0
+  - issue: The bare word 'hacker' spans the original programmer/tinkerer sense, intruders, groups and fictional characters, but the proposal covers only real individual intruders and security figures, so about half of players' natural guesses would be rejected or are undecided.
+  - reword: "Name a famous real-life computer hacker or security breaker (a person, not a group or fictional character)"
+  - the scope must rule on: Richard Stallman, Linus Torvalds, Ken Thompson, Dennis Ritchie, Eric Raymond, Steve Wozniak, Kevin Poulsen
+  - ruling: In: real individual people known for breaking into systems, phreaking, jailbreaking, or exploit research (Mitnick, Poulsen, Draper, Hotz, Lamo).
+  - ruling: In: whistleblowers and leakers famous for hacking or leaking (Snowden, Assange, Manning, Swartz); decide explicitly and state it.
+  - ruling: Out: hacker groups and collectives (Anonymous, LulzSec, Lizard Squad, Lazarus Group); these belong to hacker-group.
+  - ruling: Out: fictional hackers (Neo, Elliot Alderson, Lisbeth Salander); these go to item 3.
+  - ruling: Decide on original-sense MIT/programmer hackers (Stallman, Torvalds, Thompson, Raymond): either In only when also known for intrusion or phreaking (Wozniak, Thompson), or Out entirely; state which.
+- **ok · 69. Name an Apple framework** · `apple-framework` · risk 0
+  - issue: The prompt reads as current developer SDK frameworks, but the tail mixes in historic Toolbox-era names (QuickDraw, Carbon, QuickTime) and non-framework technologies (Bonjour, GCD), while umbrella names like Cocoa and non-index projects like MLX are unaddressed.
+  - reword: "Name an Apple framework or API (current or historic)"
+  - the scope must rule on: Cocoa, MLX, Darwin
+  - ruling: In: any framework listed in Apple's current developer documentation technology index, including low-level ones (Core Foundation, IOKit, Accelerate, Core Bluetooth) and newer ones (Combine, Foundation Models, Create ML).
+  - ruling: In: historic Apple frameworks and toolbox APIs from the Documentation Archive (Carbon, QuickTime, QuickDraw), accepted as answers even though the prompt does not say 'historic'.
+  - ruling: In: Cocoa, as the umbrella framework and brand name for Foundation, AppKit and Core Data.
+  - ruling: Out: programming languages, IDEs and build tools (Swift, Objective-C, Xcode, Swift Package Manager) and non-software 'frameworks' such as policies.
+  - ruling: Decide on Bonjour, GCD, Darwin and Apple's open-source projects (MLX, swift-nio): accept named technologies with a public API, reject OS and kernel names, and list the ruling explicitly.
+- **ok · 73. Name an arcade system board** · `arcade-system-board` · risk 0
+  - issue: Hardware-literate players read it correctly, but others drift to game titles or manufacturers, and even correct players will type unprefixed, unhyphenated or family-level names that the listed canonical forms may not match.
+  - reword: "Name an arcade system board (the hardware platform games run on, not a game or a cabinet)."
+  - the scope must rule on: Neo Geo, Sega System 16, Sega Model 3, Sega Model 2, Sega Naomi, CPS2, CPS1, Taito F3
+  - ruling: In: a named system board or platform family (Neo Geo MVS, CPS-1/2/3, System 16, Model 2/3, NAOMI, Namco System 10/11/12/22, Taito F3/Type X). Match with or without the manufacturer prefix and ignore hyphens, spaces and case (CPS2 = CPS-2, Sega Model 2 = Model 2).
+  - ruling: In: bare 'Neo Geo' is accepted as the family and counts as Neo Geo MVS. Out: Neo Geo AES, because it is a home console, and likewise Dreamcast and other consoles derived from arcade hardware.
+  - ruling: Out: arcade game titles (Pac-Man, Street Fighter), cabinet types, manufacturer or company names alone (Sega, Capcom, Atari), and JAMMA, which is a wiring standard.
+  - ruling: Out: DIY or general single-board computers (Raspberry Pi, Arduino) and pinball or redemption platforms (Williams WPC, Stern SAM), unless the spec deliberately includes pinball.
+  - ruling: Decide and state the coverage rule: any named system board from the Wikipedia list or the MAME driver list is accepted, not only the head and tail shown here (for example Taito F3 and Namco System 12).
+- **ok · 77. Name a PHP function** · `php-function` · risk 0
+  - issue: The prompt says 'function', but players, especially casual ones, will type language constructs (echo, print, isset, include, die), and the proposal leaves them unruled.
+  - reword: "Name a built-in PHP function (or language construct)"
+  - the scope must rule on: echo, isset, print, include, die
+  - ruling: In: any function with a page in the php.net manual function reference, including removed or deprecated ones (mysql_connect, ereg) and bundled-extension functions (mysqli_*, curl_*, gd).
+  - ruling: In: language constructs players commonly type (echo, print, isset, empty, include, require, die, exit, unset), with the prompt reworded to say so. Otherwise they are Out and the prompt must say 'function, not a language construct'.
+  - ruling: In: documented aliases (die for exit, sizeof for count, join for implode), each accepted as its own answer.
+  - ruling: Out: user-defined functions, framework or CMS helpers (Laravel, WordPress such as wp_enqueue_script), and third-party extensions not in the php.net manual (Imagick).
+  - ruling: Out: class methods and magic methods (__construct, __toString) unless written as a documented procedural function.
+- **ok · 78. Name a Java standard library class** · `java-stdlib-class` · risk 0
+  - issue: The prompt says 'class' but the source includes interfaces, enums, records and annotations, and the scope turns away exceptions, so players' sense of what counts is unclear in both directions.
+  - reword: "Name a class or interface from the Java standard library"
+  - the scope must rule on: List
+  - ruling: In: interfaces (List, Map, Runnable, Comparable), plus enums, records and annotations (TimeUnit, Override), because the source is 'All Classes and Interfaces' and the prompt should say 'class or interface'.
+  - ruling: In: all java.* and javax.* types in the SE API docs, including java.lang basics (Object, System, Math, Integer), java.io/nio (File, ByteBuffer) and java.util (Random, Arrays, Scanner).
+  - ruling: Out: exceptions and errors (Throwable subclasses such as NullPointerException and IOException), deferred to the pending java-exception category. State this in the scope so the rejection is deliberate.
+  - ruling: Out: third-party libraries (Spring, Guava), jdk.internal.*, and sun.* (Unsafe).
+  - ruling: Matching: accept the simple name case-insensitively and also the fully qualified form (java.util.ArrayList), which should normalize to the simple name.
+- **ok · 79. Name a Go standard library package** · `go-stdlib-package` · risk 0
+  - issue: The answer set is clear (the stdlib), but the proposal does not say whether a bare leaf name such as http, json or rand counts, and many leaves are ambiguous (math/rand vs crypto/rand, text/template vs html/template).
+  - the scope must rule on: http
+  - ruling: In: every importable standard-library package on pkg.go.dev/std for the current release, including top-level ones (net, io, sort, math, time, runtime, syscall) and subpackages (container/list, encoding/json, net/http).
+  - ruling: In: the full import path, plus the leaf name when it is unambiguous (json, http, slog, suffixarray). Parent-only directories that are not packages (e.g. container) are Out.
+  - ruling: Ambiguous leaves (rand, template, scanner, parser, format, types, token, constant) are Out as bare names, since each matches several packages. Accept only the full path, or accept the leaf as one answer if the spec chooses.
+  - ruling: In: versioned paths such as math/rand/v2 count as their own package or as an alias of math/rand. Out: internal/ and vendor/ packages.
+  - ruling: Out: third-party packages (gin, cobra, gorm) and golang.org/x/... packages (x/crypto, x/net), because they are not in the standard library.
+- **ok · 80. Name a C++ standard library component** · `cpp-stdlib-name` · risk 0
+  - issue: The prompt does not say whether header names, concepts such as 'iterator', or C-inherited items count, so players are unsure what the boundary is.
+  - reword: "Name a class, container or function from the C++ standard library (the std:: namespace)"
+  - the scope must rule on: iostream, iterator
+  - ruling: In: any std:: type, template, function or object listed in the cppreference Symbol index, with or without the std:: prefix (vector, cout, sort, atomic, mutex, thread, array, list, set).
+  - ruling: In: a bare header-style guess (iostream, string, vector, array) only when it equals a real std:: symbol; accepted as that symbol. Out: header names with no matching symbol (algorithm, cmath, stdio).
+  - ruling: In: iterator, accepted as the deprecated std::iterator, and removed or deprecated names such as auto_ptr, marked as such.
+  - ruling: Out: components inherited from C (printf, malloc, cstdio, cmath, math, stdio) belong to c-stdlib-function; the Accepts line says 'declared in a C++ header, not inherited from C'.
+  - ruling: Out: third-party libraries (Boost, Qt, Eigen) and concept-only terms that are not std:: names (smart pointer, container, STL).
+- **ok · 82. Name a 6502 instruction** · `6502-instruction` · risk 0
+  - issue: Every likely guess is accepted, but the spec does not say whether 65816 mnemonics (REP, SEP, XBA), 6510 or 2A03 variants, operands, addressing modes, opcode bytes or directives count. Players could try any of these.
+  - ruling: In: all 56 documented NMOS 6502 mnemonics (e.g. LDA, LDX, INX, AND, JSR, RTS, BNE), including those not named in the head or tail lists.
+  - ruling: In: undocumented NMOS mnemonics (LAX, SAX, DCP, ISC, SLO, XAA) with their alternate names merged as aliases (ISC=ISB, etc.), and 65C02 additions (BRA, STZ, PHX, PHY).
+  - ruling: In: 6510 (C64) and 2A03 (NES) chips share the 6502 instruction set, so no extra mnemonics. Their guesses are the same as 6502 guesses.
+  - ruling: Out: 65816-only mnemonics (REP, SEP, XBA). Decide and state this explicitly, since they are a different CPU.
+  - ruling: Out: numeric opcode bytes, addressing modes and assembler directives. Accept a mnemonic typed with an operand (e.g. 'LDA #$00') by stripping the operand and matching case-insensitively.
+- **ok · 84. Name a Ruby gem** · `ruby-gem` · risk 0
+  - issue: The scope says downloads-ranked top ~600, but the tail and Bit Flip lean on obscure, historical or hijacked gems (camping, shoes, hpricot, strong_password). It also does not rule on sub-gems, default-library gems, or app-style gems.
+  - reword: "Name a Ruby gem (a library or tool installed with `gem install`)"
+  - the scope must rule on: fluentd, jekyll, metasploit, json / set / csv / bigdecimal, activerecord / actionpack, capybara
+  - ruling: In: any gem published on rubygems.org within the top ~600 by downloads, including tooling gems (fluentd, jekyll, capybara) and default-library gems (json, set, csv).
+  - ruling: In: individual Rails component gems (activerecord, actionpack) as separate answers, plus the rails umbrella gem.
+  - ruling: In: app-style gems published on RubyGems (metasploit-framework, accepted as 'metasploit'), but only if they are in the cap.
+  - ruling: Out: RubyGems or the gem tool itself, Ruby the language, gemstones, and non-gem Ruby software such as Homebrew.
+  - ruling: Out: gems outside the download cap unless hand-added as a historical or Bit Flip item (hpricot, camping, shoes).
+- **ok · 85. Name an Apache Software Foundation project** · `apache-project` · risk 0
+  - issue: The scope does not say how to handle bare 'Apache', alias and 'Apache X' name forms, or podlings, so reasonable answers could be rejected.
+  - the scope must rule on: Apache, Apache web server
+  - ruling: In: 'Apache web server', 'httpd' and 'Apache HTTP Server' as aliases of one answer; 'Apache Kafka' and 'Kafka' are the same answer (the 'Apache ' prefix is optional).
+  - ruling: Out: bare 'Apache' alone, the foundation itself, the Apache License, and non-ASF Apache-licensed projects.
+  - ruling: In: retired Attic projects (e.g., Mesos, OpenOffice, Wave) and active top-level projects (e.g., NuttX, Arrow).
+  - ruling: Podlings (incubator-only projects): state yes or no explicitly. Recommend In once listed on projects.apache.org, otherwise Out.
+  - ruling: In: spelling and case variants such as ZooKeeper/Zookeeper, and subprojects that are themselves listed top-level projects.
+- **ok · 86. Name a Node.js core module** · `nodejs-core-module` · risk 0
+  - issue: The draft lists omit common index modules (net, util, buffer, zlib, url, readline) and don't say how globals that are also modules (Buffer, process, console) are treated, so players may be turned away unfairly.
+  - the scope must rule on: buffer
+  - ruling: In: every module documented in the nodejs.org/api index that can be loaded with require/import, including net, util, zlib, url, readline and tls, even if absent from the draft list.
+  - ruling: In: deprecated or legacy modules such as punycode, sys, domain and _stream_*; the node: prefix is optional, and node:-only modules (test, sqlite, sea) count too.
+  - ruling: In: globals that are also loadable modules (buffer, process, console, timers); Out: globals with no module of their own (URL, fetch, setTimeout) unless the index lists them as a module.
+  - ruling: Out: third-party npm packages (express, lodash, react), tools (npm, npx, corepack) and module systems (CommonJS, ESM).
+  - ruling: Out: internal or private modules (internal/*, V8 bindings), and submodule paths (fs/promises, stream/web) are accepted only as aliases of their parent module, not as separate answers.
+- **ok · 94. Name a computer graphics pioneer** · `graphics-pioneer` · risk 0
+  - issue: The prompt 'computer graphics pioneer' reads as anyone famous in graphics, but the proposal admits only people who made techniques, hardware or landmark CGI, and its own risk note leaves execs, directors and game-engine founders undecided.
+  - reword: "Name a person who invented a computer graphics technique, algorithm or system (e.g. a shading model, curve or renderer)"
+  - the scope must rule on: Steve Jobs, John Lasseter, Jensen Huang, Tim Sweeney, Jim Blinn
+  - ruling: In: researchers and engineers who invented named graphics techniques, algorithms or systems (Phong, Gouraud, Bézier, Bresenham, Perlin, Whitted, Kajiya, Sutherland).
+  - ruling: In: founders of Pixar/Lucasfilm graphics groups and graphics-hardware pioneers with technical credit (Ed Catmull, Alvy Ray Smith, Jim Clark, John Carmack).
+  - ruling: Out: pure executives and financiers without technical graphics contributions (Steve Jobs, Jensen Huang), unless the bank deliberately admits hardware company founders; state which.
+  - ruling: Out or explicit: animators and directors known for films rather than techniques (John Lasseter, Don Bluth); decide whether landmark-CGI directors count.
+  - ruling: Explicit: game-engine creators (Tim Sweeney, John Carmack) are In only if the real-time graphics reading is adopted; state it, and reject companies/products (Pixar, Sketchpad) as answers.
+- **ok · 98. Name an ARM instruction** · `arm-instruction` · risk 0
+  - issue: The scope does not say whether aliases, pseudo-instructions and condition-code or suffix variants count, and it does not say how A32/T32 and A64 mnemonics are combined, so common guesses like PUSH, NOP and BEQ are undecided.
+  - the scope must rule on: PUSH, NOP, SUB
+  - ruling: In: every base mnemonic in the Arm A64 and A32/T32 references, including SUB, AND, ORR, EOR, LSL, CBZ and BIC, whether from AArch32 or AArch64.
+  - ruling: In: condition-code branch forms (BEQ, BNE, BGT) accepted as the base mnemonic B, with a single answer per base mnemonic; condition suffixes and the S flag-setting suffix are ignored.
+  - ruling: In: architectural aliases that have their own reference page (PUSH, POP, NOP, CMP, MOV, RET), each accepted as typed.
+  - ruling: Out: assembler directives (.word, .global), x86-only mnemonics (JMP, CALL, LEA), and extension or feature names (NEON, Thumb, SVE).
+  - ruling: Out: raw opcodes and hex encodings; the answer is the assembly mnemonic only.
+- **ok · 100. Name a Soviet or Eastern Bloc computer** · `soviet-computer` · risk 0
+  - issue: The prompt does not say whether a brand, a series or a specific model is wanted, so guesses like Robotron, Pravetz, BESM-6 and SM-4 are unruled. Clones and non-Soviet Bloc micros (Tesla PMD 85, Micro-80) are also unspecified.
+  - reword: "Name a computer model or series built in the USSR or another Eastern Bloc country (e.g. Elbrus, Setun, Agat)."
+  - the scope must rule on: BESM-6, SM-4, Robotron, Pravetz, Micro-80, Tesla PMD 85, Electronika 60
+  - ruling: In: a series name, or any model within a listed series, counts (BESM-6 for BESM, SM-4 for SM EVM, Electronika 60 for Elektronika 60), and spelling or transliteration variants are accepted.
+  - ruling: In: a bare manufacturer or brand (Robotron, Pravetz, Elektronika, Tesla) counts when it maps to at least one bank entry. Out: generic phrases such as 'ZX Spectrum clone' or 'Soviet PC'.
+  - ruling: In: machines from the USSR and from East Germany, Poland, Czechoslovakia, Bulgaria, Romania and Hungary, including micros such as Tesla PMD 85 and Micro-80. Mainframes, minis and home computers are all in scope.
+  - ruling: In: named clones of Western machines made in the Bloc (Pravetz 82, Didaktik, Pentagon). The bank should list the common ZX Spectrum and Apple II clones individually.
+  - ruling: Out: Yugoslav machines (Galaksija, Iskra), calculators and consoles. Elbrus is accepted as a name, but other post-1991 Russian machines are out.

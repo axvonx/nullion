@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an Apache Software Foundation project",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any software project hosted under the Apache Software Foundation, thinking first of the web server and popular big-name tools they use or have heard of.",
+   "answers": [
+    "Apache HTTP Server",
+    "Kafka",
+    "Tomcat",
+    "Maven",
+    "Spark",
+    "Cassandra"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an ASF project, leaning toward infrastructure, low-level, or data-plane software rather than web frameworks, though any ASF project counts.",
+   "answers": [
+    "Apache HTTP Server",
+    "Kafka",
+    "NuttX",
+    "Hadoop",
+    "Mesos",
+    "Arrow"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name an ASF project, favoring well-known big-data and distributed-systems projects they met in courses and papers.",
+   "answers": [
+    "Hadoop",
+    "Spark",
+    "Kafka",
+    "Cassandra",
+    "ZooKeeper",
+    "Lucene"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something from Apache, which they mostly know as the web server, and they would widen to a few names they have heard of, unsure what is officially ASF.",
+   "answers": [
+    "Apache",
+    "Apache web server",
+    "Tomcat",
+    "OpenOffice",
+    "Kafka",
+    "Hadoop"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only the original Apache HTTP Server, since 'Apache' alone commonly means that",
+  "Name a top-level project only, excluding Incubator or retired Attic projects",
+  "Name any project including Incubator and Attic ones (very wide, hundreds of items)",
+  "Name a project whose name begins with 'Apache' (the naming convention)",
+  "Name an Apache-licensed project (Apache License 2.0) regardless of ASF hosting",
+  "Name a project in a specific domain such as big data, since many famous ones are in that area",
+  "Name the foundation itself or an Apache-related thing like the Apache License or Apache helicopter/tribe (misreading)"
+ ]
+}

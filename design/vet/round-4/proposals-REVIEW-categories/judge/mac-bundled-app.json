@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Terminal",
+   "verdict": "unclear",
+   "why": "Bundled GUI utility in /Applications/Utilities; proposal's head/tail never mention Utilities-folder apps beyond Disk Utility, so it is unclear whether modern macOS utilities count."
+  },
+  {
+   "guess": "Finder",
+   "verdict": "unclear",
+   "why": "Ships with every Mac but is the shell/file manager, arguably part of the OS rather than a 'program that came with'; scope must rule."
+  },
+  {
+   "guess": "Activity Monitor",
+   "verdict": "unclear",
+   "why": "Utilities-folder app; the proposal lists Disk Utility in the tail but does not state that Utilities-folder apps count generally."
+  },
+  {
+   "guess": "Console",
+   "verdict": "unclear",
+   "why": "Same Utilities-folder question as Activity Monitor."
+  },
+  {
+   "guess": "Notes",
+   "verdict": "unclear",
+   "why": "Modern bundled consumer app; the head favors the iLife and classic era, so it is unstated whether current-era apps (Notes, Messages, Mail) count."
+  },
+  {
+   "guess": "Preview",
+   "verdict": "unclear",
+   "why": "Modern bundled app, not named; scope does not say all macOS-era bundled apps are accepted."
+  },
+  {
+   "guess": "Photos",
+   "verdict": "unclear",
+   "why": "Modern bundled consumer app; should be accepted under 'came with a Mac' but the proposal does not state it."
+  },
+  {
+   "guess": "Music",
+   "verdict": "unclear",
+   "why": "Successor to iTunes; the proposal does not rule on renamed or successor apps (Music, Podcasts, TV)."
+  },
+  {
+   "guess": "Messages",
+   "verdict": "unclear",
+   "why": "Modern bundled app (formerly iChat); the rename or lineage question is unaddressed."
+  },
+  {
+   "guess": "FaceTime",
+   "verdict": "unclear",
+   "why": "Modern bundled app, not in the list; scope does not state that current macOS apps are included."
+  },
+  {
+   "guess": "Mail",
+   "verdict": "unclear",
+   "why": "Bundled since Mac OS X; unclear whether the answer bank covers it, though a sensible reading includes it."
+  },
+  {
+   "guess": "Chess",
+   "verdict": "unclear",
+   "why": "Listed in the tail, so accepted; but the 'Only bundled games' reading shows games should be consistently covered."
+  },
+  {
+   "guess": "Calculator",
+   "verdict": "scope-out",
+   "why": "Classic desk accessory and current app shipped with every Mac; the proposal's list does not name it, and players will feel cheated if it is rejected."
+  },
+  {
+   "guess": "Xcode",
+   "verdict": "fair",
+   "why": "Not preinstalled; it is a separate download from the App Store, so rejecting it is correct (unless the scope counts install-disc extras)."
+  },
+  {
+   "guess": "launchd",
+   "verdict": "unclear",
+   "why": "Unix daemon shipped with macOS; the proposal does not say whether command-line tools and daemons count as 'programs'."
+  },
+  {
+   "guess": "diskutil",
+   "verdict": "unclear",
+   "why": "Command-line tool shipped with macOS; same CLI-tools ruling needed."
+  },
+  {
+   "guess": "ls",
+   "verdict": "unclear",
+   "why": "Unix command in macOS; strictly a program that came with a Mac, but the intent seems to be applications."
+  },
+  {
+   "guess": "zsh",
+   "verdict": "unclear",
+   "why": "Default shell shipped with macOS; same CLI question."
+  },
+  {
+   "guess": "macOS",
+   "verdict": "fair",
+   "why": "The operating system itself is not a program that came with the Mac in the intended sense."
+  },
+  {
+   "guess": "Microsoft Office",
+   "verdict": "unclear",
+   "why": "Trial versions were preinstalled on some Macs; the proposal does not rule on third-party trialware."
+  },
+  {
+   "guess": "MacPaint",
+   "verdict": "unclear",
+   "why": "Listed in the tail, so accepted; no issue."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes Utilities-folder apps and modern apps like Notes and Preview, and wrongly includes Xcode; the proposal's head and tail skew to iLife and classic."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Extends to Unix daemons and CLI tools (launchd, diskutil) that the proposal never mentions."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Mixes classic apps (MacPaint) with modern ones and Unix tools; the proposal covers only part of this."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of current Dock consumer apps (Photos, Music, Messages, FaceTime), which the proposal's examples do not cover; the proposal skews classic and iLife."
+  }
+ ],
+ "issue": "The proposal's examples skew to classic and iLife apps, but players will mostly type current macOS Dock and Utilities apps (Notes, Preview, Photos, Mail, Terminal) and the scope never says whether these, CLI tools, or successor and renamed apps count.",
+ "reword": "Name an app that came preinstalled on a Mac (any era, GUI apps only)",
+ "rulings": [
+  "In: any GUI application bundled with the Mac OS or preinstalled on new Macs, any era, including Utilities-folder apps (Terminal, Activity Monitor, Console, Disk Utility) and classic desk accessories (Calculator, Key Caps).",
+  "In: iLife/iWork and other Apple apps preinstalled on new Macs, plus renamed or successor apps (Music, Messages, Photos) accepted under their current and former names (iTunes, iChat, iPhoto).",
+  "Out: Unix command-line tools and daemons (ls, zsh, launchd, diskutil), and the OS or firmware itself (macOS, Mac OS X).",
+  "Out: apps needing a separate download (Xcode, App Store installs) and third-party trialware (Microsoft Office trial, Adobe).",
+  "Decide on Finder explicitly: recommended In, since it is a visible bundled app despite being the shell."
+ ]
+}

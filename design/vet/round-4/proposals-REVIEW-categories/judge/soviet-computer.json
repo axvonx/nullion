@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "ZX Spectrum clone",
+   "verdict": "fair",
+   "why": "A generic category, not a machine name. Named clones such as Didaktik or Pentagon are a different matter."
+  },
+  {
+   "guess": "BESM-6",
+   "verdict": "unclear",
+   "why": "The head lists only 'BESM'. The proposal does not say whether model numbers (BESM-6, BESM-2) match the family entry."
+  },
+  {
+   "guess": "SM-4",
+   "verdict": "unclear",
+   "why": "The tail has 'SM EVM'. It is unclear whether a specific model such as SM-4 or SM-1420 counts as that series."
+  },
+  {
+   "guess": "Robotron",
+   "verdict": "unclear",
+   "why": "The tail has only 'Robotron KC 85'. A bare manufacturer name is a very likely guess, and the proposal does not rule on brand-only answers."
+  },
+  {
+   "guess": "Pravetz",
+   "verdict": "unclear",
+   "why": "The tail has only 'Pravetz 82'. Brand-only answers are unruled, and Pravetz was a family (82, 8D, 16) as well as a brand."
+  },
+  {
+   "guess": "Micro-80",
+   "verdict": "unclear",
+   "why": "A Soviet hobbyist computer, but it is not in the head or the visible tail. Whether it is among the ~100 answers is not stated."
+  },
+  {
+   "guess": "Tesla PMD 85",
+   "verdict": "unclear",
+   "why": "A Czechoslovak micro that fits 'Eastern Bloc', but it is not in the visible list. Only Didaktik represents Czechoslovakia."
+  },
+  {
+   "guess": "Electronika 60",
+   "verdict": "unclear",
+   "why": "This is a transliteration variant of 'Elektronika 60'. The proposal does not say that spelling variants are accepted."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Wants any famous USSR or Warsaw Pact machine, which the proposal covers. Their guesses mostly land on the head, apart from the generic clone answer."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as a model or series across all types and all Bloc countries, which is the proposal's scope. Their only risks are series versus model granularity and brand-only answers."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Expects early mainframes and research machines. The proposal also takes home micros like Mikrosha and Korvet, so the student would not think of much of the tail."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Expects home computers and clones. The proposal also takes mainframes and research machines, and the hobbyist's brand-level guesses (Pravetz, Robotron) are unruled."
+  }
+ ],
+ "issue": "The prompt does not say whether a brand, a series or a specific model is wanted, so guesses like Robotron, Pravetz, BESM-6 and SM-4 are unruled. Clones and non-Soviet Bloc micros (Tesla PMD 85, Micro-80) are also unspecified.",
+ "reword": "Name a computer model or series built in the USSR or another Eastern Bloc country (e.g. Elbrus, Setun, Agat).",
+ "rulings": [
+  "In: a series name, or any model within a listed series, counts (BESM-6 for BESM, SM-4 for SM EVM, Electronika 60 for Elektronika 60), and spelling or transliteration variants are accepted.",
+  "In: a bare manufacturer or brand (Robotron, Pravetz, Elektronika, Tesla) counts when it maps to at least one bank entry. Out: generic phrases such as 'ZX Spectrum clone' or 'Soviet PC'.",
+  "In: machines from the USSR and from East Germany, Poland, Czechoslovakia, Bulgaria, Romania and Hungary, including micros such as Tesla PMD 85 and Micro-80. Mainframes, minis and home computers are all in scope.",
+  "In: named clones of Western machines made in the Bloc (Pravetz 82, Didaktik, Pentagon). The bank should list the common ZX Spectrum and Apple II clones individually.",
+  "Out: Yugoslav machines (Galaksija, Iskra), calculators and consoles. Elbrus is accepted as a name, but other post-1991 Russian machines are out."
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a video game designer or programmer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any famous person who designed or programmed video games, widening to well-known creators like Notch or Miyamoto and not just coders.",
+   "answers": [
+    "Notch",
+    "John Carmack",
+    "Shigeru Miyamoto",
+    "Hideo Kojima",
+    "Sid Meier",
+    "Eric Barone"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a famous programmer of games, favouring engine and low-level coders, early hardware-era pioneers and technical wizards over pure designers.",
+   "answers": [
+    "John Carmack",
+    "Nolan Bushnell",
+    "Steve Wozniak",
+    "Ken Thompson",
+    "Warren Robinett",
+    "Yuji Naka"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a historically notable game creator or programmer, drawing on textbook and history-of-computing figures like early pioneers and engine authors.",
+   "answers": [
+    "John Carmack",
+    "Will Wright",
+    "Sid Meier",
+    "Ralph Baer",
+    "Steve Russell",
+    "John Romero"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a famous game developer or director whose name appears in credits and press, treating designer as the main sense and programmer as a bonus.",
+   "answers": [
+    "Hideo Kojima",
+    "Shigeru Miyamoto",
+    "Todd Howard",
+    "Gabe Newell",
+    "Notch",
+    "Toby Fox"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only fictional or in-game characters who design or program games within a story",
+  "Only designers/programmers who work at a specific studio or company the player has in mind",
+  "Only women or a specific demographic of designers",
+  "Only indie or solo developers",
+  "Only Japanese developers or console-era creators",
+  "Name a person who is both a designer and a programmer (e.g. one who does both roles), not either",
+  "Name a game design tool or engine used by designers or programmers (e.g. Unity, Unreal)",
+  "Name a programming language used for game development",
+  "Name a game title made by a designer or programmer"
+ ]
+}

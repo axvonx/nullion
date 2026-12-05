@@ -1,0 +1,111 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Mozilla",
+   "verdict": "unclear",
+   "why": "Proposal is people-only (Wikipedia 'Free software programmers'); the prompt says 'developer' and does not exclude organizations, so the spec must rule on orgs."
+  },
+  {
+   "guess": "Microsoft VS Code team",
+   "verdict": "fair",
+   "why": "A corporate team, not a named individual; outside the person reading even if orgs are debated."
+  },
+  {
+   "guess": "GNU",
+   "verdict": "unclear",
+   "why": "A project/organization, not a person; the spec must say whether projects and orgs count."
+  },
+  {
+   "guess": "Linux Foundation",
+   "verdict": "unclear",
+   "why": "Organization; accepted only if orgs are in scope, which the proposal does not say."
+  },
+  {
+   "guess": "Free Software Foundation",
+   "verdict": "unclear",
+   "why": "Foundation, not a developer; plausible under the org reading but the proposal is people-only."
+  },
+  {
+   "guess": "Blender",
+   "verdict": "scope-out",
+   "why": "Players naming software or its studio/foundation will be turned away; a sensible reading of 'developer' as the project/org includes it, but the bank is people-only."
+  },
+  {
+   "guess": "VLC",
+   "verdict": "scope-out",
+   "why": "Software name typed for 'developer'; a person-only bank rejects it, though VideoLAN/Jean-Baptiste Kempf would count."
+  },
+  {
+   "guess": "OBS",
+   "verdict": "scope-out",
+   "why": "Project name rather than a person; the same cheat risk as Blender and VLC."
+  },
+  {
+   "guess": "Valve",
+   "verdict": "fair",
+   "why": "A proprietary game company; not an open-source developer in any sensible reading, despite open-sourcing some tools."
+  },
+  {
+   "guess": "Evan You",
+   "verdict": "unclear",
+   "why": "Creator of Vue (MIT); likely a valid person but the tail is Wikipedia-list-driven and modern web maintainers may be missing; the spec must say whether the list is a ceiling or a floor."
+  },
+  {
+   "guess": "Dan Abramov",
+   "verdict": "unclear",
+   "why": "React core maintainer and Redux creator; a non-creator maintainer, so the spec must rule on maintainers vs. founders."
+  },
+  {
+   "guess": "Ryan Dahl",
+   "verdict": "unclear",
+   "why": "Creator of Node.js and Deno; likely valid but not clearly in the Wikipedia category; must be ruled on."
+  },
+  {
+   "guess": "Greg Kroah-Hartman",
+   "verdict": "unclear",
+   "why": "Prominent Linux kernel maintainer, not a founder; the spec must say whether maintainers count."
+  },
+  {
+   "guess": "Andrew Tanenbaum",
+   "verdict": "unclear",
+   "why": "Minix author and a free-software figure, but Minix was not always open-source and he is better known as an academic; needs a ruling."
+  },
+  {
+   "guess": "Eric Raymond",
+   "verdict": "unclear",
+   "why": "Proposal lists ESR in the tail but flags the developer-vs-advocate rule as unsettled; Stallman is similar."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Accepts organizations and web-ecosystem maintainers (Evan You, Abramov, Dahl) beyond the kernel/Unix-heavy people list."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Treats 'developer' as a person or group and names maintainers (Kroah-Hartman) plus orgs (GNU, Linux Foundation)."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Expects historical figures but would also type foundations (FSF) and academics (Tanenbaum)."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as 'name a free/open-source program or the team behind it', typing mostly software and org names, not individual programmers."
+  }
+ ],
+ "issue": "'Developer' in the prompt invites organizations, projects and maintainers, while the proposal is a people-only list of famous creators, so many natural answers are ambiguous or rejected.",
+ "reword": "Name a person who created or leads a well-known free or open-source software project",
+ "rulings": [
+  "In: individual people who created, founded or lead/maintain a notable free or open-source project (Torvalds, Kroah-Hartman, Evan You, Ryan Dahl, Dan Abramov).",
+  "Out: organizations, foundations, companies and teams (Mozilla, GNU, FSF, Linux Foundation, Valve, VS Code team); the prompt must say 'person'.",
+  "Out: software or project names given in place of their authors (Blender, VLC, OBS, Linux); accept the creator instead (Ton Roosendaal, Jean-Baptiste Kempf).",
+  "In: figures who also write code for free software even if known as advocates or academics (Stallman, ESR, Tanenbaum for Minix); exclude pure advocates with no authored software.",
+  "In: language and tool creators (van Rossum, Wall, Lerdorf); allow the overlap with language-designer rather than excluding it."
+ ]
+}

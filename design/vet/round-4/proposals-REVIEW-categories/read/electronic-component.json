@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an electronic component",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Likely a hardware part like those on a circuit board, though they might briefly wonder if 'component' means a software/UI component, and settle on physical parts.",
+   "answers": [
+    "resistor",
+    "capacitor",
+    "transistor",
+    "diode",
+    "LED",
+    "microcontroller"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Discrete and integrated parts used on a PCB, so they list the basic passives and actives first and then move to ICs and specific part types.",
+   "answers": [
+    "resistor",
+    "capacitor",
+    "inductor",
+    "MOSFET",
+    "op amp",
+    "crystal oscillator"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Basic circuit elements from intro electronics and digital logic courses, with some chance they widen to computer parts like CPU or RAM.",
+   "answers": [
+    "transistor",
+    "resistor",
+    "capacitor",
+    "diode",
+    "logic gate",
+    "inductor"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Widens to PC and electronics parts, including things inside a gaming rig, while also thinking of hobby parts like Arduino boards and LEDs.",
+   "answers": [
+    "GPU",
+    "CPU",
+    "resistor",
+    "capacitor",
+    "LED",
+    "RAM"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Computer hardware components of a PC (CPU, GPU, RAM, motherboard, PSU)",
+  "Only discrete passive/active circuit parts (resistor, capacitor, inductor, diode, transistor), excluding ICs and modules",
+  "Integrated circuits and chips specifically (microcontroller, op amp, 555 timer, FPGA)",
+  "Software or UI components (React component, widget), a wrong-field reading of 'component'",
+  "Electromechanical parts such as switches, relays, buzzers, connectors, motors",
+  "Sensors and modules (thermistor, photoresistor, accelerometer, Arduino/Raspberry Pi board)",
+  "Appliance or consumer electronics parts like battery, speaker, display, power supply",
+  "Peripherals and devices (keyboard, monitor, mouse) treated as electronic components"
+ ]
+}

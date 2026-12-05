@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a Microsoft API or framework",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any Microsoft-made developer framework or API, mostly thinking of web, app and cloud development such as .NET and its related libraries.",
+   "answers": [
+    ".NET",
+    "ASP.NET",
+    "Entity Framework",
+    "Azure",
+    "TypeScript",
+    "Blazor"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a Microsoft API for programming the OS and hardware, such as Win32 and driver or graphics interfaces, narrowing to low-level Windows stuff.",
+   "answers": [
+    "Win32",
+    "WinAPI",
+    "DirectX",
+    "WDK",
+    "COM",
+    "Windows Driver Framework"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known Microsoft programming framework or API from courses and textbooks, mostly .NET and the classic Windows APIs.",
+   "answers": [
+    ".NET",
+    "Win32",
+    "ADO.NET",
+    "LINQ",
+    "DirectX",
+    "MFC"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a Microsoft technology that games and PC software run on, widening it to graphics and gaming interfaces rather than strictly programming frameworks.",
+   "answers": [
+    "DirectX",
+    "Direct3D",
+    ".NET",
+    "XNA",
+    "XInput",
+    "Xbox Game Development Kit"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only Windows operating system APIs (Win32, WinRT, Windows API), excluding cloud and web frameworks",
+  "Only graphics and gaming APIs (DirectX, Direct3D, DirectML, XInput)",
+  "Only .NET family frameworks and libraries (ASP.NET, WPF, WinForms, MAUI, Entity Framework)",
+  "Cloud services and SDKs (Azure, Microsoft Graph, Azure Functions) counted as APIs",
+  "Microsoft Office and productivity extension APIs (Office Add-ins, VBA, Microsoft Graph)",
+  "Legacy or historical Microsoft frameworks (MFC, ATL, COM, OLE, ActiveX, Silverlight, XNA)",
+  "AI and machine learning frameworks (ML.NET, Semantic Kernel, ONNX Runtime, DirectML, Cognitive Services)",
+  "Microsoft-originated but open-source or cross-platform tools (TypeScript, VS Code, Playwright, Dapr)",
+  "UI frameworks only (WPF, WinForms, WinUI, UWP, MAUI, Xamarin)"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a sound category, but 'computational model' also reads as computer architecture, ML model or simulation model; 'model of computation' with examples points players to the theory sense. Two bank entries are probability or ML models rather than models of computation, so they go.",
+ "prompt": "Name a model of computation (like an automaton, machine or calculus)",
+ "scope_in": [
+  "Cellular automata and rule systems studied for what they can compute, even when they are best known as artificial-life or physics toys (Game of Life, Lenia, Abelian sandpile model)."
+ ],
+ "scope_out": [
+  "Computer architectures and organization models (von Neumann architecture, Harvard architecture): these describe hardware layout, not a formal model of computation.",
+  "Statistical, probabilistic and machine-learning models (Markov chain, Boltzmann machine, generic 'neural network'), unless defined as a model of computation (Markov chain model of computation, perceptron, Hopfield network)."
+ ],
+ "remove": [
+  "Markov chain",
+  "Boltzmann machine"
+ ]
+}

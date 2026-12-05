@@ -1,0 +1,17 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a sound category; the felt mismatch is the IDE built-ins and each reader's field-narrowing, which a short parenthetical fixes without the vet's 'standalone', since that would wrongly cut the named extensions (GEF, Xdebug, Firebug). Separately, the Out line is factually wrong: IDA Pro and Ghidra both ship real debuggers that run code, so reverse-engineering suites with a built-in debugger should count. That needs a pipeline rerun to add IDA Pro, Ghidra, Binary Ninja, radare2/rizin, x32dbg and Cheat Engine. Sourcer is a disassembler, not a debugger, so it should go.",
+ "prompt": "Name a debugger (any platform, not an IDE)",
+ "scope_in": [
+  "Reverse-engineering suites with a built-in debugger that runs the target: IDA Pro, Ghidra, Binary Ninja, radare2, Cheat Engine."
+ ],
+ "scope_out": [
+  "Disassemblers and decompilers that do not run code: objdump, Sourcer, Hex-Rays decompiler alone.",
+  "Memory checkers and sanitizers even when used while debugging: Valgrind, AddressSanitizer.",
+  "An IDE's built-in debugger named only by its IDE: 'Visual Studio debugger', 'Xcode debugger' (the named engine, such as lldb, counts)."
+ ],
+ "remove": [
+  "Sourcer"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a computer graphics pioneer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a person famous for founding or advancing computer graphics, probably well-known names from 3D, animation or rendering; they widen it to include people behind tools they have heard of like Pixar or WebGL.",
+   "answers": [
+    "Ed Catmull",
+    "Ivan Sutherland",
+    "John Carmack",
+    "Steve Jobs",
+    "John Lasseter",
+    "Jim Blinn"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a person who made foundational contributions to graphics, hardware or software, such as early interactive displays, rasterization or GPUs; they lean toward the technical and hardware side.",
+   "answers": [
+    "Ivan Sutherland",
+    "Jim Clark",
+    "Jensen Huang",
+    "Ed Catmull",
+    "Bui Tuong Phong",
+    "Jim Blinn"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a researcher credited in a computer graphics textbook with an algorithm, model or technique, narrowing to academic names tied to eponymous methods.",
+   "answers": [
+    "Ivan Sutherland",
+    "Bui Tuong Phong",
+    "Henri Gouraud",
+    "Ed Catmull",
+    "Jim Blinn",
+    "Jim Kajiya"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a well-known person behind game or 3D graphics, widening to game engine and GPU figures and Pixar names they have heard of.",
+   "answers": [
+    "John Carmack",
+    "Ed Catmull",
+    "Jensen Huang",
+    "Tim Sweeney",
+    "Ivan Sutherland",
+    "John Lasseter"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Pioneers of computer animation and film CGI specifically (Pixar, Lucasfilm, ILM, Disney) rather than graphics theory",
+  "Pioneers of real-time game graphics and 3D engines (id Software, Epic) specifically",
+  "Pioneers of GPU and graphics hardware companies (NVIDIA, ATI, SGI, 3dfx)",
+  "Pioneers of GUI and desktop graphics (Xerox PARC, Alan Kay, Douglas Engelbart)",
+  "Pioneers of early computer art and digital imaging (Ben Laposky, Vera Molnár, Photoshop's Thomas and John Knoll)",
+  "Pioneers of graphics software and standards (OpenGL, PostScript, Adobe, John Warnock)",
+  "Pioneers of fractals and procedural graphics (Benoit Mandelbrot, Ken Perlin, Loren Carpenter)",
+  "Answer as a company, product or system rather than a person (Pixar, Sketchpad, Silicon Graphics)"
+ ]
+}

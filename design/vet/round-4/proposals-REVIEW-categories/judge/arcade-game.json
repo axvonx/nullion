@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Pong",
+   "verdict": "unclear",
+   "why": "Pong (1972, Atari) was a coin-op arcade game and is the most-cited early one, but the proposal's head/tail lists omit it and the 1970s overlap with early-video-game may route it elsewhere; the spec must rule."
+  },
+  {
+   "guess": "Tetris",
+   "verdict": "unclear",
+   "why": "The Atari/Sega arcade versions exist, but Tetris originated on home computers; the proposal does not say whether coin-op ports or versions count."
+  },
+  {
+   "guess": "Mortal Kombat",
+   "verdict": "scope-out",
+   "why": "A major coin-op arcade game that players will type; the head/tail lists only partly cover the fighting genre, and ~300 answers should include it."
+  },
+  {
+   "guess": "Time Crisis",
+   "verdict": "scope-out",
+   "why": "A genuine arcade light-gun title; a Wikipedia-list-based bank may carry it, but the tail is weighted to golden-age titles, so the 90s-era arcade genres need an explicit In."
+  },
+  {
+   "guess": "Metal Slug",
+   "verdict": "scope-out",
+   "why": "A Neo Geo MVS arcade title and a sensible answer for the arcade era, yet the tail's golden-age slant could turn it away."
+  },
+  {
+   "guess": "Ridge Racer",
+   "verdict": "unclear",
+   "why": "Arcade-origin racer (Namco, 1993), but the proposal does not say whether racing, driving, rhythm or light-gun cabinets count."
+  },
+  {
+   "guess": "OutRun",
+   "verdict": "unclear",
+   "why": "Arcade-origin racing game; the proposal is silent on genres beyond shooters/platformers/fighters."
+  },
+  {
+   "guess": "Dance Dance Revolution",
+   "verdict": "unclear",
+   "why": "Arcade cabinet game but a rhythm/amusement title; the proposal does not say whether modern or non-video-style amusements count."
+  },
+  {
+   "guess": "Skee-Ball",
+   "verdict": "fair",
+   "why": "A non-video, electromechanical amusement; the prompt says 'video game' in the title and the proposal's slug is video-focused."
+  },
+  {
+   "guess": "Temple Run",
+   "verdict": "fair",
+   "why": "A mobile 'arcade-style' game, not an arcade cabinet; outside the proposal and the most defensible reading."
+  },
+  {
+   "guess": "Subway Surfers",
+   "verdict": "fair",
+   "why": "Mobile arcade-style game, not a coin-op title."
+  },
+  {
+   "guess": "Flappy Bird",
+   "verdict": "fair",
+   "why": "Mobile arcade-style game, not a coin-op title."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Wants famous coin-op classics; every guess falls in the head."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans toward hardware-era classics and starts with Pong, which the proposal does not list."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Stays with canonical, early examples, including Pong and Tetris, whose arcade status the proposal does not settle."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Extends into 80s-90s fighters, light-gun and run-and-gun cabinets beyond the golden-age tail."
+  }
+ ],
+ "issue": "The prompt says only 'arcade video game', so players will offer 1990s fighters, light-gun and racing cabinets, Pong and home-first titles like Tetris, while the proposal's head and tail lean toward golden-age titles and leave those cases unruled.",
+ "reword": "Name a video game that was released as a coin-operated arcade cabinet.",
+ "rulings": [
+  "In: any video game released as a coin-operated arcade cabinet in any era, including 1990s fighters (Mortal Kombat), light-gun (Time Crisis), run-and-gun (Metal Slug) and racing (OutRun, Ridge Racer) titles.",
+  "In: Pong and other 1970s coin-op video games; the early-video-game overlap is resolved by running only one of the two categories per month.",
+  "In: Dance Dance Revolution and other rhythm or driving cabinets that run on a video display; Out: non-video amusements (Skee-Ball, claw machines, pinball).",
+  "Out: games that began on home consoles, PCs or phones, including Tetris (home-first original), Temple Run, Subway Surfers, Flappy Bird, and Xbox Live Arcade or Apple Arcade titles.",
+  "Ports and name variants: accept the arcade original under common aliases (Pac-Man/Puck Man, Street Fighter II/Street Fighter 2, Q*bert/Qbert); sequels count as separate answers only if they were separate arcade releases."
+ ]
+}

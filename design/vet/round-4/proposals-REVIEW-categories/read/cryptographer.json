@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a cryptographer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a real person famous for cryptography or encryption algorithms, probably the names behind RSA or well-known security figures they have heard of.",
+   "answers": [
+    "Rivest",
+    "Shamir",
+    "Adleman",
+    "Bruce Schneier",
+    "Alan Turing",
+    "Whitfield Diffie"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a person who designed cipher algorithms or crypto primitives, including the designers of AES, ECC and hash functions, which they meet in embedded and hardware work.",
+   "answers": [
+    "Daemen",
+    "Rijmen",
+    "Bruce Schneier",
+    "Rivest",
+    "Diffie",
+    "Koblitz"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a person who made a notable contribution to cryptography as a field, from public-key pioneers to theorists, a wide historical and academic reading.",
+   "answers": [
+    "Claude Shannon",
+    "Diffie",
+    "Hellman",
+    "Rivest",
+    "Shamir",
+    "Adleman"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a famous codebreaker or code person from history or movies, likely including WWII figures, and probably not worrying whether they strictly count as a cryptographer.",
+   "answers": [
+    "Alan Turing",
+    "Bruce Schneier",
+    "Satoshi Nakamoto",
+    "Edward Snowden",
+    "Julian Assange",
+    "Enigma"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Cryptanalyst or codebreaker specifically (Turing, Friedman, Rejewski, Bletchley Park staff)",
+  "Designer of a specific cipher or algorithm (Rijndael, Blowfish, Twofish, ChaCha, Curve25519)",
+  "Public-key cryptography pioneers only (Diffie, Hellman, Merkle, Rivest, Shamir, Adleman, Cocks, Ellis, Williamson)",
+  "Modern academic cryptographers (Goldwasser, Micali, Boneh, Bernstein, Lenstra, Koblitz, Miller)",
+  "Historical cryptographers before the computer era (Vigenère, Caesar, Alberti, Kasiski, Babbage)",
+  "Cypherpunks and security or privacy figures (Zimmermann, Chaum, Levy, May, Hughes, Back)",
+  "Cryptocurrency-related figures (Nakamoto, Szabo, Back, Dai)",
+  "Fictional cryptographers or codebreakers from books, films or games",
+  "Any person who works with encryption in practice, such as security engineers or implementers"
+ ]
+}

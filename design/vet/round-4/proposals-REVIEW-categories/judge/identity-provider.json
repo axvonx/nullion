@@ -1,0 +1,101 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Kerberos",
+   "verdict": "unclear",
+   "why": "Prompt says 'product'; Kerberos is a protocol (MIT Kerberos is also an implementation). Proposal flags protocols as risk but does not rule on it; two of four readers type it."
+  },
+  {
+   "guess": "LDAP",
+   "verdict": "unclear",
+   "why": "A protocol, though often typed as the directory itself; the spec must rule on it."
+  },
+  {
+   "guess": "SAML",
+   "verdict": "unclear",
+   "why": "Standard, not a product; the proposal says Accepts must separate protocols but gives no ruling."
+  },
+  {
+   "guess": "OAuth",
+   "verdict": "unclear",
+   "why": "Authorization framework/protocol; widely typed by students and devs."
+  },
+  {
+   "guess": "OpenID Connect",
+   "verdict": "unclear",
+   "why": "Protocol/standard layered on OAuth; same ruling as SAML and OAuth."
+  },
+  {
+   "guess": "RADIUS",
+   "verdict": "unclear",
+   "why": "AAA protocol; FreeRADIUS is a product, so it is borderline and needs a ruling."
+  },
+  {
+   "guess": "Google Sign-In",
+   "verdict": "scope-out",
+   "why": "A real SSO/identity product used by developers; the head and tail list only enterprise and directory products, so it would likely be turned away."
+  },
+  {
+   "guess": "Google",
+   "verdict": "unclear",
+   "why": "Vague: it is a company, but Google Account is an identity system. Needs a rule on whether company or brand names are accepted."
+  },
+  {
+   "guess": "Microsoft account",
+   "verdict": "scope-out",
+   "why": "A consumer SSO identity system across Microsoft services; a sensible reading of 'identity product' includes it."
+  },
+  {
+   "guess": "Apple ID",
+   "verdict": "scope-out",
+   "why": "A consumer identity account with Sign in with Apple; a sensible reading includes it."
+  },
+  {
+   "guess": "Facebook login",
+   "verdict": "scope-out",
+   "why": "A social-login SSO product that developers integrate; a sensible reading includes it."
+  },
+  {
+   "guess": "Firebase Auth",
+   "verdict": "scope-out",
+   "why": "A hosted authentication service developers use, directly comparable to Auth0; the bank would likely omit it."
+  },
+  {
+   "guess": "Steam",
+   "verdict": "fair",
+   "why": "A game platform account, not an identity or SSO product; it only fits the gaming-account reading, which is outside the intended scope."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes consumer and developer-facing auth services (Google Sign-In, Firebase Auth) and protocols, beyond the enterprise directory and IdP focus."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Matches Active Directory, FreeIPA and Okta, but also types protocols (Kerberos, LDAP, RADIUS), which the proposal excludes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Reads it as standards and protocols for federated identity, so most of their guesses (Kerberos, OAuth, SAML, OIDC, LDAP) are outside a products-only bank."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as consumer account logins (Google, Microsoft, Apple, Steam), a different question from enterprise directory and IdP products."
+  }
+ ],
+ "issue": "'Identity or single sign-on product' is read as protocols, consumer logins and hosted developer auth services by three of four players, while the proposal covers only enterprise and directory products and leaves protocols and consumer accounts unruled.",
+ "reword": "Name an enterprise identity, directory or single sign-on software product or service (not a protocol)",
+ "rulings": [
+  "Out: protocols and standards (Kerberos, LDAP, SAML, OAuth, OpenID Connect, RADIUS); accept product names that implement them (MIT Kerberos, FreeRADIUS, OpenLDAP) and show a 'that's a protocol' message instead of a plain miss.",
+  "In: hosted developer auth services and CIAM (Firebase Auth, Amazon Cognito, Clerk, Stytch, FusionAuth, Auth0) and cloud IAM directories (Entra ID, AWS IAM Identity Center, Google Cloud Identity).",
+  "Decide on consumer accounts and social logins (Google Account, Microsoft account, Apple ID, Sign in with Apple/Facebook): either In as SSO products, or Out with an explicit message; recommend In for Google, Microsoft and Apple identity services, Out for platform accounts like Steam.",
+  "Out: password managers (1Password, Bitwarden), standalone MFA hardware or tokens (YubiKey), and government eID schemes. In: Duo Security (already in tail) and PAM/MFA vendors only if they ship SSO or directory features.",
+  "Alias rule: accept Azure AD, Microsoft Entra ID and Azure Active Directory as one answer, and accept vendor-only names (Okta, Ping) as the product."
+ ]
+}

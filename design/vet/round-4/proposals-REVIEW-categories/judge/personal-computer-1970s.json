@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "IBM 5100",
+   "verdict": "unclear",
+   "why": "Listed only as a Bit Flip joke answer, not in head or tail; it is a 1975 portable computer but is arguably not 'personal' or is a minicomputer-like machine; the spec must rule on whether it is accepted."
+  },
+  {
+   "guess": "KIM-1",
+   "verdict": "scope-out",
+   "why": "1976 MOS/Commodore microprocessor single-board hobbyist computer; an engineer would type it, but it is missing from head and tail and the proposal does not say whether single-board trainers count."
+  },
+  {
+   "guess": "Atari 400",
+   "verdict": "scope-out",
+   "why": "Released 1979 alongside the Atari 800, which is in the tail; a player who types the 800 sibling would feel cheated if the 400 is rejected."
+  },
+  {
+   "guess": "Kenbak-1",
+   "verdict": "unclear",
+   "why": "Only listed as a Bit Flip answer; it is pre-microprocessor (discrete TTL) and is named the first personal computer by the CHM, yet the risks line says minicomputers are excluded and the microprocessor rule is unstated."
+  },
+  {
+   "guess": "Xerox Alto",
+   "verdict": "unclear",
+   "why": "It is in the tail, but it was a 1973 research workstation, never sold as a personal computer, and the proposal also excludes minicomputers; the tail entry contradicts the exclusion and needs a ruling."
+  },
+  {
+   "guess": "Apple 1",
+   "verdict": "unclear",
+   "why": "Spelling or numeral variant of Apple I; the proposal does not state whether Arabic/Roman numeral variants and name aliases are accepted."
+  },
+  {
+   "guess": "SOL-20",
+   "verdict": "unclear",
+   "why": "Variant spelling of Sol-20 in the tail; the proposal does not state normalisation of case, hyphens, and spacing."
+  },
+  {
+   "guess": "Apple II",
+   "verdict": "unclear",
+   "why": "Head answer, but the proposal does not say whether Apple II Plus or Apple II variants and sub-models count separately or as the same entry."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of famous consumer-era machines, but the proposal also includes hobbyist kits and obscure ones; their typed IBM 5100 is not covered."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Treats any microprocessor-based machine as in, including single-board trainers like the KIM-1; the proposal covers kits (IMSAI, Altair) but not clearly trainers."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Includes historically significant pre-microprocessor machines (Kenbak-1, Xerox Alto); the proposal lists them only inconsistently."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of household-name late-1970s home machines that can play games; the proposal matches their picks except the Atari 400."
+  }
+ ],
+ "issue": "The proposal does not define what counts as a personal computer (kits, single-board trainers, pre-microprocessor machines, workstations, siblings in a model line) and its own lists contradict the minicomputer exclusion by including the Xerox Alto and Kenbak-1.",
+ "reword": "Name a personal computer or microcomputer sold or released between 1970 and 1979 (kits and home computers both count)",
+ "rulings": [
+  "In: any computer sold or released 1970-1979 as a personal or hobbyist machine, whether kit or assembled (Altair 8800, IMSAI 8080, Apple I/II, Commodore PET, TRS-80, Atari 400 and 800).",
+  "In: microprocessor-based single-board machines sold to hobbyists (KIM-1); Out: game consoles, programmable calculators, and pocket computers.",
+  "Decide the pre-microprocessor and workstation cases explicitly: either accept Kenbak-1 and Xerox Alto as historical firsts, or remove them from the tail and treat them as Out (recommended: In for Kenbak-1, Out for Xerox Alto and IBM 5100 as non-personal).",
+  "Release year is the first sale or announcement in 1970-1979; non-US machines (Sinclair MK14, Acorn System 1, Sharp MZ-80K) count if they meet that rule.",
+  "Accept model-name normalisation (Apple 1 = Apple I, Sol-20 = SOL-20, hyphen and case variants) and count sub-models (Apple II Plus) as the same entry; brand-only answers (Apple, Commodore) are rejected."
+ ]
+}

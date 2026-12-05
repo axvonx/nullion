@@ -1,0 +1,81 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "ESP32",
+   "verdict": "unclear",
+   "why": "Hobbyist hardware used to build smart home devices; proposal lists no DIY hardware/firmware, so scope must rule."
+  },
+  {
+   "guess": "Raspberry Pi",
+   "verdict": "unclear",
+   "why": "General-purpose computer commonly used as a hub; not a smart home device per se, scope must rule."
+  },
+  {
+   "guess": "Nest thermostat",
+   "verdict": "unclear",
+   "why": "Specific product under the Nest brand; proposal lists Nest but doesn't say whether sub-products/models are accepted as aliases or separate answers."
+  },
+  {
+   "guess": "Ring doorbell",
+   "verdict": "unclear",
+   "why": "Product-line variant of Ring; need a rule on accepting brand plus device-type phrasing."
+  },
+  {
+   "guess": "Echo Dot",
+   "verdict": "unclear",
+   "why": "Specific model of Amazon Echo/Alexa device; scope doesn't say whether models count or merge into the brand."
+  },
+  {
+   "guess": "Amazon Echo",
+   "verdict": "unclear",
+   "why": "Hardware line distinct from the Alexa platform; the head lists Alexa only, so Echo's status (alias or separate) is unstated."
+  },
+  {
+   "guess": "Google Nest",
+   "verdict": "unclear",
+   "why": "Brand-name variant of Nest/Google Home; alias handling unstated."
+  },
+  {
+   "guess": "smart thermostat",
+   "verdict": "scope-out",
+   "why": "Generic device category is a sensible reading of 'smart home device' but the proposal is branded-only, so the player would feel cheated."
+  },
+  {
+   "guess": "Alexa",
+   "verdict": "unclear",
+   "why": "Accepted as head entry as 'Amazon Alexa', but alias 'Alexa' should be stated explicitly."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Focuses on big-brand assistants, hubs and platforms; proposal also takes protocols and long-tail products, but all their guesses land inside it."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes DIY hardware (ESP32, Raspberry Pi) that the proposal does not cover, though protocols and Home Assistant match."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Accepts generic categories like 'smart thermostat' and model names, which a branded list would reject."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of buyable gadgets and hubs; proposal's protocols and defunct products go beyond this, but their guesses are mostly accepted aside from model names."
+  }
+ ],
+ "issue": "The prompt says 'device or platform' but the proposal also includes protocols and defunct products, and it is silent on product-line/model names, generic categories and DIY hardware, which players will type often.",
+ "reword": "Name a smart home product, platform or protocol (e.g. a brand, hub, voice assistant or wireless standard)",
+ "rulings": [
+  "In: branded devices, platforms/ecosystems, voice assistants and home-automation protocols (Zigbee, Z-Wave, Matter, Thread, X10), including defunct ones (Insteon, Wink, Revolv).",
+  "In: product-line and model names (Echo Dot, Nest Thermostat, Ring Doorbell) accepted as aliases of their parent brand/platform, not as separate answers.",
+  "Out: generic unbranded categories (smart bulb, smart thermostat, robot vacuum); the answer must be a named product, platform or standard.",
+  "Out: general-purpose computers and MCUs (Raspberry Pi, Arduino, ESP32) unless the firmware/software is smart-home specific (ESPHome, Tasmota, Home Assistant, openHAB, which are In).",
+  "Out: non-home IoT such as wearables, smart TVs and phones unless sold as a home-automation product; Alexa/Amazon Alexa and Google Home/Google Nest merge as aliases."
+ ]
+}

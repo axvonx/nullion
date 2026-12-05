@@ -1,0 +1,20 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a coherent term-of-art category, but the bare prompt invites readings of whole database, data structure and file system, so it needs to name the database layer explicitly. The bank also holds stubs, proxies and wrappers that store no data of their own, plus Gorilla, which players read as a compression design or a whole TSDB; trim these.",
+ "prompt": "Name a database storage engine (the layer under a database, not the database)",
+ "scope_in": [],
+ "scope_out": [
+  "Engines that store no data of their own: stubs, proxies, federation layers and wrappers over other tables or external sources (BLACKHOLE, Spider, FederatedX, CONNECT, Videx, OQGRAPH).",
+  "Compression schemes and whole time-series databases named by their paper or design (Gorilla)."
+ ],
+ "remove": [
+  "BLACKHOLE",
+  "Spider",
+  "Videx",
+  "CONNECT",
+  "FederatedX",
+  "OQGRAPH",
+  "Gorilla"
+ ]
+}

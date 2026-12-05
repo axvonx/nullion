@@ -1,0 +1,91 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "grumpy cat",
+   "verdict": "unclear",
+   "why": "A famous image-macro animal meme, but the head and tail list no image macros or animal memes besides Doge and Nyan Cat. The spec must say whether they are accepted."
+  },
+  {
+   "guess": "this is fine",
+   "verdict": "unclear",
+   "why": "A well-known comic meme that is also a dev favorite. The scope does not say whether webcomic panels count."
+  },
+  {
+   "guess": "success kid",
+   "verdict": "unclear",
+   "why": "A canonical captioned-photo meme, similar to Distracted Boyfriend. It is probably in Wikipedia's lists, but nothing confirms it."
+  },
+  {
+   "guess": "keyboard cat",
+   "verdict": "unclear",
+   "why": "A viral video and character meme. The proposal says videos count but never names the sub-type."
+  },
+  {
+   "guess": "pepe the frog",
+   "verdict": "scope-out",
+   "why": "One of the most recognized memes. The offensive-entry filter could drop it because of its hate-symbol history, and players would feel cheated."
+  },
+  {
+   "guess": "pepe",
+   "verdict": "scope-out",
+   "why": "The same entry as Pepe the Frog. The bank needs a rule for short-form aliases and for the offensive filter."
+  },
+  {
+   "guess": "it works on my machine",
+   "verdict": "unclear",
+   "why": "The draft lists 'Works on my machine: Loss' as a Bit Flip insider joke, which leaves it unclear whether the phrase itself is accepted. A dev-culture phrase may or may not count."
+  },
+  {
+   "guess": "i use arch btw",
+   "verdict": "unclear",
+   "why": "A tech-culture catchphrase meme. The scope covers phrases but does not say whether Linux or dev in-jokes count, and Know Your Meme confirmation is only required for the tail."
+  },
+  {
+   "guess": "press f to pay respects",
+   "verdict": "unclear",
+   "why": "A gaming catchphrase that fits 'phrase' in the definition. Gaming-origin memes are not mentioned, and Wikipedia's lists may omit it."
+  },
+  {
+   "guess": "the cake is a lie",
+   "verdict": "unclear",
+   "why": "A game-quote meme. Like 'all your base' it is a phrase from a game, but the sources may not cover it."
+  },
+  {
+   "guess": "amogus",
+   "verdict": "unclear",
+   "why": "A recent gaming meme. The scope does not say whether recent memes count, and the proposal only says new memes keep appearing."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as any meme with a dev lean. The proposal is general, but dev-culture guesses like 'it works on my machine' and 'this is fine' are not covered."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans toward geek and Linux jokes such as 'i use arch btw'. The proposal accepts 'all your base' but never says whether tech-culture memes count."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as the general cultural sense with the canonical memes. This fits the proposal, though Pepe and Grumpy Cat depend on the unstated image-macro and filter rules."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Leans toward gaming and community memes such as Press F, the cake is a lie and amogus. The proposal does not say whether game-origin or recent memes count."
+  }
+ ],
+ "issue": "The prompt is a broad 'any meme', but the spec does not say whether image macros, characters, game and dev catchphrases or recent memes are in, or whether the offensive filter removes Pepe.",
+ "reword": "Name a well-known internet meme (a named image, character, catchphrase, video or joke that spread online)",
+ "rulings": [
+  "In: image macros and reaction images (Grumpy Cat, Success Kid, This Is Fine, Distracted Boyfriend), characters and animals (Doge, Pepe, Nyan Cat, Keyboard Cat), catchphrases and quotes (all your base, the cake is a lie, Press F), and viral videos and dances (Rickroll, Harlem Shake).",
+  "In: dev and tech-culture memes (it works on my machine, I use Arch btw) and gaming memes (amogus, Leeroy Jenkins), so long as each is a named, widely recognized meme.",
+  "In: Pepe the Frog, accepted under the aliases Pepe and Pepe the Frog; the offensive filter must not drop the entry itself, only specific hateful variants.",
+  "In: recent memes (skibidi toilet, 67, amogus) if Know Your Meme confirms them. Out: Dawkins-sense memes that are not internet-born, and memecoins or meme stocks (Dogecoin, GameStop).",
+  "Edge: viral songs and challenges (Gangnam Style, ice bucket challenge) count only if Wikipedia's Internet phenomena lists include them as memes. Accept common aliases and spelling variants (Rickroll/rick roll, Doge/Shiba)."
+ ]
+}

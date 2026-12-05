@@ -1,0 +1,51 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "buffer",
+   "verdict": "unclear",
+   "why": "Buffer is both a global and a require('buffer') module, and the proposal doesn't say whether it counts; players will type it often."
+  },
+  {
+   "guess": "express",
+   "verdict": "fair",
+   "why": "A third-party npm package, not a core module."
+  },
+  {
+   "guess": "npm",
+   "verdict": "fair",
+   "why": "npm is the package manager bundled with Node, not a module in the API index."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Built-ins usable without npm install matches the proposal, and fs, path, http, os, events and crypto are all listed."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Their OS-facing picks fall within the API index. net and buffer aren't in the draft list, so the full index must be accepted for it to match."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "They think of the documented API modules, which is the stated source. util and stream are in the index."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "They treat anything bundled or associated with Node, such as express or npm, as a core module. Only the core-module part of that is accepted."
+  }
+ ],
+ "issue": "The draft lists omit common index modules (net, util, buffer, zlib, url, readline) and don't say how globals that are also modules (Buffer, process, console) are treated, so players may be turned away unfairly.",
+ "reword": null,
+ "rulings": [
+  "In: every module documented in the nodejs.org/api index that can be loaded with require/import, including net, util, zlib, url, readline and tls, even if absent from the draft list.",
+  "In: deprecated or legacy modules such as punycode, sys, domain and _stream_*; the node: prefix is optional, and node:-only modules (test, sqlite, sea) count too.",
+  "In: globals that are also loadable modules (buffer, process, console, timers); Out: globals with no module of their own (URL, fetch, setTimeout) unless the index lists them as a module.",
+  "Out: third-party npm packages (express, lodash, react), tools (npm, npx, corepack) and module systems (CommonJS, ESM).",
+  "Out: internal or private modules (internal/*, V8 bindings), and submodule paths (fs/promises, stream/web) are accepted only as aliases of their parent module, not as separate answers."
+ ]
+}

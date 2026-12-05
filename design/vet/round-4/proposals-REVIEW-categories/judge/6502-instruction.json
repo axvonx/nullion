@@ -1,0 +1,35 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Wants any 6502 mnemonic and would type common ones (LDA, JMP, STA, NOP, ADC, BRK). All are documented and in scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of documented opcodes only. Their guesses (LDA, STA, JSR, RTS, BNE, INX) are all among the 56 documented mnemonics, so nothing is turned away."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of the canonical 56 official mnemonics. Their guesses (LDA, ADC, JMP, STA, AND, CMP) are all accepted."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Is open to illegal opcodes like LAX and also thinks of the NES, C64 and Apple II chips. Their guesses (LDA, NOP, JMP, STA, BRK, LDX) are all accepted."
+  }
+ ],
+ "issue": "Every likely guess is accepted, but the spec does not say whether 65816 mnemonics (REP, SEP, XBA), 6510 or 2A03 variants, operands, addressing modes, opcode bytes or directives count. Players could try any of these.",
+ "reword": null,
+ "rulings": [
+  "In: all 56 documented NMOS 6502 mnemonics (e.g. LDA, LDX, INX, AND, JSR, RTS, BNE), including those not named in the head or tail lists.",
+  "In: undocumented NMOS mnemonics (LAX, SAX, DCP, ISC, SLO, XAA) with their alternate names merged as aliases (ISC=ISB, etc.), and 65C02 additions (BRA, STZ, PHX, PHY).",
+  "In: 6510 (C64) and 2A03 (NES) chips share the 6502 instruction set, so no extra mnemonics. Their guesses are the same as 6502 guesses.",
+  "Out: 65816-only mnemonics (REP, SEP, XBA). Decide and state this explicitly, since they are a different CPU.",
+  "Out: numeric opcode bytes, addressing modes and assembler directives. Accept a mnemonic typed with an operand (e.g. 'LDA #$00') by stripping the operand and matching case-insensitively."
+ ]
+}

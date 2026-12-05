@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a Microsoft Office program",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any application in the Microsoft Office suite, starting with the well-known desktop ones; they'd include Microsoft 365 apps, not just the classic bundle.",
+   "answers": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Outlook",
+    "Teams",
+    "OneNote"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a program from the classic Office desktop suite; they'd think of the core productivity apps and the database/publishing extras, and would not stretch to cloud-only services.",
+   "answers": [
+    "Excel",
+    "Word",
+    "Outlook",
+    "PowerPoint",
+    "Access",
+    "Visio"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name an application in the Microsoft Office productivity suite, the standard bundle taught as office software, including the Professional edition components.",
+   "answers": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Access",
+    "Outlook",
+    "Publisher"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any Microsoft app that comes with Office or Microsoft 365; they'd widen it to include newer bundled apps and might be loose about what counts as Office.",
+   "answers": [
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Outlook",
+    "OneNote",
+    "Teams"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only the core apps in the standard Office Home bundle (Word, Excel, PowerPoint, and sometimes Outlook/OneNote)",
+  "Wide: any app or service in the Microsoft 365 subscription, including OneDrive, SharePoint, Teams, Planner, Forms, Copilot, and Sway",
+  "Historical: includes discontinued or legacy Office programs such as FrontPage, InfoPath, Project, Publisher, Office Picture Manager, Binder, Mail Merge tools, and Clippy-era components",
+  "Wider: includes Office-adjacent products sold separately such as Visio, Project, and Power BI, which aren't part of the base suite",
+  "Tools reading: includes Office utilities like Office Lens, Microsoft Lens, Sticky Notes, Designer, and Clipchamp",
+  "Platform-specific: Office for Mac or mobile (e.g., Microsoft 365 app, Office Mobile) as distinct programs"
+ ]
+}

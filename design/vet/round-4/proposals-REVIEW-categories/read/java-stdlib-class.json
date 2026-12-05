@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a Java standard library class",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any class from the JDK (java.* packages) such as everyday ones like String or ArrayList; they take it as broad and pick the most familiar ones.",
+   "answers": [
+    "String",
+    "ArrayList",
+    "HashMap",
+    "List",
+    "Optional",
+    "Scanner"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a core JDK class, leaning toward low-level or runtime-related ones like threads, I/O and memory, though they would accept any common class.",
+   "answers": [
+    "Thread",
+    "Object",
+    "System",
+    "ByteBuffer",
+    "File",
+    "Runtime"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a class from the Java standard API, thinking of textbook staples like collections, wrappers and basic classes, and typing simple names.",
+   "answers": [
+    "String",
+    "Object",
+    "ArrayList",
+    "Integer",
+    "Scanner",
+    "HashMap"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something in Java's built-in library, a vague idea; they recall a few names from Minecraft modding or school and guess generic ones.",
+   "answers": [
+    "String",
+    "Math",
+    "Random",
+    "Scanner",
+    "Arrays",
+    "File"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Include interfaces (List, Map, Runnable, Comparable) as accepted answers, not strictly classes",
+  "Include fully qualified names (java.util.ArrayList) or answers with package names",
+  "Only java.lang classes (the default-imported core), such as String, Object, Math",
+  "Also include javax.* or Jakarta/extension packages as part of the standard library",
+  "Include exceptions and errors (NullPointerException, IOException) as classes",
+  "Include enums, records and annotations (Override, TimeUnit) as classes",
+  "Any class available in Java programs, including common third-party libraries (Spring, Guava)",
+  "Class in the sense of a Java class file or .class concept rather than library type"
+ ]
+}

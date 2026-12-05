@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "React Developer Tools",
+   "verdict": "unclear",
+   "why": "A hugely installed extension, but the proposal's head and tail list no developer tools and don't say whether the user-count floor alone admits them."
+  },
+  {
+   "guess": "Redux DevTools",
+   "verdict": "unclear",
+   "why": "Same as React DevTools. It is a real extension, but the scope doesn't say if developer-tool extensions count or where the floor sits."
+  },
+  {
+   "guess": "Wappalyzer",
+   "verdict": "unclear",
+   "why": "A real, widely used cross-browser extension that isn't listed. Acceptance depends on an unstated user-count floor."
+  },
+  {
+   "guess": "adblock",
+   "verdict": "scope-out",
+   "why": "AdBlock (getadblock) is a separate, very popular extension from Adblock Plus. Players will type it generically, and the proposal doesn't say whether it is accepted or aliased to Adblock Plus."
+  },
+  {
+   "guess": "Flash",
+   "verdict": "fair",
+   "why": "Flash was an NPAPI/PPAPI plugin, not an extension. It is outside the modern WebExtensions meaning, though the scope should say so explicitly."
+  },
+  {
+   "guess": "Java applet",
+   "verdict": "fair",
+   "why": "An applet is a plugin-hosted content type, not an installable extension."
+  },
+  {
+   "guess": "Postman",
+   "verdict": "fair",
+   "why": "Postman is now a standalone app. Its old Chrome app was never a browser extension in the intended sense."
+  },
+  {
+   "guess": "Steam Inventory Helper",
+   "verdict": "unclear",
+   "why": "A real extension with a niche but sizeable user base. Acceptance depends on the floor, and the proposal doesn't state one."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Leans toward developer-tool extensions (React/Redux DevTools), which the proposal neither lists nor rules on. The rest of their list matches."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Privacy and security extensions fit the tail. The 'plugin' doubt is minor."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Includes legacy plugins (Flash, Java applet), which the proposal excludes, plus non-extension apps like Postman."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "matches",
+   "note": "Ad blockers, SponsorBlock, Dark Reader and Honey are all covered. Only niche extensions like Steam Inventory Helper depend on the floor."
+  }
+ ],
+ "issue": "The scope doesn't state the user-count floor, whether developer-tool extensions count, how AdBlock relates to Adblock Plus, or whether legacy plugins are excluded, so many plausible guesses are left unclear.",
+ "reword": "Name a browser extension (add-on) for Chrome, Firefox, Edge or Safari",
+ "rulings": [
+  "In: any extension or add-on in the Chrome Web Store, addons.mozilla.org, Edge Add-ons or the Safari gallery above a stated user-count floor, including developer-tool extensions (React DevTools, Redux DevTools) and userscript managers (Tampermonkey, Greasemonkey, Stylus).",
+  "In: AdBlock and Adblock Plus as separate answers, with 'adblock' alias-resolved or accepted as AdBlock. State which, and accept the case/spacing variants of each.",
+  "Out: legacy plugins (Flash, Java applet, Silverlight, QuickTime) and standalone apps (Postman). They are not extensions.",
+  "Out: file extensions, protocol or web-API extensions, and extensions for non-web browsers (file managers, IDE class browsers).",
+  "State the numeric user-count floor and say whether password-manager extensions (LastPass, Bitwarden) are accepted here, given the overlap with the pending password-manager category."
+ ]
+}

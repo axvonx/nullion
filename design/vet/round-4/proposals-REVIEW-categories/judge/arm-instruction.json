@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "PUSH",
+   "verdict": "unclear",
+   "why": "PUSH and POP are real mnemonics in the A32/T32 reference but are aliases of STMDB/LDMIA on sp!, and the proposal doesn't say whether aliases count."
+  },
+  {
+   "guess": "NOP",
+   "verdict": "unclear",
+   "why": "NOP is a real A64 hint instruction and an A32 pseudo-instruction. The proposal gives no rule on pseudo-instructions or aliases, and a player will expect it to count."
+  },
+  {
+   "guess": "SUB",
+   "verdict": "unclear",
+   "why": "SUB is core ARM and surely belongs in the ~900, but the draft head and tail omit it. The spec should confirm that every base data-processing mnemonic is accepted."
+  },
+  {
+   "guess": "JMP",
+   "verdict": "fair",
+   "why": "JMP is an x86 mnemonic. ARM uses B, BR and BX, so it is not an ARM instruction."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Wants common mnemonics from disassembly, which are all in the head. Does not care about the A32 vs A64 split."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Expects both ARMv7/Thumb and AArch64 mnemonics, including barriers and system instructions. This fits the A64 and A32/T32 sources, but PUSH is not covered by an explicit rule."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Types classic data-processing and load/store mnemonics, all covered. SUB is missing from the draft lists."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Guesses generically from assembly snippets and CPU terms, so some answers (JMP) are x86 carry-over and others (NOP, PUSH) are borderline pseudo-instructions or aliases."
+  }
+ ],
+ "issue": "The scope does not say whether aliases, pseudo-instructions and condition-code or suffix variants count, and it does not say how A32/T32 and A64 mnemonics are combined, so common guesses like PUSH, NOP and BEQ are undecided.",
+ "reword": null,
+ "rulings": [
+  "In: every base mnemonic in the Arm A64 and A32/T32 references, including SUB, AND, ORR, EOR, LSL, CBZ and BIC, whether from AArch32 or AArch64.",
+  "In: condition-code branch forms (BEQ, BNE, BGT) accepted as the base mnemonic B, with a single answer per base mnemonic; condition suffixes and the S flag-setting suffix are ignored.",
+  "In: architectural aliases that have their own reference page (PUSH, POP, NOP, CMP, MOV, RET), each accepted as typed.",
+  "Out: assembler directives (.word, .global), x86-only mnemonics (JMP, CALL, LEA), and extension or feature names (NEON, Thumb, SVE).",
+  "Out: raw opcodes and hex encodings; the answer is the assembly mnemonic only."
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "List",
+   "verdict": "unclear",
+   "why": "It is an interface, not a class. The source list 'All Classes and Interfaces' includes it and three of four players would type it, but the prompt says 'class' and the proposal never rules on interfaces. Rejecting it would feel like a cheat."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Reads it as any JDK class and picks familiar ones. Only List (an interface) falls outside the literal wording."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans toward low-level classes (Thread, ByteBuffer, Runtime), but all of these are in the java.* source, so nothing typed is lost."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Types textbook staples (String, Object, Integer, ArrayList, Scanner, HashMap), all covered by the source."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Types generic names (Math, Random, Arrays, File), all in java.*. The reading is vague but the guesses land inside scope."
+  }
+ ],
+ "issue": "The prompt says 'class' but the source includes interfaces, enums, records and annotations, and the scope turns away exceptions, so players' sense of what counts is unclear in both directions.",
+ "reword": "Name a class or interface from the Java standard library",
+ "rulings": [
+  "In: interfaces (List, Map, Runnable, Comparable), plus enums, records and annotations (TimeUnit, Override), because the source is 'All Classes and Interfaces' and the prompt should say 'class or interface'.",
+  "In: all java.* and javax.* types in the SE API docs, including java.lang basics (Object, System, Math, Integer), java.io/nio (File, ByteBuffer) and java.util (Random, Arrays, Scanner).",
+  "Out: exceptions and errors (Throwable subclasses such as NullPointerException and IOException), deferred to the pending java-exception category. State this in the scope so the rejection is deliberate.",
+  "Out: third-party libraries (Spring, Guava), jdk.internal.*, and sun.* (Unsafe).",
+  "Matching: accept the simple name case-insensitively and also the fully qualified form (java.util.ArrayList), which should normalize to the simple name."
+ ]
+}

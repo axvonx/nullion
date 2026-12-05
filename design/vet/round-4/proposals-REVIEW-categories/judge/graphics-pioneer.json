@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Steve Jobs",
+   "verdict": "unclear",
+   "why": "Pixar owner/exec; the risks line mentions execs but the scope rule is not yet written, and he is not a technique or hardware maker."
+  },
+  {
+   "guess": "John Lasseter",
+   "verdict": "unclear",
+   "why": "Landmark CGI director (Toy Story); the proposed 'landmark CGI' rule could admit him, but the proposal does not say whether directors and animators count."
+  },
+  {
+   "guess": "Jensen Huang",
+   "verdict": "unclear",
+   "why": "GPU hardware exec and NVIDIA co-founder; the proposal names him as an example to exclude yet also allows 'hardware', so the ruling is ambiguous and players will feel cheated either way."
+  },
+  {
+   "guess": "Tim Sweeney",
+   "verdict": "unclear",
+   "why": "Epic/Unreal Engine founder; real-time game graphics is a sensible reading but not covered by the head or tail lists."
+  },
+  {
+   "guess": "Jim Blinn",
+   "verdict": "unclear",
+   "why": "Listed in the tail, so accepted; only noted because he is a frequent guess that should be confirmed in the bank."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes Pixar execs and animation directors (Jobs, Lasseter) beyond technique makers."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes hardware founders and executives such as Jim Clark and Jensen Huang, in addition to technique inventors."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Eponymous-method researchers (Phong, Gouraud, Kajiya, Blinn) are exactly the head and tail."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Adds game-engine and GPU figures (Sweeney, Huang) and Pixar names (Lasseter)."
+  }
+ ],
+ "issue": "The prompt 'computer graphics pioneer' reads as anyone famous in graphics, but the proposal admits only people who made techniques, hardware or landmark CGI, and its own risk note leaves execs, directors and game-engine founders undecided.",
+ "reword": "Name a person who invented a computer graphics technique, algorithm or system (e.g. a shading model, curve or renderer)",
+ "rulings": [
+  "In: researchers and engineers who invented named graphics techniques, algorithms or systems (Phong, Gouraud, Bézier, Bresenham, Perlin, Whitted, Kajiya, Sutherland).",
+  "In: founders of Pixar/Lucasfilm graphics groups and graphics-hardware pioneers with technical credit (Ed Catmull, Alvy Ray Smith, Jim Clark, John Carmack).",
+  "Out: pure executives and financiers without technical graphics contributions (Steve Jobs, Jensen Huang), unless the bank deliberately admits hardware company founders; state which.",
+  "Out or explicit: animators and directors known for films rather than techniques (John Lasseter, Don Bluth); decide whether landmark-CGI directors count.",
+  "Explicit: game-engine creators (Tim Sweeney, John Carmack) are In only if the real-time graphics reading is adopted; state it, and reject companies/products (Pixar, Sketchpad) as answers."
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "192.168.1.1",
+   "verdict": "scope-out",
+   "why": "Most common home router default, typed by 4 of 4 players; head lists 192.168.0.1 but not .1.1, so it must be explicitly accepted or players feel cheated."
+  },
+  {
+   "guess": "8.8.4.4",
+   "verdict": "unclear",
+   "why": "Google's secondary DNS; tail lists other resolvers but not this one; spec must say whether secondary/alternate resolver addresses count."
+  },
+  {
+   "guess": "localhost",
+   "verdict": "scope-out",
+   "why": "Alias for 127.0.0.1 that players read as a well-known address; proposal says answers are numbers, so hostnames/aliases would be rejected without a ruling."
+  },
+  {
+   "guess": "127.0.0.0/8",
+   "verdict": "unclear",
+   "why": "Range form of loopback; the proposal lists some CIDR entries but does not say whether the enclosing block of a listed single address counts."
+  },
+  {
+   "guess": "192.168.0.0/16",
+   "verdict": "unclear",
+   "why": "Private range; 10.0.0.0/8 and 172.16.0.0/12 likewise; the bank has 10.0.0.1 but no private-block entries, so the range-vs-address scope line must rule."
+  },
+  {
+   "guess": "10.0.0.0/8",
+   "verdict": "unclear",
+   "why": "Same as above: RFC 1918 block not listed, while other CIDR blocks (100.64.0.0/10) are."
+  },
+  {
+   "guess": "fe80::",
+   "verdict": "unclear",
+   "why": "IPv6 link-local prefix; ::1 is listed but other IPv6 addresses and prefixes (fe80::/10, 2001:4860:4860::8888) are not covered."
+  },
+  {
+   "guess": "2001:4860:4860::8888",
+   "verdict": "unclear",
+   "why": "IPv6 form of Google DNS; the spec must say whether IPv6 public resolvers count."
+  },
+  {
+   "guess": "8.8.8.8 style variants such as 1.0.0.1",
+   "verdict": "unclear",
+   "why": "Secondary Cloudflare resolver; same alternate-resolver question as 8.8.4.4."
+  },
+  {
+   "guess": "Mickey Mouse / Pokémon (IP as intellectual property)",
+   "verdict": "fair",
+   "why": "Homograph reading; the category sits under os-systems and answers are addresses, so these are outside the intended question."
+  },
+  {
+   "guess": "IPv4 / IPv6 / multicast",
+   "verdict": "fair",
+   "why": "These are protocol versions or address types, not addresses; not a sensible answer to 'name an IP address'."
+  },
+  {
+   "guess": "google.com / cloudflare.com",
+   "verdict": "fair",
+   "why": "Hostnames, not IP addresses; the service reading is only satisfied by the actual address, which is already covered by the DNS resolvers."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Thinks of loopback, public DNS, 0.0.0.0 and router defaults; the head covers all but 192.168.1.1 and 8.8.4.4."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reserved and special addresses, broadcast, IPv6 loopback are all in scope; only 192.168.1.1 is missing."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Also thinks of ranges and the hostname localhost, which the number-only, mostly single-address proposal does not clearly accept."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of router login and DNS settings; the proposal's tail of IANA registry entries goes well beyond what they would name, but their answers are all accepted except 192.168.1.1."
+  }
+ ],
+ "issue": "The most commonly typed answer, 192.168.1.1, is absent from the draft head, and the scope does not say whether CIDR blocks, hostnames/aliases, secondary DNS addresses, or IPv6 resolver addresses count.",
+ "reword": "Name a well-known IP address (e.g. a reserved, special-purpose, or public DNS address)",
+ "rulings": [
+  "In: 192.168.1.1 and other common router/gateway defaults (192.168.0.1, 10.0.0.1, 10.0.1.1, 192.168.2.1), plus secondary DNS addresses of listed resolvers (8.8.4.4, 1.0.0.1, 149.112.112.112, 208.67.220.220).",
+  "In: IPv4 and IPv6 literal addresses, including 2001:4860:4860::8888 and fe80::/10-style well-known prefixes; match after normalising case, zero compression, and leading zeros.",
+  "In: IANA special-purpose blocks written in CIDR (127.0.0.0/8, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 169.254.0.0/16); a bare block address such as 10.0.0.0 is accepted as the same entry.",
+  "Out: hostnames and aliases (localhost, google.com, 'broadcast', 'default gateway'); accept 'localhost' only if the team decides to alias it to 127.0.0.1, otherwise reject.",
+  "Out: IP as intellectual property, IP versions or protocol names (IPv4, multicast), and arbitrary addresses of specific websites that are not published resolvers or IANA entries."
+ ]
+}

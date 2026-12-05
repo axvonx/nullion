@@ -1,0 +1,17 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "trim",
+ "why": "The scope is sound, and AES-CTR/GCM are correctly turned away as modes rather than named ciphers; the real mismatch is bank entries the scope's own Out lines exclude: the one-time pad as a method, and generic keystream-generator constructions. The other objected answers (Solitaire, SG-41, Lorenz, CSS, Hitag2, FISH, Scream) are genuine named stream ciphers, and the gamer's streaming/Wi-Fi reading is simply wrong.",
+ "prompt": null,
+ "scope_in": [
+  "Pen-and-paper or mechanical ciphers that add a generated keystream to the text, by XOR or modular addition (Solitaire, Hagelin M-209, Schlüsselgerät 41)."
+ ],
+ "scope_out": [
+  "Generic LFSR combining constructions named for the method rather than as a specific cipher: shrinking generator, alternating step generator (named ciphers built on them, such as FISH, stay in)."
+ ],
+ "remove": [
+  "one-time pad",
+  "shrinking generator",
+  "alternating step generator"
+ ]
+}

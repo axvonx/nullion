@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Google+",
+   "verdict": "unclear",
+   "why": "Software/service flop; proposal head/tail are all hardware products, though it overlaps killed-by-google. Scope must say whether services count."
+  },
+  {
+   "guess": "Windows Phone",
+   "verdict": "unclear",
+   "why": "Failed platform/product line, not a single gadget; proposal silent on platforms and OSes."
+  },
+  {
+   "guess": "Windows Vista",
+   "verdict": "unclear",
+   "why": "Software flop; overlaps software-failure. Proposal does not say whether OS releases count."
+  },
+  {
+   "guess": "Itanium",
+   "verdict": "unclear",
+   "why": "Commercially failed chip; proposal lists only consumer products, silent on processors/components."
+  },
+  {
+   "guess": "Pentium FDIV bug",
+   "verdict": "fair",
+   "why": "A defect, not a product that flopped; recall/bug reading is a different question."
+  },
+  {
+   "guess": "Intel Optane",
+   "verdict": "unclear",
+   "why": "Commercial failure of a component line; scope silent on components."
+  },
+  {
+   "guess": "Google Stadia",
+   "verdict": "scope-out",
+   "why": "Famous flop and a gaming product; likely sent to killed-by-google or video-game-console, so players feel cheated if rejected."
+  },
+  {
+   "guess": "Betamax",
+   "verdict": "unclear",
+   "why": "Failed format; the tail includes HD DVD, so formats seem in, but Betamax is not listed and formats are not ruled on."
+  },
+  {
+   "guess": "Segway",
+   "verdict": "unclear",
+   "why": "In the tail, but it is a commercial-underperformer/judgement case; flop threshold is undefined."
+  },
+  {
+   "guess": "Google Glass",
+   "verdict": "unclear",
+   "why": "In the head, but risks cross-tag exclusion with xr-headset; scope must confirm cross-category items stay accepted."
+  },
+  {
+   "guess": "Virtual Boy",
+   "verdict": "unclear",
+   "why": "Listed in the tail but cross-tagged with video-game-console and xr-headset; must be ruled to stay accepted."
+  },
+  {
+   "guess": "Ouya",
+   "verdict": "unclear",
+   "why": "Listed, but overlaps video-game-console; confirm overlap is allowed."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes services and apps (Google+, Windows Phone) that the hardware-leaning proposal does not clearly accept."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes chips and defects (Itanium, FDIV, Optane) beyond consumer products."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Includes software, formats and business-case flops (Vista, Betamax, Itanium)."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Skews to consoles and gadgets; mostly covered, but Stadia is a gap."
+  }
+ ],
+ "issue": "\"Tech product flop\" does not say whether software, services, platforms, chips, formats or recalled/defective products count, so players type answers from all of these.",
+ "reword": "Name a commercially failed consumer tech product (device, console, format, or service)",
+ "rulings": [
+  "In: consumer hardware devices and consoles that failed commercially (Zune, Virtual Boy, Fire Phone, Ouya), even when also tagged in another category.",
+  "In: failed consumer services and platforms with a product identity (Quibi, Google Stadia, Windows Phone, Google+); Out: ordinary software releases like Windows Vista unless the spec decides otherwise.",
+  "In: failed media formats sold to consumers (Betamax, HD DVD, MiniDisc); Out: pure standards with no product.",
+  "Out: chips and components (Itanium, Optane) and defects/recalls (Pentium FDIV bug, Galaxy Note 7), unless the spec widens to include them.",
+  "Flop threshold: commercial failure or early discontinuation versus expectations, with a documented source; cross-category overlaps are accepted, not excluded."
+ ]
+}

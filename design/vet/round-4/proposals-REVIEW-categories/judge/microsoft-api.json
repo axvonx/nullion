@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Entity Framework",
+   "verdict": "unclear",
+   "why": "A .NET data-access library, not on the Wikipedia API list head or tail; the proposal doesn't say whether .NET family libraries (EF, ADO.NET, LINQ) count."
+  },
+  {
+   "guess": "ADO.NET",
+   "verdict": "unclear",
+   "why": "Classic textbook .NET data API; the tail lists ODBC but not ADO.NET, so scope must rule on .NET sub-libraries."
+  },
+  {
+   "guess": "LINQ",
+   "verdict": "unclear",
+   "why": "A .NET language-integrated query feature rather than a standalone API; the proposal doesn't say if it counts."
+  },
+  {
+   "guess": "Azure",
+   "verdict": "scope-out",
+   "why": "A cloud platform, not an API; but readers who count cloud services/SDKs would feel cheated if turned away without a stated line."
+  },
+  {
+   "guess": "TypeScript",
+   "verdict": "fair",
+   "why": "A programming language, not an API or framework; outside every sensible reading of the prompt."
+  },
+  {
+   "guess": "Blazor",
+   "verdict": "scope-out",
+   "why": "A genuine Microsoft web UI framework under ASP.NET; 'framework' in the prompt invites it, but the Windows API-centric list may exclude it."
+  },
+  {
+   "guess": "WinAPI",
+   "verdict": "unclear",
+   "why": "A common alias for Win32/Windows API; the proposal must state aliases are accepted."
+  },
+  {
+   "guess": "WDK",
+   "verdict": "unclear",
+   "why": "The Windows Driver Kit is a toolkit, not an API; the proposal doesn't say whether driver kits/frameworks (WDF, KMDF) count."
+  },
+  {
+   "guess": "Windows Driver Framework",
+   "verdict": "unclear",
+   "why": "A genuine Microsoft driver framework a systems engineer would type; the scope must rule on driver models."
+  },
+  {
+   "guess": "XInput",
+   "verdict": "scope-out",
+   "why": "A real Microsoft gaming input API in the DirectX family; the tail lists DirectInput, so turning away XInput would feel arbitrary."
+  },
+  {
+   "guess": "Xbox Game Development Kit",
+   "verdict": "unclear",
+   "why": "An SDK/toolkit rather than an API; the proposal doesn't rule on SDKs."
+  },
+  {
+   "guess": "Direct3D",
+   "verdict": "unclear",
+   "why": "Listed in the head, but the risks note overlap with graphics-api; the spec must say it is accepted here despite the overlap."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any Microsoft developer framework including web and cloud (ASP.NET, EF, Azure, Blazor, TypeScript), beyond a Windows API list."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Win32, COM, DirectX fit the proposal; driver kits (WDK, WDF) are the only edge."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Classic .NET and Windows APIs (Win32, MFC, DirectX) are covered; ADO.NET and LINQ are .NET sub-libraries needing a ruling."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Widens to games technology; DirectX, Direct3D, XNA are covered, but XInput and game dev kits are at the edge."
+  }
+ ],
+ "issue": "The prompt 'API or framework' invites the whole Microsoft developer ecosystem (.NET libraries, cloud, drivers, tools), while the proposal's source and tail are a Windows-platform API list, so many plausible guesses are undecided.",
+ "reword": "Name a Microsoft API or framework for building Windows or .NET software (e.g. Win32, DirectX, WPF)",
+ "rulings": [
+  "In: .NET family frameworks and libraries (ASP.NET, Blazor, WPF, WinForms, Entity Framework, ADO.NET, LINQ), since 'framework' invites them.",
+  "In: DirectX family members including Direct3D, DirectInput, XInput, DirectWrite, plus common aliases (WinAPI = Win32).",
+  "In: legacy Windows APIs and frameworks (COM, OLE, ActiveX, MFC, ATL, Silverlight, XNA).",
+  "Out: cloud platforms and services (Azure, Microsoft Graph) unless they are a named SDK/API, and languages or tools (TypeScript, VS Code).",
+  "Out: SDKs and kits that are not APIs (WDK, Xbox GDK), though named driver frameworks (WDF, KMDF) are In."
+ ]
+}

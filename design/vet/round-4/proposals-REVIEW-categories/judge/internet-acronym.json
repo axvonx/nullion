@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "tldr",
+   "verdict": "unclear",
+   "why": "The bank lists 'TL;DR' with a semicolon. Nothing says whether punctuation is stripped, and players will type it without."
+  },
+  {
+   "guess": "btw",
+   "verdict": "unclear",
+   "why": "One of the most common chat acronyms, but it is not in the head or the sample tail. If the ~120 answers omit it, players will feel cheated."
+  },
+  {
+   "guess": "idk",
+   "verdict": "unclear",
+   "why": "Core texting acronym that is not listed. The scope must say whether the bank covers texting-era acronyms or only the Usenet/IRC and forum tail."
+  },
+  {
+   "guess": "imo",
+   "verdict": "unclear",
+   "why": "It is the sibling of IMHO, which is accepted, so omitting it would be jarring. It is not listed."
+  },
+  {
+   "guess": "tbh",
+   "verdict": "unclear",
+   "why": "Everyday chat acronym that is not listed. It falls under the same texting-era question as IDK."
+  },
+  {
+   "guess": "ngl",
+   "verdict": "unclear",
+   "why": "Modern Gen Z slang. The proposal's tail leans Usenet/IRC, with only ICYMI and SMH as newer entries, and does not say whether the post-2015 social-media era is in scope."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads it as common chat acronyms with a dev-culture lean (TL;DR, IIRC), which fits the proposal. Only 'imo' and 'tldr' are unclear."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Older and classic forum acronyms such as IMHO, RTFM and AFAIK are in the tail. 'btw' is the only unclear guess."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as widely known phrase-expanding chat acronyms and excludes technical initialisms, which is consistent. 'idk', 'tbh' and 'btw' depend on how complete the bank is."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Expects gaming, Discord and social-media slang. GG and AFK are covered, but 'ngl' and other modern slang may not be."
+  }
+ ],
+ "issue": "The scope never states whether the bank covers all common chat acronyms (BTW, IDK, TBH, IMO) or only the Usenet/IRC and forum tail, and it does not rule on modern slang, punctuation normalization, or the acronym versus initialism distinction.",
+ "reword": "Name a common internet or texting acronym (like LOL or BRB)",
+ "rulings": [
+  "In: common texting and chat initialisms (BTW, IDK, TBH, IMO, OMG), not just the Usenet/IRC tail.",
+  "In: gaming-origin acronyms that are widely used in general chat (GG, AFK, OP); Out: game-specific jargon (NPC, DPS).",
+  "In: modern social-media acronyms (NGL, ICYMI, IYKYK, FOMO) if they are widely recognised; the spec must state a cut-off.",
+  "Normalization: ignore case and punctuation, so 'tldr' matches 'TL;DR' and 'eli5' matches 'ELI5'.",
+  "Out: non-acronym shorthand (pls, thx, ty), technical acronyms (HTTP, DNS, URL), numeric codes (143, 404), and spelled-out expansions."
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a video game made before 1980",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any famous early video game released before 1980, so they reach for the classic arcade titles like Pong and Space Invaders and don't worry about the exact year cutoff.",
+   "answers": [
+    "Pong",
+    "Space Invaders",
+    "Pac-Man",
+    "Asteroids",
+    "Breakout",
+    "Tetris"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a game from the pioneering era of computer and arcade hardware before 1980, so they lean toward mainframe and early arcade games, and they are careful about the date cutoff.",
+   "answers": [
+    "Spacewar!",
+    "Pong",
+    "Tennis for Two",
+    "Space Invaders",
+    "Asteroids",
+    "Adventure"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a historically significant early computer game from before 1980, so they think of academic and mainframe-era games rather than commercial arcade hits.",
+   "answers": [
+    "Spacewar",
+    "Tennis for Two",
+    "Colossal Cave Adventure",
+    "Oregon Trail",
+    "Pong",
+    "Hunt the Wumpus"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any classic arcade or early console game released before 1980, and they will double-check that it is not from the early 1980s.",
+   "answers": [
+    "Pong",
+    "Space Invaders",
+    "Asteroids",
+    "Breakout",
+    "Galaxian",
+    "Adventure"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only games on computers (mainframe/PC), excluding arcade cabinets and consoles",
+  "Only commercially released games, excluding academic or lab experiments like Tennis for Two",
+  "Only arcade games, excluding home consoles and computer games",
+  "Any game played on a screen, including text adventures with no graphics",
+  "Any game at all (including board, card, or analog electronic games) with 'video' read loosely",
+  "Before 1980 read as 'up to and including 1980', so that 1980 games like Pac-Man and Defender are accepted",
+  "Games from the 1970s only, excluding the 1950s-60s experimental games",
+  "A game in a specific genre such as text adventure, or a game from a specific platform like the Atari 2600, Odyssey, or PLATO"
+ ]
+}

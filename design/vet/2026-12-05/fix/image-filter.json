@@ -1,0 +1,19 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "widen",
+ "why": "The scope already admits consumer effects like sepia, vignette and pixelate, and it lists grayscale and sharpen as sub-kinds, so excluding blur, grayscale, invert, brightness and contrast is self-contradictory; these are named filters in the CSS filter() spec and in editor Filter and Adjust menus, so players obviously mean them. Separately, BlurPool and DexiNed are neural-network components and Savitzky-Golay is a 1D signal smoother, so none of them is an image filter. A pipeline rerun would add CSS filter() functions and standard editor filter or adjustment names (blur, sharpen, grayscale or desaturate, invert, brightness, contrast, saturate, hue-rotate, drop-shadow, threshold, black and white).",
+ "prompt": null,
+ "scope_in": [
+  "Standard filter and adjustment names as toolkits expose them, including every CSS filter() function (blur, brightness, contrast, drop-shadow, grayscale, hue-rotate, invert, opacity, saturate, sepia) and plain menu names such as sharpen, desaturate, threshold and black and white (the grayscale effect)."
+ ],
+ "scope_out": [
+  "Words that name no particular filter: filter, effect, colour, photo, edit.",
+  "Neural-network models and layers (DexiNed, BlurPool) and 1D signal-smoothing methods with no standard image-filter use (Savitzky-Golay).",
+  "Delete from the existing Out list the line \"Generic words with no named algorithm behind them: blur, sharpen, grayscale, invert, brightness, contrast, glow, \"drop shadow\" on its own.\""
+ ],
+ "remove": [
+  "BlurPool",
+  "DexiNed",
+  "Savitzky-Golay filter"
+ ]
+}

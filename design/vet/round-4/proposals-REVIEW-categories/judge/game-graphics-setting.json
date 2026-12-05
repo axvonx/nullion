@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "resolution",
+   "verdict": "scope-out",
+   "why": "Most-typed answer (4 of 4 players); a core video-menu setting, yet the head/tail list is rendering-technique only and never mentions it."
+  },
+  {
+   "guess": "vsync",
+   "verdict": "unclear",
+   "why": "Head lists 'V-Sync' but spelling variants (vsync, vertical sync) need alias rules; likely accepted but not stated."
+  },
+  {
+   "guess": "texture quality",
+   "verdict": "scope-out",
+   "why": "Ubiquitous menu option (3 players); the proposal lists no quality-level settings such as texture, shadow, or effects quality."
+  },
+  {
+   "guess": "shadows",
+   "verdict": "scope-out",
+   "why": "Standard menu entry; proposal has no generic shadow setting (shadow quality, shadow resolution, soft shadows)."
+  },
+  {
+   "guess": "shadow quality",
+   "verdict": "scope-out",
+   "why": "Standard menu label and a textbook-adjacent term; not in the list."
+  },
+  {
+   "guess": "fps limit",
+   "verdict": "scope-out",
+   "why": "Frame rate cap is a normal in-game video option; not listed, and Reflex/frame generation are only adjacent."
+  },
+  {
+   "guess": "texture filtering",
+   "verdict": "unclear",
+   "why": "Generic parent of anisotropic filtering (listed); the proposal does not say whether umbrella terms count, or bilinear/trilinear."
+  },
+  {
+   "guess": "dlss",
+   "verdict": "unclear",
+   "why": "Listed in head, but versions (DLSS 3, DLSS Super Resolution) and umbrella 'upscaling' need alias rules."
+  },
+  {
+   "guess": "fullscreen / windowed / borderless",
+   "verdict": "scope-out",
+   "why": "Display-mode options appear in the same menu; the proposal is silent."
+  },
+  {
+   "guess": "brightness / gamma",
+   "verdict": "unclear",
+   "why": "Calibration options sit in the menu, though field of view is in the tail, so the line is ambiguous."
+  },
+  {
+   "guess": "low/medium/high/ultra presets",
+   "verdict": "fair",
+   "why": "These are values or presets, not named settings; reject explicitly."
+  },
+  {
+   "guess": "upscaling / render scale",
+   "verdict": "unclear",
+   "why": "Generic or resolution-scale settings next to DLSS/FSR; the proposal does not rule on them."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any video-menu option, including resolution, fps limit and quality sliders; the proposal covers only named rendering techniques."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Mostly overlaps the technique list, but resolution and texture quality are generic GPU-load options outside scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of graphics-course techniques such as anti-aliasing, ray tracing and texture filtering, which fit the proposal, but still adds resolution and shadow quality."
+  },
+  {
+   "who": "tech-savvy gamer who is not a programmer",
+   "relation": "wider",
+   "note": "Lists what they actually tweak (resolution, shadows, texture quality), mostly generic menu items the proposal omits."
+  }
+ ],
+ "issue": "The prompt reads as 'any option in the video menu', but the proposal is a bank of named rendering techniques and vendor features, so the most common guesses (resolution, texture quality, shadows, fps limit) would be rejected.",
+ "reword": "Name a graphics setting in a PC game's video options menu (e.g. anti-aliasing, V-Sync).",
+ "rulings": [
+  "In: generic menu options (resolution, texture quality, shadow quality, fps limit/frame cap, render scale, fullscreen/windowed/borderless, brightness/gamma, field of view); players will type them first, so the bank must accept them.",
+  "In: named techniques and vendor features (anti-aliasing and variants FXAA/SMAA/TAA, ray tracing, DLSS/FSR/XeSS, frame generation, Reflex, ambient occlusion, motion blur, bloom).",
+  "In: umbrella terms and aliases map to the listed entries (vsync = V-Sync = vertical sync; texture filtering = anisotropic filtering; DLSS versions = DLSS; upscaling = accepted).",
+  "Out: presets/values (low, medium, high, ultra), GPU control-panel-only options, config-file or console-variable names, and hardware specs.",
+  "Resolve the shading-technique overlap by tagging only: ray tracing, ambient occlusion and parallax occlusion mapping stay in both categories."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a tech company founder or CEO",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any famous founder or current/former CEO of a well-known tech company, mostly big consumer and software firms like Meta, Google, Microsoft, Amazon, Apple.",
+   "answers": [
+    "Mark Zuckerberg",
+    "Elon Musk",
+    "Bill Gates",
+    "Jeff Bezos",
+    "Satya Nadella",
+    "Sundar Pichai"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a founder or CEO of a tech company, and they widen it to hardware and semiconductor firms like Intel, Nvidia, AMD and Apple alongside the big software names.",
+   "answers": [
+    "Jensen Huang",
+    "Steve Jobs",
+    "Lisa Su",
+    "Gordon Moore",
+    "Bill Gates",
+    "Elon Musk"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a historically notable founder or CEO of a tech company, including pioneers of the industry and not just current celebrity executives.",
+   "answers": [
+    "Bill Gates",
+    "Steve Jobs",
+    "Larry Page",
+    "Sergey Brin",
+    "Gordon Moore",
+    "Robert Noyce"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a famous founder or CEO of a tech or gaming/hardware company, and they lean toward names they know from consumer products, gaming and social media.",
+   "answers": [
+    "Elon Musk",
+    "Gabe Newell",
+    "Jensen Huang",
+    "Bill Gates",
+    "Mark Zuckerberg",
+    "Tim Cook"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only current, sitting CEOs rather than founders or former CEOs",
+  "Only founders, excluding hired CEOs who did not found the company",
+  "Only founders who are also CEOs of the same company",
+  "Name a company rather than a person (misreading 'tech company' as the answer target)",
+  "Restricted to a particular sector such as AI, social media, semiconductors, or gaming",
+  "Includes startup founders and small or lesser-known company founders, not only famous ones",
+  "Includes executives of non-US tech firms such as Alibaba, Samsung, Tencent, Huawei, or Sony",
+  "Includes the founders of historical computing firms like IBM, HP, DEC, and Xerox",
+  "Full name expected versus first or last name only",
+  "Includes AI-lab leaders such as Sam Altman, Dario Amodei and Demis Hassabis as a distinct current-era reading"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope, named bugs and defects with a story, is a good category, but 'software failure' invites outages and broken launches and makes hardware flaws look off-topic. 'Computer bug' with named examples points players at named defects and incidents, covers the CPU and spacecraft entries, and makes rejecting CrowdStrike-style outages feel fair.",
+ "prompt": "Name a famous computer bug (Y2K, Heartbleed, Therac-25)",
+ "scope_in": [],
+ "scope_out": [
+  "Products remembered for a buggy launch as a whole, such as the Cyberpunk 2077 launch, rather than a specific named failure."
+ ],
+ "remove": []
+}

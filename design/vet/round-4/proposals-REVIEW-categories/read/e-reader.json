@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an e-reader",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a dedicated e-reader device or app for reading ebooks, most likely a product like the Kindle, with apps such as Kindle or Libby possibly counting too.",
+   "answers": [
+    "Kindle",
+    "Kobo",
+    "Nook",
+    "Kindle Paperwhite",
+    "Boox",
+    "Libby"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an e-ink based dedicated reading device, thinking of the hardware brand or model rather than apps.",
+   "answers": [
+    "Kindle",
+    "Kobo",
+    "Nook",
+    "reMarkable",
+    "Boox",
+    "PocketBook"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name any device or software used to read ebooks or PDFs, including apps like Kindle or Adobe Reader, though a device is the first thought.",
+   "answers": [
+    "Kindle",
+    "Kobo",
+    "Nook",
+    "Sony Reader",
+    "iPad",
+    "Adobe Digital Editions"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an e-ink reader device, with attention to hackable or open options like jailbroken Kindles and Boox Android tablets.",
+   "answers": [
+    "Kindle",
+    "Kobo",
+    "Boox",
+    "Nook",
+    "reMarkable",
+    "Kindle Oasis"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Names of e-reader software apps (Calibre, KOReader, Apple Books, Google Play Books, Libby)",
+  "Brand/manufacturer names (Amazon, Rakuten Kobo, Barnes & Noble, Sony, Onyx)",
+  "Specific models or generations (Kindle Paperwhite, Kindle Oasis, Kobo Clara, Nook GlowLight)",
+  "Any tablet or phone capable of reading ebooks (iPad, Android tablet)",
+  "Historical or early e-readers (Sony Librie, Rocket eBook, Sony PRS-500, Cybook)",
+  "E-ink note-taking tablets (reMarkable, Supernote, Boox Note)",
+  "File formats for e-readers (EPUB, MOBI, AZW)"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a cloud storage or file sync service",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a consumer or developer-facing cloud storage/sync product, widening to object storage like S3 since they work with it daily.",
+   "answers": [
+    "Dropbox",
+    "Google Drive",
+    "S3",
+    "OneDrive",
+    "iCloud",
+    "Box"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a file sync or remote storage service, leaning toward self-hostable or infrastructure-level tools and widening to NAS and sync protocols.",
+   "answers": [
+    "Dropbox",
+    "Google Drive",
+    "Syncthing",
+    "Nextcloud",
+    "rsync",
+    "OneDrive"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a well-known cloud storage provider, narrowing to the mainstream consumer brands and widening to IaaS storage offerings.",
+   "answers": [
+    "Dropbox",
+    "Google Drive",
+    "OneDrive",
+    "iCloud",
+    "AWS S3",
+    "Box"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a service for storing and syncing personal files or game saves, widening to Steam Cloud and home-server options like Plex/NAS tools.",
+   "answers": [
+    "Google Drive",
+    "Dropbox",
+    "OneDrive",
+    "Mega",
+    "Steam Cloud",
+    "Nextcloud"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only consumer end-user products (Dropbox, Google Drive), excluding infrastructure like S3 or Azure Blob",
+  "Only enterprise or infrastructure object storage (S3, GCS, Azure Blob, Backblaze B2)",
+  "Only sync-focused tools, including peer-to-peer ones such as Syncthing, Resilio Sync, and rsync-based services",
+  "Cloud backup services (Backblaze, Carbonite, iDrive, CrashPlan) counted as cloud storage",
+  "Platform-bundled storage such as iCloud, Samsung Cloud, Steam Cloud, and Xbox/PlayStation cloud saves",
+  "Self-hosted software such as Nextcloud, ownCloud, Seafile, and Syncthing counted alongside hosted services",
+  "Privacy or encrypted storage services such as Proton Drive, Tresorit, Sync.com, and Mega",
+  "Broader reading that includes file transfer or sharing services such as WeTransfer, Send Anywhere, and Google Photos",
+  "Protocols or tools (FTP, SFTP, WebDAV, rsync, Git LFS) counted as file sync, not named services",
+  "Regional services such as Baidu Netdisk, Yandex Disk, and Tencent Weiyun"
+ ]
+}

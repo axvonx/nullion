@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a film or TV series about computers or hackers",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any movie or TV show where computers, hacking or tech culture is the central theme, mainly famous Hollywood films and popular series.",
+   "answers": [
+    "Mr. Robot",
+    "The Social Network",
+    "Silicon Valley",
+    "WarGames",
+    "Hackers",
+    "The Matrix"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Films or shows about hacking, computing history or tech, including realistic or cult ones, not only mainstream blockbusters.",
+   "answers": [
+    "WarGames",
+    "Hackers",
+    "Tron",
+    "Pirates of Silicon Valley",
+    "Mr. Robot",
+    "Halt and Catch Fire"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Films or series featuring computing, hacking, AI or computing pioneers, including biopics and history of computing as well as hacker fiction.",
+   "answers": [
+    "The Imitation Game",
+    "WarGames",
+    "Hackers",
+    "Mr. Robot",
+    "Tron",
+    "Silicon Valley"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Well-known movies or shows about hackers, virtual worlds, AI or computers, widening to sci-fi where computers or AI are central.",
+   "answers": [
+    "The Matrix",
+    "Mr. Robot",
+    "Tron",
+    "Hackers",
+    "Ex Machina",
+    "Black Mirror"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only films or series about hacking and cybercrime, excluding general computer or tech-business stories",
+  "Biopics and documentaries about computing history and tech founders (The Imitation Game, Steve Jobs, The Social Network, Pirates of Silicon Valley)",
+  "Sci-fi about AI, robots or virtual reality (2001: A Space Odyssey, Ex Machina, Her, Terminator, Westworld)",
+  "Tech-industry comedies and sitcoms (The IT Crowd, Silicon Valley, The Big Bang Theory)",
+  "Documentaries only (Citizenfour, We Are Legion, Hackers Wanted)",
+  "Films where a computer or AI is a character or antagonist (WarGames, Colossus: The Forbin Project, Tron)",
+  "Cyberpunk and anime or animation (Ghost in the Shell, Serial Experiments Lain, Summer Wars, Reboot)",
+  "Children's shows featuring computers (ReBoot, Cyberchase)",
+  "Crime thrillers with hackers (Swordfish, Blackhat, The Girl with the Dragon Tattoo, Who Am I)",
+  "Wider: any film or show where computers or the internet appear prominently (Disconnect, Searching, Unfriended)"
+ ]
+}

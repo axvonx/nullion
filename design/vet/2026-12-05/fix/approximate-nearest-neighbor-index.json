@@ -1,0 +1,14 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a coherent category of ANN methods and libraries. Players reading 'index' as a vector-database index reach for products, so the prompt should name methods and libraries and exclude databases. The quantization, hashing and tree answers the simulated players objected to are standard ANN search methods in the literature and in ann-benchmarks, so none needs trimming.",
+ "prompt": "Name an approximate nearest neighbor search method or library (not a vector database)",
+ "scope_in": [
+  "Vector quantization and learned-hashing schemes published as ANN search methods (PQ, OPQ, additive quantization, spectral hashing, iterative quantization) count as methods.",
+  "Trees count when used for approximate search (KD-tree forests, BBD-tree, vp-tree with early termination)."
+ ],
+ "scope_out": [
+  "Vector databases and database extensions, as products: Milvus, Pinecone, Weaviate, Qdrant, Chroma, pgvector."
+ ],
+ "remove": []
+}

@@ -1,0 +1,131 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": ".js",
+   "verdict": "unclear",
+   "why": "Source code is not in the head or tail, and the scope only says 'program, system and config'. Spec must rule on source and script files."
+  },
+  {
+   "guess": ".html",
+   "verdict": "unclear",
+   "why": "Markup is neither program, system nor config, and the proposal does not say."
+  },
+  {
+   "guess": ".json",
+   "verdict": "unclear",
+   "why": "It is a data/config format, which could fall under 'config', but the proposal does not say."
+  },
+  {
+   "guess": ".css",
+   "verdict": "unclear",
+   "why": "Stylesheet is neither program nor config, and the proposal does not say."
+  },
+  {
+   "guess": ".py",
+   "verdict": "unclear",
+   "why": "Script/source file, which could count as 'program', but the proposal does not say."
+  },
+  {
+   "guess": ".png",
+   "verdict": "scope-out",
+   "why": "Image format. The recommended scoping excludes it as image-file-format overlap, yet players will sensibly type it."
+  },
+  {
+   "guess": ".c",
+   "verdict": "unclear",
+   "why": "Source code is not addressed by the scope."
+  },
+  {
+   "guess": ".h",
+   "verdict": "unclear",
+   "why": "Source code (header) is not addressed by the scope."
+  },
+  {
+   "guess": ".so",
+   "verdict": "unclear",
+   "why": "Shared library fits 'program/system' like .dll, but it is not listed and the scope does not say."
+  },
+  {
+   "guess": ".bin",
+   "verdict": "unclear",
+   "why": "Generic binary or firmware image fits 'system', but it is not listed."
+  },
+  {
+   "guess": ".elf",
+   "verdict": "unclear",
+   "why": "Executable format fits 'program', but it is not listed."
+  },
+  {
+   "guess": ".o",
+   "verdict": "unclear",
+   "why": "Object file fits 'program/build', but it is not listed."
+  },
+  {
+   "guess": ".java",
+   "verdict": "unclear",
+   "why": "Source code is not addressed by the scope."
+  },
+  {
+   "guess": ".cpp",
+   "verdict": "unclear",
+   "why": "Source code is not addressed by the scope."
+  },
+  {
+   "guess": ".pdf",
+   "verdict": "scope-out",
+   "why": "Document format. The recommended scoping excludes it, but it is a very likely guess."
+  },
+  {
+   "guess": ".zip",
+   "verdict": "scope-out",
+   "why": "Archive format. The recommended scoping excludes it, but it is a very likely guess."
+  },
+  {
+   "guess": ".mp3",
+   "verdict": "scope-out",
+   "why": "Audio format. The recommended scoping excludes it as overlap with the pending audio-format category."
+  },
+  {
+   "guess": ".jpg",
+   "verdict": "scope-out",
+   "why": "Image format. The recommended scoping excludes it as image-file-format overlap."
+  },
+  {
+   "guess": ".mp4",
+   "verdict": "scope-out",
+   "why": "Video/media format. The recommended scoping excludes it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Thinks of web, code and data suffixes plus images; most fall outside program/system/config."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Source, object, library and firmware types overlap the scope's program/system side but are unlisted and unruled."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": ".txt and .exe match, but source, .pdf and .zip go beyond the scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": ".exe and .iso match; media and archives (.zip, .mp3, .jpg, .mp4) fall outside the scope."
+  }
+ ],
+ "issue": "The bare prompt reads as 'any file suffix', but the scope narrows to program/system/config, and its own head (.txt, .iso) already breaks that narrowing, so many natural guesses would be rejected or are undecided.",
+ "reword": "Name a file extension for programs, installers or system files (like .exe)",
+ "rulings": [
+  "In: any listed extension typed with or without the leading dot, case-insensitive (exe = .exe = .EXE).",
+  "In: compiled and system binaries beyond the tail (.so, .o, .elf, .bin, .sys, .dylib, .app).",
+  "In: source and script files (.c, .h, .cpp, .java, .py, .js) and config/data files (.json, .xml, .yaml, .cfg).",
+  "Out: image, audio, video, document and archive formats (.png, .jpg, .mp3, .mp4, .pdf, .zip), left to the sibling categories; if the prompt stays unreworded, accept them instead.",
+  "Resolve the head: drop .txt and .iso, or explicitly admit plain text and disk images as in scope."
+ ]
+}

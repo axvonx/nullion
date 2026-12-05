@@ -1,0 +1,86 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Designing Data-Intensive Applications",
+   "verdict": "unclear",
+   "why": "A top modern developer pick, but it may have no Wikipedia article. The scope must say whether the article test is strict or whether notable books without one are added."
+  },
+  {
+   "guess": "Computer Systems: A Programmer's Perspective",
+   "verdict": "unclear",
+   "why": "A canonical systems textbook, but whether it sits in the two source categories is not stated. Systems readers will type it."
+  },
+  {
+   "guess": "Operating System Concepts",
+   "verdict": "unclear",
+   "why": "The proposal lists an OS book (Design and Implementation) but does not say whether other OS textbooks count."
+  },
+  {
+   "guess": "Modern Operating Systems",
+   "verdict": "unclear",
+   "why": "Same as Operating System Concepts: an OS textbook whose category membership is not stated."
+  },
+  {
+   "guess": "Computer Organization and Design",
+   "verdict": "unclear",
+   "why": "The proposal lists Computer Architecture: A Quantitative Approach but does not say whether hardware and architecture textbooks count as CS."
+  },
+  {
+   "guess": "Artificial Intelligence: A Modern Approach",
+   "verdict": "scope-out",
+   "why": "A standard CS textbook that students will type. It likely sits in an AI books category outside the mined categories, so the scope would turn it away."
+  },
+  {
+   "guess": "Code: The Hidden Language of Computer Hardware and Software",
+   "verdict": "scope-out",
+   "why": "A famous popular computing book that players read as a CS book. It is probably outside the mined categories."
+  },
+  {
+   "guess": "The Cuckoo's Egg",
+   "verdict": "scope-out",
+   "why": "A hobbyist reading allows it as a famous tech book, but it is a security and true-crime narrative outside the CS and programming categories."
+  },
+  {
+   "guess": "Hackers: Heroes of the Computer Revolution",
+   "verdict": "scope-out",
+   "why": "Computing-history and hacker-culture nonfiction would be rejected, though the 'classic computer science book' prompt allows it."
+  },
+  {
+   "guess": "The Soul of a New Machine",
+   "verdict": "scope-out",
+   "why": "Computing-business and history nonfiction that the prompt reads as a famous tech book, but the source categories do not cover it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Craft books like Clean Code, Pragmatic Programmer and Refactoring are in scope. Only Designing Data-Intensive Applications is at risk."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "K&R and the architecture book are in scope, but the other OS and systems textbooks are unclear."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "CLRS, TAOCP, SICP and the Dragon Book are covered. AI: A Modern Approach is the main gap."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Reads it as including hacker-culture and computing-history books, which the proposal's CS and programming categories exclude."
+  }
+ ],
+ "issue": "The prompt's word 'classic' and the phrase 'computer science book' invite popular-history, security, AI and systems titles that the two Wikipedia categories may not contain, while the scope text only says 'CS or programming book'.",
+ "reword": "Name a famous book about computer science or programming",
+ "rulings": [
+  "In: any published book on computer science or programming with a Wikipedia article, including textbooks (algorithms, OS, architecture, compilers, AI) and craft/practice books (Clean Code, Pragmatic Programmer, Mythical Man-Month).",
+  "In: nicknames and initialisms (Dragon Book, Wizard Book, Camel Book, K&R, CLRS, GoF) as aliases, with volume, edition and subtitle variants accepted.",
+  "Decide explicitly on popular computing nonfiction (Hackers, Soul of a New Machine, The Cuckoo's Egg, Code): recommend In if it has a Wikipedia article and is primarily about computing.",
+  "Out: fiction (Neuromancer, Snow Crash), and biographies or histories of people (The Innovators, Turing biographies) unless they are in the in-scope categories.",
+  "'Classic' does not gate membership. Notable modern books without a Wikipedia article (Designing Data-Intensive Applications) are In only if a stated exception adds them; otherwise Out."
+ ]
+}

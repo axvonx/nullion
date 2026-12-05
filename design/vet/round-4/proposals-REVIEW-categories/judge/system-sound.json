@@ -1,0 +1,131 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "beep",
+   "verdict": "unclear",
+   "why": "Generic descriptor and also 'Simple Beep' is in the tail; the spec must say whether generic sound-type words count or only proper sound names."
+  },
+  {
+   "guess": "ding",
+   "verdict": "unclear",
+   "why": "Ding is in the head list, but as a generic word and as the Windows 'Windows Ding' file; the spec must say which forms are accepted."
+  },
+  {
+   "guess": "chime",
+   "verdict": "unclear",
+   "why": "'Chimes' is in the tail and Mac startup chime in the head, but bare 'chime' as a generic word and the Android/iOS 'Chime' tone are not ruled on."
+  },
+  {
+   "guess": "notification",
+   "verdict": "fair",
+   "why": "A category word, not the name of a sound."
+  },
+  {
+   "guess": "bell",
+   "verdict": "unclear",
+   "why": "Terminal bell / Linux 'bell' event is a sensible reading but not named; spec must rule on it."
+  },
+  {
+   "guess": "BEL",
+   "verdict": "scope-out",
+   "why": "The ASCII BEL control character is a sensible reading of 'system alert sound' for programmers, yet the proposal covers only named sound files."
+  },
+  {
+   "guess": "\\a",
+   "verdict": "scope-out",
+   "why": "Escape for BEL; the programmer reading allows it, but the scope is file names and would reject it."
+  },
+  {
+   "guess": "POST beep",
+   "verdict": "scope-out",
+   "why": "BIOS/PC-speaker beep is a sensible hardware reading of 'system alert sound' that the OS sound-file scope turns away."
+  },
+  {
+   "guess": "system bell",
+   "verdict": "scope-out",
+   "why": "Generic terminal/system bell reading; not a named sound file."
+  },
+  {
+   "guess": "buzzer",
+   "verdict": "fair",
+   "why": "Generic descriptor, not a system alert name in any OS list."
+  },
+  {
+   "guess": "Windows error sound",
+   "verdict": "unclear",
+   "why": "A description rather than a name; the spec must say whether Windows event names (Critical Stop, Exclamation, Asterisk, Default Beep) are accepted."
+  },
+  {
+   "guess": "Hero",
+   "verdict": "unclear",
+   "why": "Hero is in the tail, so accepted only if the tail is fully enumerated; the draft lists omit macOS Blow, Morse and Pop, which players will type."
+  },
+  {
+   "guess": "Glass",
+   "verdict": "unclear",
+   "why": "In the tail, so fine as is, but note the tail is a draft from memory and must be verified against /System/Library/Sounds."
+  },
+  {
+   "guess": "Tri-tone",
+   "verdict": "scope-out",
+   "why": "The iOS/Android default tones are a sensible reading of 'system alert sound' (mobile) but the source covers only macOS, Windows and classic Mac OS."
+  },
+  {
+   "guess": "Pixie Dust",
+   "verdict": "scope-out",
+   "why": "Android notification tone; same mobile scope gap."
+  },
+  {
+   "guess": "dialog-error",
+   "verdict": "scope-out",
+   "why": "Linux freedesktop sound theme event name; a sensible reading but not in the source list."
+  },
+  {
+   "guess": "Blow",
+   "verdict": "scope-out",
+   "why": "A real macOS alert file missing from the draft tail; the player would feel cheated."
+  },
+  {
+   "guess": "Morse",
+   "verdict": "scope-out",
+   "why": "A real macOS alert file missing from the draft tail."
+  },
+  {
+   "guess": "Pop",
+   "verdict": "scope-out",
+   "why": "A real macOS alert file missing from the draft tail."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes Android/iOS and generic notification words; the proposal is limited to desktop OS named sounds."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "different",
+   "note": "Thinks of BIOS/POST beep and terminal BEL, a hardware/control-signal question, not named sound files."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "different",
+   "note": "Leans to generic 'beep'/'bell'/BEL, not proper sound names."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Mostly matches named OS sounds (Glass, Hero, Sosumi, Ping) but also types descriptions like 'Windows error sound' and startup chimes."
+  }
+ ],
+ "issue": "The prompt 'Name a system alert sound' is open to generic terms (beep, bell, BEL, POST beep) and mobile/Linux sounds, while the proposal only accepts named sound files from macOS, Windows and classic Mac OS.",
+ "reword": "Name a built-in alert sound shipped with macOS, Mac OS or Windows (e.g. a sound's file or scheme name)",
+ "rulings": [
+  "In: file names in macOS /System/Library/Sounds (complete list incl. Blow, Morse, Pop), classic Mac OS alert sounds (e.g. Sosumi, Quack, Wild Eep), and Windows Media sound names per version (e.g. The Microsoft Sound, tada, Ding, Chord).",
+  "Out: generic descriptors (beep, bell, chime, buzz, notification) and the ASCII BEL / \\a / terminal bell, unless the word is itself an official sound name (e.g. 'Simple Beep', 'Chimes').",
+  "Out: BIOS/PC-speaker POST beep codes and console startup sounds; Android, iOS and Linux freedesktop sound names (Tri-tone, Pixie Dust, dialog-error) unless the spec adds those platforms.",
+  "In: Windows event/scheme labels (Critical Stop, Exclamation, Asterisk, Default Beep) only if the spec decides to accept them; otherwise state them Out.",
+  "Matching: accept case-insensitive names with or without the file extension and with 'the' omitted (The Microsoft Sound), and singular/plural variants (Chime/Chimes)."
+ ]
+}

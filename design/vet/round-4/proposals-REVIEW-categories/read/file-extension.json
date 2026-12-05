@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a file extension",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it means any common file suffix like those seen in web and app projects, so they start with web and code types and then widen to general formats.",
+   "answers": [
+    ".js",
+    ".html",
+    ".json",
+    ".css",
+    ".py",
+    ".png"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They take it as any filename suffix, but lean toward systems, build and binary types such as source, object and firmware files.",
+   "answers": [
+    ".c",
+    ".h",
+    ".so",
+    ".bin",
+    ".elf",
+    ".o"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They read it as the classic canonical file extensions from courses and textbooks, favouring well-known documents, source and executables.",
+   "answers": [
+    ".txt",
+    ".exe",
+    ".java",
+    ".pdf",
+    ".cpp",
+    ".zip"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They read it as everyday file types they meet with games, media and downloads, so they think of media, archives, installers and mods.",
+   "answers": [
+    ".exe",
+    ".zip",
+    ".mp3",
+    ".jpg",
+    ".iso",
+    ".mp4"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Browser or editor extension (add-on/plugin), e.g. uBlock Origin, Chrome extension, VS Code extension",
+  "PHP extension or language extension module (e.g. mysqli, cURL), or a file extension in a language-specific sense",
+  "Phone number extension (telephony)",
+  "Protocol or standard extension (e.g. TLS extension, X.509 extension, HTTP extension, ARM instruction set extension like SSE/AVX/NEON)",
+  "Extension method (C#/Kotlin/Swift language feature)",
+  "Hardware extension or expansion (extension card, extension cable)",
+  "Only the answer without the leading dot (e.g. 'txt', 'png') versus with it; same reading but different spelling",
+  "Only well-known/common extensions versus any extension ever registered, including obscure ones"
+ ]
+}

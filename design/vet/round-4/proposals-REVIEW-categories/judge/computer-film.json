@@ -1,0 +1,41 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Black Mirror",
+   "verdict": "unclear",
+   "why": "It is a tech-themed anthology about technology and society, not computers or hacking as a central subject. The proposal does not say whether anthologies or general-tech shows count, and the tail omits it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "All six guesses are in the head or tail; the reading is mainstream computing, hacking and tech-culture titles."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "All six guesses are accepted, including cult and history picks like Halt and Catch Fire and Pirates of Silicon Valley."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Biopics and history of computing (The Imitation Game) are in the tail, so all six guesses land."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Reads it as including AI and sci-fi and anthology tech shows. Ex Machina is accepted, but Black Mirror is not, and Her, Westworld, 2001 and Terminator would be similar disputes."
+  }
+ ],
+ "issue": "\"About computers\" is ambiguous at the edges: AI and sci-fi, anthology tech shows, tech-founder biopics, documentaries and animation are not ruled on, and Ex Machina's inclusion implies AI-centred films count, which conflicts with the fictional-computer category.",
+ "reword": "Name a film or TV series centered on computers, hacking, or the tech industry",
+ "rulings": [
+  "In: fiction, biopics and series where computers, hacking, or the tech industry/history is the central subject (WarGames, Mr. Robot, Silicon Valley, The Social Network, The Imitation Game).",
+  "In: films where a computer or AI is the central plot driver (Tron, Colossus: The Forbin Project, Ex Machina). Decide explicitly whether 2001, Terminator, Her and Westworld are in, and share them with fictional-computer only if so.",
+  "Out unless decided otherwise: anthologies and shows about technology's social effects rather than computers themselves (Black Mirror); computers merely appearing in the plot (Unfriended, Searching, Disconnect).",
+  "Decide documentaries (Citizenfour, We Are Legion) and animation or anime (Ghost in the Shell, ReBoot): state In or Out.",
+  "In: sitcoms set around computing work (The IT Crowd, Silicon Valley); Out: The Big Bang Theory, which is about scientists, unless ruled otherwise."
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a coherent web category, but 'UI library' invites desktop and embedded toolkits and makes players reject banked state stores and meta-frameworks. Saying 'web front-end library or framework' fixes both and removes nothing; it also keeps Blazor, which a 'JavaScript' wording would exclude.",
+ "prompt": "Name a web front-end library or framework",
+ "scope_in": [
+  "Any named library or framework used to build web front-ends that run in the browser, including view layers, component kits, styling libraries, state-management stores (Redux, Pinia), and meta-frameworks or site generators (Next.js, Gatsby, Remix), current or historical.",
+  "Browser-side frameworks written in languages other than JavaScript count when they build web front-ends (Blazor)."
+ ],
+ "scope_out": [
+  "Native desktop, mobile, embedded or game GUI toolkits (Qt, GTK, wxWidgets, Swing, JavaFX, LVGL, Dear ImGui, SwiftUI, Flutter).",
+  "Front-end build tooling, bundlers and dev servers, even when marketed as front-end tools (Vite, Webpack, Parcel, esbuild, Babel).",
+  "Back-end web frameworks (Django, Rails, Express, Laravel)."
+ ],
+ "remove": []
+}

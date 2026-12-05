@@ -1,0 +1,86 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Dilbert",
+   "verdict": "unclear",
+   "why": "Proposal's risks line flags print comics with web versions as needing a rule but gives none; Dilbert is typed by 3 of 4 players and is arguably a web-distributed strip with a tech-workplace theme."
+  },
+  {
+   "guess": "The Oatmeal",
+   "verdict": "unclear",
+   "why": "Plausibly in the Wikipedia list, but not in the draft head or tail; the proposal does not say whether non-computing webcomics are accepted, and the bank may omit it if sampling is from the drafts."
+  },
+  {
+   "guess": "PhD Comics",
+   "verdict": "unclear",
+   "why": "Academic-humor webcomic typed by the CS student; likely in Wikipedia's list but not in the drafts, and no rule on whether the full ~300 list or only a curated geek subset counts."
+  },
+  {
+   "guess": "Abstruse Goose",
+   "verdict": "unclear",
+   "why": "Science/CS-themed webcomic missing from the drafts; accepted only if the bank is the full Wikipedia list rather than a curated sample."
+  },
+  {
+   "guess": "VG Cats",
+   "verdict": "unclear",
+   "why": "Gaming webcomic typed by the gamer; not in drafts, and the proposal does not say whether gaming-themed comics count as in-scope."
+  },
+  {
+   "guess": "Geek and Poke",
+   "verdict": "unclear",
+   "why": "Squarely computing-themed (named in one alternate reading) yet absent from head and tail; only accepted if the bank is exhaustive."
+  },
+  {
+   "guess": "Garfield",
+   "verdict": "scope-out",
+   "why": "A sensible reading (comic strips that also appear on the web) includes it, but the proposal's webcomic scope (web-native, per the Wikipedia list) would turn it away; same for Calvin and Hobbes."
+  },
+  {
+   "guess": "Randall Munroe",
+   "verdict": "fair",
+   "why": "Names a creator, not a title; the prompt asks for a webcomic."
+  },
+  {
+   "guess": "Webtoon",
+   "verdict": "fair",
+   "why": "A platform, not a webcomic title; outside the sensible reading of the prompt, though a ruling should state that platforms are out."
+  },
+  {
+   "guess": "Hyperbole and a Half",
+   "verdict": "unclear",
+   "why": "Non-geek webcomic/blog; the proposal does not say whether general-interest webcomics count, and it is not in the drafts."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Expects tech humor first but also accepts general webcomics and print strips like Dilbert; the proposal as drafted is a broad webcomic list with no rule on print strips."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as geeky/tech-humor webcomics only; the proposal accepts any webcomic (Homestuck, Goats, Hark! A Vagrant) with no tech filter."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Expects tech- or science-themed comics cited in lectures (PhD Comics, Abstruse Goose); the proposal is broader in theme and its drafts omit those titles."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Reads it as any popular webcomic leaning geek and gaming, which is close to the proposal's head and tail mix (Penny Arcade, Homestuck, PvP, Order of the Stick)."
+  }
+ ],
+ "issue": "The prompt reads as geek/tech webcomics to most players while the proposal accepts any webcomic on Wikipedia's list, and it leaves print-strip-with-web-version cases (Dilbert) and general-interest webcomics unruled.",
+ "reword": "Name a webcomic (a comic first published on the web), any genre",
+ "rulings": [
+  "In: any title in Wikipedia's 'List of webcomics' and category regardless of genre, tech-themed or not (The Oatmeal, Hyperbole and a Half, PhD Comics, Abstruse Goose, VG Cats, Geek and Poke).",
+  "In: Dilbert, since it is widely read on the web and typed by most players; Out: other newspaper-first strips (Garfield, Calvin and Hobbes, Peanuts), or decide explicitly and state it.",
+  "Out: creators and artists (Randall Munroe, Matthew Inman); the answer must be a comic title.",
+  "Out: platforms, hosts and engines (Webtoon, Tapas, Smackjeeves, ComicPress); individual series hosted on them are In.",
+  "Accept common variants: 'Cyanide and Happiness' for 'Cyanide & Happiness', 'xkcd' in any case, 'Order of the Stick' without 'The', and 'Ctrl+Alt+Del' / 'Control Alt Delete'."
+ ]
+}

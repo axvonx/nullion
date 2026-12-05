@@ -1,0 +1,11 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is coherent, but 'timekeeping bug' invites time-zone, DST and hardware-clock readings. Naming the kinds of bug and the exclusions in the prompt fixes that; the gamer's 'it hasn't broken anything yet' objections are wrong, so no trim is needed.",
+ "prompt": "Name a date or time software bug (rollovers, leap days/seconds; not time zones or DST)",
+ "scope_in": [],
+ "scope_out": [
+  "Game clock-change exploits such as Animal Crossing time travel, where the player sets the clock and the software behaves as designed."
+ ],
+ "remove": []
+}

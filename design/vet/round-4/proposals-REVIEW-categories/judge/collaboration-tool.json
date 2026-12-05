@@ -1,0 +1,81 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Jira",
+   "verdict": "scope-out",
+   "why": "Most-typed answer for every technical player; the proposal names it only as a bug-tracker overlap risk and does not list it, yet it is a mainstream project management tool."
+  },
+  {
+   "guess": "Linear",
+   "verdict": "scope-out",
+   "why": "Modern project and issue tracking tool in the same class as Asana and Trello; absent from head and tail."
+  },
+  {
+   "guess": "Redmine",
+   "verdict": "scope-out",
+   "why": "Classic open-source project management web app; a sensible reading includes it but the list does not."
+  },
+  {
+   "guess": "GitHub",
+   "verdict": "unclear",
+   "why": "Code hosting, though it has Projects and Issues; the proposal does not rule on version-control hosts."
+  },
+  {
+   "guess": "GitLab",
+   "verdict": "unclear",
+   "why": "Same as GitHub: code host with built-in issue boards; the scope spec must rule."
+  },
+  {
+   "guess": "Bugzilla",
+   "verdict": "unclear",
+   "why": "Pure bug tracker; the proposal flags a bug-tracker overlap but does not say whether such tools are in or out."
+  },
+  {
+   "guess": "Confluence",
+   "verdict": "unclear",
+   "why": "Team wiki and collaboration tool; the proposal flags wiki overlap without a ruling."
+  },
+  {
+   "guess": "Discord",
+   "verdict": "unclear",
+   "why": "Chat and community tool; the proposal does not say whether pure chat apps outside the work context count."
+  },
+  {
+   "guess": "Google Docs",
+   "verdict": "fair",
+   "why": "A document editor, not project management or a team collaboration platform in the intended sense; it only fits the widest shared-document reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "different",
+   "note": "Reads it as issue trackers, boards and sprint tools, which centres on Jira, Linear and GitHub, mostly outside the listed answers."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "different",
+   "note": "Reads it as issue trackers and version-control hosting (Jira, GitLab, Bugzilla, Redmine), not general business PM or collaboration software."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Task boards and classic scheduling tools such as MS Project, Trello and Asana fit; Jira and GitHub are the gaps."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes chat and community tools such as Discord and Slack, and shared docs, beyond dedicated PM tools."
+  }
+ ],
+ "issue": "The proposal mixes project management with chat and collaboration but omits Jira, Linear and Redmine and does not rule on issue trackers, code hosts, wikis or chat, so the most common guesses would be turned away.",
+ "reword": "Name a project management or team task-tracking tool (e.g. a task board, issue tracker or team workspace)",
+ "rulings": [
+  "In: dedicated project management and task-board tools, including issue trackers used as PM (Jira, Linear, Redmine, Trello, Asana, Monday.com, ClickUp, Basecamp, Microsoft Project).",
+  "In: team workspace and collaboration suites (Notion, Microsoft Teams, Slack, Confluence, Airtable, Smartsheet), including defunct ones (Google Wave, HipChat, Lotus Notes).",
+  "Out: code hosts and version control (GitHub, GitLab, Git) unless the answer is their PM product, and pure bug trackers (Bugzilla) go to the bug-tracker category.",
+  "Out: general chat or voice apps (Discord, Zoom), document editors (Google Docs) and non-software methods (Scrum, Kanban, whiteboards).",
+  "Decide the Slack and Teams overlap with instant-messenger: accept them here but state the double-tag explicitly."
+ ]
+}

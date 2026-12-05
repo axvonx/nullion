@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Ethernet",
+   "verdict": "unclear",
+   "why": "Three of four players type it; it is a wired LAN/link technology and also used for access (Metro Ethernet, FTTH Ethernet). The proposal's head, tail and source list do not say whether it counts."
+  },
+  {
+   "guess": "4G",
+   "verdict": "scope-out",
+   "why": "Tail lists LTE and 5G, but 4G is the name most players type. A sensible reading includes it and the proposal does not list it; it needs an explicit alias or entry along with 3G."
+  },
+  {
+   "guess": "Fiber",
+   "verdict": "unclear",
+   "why": "Head says 'fibre' (UK spelling) and tail says FTTH. Spelling variants and the FTTH/FTTP/fiber-to-the-home equivalence must be stated or players are turned away."
+  },
+  {
+   "guess": "WiFi",
+   "verdict": "unclear",
+   "why": "Head has Wi-Fi, but the risks note overlap with ieee-802-standard; the spelling variants WiFi/Wi Fi/WLAN need aliases, and the cross-tag must not remove it from this category."
+  },
+  {
+   "guess": "Satellite",
+   "verdict": "unclear",
+   "why": "Listed in the tail, so probably accepted. Included only because the generic term and the brand Starlink are both listed; VSAT, Viasat and HughesNet are not covered."
+  },
+  {
+   "guess": "Cable",
+   "verdict": "unclear",
+   "why": "Head has 'cable', but 'cable' vs 'cable internet' vs 'cable modem' vs DOCSIS needs an alias rule. Players mean the same thing."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes consumer connection types such as Ethernet and 4G that the proposal does not list explicitly."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Link-layer and last-mile access technologies line up with the proposal's DSL, DOCSIS, ISDN and LTE. Ethernet is the open question."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Residential access types (DSL, cable, FTTH, dial-up, wireless) are all in the head or tail. Ethernet is the open question."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Thinks of what connection you have at home or on the go, including brand-level Starlink and generic satellite and 5G. The proposal accepts these but mixes brands with technologies."
+  }
+ ],
+ "issue": "The scope mixes technologies (DSL), brands/projects (Starlink, Project Loon) and generations (4G, 5G) without ruling on Ethernet, 4G/3G, or spelling aliases that most players will type.",
+ "reword": "Name a technology used to connect to the internet (e.g. dial-up, DSL, fibre, 5G)",
+ "rulings": [
+  "In: last-mile and mobile access technologies (dial-up, ISDN, DSL variants, cable/DOCSIS, fibre/FTTx, satellite, fixed wireless, WiMAX, 3G/4G/5G/LTE) and Wi-Fi as an access method.",
+  "In: aliases and spelling variants (fiber/fibre, WiFi/Wi-Fi/WLAN, cable internet, 4G = LTE, FTTH/FTTP/fiber to the home).",
+  "Decide on Ethernet: recommend In, as it is how most wired users connect, with Out for generic LAN-only variants such as Fast Ethernet speeds and cabling categories.",
+  "In: consumer satellite service brands that are themselves an access technology (Starlink, Project Loon, Ricochet); Out: ISPs and carriers (Comcast, Verizon, BT).",
+  "Out: software/protocols (PPPoE, DHCP, VPN, Tor), devices (modem, router, smartphone), and generic speed classes (broadband, narrowband)."
+ ]
+}

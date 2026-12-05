@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "AirDrop",
+   "verdict": "unclear",
+   "why": "Apple's proprietary wireless file-transfer feature (built on Bluetooth LE and Wi-Fi), not a standard; the proposal does not say whether brands/products count."
+  },
+  {
+   "guess": "802.11",
+   "verdict": "unclear",
+   "why": "The IEEE standard behind Wi-Fi; the proposal lists Wi-Fi but does not say whether the IEEE number or variants (802.11ac, 802.15.4) are accepted as aliases or separate answers."
+  },
+  {
+   "guess": "2.4GHz",
+   "verdict": "fair",
+   "why": "A frequency band, not a named technology; outside every sensible reading of a named wireless technology."
+  },
+  {
+   "guess": "WiFi",
+   "verdict": "unclear",
+   "why": "Spelling variant of Wi-Fi; the proposal does not state that punctuation and spacing variants (WiFi, Wi Fi) are normalized."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Expects common connectivity standards excluding 4G/5G; only AirDrop (a product) falls outside."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Short-range and low-power protocols such as Zigbee, LoRa and Thread are all in the proposed head and tail."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks in IEEE standards such as 802.11 and 802.15, which the proposal does not clearly accept, while WiMAX and RFID are in the tail."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes wireless links and bands such as 2.4GHz beyond named networking standards; Bluetooth, Wi-Fi, NFC, Zigbee and Z-Wave are in the list."
+  }
+ ],
+ "issue": "The prompt says 'wireless technology' but the bank is named standards and protocols, so the boundary with brands (AirDrop, AirPlay, Miracast), IEEE numbers, bands, LPWAN (NB-IoT, LTE-M), satellite, and broadcast radio is undefined, and the list mixes non-radio (IrDA, Li-Fi) and power transfer (Qi) without saying so.",
+ "reword": "Name a wireless standard or protocol (not cellular, not broadcast radio)",
+ "rulings": [
+  "In: named short- and long-range wireless data standards and protocols, including non-radio (IrDA, Li-Fi), RFID/NFC, Qi, and LPWAN such as LoRa and Sigfox; accept spelling variants (WiFi, Wi Fi).",
+  "In: IEEE designations (802.11, 802.15.4) as aliases of Wi-Fi/Zigbee-family answers; Out: 802.11 sub-variants and Wi-Fi generations (802.11ac, Wi-Fi 6) as separate answers.",
+  "Out: vendor features and brands (AirDrop, AirPlay, Chromecast, Miracast), frequency bands (2.4GHz), and generic media (radio, TV, AM/FM).",
+  "Out: cellular including 3GPP IoT (NB-IoT, LTE-M, 4G, 5G); also Out: satellite, GPS and services like Starlink.",
+  "Decide explicitly: Qi and wireless peripheral dongles (Logitech Unifying); recommend Qi In and generic dongles Out."
+ ]
+}

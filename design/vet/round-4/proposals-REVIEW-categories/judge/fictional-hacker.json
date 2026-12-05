@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Dade Murphy",
+   "verdict": "scope-out",
+   "why": "Zero Cool's real name in Hackers (1995). The proposal lists only the handle, so players typing the civil name would be turned away."
+  },
+  {
+   "guess": "Mr. Robot",
+   "verdict": "unclear",
+   "why": "It is the show title, but also the name of a character in the show (Elliot's father-figure alter ego, played by Christian Slater). The proposal doesn't say which counts."
+  },
+  {
+   "guess": "Aiden Pearce",
+   "verdict": "unclear",
+   "why": "Watch Dogs' protagonist is a sensible hacker answer, but the proposal never says whether video-game characters count, and its sources are film/TV/book lists."
+  },
+  {
+   "guess": "Lain",
+   "verdict": "unclear",
+   "why": "Serial Experiments Lain is anime, which the 'tail' rationale mentions, but Lain isn't listed and the proposal doesn't say whether she is a hacker in scope."
+  },
+  {
+   "guess": "Watch Dogs",
+   "verdict": "fair",
+   "why": "A game title, not a character, so it is outside every sensible reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Hacker-or-programmer from film, TV or books lines up with the proposal; their guesses are all in the head list."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Same scope. Only Dade Murphy (the civil name for Zero Cool) falls outside as written."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Includes cyberpunk literature, which the proposal covers via Case and Lisbeth Salander."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Widens to game characters and leans on 'hacker' over 'programmer'; the proposal is silent on games, and a title (Watch Dogs) was typed as an answer."
+  }
+ ],
+ "issue": "The scope doesn't say whether video-game characters, civil names versus handles, or AIs and programs count, so players' sensible guesses could be rejected.",
+ "reword": "Name a fictional hacker or programmer (a character from any film, TV show, book, anime or game)",
+ "rulings": [
+  "In: a character's real name and hacker handle are the same answer (Dade Murphy = Zero Cool, Elliot Alderson = Mr. Robot as Elliot's alias).",
+  "In: video-game and anime hackers (Aiden Pearce, Lain) alongside film, TV and book characters, or state explicitly that games are Out.",
+  "In: both intruders and employed programmers (Neo, Hendricks, Gilfoyle, Moss); Out: characters who only use a computer without hacking or coding, with a stated rule for borderline cases like Tony Stark.",
+  "Out: fictional AIs, programs and computers (HAL, Skynet, Clu), which belong to the fictional-computer prompt.",
+  "Out: show or film titles (Mr. Robot as the show, Hackers, WarGames, Watch Dogs), real-life hackers, and actors."
+ ]
+}

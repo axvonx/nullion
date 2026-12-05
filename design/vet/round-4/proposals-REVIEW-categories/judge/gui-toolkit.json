@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "React",
+   "verdict": "fair",
+   "why": "Web UI library, not a desktop/native toolkit; proposal explicitly defers it to frontend-ui-library."
+  },
+  {
+   "guess": "Tailwind",
+   "verdict": "fair",
+   "why": "CSS utility framework, not a GUI toolkit under any sensible reading."
+  },
+  {
+   "guess": "Electron",
+   "verdict": "unclear",
+   "why": "Desktop app framework wrapping web UI; sensible readings include it as a desktop UI framework but it is not a widget toolkit. Scope must rule."
+  },
+  {
+   "guess": "Flutter",
+   "verdict": "unclear",
+   "why": "Listed in the tail, but the risks line says 'native or desktop UI toolkit' and Flutter is cross-platform with its own rendering, so the Accepts wording could turn it away. Scope must confirm."
+  },
+  {
+   "guess": "LVGL",
+   "verdict": "unclear",
+   "why": "Embedded GUI library that is a real widget toolkit but absent from the head and tail; the scope must say whether embedded toolkits count."
+  },
+  {
+   "guess": "Unity",
+   "verdict": "fair",
+   "why": "Game engine, not a GUI toolkit; only Unity UI would fit a game-UI reading the proposal does not include."
+  },
+  {
+   "guess": "KDE",
+   "verdict": "scope-out",
+   "why": "A desktop environment, not a toolkit, but gamers will type it. Strictly it is wrong; the prompt should make clear toolkits only, or the scope must state the ruling (KDE Frameworks is arguably Qt-based)."
+  },
+  {
+   "guess": "PyQt",
+   "verdict": "unclear",
+   "why": "Python binding of Qt; the proposal does not say whether language bindings count as the toolkit."
+  },
+  {
+   "guess": "Kivy",
+   "verdict": "unclear",
+   "why": "A real Python GUI toolkit not listed; the tail is not exhaustive, so the scope must say that any real desktop toolkit counts."
+  },
+  {
+   "guess": "UIKit",
+   "verdict": "unclear",
+   "why": "Apple's iOS native UI toolkit; the proposal covers desktop, so mobile native toolkits are not ruled on."
+  },
+  {
+   "guess": "Win32",
+   "verdict": "unclear",
+   "why": "The native Windows UI API; the proposal lists MFC and WPF but does not say whether the raw OS API counts."
+  },
+  {
+   "guess": "ncurses",
+   "verdict": "unclear",
+   "why": "A terminal UI toolkit; the proposal does not say whether text UIs count."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Would include web and mobile frameworks (React, Tailwind, Electron) that the proposal defers to frontend-ui-library; the Qt, GTK and Flutter guesses fit."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Expects native C/C++ and embedded libraries; most guesses match the proposal, but LVGL is unaddressed."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Classic desktop and language-bundled toolkits (Swing, Tkinter, AWT, JavaFX), all of which the proposal accepts."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Mixes toolkits (Qt, GTK, Tkinter) with desktop environments (KDE), engines (Unity) and Electron, which the proposal does not accept."
+  }
+ ],
+ "issue": "The word 'toolkit' is ambiguous between desktop widget toolkits, cross-platform app frameworks, web UI libraries and desktop environments, and the proposal's scope leaves Flutter, Electron, embedded, terminal and binding cases unruled.",
+ "reword": "Name a desktop GUI widget toolkit (a library for building windowed app interfaces)",
+ "rulings": [
+  "In: native and cross-platform desktop widget toolkits, including retro ones (Qt, GTK, Motif, Intuition) and language-bundled ones (Swing, Tkinter, AWT).",
+  "In: OS-vendor UI frameworks (Win32, WPF, Cocoa, MFC) and cross-platform app toolkits with their own rendering (Flutter, Avalonia, JavaFX); mobile-only toolkits (UIKit, Jetpack Compose) are out unless they run on desktop.",
+  "In: language bindings (PyQt, PySide, wxPython) count as their parent toolkit; the bank should accept Kivy, LVGL and other real toolkits not on the list.",
+  "Out: web UI libraries and CSS frameworks (React, Bootstrap, Tailwind), game engines, and desktop environments or window managers (KDE, GNOME, Xfce).",
+  "Decide explicitly on Electron and terminal UI libraries (ncurses, Textual); recommend Electron out as a web-runtime shell and terminal toolkits out, to be covered by a separate category."
+ ]
+}

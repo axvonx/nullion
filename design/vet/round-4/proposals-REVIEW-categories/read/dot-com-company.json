@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a dot-com bubble company",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any company that was part of the late-1990s internet boom and crash, mostly well-known web startups and portals, including ones that survived.",
+   "answers": [
+    "pets.com",
+    "amazon",
+    "webvan",
+    "aol",
+    "yahoo",
+    "ebay"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a company from the 1990s-2000 tech bubble, and they widen it to include infrastructure, networking and telecom firms as well as web startups.",
+   "answers": [
+    "cisco",
+    "pets.com",
+    "sun microsystems",
+    "lucent",
+    "worldcom",
+    "netscape"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a company that is a canonical example in accounts of the dot-com bubble and crash, with the famous failures first, and they narrow it to ones that collapsed.",
+   "answers": [
+    "pets.com",
+    "webvan",
+    "amazon",
+    "netscape",
+    "aol",
+    "boo.com"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a well-known internet company from around 2000 that boomed and went bust, and they narrow it to consumer-facing brands they have heard of.",
+   "answers": [
+    "pets.com",
+    "aol",
+    "yahoo",
+    "napster",
+    "myspace",
+    "netscape"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only companies that failed or went bankrupt during the crash, excluding survivors like Amazon, eBay and Yahoo",
+  "Only companies founded during the boom, excluding established firms like Cisco, Microsoft and Sun",
+  "Only companies that went through an IPO during the bubble",
+  "Wider: any tech or telecom company inflated by the bubble, including infrastructure and telecom firms like Global Crossing, Lucent and WorldCom",
+  "Narrower: only companies with a .com in their name, such as pets.com, Amazon.com and eToys.com",
+  "Companies that were later acquired or absorbed, such as Excite@Home, Netscape and GeoCities",
+  "Famous flops specifically, such as Webvan, Boo.com, Kozmo.com and Pets.com",
+  "Companies from the dot-com era in general, without regard to whether they were part of the bubble or the crash, such as Google and Napster",
+  "Players may take it as asking for people or products associated with those companies rather than the companies themselves",
+  "Players may read 'bubble' as a general market bubble and also offer companies from other bubbles, such as crypto or AI"
+ ]
+}

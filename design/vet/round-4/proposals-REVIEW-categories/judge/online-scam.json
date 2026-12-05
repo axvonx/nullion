@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "ransomware",
+   "verdict": "unclear",
+   "why": "Malware extortion, not a con, but the wide reading and 3 of 4 players reach for it; the proposal only flags malware-type overlap without ruling."
+  },
+  {
+   "guess": "fake website",
+   "verdict": "unclear",
+   "why": "A delivery method rather than a named scam type; the proposal does not say whether it aliases to phishing or is rejected."
+  },
+  {
+   "guess": "nigerian prince",
+   "verdict": "unclear",
+   "why": "Everyday name for the 419 scam / advance-fee fraud; the proposal lists those but does not state the alias."
+  },
+  {
+   "guess": "pharming",
+   "verdict": "scope-out",
+   "why": "A textbook-listed fraud/social-engineering attack (DNS redirection to fake sites) that technical and student readings include; absent from the head and tail."
+  },
+  {
+   "guess": "man in the middle",
+   "verdict": "fair",
+   "why": "An interception attack technique, not a scam; only the 'any attack' reading includes it."
+  },
+  {
+   "guess": "social engineering",
+   "verdict": "fair",
+   "why": "The umbrella category that scams belong to, not a type of scam."
+  },
+  {
+   "guess": "fake giveaway",
+   "verdict": "scope-out",
+   "why": "A common social-media and gaming scam that the consumer, social and game readings include; the proposal has no giveaway scam entry."
+  },
+  {
+   "guess": "free robux",
+   "verdict": "unclear",
+   "why": "A specific instance of the fake giveaway scam rather than a type; the proposal does not say whether game-specific instances or brand names are accepted."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any deception online, so adds ransomware and fake website beyond the scam list."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Leans to technical attacks (pharming, man in the middle, ransomware) that go past consumer scams, though phishing, spear phishing and vishing match."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Gives formal security-course terms; most are accepted, but pharming and social engineering are not."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Adds game and social-media cons (fake giveaway, free robux) beyond the proposal; romance, tech support and nigerian prince match or alias."
+  }
+ ],
+ "issue": "The prompt invites technical attacks (ransomware, pharming, man in the middle) and game/social giveaway cons that the proposal's scope neither accepts nor explicitly rejects.",
+ "reword": "Name a type of online scam or con (a trick played on a person, not malware)",
+ "rulings": [
+  "In: pharming and fake/giveaway scams (fake giveaway, giveaway scam) as named scam types; add them to the bank.",
+  "In (aliases): nigerian prince, nigerian scam and 419 email scam accepted as 419 scam / advance-fee fraud; fake website, spoofing and fake login page accepted as phishing variants only if the bank states them.",
+  "Out: malware and pure attacks (ransomware, man in the middle, DDoS, hacking); ransomware stays in malware-type.",
+  "Out: umbrella terms (social engineering, internet fraud, cybercrime) and specific instances or brand names (free robux, a named exchange); accept an instance only if listed as an alias of a type.",
+  "In: phishing and its variants (spear phishing, whaling, vishing, smishing, quishing) live in this category, and web-attack must not claim them."
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a file manager",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a GUI or terminal program for browsing and managing files, the kind they use daily on their OS or in their editor.",
+   "answers": [
+    "Finder",
+    "File Explorer",
+    "Nautilus",
+    "Midnight Commander",
+    "ranger",
+    "Dolphin"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a program that browses and manipulates files on a filesystem, with a bias toward Linux and terminal tools, though they might count shell utilities.",
+   "answers": [
+    "Nautilus",
+    "Midnight Commander",
+    "ranger",
+    "Thunar",
+    "Dolphin",
+    "nnn"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a program for navigating and organizing files and directories, most likely the default one on common operating systems.",
+   "answers": [
+    "File Explorer",
+    "Windows Explorer",
+    "Finder",
+    "Nautilus",
+    "Dolphin",
+    "Midnight Commander"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an app on a PC or phone for browsing and moving files, including popular third-party Windows tools.",
+   "answers": [
+    "File Explorer",
+    "Total Commander",
+    "Files",
+    "Finder",
+    "Directory Opus",
+    "Dolphin"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only the built-in default file manager of an operating system (Explorer, Finder, Nautilus)",
+  "Only terminal or text-mode file managers (ranger, mc, nnn, vifm)",
+  "Only dual-pane orthodox file managers (Norton Commander, Total Commander, Midnight Commander, Far Manager)",
+  "Mobile file manager apps (Files by Google, Solid Explorer, ES File Explorer)",
+  "Cloud storage or file-transfer clients treated as file managers (Dropbox, Google Drive, FileZilla, WinSCP)",
+  "Historical file managers (Norton Commander, XTree, Windows File Manager, DOS Shell)",
+  "Shell commands that manage files (ls, cp, mv, rm)",
+  "Filesystem or disk-level utilities (fsck, GParted, mkfs)"
+ ]
+}

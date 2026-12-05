@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a Ruby gem",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a library packaged as a RubyGems gem, most likely a well-known one from Rails-style web development.",
+   "answers": [
+    "rails",
+    "rspec",
+    "devise",
+    "puma",
+    "sidekiq",
+    "nokogiri"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any package installable through the RubyGems 'gem' tool, leaning toward tooling and infrastructure gems rather than web frameworks.",
+   "answers": [
+    "bundler",
+    "rake",
+    "rails",
+    "rubocop",
+    "fluentd",
+    "puma"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a Ruby library distributed via RubyGems, and they would recall the common, widely taught ones first.",
+   "answers": [
+    "rails",
+    "bundler",
+    "rake",
+    "rspec",
+    "sinatra",
+    "nokogiri"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a Ruby package or tool they might have run into while installing software, since they know Ruby mainly as a language behind Rails and a few tools; they may also half-wonder if a literal gem is meant.",
+   "answers": [
+    "rails",
+    "jekyll",
+    "homebrew",
+    "metasploit",
+    "ruby gems",
+    "sinatra"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A literal gemstone or the Ruby-named gem/crystal, reading 'Ruby' as the mineral (ruby, sapphire, etc.)",
+  "The RubyGems tool itself or the gem command, rather than an individual package",
+  "Ruby gems in a game context, e.g. Ruby gems as items in Minecraft-like or Pokémon Ruby/Sapphire games",
+  "Only gems that ship with Ruby's standard or default library (e.g. json, set, csv, bigdecimal)",
+  "Only gems that are Rails-related (activerecord, actionpack, etc.)",
+  "A Ruby gem as a specific named dependency of a particular tool or app, e.g. in a Gemfile (rubocop, pry, capybara)"
+ ]
+}

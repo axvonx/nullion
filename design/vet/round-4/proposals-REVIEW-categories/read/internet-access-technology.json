@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an internet access technology",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Ways a user or device connects to the internet, mostly consumer connection types like WiFi, fiber, cellular, with a slight lean to the protocols they see in practice.",
+   "answers": [
+    "WiFi",
+    "4G",
+    "5G",
+    "Fiber",
+    "Ethernet",
+    "Cable"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Physical and link-layer access technologies that carry traffic to an ISP or network, including wired, wireless and legacy last-mile standards, not application protocols.",
+   "answers": [
+    "Ethernet",
+    "DSL",
+    "Fiber",
+    "LTE",
+    "WiFi",
+    "DOCSIS"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Textbook last-mile access network types (residential access, institutional, wireless) as listed in networking courses like Kurose and Ross.",
+   "answers": [
+    "DSL",
+    "Cable",
+    "FTTH",
+    "Ethernet",
+    "WiFi",
+    "Dial-up"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "What kind of internet connection you can have at home or on the go, the thing you'd compare for gaming latency and speed.",
+   "answers": [
+    "Fiber",
+    "Starlink",
+    "Cable",
+    "5G",
+    "WiFi",
+    "Satellite"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Ways of physically connecting to the ISP only (last-mile/broadband), so WiFi and Ethernet inside the home would not count",
+  "Wireless-only access technologies such as WiFi, 4G, 5G, WiMAX and satellite",
+  "Legacy or historical access methods such as dial-up, ISDN and DSL",
+  "Software or protocols used for getting online, such as PPPoE, DHCP, VPN, or Tor",
+  "Devices or hardware used to access the internet, such as modem, router, or smartphone",
+  "Service brands or providers, such as Starlink, Comcast, or Verizon",
+  "Generic speed or tier classes like broadband versus narrowband"
+ ]
+}

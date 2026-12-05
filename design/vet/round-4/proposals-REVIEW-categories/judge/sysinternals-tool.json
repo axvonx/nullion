@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Procdump",
+   "verdict": "unclear",
+   "why": "ProcDump is a prominent current Sysinternals tool and the draft head/tail omit it; the spec must list it (and note the Linux version) rather than leave it to the ~70 list."
+  },
+  {
+   "guess": "WinObj",
+   "verdict": "unclear",
+   "why": "Real, current Sysinternals tool not in the drafts; fine if the bank is built from the full Learn index, but the proposal does not say so."
+  },
+  {
+   "guess": "procexp",
+   "verdict": "unclear",
+   "why": "Executable-name variants (procexp, procmon, psexec, autorunsc) are not addressed; players will type them."
+  },
+  {
+   "guess": "procmon",
+   "verdict": "unclear",
+   "why": "Same executable-name shorthand issue; very common among admins and developers."
+  },
+  {
+   "guess": "ps exec",
+   "verdict": "unclear",
+   "why": "Spacing and punctuation variants are not covered by the proposal."
+  },
+  {
+   "guess": "Filemon",
+   "verdict": "scope-out",
+   "why": "Retired tool; the source cites Wikipedia for retired tools, but the proposal does not say whether they are accepted. A player who knows Filemon or Regmon would feel cheated if turned away."
+  },
+  {
+   "guess": "Regmon",
+   "verdict": "scope-out",
+   "why": "Retired predecessor of Process Monitor; a sensible reading includes it, and the proposal is silent."
+  },
+  {
+   "guess": "NewSID",
+   "verdict": "scope-out",
+   "why": "Retired (2009) but historically famous; the proposal leaves it unresolved."
+  },
+  {
+   "guess": "PsList",
+   "verdict": "unclear",
+   "why": "PsTools members are likely in the ~70 count, but the proposal lists only PsExec and PsKill; the spec should state that all PsTools members are accepted."
+  },
+  {
+   "guess": "Sysmon for Linux",
+   "verdict": "unclear",
+   "why": "Platform variants are not ruled on; it should map to Sysmon rather than count as a separate answer."
+  },
+  {
+   "guess": "Task Manager",
+   "verdict": "fair",
+   "why": "Windows built-in, not a Sysinternals tool."
+  },
+  {
+   "guess": "Resource Monitor",
+   "verdict": "fair",
+   "why": "Windows built-in, not a Sysinternals tool."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads it as any tool in the suite and types the head items plus Procdump, which the draft list lacks."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any suite utility; low-level picks like RAMMap and WinObj fit as long as the bank is the full index."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Any suite tool; Handle and VMMap are in the tail."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Any free Sysinternals utility; BgInfo and RAMMap are in the tail."
+  }
+ ],
+ "issue": "The prompt and the scope broadly agree, but the proposal does not rule on retired tools, executable-name variants, PsTools membership, or Linux ports, and the drafted head/tail omits ProcDump and WinObj.",
+ "reword": null,
+ "rulings": [
+  "In: every tool on the current Microsoft Learn Sysinternals index, including all PsTools members (PsList, PsInfo, PsLoggedOn, PsService, etc.), ProcDump and WinObj.",
+  "In: retired tools documented on Wikipedia (Filemon, Regmon, NewSID, DiskMon) as accepted answers, tiered as rare.",
+  "In: executable-name and spacing variants (procexp, procmon, psexec, 'ps exec', autorunsc) as aliases of the same tool.",
+  "In: Linux ports (ProcDump for Linux, Sysmon for Linux) as aliases of ProcDump and Sysmon, not separate answers.",
+  "Out: Windows built-ins (Task Manager, Resource Monitor) and Russinovich's non-Sysinternals work."
+ ]
+}

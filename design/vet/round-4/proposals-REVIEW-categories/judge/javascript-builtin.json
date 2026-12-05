@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "console.log",
+   "verdict": "scope-out",
+   "why": "console is a host/WHATWG Console API, not in ECMAScript, so the spec-based scope rejects it, yet every web dev and casual player considers it the canonical built-in; the proposal must rule on it."
+  },
+  {
+   "guess": "console",
+   "verdict": "scope-out",
+   "why": "Not in the ECMAScript spec; players see it as a built-in global in every runtime, so it will feel like a cheat to reject."
+  },
+  {
+   "guess": "alert",
+   "verdict": "fair",
+   "why": "Browser window method, not part of the language; the proposal explicitly excludes DOM/browser APIs."
+  },
+  {
+   "guess": "fetch",
+   "verdict": "fair",
+   "why": "Host web API, not in ECMAScript; excluded as web-api. Still, a clear message is needed."
+  },
+  {
+   "guess": "setTimeout",
+   "verdict": "unclear",
+   "why": "Not in the ECMAScript spec (HTML/Node timers), yet universally treated as a built-in global function; proposal does not say."
+  },
+  {
+   "guess": "document",
+   "verdict": "fair",
+   "why": "DOM object supplied by the browser; explicitly out as web-api."
+  },
+  {
+   "guess": "window",
+   "verdict": "fair",
+   "why": "Browser host global, out of scope as web-api."
+  },
+  {
+   "guess": "fs",
+   "verdict": "fair",
+   "why": "Node.js module, not a JavaScript language built-in; needs an import anyway."
+  },
+  {
+   "guess": "map",
+   "verdict": "unclear",
+   "why": "Lowercase method name Array.prototype.map: the proposal says methods count but does not say whether a bare method name like map, push or filter is accepted or must be qualified (Array.prototype.map)."
+  },
+  {
+   "guess": "push",
+   "verdict": "unclear",
+   "why": "Bare prototype method name; the proposal does not say if unqualified names are accepted or ambiguous across Array, Set, etc."
+  },
+  {
+   "guess": "toString",
+   "verdict": "unclear",
+   "why": "Exists on many prototypes (Object, Array, Number...); unclear whether a bare name matches or needs qualification."
+  },
+  {
+   "guess": "string",
+   "verdict": "unclear",
+   "why": "Primitive type name vs the String constructor; proposal does not say whether case-insensitive matching accepts it."
+  },
+  {
+   "guess": "typeof",
+   "verdict": "fair",
+   "why": "A language operator/keyword, not a built-in object or function."
+  },
+  {
+   "guess": "let",
+   "verdict": "fair",
+   "why": "A keyword, not a built-in."
+  },
+  {
+   "guess": "null",
+   "verdict": "unclear",
+   "why": "A literal/primitive value, not a global property; players may argue it is built in, so the scope must rule."
+  },
+  {
+   "guess": "undefined",
+   "verdict": "unclear",
+   "why": "It is a spec global value property, but the proposal lists only objects, functions and methods, so it is unclear whether value properties count."
+  },
+  {
+   "guess": "NaN",
+   "verdict": "unclear",
+   "why": "Spec global value property; proposal source lists objects, functions and methods only."
+  },
+  {
+   "guess": "Infinity",
+   "verdict": "unclear",
+   "why": "Spec global value property; not clearly covered."
+  },
+  {
+   "guess": "TypeError",
+   "verdict": "unclear",
+   "why": "Spec-defined error constructor, so likely accepted as an object, but the proposal does not state it."
+  },
+  {
+   "guess": "Function",
+   "verdict": "unclear",
+   "why": "A spec global constructor and surely in scope, though not shown in the examples; confirm it is accepted."
+  },
+  {
+   "guess": "Object",
+   "verdict": "unclear",
+   "why": "Surely in scope as a spec global constructor, but not listed in the head; confirm it is accepted."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes host APIs like fetch and console, and bare method names, beyond the spec-only scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Picks core spec types such as Math, Array, String, Object, Number and Date, all inside the scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Names spec global constructors and namespace objects, exactly what the proposal intends."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Types alert and console.log, which are browser/host APIs and would be rejected."
+  }
+ ],
+ "issue": "The prompt says 'built-in' with no spec boundary, so players will type host-provided globals like console.log, setTimeout and alert and bare method names, which a strict ECMAScript-only scope rejects or leaves ambiguous.",
+ "reword": "Name a built-in object, function, or method defined by the JavaScript (ECMAScript) language itself, not the browser or Node",
+ "rulings": [
+  "In: global constructors and namespace objects from the ECMAScript spec (Array, Object, Function, Math, JSON, Promise, Symbol, Intl, error types such as TypeError); global functions (parseInt, eval, isNaN) and global value properties (NaN, Infinity, undefined, globalThis).",
+  "In: prototype and static methods, accepted either qualified (Array.prototype.flat, Array.from) or as a bare unambiguous name (flat, push, map); a bare name matches if it exists on any spec built-in.",
+  "Out: browser/DOM and host APIs (document, window, alert, fetch, localStorage) and Node modules (fs, path); decide explicitly on console and setTimeout (recommend In as de facto universal globals, or Out with a stated rule).",
+  "Out: keywords, operators and literals (typeof, let, new, async, null); primitive type names are accepted only as aliases of their constructors (String, Number, Boolean, BigInt, Symbol).",
+  "Annex B legacy items (escape, getYear, substr) are In."
+ ]
+}

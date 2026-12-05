@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "spam filter",
+   "verdict": "fair",
+   "why": "A generic product category, not a named standard or scheme. It is outside every sensible reading unless the spec admits generic terms."
+  },
+  {
+   "guess": "RFC 5322",
+   "verdict": "scope-out",
+   "why": "The message-format standard is a legitimate email standard, and MIME is already in the tail. Turning away 5322 (and RFC 822) would feel cheated."
+  },
+  {
+   "guess": "STARTTLS",
+   "verdict": "scope-out",
+   "why": "It is an email transport-security standard like MTA-STS and DANE, which are in the tail, but it is not listed."
+  },
+  {
+   "guess": "Bayesian filtering",
+   "verdict": "unclear",
+   "why": "It is a named anti-spam technique like greylisting, but it is not a standard or scheme with a protocol. The proposal doesn't say whether named techniques count."
+  },
+  {
+   "guess": "CAPTCHA",
+   "verdict": "fair",
+   "why": "It is a general anti-bot tool, not email-specific."
+  },
+  {
+   "guess": "SpamAssassin",
+   "verdict": "fair",
+   "why": "It is a software product, not a standard or scheme. Product names should be excluded explicitly."
+  },
+  {
+   "guess": "X.400",
+   "verdict": "unclear",
+   "why": "It is a legacy messaging standard. UUCP mail is in scope, but legacy status isn't ruled on."
+  },
+  {
+   "guess": "Sendmail",
+   "verdict": "fair",
+   "why": "It is an MTA program, not a standard or scheme."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Protocols plus DNS sender checks fit the head and tail."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Transport protocols and authentication records are covered. Spam-filter tools are a mild widening."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "They extend to RFC 5322 and Bayesian filtering. MIME and greylisting are covered, but 5322 and Bayesian are not."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "They offer generic terms like spam filter and CAPTCHA, which would be rejected."
+  }
+ ],
+ "issue": "The prompt mixes protocols, message formats, security standards and anti-spam techniques without saying whether unnamed techniques, products or generic terms count, so players will guess variously at the edges.",
+ "reword": "Name an email protocol, message-format standard, or sender-authentication or anti-spam scheme (not a product)",
+ "rulings": [
+  "In: transport and retrieval protocols (SMTP, IMAP, POP3), sender authentication (SPF, DKIM, DMARC, ARC, BIMI) and message formats (MIME, RFC 5322/822).",
+  "In: email security standards (S/MIME, PGP, STARTTLS, MTA-STS, DANE) and legacy mail standards (X.400, UUCP mail).",
+  "In: named anti-spam schemes and techniques (greylisting, Hashcash, DNSBL, Sender ID, DomainKeys, Bayesian filtering).",
+  "Out: software and products (SpamAssassin, Sendmail, Exim, Gmail, Outlook) and generic terms (spam filter, CAPTCHA, firewall).",
+  "SMTP, IMAP and POP3 are accepted here even though they are also tagged network-protocol and well-known-port."
+ ]
+}

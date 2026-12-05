@@ -1,0 +1,9 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a coherent category, but 'join algorithm' leads many players to the SQL join types, which the scope rightly excludes. A brief parenthetical steering them to how rows are matched fixes this without diluting the bank.",
+ "prompt": "Name a join algorithm (how a database matches rows, not inner/left/outer)",
+ "scope_in": [],
+ "scope_out": [],
+ "remove": []
+}

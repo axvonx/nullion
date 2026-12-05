@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Kindle Paperwhite",
+   "verdict": "unclear",
+   "why": "The tail lists Kindle Oasis, Boox Note and Supernote as models but never says whether every model is accepted, so Paperwhite, Clara and the other models are undecided."
+  },
+  {
+   "guess": "Libby",
+   "verdict": "fair",
+   "why": "Libby is a library lending app, not an e-reader. Only a loose reading of 'device or app' includes it, and the proposal is device-only."
+  },
+  {
+   "guess": "Adobe Digital Editions",
+   "verdict": "unclear",
+   "why": "It is reading software, and the proposal does not say whether apps count. Players who read 'e-reader' as including software will type it and Calibre, KOReader, Apple Books and similar."
+  },
+  {
+   "guess": "iPad",
+   "verdict": "unclear",
+   "why": "A general tablet can read ebooks, but the proposal lists tablets as a risk and a separate pending category. It needs an explicit Out so the player is not surprised."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes reading apps such as Libby and Kindle-the-app, and specific models such as Paperwhite, which the proposal does not address."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Dedicated e-ink devices by brand or model, which is the proposal's scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Treats any device or software for reading ebooks or PDFs as valid, including iPad and Adobe Digital Editions."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Names e-ink readers and Boox. Boox needs to be an alias of Onyx Boox, and Kindle Oasis is already in the tail."
+  }
+ ],
+ "issue": "The prompt does not say whether apps, general tablets or individual models count, so players' guesses split across brands, models and software.",
+ "reword": "Name an e-ink e-reader (a dedicated ebook-reading device, brand or model).",
+ "rulings": [
+  "In: dedicated e-ink e-reader brands and product lines (Kindle, Kobo, Nook, reMarkable, PocketBook, Onyx Boox), with Boox accepted as an alias of Onyx Boox.",
+  "In: named models of e-readers (Kindle Paperwhite, Kindle Oasis, Kobo Clara, Boox Note, Sony Librié), matched case-insensitively and with line-versus-model variants accepted.",
+  "Out: reading software and apps (Libby, Calibre, KOReader, Apple Books, Adobe Digital Editions, Google Play Books).",
+  "Out: general-purpose tablets and phones (iPad, Android tablets), which belong to the pending tablet category.",
+  "Out: manufacturer names alone (Amazon, Sony, Barnes & Noble) and file formats (EPUB, MOBI, AZW). Name the device, not the maker or format."
+ ]
+}

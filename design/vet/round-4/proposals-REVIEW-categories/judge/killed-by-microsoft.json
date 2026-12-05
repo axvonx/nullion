@@ -1,0 +1,91 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Windows XP",
+   "verdict": "unclear",
+   "why": "The proposal's tail lists products, services and hardware but never says whether OS versions count; Windows XP is a retired Microsoft product, so the spec must rule on it."
+  },
+  {
+   "guess": "Windows 7",
+   "verdict": "unclear",
+   "why": "Same as Windows XP: out-of-support Windows versions are not addressed in the scope."
+  },
+  {
+   "guess": "Windows Vista",
+   "verdict": "unclear",
+   "why": "Same as Windows XP: a retired Windows version, with no ruling in the proposal."
+  },
+  {
+   "guess": "Windows 95",
+   "verdict": "unclear",
+   "why": "Retired OS version; the proposal does not say whether versioned OS releases count."
+  },
+  {
+   "guess": "MS-DOS",
+   "verdict": "unclear",
+   "why": "A retired Microsoft OS and a very likely textbook guess, but the proposal does not say whether OSes count."
+  },
+  {
+   "guess": "Windows CE",
+   "verdict": "unclear",
+   "why": "A retired embedded OS family; the proposal does not say whether OS lines count, and it is ambiguous against Windows Embedded and Windows Mobile."
+  },
+  {
+   "guess": "Visual Basic 6",
+   "verdict": "unclear",
+   "why": "Developer tool outside the listed head and tail; a versioned release of a product line, so the spec must rule on versions and dev tools."
+  },
+  {
+   "guess": "Visual Basic",
+   "verdict": "unclear",
+   "why": "Classic VB is discontinued, but the VB.NET language is still supported; the spec must say whether it counts and how to treat versions."
+  },
+  {
+   "guess": "Microsoft Edge Legacy",
+   "verdict": "unclear",
+   "why": "Retired, but it is part of the IE-to-Edge succession; the spec must rule on rebranded or superseded products and on the Edge Legacy / Edge distinction."
+  },
+  {
+   "guess": "Xbox 360",
+   "verdict": "unclear",
+   "why": "Discontinued hardware (production ended in 2016), but the proposal does not say whether game consoles or console generations count, and it is not in the listed sources' software categories."
+  },
+  {
+   "guess": "MSN Messenger",
+   "verdict": "unclear",
+   "why": "A retired service that players will certainly type; it is likely in the source lists, but the spec must rule on it, including its relation to Windows Live Messenger and Skype."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any retired Microsoft software or service, leaning toward developer and browser products; this includes dev tools and versioned products that the proposal does not address."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Expects Windows versions and platforms like Windows CE to count; the proposal's tail is mostly consumer products and does not address OSes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "different",
+   "note": "Thinks of operating systems and classic software such as MS-DOS, Windows 95 and Visual Basic, whereas the proposal reads as consumer flops and services."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Consumer products, gaming and hardware match the proposal's tail; they also add Xbox 360 and MSN Messenger, which the proposal does not explicitly cover."
+  }
+ ],
+ "issue": "The prompt says 'discontinued Microsoft product' but the proposal's examples are consumer flops, so it is unclear whether versioned Windows releases, dev tools and consoles count, and whether renamed or rebranded products and features such as Clippy qualify.",
+ "reword": "Name a Microsoft product, service or device that Microsoft has discontinued (any Windows version, app, game, console or gadget)",
+ "rulings": [
+  "In: retired Windows OS versions and lines (Windows XP, Vista, 7, 8, Windows Phone, Windows CE, MS-DOS), accepted by product name, with each version accepted individually.",
+  "In: hardware and consoles that have been discontinued (Zune, Kinect, Microsoft Band, Xbox 360, Surface RT), and services and apps that have been shut down (MSN Messenger, Skype, Encarta).",
+  "In: developer tools and frameworks that have been retired (Silverlight, Visual Basic 6, Visual J++, Visual SourceSafe); Out: products still supported or still sold under the same name (Visual Basic .NET, Edge, Xbox).",
+  "In: renamed, replaced or rebranded products count as discontinued under their old name (Internet Explorer, Edge Legacy, Windows Live Messenger, MSN Messenger), with aliases mapped to one answer.",
+  "Clippy / Office Assistant: accept as a discontinued feature of Office, or rule it out explicitly; do the same for other features, and decide whether Bit Flip answers must be standalone products."
+ ]
+}

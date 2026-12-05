@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an emoticon",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asked for a text-based smiley face like :) typed with keyboard characters, though they might also consider emoji since they overlap in everyday use.",
+   "answers": [
+    ":)",
+    ":(",
+    ":D",
+    ";)",
+    ":P",
+    ":/"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asked for a classic ASCII text emoticon made of punctuation characters, mainly the Western sideways-face style like :-).",
+   "answers": [
+    ":-)",
+    ":-(",
+    ";-)",
+    ":-P",
+    ":-D",
+    ":-/"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asked for a text emoticon in the historical sense, starting from Scott Fahlman's 1982 smiley, plus well-known ASCII variants and perhaps Japanese kaomoji.",
+   "answers": [
+    ":-)",
+    ":-(",
+    ";-)",
+    ":)",
+    "XD",
+    "^_^"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asked for a text face typed in chat or games, and would include gaming-chat expressions and Japanese-style faces as well as classic smileys.",
+   "answers": [
+    ":)",
+    "XD",
+    "o_O",
+    "^_^",
+    ":3",
+    "<3"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name an emoji (graphic Unicode pictograph like 😀), treating emoticon as a synonym for emoji",
+  "Name a Japanese-style kaomoji such as (^_^) or ¯\\_(ツ)_/¯",
+  "Name an emoticon by its description or name (e.g. smiley, frowny, wink, tongue out)",
+  "Name an emoticon as a sticker or reaction image on a messaging platform (e.g. Discord, Slack, Twitch emotes)",
+  "Name an emoticon meaning a specific emotion (happy, sad, surprised), expecting the emotion named rather than the glyph",
+  "Name a non-face symbol in text such as <3 (heart) or o/ (wave) counted as an emoticon",
+  "Name a Twitch-style emote such as Kappa or PogChamp"
+ ]
+}

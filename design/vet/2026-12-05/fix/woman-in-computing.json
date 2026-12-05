@@ -1,0 +1,18 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a sound category of technical practitioners, but 'woman in computing' invites executives, advocates and designers, so the vet's narrower wording should be used; the bank also holds a man and an anthropologist, which the existing Out lines already exclude.",
+ "prompt": "Name a woman computer scientist, programmer or engineer (past or present)",
+ "scope_in": [
+  "Real women whose Wikipedia article's lead classifies them as a computer scientist, programmer, software or computer engineer, electrical engineer, or mathematician working in computing, including those known mainly for AI, machine learning, vision or AI-ethics research."
+ ],
+ "scope_out": [
+  "Women classed mainly as business executives, founders or investors, such as Sheryl Sandberg or Susan Wojcicki, unless the article also classes them in a technical computing role.",
+  "Advocates, educators, lawyers and politicians known for promoting women in tech, such as Reshma Saujani, unless the article also classes them in a technical computing role.",
+  "Graphic, interface and game designers, and scholars of other fields who study computing, such as Susan Kare or anthropologists of human-computer interaction."
+ ],
+ "remove": [
+  "Tsong Yueh Chen",
+  "Lucy Suchman"
+ ]
+}

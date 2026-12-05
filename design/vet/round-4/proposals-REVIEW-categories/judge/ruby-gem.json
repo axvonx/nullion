@@ -1,0 +1,81 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "fluentd",
+   "verdict": "unclear",
+   "why": "It is a real, heavily downloaded gem, but it is not in the head or tail, and the scope does not say whether the download cap admits infrastructure gems like it."
+  },
+  {
+   "guess": "jekyll",
+   "verdict": "unclear",
+   "why": "It is a well-known gem, but it is not listed, and the ~600 cap by downloads is not stated precisely enough to confirm it makes the cut."
+  },
+  {
+   "guess": "metasploit",
+   "verdict": "unclear",
+   "why": "metasploit-framework is on RubyGems, but it is mainly installed as a standalone app. The scope does not say whether app-style gems count, or whether the short name is accepted."
+  },
+  {
+   "guess": "homebrew",
+   "verdict": "fair",
+   "why": "Homebrew is written in Ruby but is not a gem, so it falls outside every sensible reading."
+  },
+  {
+   "guess": "ruby gems",
+   "verdict": "fair",
+   "why": "This names the packaging system, not an individual gem."
+  },
+  {
+   "guess": "ruby (gemstone, e.g. sapphire)",
+   "verdict": "fair",
+   "why": "The mineral reading is a pun. The category is clearly software."
+  },
+  {
+   "guess": "json / set / csv / bigdecimal",
+   "verdict": "unclear",
+   "why": "They are default or standard-library gems, and json has huge download counts. The proposal does not say whether they count."
+  },
+  {
+   "guess": "activerecord / actionpack",
+   "verdict": "unclear",
+   "why": "These are real Rails component gems with huge downloads. Only rails is listed, so the proposal does not say whether sub-gems are accepted."
+  },
+  {
+   "guess": "capybara",
+   "verdict": "unclear",
+   "why": "It is a major gem that is not listed. It is likely covered by the downloads cap, but the proposal does not confirm this."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "The head and tail cover rails, rspec, devise, puma, sidekiq and nokogiri."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "bundler, rake, rubocop and puma are covered. Infrastructure gems like fluentd are not clearly covered."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Every one of their likely answers is in the head or tail."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "They think of tools and apps they ran into, such as homebrew and metasploit, and half-wonder about a literal gem. The proposal accepts only packages on RubyGems."
+  }
+ ],
+ "issue": "The scope says downloads-ranked top ~600, but the tail and Bit Flip lean on obscure, historical or hijacked gems (camping, shoes, hpricot, strong_password). It also does not rule on sub-gems, default-library gems, or app-style gems.",
+ "reword": "Name a Ruby gem (a library or tool installed with `gem install`)",
+ "rulings": [
+  "In: any gem published on rubygems.org within the top ~600 by downloads, including tooling gems (fluentd, jekyll, capybara) and default-library gems (json, set, csv).",
+  "In: individual Rails component gems (activerecord, actionpack) as separate answers, plus the rails umbrella gem.",
+  "In: app-style gems published on RubyGems (metasploit-framework, accepted as 'metasploit'), but only if they are in the cap.",
+  "Out: RubyGems or the gem tool itself, Ruby the language, gemstones, and non-gem Ruby software such as Homebrew.",
+  "Out: gems outside the download cap unless hand-added as a historical or Bit Flip item (hpricot, camping, shoes)."
+ ]
+}

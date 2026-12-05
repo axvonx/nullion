@@ -1,0 +1,19 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a coherent web-security category, but the bare 'web attack' reads as 'any online attack', so players offer DDoS, MITM, phishing and brute force. Naming the target (apps, HTTP, cookies) steers them to the scope; two bank answers sit outside even the current scope.",
+ "prompt": "Name a web application attack (against websites, HTTP or cookies)",
+ "scope_in": [
+  "HTTP-specific denial of service named as such (Slowloris, web cache poisoning DoS); generic floods stay out.",
+  "Attacks on TLS as browsers and HTTPS use it, named for that use (BEAST, CRIME, BREACH, POODLE, SSL stripping)."
+ ],
+ "scope_out": [
+  "Generic floods and DDoS/DoS that are not specific to HTTP or web apps.",
+  "Malware delivery methods (drive-by download): a way to infect visitors, not an attack on the web app or its protocols.",
+  "Cipher-level attacks not specific to web traffic (Sweet32)."
+ ],
+ "remove": [
+  "Sweet32",
+  "Drive-by download"
+ ]
+}

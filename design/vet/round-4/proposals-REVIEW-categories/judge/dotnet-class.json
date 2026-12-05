@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "DbContext",
+   "verdict": "scope-out",
+   "why": "Entity Framework Core is a sensible reading for a web developer, but the proposal limits answers to the BCL and so would reject it."
+  },
+  {
+   "guess": "Form",
+   "verdict": "scope-out",
+   "why": "Windows Forms is a plausible reading, but the proposal explicitly excludes WinForms/WPF types."
+  },
+  {
+   "guess": "Exception",
+   "verdict": "unclear",
+   "why": "The risks line defers exceptions to the java-exception decision. System.Exception is a core BCL class that students will type, so the spec must rule on it."
+  },
+  {
+   "guess": "System",
+   "verdict": "fair",
+   "why": "It is a namespace, not a class."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes ASP.NET Core and Entity Framework types, which the proposal excludes. List, String, Dictionary, HttpClient and Task are accepted."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Thread, Stream, FileStream, GC, Marshal and Span are all BCL. Span is a struct, so the struct policy needs a ruling."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Fundamental System and System.Collections types fit. Exception needs a ruling."
+  },
+  {
+   "who": "tech-savvy gamer, not a programmer",
+   "relation": "wider",
+   "note": "Vague reading that includes UI types like Form and the namespace System. The BCL guesses (Console, String, Thread, Random) are accepted."
+  }
+ ],
+ "issue": "The prompt says 'a .NET class' with no BCL limit, so players will type framework types (EF, ASP.NET, WinForms) and non-class types (structs, namespaces) that the bank would reject or leave unruled.",
+ "reword": "Name a class from the .NET base class library (System namespaces)",
+ "rulings": [
+  "In: any public class in the BCL System.* namespaces, including static and abstract classes (Console, Math, Thread, Stream, GC, Marshal, Object).",
+  "In/Out: structs, interfaces and enums. Recommended In for well-known structs (Span, DateTime, Guid) since players treat them as classes; Out for interfaces and enums.",
+  "In: exception classes such as System.Exception and ArgumentException, in step with java-exception's decision.",
+  "Out: ASP.NET Core, Entity Framework, WinForms/WPF and third-party libraries (Newtonsoft.Json, Serilog), accepted as a known scope-out with no partial credit.",
+  "Out: namespaces, assemblies and languages (System, System.Linq, C#); user-written classes (Program, Startup)."
+ ]
+}

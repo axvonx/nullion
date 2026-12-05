@@ -1,0 +1,16 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "widen",
+ "why": "Three of four players typed Selenium, and players widely know it as a browser test automation tool. Rewording would not stop that guess, so the scope should accept browser test automation tools. The GCC testsuite is a single project's suite, which the scope's own Out line excludes; DejaGnu is the framework behind it.",
+ "prompt": null,
+ "scope_in": [
+  "Browser and end-to-end test automation tools mainly used to write and run automated tests, even when they work as a driver library (Selenium, Selenium WebDriver, WebdriverIO)."
+ ],
+ "scope_out": [
+  "General browser automation or scraping libraries not mainly used for testing: Puppeteer.",
+  "A single project's own test suite, even a famous one: the GCC testsuite (its harness, DejaGnu, counts)."
+ ],
+ "remove": [
+  "GCC testsuite"
+ ]
+}

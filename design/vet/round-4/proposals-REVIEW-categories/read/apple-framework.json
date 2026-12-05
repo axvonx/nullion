@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an Apple framework",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a software framework from Apple's developer SDKs, most likely a UI or app-level one like SwiftUI or UIKit, and they read 'framework' as the Xcode/iOS sense.",
+   "answers": [
+    "SwiftUI",
+    "UIKit",
+    "Foundation",
+    "Core Data",
+    "AppKit",
+    "Combine"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a low-level or system Apple framework, such as Metal, Core Foundation or IOKit, and they think of Darwin/macOS system libraries and drivers rather than UI toolkits.",
+   "answers": [
+    "Metal",
+    "Core Foundation",
+    "IOKit",
+    "Accelerate",
+    "Core Bluetooth",
+    "Foundation"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a well-known Apple software framework, leaning toward the classic Cocoa stack taught in courses, and they widen it to any API library from Apple.",
+   "answers": [
+    "Cocoa",
+    "Foundation",
+    "UIKit",
+    "SwiftUI",
+    "AppKit",
+    "Core Data"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a famous Apple technology or framework they have heard of, narrowed toward graphics, games, AR and ML, and they may blur frameworks with Apple products or features.",
+   "answers": [
+    "Metal",
+    "ARKit",
+    "SwiftUI",
+    "Core ML",
+    "SpriteKit",
+    "GameKit"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Apple programming language or runtime such as Swift or Objective-C counted as a framework",
+  "Any Apple developer technology, including APIs, SDKs or tools like Xcode, Swift Package Manager or CloudKit",
+  "Frameworks from Apple's open-source projects, such as WebKit, Darwin or swift-nio",
+  "Frameworks only in the strict .framework bundle sense on macOS and iOS",
+  "Cross-platform frameworks Apple has published, such as Swift on Server or MLX",
+  "Non-software sense: a corporate, design or privacy framework from Apple, such as the App Tracking Transparency policy framework",
+  "Apple machine-learning or AI frameworks specifically, such as Core ML, Create ML, MLX or Foundation Models"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a sound category, but 'interface type' invites players to answer with instance names like eth0, lo and wg0; a short parenthetical steers them to the kind. The obscure and legacy answers are real kernel device and link types that the Accepts line covers, so those objections are about tier rarity, not scope.",
+ "prompt": "Name a Linux network interface type (the kind, not a name like eth0)",
+ "scope_in": [
+  "Legacy and special-purpose link types the kernel still names (atm, fddi, Token Ring, arcnet, x25, PIMREG), plus test and monitor devices that ip link add can create (netdevsim, nlmon, vsockmon, virt_wifi)."
+ ],
+ "scope_out": [
+  "Interface names and instances, including numbered or abbreviated ones: eth0, lo, tun0, wg0, br0, bond0, docker0, enp3s0, wlan0. Name the type (loopback, tun, wireguard), not the device."
+ ],
+ "remove": []
+}

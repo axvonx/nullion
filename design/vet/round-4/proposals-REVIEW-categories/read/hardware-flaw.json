@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a hardware defect or design flaw",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a famous CPU or chip bug or security flaw in hardware, mostly the well-known named ones; they widen it to include speculative-execution vulnerabilities and not just physical defects.",
+   "answers": [
+    "Spectre",
+    "Meltdown",
+    "Pentium FDIV bug",
+    "Rowhammer",
+    "Intel F00F bug",
+    "Heartbleed"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a specific real hardware errata or design flaw in a chip, device or board, and they would narrow to silicon bugs and physical design mistakes rather than software issues.",
+   "answers": [
+    "Rowhammer",
+    "FDIV bug",
+    "Meltdown",
+    "Spectre",
+    "F00F bug",
+    "Intel 6-series SATA bug"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic textbook example of a processor or memory design flaw, and they would narrow to the well-known historical CPU bugs and microarchitectural vulnerabilities.",
+   "answers": [
+    "Pentium FDIV bug",
+    "Spectre",
+    "Meltdown",
+    "Rowhammer",
+    "F00F bug",
+    "Cache side channel"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a famous consumer hardware failure or flaw in gadgets, consoles, GPUs or CPUs, and they widen it to product defects like overheating or failing parts, not only chip logic bugs.",
+   "answers": [
+    "Red ring of death",
+    "Intel 13th/14th gen instability",
+    "Bendgate",
+    "Antennagate",
+    "Nvidia 12VHPWR melting connector",
+    "Xbox 360 overheating"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any security vulnerability in a CPU, including speculative execution attacks, treated as a design flaw rather than a manufacturing defect",
+  "Manufacturing or physical defects such as bad solder, capacitor plague, dead pixels or failed batteries",
+  "Consumer product recalls and failures such as exploding batteries (Galaxy Note 7) or faulty laptops",
+  "Faulty components in particular device categories such as GPUs, SSDs, hard drives (click of death) or motherboards",
+  "Ergonomic or usability design flaws in hardware, such as the notch, bad keyboard layouts or the butterfly keyboard",
+  "Generic defect types rather than named incidents, such as overheating, dead pixels, bit rot or short circuits",
+  "Historical engineering flaws such as the Pentium FDIV bug, the Intel Cougar Point chipset bug or the Cyrix coma bug",
+  "Firmware or software-visible bugs that stem from hardware, such as errata, silicon bugs or microcode issues",
+  "Broader engineering disasters involving computing hardware, such as the Therac-25 or Ariane 5"
+ ]
+}

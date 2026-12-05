@@ -1,0 +1,21 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope (formal logical calculi, type theories, proof-assistant logics) is a coherent category, but the bare prompt invites blockchain and zk readings, and the Accepts line plus seven zk entries in the bank contradict the scope. Reword the prompt to name the formal reading, trim the cryptographic argument systems, and rewrite the Accepts line to match the scope spec.",
+ "prompt": "Name a formal proof system (a logical calculus or proof-assistant logic)",
+ "scope_in": [
+  "Named formal proof calculi, type theories and proof-assistant logics from logic, mathematics and proof complexity, historical or current."
+ ],
+ "scope_out": [
+  "Cryptographic proof and argument systems such as zk-SNARKs, STARKs, Bulletproofs and interactive proofs, and blockchain consensus schemes such as proof of work and proof of stake."
+ ],
+ "remove": [
+  "zk-SNARK",
+  "STARK",
+  "Bulletproofs",
+  "Ligero",
+  "Aurora",
+  "Sonic",
+  "Spartan"
+ ]
+}

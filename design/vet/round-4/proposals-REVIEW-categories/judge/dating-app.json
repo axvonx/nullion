@@ -1,0 +1,41 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "match",
+   "why": "Players will type the bare brand name. The proposal lists only 'Match.com', so it does not say whether 'match' is accepted as an alias. Match Group, the parent company, is also a possible confusion.",
+   "verdict": "unclear"
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads it as any well-known consumer dating app or site. All of their guesses are in the head or tail."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Gives mainstream names only, which the head covers. The only gap is the bare 'match'."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Types mainstream names. They might also think of algorithm-notable services such as OkCupid, which are in the tail."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Their typed guesses are mainstream and accepted. The prompt also lets them stretch to dating sims, which the proposal does not address."
+  }
+ ],
+ "issue": "The typed guesses are covered apart from the bare 'match', but the proposal does not say whether defunct, historical, regional, or dating-adjacent services count.",
+ "reword": null,
+ "rulings": [
+  "In: bare 'match' and 'match.com' both map to Match.com, along with common aliases such as 'pof' for Plenty of Fish.",
+  "In: both mobile apps and websites, so Tinder and Match.com count equally.",
+  "In: defunct or historical services (Lavalife, Operation Match, Ashley Madison), consistent with the Bit Flip.",
+  "In: regional and niche dating services (Tantan, Momo, Paktor, Aisle, Christian Mingle, JDate, Feeld, Her), if they appear on the source lists.",
+  "Out: dating sims, visual novels, and general social apps that are not dating services."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Civilization",
+   "verdict": "scope-out",
+   "why": "A famous DOS release (MicroProse, 1991) and an obvious head-tier answer; it is not named, and only a vague 'had a DOS release' rule covers it."
+  },
+  {
+   "guess": "X-COM",
+   "verdict": "scope-out",
+   "why": "DOS-native 1994 classic that any DOSBox/GOG player would type; it must be in the ~400 bank or the player will feel cheated."
+  },
+  {
+   "guess": "Oregon Trail",
+   "verdict": "unclear",
+   "why": "Originated on other platforms, but the DOS/MECC release is the one many players remember; the proposal does not say whether a DOS port of an earlier game counts."
+  },
+  {
+   "guess": "Zork",
+   "verdict": "unclear",
+   "why": "Infocom text adventures ran on DOS, but the proposal does not say whether text adventures and interactive fiction count."
+  },
+  {
+   "guess": "Tetris",
+   "verdict": "unclear",
+   "why": "Many DOS versions exist, but it is a ubiquitous multiplatform game and the proposal has no rule on whether a DOS release is enough."
+  },
+  {
+   "guess": "Nibbles",
+   "verdict": "scope-out",
+   "why": "Bundled QBasic sample, the same class as Gorillas, which is accepted as a Bit Flip; excluding its sibling would feel arbitrary."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Wants famous DOS-era games. Doom, Prince of Persia and Wolfenstein 3D are covered; Oregon Trail and Civilization depend on the port rule."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any game that ran on DOS, including text and simple-graphics ones. NetHack and Gorillas are covered."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as games bundled with DOS or QBasic, but also types general ones (Zork, Tetris, Oregon Trail). Nibbles and the other ports are not clearly covered."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Wants classic 90s DOS PC games. Only X-COM is missing from the listed scope."
+  }
+ ],
+ "issue": "The proposal does not say whether any game with a DOS release counts, including ports of games from other platforms, text adventures and QBasic samples, so common guesses like Civilization, Oregon Trail, Zork, Tetris and Nibbles could be wrongly rejected.",
+ "reword": "Name a game that had a release for MS-DOS (PC games of the 1980s-90s)",
+ "rulings": [
+  "In: any game with an official MS-DOS release, including ports from other platforms (SimCity, Civilization, Tetris, Oregon Trail).",
+  "In: text adventures and interactive fiction released for DOS (Zork).",
+  "In: games bundled with MS-DOS or QBasic (Gorillas, Nibbles), accepted as normal answers, not only as Bit Flips.",
+  "In: shareware and freeware DOS games (Commander Keen, ZZT, Jill of the Jungle).",
+  "Out: modern homebrew and engine ports made after the DOS era, and Windows-only or Windows 95+ releases with no DOS version."
+ ]
+}

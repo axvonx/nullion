@@ -1,0 +1,41 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Apple Pencil",
+   "verdict": "unclear",
+   "why": "The proposal lists accessories such as AirTag and Apple Pro Mouse in the tail but never says whether current accessories count. A player who sees an accessory accepted and the Pencil refused will feel cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Reads 'product' as including software and services such as Safari and iCloud, but the proposal recommends hardware only. Their typed guesses are all hardware, so none would be rejected."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Hardware only, widened to accessories and silicon, which fits the proposal's tail. Chips such as the M-series or A-series are a possible edge case the spec does not mention."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Includes the Apple II and Lisa as non-Macintosh machines, which the tail accepts (Apple I, II, III, Lisa)."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Widens to accessories and services. Apple Pencil is an accessory the proposal does not clearly cover, and services would be turned away."
+  }
+ ],
+ "issue": "'Product' does not say whether software, services and accessories count, and 'isn't a Mac' leaves Mac peripherals and historic non-Macintosh computers ambiguous.",
+ "reword": "Name an Apple hardware product that isn't a Mac computer",
+ "rulings": [
+  "In: Apple hardware devices that are not Mac computers, including iPhone, iPad, iPod, Apple Watch, AirPods, HomePod, Apple TV and Vision Pro.",
+  "In: historic non-Macintosh Apple computers (Apple I, II, III, Lisa) and discontinued or failed hardware (Newton, Pippin, iPod Hi-Fi).",
+  "In: Apple-branded accessories and peripherals (Apple Pencil, AirTag, Magic Mouse, Magic Keyboard, LaserWriter, AirPort), and Apple displays such as Studio Display and Pro Display XDR.",
+  "Out: Mac computers of every kind (MacBook, iMac, Mac mini, Mac Pro, Mac Studio).",
+  "Out: software (macOS, iOS, Safari, Final Cut Pro, Xcode), services (iCloud, Apple Music, Apple Pay, Apple TV+) and bare chips (M1, A-series); accept 'Apple TV' only as the hardware box."
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "AT&T",
+   "verdict": "scope-out",
+   "why": "One of the largest US ISPs and the first or second guess for most players, yet absent from head and tail; it must be accepted."
+  },
+  {
+   "guess": "Spectrum",
+   "verdict": "scope-out",
+   "why": "The consumer brand of Charter, which is listed. Players type the brand, so refusing it feels cheated."
+  },
+  {
+   "guess": "Xfinity",
+   "verdict": "unclear",
+   "why": "Comcast's consumer brand. The proposal says nothing on brand versus parent names."
+  },
+  {
+   "guess": "Verizon Fios",
+   "verdict": "unclear",
+   "why": "A product line of Verizon, which is accepted. Whether product names or qualified forms count is unstated."
+  },
+  {
+   "guess": "Google Fiber",
+   "verdict": "unclear",
+   "why": "A real ISP, but also a brand of Alphabet. Not listed, and the brand-versus-parent rule is unstated."
+  },
+  {
+   "guess": "CenturyLink",
+   "verdict": "scope-out",
+   "why": "A major US consumer DSL and fiber ISP, not listed. It is now branded Lumen/CenturyLink."
+  },
+  {
+   "guess": "Lumen",
+   "verdict": "unclear",
+   "why": "Both a consumer ISP (CenturyLink) and a Tier 1 backbone. The proposal does not say whether transit providers count."
+  },
+  {
+   "guess": "Cogent",
+   "verdict": "unclear",
+   "why": "A pure transit and business ISP with no consumers. It is in scope only if backbone providers are."
+  },
+  {
+   "guess": "Level 3",
+   "verdict": "unclear",
+   "why": "A historic Tier 1 backbone, since absorbed into Lumen. Transit scope and defunct-brand handling are unstated."
+  },
+  {
+   "guess": "Sprint",
+   "verdict": "unclear",
+   "why": "A historic Tier 1 backbone, ISP and mobile carrier. Both the transit rule and the mobile rule are unstated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Wants consumer ISPs, mainly the big US names. The proposal's global and historic breadth is a superset, but the US head is missing."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes Tier 1 and transit carriers (Lumen, Cogent) that the proposal does not address."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Thinks in Tier 1/2/3 terms and may type backbone names (Level 3, Sprint) that the proposal does not address."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Means the home ISP they use, and types brand names (Xfinity, Spectrum, Fios) rather than parent companies."
+  }
+ ],
+ "issue": "The scope does not say whether brand names, transit/backbone carriers or mobile carriers count, and the sample head omits the biggest US consumer ISPs (AT&T, Spectrum) that players type first.",
+ "reword": "Name an internet service provider (a company that sells internet access to customers, past or present)",
+ "rulings": [
+  "In: major consumer ISPs by parent company and by consumer brand (Comcast and Xfinity, Charter and Spectrum, Verizon and Fios, AT&T, CenturyLink/Lumen, Google Fiber).",
+  "In: historic and dial-up ISPs (AOL, EarthLink, NetZero, Juno, Demon Internet) and national incumbents or regional ISPs worldwide.",
+  "In: satellite ISPs (Starlink, HughesNet, Viasat) and mobile carriers that sell home or mobile data (T-Mobile, Vodafone, Jio).",
+  "Out: pure backbone/transit carriers with no retail customers (Cogent, GTT, Level 3 as a standalone), and hosting, cloud or CDN firms (AWS, Cloudflare, Hetzner).",
+  "Accept brand and parent names as equivalent, so Xfinity counts as Comcast; scoring is by canonical entity, with no country restriction."
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a macOS command",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a terminal command available on macOS, either a general Unix command or a Mac-specific one, like something they would type in Terminal daily.",
+   "answers": [
+    "ls",
+    "cd",
+    "brew",
+    "open",
+    "pbcopy",
+    "defaults"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a shell command or CLI utility on macOS, leaning toward Darwin-specific tools but accepting any BSD/Unix command found there.",
+   "answers": [
+    "diskutil",
+    "launchctl",
+    "dtrace",
+    "otool",
+    "sysctl",
+    "lldb"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a standard Unix shell command that runs in macOS Terminal, since macOS is a Unix system.",
+   "answers": [
+    "ls",
+    "cd",
+    "grep",
+    "chmod",
+    "ps",
+    "cat"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a Terminal command for Mac, probably a handy trick or utility they have seen in tutorials, though they might also think of keyboard shortcuts.",
+   "answers": [
+    "sudo",
+    "caffeinate",
+    "killall",
+    "ls",
+    "softwareupdate",
+    "defaults write"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Keyboard shortcut commands such as Cmd+C, Cmd+V or Cmd+Q (the Command key shortcuts)",
+  "Menu commands in the macOS GUI, such as Force Quit, Get Info or Empty Trash",
+  "Spotlight or Siri voice commands",
+  "Only Mac-specific commands that do not exist on Linux, such as pbcopy, defaults or diskutil",
+  "AppleScript or osascript commands",
+  "Shortcuts app actions or Automator actions",
+  "Recovery mode or startup key combinations, such as Cmd+R or Option at boot"
+ ]
+}

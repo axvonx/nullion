@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "MBC1",
+   "verdict": "scope-out",
+   "why": "Game Boy memory bank controller; it is a mapper in function, and the proposal's sources (NESdev, SNES chips, Sega Retro) never cover Game Boy, so players would feel cheated."
+  },
+  {
+   "guess": "MBC5",
+   "verdict": "scope-out",
+   "why": "Same as MBC1: a well-known Game Boy mapper that the sources and examples leave out."
+  },
+  {
+   "guess": "CNROM",
+   "verdict": "scope-out",
+   "why": "A named NES mapper in the same class as UxROM and AxROM, which are in the tail, so rejecting it looks arbitrary."
+  },
+  {
+   "guess": "Game Genie",
+   "verdict": "fair",
+   "why": "A pass-through cheat device, not a chip or mapper inside the cartridge. A ruling should still state this so it is not left unclear."
+  },
+  {
+   "guess": "Expansion chip",
+   "verdict": "fair",
+   "why": "A generic category label, not a specific part."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Treats it as anything that extended console hardware, including cheat devices, and does not know the word 'mapper'."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Expects mappers and coprocessors across NES, SNES, Game Boy and Genesis. Game Boy MBCs are not covered by the proposal."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as bank-switching and address-space hardware, so thinks of mappers first. The proposal also accepts coprocessors, which they would recall less."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Names Super FX, SA-1, MMC3, MMC5, Cx4 and DSP-1, which the head and tail cover."
+  }
+ ],
+ "issue": "The proposal does not say whether Game Boy MBCs and other named NES mappers count, even though 'mapper' invites them, and it lists CIC (a lockout chip) and sound-heavy mappers that fit neither 'enhancement' nor 'mapper' cleanly.",
+ "reword": "Name a chip or memory mapper inside a game cartridge that extended the console (NES, SNES, Genesis/Mega Drive, Game Boy)",
+ "rulings": [
+  "In: named mappers across NES, Game Boy and Genesis (MMC1, MMC3, UxROM, CNROM, AxROM, MBC1, MBC3, MBC5); bare iNES numbers stay out.",
+  "In: coprocessors inside the cartridge (Super FX, SA-1, DSP-n, Cx4, S-DD1, SPC7110, SVP), with variants like Super FX 2 accepted.",
+  "In: mappers that also carry sound (VRC6, VRC7, MMC5, Namco 163, Sunsoft 5B). Out: sound-only parts, which go to sound-chip.",
+  "Out: pass-through and cheat devices (Game Genie, Action Replay, Super Game Boy) and generic terms like 'expansion chip'.",
+  "Out: CIC, since it is a lockout chip and neither an enhancement nor a mapper, unless the scope spec explicitly accepts it. Also out: plain RAM or SRAM and console add-ons like the N64 Expansion Pak."
+ ]
+}

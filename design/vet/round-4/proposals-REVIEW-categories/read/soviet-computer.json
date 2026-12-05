@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a Soviet or Eastern Bloc computer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Wants any famous computer made in the USSR or Warsaw Pact countries; they know very few, so they widen to anything Soviet-era and think of Russian things like Elbrus or Tetris's origin machine.",
+   "answers": [
+    "Elbrus",
+    "Electronika 60",
+    "BESM-6",
+    "Setun",
+    "ZX Spectrum clone",
+    "Agat"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Wants a named computer model or series built in the USSR or Eastern Bloc countries (including East Germany, Poland, Czechoslovakia, Bulgaria, Romania, Hungary), mainframes and minis as well as home micros.",
+   "answers": [
+    "BESM-6",
+    "Elbrus",
+    "ES EVM",
+    "Setun",
+    "Robotron",
+    "SM-4"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Wants historically notable Soviet or Eastern Bloc computers from computing history, such as early mainframes and research machines, narrowing to the USSR first and then widening to the Bloc.",
+   "answers": [
+    "BESM",
+    "Setun",
+    "MESM",
+    "Strela",
+    "Elbrus",
+    "Ural"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Wants Eastern Bloc home computers and consoles that hobbyists know from retro communities, widening past Russia to clones and micros from East Germany, Czechoslovakia, Poland and Bulgaria.",
+   "answers": [
+    "Elektronika BK-0010",
+    "Pravetz",
+    "Robotron",
+    "Micro-80",
+    "Tesla PMD 85",
+    "Agat"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only Soviet Union (USSR) machines, excluding other Eastern Bloc countries",
+  "Only Eastern Bloc non-Soviet machines such as East German, Czechoslovak, Polish, Bulgarian, Romanian or Hungarian",
+  "Only home or personal computers, not mainframes or minis",
+  "Only historically significant early mainframes and research computers from the 1950s-70s",
+  "Includes unauthorized clones of Western machines (e.g. ZX Spectrum clones, Apple II clones such as Pravetz 82)",
+  "Names of manufacturers or brands (e.g. Robotron, Elektronika, Tesla) accepted as answers rather than specific models",
+  "Includes post-Soviet or modern Russian computers such as Elbrus processors or Russian-made PCs",
+  "Includes game consoles or calculators (e.g. Elektronika MK-61, Elektronika Tetris machine)",
+  "Includes Yugoslav or other non-aligned socialist-state machines (e.g. Galaksija, Iskra) as Eastern Bloc broadly"
+ ]
+}

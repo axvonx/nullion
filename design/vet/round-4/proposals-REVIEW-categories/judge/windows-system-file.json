@@ -1,0 +1,86 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "kernel32.dll",
+   "verdict": "scope-out",
+   "why": "Most famous Windows DLL; the tail lists hal.dll but no DLL policy is stated, so DLLs read as unclear and a player will feel cheated if turned away."
+  },
+  {
+   "guess": "ntdll.dll",
+   "verdict": "scope-out",
+   "why": "Core NT user-mode library; the proposal never says whether the 'shipped with Windows' rule covers DLLs beyond hal.dll."
+  },
+  {
+   "guess": "cmd.exe",
+   "verdict": "scope-out",
+   "why": "Ships with Windows in System32 and is a very natural answer, but the proposal's focus on boot/system-process files leaves built-in programs undecided."
+  },
+  {
+   "guess": "bootmgr",
+   "verdict": "scope-out",
+   "why": "Modern boot manager file replaced NTLDR; boot chain is named as the tail source yet only legacy boot files are listed."
+  },
+  {
+   "guess": "hosts",
+   "verdict": "unclear",
+   "why": "System-folder config file without an extension, shipped with Windows, but the proposal does not say whether config files count."
+  },
+  {
+   "guess": "registry",
+   "verdict": "fair",
+   "why": "The registry is a database, not a file; only its hive files (SYSTEM, SAM, NTUSER.DAT) are files."
+  },
+  {
+   "guess": "SYSTEM",
+   "verdict": "unclear",
+   "why": "Registry hive file in System32\\config; the proposal doesn't say whether hive files are in scope, and the name is ambiguous with the generic word."
+  },
+  {
+   "guess": "system32",
+   "verdict": "unclear",
+   "why": "System32 is listed in the head as an answer, but it is a folder, which conflicts with the word 'file'; the spec must decide on folders consistently."
+  },
+  {
+   "guess": "dxdiag",
+   "verdict": "unclear",
+   "why": "dxdiag.exe is a built-in Windows tool; accepted only if built-in executables are in scope, and the bare name lacks an extension."
+  },
+  {
+   "guess": "task manager",
+   "verdict": "fair",
+   "why": "Names a program, not a file; the file is taskmgr.exe, which would be a scope question in its own right."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Thinks of core DLLs, EXEs in System32 and config files like hosts; the proposal's head and tail lean toward boot/process files and DOS-era files."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes kernel, driver, boot and registry hive files such as bootmgr and SYSTEM; the proposal covers kernel and HAL but omits modern boot and hive files."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Expects the kernel image, paging file and registry hives plus kernel32.dll and ntdll.dll; the proposal covers some but doesn't commit on DLLs or hives."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of famous don't-delete files and System32; this is roughly the head, but they also type tools like dxdiag and treat System32 as a file."
+  }
+ ],
+ "issue": "The proposal lists only a hand-picked set of boot, process and DOS-era files, but 'system file' also invites core DLLs, built-in programs, registry hives, modern boot files and folders, and it never states which of these count.",
+ "reword": "Name a file that ships with Windows or MS-DOS (a core system file such as a DLL, EXE, driver, boot or config file)",
+ "rulings": [
+  "In: DLLs and EXEs that ship in C:\\Windows or System32 (kernel32.dll, ntdll.dll, cmd.exe, taskmgr.exe) alongside the listed hal.dll and lsass.exe.",
+  "In: modern and legacy boot files (bootmgr, BCD, winload.exe, NTLDR, IO.SYS) and system-attribute files like pagefile.sys, swapfile.sys.",
+  "In: registry hive files (SYSTEM, SAM, SOFTWARE, NTUSER.DAT) and the hosts file; Out: the registry as a whole and bare program names without a file form (task manager).",
+  "Out: folders, including System32 and the Windows directory (remove System32 from the head or rename the category to 'file or folder').",
+  "Out: third-party apps in Program Files and log/event files unless the spec explicitly adds them; state whether built-in tools like regedit.exe and notepad.exe count."
+ ]
+}

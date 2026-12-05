@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "iostream",
+   "verdict": "unclear",
+   "why": "It is both a header name and a real std:: class (std::iostream); the proposal does not say whether header-name guesses count."
+  },
+  {
+   "guess": "iterator",
+   "verdict": "unclear",
+   "why": "Players mean the concept, but the Symbol index lists only the deprecated std::iterator template; the spec must say whether it counts."
+  },
+  {
+   "guess": "math",
+   "verdict": "fair",
+   "why": "There is no std::math; cmath is a C-inherited header and the functions inside belong to c-stdlib-function."
+  },
+  {
+   "guess": "stdio",
+   "verdict": "fair",
+   "why": "It is a C header with no std:: name, and its contents are inherited from C, so it is out of scope."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of containers and strings first, but every guess they would type is a std:: name the proposal accepts; the proposal is wider, including the long tail."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as any std:: facility, which fits the Symbol-index scope, and all their guesses are accepted."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Leans on the formal STL (containers, iterators, algorithms), while the proposal covers the whole library; iterator and iostream are the borderline guesses."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Unsure where the library ends and would also type C-inherited or header-ish names (math, stdio) that the proposal excludes."
+  }
+ ],
+ "issue": "The prompt does not say whether header names, concepts such as 'iterator', or C-inherited items count, so players are unsure what the boundary is.",
+ "reword": "Name a class, container or function from the C++ standard library (the std:: namespace)",
+ "rulings": [
+  "In: any std:: type, template, function or object listed in the cppreference Symbol index, with or without the std:: prefix (vector, cout, sort, atomic, mutex, thread, array, list, set).",
+  "In: a bare header-style guess (iostream, string, vector, array) only when it equals a real std:: symbol; accepted as that symbol. Out: header names with no matching symbol (algorithm, cmath, stdio).",
+  "In: iterator, accepted as the deprecated std::iterator, and removed or deprecated names such as auto_ptr, marked as such.",
+  "Out: components inherited from C (printf, malloc, cstdio, cmath, math, stdio) belong to c-stdlib-function; the Accepts line says 'declared in a C++ header, not inherited from C'.",
+  "Out: third-party libraries (Boost, Qt, Eigen) and concept-only terms that are not std:: names (smart pointer, container, STL)."
+ ]
+}

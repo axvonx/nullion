@@ -1,0 +1,17 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a coherent category, but 'consistency model' invites the database and distributed-store reading, so the prompt should name the hardware and language sense. A few bank entries are protocols or object correctness conditions rather than memory-ordering models, so they should be trimmed.",
+ "prompt": "Name a memory consistency model (how CPUs, languages or GPUs order shared-memory reads and writes)",
+ "scope_in": [],
+ "scope_out": [
+  "Correctness conditions for concurrent objects or replicated services (linearizability, serializability), which are not memory-ordering models.",
+  "Protocols or implementations that realise a model without defining new ordering rules (lazy caching, home-based lazy release consistency, automatic update release consistency)."
+ ],
+ "remove": [
+  "linearizability",
+  "lazy caching",
+  "home-based lazy release consistency",
+  "automatic update release consistency"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "trim",
+ "why": "The prompt and scope match the CS sense of string matching; regex, edit distance and grep are correctly out. The real mismatch is index-construction algorithms and a KMP sub-table in the bank, which every player type rejected as not matching anything.",
+ "prompt": null,
+ "scope_in": [
+  "Index-based methods only where the name denotes searching the index for a pattern (FM-index, Burrows-Wheeler search, Manber-Myers suffix array search), not building it."
+ ],
+ "scope_out": [
+  "Algorithms that only build a suffix array or suffix tree without searching it: DC3, SA-IS, Larsson-Sadakane, McCreight, Weiner, Farach. This replaces the line that lets a construction method count.",
+  "Components of a method named alone, such as the KMP failure function or a Boyer-Moore shift table."
+ ],
+ "remove": [
+  "DC3",
+  "SA-IS",
+  "Larsson-Sadakane",
+  "McCreight",
+  "Weiner's algorithm",
+  "Farach's algorithm",
+  "failure function"
+ ]
+}

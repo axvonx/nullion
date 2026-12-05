@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a coherent category. The prompt causes the mismatch: engineers read 'ARM core' as Arm-designed only, and casual players read it as an ARM-based chip. A prompt that says 'ARM-architecture' and 'any designer, not a chip' matches both groups to the scope without touching the bank.",
+ "prompt": "Name an ARM-architecture CPU core (any designer, not a chip)",
+ "scope_in": [
+  "Custom cores that licensees and third parties built on the ARM architecture count the same as Arm's own (Kryo, Oryon, Firestorm, Carmel, Denver, Feroceon, XScale, STAR-MC1)."
+ ],
+ "scope_out": [
+  "Chips, SoCs and SoC families, even when players call them 'ARM processors': Apple M1, Snapdragon, Snapdragon 8 Gen 2, Tegra X1, Exynos."
+ ],
+ "remove": []
+}

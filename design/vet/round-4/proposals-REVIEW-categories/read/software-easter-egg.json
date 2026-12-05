@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a software Easter egg",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a hidden joke or feature in a piece of software, likely something from browsers, search engines, or dev tools like Google's tricks, and I'd probably widen it to include websites.",
+   "answers": [
+    "Google do a barrel roll",
+    "Chrome dino game",
+    "Konami code",
+    "Google Gravity",
+    "Android version Easter egg",
+    "Vim exit joke"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a hidden message or feature in software or firmware, and I'd lean toward classic Unix/Linux tools and low-level stuff over consumer apps.",
+   "answers": [
+    "apt-get moo",
+    "Konami code",
+    "Adventure Atari",
+    "emacs M-x doctor",
+    "xeyes",
+    "Google do a barrel roll"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a documented hidden feature in a program, and I'd narrow it to famous, well-cited examples from computing history rather than recent apps.",
+   "answers": [
+    "Adventure",
+    "Konami code",
+    "apt-get moo",
+    "Excel flight simulator",
+    "Emacs doctor",
+    "Google barrel roll"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a hidden secret in a game or app, and I'd mostly think of video games but also widen it to well-known tricks in apps and websites.",
+   "answers": [
+    "Konami code",
+    "Warren Robinett Adventure room",
+    "Google do a barrel roll",
+    "Chrome dino",
+    "Minecraft herobrine",
+    "Windows 95 Pinball"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Easter eggs in video games specifically (hidden rooms, secret messages, developer credits)",
+  "Easter egg in the narrow sense of hidden features in non-game software or operating systems, excluding games",
+  "Easter eggs in websites and search engines only (Google tricks)",
+  "Easter eggs in hardware, firmware, or movies/media about computers, not just software",
+  "Easter eggs in command-line or Unix tools only (apt-get moo, xeyes)",
+  "A literal Easter holiday-themed software feature, such as a seasonal Google Doodle",
+  "Easter egg as a malicious hidden payload or logic bomb in code",
+  "Name the software containing the egg rather than the egg itself (e.g. Excel, Google, Atari Adventure)"
+ ]
+}

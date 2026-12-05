@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an Apple product that isn't a Mac",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any Apple hardware device or major product line other than a Mac computer, mostly consumer devices like phones and tablets, possibly including software or services like Safari or iCloud.",
+   "answers": [
+    "iPhone",
+    "iPad",
+    "Apple Watch",
+    "AirPods",
+    "Apple TV",
+    "iPod"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any Apple hardware product that isn't a Mac, widening to accessories and peripherals and silicon, but not software.",
+   "answers": [
+    "iPhone",
+    "iPad",
+    "Apple Watch",
+    "AirPods",
+    "HomePod",
+    "Apple Vision Pro"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an Apple product that is not a Macintosh computer, which could include historic machines like the Apple II and Lisa as well as current devices.",
+   "answers": [
+    "iPhone",
+    "Apple II",
+    "iPad",
+    "iPod",
+    "Lisa",
+    "Apple Watch"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any Apple consumer gadget that isn't a Mac, narrowing to devices people buy and use, and widening to accessories and services.",
+   "answers": [
+    "iPhone",
+    "iPad",
+    "AirPods",
+    "Apple Watch",
+    "Apple TV",
+    "Apple Pencil"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Mac read narrowly as the Macintosh line only, so older non-Macintosh computers such as the Apple I, Apple II, Apple III and Lisa count",
+  "Product read as software, so macOS, iOS, Safari, Final Cut Pro, Xcode and Garageband count",
+  "Product read as a service, so iCloud, Apple Music, Apple Pay, Apple Arcade and Apple TV+ count",
+  "Product read as an accessory or peripheral, so Magic Mouse, Magic Keyboard, Apple Pencil, AirTag and chargers count",
+  "Mac read broadly as any computer running macOS, so Apple Silicon machines count as Macs and are excluded, while Apple Vision Pro, iPad and similar are allowed",
+  "Product read as any Apple item including discontinued or failed products, so Newton, Pippin, Apple Lisa, iPod Hi-Fi and HomePod original count",
+  "Product read as a Mac-adjacent item, so Mac Pro, Mac mini and MacBook are excluded but Studio Display and Pro Display XDR are allowed",
+  "Apple read as the company's non-computer consumer electronics only, so software, services and historic computers are excluded"
+ ]
+}

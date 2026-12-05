@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "exe",
+   "verdict": "scope-out",
+   "why": "The most common answer, and it is the file extension of PE. The proposal lists only PE, so it would be rejected unless .exe is an explicit alias."
+  },
+  {
+   "guess": "class",
+   "verdict": "scope-out",
+   "why": "The Java class file is a bytecode executable format. WebAssembly is already in the tail, so rejecting it would be inconsistent."
+  },
+  {
+   "guess": "jar",
+   "verdict": "unclear",
+   "why": "It is a zip archive of bytecode, not a loader format. The proposal does not say whether archives or bytecode packages count."
+  },
+  {
+   "guess": "app",
+   "verdict": "unclear",
+   "why": "A macOS application bundle is a directory wrapping a Mach-O binary. The proposal does not say whether bundles count."
+  },
+  {
+   "guess": "msi",
+   "verdict": "unclear",
+   "why": "It is a Windows installer package. APK is accepted although it is also a package, so the installer rule is inconsistent."
+  },
+  {
+   "guess": "bat",
+   "verdict": "unclear",
+   "why": "It is a runnable script, not a binary format. A sensible reading includes it, and the proposal does not rule on scripts."
+  },
+  {
+   "guess": "hex",
+   "verdict": "unclear",
+   "why": "Intel HEX is a firmware image encoding. The proposal does not say whether firmware or flash images count."
+  },
+  {
+   "guess": "dmg",
+   "verdict": "fair",
+   "why": "It is a disk image container, not an executable format."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Thinks of runnable or installable file types such as exe, apk, msi, jar and bat, including installers and scripts."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Gives ELF, PE, Mach-O, COFF and a.out. Only the firmware image 'hex' falls outside."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Gives ELF, PE, Mach-O and a.out. Also types exe and the Java class file, which need an alias and a bytecode ruling."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Reads it as double-clickable file extensions: exe, msi, apk, bat, dmg, app. Most of these are installers or scripts, not formats."
+  }
+ ],
+ "issue": "The prompt says 'file format', but players split between binary loader formats (ELF, PE) and runnable or installable file extensions (.exe, .msi, .bat, .app), and the proposal does not say which side counts.",
+ "reword": "Name a binary executable file format: the structure an operating system loads and runs (not a script or installer).",
+ "rulings": [
+  "In: .exe as an alias of PE, and Mach-O, ELF, a.out, COM and other native loader formats by their format names or common extensions.",
+  "In: bytecode and VM executable formats that are already in scope (WebAssembly/.wasm, Java .class, .dex). APK stays in. Out: .jar, .msi, .dmg, .deb and .rpm unless explicitly listed.",
+  "Out: interpreted scripts (.bat, .sh, .py, .ps1, .js, .vbs), because they have no binary format.",
+  "Unclear cases to settle: .app bundles (suggest In as an alias of Mach-O only if the bundle is accepted as its wrapper) and firmware images (.hex, .bin, .uf2, .srec; suggest Out).",
+  "Accept APE as an abbreviation of Actually Portable Executable, and 'Universal binary' and 'fat binary' as separate entries or aliases."
+ ]
+}

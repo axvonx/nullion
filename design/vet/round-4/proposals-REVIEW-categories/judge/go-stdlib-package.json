@@ -1,0 +1,41 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "http",
+   "verdict": "unclear",
+   "why": "It is the leaf name of net/http. The proposal flags leaf-name aliases as a risk but does not rule on them. A bare leaf is what a non-programmer would type, so rejecting it would feel cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "All typed guesses (fmt, net/http, encoding/json, os, io, context) are real stdlib import paths and fall within the full pkg.go.dev/std list."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "syscall, sync, unsafe, runtime, os and io are all stdlib. The tail lists only syscall/js, so the bare syscall package must be accepted from the full list."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "sort, math, strings, sync and container/list are all stdlib paths. Accepted only if the bank is the complete list, not just the head and tail examples."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "fmt, os, math, time and net are valid. The bare leaf 'http' is the only guess that depends on alias handling."
+  }
+ ],
+ "issue": "The answer set is clear (the stdlib), but the proposal does not say whether a bare leaf name such as http, json or rand counts, and many leaves are ambiguous (math/rand vs crypto/rand, text/template vs html/template).",
+ "reword": null,
+ "rulings": [
+  "In: every importable standard-library package on pkg.go.dev/std for the current release, including top-level ones (net, io, sort, math, time, runtime, syscall) and subpackages (container/list, encoding/json, net/http).",
+  "In: the full import path, plus the leaf name when it is unambiguous (json, http, slog, suffixarray). Parent-only directories that are not packages (e.g. container) are Out.",
+  "Ambiguous leaves (rand, template, scanner, parser, format, types, token, constant) are Out as bare names, since each matches several packages. Accept only the full path, or accept the leaf as one answer if the spec chooses.",
+  "In: versioned paths such as math/rand/v2 count as their own package or as an alias of math/rand. Out: internal/ and vendor/ packages.",
+  "Out: third-party packages (gin, cobra, gorm) and golang.org/x/... packages (x/crypto, x/net), because they are not in the standard library."
+ ]
+}

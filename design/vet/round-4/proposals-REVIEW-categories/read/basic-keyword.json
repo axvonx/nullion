@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a BASIC keyword",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a command word from the BASIC programming language, probably the old-school one like in Commodore or Apple II tutorials, and they would grab the obvious ones like PRINT and IF.",
+   "answers": [
+    "PRINT",
+    "GOTO",
+    "IF",
+    "FOR",
+    "INPUT",
+    "LET"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a reserved word from classic line-numbered BASIC, including the memory-poking ones they used on 8-bit micros, so they lean toward machine-level and flow-control words.",
+   "answers": [
+    "PEEK",
+    "POKE",
+    "GOTO",
+    "GOSUB",
+    "REM",
+    "PRINT"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a statement or reserved word defined in the BASIC language, as in Dartmouth BASIC and its descendants, so they pick canonical control-flow and I/O keywords.",
+   "answers": [
+    "GOTO",
+    "PRINT",
+    "FOR",
+    "NEXT",
+    "IF",
+    "THEN"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a command from the BASIC they remember from 80s home computers or from the classic 10 PRINT / 20 GOTO 10 loop, so they would type the famous few and may include RUN or LIST.",
+   "answers": [
+    "PRINT",
+    "GOTO",
+    "RUN",
+    "LIST",
+    "POKE",
+    "10 PRINT"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Keywords from Visual Basic / VB.NET (Dim, Sub, End Sub, Integer, As)",
+  "Keywords from a specific dialect such as QBasic, BBC BASIC, Commodore BASIC V2, or Microsoft BASIC, including dialect-only words like SCREEN, SOUND, or CLS",
+  "Only statements, excluding functions like LEN, CHR$, or RND",
+  "Only line-numbered classic BASIC words, excluding structured ones like WHILE, SUB, or SELECT CASE",
+  "Immediate-mode commands for the interpreter (RUN, LIST, NEW, LOAD, SAVE) as opposed to program statements",
+  "Only formal reserved words as defined by the standard (ANSI/ISO Minimal BASIC)",
+  "Acronym reading: a word from the expansion of B.A.S.I.C. (Beginner's, All-purpose, Symbolic, Instruction, Code)",
+  "Generic 'basic keyword' reading: an elementary or fundamental keyword of any programming language (if, while, return, int)",
+  "Basic as in an entry-level search keyword (SEO or search keyword) rather than programming"
+ ]
+}

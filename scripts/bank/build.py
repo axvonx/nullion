@@ -154,6 +154,10 @@ neighbouring kind of tool that makes, runs, analyses or edits the thing (for a c
 assemblers, interpreters or build systems unless the Accepts line names them); put such neighbours under ## Out.
 """
             kinds = "as many lines as the category really has, often 3-8; never pad to a number"
+    # A category from a vetted proposal sheet brings the players' readings (vet.py proposals, 2026-12-05): without
+    # them the draft sees only the prompt, and the turned-away guesses the vet found go unruled.
+    vet = pipeline.load_module("vet", REPO / "scripts" / "bank" / "vet.py")
+    anchor += vet.scope_brief(cid)
     ask = f"""You write scope specs for nullion, a computing-trivia game: a prompt like "{prompt}" accepts every named
 instance or kind that experts name in a real codebase, its docs or a paper (designs, systems, named primitives;
 never API calls, config symbols or one-off instances). A scope spec fixes what the prompt means BEFORE answers are

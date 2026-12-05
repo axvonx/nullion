@@ -1,0 +1,116 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Project Loom",
+   "verdict": "fair",
+   "why": "Java concurrency project (OpenJDK), not a product codename for a shipped product; outside the proposal's consumer OS/console/device scope."
+  },
+  {
+   "guess": "Chromium",
+   "verdict": "fair",
+   "why": "A public open-source project name, not a secret pre-release codename."
+  },
+  {
+   "guess": "Cupcake",
+   "verdict": "unclear",
+   "why": "Android dessert names are public release names; the proposal says to state whether they count but does not rule."
+  },
+  {
+   "guess": "Project Fugu",
+   "verdict": "fair",
+   "why": "Web capabilities initiative, not a product codename."
+  },
+  {
+   "guess": "Hummingbird",
+   "verdict": "unclear",
+   "why": "Ambiguous (Hummingbird browser, Samsung chip, various projects); no sensible single referent in scope."
+  },
+  {
+   "guess": "Skylake",
+   "verdict": "scope-out",
+   "why": "Chip microarchitecture codenames are excluded by the risks note, yet the hardware-engineer reading and the prompt wording make them a natural answer; players will feel cheated unless the prompt itself excludes them."
+  },
+  {
+   "guess": "Zen",
+   "verdict": "scope-out",
+   "why": "Same as Skylake: AMD microarchitecture, excluded as a different category but valid under the prompt wording."
+  },
+  {
+   "guess": "Haswell",
+   "verdict": "scope-out",
+   "why": "Intel microarchitecture codename; excluded by scope, fits the prompt."
+  },
+  {
+   "guess": "Sandy Bridge",
+   "verdict": "scope-out",
+   "why": "Intel microarchitecture codename; excluded by scope, fits the prompt."
+  },
+  {
+   "guess": "Raptor Lake",
+   "verdict": "scope-out",
+   "why": "Intel microarchitecture codename; excluded by scope, fits the prompt."
+  },
+  {
+   "guess": "Cortex",
+   "verdict": "fair",
+   "why": "ARM's Cortex is a public product family name, not a codename."
+  },
+  {
+   "guess": "Whistler",
+   "verdict": "unclear",
+   "why": "Listed in the tail, so accepted; included only if the final bank keeps it. No problem expected."
+  },
+  {
+   "guess": "Multics",
+   "verdict": "fair",
+   "why": "A public OS name, not a codename."
+  },
+  {
+   "guess": "Darwin",
+   "verdict": "unclear",
+   "why": "Apple's open-source OS core, a public name; the proposal does not say whether it counts. Its original development codename status is murky."
+  },
+  {
+   "guess": "Ampere",
+   "verdict": "scope-out",
+   "why": "NVIDIA GPU microarchitecture codename; the proposal excludes it as gpu-microarchitecture, but the gamer reading naturally includes it."
+  },
+  {
+   "guess": "Dolphin",
+   "verdict": "unclear",
+   "why": "Listed in the tail, so accepted; included here only to flag that it is also an emulator name, a minor ambiguity."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any software or tech project name, including Android desserts, browsers and frameworks; the proposal is narrower and centred on OS and console codenames."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "different",
+   "note": "Expects chip and microarchitecture codenames, which the proposal explicitly excludes; most of their answers would be rejected."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as OS and landmark software codenames, which the proposal covers well; their guesses mostly match, with only public names such as Multics and Darwin falling out."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes consoles, GPUs and phones; consoles and phones fit, but GPU codenames like Ampere are excluded."
+  }
+ ],
+ "issue": "The prompt 'Name a product codename' does not signal that chip and GPU microarchitectures and public release names are out, so hardware-minded players will type many answers the bank rejects while sharing the same category word.",
+ "reword": "Name the internal codename of an operating system or game console (e.g. Longhorn, Revolution), not a chip architecture or public release name.",
+ "rulings": [
+  "Out: CPU/GPU microarchitecture codenames (Skylake, Zen, Haswell, Ampere), covered by intel-microarchitecture and gpu-microarchitecture.",
+  "Out: public release names such as Android desserts (Cupcake), macOS names (Sierra, Big Sur) and Ubuntu/Debian releases, since they are marketed names rather than secret codenames.",
+  "In: pre-release internal codenames of operating systems, consoles, phones and Apple/Microsoft/Sony/Nintendo/Sega products, including cancelled projects (Copland, Taligent, Cairo).",
+  "Out: open-source or web project names (Chromium, Project Loom, Project Fugu) and military/government operation names (sigint-codename domain, Manhattan Project).",
+  "Ruling needed on codenames that became public names (Darwin, Dolphin as the GameCube codename): In only if used as the pre-release development name."
+ ]
+}

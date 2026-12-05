@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Adleman",
+   "verdict": "scope-out",
+   "why": "The 'A' in RSA is a core cryptographer and a textbook answer. He is in neither the head nor the tail, and the overlap check lists the other three RSA/DH Turing winners but not him, so the mined set may omit him."
+  },
+  {
+   "guess": "Daemen",
+   "verdict": "scope-out",
+   "why": "Joan Daemen co-designed Rijndael/AES and Keccak/SHA-3. Cipher designers are a sensible reading, yet the examples are all public-key figures, codebreakers and cypherpunks."
+  },
+  {
+   "guess": "Rijmen",
+   "verdict": "scope-out",
+   "why": "Vincent Rijmen co-designed AES. He is the same cipher-designer case as Daemen and is not covered by the draft's examples."
+  },
+  {
+   "guess": "Koblitz",
+   "verdict": "unclear",
+   "why": "Neal Koblitz co-invented elliptic-curve cryptography, a modern academic cryptographer. The proposal does not say whether academic or ECC figures are in, and the sampled names stop at the 1990s."
+  },
+  {
+   "guess": "Edward Snowden",
+   "verdict": "fair",
+   "why": "He is a leaker and privacy figure, not known for designing or breaking ciphers."
+  },
+  {
+   "guess": "Julian Assange",
+   "verdict": "fair",
+   "why": "He is known for WikiLeaks. Deniable-encryption work (Rubberhose) is incidental and not his notable work."
+  },
+  {
+   "guess": "Enigma",
+   "verdict": "fair",
+   "why": "It is a machine, not a person."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Wants famous names such as RSA's authors and Schneier. Only Adleman is missing."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of cipher and primitive designers (AES, ECC, hashes). The proposal is wider, with codebreakers and cypherpunks, but its examples omit this group."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Public-key pioneers and theorists fit well, apart from the missing Adleman."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Counts codebreakers, hacktivists, leakers and even machines. Turing and Nakamoto fit, but Snowden, Assange and Enigma do not."
+  }
+ ],
+ "issue": "The scope is split between people who made ciphers, people who broke them, and cypherpunks. The draft examples skip core cipher designers (Adleman, Daemen, Rijmen, Koblitz) and give no rule for non-cryptographers who used ciphers (Poe, Jefferson, Zodiac).",
+ "reword": "Name a real cryptographer or codebreaker (someone who designed or broke ciphers)",
+ "rulings": [
+  "In: designers of ciphers, hash functions and public-key schemes (Adleman, Daemen, Rijmen, Koblitz, Miller, Bernstein), including all RSA and Diffie-Hellman authors.",
+  "In: codebreakers and cryptanalysts whose notable work was breaking ciphers (Turing, Rejewski, Friedman, Clarke, Driscoll), and cypherpunks with crypto-system work (Zimmermann, Chaum, Back); Nakamoto is accepted as a pseudonym.",
+  "Out: leakers, hackers and privacy activists with no cipher work (Snowden, Assange); machines, ciphers and algorithms (Enigma, Rijndael); fictional characters.",
+  "Out unless cryptography is their notable work: Poe, Zodiac Killer and general security engineers.",
+  "Ambiguous case: Jefferson (wheel cipher) is accepted only if the bank explicitly adds him; otherwise the spec says Out. Pre-computer-era designers (Vigenère, Alberti, Babbage) are In if listed."
+ ]
+}

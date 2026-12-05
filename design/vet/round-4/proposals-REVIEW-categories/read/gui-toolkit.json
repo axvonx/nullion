@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a GUI toolkit",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asked for a UI framework or library for building graphical apps, and they would widen it to include web and mobile UI frameworks like React and Flutter even though 'toolkit' suggests desktop widgets.",
+   "answers": [
+    "React",
+    "Qt",
+    "Flutter",
+    "Electron",
+    "GTK",
+    "Tailwind"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asked for a widget toolkit or library for drawing GUIs on desktop or embedded devices, and they would narrow it to native C/C++ toolkits and embedded GUI libraries.",
+   "answers": [
+    "Qt",
+    "GTK",
+    "LVGL",
+    "wxWidgets",
+    "Dear ImGui",
+    "FLTK"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asked for a classic widget toolkit from programming courses and textbooks, and they would narrow it to well-known desktop toolkits and language-bundled libraries.",
+   "answers": [
+    "Swing",
+    "Qt",
+    "Tkinter",
+    "JavaFX",
+    "GTK",
+    "AWT"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asked for a well-known interface or toolkit name they have seen in apps or Linux desktops, and they would be unsure what 'toolkit' means precisely so they would guess at familiar framework and desktop names.",
+   "answers": [
+    "Qt",
+    "GTK",
+    "Electron",
+    "Unity",
+    "Tkinter",
+    "KDE"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Game UI toolkit or middleware such as Unity UI, Unreal UMG, or Scaleform",
+  "Immediate-mode GUI libraries only, such as Dear ImGui",
+  "Web UI component libraries such as Bootstrap, Material UI, or Tailwind",
+  "Operating-system native UI frameworks such as Cocoa, Win32, WPF, UIKit, or SwiftUI",
+  "Desktop environments or window managers such as GNOME, KDE, or Xfce",
+  "Python GUI libraries only, such as Tkinter, PyQt, or Kivy",
+  "Mobile UI frameworks only, such as Jetpack Compose, SwiftUI, or Flutter",
+  "Terminal UI toolkits such as ncurses, Textual, or Bubble Tea",
+  "Older historical toolkits such as Motif, Xt, OpenLook, or Athena widgets",
+  "Design systems or UI kits as visual asset packs, such as Figma kits"
+ ]
+}

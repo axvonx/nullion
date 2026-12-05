@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Bitwarden",
+   "verdict": "unclear",
+   "why": "Bitwarden itself is self-hostable and a sensible reading includes it, but the proposal lists only Vaultwarden; the spec must say whether self-hostable products with a hosted SaaS default count."
+  },
+  {
+   "guess": "Plausible",
+   "verdict": "unclear",
+   "why": "Self-hostable analytics, likely in awesome-selfhosted; accepted only if the list-membership rule is applied, and the proposal does not say."
+  },
+  {
+   "guess": "Ghost",
+   "verdict": "unclear",
+   "why": "Self-hostable CMS/blog, but the risks line flags cms overlap; the proposal does not say whether overlap categories are accepted here."
+  },
+  {
+   "guess": "Mattermost",
+   "verdict": "unclear",
+   "why": "Open-core self-hostable chat; unclear if open-core or partly proprietary products count."
+  },
+  {
+   "guess": "GitLab",
+   "verdict": "unclear",
+   "why": "Self-hostable git platform; overlaps git-hosting-service and has a SaaS default. The spec must say if it counts, since Gitea is in the tail."
+  },
+  {
+   "guess": "Mastodon",
+   "verdict": "scope-out",
+   "why": "Federated server software you run yourself and listed on awesome-selfhosted; the proposal's end-user app framing may turn it away."
+  },
+  {
+   "guess": "WordPress",
+   "verdict": "unclear",
+   "why": "Classic self-hosted CMS; the cms overlap risk and the 'homelab' flavour leave it ambiguous."
+  },
+  {
+   "guess": "Minecraft server",
+   "verdict": "fair",
+   "why": "A game server is a different reading (self-hosted game server) and not on awesome-selfhosted; though a hobbyist will feel it is reasonable, it falls outside the stated scope."
+  },
+  {
+   "guess": "Proxmox",
+   "verdict": "scope-out",
+   "why": "Homelab staple that a systems engineer would type, but it is a hypervisor/platform rather than an app and is not in awesome-selfhosted, so it would be turned away."
+  },
+  {
+   "guess": "Docker",
+   "verdict": "fair",
+   "why": "Infrastructure runtime, not an app you self-host as a service replacement."
+  },
+  {
+   "guess": "nginx",
+   "verdict": "unclear",
+   "why": "Web server run on your own box; the infrastructure reading is plausible but the proposal does not say whether infrastructure components count."
+  },
+  {
+   "guess": "Emby",
+   "verdict": "unclear",
+   "why": "Listed in the tail, so accepted; included only as a note that proprietary or source-available apps such as Plex and Emby are accepted despite not being free software, which conflicts with the 'free software' source."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads it as a self-hostable SaaS alternative, which is the intended scope, but would also type open-core products such as Bitwarden, Ghost and Mattermost."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Leans towards infrastructure and networking tools, and would add hypervisors and platforms such as Proxmox."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Treats it as any software you deploy yourself, so GitLab, WordPress and Mastodon come to mind, along with web and mail servers."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes game servers like a Minecraft server alongside the media and home apps the proposal covers."
+  }
+ ],
+ "issue": "The prompt 'Name a self-hosted app' is open-ended, while the proposal's scope is tied to the awesome-selfhosted list and a homelab sense, so many sensible answers (GitLab, WordPress, Bitwarden, Mastodon, Proxmox) are unclear or would be turned away.",
+ "reword": "Name an app people run on their own server instead of using a hosted service (e.g. a homelab app like Nextcloud or Jellyfin)",
+ "rulings": [
+  "In: any app listed in awesome-selfhosted, including open-core and source-available ones (Plex, Emby, Mattermost, Ghost, Plausible).",
+  "In: Bitwarden (and Vaultwarden), GitLab, Mastodon and WordPress as self-hostable apps, even though they overlap git-hosting-service and cms.",
+  "Out: infrastructure and platform components (Docker, nginx, PostgreSQL, Proxmox) and CI runners; they are not end-user apps.",
+  "Out: dedicated game servers such as a Minecraft server, unless they are explicitly added as a separate reading.",
+  "Out: self-hosting compilers, on-premises enterprise editions (Jira Data Center, Exchange) and personal custom tools."
+ ]
+}

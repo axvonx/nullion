@@ -46,7 +46,11 @@ decisions are applied). This format is a work in progress; change it when a roun
    `python3 -I scripts/bank/overlap.py sheet <sheet>` (`docs/answer-bank.md`, "Deduplicate before proposing"). It exits 1 on
    a ticked near-duplicate. Record what it finds in each item's `risks` (`overlap: 9/44 in lossless-compression-algorithm
    (FLAC, ALAC…)`), and name twins of an existing category (same shape, different answers) there too.
-5. **Rank and tick**, then hand the sheet over.
+5. **Vet the readings (flag, 2026-12-05):** `python3 -I scripts/bank/vet.py proposals --sheet <sheet> --run <name>`
+   reads every ticked prompt cold as four player types and judges them against the item (`docs/answer-bank.md`,
+   "Vet how players read a prompt"). Record a flagged item's finding in its `risks` (`vet: reads as consensus
+   mechanisms to 2 of 4 players; reword "…"`) and its rulings for the scope draft.
+6. **Rank and tick**, then hand the sheet over.
 
 ## Category proposal item
 

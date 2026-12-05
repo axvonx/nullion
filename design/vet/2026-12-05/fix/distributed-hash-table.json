@@ -1,0 +1,34 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "trim",
+ "why": "The prompt asks for a DHT, a whole lookup system, and players across all four personas agree on that sense. Their objections land on bank items that are not DHTs: bare consistent-hashing algorithms, internal routing structures, Cassandra partitioner classes and Vivaldi network coordinates. Removing those makes the bank match the prompt without a reword, while Dynamo-lineage stores stay because the scope deliberately keeps them.",
+ "prompt": null,
+ "scope_in": [
+  "Named DHT protocols, routing geometries, and published overlay designs from papers or project documentation.",
+  "Production stores whose key placement is a named DHT ring (Dynamo, Riak, Voldemort, Cassandra token ring).",
+  "Program or project names when people name them as the DHT (IPFS DHT, Mainline DHT)."
+ ],
+ "scope_out": [
+  "Standalone consistent-hashing or load-balancing algorithms not packaged as a DHT system: consistent hashing, rendezvous, jump, Ketama, Maglev, anchor, bounded-load, multi-probe hashing.",
+  "Internal components of a DHT rather than the DHT itself: finger tables, k-buckets, leaf sets, successor lists, routing tables, partitioner classes (RandomPartitioner, Murmur3Partitioner).",
+  "Network-coordinate systems used alongside overlays (Vivaldi)."
+ ],
+ "remove": [
+  "consistent hashing",
+  "rendezvous hashing",
+  "Ketama hashing",
+  "Maglev hashing",
+  "jump consistent hashing",
+  "anchor hashing",
+  "bounded-load consistent hashing",
+  "multi-probe consistent hashing",
+  "RandomPartitioner",
+  "Murmur3Partitioner",
+  "Chord finger tables",
+  "Kademlia k-buckets",
+  "Pastry leaf sets",
+  "Pastry routing table",
+  "Chord successor list",
+  "Vivaldi-coordinate overlays"
+ ]
+}

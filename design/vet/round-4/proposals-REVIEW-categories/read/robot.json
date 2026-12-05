@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a robot",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Probably asks for software bots or automation robots in a computing context (crawlers, bots), but could also mean any famous robot, so they start with the web-flavored sense of robot like robots.txt and bots.",
+   "answers": [
+    "robots.txt",
+    "googlebot",
+    "chatbot",
+    "selenium",
+    "roomba",
+    "R2-D2"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Thinks of physical robots and robotics hardware or platforms, so they list real industrial and research robots plus robotics frameworks, ignoring fictional ones at first.",
+   "answers": [
+    "roomba",
+    "boston dynamics spot",
+    "atlas",
+    "ROS",
+    "arduino robot",
+    "unimate"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Takes it as a classic or historical robot, either from AI/robotics textbooks or from the word's origin in R.U.R., naming famous robots and early landmark ones.",
+   "answers": [
+    "shakey",
+    "unimate",
+    "asimo",
+    "R.U.R.",
+    "deep blue",
+    "HAL 9000"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Reads it as any famous robot from games, film or hobby kits, widening to pop culture and consumer robots, not strictly computing.",
+   "answers": [
+    "r2-d2",
+    "c-3po",
+    "wall-e",
+    "roomba",
+    "bender",
+    "glados"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a software robot or bot (web crawler, chatbot, RPA bot, IRC bot)",
+  "Name a fictional robot from film, TV, books or games",
+  "Name a real physical robot product or model (Roomba, Spot, ASIMO, Pepper)",
+  "Name a robot type or category (industrial arm, humanoid, drone, rover, cobot)",
+  "Name a robotics framework, platform or kit (ROS, Arduino, LEGO Mindstorms, Raspberry Pi robot)",
+  "Name a robot from Isaac Asimov's works or a literary robot",
+  "Name a Mars rover or space robot (Curiosity, Perseverance, Canadarm)",
+  "Name a robot in a computing-history sense (Shakey, Unimate, Deep Blue)",
+  "Name a Robot Operating or robot-related file/protocol term such as robots.txt",
+  "Name a battle robot or competition robot (BattleBots, Robot Wars)",
+  "Name an AI assistant or voice agent treated as a robot (Alexa, Siri)"
+ ]
+}

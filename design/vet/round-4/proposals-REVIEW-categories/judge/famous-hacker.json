@@ -1,0 +1,91 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Anonymous",
+   "verdict": "fair",
+   "why": "A group, not a person; the proposal says people only and defers groups to hacker-group, so it must be rejected, ideally with a clear prompt."
+  },
+  {
+   "guess": "Lizard Squad",
+   "verdict": "fair",
+   "why": "A group; belongs to the pending hacker-group category."
+  },
+  {
+   "guess": "Neo",
+   "verdict": "fair",
+   "why": "Fictional character; proposal excludes fictional entries and routes them to item 3."
+  },
+  {
+   "guess": "Elliot Alderson",
+   "verdict": "fair",
+   "why": "Fictional character; excluded and routed to item 3."
+  },
+  {
+   "guess": "Richard Stallman",
+   "verdict": "unclear",
+   "why": "Original-sense (MIT culture) hacker; the proposal's source and head list cover only intruders and security figures, so it doesn't say if tinkerers and programmers count."
+  },
+  {
+   "guess": "Linus Torvalds",
+   "verdict": "unclear",
+   "why": "Kernel programmer, a hacker only in the original sense; the scope is silent on this sense."
+  },
+  {
+   "guess": "Ken Thompson",
+   "verdict": "unclear",
+   "why": "Unix co-creator and Turing lecture author (Reflections on Trusting Trust); original-sense hacker, not covered by the scope."
+  },
+  {
+   "guess": "Dennis Ritchie",
+   "verdict": "unclear",
+   "why": "Programmer and language designer, rarely called a hacker; scope doesn't say whether the original sense is in."
+  },
+  {
+   "guess": "Eric Raymond",
+   "verdict": "unclear",
+   "why": "Author of the Jargon File and hacker-culture writer; a sensible answer under the original sense, which the scope doesn't address."
+  },
+  {
+   "guess": "Steve Wozniak",
+   "verdict": "unclear",
+   "why": "Hardware tinkerer who also made blue boxes with Jobs; plausible under both the phreaking and the original sense, and the scope doesn't say."
+  },
+  {
+   "guess": "Kevin Poulsen",
+   "verdict": "unclear",
+   "why": "Listed in the tail, so accepted; included only to confirm that tail entries count."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Expects intruders and whistleblowers (matches) but also types groups like Anonymous, which the proposal excludes."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Reads the original sense of programmer and tinkerer; the proposal covers only intruders and security figures, so Stallman, Torvalds and Thompson would be turned away."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Mixes MIT-culture hackers with intruders; roughly half of the guesses (Stallman, Ritchie, Raymond) fall outside the intruder-focused scope."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Expects pop-culture reading with fictional characters and groups, both excluded by the proposal."
+  }
+ ],
+ "issue": "The bare word 'hacker' spans the original programmer/tinkerer sense, intruders, groups and fictional characters, but the proposal covers only real individual intruders and security figures, so about half of players' natural guesses would be rejected or are undecided.",
+ "reword": "Name a famous real-life computer hacker or security breaker (a person, not a group or fictional character)",
+ "rulings": [
+  "In: real individual people known for breaking into systems, phreaking, jailbreaking, or exploit research (Mitnick, Poulsen, Draper, Hotz, Lamo).",
+  "In: whistleblowers and leakers famous for hacking or leaking (Snowden, Assange, Manning, Swartz); decide explicitly and state it.",
+  "Out: hacker groups and collectives (Anonymous, LulzSec, Lizard Squad, Lazarus Group); these belong to hacker-group.",
+  "Out: fictional hackers (Neo, Elliot Alderson, Lisbeth Salander); these go to item 3.",
+  "Decide on original-sense MIT/programmer hackers (Stallman, Torvalds, Thompson, Raymond): either In only when also known for intrusion or phreaking (Wozniak, Thompson), or Out entirely; state which."
+ ]
+}

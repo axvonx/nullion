@@ -1,0 +1,20 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope is a sound algorithm category, but the bare prompt invites players to name tools and formats like gzip, zip, 7z and PNG. A short parenthetical aligns the common reading with the scope. A few bank answers also break the spec's own Out lines (bare transforms, a command-named program, a code-construction method), so they should be trimmed. The codecs stay, because the spec explicitly includes lossless codecs.",
+ "prompt": "Name a lossless compression algorithm (not a program or file format)",
+ "scope_in": [
+  "Lossless codecs (FLAC, Monkey's Audio, FFV1) count by their algorithm, even though a file format shares the name."
+ ],
+ "scope_out": [
+  "Code-construction methods that do not compress on their own: package-merge, length-limiting procedures.",
+  "bzip2 as a name: it is the command, so accept the Burrows-Wheeler coder it implements and turn away bzip2 itself (drop bzip2 from the block-sorting sub-kind line)."
+ ],
+ "remove": [
+  "Burrows-Wheeler transform",
+  "move-to-front transform",
+  "delta encoding",
+  "bzip2",
+  "package-merge algorithm"
+ ]
+}

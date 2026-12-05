@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a job scheduler or workload manager",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a tool that runs tasks on a schedule or in the background, like cron or a job queue, and they lean toward software-level task schedulers and workflow tools rather than HPC clusters.",
+   "answers": [
+    "cron",
+    "Airflow",
+    "Jenkins",
+    "Celery",
+    "Sidekiq",
+    "Kubernetes CronJob"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a batch or cluster workload manager or OS-level scheduler, thinking of HPC and Linux tooling, and they widen it to include init/timer systems and RTOS schedulers.",
+   "answers": [
+    "cron",
+    "SLURM",
+    "systemd timers",
+    "Kubernetes",
+    "at",
+    "PBS"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a job scheduling system or workload manager, which they read as batch or cluster scheduling and may also widen to CPU scheduling algorithms and the schedulers they've heard of from coursework or HPC.",
+   "answers": [
+    "cron",
+    "SLURM",
+    "Kubernetes",
+    "Hadoop YARN",
+    "Apache Mesos",
+    "Airflow"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a program that automatically runs tasks at set times, which they narrow to things they have used on their own computer, and they have little idea what a workload manager is.",
+   "answers": [
+    "Task Scheduler",
+    "cron",
+    "Windows Task Scheduler",
+    "launchd",
+    "Jenkins",
+    "Docker"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name an OS process or CPU scheduler (e.g. CFS, round-robin, Linux scheduler), not a job scheduler",
+  "Name a CI/CD system that runs build jobs (Jenkins, GitHub Actions, GitLab CI)",
+  "Name a data pipeline or workflow orchestrator (Airflow, Prefect, Dagster, Luigi)",
+  "Name a container orchestrator (Kubernetes, Nomad, Docker Swarm)",
+  "Name an HPC batch scheduler only (SLURM, PBS, LSF, HTCondor, Grid Engine)",
+  "Name a job queue or message broker for background jobs (Sidekiq, Celery, RabbitMQ, Resque)",
+  "Name a desktop or OS built-in task scheduler (Windows Task Scheduler, launchd, cron, systemd timers)",
+  "Name a human-facing scheduling or shift management app (Calendly, When I Work), a non-computing reading of 'job scheduler'",
+  "Name a print job spooler or print scheduler (CUPS)",
+  "Name a cluster resource manager (YARN, Mesos)",
+  "Name a cloud service for scheduled jobs (AWS EventBridge, AWS Batch, Cloud Scheduler)"
+ ]
+}

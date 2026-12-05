@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an analog computer or mechanical calculating device",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Names of historical non-electronic or analog calculating machines, like things from a computer history class, and probably includes the abacus as a mechanical calculator.",
+   "answers": [
+    "abacus",
+    "Antikythera mechanism",
+    "slide rule",
+    "Babbage Difference Engine",
+    "Analytical Engine",
+    "Pascaline"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Pre-digital computing hardware, both analog computers (continuous-signal machines) and mechanical calculators, so op-amp analog computers and differential analyzers count too.",
+   "answers": [
+    "differential analyzer",
+    "slide rule",
+    "Antikythera mechanism",
+    "Difference Engine",
+    "Curta",
+    "abacus"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Historical devices that compute without electronics or digitally, with a focus on the Babbage and Pascal lineage plus analog machines like the differential analyzer.",
+   "answers": [
+    "Analytical Engine",
+    "Difference Engine",
+    "Pascaline",
+    "Antikythera mechanism",
+    "differential analyzer",
+    "Leibniz wheel"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Old-school or cool-looking calculating gadgets from before modern computers, such as ones seen in museums, YouTube videos, or games.",
+   "answers": [
+    "abacus",
+    "slide rule",
+    "Antikythera mechanism",
+    "Curta",
+    "Enigma",
+    "mechanical calculator"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only analog computers (continuous physical quantities), so the abacus and other digital mechanical calculators would not count",
+  "Only mechanical calculators (gears and wheels), excluding electronic analog computers like the Norden bombsight or MONIAC",
+  "Any pre-electronic aid including Napier's bones, nomograms, tide-predicting machines, and astrolabes",
+  "Includes electromechanical machines like the Harvard Mark I, Z1 or Enigma, which some players treat as mechanical devices",
+  "Generic device categories such as the cash register, odometer, or adding machine rather than specific named machines",
+  "Includes analog electronic computers from the mid 20th century, such as the Heathkit EC-1, EAI PACE or Norden bombsight",
+  "Includes fictional or conceptual devices such as Babbage's engines never completed or the Turing machine as a mechanical model"
+ ]
+}

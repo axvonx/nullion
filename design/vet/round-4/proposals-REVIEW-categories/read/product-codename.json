@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a product codename",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any internal project codename for a software or tech product or release, widened to OS, Android dessert, and browser/framework names, narrowed to well-known consumer software.",
+   "answers": [
+    "Project Loom",
+    "Longhorn",
+    "Chromium",
+    "Cupcake",
+    "Project Fugu",
+    "Hummingbird"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "A pre-release internal codename for a chip, CPU microarchitecture or platform, narrowed to Intel/AMD/ARM silicon naming.",
+   "answers": [
+    "Skylake",
+    "Zen",
+    "Haswell",
+    "Cortex",
+    "Sandy Bridge",
+    "Raptor Lake"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A historically famous internal project name for an OS or software release, narrowed to well-documented landmark systems in textbooks.",
+   "answers": [
+    "Longhorn",
+    "Chicago",
+    "Cairo",
+    "Whistler",
+    "Multics",
+    "Darwin"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "The secret development name for a console, GPU, phone or game hardware or software, narrowed to consumer gadgets and gaming platforms.",
+   "answers": [
+    "Project Scorpio",
+    "Revolution",
+    "Longhorn",
+    "Ampere",
+    "Dolphin",
+    "Project Natal"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Android/Ubuntu-style release names (dessert or animal alliterations) as codenames",
+  "Windows version codenames only",
+  "CPU/GPU microarchitecture codenames only (Intel, AMD, NVIDIA)",
+  "Apple macOS/iOS release names (Sierra, Big Sur) or Apple internal project codenames",
+  "Game console codenames only (Dolphin, Revolution, Scorpio)",
+  "Debian/Ubuntu release codenames (Bookworm, Jammy Jellyfish)",
+  "Pre-release names for any product, including non-computing companies, such as Project Titan or Manhattan Project",
+  "Hardware or mobile SoC codenames (Snapdragon, Tegra, Exynos families)",
+  "Open-source or web project codenames (Mozilla Quantum, Firefox Phoenix)",
+  "Military or government operation codenames treated as product codenames"
+ ]
+}

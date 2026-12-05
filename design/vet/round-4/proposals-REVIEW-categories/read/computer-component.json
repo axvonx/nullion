@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a part inside a computer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a physical hardware component inside a PC case, probably the obvious big ones like CPU and RAM, though a dev might briefly wonder if 'part' includes software parts.",
+   "answers": [
+    "cpu",
+    "ram",
+    "hard drive",
+    "motherboard",
+    "gpu",
+    "power supply"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a hardware component or subsystem on or within the machine, widening to board-level parts like chips, buses and regulators, not just the retail PC components.",
+   "answers": [
+    "cpu",
+    "dram",
+    "motherboard",
+    "ssd",
+    "psu",
+    "northbridge"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a component of computer architecture or hardware, narrowing toward the textbook units like the processor, memory and storage, and perhaps the ALU or registers.",
+   "answers": [
+    "cpu",
+    "ram",
+    "motherboard",
+    "hard disk",
+    "alu",
+    "cache"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a component in a gaming or desktop PC build, the parts you buy and install, narrowing to retail PC parts.",
+   "answers": [
+    "gpu",
+    "cpu",
+    "ram",
+    "motherboard",
+    "ssd",
+    "psu"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Software or logical components inside a computer (kernel, OS, drivers, processes, registers) rather than physical parts",
+  "Sub-components inside a single part (ALU, control unit, transistors, capacitors, VRMs, BIOS chip) rather than main components",
+  "Laptop, phone or console internals rather than a desktop PC (battery, SoC, webcam, touchscreen)",
+  "Peripherals or external parts counted as parts (keyboard, mouse, monitor)",
+  "Small hardware bits like screws, fans, heat sink, thermal paste, cables, and connectors",
+  "Historical or non-PC computers (vacuum tube, punch card reader, magnetic core memory)"
+ ]
+}

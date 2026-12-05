@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a cartridge enhancement chip or mapper",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Vaguely knows retro consoles had special chips inside game cartridges; they widen it to anything that extended console hardware and would guess famous names like Super FX, without knowing the term 'mapper'.",
+   "answers": [
+    "Super FX",
+    "MMC1",
+    "SA-1",
+    "MMC3",
+    "Expansion chip",
+    "Game Genie"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Reads it as memory mappers/bank-switching ASICs and coprocessors on game cartridges (NES, SNES, Game Boy, Genesis), and would list them by their part names.",
+   "answers": [
+    "MMC3",
+    "MMC1",
+    "Super FX",
+    "SA-1",
+    "VRC6",
+    "MBC5"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Interprets it as bank switching and memory mapping hardware in cartridges to get around address-space limits, and would name the best known mappers, with less recall of coprocessor names.",
+   "answers": [
+    "MMC1",
+    "MMC3",
+    "UxROM",
+    "Super FX",
+    "MBC1",
+    "CNROM"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Reads it as special chips in NES/SNES/Game Boy cartridges that boosted the console's abilities, such as 3D or extra sound, and names those they know from emulator settings and retro-gaming discussion.",
+   "answers": [
+    "Super FX",
+    "MMC3",
+    "SA-1",
+    "MMC5",
+    "Cx4",
+    "DSP-1"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only SNES enhancement chips (Super FX, SA-1, DSP-n, Cx4, S-DD1, SPC7110)",
+  "Only NES mappers (NROM, MMC1, UxROM, CNROM, MMC3, MMC5, AxROM)",
+  "Only Game Boy memory bank controllers (MBC1, MBC2, MBC3, MBC5, HuC1)",
+  "Only coprocessors that add computing power, not memory mappers",
+  "Only mapper chips that bank-switch memory, not coprocessors or sound chips",
+  "Cartridge add-on chips for other platforms (Sega Genesis SVP, Sega SVP, Atari 2600 Harmony or Supercharger, Atari 7800 POKEY, C64 cartridges)",
+  "Pass-through cheat or add-on devices that plug into cartridge slots (Game Genie, Action Replay, Super Game Boy)",
+  "Extra sound chips in cartridges (VRC6, VRC7, Namco 163, Sunsoft 5B, FDS)",
+  "Flash or ROM-cartridge hardware for modern systems or for Arduino and microcontroller devices",
+  "Memory expansion or storage chips on cartridges (battery-backed SRAM, RAM expansion pak, Nintendo 64 Expansion Pak)"
+ ]
+}

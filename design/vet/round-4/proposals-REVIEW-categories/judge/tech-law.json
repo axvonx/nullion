@@ -1,0 +1,116 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Moore's law",
+   "verdict": "unclear",
+   "why": "Every player typed it; it's a named law about computers but not legislation. The proposal's source and head imply statutes only, so the spec must rule on it."
+  },
+  {
+   "guess": "Murphy's law",
+   "verdict": "fair",
+   "why": "General adage, not about computers or the internet specifically."
+  },
+  {
+   "guess": "Conway's law",
+   "verdict": "unclear",
+   "why": "Software engineering adage; sensible under 'law about computers' but the proposal is statutes-only without saying so."
+  },
+  {
+   "guess": "Godwin's law",
+   "verdict": "unclear",
+   "why": "Internet adage; 'law about the internet' plausibly includes it, but the proposal is silent."
+  },
+  {
+   "guess": "Postel's law",
+   "verdict": "unclear",
+   "why": "Protocol design principle named a law; the proposal does not say whether adages are in or out."
+  },
+  {
+   "guess": "Goodhart's law",
+   "verdict": "fair",
+   "why": "An economics/measurement adage, not specifically about computers."
+  },
+  {
+   "guess": "Amdahl's law",
+   "verdict": "scope-out",
+   "why": "A real, canonical law of computing performance; players reading 'law about computers' will feel cheated if rejected."
+  },
+  {
+   "guess": "Dennard scaling",
+   "verdict": "unclear",
+   "why": "Engineering scaling rule; not always called a law, borderline for any law-named list."
+  },
+  {
+   "guess": "Metcalfe's law",
+   "verdict": "scope-out",
+   "why": "Well-known named network-effect law about networks; the proposal's scope would reject it."
+  },
+  {
+   "guess": "Kryder's law",
+   "verdict": "scope-out",
+   "why": "Named law about storage density; a sensible reading includes it, a statute-only scope rejects it."
+  },
+  {
+   "guess": "Gustafson's law",
+   "verdict": "scope-out",
+   "why": "Named parallel-computing law, a sibling of Amdahl's; excluded by a statute-only scope."
+  },
+  {
+   "guess": "Brooks's law",
+   "verdict": "scope-out",
+   "why": "Famous software engineering law; the proposal would turn it away."
+  },
+  {
+   "guess": "Hofstadter's law",
+   "verdict": "unclear",
+   "why": "Adage about estimating tasks, often cited in software; not specifically computing."
+  },
+  {
+   "guess": "Little's law",
+   "verdict": "unclear",
+   "why": "Queueing theory result used in systems; math law with computing applications, borderline."
+  },
+  {
+   "guess": "Rule 34",
+   "verdict": "fair",
+   "why": "An internet meme rule, not named a law, and unsuitable for the bank."
+  },
+  {
+   "guess": "Poe's law",
+   "verdict": "unclear",
+   "why": "Internet adage named a law; the proposal doesn't rule on memes."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "different",
+   "note": "Reads it as eponymous laws and rules of thumb in software engineering, not legislation."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "different",
+   "note": "Reads it as scaling and performance laws of hardware and architecture."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "different",
+   "note": "Reads it as named laws and principles from CS theory and textbooks."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Leads with internet adages and memes but would also accept real laws like DMCA, so the proposal covers only part of their reading."
+  }
+ ],
+ "issue": "The prompt 'a law about computers or the internet' is read by most players as named laws and adages of computing (Moore's, Amdahl's, Conway's), while the proposal intends only legislation, so most typed answers would be rejected.",
+ "reword": "Name a piece of legislation about computers or the internet (a statute, act, or regulation)",
+ "rulings": [
+  "In: enacted statutes, acts, directives and regulations on computing, data, privacy, or the internet, from any country (GDPR, DMCA, CFAA, Digital Services Act).",
+  "Out: eponymous adages and engineering laws (Moore's, Amdahl's, Conway's, Godwin's, Metcalfe's); route them to a separate named-laws category.",
+  "In or out: bills that never became law (SOPA, PIPA) must be decided explicitly; recommended In, flagged as proposed bills.",
+  "In: broad statutes that matter to tech but are not computer-specific (Patriot Act, HIPAA); decide whether Patriot Act stays given the 'about computers' framing.",
+  "Out: court cases (reserved for tech-court-case) and non-binding frameworks or guidelines."
+ ]
+}

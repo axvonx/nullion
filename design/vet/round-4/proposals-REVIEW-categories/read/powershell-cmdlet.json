@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a PowerShell cmdlet",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asked to name any built-in PowerShell command in the Verb-Noun format, probably a common one they have seen in scripts or Azure/DevOps docs.",
+   "answers": [
+    "Get-Item",
+    "Get-ChildItem",
+    "Write-Host",
+    "Invoke-WebRequest",
+    "Get-Content",
+    "Set-Location"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asked to name a PowerShell cmdlet, likely a Windows administration command for processes, services, or system info, and they would think of sysadmin tasks.",
+   "answers": [
+    "Get-Process",
+    "Get-Service",
+    "Get-ChildItem",
+    "Get-WmiObject",
+    "Restart-Service",
+    "Get-EventLog"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asked to name a canonical cmdlet that follows the Verb-Noun convention, so they pick the well-known examples from tutorials and docs.",
+   "answers": [
+    "Get-Help",
+    "Get-Command",
+    "Get-Member",
+    "Select-Object",
+    "Where-Object",
+    "ForEach-Object"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asked for any PowerShell command they have copy-pasted from a troubleshooting guide, such as fixing Windows or checking the system.",
+   "answers": [
+    "Get-Process",
+    "Get-AppxPackage",
+    "Set-ExecutionPolicy",
+    "Get-Help",
+    "Remove-AppxPackage",
+    "Test-NetConnection"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrower: only cmdlets from the core Microsoft.PowerShell.* modules, excluding module-specific ones like Azure or Exchange",
+  "Wider: any PowerShell command, including aliases (ls, dir, cat, gci) and functions, not just true cmdlets",
+  "Narrower: only cmdlets with a specific verb such as Get-, which many players default to",
+  "Wider: includes cmdlets from add-on modules such as Az, ActiveDirectory, Exchange, or Microsoft Graph (e.g. Connect-AzAccount, Get-ADUser, New-MgUser)",
+  "Wider: any native or external command usable inside PowerShell (e.g. ipconfig, ping)"
+ ]
+}

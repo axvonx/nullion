@@ -1,0 +1,13 @@
+{
+ "model": "claude-opus-5-5",
+ "fix": "reword",
+ "why": "The scope's server, service and application monitoring category is sound, but the bare word 'monitoring system' invites a desktop or gaming-PC reading (Task Manager, HWMonitor, Core Temp). Naming the servers-and-apps domain in the prompt matches it to the scope, and the bank's one local desktop widget comes out.",
+ "prompt": "Name a server or app monitoring system (metrics, logs or alerts)",
+ "scope_in": [],
+ "scope_out": [
+  "Desktop and gaming-PC system monitors that show local hardware or resource stats: Task Manager, Activity Monitor, HWMonitor, HWiNFO, Core Temp, MSI Afterburner, GKrellM."
+ ],
+ "remove": [
+  "GKrellM"
+ ]
+}

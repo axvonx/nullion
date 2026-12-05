@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Nintendo Switch",
+   "verdict": "unclear",
+   "why": "Consoles are a sensible reading of 'electronic toy', but the proposal defers to the video-game-console category without stating whether consoles are In or Out; the spec must rule."
+  },
+  {
+   "guess": "Game Boy",
+   "verdict": "unclear",
+   "why": "Handheld console; the proposal mentions overlap with Game & Watch handhelds but does not say if Game Boy-class handhelds are accepted."
+  },
+  {
+   "guess": "Raspberry Pi",
+   "verdict": "scope-out",
+   "why": "Kits and boards are a sensible reading, but the accept rule (microchip or program) plus the toy-only tail suggests it would be turned away. The spec must rule; as a hobby board rather than a toy it is arguably fair."
+  },
+  {
+   "guess": "Arduino",
+   "verdict": "fair",
+   "why": "A hobbyist microcontroller board is not a toy; only toy-branded kits like Mindstorms fit."
+  },
+  {
+   "guess": "drone",
+   "verdict": "unclear",
+   "why": "Toy drones are remote-controlled electronic toys, but the proposal is silent on RC toys and generic categories versus named products."
+  },
+  {
+   "guess": "RC car",
+   "verdict": "unclear",
+   "why": "Remote-controlled toys are a sensible reading with electronics, yet the 'microchip or program' accept rule might exclude simple radio-controlled cars; a generic type is also not a named product."
+  },
+  {
+   "guess": "robot",
+   "verdict": "unclear",
+   "why": "Generic category word, not a specific toy. The spec must say whether generic types are accepted or only named products (and then toy robots like 2-XL or AIBO would be named)."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes consoles, Raspberry Pi and drones; reads 'toy' as any fun tech gadget, whereas the proposal is chip-bearing toys."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Reaches for dev boards and RC gear as well as toys; only Tamagotchi and Simon fit the proposed scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Literal electronic toys with historical notability; Game Boy is the only fuzzy edge."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats consoles, RC gear and drones as toys; the proposal is narrower and sends consoles to another category."
+  }
+ ],
+ "issue": "'Electronic toy' lets players include consoles, RC toys, drones and hobby boards, but the proposal only covers named chip-driven toys and leaves consoles, RC and generic types unruled, with overlap against the video-game-console category.",
+ "reword": "Name a toy with a built-in chip or program (a handheld, talking or robotic toy, not a game console or hobby board)",
+ "rulings": [
+  "In: named, chip-driven consumer toys and handheld electronic games (Tamagotchi, Furby, Speak & Spell, Simon, Game & Watch-style LCD games, Lego Mindstorms).",
+  "Out: home and handheld video game consoles (Nintendo Switch, Game Boy); they belong to video-game-console. Decide once whether toy-line handhelds like Leapster count as In.",
+  "Out: hobbyist boards and kits not sold as toys (Raspberry Pi, Arduino).",
+  "Out: generic type words (robot, drone, RC car); accept only named products or brands. Decide whether specific toy-branded RC models/drones are In.",
+  "Out: purely mechanical or light-only toys without a chip or program."
+ ]
+}

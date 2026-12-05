@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a Windows service",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a background Windows OS service as seen in services.msc, likely well-known ones like Windows Update or Print Spooler, though could also include IIS or SQL Server running as a Windows service.",
+   "answers": [
+    "Windows Update",
+    "Print Spooler",
+    "IIS",
+    "Windows Defender",
+    "SQL Server",
+    "Task Scheduler"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a Windows NT service process or svchost-hosted service listed in the Service Control Manager, using the short service names or display names.",
+   "answers": [
+    "svchost",
+    "Spooler",
+    "wuauserv",
+    "RPC",
+    "Windows Time",
+    "Event Log"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name an operating-system service or daemon on Windows, a background process managed by the Service Control Manager, such as the print spooler or the update service.",
+   "answers": [
+    "Print Spooler",
+    "Windows Update",
+    "Task Scheduler",
+    "Windows Firewall",
+    "Event Log",
+    "DHCP Client"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a Windows background service I might see in the Services app or Task Manager, ones I have disabled or restarted to fix problems or speed up my PC.",
+   "answers": [
+    "Windows Update",
+    "Windows Defender",
+    "Print Spooler",
+    "SysMain",
+    "Superfetch",
+    "Xbox Live Auth Manager"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a Windows feature or built-in app/service in the consumer sense, such as OneDrive, Windows Search, Microsoft Store, Cortana or Xbox Game Pass",
+  "Name a Microsoft cloud or online service tied to Windows, such as Microsoft 365, Azure or Windows Hello",
+  "Name a Windows Server role or service, such as Active Directory, DNS, DHCP, Hyper-V or IIS",
+  "Name a service in the sense of a Windows Service Pack (e.g. SP1, SP2)",
+  "Name a Windows system process, not necessarily a registered service, such as explorer.exe, csrss.exe or lsass.exe",
+  "Name a third-party program that runs as a Windows service, such as Steam Client Service, Nvidia services or antivirus engines"
+ ]
+}

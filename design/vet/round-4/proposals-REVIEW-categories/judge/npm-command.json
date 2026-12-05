@@ -1,0 +1,121 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "npm start",
+   "verdict": "unclear",
+   "why": "A documented npm command that players type daily, but it is missing from the head and tail lists. The spec must confirm it is in the bank."
+  },
+  {
+   "guess": "npm update",
+   "verdict": "unclear",
+   "why": "A documented command (alias up) that three of four players type. It is not listed, so the spec must confirm it and its aliases."
+  },
+  {
+   "guess": "npm list",
+   "verdict": "unclear",
+   "why": "A documented command whose alias ls is more common. It is not listed, so the spec must say whether list, ls, ll and la all count."
+  },
+  {
+   "guess": "npm uninstall",
+   "verdict": "unclear",
+   "why": "A documented command with aliases remove, rm and un. It is not listed, so the spec must confirm it and its aliases."
+  },
+  {
+   "guess": "npm i",
+   "verdict": "unclear",
+   "why": "A short alias of install that players type constantly. The proposal does not say whether aliases are accepted or merged with the canonical command."
+  },
+  {
+   "guess": "npm run build",
+   "verdict": "unclear",
+   "why": "This is run plus a script argument. The spec must say whether arguments are stripped, so that it normalises to run, or rejected."
+  },
+  {
+   "guess": "npm install",
+   "verdict": "unclear",
+   "why": "The head lists the bare word install. The spec must say that the 'npm ' prefix is optional or stripped."
+  },
+  {
+   "guess": "npx",
+   "verdict": "scope-out",
+   "why": "npx ships with npm and has its own page in the docs index, so a reasonable player counts it. The proposal does not say whether it is in."
+  },
+  {
+   "guess": "npm outdated",
+   "verdict": "unclear",
+   "why": "A real documented command that players name for admin or maintenance. It is not listed, so the spec must confirm it."
+  },
+  {
+   "guess": "npm login",
+   "verdict": "unclear",
+   "why": "A real documented command (alias adduser) that players name. It is not listed, so the spec must confirm it and its aliases."
+  },
+  {
+   "guess": "npm config",
+   "verdict": "unclear",
+   "why": "A real documented command. It is not listed, so the spec must confirm it."
+  },
+  {
+   "guess": "npm cache",
+   "verdict": "unclear",
+   "why": "A real documented command. It is not listed, so the spec must confirm it."
+  },
+  {
+   "guess": "yarn add",
+   "verdict": "fair",
+   "why": "This is a different tool's CLI, not an npm command."
+  },
+  {
+   "guess": "pnpm install",
+   "verdict": "fair",
+   "why": "This is a different tool's CLI, not an npm command."
+  },
+  {
+   "guess": "postinstall",
+   "verdict": "fair",
+   "why": "A lifecycle script hook that npm runs, not a command a user types."
+  },
+  {
+   "guess": "prestart",
+   "verdict": "fair",
+   "why": "A lifecycle script hook that npm runs, not a command a user types."
+  },
+  {
+   "guess": "npm install -g",
+   "verdict": "unclear",
+   "why": "This is install with a flag. The spec must say that flags and arguments are stripped."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Wants the daily subcommands. The proposal covers this reading but omits start, which they type most often."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Gives the obvious subcommands. update and list are missing from the visible list."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Types the standard tutorial subcommands. start, update and uninstall are not shown in the proposal."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Types full strings with arguments or aliases, such as npm run build and npm i. These need normalisation to the bare subcommand."
+  }
+ ],
+ "issue": "The scope never says whether guesses are normalised (bare word vs full string, arguments, aliases), and the listed head omits the most common commands (start, update, list, uninstall), so most plausible guesses are unclear.",
+ "reword": "Name a command of the npm CLI (the word you type after npm, like install)",
+ "rulings": [
+  "In: every subcommand in the npm docs index, including start, update, ls/list, uninstall and outdated, plus removed or joke commands such as xmas and unpublish.",
+  "In: aliases (i, ci, t, rm, up, ls) and the 'npm ' prefix, all normalised to the canonical subcommand.",
+  "In: a subcommand typed with flags or arguments (npm run build, npm install -g), normalised to the bare subcommand.",
+  "Out: other tools (yarn, pnpm), package-specific scripts, and lifecycle hooks (prestart, postinstall, prepublish).",
+  "Decide on npx: either In as a bundled npm CLI command or Out as a separate binary, and state which."
+ ]
+}

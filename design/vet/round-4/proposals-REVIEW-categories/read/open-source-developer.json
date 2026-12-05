@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a free or open-source software developer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a person or organization who makes free/open-source software, probably well-known projects or maintainers in the web/dev world, and they would also accept orgs like Mozilla.",
+   "answers": [
+    "Linus Torvalds",
+    "Mozilla",
+    "Evan You",
+    "Dan Abramov",
+    "Microsoft VS Code team",
+    "Ryan Dahl"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a person or project/organization that develops free/open-source software, leaning toward kernel, toolchain and low-level contributors, treating 'developer' as either an individual or a group.",
+   "answers": [
+    "Linus Torvalds",
+    "GNU",
+    "Richard Stallman",
+    "Greg Kroah-Hartman",
+    "Linux Foundation",
+    "Theo de Raadt"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a famous historical figure or foundation associated with the free software/open source movement, a person is expected but organizations like FSF would be fine.",
+   "answers": [
+    "Richard Stallman",
+    "Linus Torvalds",
+    "Eric Raymond",
+    "Free Software Foundation",
+    "Guido van Rossum",
+    "Andrew Tanenbaum"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a company or team that makes free or open-source programs they use (games, emulators, tools), and they widen it to organizations and projects rather than individual programmers.",
+   "answers": [
+    "Mozilla",
+    "Blender",
+    "VLC",
+    "Valve",
+    "OBS",
+    "Linus Torvalds"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Developer as a company or organization (Mozilla, Red Hat, Canonical, Apache Software Foundation) rather than an individual person",
+  "Developer as a specific piece of software or project (Linux, Firefox, GIMP), naming the software itself instead of its maker",
+  "Developer as an individual person only, famous maintainers or creators",
+  "Free as in freeware/gratis (Skype, Discord, Google) rather than free-as-in-freedom, so companies offering free-to-use software qualify",
+  "Free or open-source game developer, such as indie or modding developers",
+  "Developer of free software specifically in the FSF/GNU sense, excluding permissive or corporate open source",
+  "Developer as a contributor or maintainer of a particular open-source project, not necessarily famous",
+  "Open-source programming language or tool creator (Python, Rust, Git), such as Guido van Rossum or Bjarne Stroustrup",
+  "Developer as a platform/tool-vendor sense (Apache, Eclipse) interpreted as foundations only"
+ ]
+}

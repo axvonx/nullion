@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "❤️ (typed with or without the invisible variation selector U+FE0F, i.e. ❤ vs ❤️)",
+   "verdict": "unclear",
+   "why": "The proposal keys on the glyph, but the text-style and emoji-style forms are different codepoint strings. Keyboards and pasting produce either, so the spec must say both match."
+  },
+  {
+   "guess": ":joy: / :thumbsup: (chat shortcodes)",
+   "verdict": "unclear",
+   "why": "The proposal names CLDR short names and glyphs as keys but not Slack/GitHub/Discord shortcodes, which gamers and developers type. The spec must say whether they are accepted."
+  },
+  {
+   "guess": "crying laughing / thumbs up / poop / skull crying (common names)",
+   "verdict": "unclear",
+   "why": "The risks line says common names need keys, but the scope doesn't define the alias set. Names like 'poop' (CLDR: pile of poo) or 'laughing crying' could be turned away."
+  },
+  {
+   "guess": "U+1F600 (codepoint)",
+   "verdict": "unclear",
+   "why": "This is a sensible reading for systems players, but the proposal lists only glyph and CLDR name as keys."
+  },
+  {
+   "guess": ":) / :D / ¯\\_(ツ)_/¯ (emoticons)",
+   "verdict": "unclear",
+   "why": "Item 18 covers emoticons separately and the proposal calls them a twin only in theme. Players who treat them as emoji need a clear Out ruling."
+  },
+  {
+   "guess": "🇫🇷 / 👩‍💻 / 👨‍👩‍👧 / 1️⃣ (flags, ZWJ sequences, keycaps)",
+   "verdict": "unclear",
+   "why": "The proposal says 'base emoji' and that ZWJ sequences 'count once', which doesn't say whether these are answers, or only collapse into their parent. Flags and keycaps aren't mentioned."
+  },
+  {
+   "guess": "👍🏽 (skin-tone variant)",
+   "verdict": "unclear",
+   "why": "Skin tones are excluded as separate answers, but a player pasting one should presumably be accepted as the base 👍 rather than rejected."
+  },
+  {
+   "guess": "Kappa / PogChamp / Discord custom emotes",
+   "verdict": "fair",
+   "why": "These are platform emotes, not Unicode emoji, and are outside the proposal's source."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Types glyphs or common names, which fits. All six guesses are in the Unicode set. ❤️ depends on variation-selector handling."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as a Unicode character given by glyph or short name. All guesses are accepted. Codepoint entry is a possible extra."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Gives well-known Unicode examples like 😀 and 🙂. Both are base emoji in emoji-test, so all are accepted."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Types reaction emojis from chat. 💀, 😭 and 🗿 are all Unicode base emoji. Could drift to Discord custom emotes or shortcodes, which are out."
+  }
+ ],
+ "issue": "Glyph guesses are all covered, but the proposal doesn't say how variation selectors, shortcodes, common-name aliases, codepoints, skin-tone pastes, and flags, ZWJ or keycap sequences are matched.",
+ "reword": null,
+ "rulings": [
+  "In: the glyph with or without U+FE0F, the CLDR short name, and a curated set of common aliases (e.g. 'poop', 'crying laughing'), all case-insensitive.",
+  "In: a skin-tone variant pasted by the player scores as its base emoji. Out: skin-tone variants as separate answers.",
+  "Unclear → decide: chat shortcodes (:joy:) and codepoints (U+1F602) accepted as aliases, or explicitly Out. Recommended: In for shortcodes (GitHub/Slack gemoji set), Out for codepoints.",
+  "Out: emoticons and text smileys (:), :D, ¯\\_(ツ)_/¯), which belong to item 18, and platform custom emotes (Discord, Twitch, Slack).",
+  "State explicitly whether flags, keycaps and ZWJ sequences are answers. Recommended: flags and keycaps In, ZWJ sequences accepted only as their listed base."
+ ]
+}

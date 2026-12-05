@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "hard drive",
+   "verdict": "unclear",
+   "why": "HDD is not in head or tail; a very common answer and the proposal lists only SSD, so storage drives need a ruling (HDD, hard disk, optical drive)."
+  },
+  {
+   "guess": "hard disk",
+   "verdict": "unclear",
+   "why": "Same as hard drive; textbook phrasing and an alias that must be accepted."
+  },
+  {
+   "guess": "gpu",
+   "verdict": "scope-out",
+   "why": "Graphics card is a core part for every player, yet the proposal lists graphics-card as an overlapping category, which suggests GPU would be turned away."
+  },
+  {
+   "guess": "dram",
+   "verdict": "unclear",
+   "why": "A specific RAM type; the overlap with memory-technology may exclude it, and the proposal does not say whether it counts as RAM."
+  },
+  {
+   "guess": "psu",
+   "verdict": "unclear",
+   "why": "Abbreviation of 'power supply', which is in the head; alias handling must be stated."
+  },
+  {
+   "guess": "alu",
+   "verdict": "unclear",
+   "why": "A sub-component inside the CPU; the proposal does not say whether on-die units count."
+  },
+  {
+   "guess": "cache",
+   "verdict": "unclear",
+   "why": "On-die memory inside the CPU, and it also overlaps memory-technology; the proposal is silent."
+  },
+  {
+   "guess": "northbridge",
+   "verdict": "unclear",
+   "why": "It is in the tail, so it is accepted, but the legacy chipset parts sit at the tail while modern players would type 'chipset' and 'PCH', which the proposal does not cover."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as physical, obvious big parts. Their typical answers (hard drive, gpu) are missing from the proposal's head."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Expects board-level chips, buses and regulators and typed chipset parts. This matches the tail partly, but DRAM and PSU variants must be aliased."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "different",
+   "note": "Reads it as architecture units (ALU, cache, registers), which are logical units of a processor rather than purchasable parts, so the proposal's physical-parts scope does not match."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of retail parts to buy and install; the head matches, but GPU and PSU are central for them and the GPU is at risk of rejection."
+  }
+ ],
+ "issue": "The prompt invites GPU, hard drive and on-die units, but the proposal omits or excludes them (graphics-card overlap, no HDD, no sub-component ruling) while including borderline items such as thermal paste and jumper.",
+ "reword": "Name a physical component or part found inside a desktop computer case.",
+ "rulings": [
+  "In: GPU/graphics card, hard drive/HDD/hard disk, optical drive, and chipset, as main parts; accept abbreviations and aliases (PSU, DRAM, SSD) and treat them as the same answer as the full name; the GPU stays in this category despite overlapping graphics-card.",
+  "Out: software and logical parts (kernel, OS, drivers, registers) and external peripherals (keyboard, mouse, monitor).",
+  "Ruling needed: on-die sub-units (ALU, cache, control unit, transistors) are either In as parts of the CPU or Out as not discrete components; state which one.",
+  "In: board-level parts (VRM, BIOS chip, CMOS battery, capacitor) and expansion cards (NIC, sound card, riser card); Out: ports and connectors covered by computer-port, unless they are internal headers.",
+  "Out: consumables and non-parts (thermal paste, screws, cables) unless the bank explicitly accepts them; decide whether 'case fan' and 'heatsink' count as cooling parts, and drop thermal paste from the Bit Flip joke if it is not a part."
+ ]
+}

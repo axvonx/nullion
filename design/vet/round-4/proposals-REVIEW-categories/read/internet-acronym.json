@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an internet slang acronym",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any common chat/texting acronym like LOL or BRB, though a developer might also lean toward ones used in dev culture such as TL;DR or IIRC.",
+   "answers": [
+    "lol",
+    "brb",
+    "imo",
+    "tldr",
+    "afaik",
+    "iirc"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Everyday internet shorthand used in forums and IRC/Usenet, with a lean toward older, classic ones and possibly technical-forum acronyms.",
+   "answers": [
+    "lol",
+    "brb",
+    "afaik",
+    "imho",
+    "rtfm",
+    "btw"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Widely known chat acronyms that stand for phrases, and they would probably avoid initialisms that are technical terms (like HTTP) since the prompt says slang.",
+   "answers": [
+    "lol",
+    "omg",
+    "brb",
+    "idk",
+    "tbh",
+    "btw"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Slang acronyms from gaming, Discord and social media, widening to include gaming-specific ones like GG and AFK.",
+   "answers": [
+    "gg",
+    "afk",
+    "lol",
+    "brb",
+    "smh",
+    "ngl"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only acronyms proper (pronounced as words, e.g. YOLO, FOMO, LOL as 'lol') versus initialisms (letter-by-letter, e.g. OMG, BTW)",
+  "Acronyms from the early internet/Usenet/IRC era only (e.g. ROFL, IMHO, RTFM)",
+  "Gaming-specific slang acronyms only (GG, AFK, NPC, OP)",
+  "Modern social-media or Gen Z slang acronyms (FOMO, NGL, IYKYK, FR, ICYMI)",
+  "Any internet shorthand including abbreviations and non-acronym forms (e.g. 'tbh', 'pls', 'thx', 'ty')",
+  "Computing/internet technical acronyms treated loosely as 'internet acronyms' (HTTP, DNS, URL, ISP)",
+  "Including emoticon or numeric shorthand such as 143, 404, or 'w/e'",
+  "Expansions rather than the acronym itself (e.g. typing 'laughing out loud')"
+ ]
+}

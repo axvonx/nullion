@@ -1,0 +1,81 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Sony",
+   "verdict": "unclear",
+   "why": "Platform holders appear in the head only via Nintendo, Sega and Atari; the proposal does not say whether conglomerates with games divisions (Sony, Microsoft) count."
+  },
+  {
+   "guess": "Microsoft",
+   "verdict": "unclear",
+   "why": "Microsoft is a platform holder (Xbox) and publisher, but the scope does not say whether general software or hardware firms count as game companies."
+  },
+  {
+   "guess": "Ubisoft",
+   "verdict": "unclear",
+   "why": "A major publisher that is plainly a game company, but the sources are listed only as Wikipedia categories and the head does not show how big modern publishers are handled; it should be accepted."
+  },
+  {
+   "guess": "Rockstar",
+   "verdict": "unclear",
+   "why": "Rockstar Games is a well-known publisher and studio, but subsidiaries and labels (Rockstar, Bethesda, Naughty Dog) are not addressed by the proposal."
+  },
+  {
+   "guess": "Bethesda",
+   "verdict": "unclear",
+   "why": "Bethesda is a subsidiary of Microsoft; the proposal does not say whether subsidiaries and first-party studios are accepted alongside parents."
+  },
+  {
+   "guess": "CD Projekt Red",
+   "verdict": "unclear",
+   "why": "The studio is a division of CD Projekt; the proposal does not say whether the division name, the parent name, or both are accepted."
+  },
+  {
+   "guess": "Capcom",
+   "verdict": "unclear",
+   "why": "A major Japanese publisher that belongs in the bank, but the proposal's head and tail are Western and retro-leaning and do not state whether modern Japanese publishers are in."
+  },
+  {
+   "guess": "EA",
+   "verdict": "unclear",
+   "why": "The abbreviation of Electronic Arts is not covered; the spec must say that common abbreviations and short names are accepted."
+  },
+  {
+   "guess": "Epic Games",
+   "verdict": "unclear",
+   "why": "It is in the tail, so it is accepted, but players may also treat it as an engine company; the proposal does not mention engine or middleware firms such as Unity."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Expects big publishers and platform holders like Microsoft and Sony, plus modern names such as Ubisoft; the proposal is retro and PC-studio heavy and silent on platform holders."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Thinks of console makers and hardware-adjacent firms first (Sony, Microsoft); the proposal does not rule on conglomerates or hardware makers."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Atari, Sega, Nintendo, id Software, Valve and Blizzard all sit in the head or tail."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Types current famous studios and publishers (Rockstar, Bethesda, CD Projekt Red, Capcom) that the retro-leaning tail does not reflect; the proposal does not say whether modern companies are in."
+  }
+ ],
+ "issue": "The prompt reads as any game company, but the proposal's head and tail lean retro and PC and say nothing about platform-holder conglomerates, subsidiaries or labels versus parent companies, abbreviations, or modern publishers, so many natural guesses are unruled.",
+ "reword": "Name a video game developer or publisher (past or present)",
+ "rulings": [
+  "In: both developers and publishers, current and defunct, including modern major publishers (Ubisoft, Capcom, Rockstar, CD Projekt).",
+  "In: platform holders with a games business (Sony, Microsoft, Nintendo, Sega, Atari).",
+  "In: subsidiaries and studio labels (Bethesda, Naughty Dog, Rockstar) alongside their parents, with common abbreviations and short names accepted (EA, Epic).",
+  "Out: hardware or peripheral makers (Nvidia, Razer, Logitech) and engine or middleware firms (Unity) unless they also publish or develop games.",
+  "Out: non-game conglomerates that have only incidentally made a game (Google, Tencent as a mere investor); decide on mobile firms (Supercell, King, Zynga) and state them In."
+ ]
+}

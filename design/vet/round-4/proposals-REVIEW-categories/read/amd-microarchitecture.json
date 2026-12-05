@@ -1,0 +1,66 @@
+{
+ "prompt": "Name an AMD microarchitecture",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They take it as asking for AMD's CPU architecture names, mainly the well-known Ryzen-era 'Zen' generations, and probably don't think about GPUs or older designs.",
+   "answers": [
+    "Zen",
+    "Zen 2",
+    "Zen 3",
+    "Zen 4",
+    "Zen 5",
+    "RDNA"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They take it as asking for any AMD core or GPU microarchitecture codename, old or new, across CPU, GPU and compute lines, and would lean toward precise names rather than marketing names.",
+   "answers": [
+    "Zen 4",
+    "Zen 3",
+    "Bulldozer",
+    "K8",
+    "RDNA 2",
+    "GCN"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They take it as asking for AMD processor designs they've seen in textbooks and courses, including classic x86 lines like K6, K7 and K8 and Zen, and probably not GPUs.",
+   "answers": [
+    "Zen",
+    "K8",
+    "Bulldozer",
+    "K7",
+    "K6",
+    "Zen 2"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They take it as asking for the CPU or GPU architecture names behind Ryzen and Radeon cards, and they'd think of Zen generations and RDNA before older lines.",
+   "answers": [
+    "Zen 3",
+    "Zen 4",
+    "RDNA 2",
+    "RDNA 3",
+    "Zen 2",
+    "Zen 5"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only CPU microarchitectures (Zen, K8, Bulldozer), excluding GPU architectures",
+  "Only GPU microarchitectures (GCN, RDNA, CDNA, TeraScale)",
+  "Marketing or product-family names (Ryzen, Athlon, EPYC, Threadripper, Radeon) treated as microarchitectures",
+  "Internal codenames of specific chips or cores (Vermeer, Raphael, Zen 3 'Milan', Navi 21) rather than architecture generations",
+  "Only the current or recent architectures (Zen 4, Zen 5, RDNA 3)",
+  "Historical or legacy designs only (K5, K6, K7, K8, Bulldozer, Jaguar)",
+  "Low-power and embedded lines (Bobcat, Jaguar, Puma, Zen-based Embedded)",
+  "Whole-family answers versus specific numbered generations (Zen vs Zen 3 counted separately or as one)",
+  "Any AMD architecture including ISA-level ones such as x86-64 or AMD64",
+  "Accelerator and data-center architectures (CDNA, Instinct, XDNA)"
+ ]
+}
