@@ -1,0 +1,856 @@
+{
+ "acpi-table": {
+  "prompt": "Name an ACPI table",
+  "pick": "WPBT",
+  "member": "yes",
+  "is_a": "ACPI System Description Table (Windows Platform Binary Table)",
+  "why": "WPBT is a four-character-signature table that firmware publishes under an ACPI-related extension (Microsoft's spec), the same kind of vendor-defined table as MSDM and SLIC."
+ },
+ "approximate-nearest-neighbor-index": {
+  "prompt": "Name an approximate nearest neighbor index",
+  "pick": "balanced box-decomposition tree",
+  "member": "yes",
+  "is_a": "tree-based approximate nearest neighbor data structure",
+  "why": "The BBD tree (Arya and Mount's ANN library) is a published tree index designed specifically for approximate nearest-neighbor search, fitting the tree-based sub-kind and distinct from a plain KD-tree used exactly."
+ },
+ "architectural-pattern": {
+  "prompt": "Name an architectural pattern",
+  "pick": "tuple space",
+  "member": "yes",
+  "is_a": "shared-state coordination architectural pattern (Linda model)",
+  "why": "The scope spec explicitly lists tuple space under Shared-nothing/shared-state and coordination sub-kinds and as an example answer, so it is a member."
+ },
+ "arm-core": {
+  "prompt": "Name an ARM core",
+  "pick": "ARM1",
+  "member": "yes",
+  "is_a": "classic ARM CPU core (first ARM processor)",
+  "why": "ARM1 is the original ARM core design and is explicitly listed under classic ARM cores in the scope spec."
+ },
+ "assistive-technology": {
+  "prompt": "Name an assistive or accessibility technology",
+  "pick": "Optophone",
+  "member": "yes",
+  "is_a": "historical reading device for blind people",
+  "why": "The optophone (Fournier d'Albe, 1913) converted printed text into audible tones so blind users could read, which fits the scope's 'current or historical' reading aids made for people with disabilities, though it predates computers and is a hardware aid rather than a computer-era product."
+ },
+ "black-computing-pioneer": {
+  "prompt": "Name a Black pioneer in computing",
+  "pick": "Clarence Ellis",
+  "member": "yes",
+  "is_a": "Black American computer scientist",
+  "why": "Clarence \"Skip\" Ellis was a Black computer scientist known for pioneering groupware, operational transformation and office automation research, and is the first Black person to earn a PhD in computer science."
+ },
+ "bluetooth-profile": {
+  "prompt": "Name a Bluetooth profile",
+  "pick": "ICP",
+  "member": "yes",
+  "is_a": "Bluetooth Classic profile (legacy)",
+  "why": "The Intercom Profile (ICP) is a Bluetooth SIG profile for intercom-style voice calls between devices, and the scope spec explicitly lists it as In, including withdrawn and legacy profiles."
+ },
+ "bootloader": {
+  "prompt": "Name a bootloader",
+  "pick": "iBoot",
+  "member": "yes",
+  "is_a": "Apple's bootloader for iOS/iPadOS/watchOS devices",
+  "why": "iBoot is the program that runs after the Boot ROM and loads and starts the XNU kernel on Apple devices, matching the In ruling for Apple loaders."
+ },
+ "build-tool": {
+  "prompt": "Name a build tool",
+  "pick": "redo",
+  "member": "yes",
+  "is_a": "dependency-driven build system",
+  "why": "redo (Daniel J. Bernstein's design, implemented by apenwarr/redo and goredo) is a build system that rebuilds targets from dependency scripts, and the scope spec lists it explicitly under graph and low-level builders."
+ },
+ "bus-standard": {
+  "prompt": "Name a computer bus or peripheral interface standard",
+  "pick": "Greybus",
+  "member": "borderline",
+  "is_a": "application-layer protocol stack for modular peripherals, running over UniPro or UART (Linux kernel subsystem)",
+  "why": "Greybus defines how a host talks to modules such as cameras, sensors and GPIO over an underlying transport, so a player might count it as a peripheral interface, but it is a protocol layered on other buses rather than a bus or hardware interface standard itself."
+ },
+ "cache-replacement-policy": {
+  "prompt": "Name a cache replacement policy",
+  "pick": "2Q",
+  "member": "yes",
+  "is_a": "scan-resistant cache replacement policy",
+  "why": "2Q (Two-Queue) is a named eviction algorithm from Johnson and Shasha's paper, listed explicitly in the scope spec's scan-resistant and adaptive sub-kind, and the aliases Two-Queue and 2-queue are just spellings of it."
+ },
+ "character-encoding": {
+  "prompt": "Name a character encoding",
+  "pick": "Chinese telegraph code",
+  "member": "yes",
+  "is_a": "telegraph code mapping Chinese characters to numbers",
+  "why": "The Chinese telegraph code (Standard Telegraph Codebook) maps Chinese characters to four-digit numbers, a historical telegraph character encoding, and the scope explicitly counts telegraph codes."
+ },
+ "ci-service": {
+  "prompt": "Name a continuous integration service",
+  "pick": "Tinderbox",
+  "member": "yes",
+  "is_a": "Mozilla's historical continuous integration build server system",
+  "why": "Tinderbox is a named historical CI system (Mozilla's) that automatically builds code on each change and reports results on a status page, fitting the 'Historical CI servers' and 'any named CI service, current or historical' rulings."
+ },
+ "code-formatter": {
+  "prompt": "Name a code formatter",
+  "pick": "fourmolu",
+  "member": "yes",
+  "is_a": "Haskell source code formatter",
+  "why": "Fourmolu is a Haskell formatter (a configurable fork of ormolu) that rewrites source into a consistent layout, matching the functional-language formatters sub-kind."
+ },
+ "code-smell": {
+  "prompt": "Name a code smell",
+  "pick": "jaywalking",
+  "member": "no",
+  "is_a": "Jaywalking is a traffic offense; also a name for a Java/PL idiom? No, it is a pedestrian offense",
+  "why": "Jaywalking is crossing a street illegally and appears in no code smell or anti-pattern catalogue."
+ },
+ "collision-detection-algorithm": {
+  "prompt": "Name a collision detection algorithm",
+  "pick": "Tight-Inclusion CCD",
+  "member": "yes",
+  "is_a": "continuous collision detection algorithm (time-of-impact solver)",
+  "why": "Tight-Inclusion CCD (Wang et al. 2021) is a named, conservative continuous collision detection method for computing time of impact between moving mesh primitives (vertex-face and edge-edge), matching the scope's CCD/TOI sub-kind."
+ },
+ "color-space": {
+  "prompt": "Name a color space",
+  "pick": "CIE RGB",
+  "member": "yes",
+  "is_a": "RGB color space (CIE 1931)",
+  "why": "CIE 1931 RGB is a named color space defined by monochromatic primaries at 700, 546.1 and 435.8 nm that maps RGB values to perceived color, and it is the basis for CIE XYZ."
+ },
+ "column-encoding-scheme": {
+  "prompt": "Name a column encoding scheme",
+  "pick": "Varint-G8IU",
+  "member": "yes",
+  "is_a": "variable-length integer byte code (SIMD group varint)",
+  "why": "Varint-G8IU is a named SIMD-oriented group-varint integer byte code from Stepanov et al., matching the 'integer byte codes' sub-kind alongside group varint, Stream VByte and Masked VByte, and it is used for compressing integer columns and posting lists."
+ },
+ "combinatorial-optimization-heuristic": {
+  "prompt": "Name a combinatorial optimization heuristic",
+  "pick": "min-conflicts heuristic",
+  "member": "yes",
+  "is_a": "local-search heuristic for constraint satisfaction and combinatorial problems",
+  "why": "Min-conflicts (Minton et al.) is a named local-search heuristic that repairs assignments by choosing the value minimizing conflicts, used on NP-hard problems like n-queens and scheduling, so it fits the local search sub-kind and the accepts line."
+ },
+ "complexity-class": {
+  "prompt": "Name a complexity class",
+  "pick": "BQP_CTC",
+  "member": "yes",
+  "is_a": "quantum complexity class (BQP with closed timelike curves)",
+  "why": "BQP_CTC is the class of decision problems solvable by a bounded-error quantum computer with closed timelike curves, defined by Aaronson and Watrous and listed in the Complexity Zoo (equal to PSPACE)."
+ },
+ "computational-geometry-algorithm": {
+  "prompt": "Name a computational geometry algorithm",
+  "pick": "Chazelle's triangulation",
+  "member": "yes",
+  "is_a": "polygon triangulation algorithm (linear-time)",
+  "why": "Chazelle's 1991 algorithm triangulates a simple polygon in linear time, a named author-based method that fits the triangulation sub-kind."
+ },
+ "computer-port": {
+  "prompt": "Name a computer port or connector",
+  "pick": "XJACK",
+  "member": "yes",
+  "is_a": "proprietary retractable PC Card network/modem connector",
+  "why": "The XJACK is a vendor-specific physical connector (3Com's pop-out RJ-11/RJ-45 jack on Type II PC Cards), which the scope explicitly admits as a proprietary and obsolete design."
+ },
+ "concurrency-control-protocol": {
+  "prompt": "Name a concurrency control protocol",
+  "pick": "Lehman-Yao B-link protocol",
+  "member": "yes",
+  "is_a": "B-tree concurrency control protocol (index latching)",
+  "why": "The scope spec lists the Lehman–Yao B-link protocol explicitly under tree and page latching sub-kinds, and it is a named protocol for concurrent B-tree operations."
+ },
+ "consensus-protocol": {
+  "prompt": "Name a consensus protocol",
+  "pick": "Synod",
+  "member": "yes",
+  "is_a": "consensus protocol (single-decree core of Paxos)",
+  "why": "The scope spec lists Synod explicitly under the Paxos family as the single-decree core of Paxos, and its listed aliases (Synod protocol, Lamport Synod) name the same protocol."
+ },
+ "cpu-side-channel-attack": {
+  "prompt": "Name a CPU side-channel attack",
+  "pick": "NetSpectre",
+  "member": "yes",
+  "is_a": "remote Spectre-variant transient-execution attack",
+  "why": "NetSpectre (Schwarz et al., 2019) is a named Spectre variant that remotely infers secrets from CPU microarchitectural state (cache and AVX-unit timing), so it falls under the transient-execution sub-kind even though the attacker is across a network."
+ },
+ "cryptographic-hardness-assumption": {
+  "prompt": "Name a cryptographic hardness assumption",
+  "pick": "computational supersingular isogeny problem",
+  "member": "yes",
+  "is_a": "isogeny-based hardness problem",
+  "why": "The computational supersingular isogeny (CSSI) problem is the named problem underlying SIDH/SIKE security, matching the scope's 'supersingular isogeny problems behind SIDH' sub-kind."
+ },
+ "database": {
+  "prompt": "Name a database",
+  "pick": "Integrated Data Store",
+  "member": "yes",
+  "is_a": "historical network-model DBMS (CODASYL)",
+  "why": "Integrated Data Store (IDS), created by Charles Bachman at General Electric, is a named historical database management system, which the scope's In list covers as a current or historical product."
+ },
+ "debugger": {
+  "prompt": "Name a debugger",
+  "pick": "acid",
+  "member": "yes",
+  "is_a": "Plan 9 programmable debugger",
+  "why": "Acid is Plan 9's scriptable debugger by Phil Winterbottom, which controls running processes with breakpoints, stepping and variable inspection, so it is a historical debugger known by its own name (not the unrelated ACID database acronym)."
+ },
+ "dependency-injection-framework": {
+  "prompt": "Name a dependency injection framework",
+  "pick": "Apache Avalon",
+  "member": "yes",
+  "is_a": "Java IoC container framework (Apache Avalon)",
+  "why": "Apache Avalon was a historical Java framework with an Inversion-of-Control container (Avalon Framework, Merlin, Fortress, Phoenix) that wired components and their services, fitting 'current or historical' DI frameworks."
+ },
+ "design-pattern": {
+  "prompt": "Name a design pattern",
+  "pick": "strangler fig",
+  "member": "borderline",
+  "is_a": "software migration/architectural pattern",
+  "why": "Strangler Fig (Fowler, popularised in microservices pattern catalogues) is a named reusable pattern for incrementally replacing legacy systems, but it is an architectural/migration pattern rather than a Gang of Four-style object-oriented design pattern, so it fits only a loose player's reading."
+ },
+ "design-principle": {
+  "prompt": "Name a software design principle",
+  "pick": "Mechanical sympathy",
+  "member": "yes",
+  "is_a": "performance-oriented software design principle",
+  "why": "The scope spec lists mechanical sympathy under the Performance sub-kind and as an example, and it is a named principle (popularised by Martin Thompson) guiding design to fit hardware behaviour."
+ },
+ "disassembler": {
+  "prompt": "Name a disassembler or decompiler",
+  "pick": "WDasm",
+  "member": "yes",
+  "is_a": "Windows x86 disassembler program",
+  "why": "WDasm (WinDasm) is a named standalone disassembler for Win32 executables, fitting the native disassemblers sub-kind."
+ },
+ "distributed-hash-table": {
+  "prompt": "Name a distributed hash table",
+  "pick": "Overnet",
+  "member": "yes",
+  "is_a": "Kademlia-based DHT network (eDonkey/eMule)",
+  "why": "Overnet was a deployed peer-to-peer overlay that used a Kademlia-based DHT for file and keyword lookup, so it is a named DHT system."
+ },
+ "dns-record-type": {
+  "prompt": "Name a DNS record type",
+  "pick": "NULL",
+  "member": "yes",
+  "is_a": "obsolete experimental DNS resource record type (TYPE 10)",
+  "why": "NULL is a registered RR type (TYPE 10, RFC 1035) and the scope spec explicitly lists it under obsolete and experimental types."
+ },
+ "documentation-generator": {
+  "prompt": "Name a documentation generator",
+  "pick": "TestDox",
+  "member": "no",
+  "is_a": "PHPUnit agile documentation feature (test-name-to-sentence formatter)",
+  "why": "TestDox turns test method names into readable specification sentences (PHPUnit's --testdox, also JUnit/Kotlin variants), so it documents tests rather than building API or project reference documentation from source comments or a doc tree."
+ },
+ "domain-specific-language": {
+  "prompt": "Name a domain-specific language",
+  "pick": "Game Oriented Assembly Lisp",
+  "member": "yes",
+  "is_a": "domain-specific programming language for game development (Naughty Dog's Lisp dialect)",
+  "why": "GOAL was a named Lisp-based language designed specifically for writing PlayStation 2 game code at Naughty Dog, so it is a language built for one application area (game programming), though its documentation is mostly postmortems and talks rather than a formal published spec, which makes it slightly borderline on the 'published specification' point."
+ },
+ "dynamic-programming-problem": {
+  "prompt": "Name a dynamic programming problem",
+  "pick": "Knuth–Plass line breaking algorithm",
+  "member": "yes",
+  "is_a": "dynamic programming algorithm for optimal paragraph line breaking",
+  "why": "The Knuth–Plass algorithm is a named algorithm from a paper whose standard solution is dynamic programming over breakpoints (minimizing total badness), so it fits the scope's 'named problems and algorithms from papers or libraries' rule like Viterbi or Held–Karp."
+ },
+ "elf-section": {
+  "prompt": "Name an ELF section",
+  "pick": ".tm_clone_table",
+  "member": "yes",
+  "is_a": "GNU toolchain ELF section (transactional memory clone table)",
+  "why": ".tm_clone_table is a real section emitted by GCC's crtstuff/crtbegin and placed by the GNU ld default linker script, so it is a toolchain-defined ELF section name."
+ },
+ "elliptic-curve": {
+  "prompt": "Name an elliptic curve",
+  "pick": "FourQ",
+  "member": "yes",
+  "is_a": "named elliptic curve (twisted Edwards, Costello-Longa)",
+  "why": "FourQ is a specific curve published in a paper and listed explicitly under the scope's research-curves sub-kind and examples."
+ },
+ "error-code": {
+  "prompt": "Name an error-detecting or error-correcting code",
+  "pick": "Nordstrom-Robinson code",
+  "member": "yes",
+  "is_a": "nonlinear binary error-correcting block code",
+  "why": "The Nordstrom-Robinson code is a named (16,256,6) nonlinear binary code for correcting errors, a named block code like Golay or Reed-Muller, so it fits the block codes sub-kind even though it is not listed there."
+ },
+ "exploit-mitigation": {
+  "prompt": "Name an exploit mitigation",
+  "pick": "PAGEEXEC",
+  "member": "yes",
+  "is_a": "PaX non-executable memory mitigation",
+  "why": "The scope spec explicitly lists PaX's PAGEEXEC under non-executable memory as a named mitigation."
+ },
+ "fft-algorithm": {
+  "prompt": "Name an FFT algorithm",
+  "pick": "irrational base discrete weighted transform",
+  "member": "borderline",
+  "is_a": "FFT-based weighted convolution technique for modular multiplication (Crandall-Fagin)",
+  "why": "IBDWT applies an FFT with weighting to do multiplication modulo Mersenne-type numbers rather than being a new algorithm for computing the DFT, though a lenient player might count it as a named weighted-transform variant."
+ },
+ "floating-point-format": {
+  "prompt": "Name a floating-point format",
+  "pick": "Microsoft Binary Format",
+  "member": "yes",
+  "is_a": "historical binary floating-point number format",
+  "why": "Microsoft Binary Format is a named vendor-specific binary floating-point representation and is explicitly listed in the scope spec under extended and niche formats."
+ },
+ "frontend-ui-library": {
+  "prompt": "Name a front-end UI library",
+  "pick": "Hyperapp",
+  "member": "yes",
+  "is_a": "JavaScript UI framework (view layer)",
+  "why": "Hyperapp is a tiny JavaScript framework for building browser UIs with a virtual DOM and Elm-style state management, matching the view and component libraries sub-kind."
+ },
+ "fuzzer": {
+  "prompt": "Name a fuzzer",
+  "pick": "Csmith",
+  "member": "yes",
+  "is_a": "random C program generator for compiler fuzzing",
+  "why": "The scope spec explicitly lists Csmith under grammar and generation fuzzers and in 'In' as a named fuzzing design."
+ },
+ "game-engine": {
+  "prompt": "Name a game engine",
+  "pick": "Filmation",
+  "member": "yes",
+  "is_a": "proprietary isometric 3D game engine (Ultimate Play the Game / Ashby Computers)",
+  "why": "Filmation is a named in-house engine used for Knight Lore, Alien 8 and other Ultimate titles, so it fits the proprietary studio engine sub-kind."
+ },
+ "git-subcommand": {
+  "prompt": "Name a git subcommand",
+  "pick": "whatchanged",
+  "member": "yes",
+  "is_a": "porcelain (ancillary interrogator) git subcommand",
+  "why": "git-whatchanged is documented in the git(1) command list as a log-style history command; it is deprecated in favour of git log but remains a documented git command."
+ },
+ "hardware-description-language": {
+  "prompt": "Name a hardware description language",
+  "pick": "Lola",
+  "member": "yes",
+  "is_a": "hardware description language (Niklaus Wirth's, ETH Zurich)",
+  "why": "Lola is Wirth's digital-logic HDL, used to describe the RISC processor in Project Oberon, and the scope accepts any HDL from any research group, current or historical."
+ },
+ "historical-cipher": {
+  "prompt": "Name a historical cipher",
+  "pick": "VIC cipher",
+  "member": "yes",
+  "is_a": "Cold War-era hand cipher system (straddling checkerboard plus transposition)",
+  "why": "The VIC cipher is a named pencil-and-paper cipher used by Soviet spies in the 1950s, before modern computing and within the roughly-1970 window, so it fits as a named classical-style cipher system."
+ },
+ "http-status-code": {
+  "prompt": "Name an HTTP status code",
+  "pick": "402 Payment Required",
+  "member": "yes",
+  "is_a": "HTTP status code (4xx client error)",
+  "why": "402 Payment Required is registered in the IANA HTTP Status Code Registry (reserved for future use), and the registry's reason phrase and number both match the accepted forms."
+ },
+ "ide": {
+  "prompt": "Name an IDE",
+  "pick": "Interlisp-D",
+  "member": "yes",
+  "is_a": "Lisp programming environment (IDE)",
+  "why": "Interlisp-D is Xerox's integrated Lisp development environment bundling structure editor, debugger, inspector and file/project tools, matching the scope's Smalltalk and Lisp environments sub-kind alongside Genera."
+ },
+ "ieee-802-standard": {
+  "prompt": "Name an IEEE 802 standard",
+  "pick": "10BASE5",
+  "member": "borderline",
+  "is_a": "Ethernet physical-layer variant (thick coax) specified within IEEE 802.3",
+  "why": "10BASE5 was the original 802.3 medium (clause 8) rather than a separately numbered 802.x standard or amendment, so it is a part of 802.3, and whether a player's reading counts it is a judgment call."
+ },
+ "integer-sequence": {
+  "prompt": "Name an integer sequence",
+  "pick": "Gijswijt's sequence",
+  "member": "yes",
+  "is_a": "self-referential integer sequence (OEIS A090822)",
+  "why": "Gijswijt's sequence is a named infinite list of integers defined by a rule (each term is the maximal number of repeated blocks at the end of the preceding terms), matching the self-referential sub-kind alongside Golomb and Kolakoski."
+ },
+ "join-algorithm": {
+  "prompt": "Name a join algorithm",
+  "pick": "NPRR",
+  "member": "yes",
+  "is_a": "worst-case-optimal multiway join algorithm",
+  "why": "NPRR (Ngo, Porat, Ré, Rudra) is a named worst-case-optimal join algorithm, listed explicitly in the scope spec's multiway sub-kind."
+ },
+ "kubernetes-resource-kind": {
+  "prompt": "Name a Kubernetes resource kind",
+  "pick": "ComponentStatus",
+  "member": "yes",
+  "is_a": "built-in core v1 Kubernetes API kind",
+  "why": "ComponentStatus is a core v1 kind listed by kubectl api-resources (shortname cs), served by the API server though deprecated since v1.19, so it still qualifies as a built-in kind."
+ },
+ "language-feature": {
+  "prompt": "Name a programming language feature",
+  "pick": "macro hygiene",
+  "member": "yes",
+  "is_a": "property of a macro system",
+  "why": "Macro hygiene is a named capability of a language's macro system (e.g., Scheme's R5RS/R6RS, Racket, Rust's macro_rules!) described in language specifications and research papers, so a sensible player would accept it as a language feature."
+ },
+ "lgbtq-person-in-computing": {
+  "prompt": "Name an LGBTQ+ person in computing",
+  "pick": "Rebecca Heineman",
+  "member": "yes",
+  "is_a": "video game programmer (transgender woman)",
+  "why": "Rebecca Heineman is a notable game developer and Wikipedia-classified transgender woman who has publicly identified as such."
+ },
+ "linux-boot-parameter": {
+  "prompt": "Name a Linux kernel boot parameter",
+  "pick": "srbds",
+  "member": "yes",
+  "is_a": "Linux kernel command-line parameter (security mitigation)",
+  "why": "srbds= is documented in kernel-parameters.txt as the boot option controlling the Special Register Buffer Data Sampling mitigation, so the bare keyword is a member under the mitigations sub-kind."
+ },
+ "linux-capability": {
+  "prompt": "Name a Linux capability",
+  "pick": "CAP_DAC_READ_SEARCH",
+  "member": "yes",
+  "is_a": "Linux capability (CAP_ name)",
+  "why": "CAP_DAC_READ_SEARCH is defined in capabilities(7) and listed in the scope spec's file access sub-kind, and the short form DAC_READ_SEARCH is an accepted way of naming it."
+ },
+ "linux-errno": {
+  "prompt": "Name a Linux errno value",
+  "pick": "EJUKEBOX",
+  "member": "yes",
+  "is_a": "Linux kernel-internal errno macro (NFS-related)",
+  "why": "EJUKEBOX (528, 'Request initiated, but will not complete before timeout') is defined in include/linux/errno.h alongside EBADTYPE and ESERVERFAULT, so it falls under the In ruling for kernel-internal and NFS protocol-internal codes."
+ },
+ "linux-kernel-thread": {
+  "prompt": "Name a Linux kernel thread",
+  "pick": "idle_inject",
+  "member": "yes",
+  "is_a": "per-CPU kernel thread family (idle injection for thermal/power capping)",
+  "why": "The kernel's idle_inject driver (kernel/power/idle_inject.c) creates kthreads named idle_inject/N, so idle_inject is the family name of a real kernel thread, even though it is not among the listed sub-kind examples."
+ },
+ "linux-perf-event": {
+  "prompt": "Name a Linux perf event",
+  "pick": "dummy",
+  "member": "yes",
+  "is_a": "Linux perf software event (PERF_COUNT_SW_DUMMY)",
+  "why": "The scope spec explicitly lists dummy under software events, and it appears in perf list and the uapi header as a placeholder event."
+ },
+ "linux-sysctl-key": {
+  "prompt": "Name a Linux sysctl key",
+  "pick": "net.ipv4.tcp_challenge_ack_limit",
+  "member": "yes",
+  "is_a": "Linux kernel sysctl key (net.ipv4 TCP tunable)",
+  "why": "It is a real dotted key under /proc/sys/net/ipv4, documented in the kernel's ip-sysctl docs, and the path form counts as the same key."
+ },
+ "linux-system-call": {
+  "prompt": "Name a Linux system call",
+  "pick": "tuxcall",
+  "member": "yes",
+  "is_a": "unimplemented/reserved Linux syscall slot (x86-64)",
+  "why": "tuxcall is listed in the x86-64 kernel syscall table (number 184, wired to sys_ni_syscall) and in the unimplemented(2) man page, which is the same kind of retired or stubbed entry as afs_syscall that the scope spec accepts."
+ },
+ "linux-tracing-tool": {
+  "prompt": "Name a Linux tracing tool",
+  "pick": "mmiotrace",
+  "member": "yes",
+  "is_a": "ftrace built-in tracer (kernel MMIO access tracer)",
+  "why": "mmiotrace is a named ftrace tracer selectable via current_tracer that records memory-mapped I/O accesses, and the scope spec explicitly lists it as its own answer."
+ },
+ "lock": {
+  "prompt": "Name a type of lock",
+  "pick": "Malthusian lock",
+  "member": "yes",
+  "is_a": "NUMA-aware scalable lock algorithm",
+  "why": "Malthusian lock (Dice) is a named mutual-exclusion lock that culls excess contending threads, and the scope spec explicitly lists it under NUMA-aware and scalable locks."
+ },
+ "logging-library": {
+  "prompt": "Name a logging library",
+  "pick": "NanoLog",
+  "member": "yes",
+  "is_a": "C++ logging library",
+  "why": "NanoLog is a published high-performance C++ logging system (from Stanford) for writing diagnostic log messages from programs, fitting the C and C++ sub-kind."
+ },
+ "lossless-compression-algorithm": {
+  "prompt": "Name a lossless compression algorithm",
+  "pick": "LZS",
+  "member": "yes",
+  "is_a": "dictionary-based lossless compression algorithm (LZ77 variant)",
+  "why": "LZS (Lempel-Ziv-Stac) is a named LZ77-family dictionary coder that exactly recovers the original data, used in Stac Electronics products and in protocols like PPP and Cisco's compression."
+ },
+ "markup-language": {
+  "prompt": "Name a markup language",
+  "pick": "IBM Generalized Markup Language",
+  "member": "yes",
+  "is_a": "historical markup language (IBM's GML, precursor to SGML)",
+  "why": "GML is a named, documented historical markup language created by Goldfarb, Mosher and Lorie at IBM in 1969 and is the direct ancestor of SGML, so it is a member under the 'current and historical languages' rule."
+ },
+ "mcmc-sampling-algorithm": {
+  "prompt": "Name an MCMC sampling algorithm",
+  "pick": "coupling from the past",
+  "member": "borderline",
+  "is_a": "perfect (exact) sampling technique for Markov chains",
+  "why": "Coupling from the past (Propp-Wilson) is a Markov-chain-based method that draws exact samples from the stationary distribution, so it is MCMC-adjacent and a sensible player might accept it, but it is a perfect-sampling scheme rather than a standard MCMC sampler that runs a chain to approximate convergence."
+ },
+ "media-player": {
+  "prompt": "Name a media player",
+  "pick": "SoundJam MP",
+  "member": "yes",
+  "is_a": "historical Mac MP3 player application",
+  "why": "SoundJam MP was a desktop MP3 player and ripper for classic Mac OS (later became iTunes), so it is an audio player application on a historical platform."
+ },
+ "memory-allocator": {
+  "prompt": "Name a memory allocator",
+  "pick": "Mesh",
+  "member": "yes",
+  "is_a": "general-purpose memory allocator (drop-in malloc replacement)",
+  "why": "Mesh is a named allocator (Powers, Tench, Berger, McGregor) for C/C++ heaps that compacts memory by merging pages, so it is an allocator implementation, not merely a tool concerning one."
+ },
+ "memory-technology": {
+  "prompt": "Name a computer memory technology",
+  "pick": "core rope",
+  "member": "yes",
+  "is_a": "read-only magnetic-core memory (variant of core memory)",
+  "why": "Core rope memory is a named historical memory technology, famously used in the Apollo Guidance Computer, that stores data by threading wires through or around magnetic cores."
+ },
+ "monitoring-system": {
+  "prompt": "Name a monitoring system",
+  "pick": "Xymon",
+  "member": "yes",
+  "is_a": "network and host monitoring system (Hobbit/Xymon, Big Brother-style)",
+  "why": "Xymon (formerly Hobbit) is an open-source check-and-alerting system that monitors hosts and services with a web dashboard, fitting the check and alerting and host and service watcher sub-kinds alongside Big Brother."
+ },
+ "music-software": {
+  "prompt": "Name a music-making program",
+  "pick": "Songsmith",
+  "member": "yes",
+  "is_a": "automatic accompaniment music-creation program",
+  "why": "Microsoft Research Songsmith is a standalone application that generates backing accompaniment from sung vocals, so it is used to compose and produce music and fits the accepted software kinds."
+ },
+ "network-protocol": {
+  "prompt": "Name a network protocol",
+  "pick": "Internet Stream Protocol",
+  "member": "yes",
+  "is_a": "experimental internet-layer network protocol",
+  "why": "Internet Stream Protocol (ST, ST-II) is a historic protocol specified in RFC 1190 and RFC 1819 for real-time stream delivery, so it is a named communication protocol in the category."
+ },
+ "numerical-quadrature-rule": {
+  "prompt": "Name a numerical quadrature rule",
+  "pick": "Bode's rule",
+  "member": "yes",
+  "is_a": "Newton–Cotes quadrature rule (5-point closed)",
+  "why": "Bode's rule is the name often given to the 5-point closed Newton–Cotes formula (commonly conflated with Boole's rule), a named equally spaced-node rule for approximating a definite integral."
+ },
+ "ode-solver": {
+  "prompt": "Name an ODE solver",
+  "pick": "Gill's method",
+  "member": "yes",
+  "is_a": "Runge-Kutta variant (fourth-order one-step ODE integrator)",
+  "why": "Gill's method is a named Runge-Kutta scheme for numerically integrating ODEs, and the scope spec lists it explicitly under historical and early codes."
+ },
+ "orm": {
+  "prompt": "Name an ORM",
+  "pick": "Java Data Objects",
+  "member": "yes",
+  "is_a": "Java object-persistence specification/API",
+  "why": "JDO is a named object-persistence framework/standard for mapping Java objects to databases (implemented by DataNucleus), which the scope's In rule covers as an object-persistence framework."
+ },
+ "package-manager": {
+  "prompt": "Name a package manager",
+  "pick": "Cabal",
+  "member": "yes",
+  "is_a": "Haskell package manager/build tool",
+  "why": "Cabal is the Haskell ecosystem's package manager (cabal-install) that resolves dependencies and installs packages, fitting the language-ecosystem sub-kind, though it also has build-system functions."
+ },
+ "parsing-algorithm": {
+  "prompt": "Name a parsing algorithm",
+  "pick": "parsing with derivatives",
+  "member": "yes",
+  "is_a": "general context-free parsing algorithm",
+  "why": "Parsing with derivatives (Might, Darais, Spiewak; extending Brzozowski's derivatives to context-free grammars) is a named algorithm in the literature that recognizes and builds parse trees for CFGs, fitting the 'general context-free' sub-kind."
+ },
+ "payment-system": {
+  "prompt": "Name a payment system",
+  "pick": "Mondex",
+  "member": "yes",
+  "is_a": "electronic cash / stored-value smart card payment scheme",
+  "why": "Mondex was a 1990s electronic cash scheme that moved value between smart cards, and the scope spec lists it explicitly under historical and digital cash schemes."
+ },
+ "procedural-noise-function": {
+  "prompt": "Name a procedural noise function",
+  "pick": "Weierstrass–Mandelbrot function",
+  "member": "borderline",
+  "is_a": "fractal function (basis for spectral fractal synthesis)",
+  "why": "The Weierstrass–Mandelbrot function is a self-affine fractal sum of sinusoids used in spectral/Fourier-synthesis of fractal surfaces and terrain, which fits the 'spectral noise' sub-kind, but it is a deterministic mathematical function rather than a seeded, standardly named noise function, so a sensible player's reading could go either way."
+ },
+ "process-vm": {
+  "prompt": "Name a bytecode virtual machine",
+  "pick": "SWEET16",
+  "member": "yes",
+  "is_a": "historical bytecode interpreter / virtual 16-bit machine (Apple II ROM)",
+  "why": "Wozniak's SWEET16 is a named interpreter that executes compact one-byte-opcode programs for a virtual 16-bit register machine rather than a real CPU ISA, which fits the historical named-VM sub-kind alongside CHIP-8 and the p-machine."
+ },
+ "profiler": {
+  "prompt": "Name a profiler",
+  "pick": "Quantify",
+  "member": "yes",
+  "is_a": "runtime performance and memory profiler (Rational/IBM PurifyPlus component)",
+  "why": "Rational Quantify is a named tool that measures where a running program spends its time, so it fits the profiler category as a historical product."
+ },
+ "programming-contest": {
+  "prompt": "Name a programming contest or online judge (not a national or regional olympiad)",
+  "pick": "Zero Robotics",
+  "member": "yes",
+  "is_a": "international programming competition (astronaut robot programming)",
+  "why": "Zero Robotics is a worldwide programming tournament (run by MIT/NASA/ESA) where students write code controlling SPHERES satellites, scored automatically by simulation and ranking, so it fits as a named international programming contest, though a player might see it as robotics rather than a classic contest."
+ },
+ "proof-system": {
+  "prompt": "Name a proof system",
+  "pick": "Logic for Computable Functions",
+  "member": "yes",
+  "is_a": "logic and interactive theorem prover (proof assistant)",
+  "why": "Milner's Edinburgh LCF, built on Scott's Logic for Computable Functions, is a named proof assistant with a kernel, which the binding scope spec counts as a proof system."
+ },
+ "pseudorandom-number-generator": {
+  "prompt": "Name a pseudorandom number generator",
+  "pick": "R250",
+  "member": "yes",
+  "is_a": "lagged Fibonacci-type (generalized feedback shift register) pseudorandom number generator",
+  "why": "R250 is Kirkpatrick and Stoll's 1981 shift-register generator (x[n] = x[n-103] XOR x[n-250]), a named deterministic PRNG from a paper that falls under the lagged/shift-register sub-kinds."
+ },
+ "refactoring": {
+  "prompt": "Name a refactoring",
+  "pick": "replace function with command",
+  "member": "yes",
+  "is_a": "Fowler catalogue refactoring",
+  "why": "Replace Function with Command is the 2018 second-edition name (formerly Replace Method with Method Object) in Fowler's catalogue, so it is a named behaviour-preserving transformation."
+ },
+ "removable-storage": {
+  "prompt": "Name an optical disc or removable storage format",
+  "pick": "DiscoVision",
+  "member": "yes",
+  "is_a": "early optical videodisc format (precursor to LaserDisc)",
+  "why": "DiscoVision was the MCA/Philips optical disc format name for the original LaserDisc, a removable optical disc medium, so it fits the optical disc sub-kind alongside LaserDisc."
+ },
+ "routing-protocol": {
+  "prompt": "Name a routing protocol",
+  "pick": "DCN Hello",
+  "member": "yes",
+  "is_a": "historical interior gateway routing protocol",
+  "why": "DCN Hello (HELLO, RFC 891, David Mills' Fuzzball routers, early NSFNET) is a delay-metric distance-vector protocol that exchanges routing information to build forwarding tables, so it fits as a historical vendor-era IGP."
+ },
+ "rust-crate": {
+  "prompt": "Name a Rust crate",
+  "pick": "wycheproof",
+  "member": "yes",
+  "is_a": "Rust crate (Wycheproof test-vector library)",
+  "why": "A `wycheproof` crate exists on crates.io, providing Project Wycheproof cryptographic test vectors as a Rust library, so it is a published package by name."
+ },
+ "scheduling-algorithm": {
+  "prompt": "Name a scheduling algorithm",
+  "pick": "Anticipatory scheduler",
+  "member": "yes",
+  "is_a": "Linux block I/O scheduler",
+  "why": "The Anticipatory scheduler is a named disk I/O scheduler (formerly in the Linux kernel) that decides which block request is served next, fitting the 'disk and I/O' sub-kind alongside CFQ and deadline."
+ },
+ "serialization-format": {
+  "prompt": "Name a data serialization format",
+  "pick": "Data Interchange Format",
+  "member": "yes",
+  "is_a": "text file format for tabular data (VisiCalc-era spreadsheet interchange)",
+  "why": "DIF is a named, historical text format that encodes structured tabular data for storage and exchange, comparable to CSV, so it fits the 'any named format, current or historical' rule."
+ },
+ "simd-extension": {
+  "prompt": "Name a SIMD extension",
+  "pick": "XTheadVector",
+  "member": "yes",
+  "is_a": "T-Head RISC-V vector extension (pre-ratification RVV 0.7.1 variant)",
+  "why": "XTheadVector is T-Head's named vendor vector extension for RISC-V cores like the C906/C910, a CPU vector instruction set extension, though less widely known than RVV itself."
+ },
+ "social-network": {
+  "prompt": "Name a social network, current or dead",
+  "pick": "theglobe.com",
+  "member": "yes",
+  "is_a": "early social networking/community website (defunct)",
+  "why": "theglobe.com was a 1990s web community site with user profiles, homepages, chat and message boards, comparable to Geocities and Classmates.com, which the scope lists as early online communities."
+ },
+ "socket-address-family": {
+  "prompt": "Name a socket address family",
+  "pick": "AF_CHAOS",
+  "member": "yes",
+  "is_a": "historical socket address family (MIT Chaosnet)",
+  "why": "AF_CHAOS is defined in BSD socket headers (sys/socket.h) as the address family for Chaosnet, and PF_CHAOS is just an alias, so it fits the scope's historical-families rule."
+ },
+ "software-failure": {
+  "prompt": "Name a software failure",
+  "pick": "Excel gene name bug",
+  "member": "yes",
+  "is_a": "documented software misbehavior incident (spreadsheet auto-conversion of gene names to dates)",
+  "why": "Excel's automatic conversion of gene symbols like SEPT2 and MARCH1 into dates is a specific, well-documented software failure (corrupting genomics data, leading HGNC to rename genes in 2020) that people refer to by name."
+ },
+ "software-metric": {
+  "prompt": "Name a software metric",
+  "pick": "Halstead effort",
+  "member": "yes",
+  "is_a": "software size/complexity metric (Halstead measure)",
+  "why": "Halstead effort (E = difficulty × volume) is a named, published measure from Halstead's software science, matching the scope's size and complexity sub-kinds alongside Halstead volume and difficulty."
+ },
+ "state-management-library": {
+  "prompt": "Name a state management library",
+  "pick": "Flummox",
+  "member": "yes",
+  "is_a": "Flux-style state management library for React",
+  "why": "Flummox was a published Flux implementation for React, and the scope spec explicitly lists it under Flux-style stores and in the examples."
+ },
+ "static-analysis-tool": {
+  "prompt": "Name a static analysis tool",
+  "pick": "Astrée",
+  "member": "yes",
+  "is_a": "abstract-interpretation static analyzer",
+  "why": "Astrée is a named static analyzer that proves absence of runtime errors in C code without executing it, and the scope spec lists it explicitly under abstract interpreters and verifiers."
+ },
+ "stream-cipher": {
+  "prompt": "Name a stream cipher",
+  "pick": "Content Scramble System",
+  "member": "yes",
+  "is_a": "DVD encryption stream cipher (LFSR-based)",
+  "why": "CSS is a named symmetric cipher that uses two LFSRs to generate a keystream combined byte by byte with the data, fitting the LFSR-based stream cipher sub-kind."
+ },
+ "string-matching-algorithm": {
+  "prompt": "Name a string matching algorithm",
+  "pick": "Weiner's algorithm",
+  "member": "yes",
+  "is_a": "suffix tree construction algorithm (Peter Weiner, 1973)",
+  "why": "The scope spec counts the construction method for an index (Ukkonen and McCreight are listed under index-based), and Weiner's is the original suffix tree algorithm, so it counts the same way, though a strict player could call it construction rather than search."
+ },
+ "string-similarity-measure": {
+  "prompt": "Name a string similarity measure",
+  "pick": "normalized compression distance",
+  "member": "yes",
+  "is_a": "compression-based string distance measure",
+  "why": "Normalized compression distance is explicitly listed in the scope spec's compression sub-kind as a named measure of distance between two strings."
+ },
+ "systemd-directive": {
+  "prompt": "Name a systemd unit directive",
+  "pick": "RemoveIPC",
+  "member": "yes",
+  "is_a": "systemd.exec unit directive (sandboxing/IPC)",
+  "why": "RemoveIPC= is documented in systemd.exec as a setting that removes System V and POSIX IPC objects owned by the service's user/group when the unit stops."
+ },
+ "tcp-congestion-control-algorithm": {
+  "prompt": "Name a TCP congestion control algorithm",
+  "pick": "LEDBAT",
+  "member": "yes",
+  "is_a": "delay-based low-priority congestion control algorithm (RFC 6817)",
+  "why": "RFC 6817 defines a window-adjustment rule driven by measured queuing delay, and it runs over TCP (e.g. in Apple's stack), so it fits the low-priority/background sub-kind alongside TCP-LP even though its best-known use is uTP over UDP."
+ },
+ "test-framework": {
+  "prompt": "Name a test framework",
+  "pick": "Pester",
+  "member": "yes",
+  "is_a": "PowerShell test and mocking framework",
+  "why": "Pester is the standard test framework for PowerShell, discovering, running and reporting tests, which fits the shell and script harness sub-kind alongside bats and shunit2."
+ },
+ "text-editor": {
+  "prompt": "Name a text editor",
+  "pick": "QED",
+  "member": "yes",
+  "is_a": "historical line-oriented text editor",
+  "why": "QED is a historical text editor (Butler Lampson/Ken Thompson lineage, precursor to ed) and is explicitly listed under the line and historical editors sub-kind."
+ },
+ "turing-award-winner": {
+  "prompt": "Name a Turing Award winner",
+  "pick": "Gilles Brassard",
+  "member": "yes",
+  "is_a": "person, computer scientist (quantum cryptography)",
+  "why": "Gilles Brassard shared the 2023 ACM A.M. Turing Award with Charles Bennett for work in quantum information science and quantum cryptography, so he is on ACM's list of laureates."
+ },
+ "unix-daemon": {
+  "prompt": "Name a Unix daemon",
+  "pick": "endlessh",
+  "member": "borderline",
+  "is_a": "SSH tarpit server program (Unix network daemon)",
+  "why": "endlessh is a long-running background SSH tarpit server that listens on a port like sshd, so it functions as a network daemon, but it has no man-page or standard service-list standing and its name lacks the 'd' suffix, so a player's reading could go either way."
+ },
+ "unix-shell": {
+  "prompt": "Name a Unix shell",
+  "pick": "Thompson shell",
+  "member": "yes",
+  "is_a": "historical Unix command interpreter (first Unix shell)",
+  "why": "The scope spec lists Thompson shell (sh v1) under Historical Unix, and it is the original Unix shell by Ken Thompson."
+ },
+ "unix-signal": {
+  "prompt": "Name a Unix signal",
+  "pick": "SIGDANGER",
+  "member": "yes",
+  "is_a": "AIX signal (power-failure/low paging space warning)",
+  "why": "SIGDANGER is a real AIX signal defined in its signal.h, sent when the system is low on paging space, so it falls under historical and platform-specific Unix signals."
+ },
+ "video-codec": {
+  "prompt": "Name a video codec",
+  "pick": "MDEC",
+  "member": "borderline",
+  "is_a": "hardware video decoder in the PlayStation (implements a JPEG-like MPEG-1-style compression format)",
+  "why": "MDEC is the PlayStation's Motion Decoder chip, which decodes a proprietary compressed video format (DCT-based, similar to MPEG-1 intra frames), so a player could reasonably call it a codec, but it is strictly a hardware decoder rather than a named codec standard."
+ },
+ "video-game-console-1990s": {
+  "prompt": "Name a video game console from the 1990s",
+  "pick": "Casio Loopy",
+  "member": "yes",
+  "is_a": "Japanese home video game console (Casio, 1995)",
+  "why": "The Casio Loopy was released in Japan in 1995 as a standalone cartridge-based console and is explicitly listed in the scope spec's Japanese-market sub-kind."
+ },
+ "web-attack": {
+  "prompt": "Name a web attack",
+  "pick": "JSON hijacking",
+  "member": "yes",
+  "is_a": "web attack technique (cross-site data theft)",
+  "why": "JSON hijacking is a named class of attack where a malicious page steals JSON data from a victim's authenticated session by overriding JavaScript constructors or using script includes, a client-side cross-origin web attack comparable to the listed XS-Leaks and CSRF kinds."
+ },
+ "web-framework": {
+  "prompt": "Name a web framework",
+  "pick": "Seaside",
+  "member": "yes",
+  "is_a": "Smalltalk web application framework",
+  "why": "Seaside is a published, documented continuation-based framework for building web applications in Smalltalk."
+ },
+ "web-server": {
+  "prompt": "Name a web server",
+  "pick": "khttpd",
+  "member": "yes",
+  "is_a": "in-kernel Linux HTTP server (kernel module)",
+  "why": "khttpd was a Linux 2.4 kernel-space web server that answered HTTP requests for static content, so it is a named, historical web server."
+ },
+ "win32-api-function": {
+  "prompt": "Name a Windows API function",
+  "pick": "CryptProtectData",
+  "member": "yes",
+  "is_a": "Win32 DPAPI function (crypt32.dll)",
+  "why": "CryptProtectData is a documented Win32 function declared in dpapi.h and exported by Crypt32.dll, which encrypts data using the user's or machine's credentials."
+ },
+ "window-manager": {
+  "prompt": "Name a window manager",
+  "pick": "Scwm",
+  "member": "yes",
+  "is_a": "X11 window manager (Scheme-configurable, stacking)",
+  "why": "SCWM is a named X11 window manager scriptable in Scheme, so it is a historical program that manages window placement and decoration."
+ },
+ "woman-in-computing": {
+  "prompt": "Name a woman in computing",
+  "pick": "Kathleen Booth",
+  "member": "yes",
+  "is_a": "British computer scientist and mathematician",
+  "why": "Kathleen Booth (née Britten) was a real woman whose Wikipedia article classifies her as a computer scientist and mathematician, known for inventing assembly language and working on early computers such as ARC, SEC and APE(X)C."
+ },
+ "x86-cpu-feature-flag": {
+  "prompt": "Name an x86 CPU feature flag",
+  "pick": "MPX",
+  "member": "yes",
+  "is_a": "x86 CPU feature flag (Intel memory-protection bounds-checking extension)",
+  "why": "MPX is a CPUID-reported feature bit (shown as 'mpx' in Linux /proc/cpuinfo), so it is a member even though it has since been deprecated and removed."
+ },
+ "xr-headset": {
+  "prompt": "Name a VR or AR headset",
+  "pick": "Sega VR",
+  "member": "yes",
+  "is_a": "unreleased VR headset prototype by Sega (1991-93)",
+  "why": "Sega VR was a head-worn VR headset announced and demoed in press but never released, and the scope spec explicitly counts prototype and unreleased devices documented in press."
+ }
+}

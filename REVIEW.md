@@ -8,7 +8,12 @@ queue current").
 
 ## Review sheets, most important first
 
-1. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 75 ticked, 25 held.** Aimed at the repeat
+1. **`REVIEW-bitflip-membership.md`: 10 Bit Flip picks whose category membership was doubted (2026-12-05), 3 ticked.**
+   Lock's Bit Flip was priority inheritance, which is not a lock (fixed). A Sonnet check of the 122 picks the
+   storied-rarity review changed flagged 10. Claude recommends repinning 3 (MDEC is a decoder chip, not a codec; the
+   IBDWT runs on an FFT but isn't one; the Weierstrass–Mandelbrot function isn't seeded noise) and keeping 7. Two
+   minutes: tick, then tell Claude: it repins the ticked ones.
+2. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 75 ticked, 25 held.** Aimed at the repeat
    target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
    Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Its section D lists round 2's 45,
    building now (drafts until approved). **Prompt vet (2026-12-05):** 25 of the 100 ticked prompts read differently
@@ -16,7 +21,7 @@ queue current").
    risks with the suggested prompt, and a `held` line; re-tick to build (Claude releases it from
    `scripts/bank/held.json`, which `build.py drafts` respects). `system-sound`, `tech-law` and
    `software-company` are the worst. The scope draft takes the vet's rulings either way.
-2. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
+3. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
    (`scripts/bank/vet.py`): simulated players read each prompt cold, the game's matcher scored their guesses, each
    player saw the reveal, and Sonnet judged everything against the scope. Section 1 is the 40 highest-risk prompts,
    each with a recommended fix from Opus (32 rewords, 6 trims, 2 widens). The worst are guesses a sensible reading
