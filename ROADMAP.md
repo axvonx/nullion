@@ -80,23 +80,22 @@ The user's time is the scarce resource, so per category the only manual work sho
 
 ## Milestone 2: launch
 
-- **Long-tail answers, judged offline rather than live (proposed 2026-11-26, replaces the live-judge plan):**
+- **Long-tail answers, judged offline first, then live behind a junk barrier (proposed 2026-11-26, live part decided 2026-12-05):**
   - **The evidence dictionary.** Mining already produces every phrase and identifier in the source trees that ends in a category's head noun. That's thousands of noisy strings per category. We keep all of them, not just the survivors.
   - **Judge the dictionary offline.**
     - Batch Haiku judges each mined string against the membership rule, with its source snippet as evidence. Strings go about 50 to a request, so the whole bank costs a few dollars, once.
     - Accepted strings go into the bank. Low-confidence ones go to the Inbox.
     - This makes the precomputed bank as large as the evidence allows.
-  - **Live play uses no paid API.** A guess is checked in this order:
+  - **Live judging (decided 2026-12-05, replaces "live play uses no paid API"; design and measurements in `docs/research/live-answer-judging.md`).** A guess is checked in this order:
     1. against the bank (free);
-    2. otherwise against the evidence dictionary (free). A hit means it was already judged offline.
-    3. Anything else has no public evidence anywhere we looked. That covers both bogus guesses and true dark matter, like an RE-only name. It's rejected with "Not accepted", and the report link is offered.
+    2. a deterministic junk barrier in `src/core`, run on client and server (shape, names, other categories' answers, smash test, phrase evidence). Failing it means "Not accepted" plus the report link now, and judging in a nightly batch;
+    3. a shared verdict cache, then the owner-hosted model judge, with a web search only when the model doesn't recognise the guess.
 
-    So bogus volume costs nothing, and there's no worst case to rate-limit.
+    No corpus gate: real answers like ERESOURCE are in no corpus. Outside answers score a modest provisional tier; a finished day is final, so a batch acceptance only adds the answer to the bank.
   - **Learning loop without an LLM:**
     - A tiny Worker plus KV counts normalised rejected guesses per prompt. That's a counter, not a judge.
     - Strings that many players type rise to the top of a review queue, alongside GitHub reports.
     - A human accepts them, with a citation, into the bank.
-  - **Live LLM judging stays optional.** It's only for guesses that are frequent *and* unresolved, and it never fires per keystroke or per player.
   - **Measuring recall.**
     - Hold out reference lists (Wikipedia lists, textbook indexes) and check what share the pipeline found without them.
     - Playtest misses are the other measure, as the lock gaps showed.
