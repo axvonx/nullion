@@ -1,0 +1,299 @@
+- [x] **1. Name an operating system codename** · `os-codename` · os-systems · entry 2 · ~250 answers
+  - head: KitKat, Snow Leopard, Longhorn, Oreo, Jelly Bean
+  - tail: Chicago → Whistler → Copland → Rhapsody → Blackcomb → Threshold → Redstone → Warty Warthog → Buzz → Hamm → Honeycomb → Upside Down Cake → Baklava → Tahoe
+  - Bit Flip: Star Trek (why: rare AND a story: Apple and Novell's 1992 project that got Mac OS running on x86, killed before shipping, nine years before OS X went Intel) · Works on my machine: none (people type the famous ones in earnest)
+  - source: Wikipedia "Android version history", "macOS version history", "Microsoft codenames", "List of Ubuntu releases", "Debian version history" (Toy Story names); Fedora/openSUSE/Ubuntu release pages
+  - why: Android desserts and macOS cats/places are a head everyone can type; Microsoft ski resorts, Debian Toy Story names and Ubuntu animals give a long tail that crosses Windows, Apple, Android and Linux in one prompt
+  - risks: windows-version accepts cancelled projects (Longhorn, Cairo), so a few answers sit in both; state that only the codename counts, not "Windows 11"; Debian/Ubuntu share alliteration-style names that need clear aliases ("Xenial" for Xenial Xerus)
+  - calendar: Android or macOS release days (WWDC in June, macOS release in September)
+  - peer-of: windows-version (gives Apple, Android and Linux releases a prompt at the same depth)
+
+- [x] **2. Name a computer error message or error screen** · `error-message` · everyday-computing · entry 1 · ~100 answers
+  - head: Blue Screen of Death, Kernel panic, Segmentation fault, 404 Not Found, Not Responding
+  - tail: Abort, Retry, Fail? → Bad command or file name → Guru Meditation → Sad Mac → Red Ring of Death → Yellow Light of Death → PC LOAD LETTER → Keyboard not found, press F1 → It is now safe to turn off your computer → General protection fault → Chimes of death → Black screen of death
+  - Bit Flip: lp0 on fire (why: rare AND a story: a real Linux printer-driver message that dates from 1970s line printers that could actually set paper alight) · Works on my machine: Not a typewriter (why: the ENOTTY text Unix prints for the wrong thing, an insider favourite)
+  - source: Wikipedia "Screen of death" (error screens by platform), "Error message", Category:Computer errors; the Jargon File for the folklore messages
+  - why: every player has seen one; the tail belongs to every platform (Amiga, classic Mac, consoles, DOS, Unix)
+  - risks: needs a criterion: a message or screen with its own name or a fixed text, documented in a source; http-status-code overlaps on 404 and 500 (say whether those count); windows-bug-check (pending) covers stop codes such as IRQL_NOT_LESS_OR_EQUAL, so leave codes out here; this is not a "famous glitch" prompt (rejected): it counts messages, not incidents
+  - calendar: Friday the 13th
+  - peer-of: linux-errno (the same idea for everyone, not Linux only)
+
+- [x] **3. Name a file manager** · `file-manager` · everyday-computing · entry 1 · ~120 answers
+  - head: File Explorer, Finder, Nautilus, Dolphin, Total Commander
+  - tail: Norton Commander → Midnight Commander → XTree Gold → Far Manager → Thunar → PCManFM → Konqueror → ranger → nnn → Path Finder → ForkLift → Directory Opus → Volkov Commander → Program Manager
+  - Bit Flip: Directory Opus (why: rare AND a story: began on the Amiga in 1990 and is still sold and updated, now for Windows, by the same Australian developer) · Works on my machine: none
+  - source: Wikipedia "Comparison of file managers", "File manager" (orthodox file managers list), Category:File managers
+  - why: a platform-neutral head that every Windows, Mac and Linux user can enter; the orthodox (two-pane) family gives a deep tail with DOS and Soviet-era history
+  - risks: Program Manager is a launcher, not a file manager (needs a ruling); terminal file managers (ranger, nnn) are fine
+  - calendar: —
+  - peer-of: — (platform-neutral head the Linux trenches skipped)
+
+- [x] **4. Name an Apple app** · `apple-app` · everyday-computing · entry 1 · ~180 answers
+  - head: Safari, Finder, iTunes, GarageBand, Keynote
+  - tail: TextEdit → Preview → Activity Monitor → Automator → Stickies → Chess → Photo Booth → Front Row → Aperture → iWeb → iSync → Grapher → Font Book → Script Editor → HyperCard → MacPaint → Sherlock
+  - Bit Flip: Graphing Calculator (why: rare AND a story: after Apple cancelled his contract, Ron Avitzur kept sneaking into the building to finish it, and it shipped with the PowerPC Macs in 1994) · Works on my machine: Sherlock (why: the insider pick, the app that gave developers the word "Sherlocked")
+  - source: Wikipedia "List of Apple software" and "List of macOS built-in apps"; Apple's App Store developer page for current titles
+  - why: everyone has used half a dozen; the classic Mac and dead iLife apps give a story-rich tail
+  - risks: windows-accessory (pending) is its twin on Windows, so keep both from landing the same week; state that it means software Apple published (macOS, iOS, classic Mac OS), not hardware or services such as iCloud
+  - calendar: WWDC (June), Apple's founding day (April 1)
+  - peer-of: windows-accessory (pending)
+
+- [x] **5. Name a discontinued Microsoft product** · `killed-by-microsoft` · everyday-computing · entry 1 · ~150 answers
+  - head: Internet Explorer, Zune, Windows Phone, Clippy, Skype
+  - tail: Microsoft Bob → Encarta → Silverlight → Kinect → Groove Music → Mixer → Cortana → MSN TV → Microsoft Band → Windows Media Center → Movie Maker → Wunderlist → HoloLens → Courier → Kin
+  - Bit Flip: Kin (why: rare AND a story: Microsoft's 2010 social phone, pulled 48 days after launch, after a reported $1 billion spent on Danger) · Works on my machine: Microsoft Bob (why: the joke pick for Microsoft's oddest flop)
+  - source: Wikipedia Category:Discontinued Microsoft software, "List of Microsoft software", "List of Microsoft hardware"
+  - why: same joy as killed-by-google: everyone remembers one; the tail is a museum of Microsoft's bets
+  - risks: Clippy is a feature (Office Assistant), not a product, so needs a ruling; killed-by-google (pending) is the template, so space the two
+  - calendar: Internet Explorer retirement (June 15, 2022)
+  - peer-of: killed-by-google (pending)
+
+- [x] **6. Name a Windows file extension** · `windows-file-extension` · everyday-computing · entry 1 · ~120 answers
+  - head: .exe, .dll, .bat, .msi, .ini
+  - tail: .lnk → .reg → .sys → .cab → .cpl → .msc → .scr → .pif → .hlp → .chm → .inf → .wri → .grp → .theme → .evtx → .msix → .xps → .com
+  - Bit Flip: .vbs (why: rare AND a story: ILOVEYOU arrived in 2000 as LOVE-LETTER-FOR-YOU.TXT.vbs and spread because Windows hid the real extension) · Works on my machine: .scr (why: the insider pick: a screensaver is a full executable, a classic malware trick)
+  - source: Microsoft's registered file types (Windows file association docs, `assoc` output on a clean install), Wikipedia "List of filename extensions" rows marked Windows/MS-DOS
+  - why: a platform-neutral style head with a Windows/DOS history tail (Program Manager groups, Write documents, WinHelp)
+  - risks: overlap with format categories (image-file-format, archive-file-format and document-file-format pending): limit it to types Windows or MS-DOS itself defines or registers; the dot must be optional when matching
+  - calendar: ILOVEYOU anniversary (May 4)
+  - peer-of: elf-section / macho-load-command (the Windows side of file formats, at entry 1)
+
+- [x] **7. Name a system alert sound** · `system-sound` · everyday-computing · entry 2 · ~90 answers
+  - head: The Microsoft Sound, tada, Mac startup chime, Ding, Chord
+  - tail: Basso → Funk → Glass → Hero → Ping → Purr → Submarine → Tink → Frog → Bottle → Quack → Wild Eep → Droplet → Indigo → Monkey → Simple Beep → Chimes → Logjam
+  - Bit Flip: Sosumi (why: rare AND a story: named "so sue me" after Apple Corps sued Apple Computer over music; it got past the lawyers by pretending to be Japanese) · Works on my machine: The Microsoft Sound (why: the insider fact that Brian Eno composed it, so "the Brian Eno one" gets typed)
+  - source: the file names in macOS /System/Library/Sounds, the Windows C:\Windows\Media folder per version, the classic Mac OS sound list in the Mac OS 7-9 Sound control panel (documented on Wikipedia "Sosumi" and Apple tech notes)
+  - why: everyone knows the sounds and few know their names; fits the game's sound language
+  - risks: names are file names, so the source is a directory listing per OS version (stable but manual); startup chimes of consoles are out of scope unless named
+  - calendar: —
+  - peer-of: —
+
+- [x] **8. Name a cloud storage service** · `cloud-storage-service` · everyday-computing · entry 1 · ~70 answers
+  - head: Dropbox, Google Drive, OneDrive, iCloud Drive, Box
+  - tail: Mega → pCloud → Sync.com → Tresorit → SpiderOak → SugarSync → Wuala → Ubuntu One → Copy → Amazon Drive → Windows Live Folders → MobileMe iDisk → Nextcloud → ownCloud → Backblaze
+  - Bit Flip: SkyDrive (why: rare AND a story: Microsoft lost a trademark fight with Britain's Sky and renamed the service OneDrive in 2014) · Works on my machine: none
+  - source: Wikipedia "Comparison of file hosting services", "Comparison of online backup services"
+  - why: the platform-neutral cloud head everyday players actually use; dead services give the tail
+  - risks: file-sharing (live) may contain Megaupload/RapidShare one-click hosts: exclude those and keep to sync/storage; backup-tool (pending) overlaps on Backblaze/CrashPlan
+  - calendar: World Backup Day (March 31)
+  - peer-of: aws-service (pending), from the user side
+
+- [x] **9. Name a Microsoft Office program** · `office-program` · everyday-computing · entry 1 · ~50 answers
+  - head: Word, Excel, PowerPoint, Outlook, Access
+  - tail: OneNote → Publisher → Visio → Project → InfoPath → FrontPage → Binder → Entourage → Groove → Lync → Picture Manager → PhotoDraw → Sway → Delve → Loop → Clipchamp → Works
+  - Bit Flip: Binder (why: rare AND a story: Office 95-2000's tool for stapling documents from different apps into one file, a forgotten attempt at compound documents) · Works on my machine: none
+  - source: Wikipedia "Microsoft Office" history table (apps by version), "List of Microsoft Office programs"
+  - why: entry 1 for everyone, and a tail of dead suite members
+  - risks: tail is only ~50; Works was never part of Office (needs a ruling); overlap with killed-by-microsoft on dead apps
+  - calendar: —
+  - peer-of: —
+
+- [x] **10. Name a Windows service** · `windows-service` · os-systems · entry 3 · ~200 answers
+  - head: Print Spooler, Windows Update, Windows Defender, Windows Search, Remote Desktop Services
+  - tail: BITS → WinRM → W32Time → SysMain (Superfetch) → Remote Registry → DHCP Client → DNS Client → Task Scheduler → Themes → Windows Audio → Alerter → Telnet → Plug and Play → Netlogon → Secondary Logon
+  - Bit Flip: Messenger (why: rare AND a story: the "net send" service that spammers abused for pop-up ads in the early 2000s, until XP SP2 turned it off) · Works on my machine: none
+  - source: Microsoft Learn "Guidance on disabling system services on Windows Server" (full service table with short and display names), `sc query` on a clean install
+  - why: the Windows twin of daemons, with display and short names as aliases
+  - risks: two names each (Spooler / Print Spooler), so aliases matter; the service list per version must be pinned
+  - calendar: Patch Tuesday (second Tuesday)
+  - peer-of: unix-daemon
+
+- [x] **11. Name a PowerShell cmdlet** · `powershell-cmdlet` · languages-tools · entry 3 · ~300 answers
+  - head: Get-ChildItem, Get-Process, Get-Help, Set-ExecutionPolicy, Invoke-WebRequest
+  - tail: Where-Object → ForEach-Object → Select-String → Test-NetConnection → Get-Member → Start-Job → Out-GridView → Get-WinEvent → New-PSDrive → Enter-PSSession → ConvertTo-Json → Measure-Command → Get-Verb → Get-Clipboard
+  - Bit Flip: Invoke-Expression (why: rare AND a story: the "IEX download cradle" that much fileless Windows malware runs, and why PowerShell grew script-block logging) · Works on my machine: Get-Verb (why: the insider pick: PowerShell's own list of approved verbs)
+  - source: Microsoft Learn PowerShell module reference (Microsoft.PowerShell.* modules), `Get-Command -CommandType Cmdlet`
+  - why: the Windows peer of shell commands, with a Verb-Noun grammar players can guess their way into
+  - risks: aliases (ls, dir, gci) should map to cmdlets; restrict to the built-in PowerShell 7 and Windows PowerShell 5.1 modules or the tail becomes thousands of Azure cmdlets
+  - calendar: —
+  - peer-of: unix-command / git-subcommand
+
+- [x] **12. Name a Sysinternals tool** · `sysinternals-tool` · os-systems · entry 4 · ~70 answers
+  - head: Process Explorer, Process Monitor, Autoruns, PsExec, TCPView
+  - tail: Sysmon → BgInfo → ZoomIt → RAMMap → VMMap → Handle → ListDLLs → Strings → SDelete → Desktops → Coreinfo → AccessChk → NotMyFault → BlueScreen → PsKill
+  - Bit Flip: RootkitRevealer (why: rare AND a story: Mark Russinovich used it in 2005 to find the Sony BMG CD rootkit, a scandal that ended in recalls and lawsuits) · Works on my machine: BlueScreen (why: the joke pick: a screensaver that fakes a BSOD and a reboot)
+  - source: Microsoft Learn Sysinternals index (learn.microsoft.com/sysinternals/downloads), plus Wikipedia "Sysinternals" for retired tools
+  - why: every Windows admin has a favourite; small, clean, story-rich set
+  - risks: only ~70 answers; entry 4 for non-Windows players
+  - calendar: —
+  - peer-of: linux-tracing-tool
+
+- [x] **13. Name an Apple framework** · `apple-framework` · languages-tools · entry 3 · ~250 answers
+  - head: SwiftUI, UIKit, AppKit, Foundation, Core Data
+  - tail: Metal → ARKit → Core ML → HealthKit → AVFoundation → Core Animation → WebKit → SpriteKit → SceneKit → CloudKit → Carbon → QuickTime → Quartz → Bonjour → Grand Central Dispatch → IOKit
+  - Bit Flip: QuickDraw (why: rare AND a story: Bill Atkinson's 1984 graphics engine, whose fast round rectangles came from Steve Jobs pointing at every rounded sign on a walk) · Works on my machine: none
+  - source: developer.apple.com/documentation technology index (current), Apple's "Documentation Archive" and Wikipedia "Carbon (API)", "Classic Mac OS" toolbox lists (historic)
+  - why: every iOS developer can enter; the -Kit names are guessable; the Toolbox era gives the tail
+  - risks: a framework vs a "technology" (Bonjour, GCD) needs a ruling; private frameworks are out
+  - calendar: WWDC (June)
+  - peer-of: win32-api-function / python-stdlib-module
+
+- [x] **14. Name a jailbreak or console homebrew exploit** · `jailbreak-exploit` · hardware-security-history · entry 3 · ~120 answers
+  - head: checkm8, unc0ver, Twilight Hack, Pandora battery, jailbreakme
+  - tail: evasi0n → Pangu → checkra1n → Fusée Gelée → Bannerbomb → LetterBomb → Smash Stack → Ninjhax → Free McBoot → Sky Hack → 007 Agent Under Fire save exploit → PS3 Jailbreak dongle → fail0verflow ECDSA key → Trucha signing bug → BootMii
+  - Bit Flip: Tweezer attack (why: rare AND a story: early Wii hackers shorted the memory bus with tweezers to dump the GameCube-mode keys) · Works on my machine: none
+  - source: Wikipedia "iOS jailbreaking" (tool table), "Homebrew (video games)"; wiibrew.org, 3dbrew.org, psdevwiki.com, switchbrew.org exploit lists
+  - why: games and phones are where most players met system software hacking; every exploit has a story
+  - risks: copy-protection (live) overlaps on the protection side, not the exploit side; scope fuzz between exploit, tool and payload (state: a named exploit or jailbreak tool)
+  - calendar: —
+  - peer-of: cpu-side-channel-attack / exploit-mitigation (the console and phone side)
+
+- [x] **15. Name a real-time operating system** · `rtos` · os-systems · entry 3 · ~90 answers
+  - head: FreeRTOS, VxWorks, QNX, Zephyr, RTEMS
+  - tail: ThreadX → µC/OS → ChibiOS → NuttX → INTEGRITY → LynxOS → eCos → Contiki → RIOT → TinyOS → Mbed OS → OSE → iRMX → pSOS → Nucleus → embOS → PikeOS → seL4
+  - Bit Flip: ITRON (why: rare AND a story: the Japanese TRON spec runs in billions of devices, after US trade pressure in 1989 kept the TRON PC out of schools) · Works on my machine: none
+  - source: Wikipedia "Comparison of real-time operating systems"
+  - why: embedded developers' head, with Mars Pathfinder (VxWorks priority inversion) and Apollo-era stories in reach
+  - risks: operating-system (live) accepts any OS, so this is a subset of it, not a twin in shape; fine if spaced
+  - calendar: Mars Pathfinder landing (July 4)
+  - peer-of: linux-kernel-config-option (the non-Linux kernels)
+
+- [x] **16. Name a Windows system file** · `windows-system-file` · os-systems · entry 2 · ~100 answers
+  - head: explorer.exe, svchost.exe, pagefile.sys, System32, desktop.ini
+  - tail: hiberfil.sys → ntoskrnl.exe → hal.dll → lsass.exe → csrss.exe → smss.exe → winlogon.exe → boot.ini → AUTOEXEC.BAT → CONFIG.SYS → COMMAND.COM → IO.SYS → MSDOS.SYS → WIN.INI → KRNL386.EXE → Thumbs.db
+  - Bit Flip: NTLDR (why: rare AND a story: "NTLDR is missing, press Ctrl+Alt+Del to restart", the error that stranded a generation of XP machines with a floppy left in) · Works on my machine: none
+  - source: Microsoft Learn file and boot references, Wikipedia articles on each (Category:Windows components, "Windows NT startup process", "DOS" boot files)
+  - why: every Windows user has met svchost.exe in Task Manager; the DOS and NT boot chain gives the tail
+  - risks: twin of etc-file (pending) and linux-device-node in shape; keep it to files Windows or MS-DOS ships, not Program Files apps
+  - calendar: —
+  - peer-of: etc-file (pending) / linux-device-node
+
+- [x] **17. Name a macOS command** · `macos-command` · os-systems · entry 3 · ~120 answers
+  - head: open, pbcopy, say, defaults, caffeinate
+  - tail: diskutil → launchctl → mdfind → sips → networksetup → scutil → softwareupdate → tmutil → codesign → xcrun → ditto → hdiutil → plutil → afplay → screencapture → system_profiler → osascript → csrutil → spctl → sw_vers
+  - Bit Flip: airport (why: rare AND a story: a Wi-Fi tool hidden deep in a private framework that a generation of Mac users symlinked into their PATH, until Apple removed it in macOS Sonoma) · Works on my machine: say (why: the joke pick: the command that makes the Mac talk)
+  - source: the macOS man pages in /usr/bin and /usr/sbin minus the BSD and GNU ones (compare to FreeBSD's base), ss64.com/mac
+  - why: every Mac developer has a favourite; Apple-only tools are a clean peer of unix-command
+  - risks: unix-command (live) accepts BSD userland, so state Apple-only commands (not ls, grep); per-version removals need a ruling (accept historic ones)
+  - calendar: —
+  - peer-of: unix-command
+
+- [x] **18. Name a smart home standard or platform** · `smart-home` · everyday-computing · entry 2 · ~60 answers
+  - head: HomeKit, Alexa, Google Home, Zigbee, Matter
+  - tail: Z-Wave → Thread → SmartThings → Home Assistant → openHAB → Insteon → KNX → EnOcean → Lutron Clear Connect → Wink → IFTTT → Domoticz → Homey → UPB → Hubitat
+  - Bit Flip: X10 (why: rare AND a story: a 1975 Scottish protocol that sent commands over household mains wiring, still sold, and famous for neighbours switching each other's lights) · Works on my machine: none
+  - source: Wikipedia "Home automation" (protocols and platforms), Category:Home automation
+  - why: an everyday head for non-programmers; old protocols give the tail
+  - risks: mix of protocols and platforms (state both count); vendor hubs (Wink) die often
+  - calendar: —
+  - peer-of: bluetooth-profile / ieee-802-standard
+
+- [x] **19. Name a router firmware or network OS** · `router-firmware` · os-systems · entry 3 · ~60 answers
+  - head: OpenWrt, DD-WRT, pfSense, OPNsense, Cisco IOS
+  - tail: Tomato → FreshTomato → Gargoyle → RouterOS → EdgeOS → Junos → VyOS → IPFire → Smoothwall → m0n0wall → Asuswrt-Merlin → Freifunk → NX-OS → FortiOS
+  - Bit Flip: LEDE (why: rare AND a story: the 2016 fork of OpenWrt by its own core developers, which merged back in 2018 under the old name) · Works on my machine: none
+  - source: Wikipedia "List of router and firewall distributions", "List of router firmware projects"
+  - why: home-lab players know the head; the WRT54G-era tail has stories
+  - risks: firewall (pending) overlaps on pfSense/OPNsense; the tail is ~60
+  - calendar: —
+  - peer-of: linux-network-interface-type
+
+- [x] **20. Name a discontinued Apple product** · `killed-by-apple` · everyday-computing · entry 1 · ~120 answers
+  - head: iPod, Newton, AirPort, iTunes, Lisa
+  - tail: QuickTake → eMate → iBook → Xserve → Aperture → iWeb → Ping → Dashboard → MobileMe → Apple III → Power Mac G4 Cube → iSight → AirPower → Butterfly keyboard → Apple Bandai Pippin
+  - Bit Flip: Pippin (why: rare AND a story: Apple's 1996 game console made with Bandai, which sold about 42,000 units) · Works on my machine: AirPower (why: the joke pick: announced in 2017 and cancelled in 2019 without shipping)
+  - source: Wikipedia "Timeline of Apple Inc. products", Category:Discontinued Apple Inc. products
+  - why: entry-1 nostalgia with a story tail
+  - risks: twin of killed-by-microsoft (item 5) and killed-by-google (pending): build at most two of the three; apple-macintosh-model (live) overlaps on old Macs (exclude Mac models)
+  - calendar: iPod launch (October 23)
+  - peer-of: killed-by-google (pending)
+
+- [x] **21. Name an Android permission** · `android-permission` · os-systems · entry 3 · ~170 answers
+  - head: CAMERA, INTERNET, ACCESS_FINE_LOCATION, READ_CONTACTS, RECORD_AUDIO
+  - tail: SYSTEM_ALERT_WINDOW → READ_PHONE_STATE → RECEIVE_BOOT_COMPLETED → WAKE_LOCK → REQUEST_INSTALL_PACKAGES → MANAGE_EXTERNAL_STORAGE → POST_NOTIFICATIONS → BIND_DEVICE_ADMIN → VIBRATE → QUERY_ALL_PACKAGES → USE_BIOMETRIC → SCHEDULE_EXACT_ALARM
+  - Bit Flip: BIND_ACCESSIBILITY_SERVICE (why: rare AND a story: the permission meant for screen readers that banking trojans abuse to read and tap the screen) · Works on my machine: none
+  - source: developer.android.com Manifest.permission reference (constants list)
+  - why: every Android user has granted the head; the tail has security stories
+  - risks: a mirror of linux-capability in shape; match should ignore the android.permission. prefix and case
+  - calendar: —
+  - peer-of: linux-capability
+
+- [x] **22. Name an IBM mainframe operating system or subsystem** · `mainframe-software` · os-systems · entry 4 · ~70 answers
+  - head: z/OS, CICS, MVS, JCL, DB2
+  - tail: OS/360 → z/VM → VM/CMS → z/VSE → TSO → ISPF → IMS → JES2 → JES3 → RACF → VTAM → SMP/E → MTS → MUSIC/SP → TSS/360 → OS/400 → TPF
+  - Bit Flip: TPF (why: rare AND a story: grew out of the 1960s SABRE airline reservation system and still runs airline and card-payment transactions) · Works on my machine: none
+  - source: Wikipedia "History of IBM mainframe operating systems", Category:IBM mainframe operating systems, Category:IBM mainframe software
+  - why: the first platform without a single prompt in the bank; banks and airlines still run it
+  - risks: entry 4; JCL is a language, not a subsystem (state software and system components); ibm-computer (pending) covers the hardware
+  - calendar: System/360 announcement (April 7)
+  - peer-of: linux-system-call (the other platform underneath everything)
+
+- [ ] **23. Name a macOS version** · `macos-version` · everyday-computing · entry 1 · ~50 answers
+  - head: Big Sur, Catalina, Mojave, Sonoma, Snow Leopard
+  - tail: Cheetah → Puma → Jaguar → Panther → Tiger → Leopard → Lion → Mavericks → Yosemite → El Capitan → High Sierra → Ventura → Sequoia → Tahoe → System 7 → Mac OS 9 → Copland → Rhapsody
+  - Bit Flip: Copland (why: rare AND a story: Apple's failed 1990s next-generation OS, whose collapse led to buying NeXT and Steve Jobs' return) · Works on my machine: none
+  - source: Wikipedia "macOS version history", "Mac OS" (classic releases)
+  - why: the exact twin of windows-version for Apple
+  - risks: only ~50 answers; os-codename (item 1) holds most of it; build one or the other, not both
+  - calendar: macOS release (September)
+  - peer-of: windows-version
+
+- [ ] **24. Name a custom Android ROM** · `android-rom` · os-systems · entry 3 · ~60 answers
+  - head: LineageOS, CyanogenMod, GrapheneOS, CalyxOS, /e/OS
+  - tail: Paranoid Android → AOKP → Resurrection Remix → Pixel Experience → crDroid → OmniROM → DivestOS → Replicant → MIUI.eu → SlimROM → Evolution X → ArrowOS
+  - Bit Flip: Replicant (why: rare AND a story: the FSF-backed ROM that removes every proprietary blob, at the cost of most hardware) · Works on my machine: none
+  - source: Wikipedia "List of custom Android distributions"
+  - why: Android hobbyists' head
+  - risks: mobile-operating-system (live) already accepts most of these (LineageOS is an OS for phones), so it is near-duplicate; vendor skins (MIUI, One UI) are out there too
+  - calendar: —
+  - peer-of: mobile-operating-system
+
+- [ ] **25. Name an Android Jetpack library** · `jetpack-library` · languages-tools · entry 3 · ~100 answers
+  - head: Room, Jetpack Compose, ViewModel, LiveData, Navigation
+  - tail: WorkManager → Paging → DataStore → CameraX → Hilt → Lifecycle → Media3 → Benchmark → Glance → Emoji2 → Startup → Slice → Window → Biometric
+  - Bit Flip: Slices (why: a 2018 API for app snippets in search that Google quietly abandoned) · Works on my machine: none
+  - source: developer.android.com/jetpack/androidx/explorer (the AndroidX library index)
+  - why: Android's standard library, a peer of python-stdlib-module
+  - risks: head only for Android developers; names collide with generic words (Room, Paging, Window); the Bit Flip story is thin
+  - calendar: Google I/O (May)
+  - peer-of: python-stdlib-module / rust-crate
+
+- [ ] **26. Name an executable file format** · `executable-format` · os-systems · entry 3 · ~45 answers
+  - head: ELF, PE, Mach-O, a.out, COM
+  - tail: MZ → NE → LE → LX → COFF → XCOFF → PEF → Hunk → CMD (CP/M-86) → APK → WebAssembly → fat binary → FatELF → Universal binary
+  - Bit Flip: Actually Portable Executable (why: rare AND a story: Justine Tunney's 2020 format, one file that runs on seven OSes and boots on bare metal) · Works on my machine: none
+  - source: Wikipedia "Comparison of executable file formats"
+  - why: one level up from elf-section and macho-load-command, covering every platform
+  - risks: only ~45; Mach-O and ELF are their own live categories' parents (fine, different answers)
+  - calendar: —
+  - peer-of: elf-section / macho-load-command
+
+- [ ] **27. Name a Windows Control Panel applet** · `control-panel-applet` · everyday-computing · entry 2 · ~70 answers
+  - head: Device Manager, Programs and Features, Display, Mouse, Power Options
+  - tail: Fonts → Game Controllers → Infrared → Speech Recognition → Windows Sidebar → Parental Controls → Mail → Java → Flash Player → QuickTime → Sound → Regional Settings → Add Hardware
+  - Bit Flip: Windows CardSpace (why: Microsoft's 2006 identity selector, removed in 2011) · Works on my machine: God Mode (why: the insider trick folder that lists every setting; needs a ruling, it is not an applet)
+  - source: Microsoft Learn canonical names of Control Panel items, the .cpl list per Windows version
+  - why: everyone has clicked one
+  - risks: windows-accessory (pending) overlaps on admin tools; names drift across versions; weak Bit Flip
+  - calendar: —
+  - peer-of: windows-accessory (pending)
+
+- [ ] **28. Name a Windows event ID** · `windows-event-id` · os-systems · entry 4 · ~100 answers
+  - head: 4624, 4625, 4688, 1102, 41
+  - tail: 4672 → 4720 → 4740 → 4768 → 4769 → 4776 → 5140 → 7045 → 6005 → 6006 → 6008 → 1074 → 4104 → 4663
+  - Bit Flip: 1102 (why: "the audit log was cleared", the event attackers create while erasing their tracks) · Works on my machine: none
+  - source: Microsoft Learn "Advanced security audit policies" event reference, Ultimate Windows Security event encyclopedia
+  - why: a Windows SOC analyst's http-status-code
+  - risks: numeric answers are hard to type and match from memory; entry 4; a mirror of linux-errno in shape
+  - calendar: —
+  - peer-of: linux-errno / http-status-code
+
+- [ ] **29. Name a program born in the OpenBSD project** · `openbsd-program` · os-systems · entry 4 · ~40 answers
+  - head: OpenSSH, tmux, pf, LibreSSL, doas
+  - tail: OpenNTPD → OpenBGPD → OpenSMTPD → relayd → httpd → mandoc → signify → CARP → pfsync → spamd → OpenIKED → rpki-client → acme-client
+  - Bit Flip: CARP (why: built from scratch in 2003 because Cisco's VRRP patent made the open protocol unusable; its logo is a fish swallowing a VRRP-shaped one) · Works on my machine: none
+  - source: openbsd.org "Projects" list, Wikipedia "OpenBSD" (subprojects)
+  - why: the head is tools everyone uses without knowing where they came from
+  - risks: only ~40; membership by origin needs care (tmux joined OpenBSD later)
+  - calendar: OpenBSD release (April/October)
+  - peer-of: unix-daemon (BSD side)
+
+- [ ] **30. Name an OS install or disk imaging tool** · `disk-imaging-tool` · everyday-computing · entry 2 · ~60 answers
+  - head: Rufus, balenaEtcher, Ventoy, Media Creation Tool, Clonezilla
+  - tail: UNetbootin → Norton Ghost → Acronis True Image → Win32 Disk Imager → Raspberry Pi Imager → Boot Camp Assistant → Startup Disk Creator → WinToUSB → Macrium Reflect → dd → DriveImage XML → PartImage
+  - Bit Flip: Norton Ghost (why: the 1990s cloning tool whose name became the verb "to ghost" a machine) · Works on my machine: dd (why: the insider pick, "disk destroyer")
+  - source: Wikipedia "List of tools to create Live USB systems", "Comparison of disk cloning software"
+  - why: anyone who has installed an OS used one
+  - risks: backup-tool (pending) overlaps on cloning tools; Norton Ghost is not rare among older players
+  - calendar: —
+  - peer-of: bootloader

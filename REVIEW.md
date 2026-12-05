@@ -7,7 +7,12 @@ queue current").
 
 ## Review sheets, most important first
 
-None open. All six were settled on 2026-12-05 with Claude's recommendations (owner: "settle all outstanding
+1. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 100 ticked.** Aimed at the repeat
+   target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
+   Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Its section D lists round 2's 45,
+   building now (drafts until approved).
+
+Settled 2026-12-05: all six earlier sheets, with Claude's recommendations (owner: "settle all outstanding
 reviews with the recommendations you've set, I agree on them"):
 
 - Bit Flips: 221 categories, 122 picks changed to the ticked contender (each with the judge's story as its

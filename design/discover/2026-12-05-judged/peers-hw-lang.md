@@ -1,0 +1,299 @@
+- [x] **1. Name a hardware defect or design flaw** · `hardware-flaw` · hardware-security-history · entry 1 · ~120 answers
+  - head: Red Ring of Death, Joy-Con drift, Antennagate, Galaxy Note 7 battery fires, Pentium FDIV bug
+  - tail: Yellow Light of Death → Bendgate → butterfly keyboard → Nvidia bumpgate → Seagate 7200.11 BSY bug → Intel Cougar Point SATA bug → Atom C2000 clock failure → Raptor Lake Vmin instability → F00F bug → Cyrix coma bug → 6502 JMP indirect page bug → AMD Barcelona TLB erratum → Xbox 360 E74
+  - Bit Flip: capacitor plague (why: millions of motherboards bulged and leaked in 2000-2007, reportedly because of an electrolyte formula stolen incomplete by industrial espionage) · Works on my machine: F00F bug (why: the insider pick, a four-byte instruction that froze any Pentium)
+  - source: Wikipedia "Category:Computer hardware defects", "Pentium FDIV bug" family, product-recall lists, Intel/AMD errata sheets for the chip tail
+  - why: everyone has lived one (drift, red ring); the tail is a museum of engineering mistakes with a story each
+  - risks: software-failure accepts the Pentium FDIV bug, so state the split (silicon, solder, battery, mechanics here; code there); side-channel attacks (Meltdown) are cpu-side-channel-attack's and must be excluded; "affected many units" needs to be in Accepts so one broken laptop doesn't count
+  - calendar: Oct 30 (Thomas Nicely reports FDIV, 1994); Sep 2 (Note 7 recall, 2016)
+  - peer-of: — (platform-neutral head the chip trenches skipped)
+
+- [x] **2. Name a product codename** · `product-codename` · everyday-computing · entry 2 · ~300 answers
+  - head: Longhorn, Revolution, Chicago, Durango, NX
+  - tail: Whistler → Blackcomb → Cairo → Copland → Rhapsody → Pink → Taligent → Project Reality → Dolphin → Katana → Orbis → Scorpio → Project Natal → Purple (iPhone) → Marklar
+  - Bit Flip: Star Trek (why: Apple and Novell's 1992 project that ran Mac OS on Intel x86, working and then killed, 13 years before the real switch) · Works on my machine: Marklar (why: the insider pick, Apple's secret x86 build of OS X)
+  - source: Wikipedia "List of Microsoft codenames", "List of Apple codenames", "List of video game console codenames" sections, "Category:Code names"
+  - why: a head that every gamer and Windows user knows (Longhorn, Revolution) and a tail full of cancelled futures
+  - risks: chip microarchitecture codenames (Skylake, Zen, Pascal) must be out, they are intel-microarchitecture and gpu-microarchitecture; Android dessert names and macOS release names are public names, not codenames, so say whether they count; sigint-codename is a different domain (surveillance programs)
+  - calendar: Jan 30 (Windows Vista, ex-Longhorn, retail launch 2007)
+  - peer-of: windows-version (codenames across Apple, Sony, Nintendo, Sega and Microsoft, not just Windows)
+
+- [x] **3. Name a BASIC keyword** · `basic-keyword` · languages-tools · entry 2 · ~250 answers
+  - head: PRINT, GOTO, GOSUB, INPUT, REM
+  - tail: POKE → PEEK → RANDOMIZE → DATA → RESTORE → DEF FN → ON ERROR → LOCATE → BLOAD → SYS → USR → TRON → WEND → CHAIN
+  - Bit Flip: WAIT (why: in Commodore PET BASIC, WAIT 6502,x printed "MICROSOFT!", an easter egg Bill Gates hid to prove the code was Microsoft's) · Works on my machine: none (people type GOTO as the joke, and GOTO is the head)
+  - source: GW-BASIC and QBasic keyword references, Commodore BASIC V2 keyword table, Dartmouth BASIC manual, Sinclair BASIC keyword list; Wikipedia per-dialect articles
+  - why: every home-computer kid and QBasic user can enter; dialect keywords (BLOAD, SYS) make a deep retro tail
+  - risks: dialect sprawl (VB.NET, FreeBASIC have hundreds), so Accepts should name the classic dialects or "a statement or function of an 8/16-bit-era or Microsoft BASIC"; function names (RND, CHR$) need a yes/no
+  - calendar: May 1 (Dartmouth BASIC's first run, 1964)
+  - peer-of: python-stdlib-module (a language's core vocabulary, for the language most players started with)
+
+- [x] **4. Name an esoteric programming language** · `esoteric-language` · languages-tools · entry 2 · ~400 answers
+  - head: Brainfuck, Whitespace, Malbolge, LOLCODE, INTERCAL
+  - tail: Befunge → Piet → Chef → Shakespeare → Ook! → ArnoldC → Unlambda → HQ9+ → Rockstar → Hexagony → GolfScript → 05AB1E → Velato → Folders → Whenever
+  - Bit Flip: FALSE (why: Wouter van Oortmerssen's 1993 stack language with a 1 KB compiler, which Urban Müller set out to beat, producing Brainfuck) · Works on my machine: JSFuck (why: the clever-sounding pick, JavaScript written in six characters)
+  - source: esolangs.org language list (thousands; cut to those with a Wikipedia article or an implementation), Wikipedia "Esoteric programming language"
+  - why: a joke-loving audience, a famous head and a long, very funny tail
+  - risks: subset of the live programming-language, which accepts these too (same shape as video-game-console-1990s inside video-game-console); esolangs.org has thousands of one-day joke pages, so Accepts needs a bar (an implementation or a Wikipedia article)
+  - calendar: Apr 1 (fits the April-fools spirit; Brainfuck appeared in 1993)
+  - peer-of: —
+
+- [x] **5. Name a console or phone jailbreak exploit** · `device-jailbreak` · hardware-security-history · entry 2 · ~150 answers
+  - head: checkm8, Twilight Hack, unc0ver, Homebrew Channel exploits (Letterbomb), Pandora battery
+  - tail: Fusée Gelée → Free McBoot → Bannerbomb → Smash Stack → evasi0n → JailbreakMe → redsn0w → Pangu → ntrboot → Reset Glitch Hack → JTAG hack → 007: Agent Under Fire savegame exploit → Swap Magic → PS3 PSJailbreak → HEN
+  - Bit Flip: Fusée Gelée (why: a USB recovery-mode bug in the Nvidia Tegra X1 boot ROM, unpatchable in silicon, which opened every launch Switch for good) · Works on my machine: none
+  - source: switchbrew, wiibrew, 3dbrew, psdevwiki and iPhone Wiki exploit pages; Wikipedia "iOS jailbreaking" and "Homebrew (video games)"
+  - why: gamers and phone tinkerers did these themselves; each exploit has a story (a Zelda horse name, a James Bond save)
+  - risks: names vs tools (the Homebrew Channel is a launcher, not an exploit; say whether jailbreak tools like unc0ver count, which they should); copy-protection excludes cracking tools, so this fills the gap rather than overlapping
+  - calendar: Apr 23 (Fusée Gelée disclosed, 2018)
+  - peer-of: copy-protection (the other side of the same fight)
+
+- [x] **6. Name an arcade system board** · `arcade-system-board` · hardware-security-history · entry 3 · ~200 answers
+  - head: Neo Geo MVS, CPS-2, NAOMI, CPS-1, Sega Model 2
+  - tail: CPS-3 → System 16 → Model 3 → Atomiswave → Triforce → Chihiro → Lindbergh → Taito Type X → ZN-1 → Namco System 22 → PlayChoice-10 → Hikaru → Konami GX → PGM
+  - Bit Flip: CPS-3 (why: its suicide battery wipes the decryption keys when it dies, so surviving boards are slowly killing themselves, the reason it went undumped for years) · Works on my machine: none
+  - source: Wikipedia "List of arcade system boards", MAME driver list (system names)
+  - why: a gamer head (Neo Geo) with a hardware tail; fills the gap video-game-console explicitly leaves (it excludes arcade boards)
+  - risks: game-specific PCBs without a system name are out; JAMMA is a wiring standard, not a board
+  - calendar: Nov 29 (Pong arcade debut, 1972)
+  - peer-of: video-game-console
+
+- [x] **7. Name a JavaScript built-in** · `javascript-builtin` · languages-tools · entry 3 · ~350 answers
+  - head: Array, Promise, JSON, Math, parseInt
+  - tail: Map → Proxy → Reflect → Symbol → WeakRef → FinalizationRegistry → Atomics → SharedArrayBuffer → Intl → globalThis → structuredClone → escape → Array.prototype.flat → Date.prototype.getYear
+  - Bit Flip: getYear (why: returns the year minus 1900, so it printed "100" on 1 January 2000; deprecated but still in the spec's Annex B) · Works on my machine: none
+  - source: ECMAScript spec index and MDN "Standard built-in objects" (objects, global functions, and their methods)
+  - why: every web developer can type five; methods give a long tail with stories (SmooshGate behind flat)
+  - risks: decide whether methods count (they should; that is the tail); DOM and browser APIs are web-api (pending) and must be out, which a judge can check against the spec
+  - calendar: Dec 4 (JavaScript announced, 1995)
+  - peer-of: python-stdlib-module (python-builtin is pending)
+
+- [x] **8. Name a CPU register** · `cpu-register` · hardware-security-history · entry 3 · ~400 answers
+  - head: EAX, program counter, stack pointer, accumulator, RIP
+  - tail: CR3 → EFLAGS → MXCSR → FS → HL → IX → CPSR → link register → TTBR0 → $zero → HI/LO → CTR → XER → %o7 → satp → mtvec
+  - Bit Flip: R (Z80) (why: the Z80's DRAM refresh counter, which games abused as a random number source and copy-protection schemes as a check) · Works on my machine: none
+  - source: architecture manuals' register tables (Intel SDM, ARM ARM, MIPS, PowerPC, SPARC, RISC-V privileged spec, 6502/Z80 datasheets); Wikipedia "Processor register"
+  - why: cross-ISA by construction; a developer names EAX or "stack pointer", a retro coder HL, a kernel person CR3
+  - risks: the same name on several ISAs (SP, PC) is one answer; generic roles (accumulator) vs named registers needs a line in Accepts; MSRs (thousands) should be out or the tail swamps the head
+  - calendar: —
+  - peer-of: x86-instruction
+
+- [x] **9. Name an AMD microarchitecture** · `amd-microarchitecture` · hardware-security-history · entry 3 · ~110 answers
+  - head: Zen, Zen 2, Zen 4, Bulldozer, K8
+  - tail: K5 → K6 → K7 → K10 → Bobcat → Jaguar → Piledriver → Steamroller → Excavator → Puma → Thunderbird → Barton → Clawhammer → Thuban → Zen 5c
+  - Bit Flip: K12 (why: the 64-bit ARM core Jim Keller's team designed alongside Zen as a sister project, then shelved) · Works on my machine: none
+  - source: Wikipedia "List of AMD CPU microarchitectures" and per-family core codename tables
+  - why: the exact twin the owner asked for; gamers know the Zen generations and the Bulldozer saga
+  - risks: twin of intel-microarchitecture (deliberate); include die/core codenames (Barton, Thuban) or the set is ~35; GPU architectures (RDNA) are gpu-microarchitecture's
+  - calendar: Mar 2 (first Ryzen, Zen, launch 2017)
+  - peer-of: intel-microarchitecture
+
+- [x] **10. Name a PHP function** · `php-function` · languages-tools · entry 3 · ~1000 answers
+  - head: strlen, explode, implode, str_replace, array_merge
+  - tail: htmlspecialchars → nl2br → array_walk_recursive → levenshtein → soundex → metaphone → similar_text → str_rot13 → gzdeflate → cal_days_in_month → hebrev → extract → mysql_query → easter_date
+  - Bit Flip: mysql_real_escape_string (why: the "real" one exists because mysql_escape_string ignored the connection charset; removed with the whole mysql_ extension in PHP 7) · Works on my machine: easter_date (why: the joke pick, PHP ships a function to compute Easter)
+  - source: php.net function index (one page per function, including removed ones)
+  - why: the web's most deployed language, absent from the bank; the tail is full of oddities (early function names were picked partly by length, because the function table hashed with strlen)
+  - risks: language constructs (echo, isset) need a ruling; extension functions (Imagick) out unless in the php.net manual
+  - calendar: Jun 8 (PHP announced, 1995)
+  - peer-of: python-stdlib-module (c-stdlib-function and python-builtin are pending)
+
+- [x] **11. Name a Java standard library class** · `java-stdlib-class` · languages-tools · entry 3 · ~4000 answers
+  - head: String, ArrayList, HashMap, Scanner, Thread
+  - tail: StringBuilder → Optional → Vector → Hashtable → StringTokenizer → BitSet → WeakHashMap → IdentityHashMap → Phaser → Exchanger → ServiceLoader → VarHandle → ThreadLocalRandom → java.awt.Robot
+  - Bit Flip: Applet (why: the class that put Java on the web in 1995, deprecated in JDK 9 and removed by JEP 504, guessed to be JDK 26) · Works on my machine: none
+  - source: Java SE API docs "All Classes and Interfaces" (java.* and javax.* modules)
+  - why: the most-taught enterprise language has no category; the head is classroom Java, the tail is decades of API archaeology
+  - risks: java-exception is pending, so exceptions and errors (Throwable subclasses) must be out here; jdk.internal and sun.misc (Unsafe) out
+  - calendar: May 23 (Java 1.0 announced, 1995)
+  - peer-of: python-stdlib-module
+
+- [x] **12. Name a Go standard library package** · `go-stdlib-package` · languages-tools · entry 3 · ~180 answers
+  - head: fmt, net/http, os, strings, sync
+  - tail: context → encoding/json → errors → embed → log/slog → slices → maps → iter → unique → weak → unsafe → syscall/js → expvar → index/suffixarray → testing/synctest
+  - Bit Flip: container/ring (why: the standard library's least-used package, proposed for removal, which survives only because of the Go 1 compatibility promise; guessed, verify the proposal) · Works on my machine: none
+  - source: pkg.go.dev/std (the complete package list per release)
+  - why: the cloud's language; a compact, fully enumerable list with a clear yes/no
+  - risks: package paths vs leaf names (encoding/json vs json) need matching aliases; internal/ and vendor/ out
+  - calendar: Nov 10 (Go open-sourced, 2009)
+  - peer-of: python-stdlib-module
+
+- [x] **13. Name a C++ standard library component** · `cpp-stdlib-name` · languages-tools · entry 3 · ~600 answers
+  - head: vector, cout, map, unique_ptr, sort
+  - tail: string_view → optional → variant → shared_ptr → unordered_map → valarray → bitset → deque → std::function → regex → span → mdspan → jthread → expected → inplace_vector
+  - Bit Flip: std::launder (why: a C++17 function that does nothing at runtime and exists only to tell the optimiser an object's lifetime changed; famously understood by almost nobody) · Works on my machine: auto_ptr (why: the insider pick, removed in C++17)
+  - source: cppreference "Symbol index" (std:: names, with removed ones marked)
+  - why: second-biggest systems language; head from every C++ course, tail from 30 years of standards
+  - risks: cpp-keyword and c-stdlib-function are pending; inherited C functions (printf, malloc) must be c-stdlib-function's, so Accepts says "declared in a C++ header, not inherited from C"
+  - calendar: Dec 15 (C++17 published, 2017)
+  - peer-of: rust-crate (and pending c-stdlib-function)
+
+- [x] **14. Name a .NET class** · `dotnet-class` · languages-tools · entry 3 · ~3000 answers
+  - head: Console, List, Dictionary, String, Task
+  - tail: StringBuilder → HttpClient → Span → Regex → Stopwatch → Lazy → Interlocked → ConditionalWeakTable → ReaderWriterLockSlim → BigInteger → Marshal → AppDomain → SecureString → Enumerable
+  - Bit Flip: BinaryFormatter (why: .NET's original serializer, a remote-code-execution gadget so dangerous Microsoft removed its implementation in .NET 9) · Works on my machine: none
+  - source: learn.microsoft.com .NET API browser (System.* namespaces of the base class library)
+  - why: the Windows developer's core vocabulary; balances the bank's Linux tilt
+  - risks: exceptions overlap pending java-exception's shape (keep them in or out consistently); WinForms/WPF/ASP.NET types should be out (BCL only) or the set is huge
+  - calendar: Feb 13 (.NET 1.0, 2002)
+  - peer-of: python-stdlib-module, win32-api-function
+
+- [x] **15. Name a 6502 instruction** · `6502-instruction` · hardware-security-history · entry 3 · ~160 answers
+  - head: LDA, STA, JMP, NOP, BRK
+  - tail: JSR → RTS → RTI → BNE → BEQ → CMP → ADC → SBC → TAX → TXS → BIT → ROR → LAX → SAX → DCP → ISC → SLO
+  - Bit Flip: XAA (why: an undocumented opcode whose result depends on a "magic constant" that varies with the chip batch and even temperature) · Works on my machine: none
+  - source: the MOS 6502 datasheet (56 documented), NMOS undocumented opcode tables (Visual6502 wiki, "No More Secrets"), 65C02 additions
+  - why: the CPU of the Apple II, C64, NES and Atari 2600; retro coders type a dozen, and undocumented opcodes make a storied tail
+  - risks: twin shape of x86-instruction (deliberate); undocumented opcodes have several names each (ISC/ISB), merge as aliases
+  - calendar: Sep 16 (6502 introduced at WESCON, 1975)
+  - peer-of: x86-instruction
+
+- [x] **16. Name an npm command** · `npm-command` · languages-tools · entry 3 · ~60 answers
+  - head: install, run, init, publish, test
+  - tail: ci → audit → link → pack → dedupe → fund → prune → shrinkwrap → deprecate → doctor → explain → query → sbom → owner → whoami
+  - Bit Flip: unpublish (why: left-pad's removal in 2016 broke thousands of builds, and npm rewrote unpublish's rules) · Works on my machine: xmas (why: the joke pick, npm's old easter-egg command)
+  - source: docs.npmjs.com CLI commands index (per major version, with removed commands)
+  - why: every JavaScript developer types these daily; a direct peer of a live category
+  - risks: small set (~60), near the 40 floor; npm-package is pending (different thing: packages, not commands)
+  - calendar: Mar 22 (left-pad unpublished, 2016)
+  - peer-of: git-subcommand
+
+- [x] **17. Name a Ruby gem** · `ruby-gem` · languages-tools · entry 3 · ~600 answers
+  - head: rails, rake, bundler, rspec, devise
+  - tail: nokogiri → sinatra → puma → sidekiq → pry → rubocop → capistrano → haml → sass → camping → shoes → rest-client → strong_password → bootstrap-sass
+  - Bit Flip: hpricot (why: the HTML parser by _why the lucky stiff, who in 2009 vanished and deleted his code from the internet) · Works on my machine: none
+  - source: rubygems.org (ranked by downloads), Ruby Toolbox categories
+  - why: Ruby's ecosystem shaped modern web tooling; the tail holds hijacked gems and _why's legacy
+  - risks: twin shape of rust-crate and pending npm-package; cap the tail by downloads so judges aren't flooded with junk gems
+  - calendar: Aug 19 (Whyday, _why's disappearance, 2009)
+  - peer-of: rust-crate
+
+- [x] **18. Name an Atari product** · `atari-product` · hardware-security-history · entry 2 · ~80 answers
+  - head: Atari 2600, Pong, Atari ST, Atari Jaguar, Atari Lynx
+  - tail: Atari 5200 → Atari 7800 → Atari 800 → 130XE → Falcon030 → Portfolio → Mega STE → TT030 → Jaguar CD → Mindlink → Cosmos → XEGS → VCS (2021)
+  - Bit Flip: Atari Portfolio (why: the first DOS palmtop, which John Connor uses to crack an ATM in Terminator 2) · Works on my machine: Transputer Workstation (why: the insider pick, Atari's parallel workstation)
+  - source: Wikipedia "List of Atari products" and Atari Inc./Corp. hardware categories
+  - why: a vendor peer for the Apple and DEC lists, spanning consoles and computers
+  - risks: overlaps video-game-console and home-computer-1980s in the head (as apple-macintosh-model does); games and arcade cabinets need a yes/no (recommend hardware only, Pong as a console and cabinet counts)
+  - calendar: Jun 27 (Atari founded, 1972)
+  - peer-of: apple-macintosh-model, dec-computer
+
+- [x] **19. Name an Apache Software Foundation project** · `apache-project` · languages-tools · entry 3 · ~350 answers
+  - head: Apache HTTP Server, Kafka, Spark, Hadoop, Tomcat
+  - tail: Cassandra → Lucene → Maven → Ant → Struts → Log4j → Groovy → Cordova → Flink → Airflow → Subversion → OpenOffice → Zookeeper → Thrift → Wave
+  - Bit Flip: Struts (why: an unpatched Struts flaw was how attackers got into Equifax in 2017) · Works on my machine: Wave (why: the insider pick, Google Wave's retired afterlife at Apache)
+  - source: projects.apache.org (active) and attic.apache.org (retired)
+  - why: names Java and big-data developers use daily, with a graveyard tail
+  - risks: twin shape of pending cncf-project; podling (incubator-only) projects need a yes/no
+  - calendar: Mar 25 (ASF founded, 1999)
+  - peer-of: — (pending cncf-project's twin)
+
+- [x] **20. Name a Node.js core module** · `nodejs-core-module` · languages-tools · entry 3 · ~55 answers
+  - head: fs, http, path, os, crypto
+  - tail: events → stream → child_process → cluster → worker_threads → vm → async_hooks → inspector → diagnostics_channel → perf_hooks → dgram → string_decoder → wasi → sqlite → punycode
+  - Bit Flip: domain (why: Node's failed attempt at async error handling, deprecated since 2015 and still shipped because too much depends on it) · Works on my machine: none
+  - source: nodejs.org/api index (per release, including deprecated modules)
+  - why: a direct peer of python-stdlib-module for the other huge scripting runtime
+  - risks: small (~55); node: prefixed and unprefixed names are one answer
+  - calendar: May 27 (Node.js first released, 2009)
+  - peer-of: python-stdlib-module
+
+- [x] **21. Name an ARM instruction** · `arm-instruction` · hardware-security-history · entry 4 · ~900 answers
+  - head: MOV, LDR, STR, BL, ADD
+  - tail: B → CMP → LDM → STM → SVC → MRS → MSR → DMB → ISB → WFI → CSEL → ADRP → LDXR → STLR → BTI → PACIA → SMC
+  - Bit Flip: FJCVTZS (why: ARMv8.3 added a single instruction to convert a double to an integer exactly as JavaScript does, because browsers spend so long doing it) · Works on my machine: none
+  - source: Arm A64 and A32/T32 instruction set references (developer.arm.com)
+  - why: the ISA in every phone and Apple Silicon Mac; balances x86-instruction
+  - risks: entry 4 is above the preferred band; condition-code variants (BEQ, BNE) need a rule (one answer per base mnemonic or not)
+  - calendar: Apr 26 (first ARM1 silicon, 1985)
+  - peer-of: x86-instruction
+
+- [x] **22. Name a cartridge enhancement chip or mapper** · `cartridge-chip` · hardware-security-history · entry 4 · ~80 answers
+  - head: Super FX, SA-1, MMC3, MMC1, DSP-1
+  - tail: Super FX 2 → MMC5 → Cx4 → S-DD1 → SPC7110 → ST018 → OBC1 → VRC6 → SVP → CIC → UxROM → AxROM → Namco 163 → Sunsoft 5B
+  - Bit Flip: VRC7 (why: Konami's mapper with a built-in FM synthesizer, used in exactly one game, Lagrange Point) · Works on my machine: SVP (why: the insider pick, the DSP that made Virtua Racing the most expensive Mega Drive cartridge)
+  - source: NESdev wiki mapper list, SNES enhancement-chip list (Wikipedia "List of Super NES enhancement chips"), Sega Retro
+  - why: a gamer head (Star Fox's Super FX) with a deep retro tail, each chip tied to a game
+  - risks: entry 4; iNES mapper numbers without names should be out; soundchip-only parts belong to pending sound-chip
+  - calendar: Feb 21 (Star Fox, the Super FX debut, Japan 1993)
+  - peer-of: gpu-microarchitecture
+
+- [ ] **23. Name an assembler** · `assembler` · languages-tools · entry 3 · ~120 answers
+  - head: NASM, MASM, GAS, TASM, FASM
+  - tail: YASM → ca65 → DASM → ACME → vasm → 64tass → RGBDS → WLA-DX → sjasmplus → Kick Assembler → Merlin → Devpac → A86 → ASM-One
+  - Bit Flip: SOAP (why: IBM 650's Symbolic Optimal Assembly Program placed each instruction on the drum where it would be under the read head just in time) · Works on my machine: none
+  - source: Wikipedia "Comparison of assemblers" and "Category:Assemblers"
+  - why: cross-ISA tools the x86 trench skipped
+  - risks: the live compiler category accepts "any program that translates source code" and may already take assemblers; check its accepted answers before building
+  - calendar: —
+  - peer-of: compiler
+
+- [ ] **24. Name an Apple chip** · `apple-chip` · hardware-security-history · entry 2 · ~70 answers
+  - head: M1, M2, A17 Pro, M4, T2
+  - tail: A4 → A6 → A7 → A11 Bionic → M1 Ultra → S1 → W1 → H1 → U1 → R1 → C1 → Firestorm → Icestorm → Avalanche
+  - Bit Flip: A6 (why: Apple's first in-house CPU core, Swift, after buying PA Semi) · Works on my machine: none
+  - source: Wikipedia "Apple silicon" tables
+  - why: everyone with an iPhone or Mac knows the head
+  - risks: heavy overlap with system-on-chip (accepts phone and laptop processors) and arm-core (custom cores); weak Bit Flip
+  - calendar: Nov 10 (M1 launch event, 2020)
+  - peer-of: intel-microarchitecture
+
+- [ ] **25. Name a Z80 instruction** · `z80-instruction` · hardware-security-history · entry 4 · ~120 answers
+  - head: LD, JP, NOP, HALT, CALL
+  - tail: DJNZ → LDIR → LDDR → EXX → EX AF,AF' → IM 2 → OTIR → INIR → CPIR → RLD → RRD → NEG → DAA → SLL
+  - Bit Flip: SLL (why: an undocumented shift that sets bit 0 instead of clearing it, nicknamed "shift left logical" though it isn't) · Works on my machine: none
+  - source: Zilog Z80 CPU User Manual, "The Undocumented Z80 Documented"
+  - why: CPU of the Spectrum, MSX, Game Boy (variant) and TI calculators
+  - risks: a second retro instruction day beside 6502-instruction, the mirror the brief warns against; pick one
+  - calendar: Jul 1976 (Z80 release)
+  - peer-of: x86-instruction
+
+- [ ] **26. Name a Commodore computer** · `commodore-computer` · hardware-security-history · entry 2 · ~50 answers
+  - head: Commodore 64, Amiga 500, VIC-20, PET, Commodore 128
+  - tail: Plus/4 → C16 → SX-64 → CBM-II → MAX Machine → KIM-1 → Amiga 1000 → Amiga 1200 → CDTV → CD32 → Amiga 4000
+  - Bit Flip: Commodore 65 (why: a finished-looking prototype cancelled in 1991, sold off in the bankruptcy liquidation) · Works on my machine: none
+  - source: Wikipedia "List of Commodore products"
+  - why: vendor peer for Apple and DEC
+  - risks: most answers are also home-computer-1980s answers; small set
+  - calendar: Apr 29 (Commodore's bankruptcy, 1994)
+  - peer-of: apple-macintosh-model
+
+- [ ] **27. Name a JVM bytecode instruction** · `jvm-opcode` · languages-tools · entry 4 · ~205 answers
+  - head: invokevirtual, aload, iadd, return, new
+  - tail: invokedynamic → athrow → monitorenter → tableswitch → lookupswitch → checkcast → instanceof → iinc → dup_x2 → multianewarray → ldc2_w → wide → breakpoint → impdep1
+  - Bit Flip: jsr (why: the subroutine instruction that made bytecode verification so hard that class files from Java 7 on may not use it) · Works on my machine: none
+  - source: JVM Specification chapter 6 (instruction set)
+  - why: the bytecode peer of x86-instruction
+  - risks: entry 4; process-vm covers the VMs, not opcodes
+  - calendar: —
+  - peer-of: x86-instruction
+
+- [ ] **28. Name a package registry** · `package-registry` · languages-tools · entry 3 · ~60 answers
+  - head: npm, PyPI, crates.io, Maven Central, RubyGems
+  - tail: NuGet → CPAN → CRAN → Packagist → Hackage → Hex → pub.dev → CocoaPods → Clojars → opam → LuaRocks → JSR → conda-forge → MELPA → CTAN
+  - Bit Flip: CTAN (why: the 1992 TeX archive whose design CPAN copied, the ancestor of every registry) · Works on my machine: none
+  - source: Wikipedia "List of software package management systems", libraries.io platform list
+  - why: cross-ecosystem head
+  - risks: package-manager is live and accepts most heads (npm is both manager and registry); thin
+  - calendar: —
+  - peer-of: package-manager
+
+- [ ] **29. Name a language version manager** · `version-manager` · languages-tools · entry 3 · ~45 answers
+  - head: nvm, pyenv, rustup, rbenv, asdf
+  - tail: rvm → sdkman → volta → fnm → mise → n → nodenv → jenv → goenv → ghcup → juliaup → perlbrew → kerl → tfenv
+  - Bit Flip: rvm (why: the original Ruby manager whose shell-function overrides of cd started the rbenv rebellion) · Works on my machine: none
+  - source: each tool's repository; no single list
+  - why: every developer juggles toolchain versions
+  - risks: no clean source; overlaps package-manager loosely; small set
+  - calendar: —
+  - peer-of: package-manager
+
+- [ ] **30. Name a JDK command-line tool** · `jdk-tool` · languages-tools · entry 3 · ~60 answers
+  - head: javac, java, jar, javadoc, jshell
+  - tail: jstack → jmap → jcmd → jconsole → jlink → jpackage → keytool → jarsigner → javap → jdeps → jfr → jwebserver → serialver → rmic → native2ascii → appletviewer
+  - Bit Flip: jjs (why: the Nashorn JavaScript shell, shipped in Java 8 and removed in 15 when Nashorn was dropped) · Works on my machine: none
+  - source: Oracle JDK tool specifications index (per release, removed tools in older indexes)
+  - why: Java developers' daily CLI, peer of unix-command for one ecosystem
+  - risks: narrow; a near-mirror of the platform-command trenches the brief warns about
+  - calendar: —
+  - peer-of: unix-command

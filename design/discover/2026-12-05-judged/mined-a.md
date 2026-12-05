@@ -1,0 +1,454 @@
+- [x] **1. Name a browser extension** · `browser-extension` · everyday-computing · entry 1 · ~200 answers
+  - head: uBlock Origin, AdBlock Plus, Grammarly, Honey, LastPass
+  - tail: Dark Reader → Privacy Badger → NoScript → Vimium → Tampermonkey → SponsorBlock → Return YouTube Dislike → Stylus → Greasemonkey → HTTPS Everywhere
+  - Bit Flip: Firebug (why: the Firefox add-on that invented modern browser devtools, then was killed by Firefox Quantum in 2017; few type it now) · Works on my machine: none (an insider pick like Vimium is plausible but not clearly "typed to seem clever")
+  - source: Wikipedia "Browser extensions" and "Free and open-source Firefox WebExtensions" categories; addons.mozilla.org and Chrome Web Store top lists for the head
+  - why: everyone has three installed; the tail runs through the add-on era (Greasemonkey, Firebug) and the ad-block wars
+  - risks: scope (count userscripts and bookmarklets? say no); Accepts must exclude plugins like Flash and Java applets
+  - calendar: —
+  - peer-of: —
+  - mined: Computer network security · 595 members · head 42734 · covered 15%
+
+- [x] **2. Name a robot** · `robot` · hardware-security-history · entry 1 · ~250 answers
+  - head: Roomba, ASIMO, Boston Dynamics Spot, Atlas, Curiosity
+  - tail: AIBO → Pepper → Sophia → Shakey → Unimate → Kismet → BigDog → Sojourner → Lunokhod 1 → Canadarm → Dextre → Robonaut → Genghis → da Vinci Surgical System
+  - Bit Flip: Elektro (why: Westinghouse's 1939 World's Fair robot that walked, talked and smoked cigarettes) · Works on my machine: none
+  - source: Wikipedia "Robots" category and its subcategories (humanoid, industrial, rovers), "List of robots"
+  - why: a huge head for everyone, a deep tail of space, research and industrial machines with stories
+  - risks: fictional robots (R2-D2, Bender) belong to pending fictional-computer, so Accepts must say real, built robots only; rovers and drones need a line
+  - calendar: R.U.R. premiere, 25 January (1921, the word "robot"); National Robotics Week (April)
+  - peer-of: —
+  - mined: Robots · 373 members · head 17827 · covered 4%
+
+- [x] **3. Name a self-hosted app** · `self-hosted-app` · os-systems · entry 2 · ~250 answers
+  - head: Nextcloud, Plex, Jellyfin, Home Assistant, Pi-hole
+  - tail: Vaultwarden → Immich → Paperless-ngx → Syncthing → Gitea → Uptime Kuma → FreshRSS → Navidrome → Audiobookshelf → PhotoPrism → ownCloud → Emby
+  - Bit Flip: ownCloud (why: forked into Nextcloud in 2016 when its founder and most of the core team walked out) · Works on my machine: Pi-hole on a Raspberry Pi (the homelab badge)
+  - source: awesome-selfhosted list (curated, categorised, has a machine-readable data repo); Wikipedia "Free software for cloud computing"
+  - why: the homelab crowd is large and loves this; a real deep tail
+  - risks: overlaps git-hosting-service (Gitea), wiki, cms, bug-tracker; Accepts should say "an app you run on your own server, as listed by awesome-selfhosted"
+  - calendar: —
+  - peer-of: —
+  - mined: Free software for cloud computing · 44 members · head 4028 · covered 9%
+
+- [x] **4. Name a tech company founder or CEO** · `tech-business-person` · hardware-security-history · entry 1 · ~400 answers
+  - head: Steve Jobs, Bill Gates, Mark Zuckerberg, Elon Musk, Jeff Bezos
+  - tail: Jensen Huang → Larry Ellison → Michael Dell → Lisa Su → Andy Grove → Ken Olsen → Jack Tramiel → An Wang → Gary Kildall → Nolan Bushnell → Masayoshi Son → Ren Zhengfei → Stewart Butterfield
+  - Bit Flip: Gary Kildall (why: CP/M's creator, famously "out flying" when IBM came to license an OS, so Gates got the PC deal) · Works on my machine: none (people category)
+  - source: Wikipedia "Businesspeople in the computer industry" and its subcategories (938 members, all named)
+  - why: everyone can name five; the tail is computing history told through companies
+  - risks: overlaps the pioneer categories (Turing Award winners, women in computing) for founders who were also engineers; living, controversial people; "tech" scope needs a line (no pure investors?)
+  - calendar: —
+  - peer-of: —
+  - mined: Businesspeople in the computer industry · 938 members · head 323210 · covered 4%
+
+- [x] **5. Name a macOS or classic Mac OS version** · `macos-version` · everyday-computing · entry 2 · ~50 answers
+  - head: Catalina, Big Sur, Mojave, Snow Leopard, Sonoma
+  - tail: Cheetah → Puma → Jaguar → Panther → Tiger → Leopard → Lion → Mountain Lion → Mavericks → El Capitan → High Sierra → Ventura → Sequoia → Tahoe → System 7 → Mac OS 9 → Rhapsody
+  - Bit Flip: Copland (why: Apple's failed 1990s next-gen OS, whose collapse led Apple to buy NeXT and bring back Steve Jobs) · Works on my machine: Kodiak (the Mac OS X Public Beta's codename, an insider pick)
+  - source: Wikipedia "macOS version history" and "Classic Mac OS" version history
+  - why: the cats and California places are memorable; the tail reaches System 1 and the cancelled ones
+  - risks: tail is thinnish (~50); define whether cancelled releases (Copland, Gershwin) and Server editions count
+  - calendar: WWDC (early June); Mac launch anniversary, 24 January
+  - peer-of: windows-version
+  - mined: Tablet computers · 580 members · head 59159 · covered 6% (members include iOS and Android version history; the macOS item is pointed at, not mined directly)
+
+- [x] **6. Name an Android version** · `android-version` · everyday-computing · entry 2 · ~45 answers
+  - head: KitKat, Lollipop, Oreo, Pie, Marshmallow
+  - tail: Cupcake → Donut → Eclair → Froyo → Gingerbread → Honeycomb → Ice Cream Sandwich → Jelly Bean → Nougat → Quince Tart → Red Velvet Cake → Upside Down Cake → Vanilla Ice Cream
+  - Bit Flip: Petit Four (why: Android 1.1's internal name, before Cupcake started the public dessert alphabet) · Works on my machine: Astro (the rumoured 1.0 robot codename, an insider pick)
+  - source: Wikipedia "Android version history"; source.android.com codenames table
+  - why: the dessert alphabet is beloved; the internal dessert names after Pie are true deep cuts
+  - risks: numbers alone ("Android 12") need an alias rule; tail under 50; twin-shaped with macos-version, schedule them apart
+  - calendar: —
+  - peer-of: windows-version
+  - mined: Tablet computers · 580 members · head 59159 · covered 6%
+
+- [x] **7. Name a smart home device or platform** · `smart-home` · everyday-computing · entry 1 · ~150 answers
+  - head: Amazon Alexa, Google Home, Ring, Philips Hue, Nest
+  - tail: HomeKit → SmartThings → Home Assistant → openHAB → Zigbee → Z-Wave → Matter → Thread → X10 → Insteon → Wink → Ecobee → August → Logitech Harmony → Amazon Dash
+  - Bit Flip: Insteon (why: the company shut its servers overnight in April 2022 and bricked people's homes, until users bought it back) · Works on my machine: X10 (the 1975 powerline protocol still running in some basements)
+  - source: Wikipedia "Home automation" and "Home automation companies" categories, Home Assistant integrations list
+  - why: everyone has a smart speaker; the tail is full of shutdowns and standards wars
+  - risks: scope mixes products, platforms and protocols (state all three count); overlaps assistive-technology barely; Home Assistant also fits self-hosted-app
+  - calendar: CES (early January)
+  - peer-of: —
+  - mined: Home automation · 206 members · head 10488 · covered 7%
+
+- [x] **8. Name a wearable device** · `wearable` · everyday-computing · entry 1 · ~150 answers
+  - head: Apple Watch, Fitbit, Galaxy Watch, Pebble, Google Glass
+  - tail: Garmin Forerunner → Oura Ring → Moto 360 → Microsoft Band → Jawbone UP → Misfit Shine → Nike+ FuelBand → Snapchat Spectacles → Whoop → Humane AI Pin → Rabbit R1 → Casio calculator watch → Seiko UC-2000
+  - Bit Flip: Timex Datalink (why: a 1994 watch that loaded data from flashing bars on a CRT, and flew on Space Shuttle missions) · Works on my machine: none
+  - source: Wikipedia "Ubiquitous computing", "Smartwatches", "Activity trackers" categories
+  - why: everyday head, a long tail of flops and odd firsts
+  - risks: overlaps xr-headset (Google Glass, smart glasses) and portable-media-player; Accepts must say worn on the body and computerised (no plain digital watches)
+  - calendar: —
+  - peer-of: —
+  - mined: Ubiquitous computing · 240 members · head 11861 · covered 16%
+
+- [x] **9. Name an electronic component** · `electronic-component` · hardware-security-history · entry 1 · ~120 answers
+  - head: resistor, capacitor, transistor, diode, LED
+  - tail: inductor → relay → thyristor → triac → Zener diode → varistor → thermistor → crystal oscillator → vacuum tube → Nixie tube → IGBT → JFET → optocoupler → magnetic amplifier → tunnel diode
+  - Bit Flip: memristor (why: predicted in 1971 as the "missing" fourth passive element, claimed found by HP Labs in 2008, still argued over) · Works on my machine: flux capacitor (the joke pick; decide whether to accept it as WOMM or reject)
+  - source: Wikipedia "Electronic component" list and the "Transistors", "Diodes", "Capacitors" categories
+  - why: the bottom of the stack; school physics gives everyone a head, the tail is real hardware lore
+  - risks: generic nouns ("chip") need an Accepts line; overlaps pending integrated-circuit and display-technology (Nixie tube)
+  - calendar: transistor demonstration anniversary, 23 December (1947)
+  - peer-of: —
+  - mined: Transistors · 106 members · head 6176 · covered 0% (also pointed at by Printed circuit board manufacturing · 138 members)
+
+- [x] **10. Name a classic computer science book** · `cs-book` · languages-tools · entry 2 · ~150 answers
+  - head: The C Programming Language, The Art of Computer Programming, Design Patterns, Clean Code, SICP
+  - tail: Introduction to Algorithms → Compilers: Principles, Techniques, and Tools → The Mythical Man-Month → Code Complete → The Pragmatic Programmer → Gödel, Escher, Bach → Hacker's Delight → Programming Pearls → Computer Architecture: A Quantitative Approach → Programming Perl → Refactoring → Operating Systems: Design and Implementation
+  - Bit Flip: Lions' Commentary on UNIX (why: banned from print by AT&T for 20 years, so it became the most photocopied book in computing) · Works on my machine: The Art of Computer Programming (owned, never finished)
+  - source: Wikipedia "Computer science books" and "Computer programming books" categories (not mined: the educators category points at their books)
+  - why: nicknames make it fun (Dragon Book, Wizard Book, Camel Book, K&R, CLRS, GoF)
+  - risks: alias load for nicknames and author initials; "classic" must not gate membership (Accepts: any published CS or programming book with a Wikipedia article)
+  - calendar: Knuth's birthday, 10 January
+  - peer-of: —
+  - mined: Computer science educators · 110 members · head 8035 · covered 16% (not mined: books pointed at by their authors)
+
+- [x] **11. Name a programming language or tool for teaching kids to code** · `educational-programming` · languages-tools · entry 1 · ~80 answers
+  - head: Scratch, Logo, BASIC, Code.org, Python
+  - tail: Alice → Snap! → Blockly → Karel the Robot → Hedy → Squeak Etoys → Kodu → App Inventor → Swift Playgrounds → MakeCode → BlueJ → Greenfoot → Thonny → Processing → Turtle graphics
+  - Bit Flip: Karel the Robot (why: Richard Pattis's 1981 robot that taught Stanford students to program before they ever saw a variable) · Works on my machine: none
+  - source: Wikipedia "Educational programming languages" and "Computer science education" categories
+  - why: almost everyone's first program was in one of these
+  - risks: overlaps programming-language (Logo, BASIC, Pascal); Accepts must say "designed or chiefly used to teach programming"; Python in the head is fuzzy
+  - calendar: Computer Science Education Week and Hour of Code (week of 9 December, Grace Hopper's birthday)
+  - peer-of: —
+  - mined: Computer science education · 315 members · head 11638 · covered 25%
+
+- [x] **12. Name a Microsoft API or framework** · `microsoft-api` · os-systems · entry 3 · ~150 answers
+  - head: DirectX, .NET, Win32, Direct3D, ASP.NET
+  - tail: COM → DCOM → OLE → ActiveX → MFC → ATL → WinForms → WPF → WinRT → MAPI → TAPI → ODBC → DDE → WMI → GDI+ → DirectWrite → XNA → Silverlight → DirectInput
+  - Bit Flip: WinG (why: the 1994 stopgap graphics API that first let Windows run fast games, the seed of DirectX) · Works on my machine: none
+  - source: Wikipedia "Microsoft application programming interfaces" (182 members, 93% named)
+  - why: a deep Windows peer for the Linux trenches; every Windows developer has scars from three of these
+  - risks: overlaps graphics-api (Direct3D) and win32-api-function (functions, not APIs); scope line for products (.NET MAUI?) vs APIs
+  - calendar: —
+  - peer-of: linux-system-call, linux-ioctl-request
+  - mined: Microsoft application programming interfaces · 182 members · head 3675 · covered 13%
+
+- [x] **13. Name a well-known IP address** · `well-known-ip-address` · os-systems · entry 2 · ~80 answers
+  - head: 127.0.0.1, 192.168.0.1, 8.8.8.8, 1.1.1.1, 0.0.0.0
+  - tail: 255.255.255.255 → 10.0.0.1 → 169.254.0.0/16 → ::1 → 9.9.9.9 → 208.67.222.222 → 224.0.0.1 → 224.0.0.251 → 239.255.255.250 → 198.51.100.0/24 → 100.64.0.0/10 → 192.0.2.0/24
+  - Bit Flip: 4.2.2.2 (why: Level 3's resolver that was never officially public yet ended up in a generation of router configs) · Works on my machine: none
+  - source: IANA IPv4/IPv6 Special-Purpose Address Registries and IANA multicast address registry; public DNS resolver list
+  - why: the head is muscle memory; the tail is IANA's registries and anycast lore
+  - risks: answers are numbers, so matching must normalise; scope line for ranges vs single addresses; same shape as pending well-known-port (schedule apart)
+  - calendar: —
+  - peer-of: —
+  - mined: Network layer protocols · 179 members · head 16543 · covered 21%
+
+- [x] **14. Name a certificate authority** · `certificate-authority` · hardware-security-history · entry 3 · ~80 answers
+  - head: Let's Encrypt, DigiCert, VeriSign, Comodo, GlobalSign
+  - tail: Sectigo → Entrust → Thawte → GoDaddy → GeoTrust → Symantec → StartCom → WoSign → CNNIC → TrustCor → Buypass → HARICA → QuoVadis → Actalis → ISRG
+  - Bit Flip: DigiNotar (why: hacked in 2011, its forged google.com certificate was used against Iranian users, and the CA went bankrupt within weeks) · Works on my machine: none
+  - source: Mozilla's CA Certificate Program / CCADB included-roots report (an official registry), plus the removed-CA history
+  - why: everyone clicks the padlock; the tail is a list of distrust scandals
+  - risks: corporate renames (Comodo → Sectigo, Symantec's sub-brands) need aliases; mid-size vetting load
+  - calendar: —
+  - peer-of: —
+  - mined: Computational trust · 52 members · head 7948 · covered 13%
+
+- [x] **15. Name a real-time or embedded operating system** · `embedded-os` · os-systems · entry 3 · ~80 answers
+  - head: FreeRTOS, VxWorks, QNX, Zephyr, Windows CE
+  - tail: RTEMS → ThreadX → µC/OS → INTEGRITY → LynxOS → Contiki → RIOT → NuttX → eCos → Nucleus RTOS → PikeOS → ChibiOS → Mbed OS → OSEK → T-Kernel
+  - Bit Flip: TRON (why: Japan's ITRON runs in billions of devices, and its PC branch was nearly a national standard until a 1989 US trade threat) · Works on my machine: none
+  - source: Wikipedia "Real-time operating systems" and "Embedded operating systems" categories, "Comparison of real-time operating systems"
+  - why: the OS inside the Mars rover (VxWorks) and your car; moves the OS lane off Linux
+  - risks: twin-ish of operating-system (live); Accepts must exclude general-purpose OSes, and the overlap checker should flag shared answers
+  - calendar: —
+  - peer-of: linux-kernel-config-option
+  - mined: Embedded systems · 1075 members · head 32929 · covered 22%
+
+- [x] **16. Name a custom firmware or homebrew ROM** · `custom-firmware` · os-systems · entry 2 · ~80 answers
+  - head: OpenWrt, DD-WRT, LineageOS, Rockbox, Tasmota
+  - tail: Tomato → Magic Lantern → CHDK → Atmosphère → Homebrew Channel → Marlin → Klipper → ESPHome → Libreboot → coreboot → Valetudo → OpenIPC → GrapheneOS → CyanogenMod
+  - Bit Flip: Magic Lantern (why: a hack of Canon DSLRs that added RAW video Canon never sold, and was used on feature films) · Works on my machine: none
+  - source: Wikipedia "Custom firmware" and "Firmware" categories
+  - why: the hobbyist's "I flashed my router/camera/console" pride; very platform-neutral
+  - risks: overlaps bootloader (coreboot, Libreboot), mobile-operating-system (LineageOS), portable-media-player (Rockbox); define "replacement firmware for a device you own"
+  - calendar: —
+  - peer-of: —
+  - mined: Firmware · 182 members · head 8991 · covered 24%
+
+- [x] **17. Name a GUI toolkit** · `gui-toolkit` · languages-tools · entry 3 · ~100 answers
+  - head: Qt, GTK, Tkinter, Swing, WinForms
+  - tail: wxWidgets → WPF → Cocoa → Carbon → Motif → FLTK → Dear ImGui → Flutter → SwiftUI → MFC → VCL → Xaw → AWT → JavaFX → Avalonia → Lazarus LCL → Intuition
+  - Bit Flip: Intuition (why: the AmigaOS GUI library written in months for the 1985 Amiga, with preemptive windows on a 7 MHz machine) · Works on my machine: none
+  - source: Wikipedia "Widget toolkits" category and "List of widget toolkits"
+  - why: cross-platform peer at developer depth: Windows, macOS, Unix and retro all at once
+  - risks: overlaps frontend-ui-library (web UI) and pending gui-widget (widgets, not toolkits); Accepts must say native or desktop UI toolkit
+  - calendar: —
+  - peer-of: window-manager
+  - mined: Graphical user interfaces · 738 members · head 26406 · covered 13%
+
+- [x] **18. Name an OS sandbox or isolation mechanism** · `os-isolation-mechanism` · os-systems · entry 3 · ~60 answers
+  - head: chroot, SELinux, AppArmor, UAC, seccomp
+  - tail: FreeBSD jail → Capsicum → pledge → unveil → Gatekeeper → System Integrity Protection → App Sandbox → AppContainer → Windows Sandbox → Firejail → Bubblewrap → gVisor → Solaris Zones → TOMOYO → Landlock
+  - Bit Flip: pledge (why: OpenBSD's two-line answer to seccomp, which Theo de Raadt shipped across the whole base system) · Works on my machine: none
+  - source: Wikipedia "Operating system security" category and Linux Security Modules list; each OS's security docs
+  - why: one category covers Linux, BSD, macOS and Windows at the same depth
+  - risks: overlaps exploit-mitigation (live), linux-capability and pending container-technology; needs a crisp Accepts ("restricts what a process can access")
+  - calendar: —
+  - peer-of: linux-capability
+  - mined: Operating system security · 112 members · head 5468 · covered 28%
+
+- [x] **19. Name a networking hardware company** · `networking-company` · hardware-security-history · entry 2 · ~100 answers
+  - head: Cisco, Netgear, TP-Link, Linksys, Juniper
+  - tail: D-Link → Ubiquiti → Arista → MikroTik → Zyxel → 3Com → Nortel → Bay Networks → Ascend Communications → Foundry Networks → Cabletron → Proteon → Fore Systems → Extreme Networks → Huawei
+  - Bit Flip: Proteon (why: sold the first commercial router and token ring cards in the 1980s, before Cisco existed as a business) · Works on my machine: none
+  - source: Wikipedia "Networking hardware companies" and "Routers (computing)" categories
+  - why: everyone has a router brand on their shelf; the tail is the dot-com boom and bust
+  - risks: overlaps defunct-computer-company (3Com, Nortel) and pending semiconductor-company; company vs brand line (Linksys under Cisco)
+  - calendar: —
+  - peer-of: —
+  - mined: Networking hardware · 818 members · head 37261 · covered 10% (also Routers (computing) · 76 members)
+
+- [x] **20. Name an internet access technology** · `internet-access-technology` · everyday-computing · entry 1 · ~60 answers
+  - head: dial-up, DSL, cable, fibre, Wi-Fi
+  - tail: ISDN → ADSL → VDSL → DOCSIS → FTTH → satellite → Starlink → WiMAX → LTE → 5G → broadband over power lines → Li-Fi → acoustic coupler → leased line → Project Loon
+  - Bit Flip: Ricochet (why: Metricom's 1990s pole-top wireless network that ran mobile internet in US cities before 3G, then went bankrupt in 2001) · Works on my machine: none
+  - source: Wikipedia "Internet access" category and "Internet access" article's technology list
+  - why: everyone remembers their dial-up tone; good everyday-lane head
+  - risks: overlaps pending mobile-network-standard (LTE, 5G) and ieee-802-standard (Wi-Fi); tail ~60
+  - calendar: —
+  - peer-of: —
+  - mined: Internet access · 494 members · head 112096 · covered 3%
+
+- [x] **21. Name an analog computer or mechanical calculating device** · `analog-computer` · hardware-security-history · entry 2 · ~80 answers
+  - head: abacus, slide rule, Antikythera mechanism, astrolabe, differential analyser
+  - tail: Norden bombsight → tide-predicting machine → planimeter → Kerrison Predictor → Mark 1 Fire Control Computer → nomogram → Torpedo Data Computer → Curta → Napier's bones → Pascaline → castle clock → Water integrator
+  - Bit Flip: MONIAC (why: a 1949 computer that modelled the British economy with coloured water flowing through tanks) · Works on my machine: none
+  - source: Wikipedia "Analog computers" category (190 members) and "Mechanical calculators"
+  - why: storied, physical, ancient-to-WWII; the Antikythera mechanism is an easy head
+  - risks: strong overlap with pending calculator (abacus, Curta, Pascaline) and computer-pre-1960; decide whether to merge into one of them; 51% named
+  - calendar: —
+  - peer-of: —
+  - mined: Analog computers · 190 members · head 8792 · covered 1%
+
+- [ ] **22. Name a cryptographer or codebreaker** · `cryptographer` · hardware-security-history · entry 3 · ~200 answers
+  - head: Alan Turing, Bruce Schneier, Whitfield Diffie, Ron Rivest, Phil Zimmermann
+  - tail: Martin Hellman → Adi Shamir → Daniel J. Bernstein → Marian Rejewski → William Friedman → Elizebeth Smith Friedman → Agnes Meyer Driscoll → David Chaum → Neal Koblitz → Claude Shannon → Clifford Cocks → James H. Ellis → Joan Clarke
+  - Bit Flip: Clifford Cocks (why: invented RSA at GCHQ in 1973, three years before Rivest, Shamir and Adleman, and it stayed secret until 1997) · Works on my machine: none (people category)
+  - source: Wikipedia "Cryptographers" and "Cryptanalysts" categories
+  - why: wartime codebreaking plus the crypto wars; strong stories in the tail
+  - risks: overlaps turing-award-winner (Diffie, Hellman, RSA) and woman-in-computing; a pure people category
+  - calendar: Alan Turing's birthday, 23 June
+  - peer-of: —
+  - mined: Cryptography · 1521 members · head 67501 · covered 21% (subcategory Cryptographers)
+
+- [ ] **23. Name a digital rights or free software organization** · `digital-rights-org` · hardware-security-history · entry 3 · ~70 answers
+  - head: Electronic Frontier Foundation, Free Software Foundation, Creative Commons, Internet Archive, Mozilla Foundation
+  - tail: Open Source Initiative → Software Freedom Conservancy → Open Rights Group → La Quadrature du Net → EDRi → noyb → Chaos Computer Club → Pirate Party → Fight for the Future → Wikimedia Foundation → Apache Software Foundation → Linux Foundation → Public Knowledge
+  - Bit Flip: League for Programming Freedom (why: Stallman's 1989 group that marched against Apple's look-and-feel lawsuit and software patents) · Works on my machine: none
+  - source: Wikipedia "Intellectual property activism" and "Free and open-source software organizations" categories
+  - why: the politics behind the licences; good calendar dates
+  - risks: overlaps software-license and pending tech-court-case thematically; foundations vs activist groups scope
+  - calendar: Public Domain Day (1 January); Software Freedom Day (third Saturday of September)
+  - peer-of: —
+  - mined: Intellectual property activism · 428 members · head 90269 · covered 6%
+
+- [ ] **24. Name an AI accelerator chip** · `ai-accelerator` · hardware-security-history · entry 3 · ~80 answers
+  - head: TPU, Nvidia H100, A100, Apple Neural Engine, Cerebras WSE
+  - tail: Graphcore IPU → Habana Gaudi → AWS Trainium → Inferentia → Groq LPU → Tesla Dojo → SambaNova → Intel Movidius → Coral Edge TPU → AMD Instinct MI300 → Nvidia V100 → Blackwell B200 → Huawei Ascend
+  - Bit Flip: Intel Nervana NNP (why: Intel bought Nervana for ~$400M in 2016 and killed its chips three years later for Habana) · Works on my machine: none
+  - source: Wikipedia "Application-specific integrated circuits" and "AI accelerators" categories
+  - why: the hottest hardware story of the decade, with a graveyard tail
+  - risks: churns yearly (the owner disliked fast-moving sets for crypto); overlaps gpu-microarchitecture and graphics-card
+  - calendar: —
+  - peer-of: intel-microarchitecture
+  - mined: Application-specific integrated circuits · 190 members · head 10240 · covered 23%
+
+- [ ] **25. Name an industrial or vehicle bus protocol** · `fieldbus` · hardware-security-history · entry 4 · ~70 answers
+  - head: Modbus, CAN bus, PROFIBUS, OBD-II, EtherCAT
+  - tail: PROFINET → DeviceNet → BACnet → KNX → HART → OPC UA → DNP3 → LIN → FlexRay → MIL-STD-1553 → ARINC 429 → SpaceWire → CC-Link → Foundation Fieldbus → Interbus
+  - Bit Flip: MIL-STD-1553 (why: a 1973 avionics bus still flying in F-16s, the ISS and Mars missions) · Works on my machine: none
+  - source: Wikipedia "Industrial computing", "Serial buses" and "Industrial Ethernet" categories
+  - why: Stuxnet-era trivia; the bus under every car and factory
+  - risks: overlaps bus-standard (live) and network-protocol; entry 4 head
+  - calendar: —
+  - peer-of: —
+  - mined: Industrial computing · 117 members · head 9902 · covered 12%
+
+- [ ] **26. Name a battery size or chemistry** · `battery` · hardware-security-history · entry 1 · ~70 answers
+  - head: AA, AAA, lithium-ion, 9-volt, CR2032
+  - tail: NiMH → NiCd → lead-acid → alkaline → zinc-carbon → 18650 → LiFePO4 → lithium polymer → mercury battery → Daniell cell → Leclanché cell → voltaic pile → zinc-air → solid-state battery → C cell
+  - Bit Flip: Oxford Electric Bell (why: a battery-driven bell ringing since 1840, one of the longest-running experiments) · Works on my machine: Baghdad Battery (the "ancient battery" joke pick)
+  - source: Wikipedia "Electric battery" category and "List of battery sizes", "List of battery types"
+  - why: instant entry-1 head; CR2032 is the CMOS battery on every motherboard
+  - risks: computing link is thin (electronics, not computing); two kinds (sizes and chemistries) in one prompt
+  - calendar: —
+  - peer-of: —
+  - mined: Electric battery · 617 members · head 17021 · covered 1%
+
+- [ ] **27. Name an identity or single sign-on product** · `identity-provider` · os-systems · entry 3 · ~60 answers
+  - head: Active Directory, Okta, Auth0, Keycloak, Azure AD
+  - tail: Ping Identity → OneLogin → FreeIPA → Authentik → Authelia → OpenLDAP → 389 Directory Server → Novell eDirectory → Shibboleth → Gluu → CAS → Duo Security → Sun Java System Directory Server
+  - Bit Flip: Novell NDS (why: the directory service that beat Active Directory to market by six years and still lost) · Works on my machine: none
+  - source: Wikipedia "Access control software" and "Directory services" categories
+  - why: every working developer has fought one of these
+  - risks: overlaps pending authentication-protocol (LDAP, SAML, Kerberos are protocols, not products); Accepts must separate them
+  - calendar: —
+  - peer-of: —
+  - mined: Access control software · 107 members · head 7948 · covered 7%
+
+- [ ] **28. Name a project management or team collaboration tool** · `collaboration-tool` · everyday-computing · entry 2 · ~100 answers
+  - head: Slack, Trello, Asana, Notion, Microsoft Teams
+  - tail: Basecamp → Monday.com → ClickUp → Wrike → Microsoft Project → Smartsheet → Lotus Notes → Google Wave → Yammer → HipChat → Mattermost → Zulip → Campfire → Airtable
+  - Bit Flip: Google Wave (why: Google's 2009 everything-inbox launched to huge hype and invite scarcity, then was shut within 15 months) · Works on my machine: none
+  - source: Wikipedia "Management systems", "Project management software" and "Collaborative software" categories
+  - why: the office worker's daily stack
+  - risks: overlaps instant-messenger (Slack, Teams), bug-tracker (Jira), wiki (Confluence); scope is broad, may need to split chat from PM
+  - calendar: —
+  - peer-of: —
+  - mined: Management systems · 664 members · head 26734 · covered 23%
+
+- [ ] **29. Name an ERP or CRM system** · `erp-crm` · languages-tools · entry 3 · ~80 answers
+  - head: SAP, Salesforce, Oracle E-Business Suite, Microsoft Dynamics, NetSuite
+  - tail: Odoo → Workday → PeopleSoft → JD Edwards → Baan → ServiceNow → HubSpot → Zoho CRM → SugarCRM → Infor → Epicor → Sage → ERPNext → Siebel → Lawson
+  - Bit Flip: Baan (why: once number two in ERP, collapsed in a 1998 accounting scandal) · Works on my machine: Excel (the ERP of most companies)
+  - source: Wikipedia "ERP software" and "Customer relationship management software" categories
+  - why: enterprise depth; IT-failure stories (Lidl, Hershey's 1999 Halloween)
+  - risks: low fun for students; overlaps it-outage via failed rollouts
+  - calendar: —
+  - peer-of: —
+  - mined: Data management software · 466 members · head 18472 · covered 24%
+
+- [ ] **30. Name an access control model** · `access-control-model` · hardware-security-history · entry 4 · ~40 answers
+  - head: RBAC, ACL, discretionary access control, mandatory access control, Unix permissions
+  - tail: ABAC → Bell–LaPadula → Biba → Clark–Wilson → Brewer–Nash → take-grant → capability-based security → lattice-based → ReBAC → Zanzibar → HRU model → Graham–Denning → context-based access control
+  - Bit Flip: Brewer–Nash (why: the "Chinese Wall" model built for conflicts of interest in finance firms) · Works on my machine: none
+  - source: Wikipedia "Computer access control" category; NIST access-control glossary
+  - why: textbook security with famous names
+  - risks: tail ~40, entry 4; overlaps item 18 (SELinux implements MAC)
+  - calendar: —
+  - peer-of: —
+  - mined: Computer access control · 433 members · head 27620 · covered 12%
+
+- [ ] **31. Name an IC package type** · `ic-package` · hardware-security-history · entry 4 · ~60 answers
+  - head: DIP, BGA, QFP, SOIC, PGA
+  - tail: LGA → QFN → PLCC → TO-220 → SOT-23 → TSOP → CSP → SIP → ZIP → CerDIP → TQFP → WLCSP → MCM → flip chip → DO-35
+  - Bit Flip: ZIP (zig-zag in-line package) (why: the vertical memory package of 1980s machines that nobody misses) · Works on my machine: none
+  - source: Wikipedia "List of integrated circuit packaging types" and "Chip carriers" category
+  - why: hardware-hobbyist depth, a peer to cpu-socket
+  - risks: acronym-heavy; entry 4 head; overlaps cpu-socket (LGA, PGA)
+  - calendar: —
+  - peer-of: cpu-socket
+  - mined: Printed circuit board manufacturing · 138 members · head 4257 · covered 5%
+
+- [ ] **32. Name a network device** · `network-device` · everyday-computing · entry 1 · ~50 answers
+  - head: router, switch, modem, hub, access point
+  - tail: repeater → bridge → gateway → firewall → load balancer → NIC → network tap → terminal server → CSU/DSU → multiplexer → acoustic coupler → Interface Message Processor → brouter → KVM switch
+  - Bit Flip: Interface Message Processor (why: the Honeywell box that was ARPANET's first router; the first message crashed it after "LO") · Works on my machine: none
+  - source: Wikipedia "Networking hardware" category
+  - why: entry-1 head for the everyday lane
+  - risks: generic nouns, thin tail, overlaps computer-port; fuzzy "device" scope
+  - calendar: ARPANET first message, 29 October (1969)
+  - peer-of: —
+  - mined: Networking hardware · 818 members · head 37261 · covered 10%
+
+- [ ] **33. Name an internet service provider** · `isp` · everyday-computing · entry 1 · ~150 answers
+  - head: Comcast, AOL, Verizon, BT, Virgin Media
+  - tail: EarthLink → NetZero → Juno → Mindspring → Demon Internet → Freeserve → T-Online → Orange → Telstra → Rogers → Cox → Charter → Sonic → Andrews & Arnold → PSINet
+  - Bit Flip: The World (why: in 1989 the first commercial ISP to sell dial-up internet access to the public) · Works on my machine: none
+  - source: Wikipedia "Internet service providers" categories by country
+  - why: everyone has one; dial-up nostalgia
+  - risks: strongly country-biased head; overlaps pending pre-web-online-service (AOL, CompuServe, Prodigy)
+  - calendar: —
+  - peer-of: —
+  - mined: Network service · 607 members · head 28226 · covered 11%
+
+- [ ] **34. Name a content delivery network** · `cdn` · os-systems · entry 3 · ~40 answers
+  - head: Cloudflare, Akamai, Fastly, CloudFront, jsDelivr
+  - tail: Limelight → Edgio → Bunny.net → StackPath → Imperva → CDNetworks → ChinaCache → Netflix Open Connect → Google Global Cache → cdnjs → unpkg → Level 3 → Digital Island
+  - Bit Flip: Sandpiper Networks (why: the first commercial CDN, 1996, merged into Digital Island) · Works on my machine: none
+  - source: Wikipedia "Content delivery networks" category
+  - why: outage-famous (Fastly 2021, Cloudflare)
+  - risks: thin tail; overlaps pending cloud-provider and it-outage
+  - calendar: —
+  - peer-of: —
+  - mined: Distributed computing architecture · 959 members · head 25283 · covered 15%
+
+- [ ] **35. Name an email standard or anti-spam scheme** · `email-standard` · os-systems · entry 3 · ~50 answers
+  - head: SMTP, IMAP, POP3, SPF, DKIM
+  - tail: DMARC → MIME → S/MIME → PGP → ARC → BIMI → MTA-STS → DANE → Sender Rewriting Scheme → greylisting → Hashcash → DNSBL → Sender ID → DomainKeys → UUCP mail
+  - Bit Flip: Hashcash (why: Adam Back's 1997 anti-spam proof-of-work, which Bitcoin later borrowed) · Works on my machine: none
+  - source: Wikipedia "Email authentication" category; IETF RFC index for mail
+  - why: everyone fights spam; the stack behind the inbox
+  - risks: overlaps network-protocol (SMTP, IMAP), pending http-header and email-client; tail ~50
+  - calendar: —
+  - peer-of: —
+  - mined: Email authentication · 123 members · head 10960 · covered 5%
+
+- [ ] **36. Name a RAID level or storage redundancy scheme** · `raid-level` · os-systems · entry 3 · ~35 answers
+  - head: RAID 0, RAID 1, RAID 5, RAID 6, RAID 10
+  - tail: RAID 2 → RAID 3 → RAID 4 → RAID 50 → RAID 60 → JBOD → RAID-Z → RAID-DP → RAID 1E → Drobo BeyondRAID → unRAID → Synology Hybrid RAID → MAID
+  - Bit Flip: RAID 2 (why: Hamming-code striping at bit level, used only on 1980s supercomputers like the Thinking Machines CM-2) · Works on my machine: none
+  - source: Wikipedia "Standard RAID levels", "Non-standard RAID levels", "Nested RAID levels"
+  - why: every sysadmin's head
+  - risks: thin (~35); near-twin of retired erasure-code (retired, so check why before reviving the shape)
+  - calendar: —
+  - peer-of: —
+  - mined: Fault-tolerant computer systems · 349 members · head 10441 · covered 21%
+
+- [ ] **37. Name a famous chart or data visualization** · `famous-visualization` · data-graphics-algorithms · entry 3 · ~50 answers
+  - head: London Tube map, periodic table, Keeling Curve, hockey stick graph, Gantt chart
+  - tail: Minard's map of Napoleon's march → John Snow's cholera map → Nightingale's rose diagram → Pioneer plaque → Arecibo message → Gapminder → Hertzsprung–Russell diagram → Mercator world map → Phillips curve → W. E. B. Du Bois's data portraits
+  - Bit Flip: Minard's map (why: Tufte called the 1869 chart of Napoleon's army shrinking "the best statistical graphic ever drawn") · Works on my machine: none
+  - source: Wikipedia "Data and information visualization" category, Tufte's canonical examples
+  - why: storied, cross-disciplinary
+  - risks: weak computing link; overlaps pending chart-type (Gantt chart is a type) and retired map-projection
+  - calendar: —
+  - peer-of: —
+  - mined: Data and information visualization · 320 members · head 11690 · covered 5%
+
+## Dropped
+
+- Age verification (General and reference): law and policy, not a named computing kind.
+- Signal estimation: 45% named, thin (40), filters overlap live image-filter.
+- Domain Name System Security Extensions: members are TLDs, twin of live top-level-domain.
+- Cryptography law: thin, no clean kind; leftovers (Clipper chip, Bernstein v. US) belong to pending tech-court-case.
+- Authentication: twin of pending authentication-protocol.
+- Denial-of-service attacks: pending dos-attack.
+- Firewall software: pending firewall.
+- Trademarks: consumer brands, not computing.
+- Copyright law: too broad; computing part covered by software-license and pending tech-court-case.
+- Child pornography: off-limits.
+- Censorship: films and politics; the internet-censorship slice is under 20 named systems.
+- Identity theft: noise (films, TV, people).
+- Patent law: too broad; "famous software patent" considered but thin and a twin of pending tech-court-case.
+- Trademark law: not computing.
+- Computer science educators (as a people category): overlaps pioneer and Turing categories; used instead for item 10 (books).
+- Electronic design automation: pending eda-tool.
+- Wireless networking hardware: split across ieee-802-standard, bluetooth-profile and pending mobile-network-standard.
+- Integrated circuits: pending integrated-circuit; process nodes (3 nm, 7 nm) are numeric and thin.
+- Peripheral Component Interconnect: twin of live bus-standard and computer-port.
+- Non-volatile memory: covered by live memory-technology.
+- DEC hardware: live dec-computer; terminals in pending hardware-terminal.
+- Transistors: folded into item 9 (electronic component).
+- Smart grid: off-topic, thin.
+- Plasmonics: physics, not computing.
+- Image scanners: thin (32), 62% named.
+- Cloud computing providers: pending cloud-provider and aws-service.
+- Robotics: same members as Robots (item 2), the rest are fields and people.
+- Embedded systems' microcontroller and board members: pending microcontroller and single-board-computer (RTOS slice kept as item 15).
+- Social media campaigns: political movements, not computing.
+- X (social network): one platform's controversies.
+- Social media accounts: individual influencers, not a computing kind.
+- Touchscreen portable media players: pending tablet and live portable-media-player.
+- Social networking services: live social-network.
+- Data and information visualization software: twin of pending dataviz-library and stats-software.
+- Pointing devices: rejected 2026-11-29 ("Not rewarding enough").
+- Network access: pending vpn.
+- Windows Mobile devices: pending pda and pre-iphone-phone.
+- Computational fields of study: fields of study, fuzzy membership.
+- Wide area networks: historic networks are a twin of pending pre-web-online-service; WAN protocols covered by network-protocol.
+- Application programming interfaces: mixed bag; web APIs are pending web-api, graphics APIs live.
+- Application layer protocols: live network-protocol.
+- Network architecture: too broad; IP over Avian Carriers belongs to pending april-fools-rfc.
+- Network management: diagnostic tools (ping, traceroute, netstat) overlap live unix-command and pending windows-command too much.
+- Routers (computing): folded into item 19 (networking company).
+- Mesh networking: thin (48); split between pending vpn and item 7.

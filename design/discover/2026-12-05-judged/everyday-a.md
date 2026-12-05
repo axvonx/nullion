@@ -1,0 +1,349 @@
+- [x] **1. Name an internet meme** · `internet-meme` · everyday-computing · entry 1 · ~400 answers
+  - head: Rickroll, Doge, Nyan Cat, Trollface, Distracted Boyfriend
+  - tail: Harlem Shake → Leeroy Jenkins → All your base are belong to us → Hampster Dance → Numa Numa → Peanut Butter Jelly Time → O RLY? → Mahir Çağrı ("I kiss you") → Bert is Evil
+  - Bit Flip: Dancing Baby (why: a 1996 3D Studio Max sample file that spread by email and ended up on Ally McBeal, one of the first viral memes; few remember its name) · Works on my machine: Loss (why: the four-panel Ctrl+Alt+Del comic, typed purely as the insider joke)
+  - source: Wikipedia "List of Internet phenomena" (and its sub-lists), Know Your Meme "confirmed" entries for the tail
+  - why: everyone has a meme; the tail is a tour of 25 years of internet history
+  - risks: scope fuzz (meme vs viral video vs phenomenon: define "a named image, phrase, video or joke that spread online"); offensive entries need filtering; new memes keep appearing (but old ones never leave, unlike crypto); retired traffic-takedown brushes it
+  - calendar: 1 April (Rickroll, YouTube's 2008 April Fools)
+  - peer-of: —
+
+- [x] **2. Name an emoji** · `emoji` · everyday-computing · entry 1 · ~1,900 answers (base emoji, no skin-tone variants)
+  - head: 😂 face with tears of joy, 👍 thumbs up, 💩 pile of poo, ❤️ red heart, 🔥 fire
+  - tail: 🍆 eggplant → 🗿 moai → 🫠 melting face → 🏩 love hotel → 🧿 nazar amulet → 🦤 dodo → 🗾 map of Japan → 🎌 crossed flags → 🛐 place of worship
+  - Bit Flip: 🕴 man in business suit levitating (why: inherited from the Webdings font, where Vincent Connare drew it after the 2 Tone Records logo; rare in use, storied) · Works on my machine: none
+  - source: Unicode emoji-test.txt with CLDR short names; Unicode's published emoji frequency data gives a ready rarity signal
+  - why: universal head, huge tail, and a built-in frequency ranking
+  - risks: matching (players will paste the glyph or type a common name like "crying laughing": glyph and CLDR name both need to be keys); ZWJ sequences and skin tones count once; twin with emoticon (item 18) only in theme
+  - calendar: 17 July (World Emoji Day)
+  - peer-of: —
+
+- [x] **3. Name an operating system release name or codename** · `os-release-name` · everyday-computing · entry 1 · ~350 answers
+  - head: Snow Leopard, Yosemite, KitKat, Oreo, Longhorn
+  - tail: Warty Warthog → Hardy Heron → Woody → Bookworm → Chicago → Whistler → Blackcomb → Copland → Rhapsody → Jelly Bean → Quince Tart → Rawhide → Tiger
+  - Bit Flip: Sid (why: Debian unstable is permanently named after the Toy Story kid who breaks toys, and it is never released) · Works on my machine: none
+  - source: Wikipedia "macOS version history", "Android version history", "List of Ubuntu releases", "Debian version history", "List of Microsoft codenames", Fedora release names
+  - why: answers the brief's macOS/Android peer ask in one cross-platform category with a real tail
+  - risks: overlaps windows-version (it accepts Longhorn and Cairo) and mobile-operating-system; state up front whether marketing names (Sonoma) and plain numbers (Android 10) count (recommend names only, not numbers)
+  - calendar: Ubuntu release weeks (April, October); WWDC (June)
+  - peer-of: windows-version
+
+- [x] **4. Name a program that came with a Mac** · `mac-bundled-app` · everyday-computing · entry 1 · ~120 answers
+  - head: Safari, Finder, iTunes, TextEdit, Photo Booth
+  - tail: Preview → Stickies → Grapher → Chess → Automator → Sherlock → Dashboard → Front Row → SimpleText → Key Caps → Puzzle → MacPaint → MacWrite → Scrapbook → Chooser
+  - Bit Flip: Graphing Calculator (why: Ron Avitzur and Greg Robbins kept sneaking into Apple after their contract was cancelled and shipped it on every PowerPC Mac in 1994) · Works on my machine: none
+  - source: Wikipedia "List of macOS built-in apps", classic Mac OS system software articles
+  - why: macOS peer at the same depth as the pending Windows one; nostalgia across 40 years
+  - risks: twin of pending windows-accessory (same shape, other platform); decide whether iOS-only apps and system components (Chooser) count
+  - calendar: 24 January (Macintosh launch, 1984)
+  - peer-of: windows-accessory (pending)
+
+- [x] **5. Name a common password** · `common-password` · everyday-computing · entry 1 · ~1,000 answers (capped list)
+  - head: 123456, password, qwerty, letmein, abc123
+  - tail: iloveyou → monkey → dragon → sunshine → football → 1q2w3e4r → passw0rd → shadow → master → baseball → 654321 → michael
+  - Bit Flip: trustno1 (why: Fox Mulder's password in The X-Files, which then became a real top-100 password) · Works on my machine: hunter2 (why: the bash.org IRC joke where the password shows as *******)
+  - source: SecLists' breach-derived top-10k lists and NordPass/SplashData yearly lists; the rank is the tier
+  - why: instant head, a rarity signal for free, and a quiet security lesson
+  - risks: needs a hard cutoff (top 1,000 or 10,000) or membership is infinite; hunter2 must be on the chosen list to be accepted; number strings need exact matching
+  - calendar: World Password Day (first Thursday in May)
+  - peer-of: —
+
+- [x] **6. Name a file extension** · `file-extension` · everyday-computing · entry 1 · ~300 answers (scoped)
+  - head: .exe, .txt, .dll, .bat, .iso
+  - tail: .ini → .lnk → .torrent → .DS_Store → .tmp → .pif → .msi → .ico → .vbs → .com → .sys → .reg → .cab → .apk
+  - Bit Flip: .scr (why: every Windows screensaver is a renamed executable, which is why worms hid as .scr files and mail filters still block them) · Works on my machine: .DS_Store (why: the Mac litter on every USB stick, typed as the insider joke)
+  - source: Wikipedia "List of filename extensions" (all alphabetical sub-lists)
+  - why: the brief's platform-neutral head; everyone has seen these
+  - risks: heavy overlap with image-file-format, 3d-model-file-format and pending audio-format, document-file-format, archive-file-format; recommend scoping to program, system and config extensions (media, document and archive formats out), or accept the overlap
+  - calendar: —
+  - peer-of: —
+
+- [x] **7. Name a video game cheat code** · `cheat-code` · everyday-computing · entry 1 · ~200 answers
+  - head: Konami Code, IDDQD, rosebud, motherlode, HESOYAM
+  - tail: IDKFA → power overwhelming → show me the money → black sheep wall → whosyourdaddy → impulse 101 → noclip → AEZAKMI → thereisnospoon → kaching → big head mode → iddt
+  - Bit Flip: JUSTIN BAILEY (why: the Metroid password that starts Samus in a leotard; who Justin Bailey was is still an urban legend) · Works on my machine: there is no cow level (why: a Diablo rumour that became a StarCraft cheat and then a real Diablo II level)
+  - source: Wikipedia "Cheating in video games" and per-game articles; StrategyWiki and The Cutting Room Floor for the tail
+  - why: gamers enter instantly; every code has a story
+  - risks: no single clean list (more vetting); cap to codes notable enough for a wiki mention; button-combo codes need a typed form (Konami Code by name)
+  - calendar: —
+  - peer-of: —
+
+- [x] **8. Name a cloud storage service** · `cloud-storage` · everyday-computing · entry 1 · ~80 answers
+  - head: Dropbox, Google Drive, OneDrive, iCloud, Box
+  - tail: Mega → MediaFire → RapidShare → SugarSync → SpiderOak → pCloud → Tresorit → Sync.com → Ubuntu One → Wuala → Copy.com → Backblaze B2 → Nextcloud → ownCloud → Xdrive
+  - Bit Flip: Megaupload (why: shut by an FBI raid on Kim Dotcom's mansion in January 2012 and reborn as Mega; now rarely named) · Works on my machine: none
+  - source: Wikipedia "Comparison of file hosting services", "Comparison of online backup services"
+  - why: everyone uses one; the tail is a graveyard of one-click hosters
+  - risks: file-sharing excludes cloud storage, so no clash there; overlaps pending backup-tool; tail ~80, not 200
+  - calendar: 19 January (Megaupload takedown)
+  - peer-of: —
+
+- [x] **9. Name a smartphone line** · `smartphone-line` · everyday-computing · entry 1 · ~120 answers
+  - head: iPhone, Galaxy, Pixel, BlackBerry, Lumia
+  - tail: Nexus → Xperia → Moto X → HTC One → OnePlus → Fairphone → Essential Phone → Palm Pre → Fire Phone → LG G → Redmi → Treo → Huawei P → Nokia N-series
+  - Bit Flip: Microsoft Kin (why: pulled from sale 48 days after launch in 2010) · Works on my machine: none
+  - source: Wikipedia smartphone categories by manufacturer, "List of Android smartphones"
+  - why: every player owns one; the tail is the 2007-2015 phone wars
+  - risks: overlaps pending pre-iphone-phone (Treo, BlackBerry); set the product-line level like xr-headset (iPhone, not iPhone 12)
+  - calendar: 9 January (iPhone announced, 2007)
+  - peer-of: —
+
+- [x] **10. Name an online shopping site** · `online-shopping-site` · everyday-computing · entry 1 · ~150 answers
+  - head: Amazon, eBay, Etsy, AliExpress, Craigslist
+  - tail: Temu → Shein → Wish → Rakuten → Mercado Libre → Taobao → Flipkart → Zalando → Overstock → Newegg → Groupon → Webvan → Pets.com → Boo.com
+  - Bit Flip: Woot (why: one deal a day and the infamous "Bag of Crap"; bought by Amazon in 2010) · Works on my machine: none
+  - source: Wikipedia "List of online marketplaces", "Online retailers" categories
+  - why: Cyber Monday is the events pilot, and this is its natural prompt
+  - risks: computing-ness is via the internet only; overlaps dot-com-company (item 20) and payment-system
+  - calendar: Cyber Monday (events pilot)
+  - peer-of: —
+
+- [x] **11. Name a video calling app** · `video-call-app` · everyday-computing · entry 1 · ~70 answers
+  - head: Zoom, Skype, FaceTime, Google Meet, Microsoft Teams
+  - tail: Webex → Jitsi → GoToMeeting → BlueJeans → Whereby → Houseparty → Google Duo → NetMeeting → iChat AV → ooVoo → Tango → Chatroulette → Omegle → Gather
+  - Bit Flip: CU-SeeMe (why: Cornell's 1992 program that carried NASA TV and the first live internet TV broadcasts) · Works on my machine: none
+  - source: Wikipedia "Comparison of web conferencing software", "Videotelephony" category
+  - why: lockdown made this universal
+  - risks: twin-ish with instant-messenger (Skype, FaceTime may already count there); tail ~70
+  - calendar: March (2020 lockdowns)
+  - peer-of: —
+
+- [x] **12. Name a browser extension** · `browser-extension` · everyday-computing · entry 1 · ~150 answers
+  - head: uBlock Origin, Adblock Plus, Grammarly, Honey, LastPass
+  - tail: NoScript → Greasemonkey → Tampermonkey → Stylus → Dark Reader → HTTPS Everywhere → Privacy Badger → Ghostery → Vimium → SponsorBlock → Return YouTube Dislike → FoxyProxy → Bitwarden
+  - Bit Flip: The Great Suspender (why: a beloved tab-saver sold to an unknown buyer, turned into malware and removed by Google in 2021) · Works on my machine: Cloud to Butt (why: replaces "the cloud" with "my butt"; leaked into news stories)
+  - source: Chrome Web Store and addons.mozilla.org listings with user counts (rarity signal)
+  - why: everyone has one installed; strong stories in the tail
+  - risks: overlaps pending password-manager; needs a user-count floor to keep out junk
+  - calendar: —
+  - peer-of: —
+
+- [x] **13. Name a type of malware** · `malware-type` · everyday-computing · entry 1 · ~50 answers
+  - head: virus, worm, trojan horse, ransomware, spyware
+  - tail: rootkit → keylogger → adware → botnet → scareware → logic bomb → bootkit → RAT → cryptojacker → wiper → dropper → fileless malware → macro virus → polymorphic virus
+  - Bit Flip: rabbit (why: a 1974 program that copied itself until the machine choked, among the first self-replicating malware) · Works on my machine: none
+  - source: Wikipedia "Malware" navbox and category; NIST glossary
+  - why: entry-1 head with a real security tail
+  - risks: tail ~50; same shape as live bug ("type of"); malware-family (named families) is a different axis but players will type family names
+  - calendar: 30 November (Computer Security Day); October (Cybersecurity Awareness Month)
+  - peer-of: —
+
+- [x] **14. Name a DOS game** · `dos-game` · everyday-computing · entry 1 · ~500 answers (capped by notability)
+  - head: Doom, Prince of Persia, Wolfenstein 3D, Commander Keen, Lemmings
+  - tail: Duke Nukem 3D → SimCity → Monkey Island → Day of the Tentacle → Jazz Jackrabbit → Scorched Earth → SkyRoads → Nibbles → Rogue → NetHack → Zork → Jill of the Jungle → Liero
+  - Bit Flip: Alley Cat (why: a 1984 IBM PC booter by Bill Williams that a generation played and almost nobody can name) · Works on my machine: Gorillas (why: GORILLA.BAS shipped with MS-DOS QBasic, typed as the insider pick)
+  - source: MobyGames DOS platform list; Wikipedia "DOS games" category for the notability cap
+  - why: a retro head anyone over 30 enters, and a deep tail
+  - risks: games, not computing as such (but mmorpg and browser-game are pending); multi-platform games need a "released on DOS" rule
+  - calendar: 10 December (Doom, 1993)
+  - peer-of: —
+
+- [x] **15. Name an emoticon** · `emoticon` · everyday-computing · entry 1 · ~120 answers
+  - head: :-), :(, ;), :D, <3, ¯\_(ツ)_/¯
+  - tail: :-P → XD → :O → o_O → ^_^ → (╯°□°)╯︵ ┻━┻ → :3 → >:( → T_T → D: → 8-) → :-* → \o/ → (>_<)
+  - Bit Flip: -) (why: Kevin MacKenzie's 1979 MsgGroup "tongue in cheek", three years before Fahlman's smiley) · Works on my machine: ( ͡° ͜ʖ ͡°) (why: the Lenny face, typed to show off)
+  - source: Wikipedia "List of emoticons" (Western and Eastern tables)
+  - why: instant head; calendar date with a story
+  - risks: matching punctuation strings and variants (:) vs :-)); a Western/Eastern rule; twin in theme with emoji (item 2)
+  - calendar: 19 September (Fahlman's smiley post, 1982)
+  - peer-of: —
+
+- [x] **16. Name a piece of educational software** · `educational-software` · everyday-computing · entry 1 · ~200 answers
+  - head: The Oregon Trail, Mavis Beacon Teaches Typing, Encarta, Where in the World Is Carmen Sandiego?, Kid Pix
+  - tail: Reader Rabbit → Math Blaster → Number Munchers → Zoombinis → JumpStart → The Magic School Bus → Treasure Mountain → Gizmos & Gadgets → Freddi Fish → The Incredible Machine → Typing of the Dead → Mario Is Missing
+  - Bit Flip: Lemonade Stand (why: a 1973 MECC timesharing game that later shipped on the Apple II; the ancestor of every business sim) · Works on my machine: Mario Is Missing (why: the infamous edutainment Mario, typed as the joke)
+  - source: Wikipedia "Educational video games" category, MECC article
+  - why: school-computer-lab nostalgia; storied tail
+  - risks: edutainment vs reference software (Encarta) needs a rule; overlaps pending programming-game
+  - calendar: September (back to school)
+  - peer-of: —
+
+- [x] **17. Name a film or TV show about computers or hackers** · `computer-film` · everyday-computing · entry 1 · ~150 answers
+  - head: The Matrix, WarGames, Tron, Hackers, The Social Network
+  - tail: Sneakers → The Net → Office Space → Pirates of Silicon Valley → Mr. Robot → Halt and Catch Fire → Silicon Valley → The IT Crowd → Colossus: The Forbin Project → Electric Dreams → Weird Science → Antitrust → Ex Machina
+  - Bit Flip: Desk Set (why: a 1957 Tracy–Hepburn comedy about a computer replacing reference librarians, with IBM as consultant) · Works on my machine: none
+  - source: Wikipedia "Films about computing", "Works about computer hacking" categories
+  - why: everyone has seen one; the tail spans 70 years of what people feared about computers
+  - risks: overlaps pending fictional-computer (HAL lives in 2001); scope: computers must be the subject, not a prop
+  - calendar: 9 July (Tron, 1982)
+  - peer-of: —
+
+- [x] **18. Name a law or adage about computing or the internet** · `computing-law` · everyday-computing · entry 2 · ~70 answers
+  - head: Moore's law, Godwin's law, Rule 34, Streisand effect, Murphy's law
+  - tail: Poe's law → Betteridge's law → Cunningham's law → Skitt's law → Hofstadter's law → Conway's law → Wirth's law → Metcalfe's law → Postel's law → Kryder's law → Linus's law → Greenspun's tenth rule → Brooks's law
+  - Bit Flip: Zawinski's law (why: "every program attempts to expand until it can read mail") · Works on my machine: Hofstadter's law (why: the recursive one, typed to seem clever)
+  - source: Wikipedia "List of eponymous laws", "Internet culture" adage articles
+  - why: named, quotable, each a joke with a story
+  - risks: rejected "programmer folklore/jargon" was about definitions; these have names, but check with the owner; overlaps design-principle (Postel's, Conway's may live there); tail ~70; Murphy's law is not computing-specific
+  - calendar: 19 April (Moore's paper, 1965)
+  - peer-of: —
+
+- [x] **19. Name a dot-com bubble company** · `dot-com-company` · everyday-computing · entry 2 · ~120 answers
+  - head: Pets.com, Webvan, GeoCities, Netscape, Boo.com
+  - tail: eToys → theGlobe.com → Kozmo.com → Excite@Home → Broadcast.com → Beenz → iVillage → Razorfish → MicroStrategy → Lernout & Hauspie → Digital Entertainment Network → Kibu → Value America
+  - Bit Flip: Flooz (why: an online currency with Whoopi Goldberg ads that collapsed in 2001, entangled with a Russian fraud ring) · Works on my machine: none
+  - source: Wikipedia "Dot-com bubble" and its companies category
+  - why: the internet's most storied crash; sock puppets and Super Bowl ads
+  - risks: membership rule (internet business founded or IPO'd 1995-2001); overlaps defunct-computer-company (hardware) and online-shopping-site (item 10)
+  - calendar: 10 March (NASDAQ peak, 2000)
+  - peer-of: —
+
+- [x] **20. Name a mobile game** · `mobile-game` · everyday-computing · entry 1 · ~400 answers
+  - head: Angry Birds, Candy Crush Saga, Flappy Bird, Pokémon Go, Snake
+  - tail: Temple Run → Fruit Ninja → Clash of Clans → Doodle Jump → Cut the Rope → Monument Valley → Subway Surfers → Crossy Road → Words with Friends → Infinity Blade → Tiny Wings → Draw Something → Space Impact
+  - Bit Flip: Space Impact (why: the Nokia 3310's bundled shooter, one of the first phone games people actually played) · Works on my machine: none
+  - source: Wikipedia "List of best-selling mobile games", "iOS games"/"Android games" categories
+  - why: everybody has one; the tail runs from Nokia to now
+  - risks: games scope; cross-platform games (Plants vs. Zombies) need a "released on phones" rule; overlaps pending browser-game
+  - calendar: —
+  - peer-of: —
+
+- [x] **21. Name a note-taking app** · `note-taking-app` · everyday-computing · entry 1 · ~80 answers
+  - head: Evernote, OneNote, Notion, Google Keep, Apple Notes
+  - tail: Obsidian → Simplenote → Bear → Roam Research → Joplin → Logseq → Standard Notes → Tomboy → Zim → Org mode → Workflowy → Dynalist → Stickies → TiddlyWiki
+  - Bit Flip: Notational Velocity (why: a 2002 Mac app whose search-or-create box inspired nvALT and Simplenote) · Works on my machine: Org mode (why: the Emacs insider pick)
+  - source: Wikipedia "Comparison of note-taking software"
+  - why: everyone uses one; tribal tail
+  - risks: overlaps wiki (TiddlyWiki), text-editor; tail ~80
+  - calendar: —
+  - peer-of: —
+
+- [x] **22. Name a type of online scam** · `online-scam` · everyday-computing · entry 1 · ~60 answers
+  - head: phishing, 419 scam, catfishing, tech support scam, smishing
+  - tail: vishing → spear phishing → whaling → pig butchering → romance scam → pump and dump → rug pull → typosquatting → SIM swapping → business email compromise → sextortion → advance-fee fraud → scareware
+  - Bit Flip: Spanish Prisoner (why: the 16th-to-19th-century letter con that the 419 email copies almost word for word) · Works on my machine: none
+  - source: FBI IC3 crime-type list, Wikipedia "Internet fraud" and "Social engineering (security)"
+  - why: everyone has been targeted; useful to know
+  - risks: overlaps web-attack (phishing may live there) and malware-type (scareware); tail ~60
+  - calendar: October (Cybersecurity Awareness Month)
+  - peer-of: —
+
+- [x] **23. Name a dating app or site** · `dating-app` · everyday-computing · entry 1 · ~80 answers
+  - head: Tinder, Bumble, Hinge, Match.com, Grindr
+  - tail: OkCupid → Plenty of Fish → eHarmony → Coffee Meets Bagel → Feeld → Raya → Badoo → Happn → Lavalife → JDate → Ashley Madison → Zoosk → Her → Kiss.com
+  - Bit Flip: Operation Match (why: a 1965 Harvard computer-dating service run on an IBM 7090 from punch-card questionnaires) · Works on my machine: none
+  - source: Wikipedia "Comparison of online dating services", "Online dating services" category
+  - why: a Valentine's Day prompt with a computing-history Bit Flip
+  - risks: computing-ness via the internet only; Ashley Madison overlaps pending data-breach; tail ~80
+  - calendar: 14 February
+  - peer-of: —
+
+- [x] **24. Name a smartwatch or fitness tracker line** · `wearable` · everyday-computing · entry 1 · ~70 answers
+  - head: Apple Watch, Fitbit, Galaxy Watch, Garmin, Pebble
+  - tail: Jawbone UP → Nike+ FuelBand → Misfit → Moto 360 → Withings → Amazfit → Whoop → Oura → Microsoft Band → Sony SmartWatch → Casio Databank → Seiko Ruputer → IBM WatchPad → Fossil Wrist PDA
+  - Bit Flip: Timex Datalink (why: 1994, loaded appointments by watching a flashing CRT screen; NASA flew it) · Works on my machine: none
+  - source: Wikipedia "Smartwatch" and "Activity tracker" categories
+  - why: entry 1 head, surprising pre-2010 tail
+  - risks: same shape as xr-headset (product-line level); tail ~70
+  - calendar: —
+  - peer-of: —
+
+- [x] **25. Name a webcomic** · `webcomic` · everyday-computing · entry 1 · ~300 answers
+  - head: xkcd, Penny Arcade, Cyanide & Happiness, Homestuck, SMBC
+  - tail: User Friendly → Questionable Content → Ctrl+Alt+Del → Hark! A Vagrant → Dinosaur Comics → Achewood → Megatokyo → Sluggy Freelance → PvP → The Order of the Stick → Gunnerkrigg Court → CommitStrip → Goats
+  - Bit Flip: Doctor Fun (why: 1993, the first comic published on the web) · Works on my machine: none
+  - source: Wikipedia "List of webcomics" and category
+  - why: internet culture with a deep, nameable tail
+  - risks: computing-ness is via the internet only; print comics with web versions (Dilbert) need a rule
+  - calendar: —
+  - peer-of: —
+
+- [ ] **26. Name an online learning platform** · `online-learning-platform` · everyday-computing · entry 1 · ~70 answers
+  - head: Khan Academy, Duolingo, Coursera, Codecademy, Udemy
+  - tail: edX → freeCodeCamp → Brilliant → Skillshare → MasterClass → Udacity → Treehouse → Lynda.com → Pluralsight → MIT OpenCourseWare → Blackboard → Moodle → Canvas → Google Classroom
+  - Bit Flip: PLATO (why: a 1960 Illinois teaching system that also invented online forums, chat and multiplayer games) · Works on my machine: none
+  - source: Wikipedia "Learning management system" and "Massive open online course" lists
+  - why: every student has used several
+  - risks: PLATO is also in pending pre-web-online-service; LMS vs MOOC scope; tail ~70
+  - calendar: September (back to school)
+  - peer-of: —
+
+- [ ] **27. Name a software Easter egg** · `software-easter-egg` · everyday-computing · entry 2 · ~120 answers
+  - head: Chrome dino game, "do a barrel roll", Excel 97 flight simulator, import this, Konami Code
+  - tail: Word 97 pinball → Excel 95 Hall of Tortured Souls → about:robots → The Book of Mozilla → import antigravity → M-x doctor → apt-get moo → Vim :help 42 → Google "recursion" → "askew" → Firefox about:mozilla
+  - Bit Flip: Adventure's secret room (why: Warren Robinett hid his name in the 1980 Atari 2600 game, the egg that gave the term its meaning) · Works on my machine: apt-get moo (why: the Debian insider pick)
+  - source: Wikipedia "List of Easter eggs in Microsoft products", "Easter egg (media)"; eeggs.com archive
+  - why: every answer is a small delight
+  - risks: answers have no canonical names (descriptions as keys); "famous" vs rare tension like the rejected glitch category; overlaps cheat-code (Konami Code)
+  - calendar: Easter
+  - peer-of: —
+
+- [ ] **28. Name a famous error message** · `error-message` · everyday-computing · entry 2 · ~100 answers
+  - head: PC LOAD LETTER, Abort, Retry, Fail?, Keyboard not found, press F1, Segmentation fault, Bad command or file name
+  - tail: lp0 on fire → Guru Meditation → Sad Mac → kernel panic → "This program has performed an illegal operation" → "It is now safe to turn off your computer" → Not a typewriter → Aw, Snap! → Fail Whale → Bomb (Mac)
+  - Bit Flip: lp0 on fire (why: a Linux printer error descended from line printers that could really catch fire) · Works on my machine: Not a typewriter (why: ENOTTY's baffling text, the Unix insider pick)
+  - source: Wikipedia articles per message and "Error message" examples; no single list
+  - why: shared pain, great stories
+  - risks: overlaps http-status-code, linux-errno, pending windows-bug-check; fuzzy membership and wording; "famous" vs rare
+  - calendar: —
+  - peer-of: —
+
+- [ ] **29. Name an internet acronym** · `internet-acronym` · everyday-computing · entry 1 · ~150 answers
+  - head: LOL, BRB, OMG, AFK, IMHO
+  - tail: ROFL → TL;DR → FTW → IIRC → AFAIK → YMMV → RTFM → TIL → ELI5 → SMH → NSFW → FWIW → IANAL → GG → PEBKAC
+  - Bit Flip: YHBT (why: the Usenet troll sign-off "You have been trolled, you have lost, have a nice day") · Works on my machine: PEBKAC (why: the help-desk insider pick)
+  - source: Wiktionary "English internet slang" category, Wikipedia "Internet slang"
+  - why: universal head
+  - risks: close to rejected "programmer folklore/jargon" (definitions hard); acronyms are at least named; gaming vs chat slang scope
+  - calendar: —
+  - peer-of: —
+
+- [ ] **30. Name a feed reader** · `feed-reader` · everyday-computing · entry 2 · ~70 answers
+  - head: Google Reader, Feedly, Inoreader, NetNewsWire, Flipboard
+  - tail: Bloglines → FeedDemon → NewsBlur → The Old Reader → Feedbin → Reeder → Liferea → Tiny Tiny RSS → Miniflux → Newsboat → Akregator → Netvibes → My Yahoo! → Digg Reader
+  - Bit Flip: My Netscape (why: the 1999 portal RSS was invented for) · Works on my machine: none
+  - source: Wikipedia "Comparison of feed aggregators"
+  - why: Google Reader grief is a shared memory
+  - risks: thin head beyond Google Reader for under-30s; tail ~70
+  - calendar: 1 July (Google Reader shutdown, 2013)
+  - peer-of: —
+
+- [ ] **31. Name a tech product flop** · `tech-flop` · everyday-computing · entry 1 · ~100 answers
+  - head: Google Glass, Zune, Apple Newton, Juicero, Quibi
+  - tail: Microsoft Bob → Segway → Fire Phone → Microsoft Kin → HD DVD → CueCat → Apple Pippin → Google Wave → Nokia N-Gage → Ouya → Humane AI Pin → Rabbit R1 → Virtual Boy
+  - Bit Flip: CueCat (why: a cat-shaped barcode scanner mailed free to magazine readers in 2000 so they could scan ads) · Works on my machine: Microsoft Bob (why: the joke pick)
+  - source: Wikipedia commercial-failure lists; less clean
+  - why: schadenfreude; every answer is a story
+  - risks: "flop" is judgement, not membership; overlaps pending killed-by-google, software-failure, video-game-console
+  - calendar: —
+  - peer-of: —
+
+- [ ] **32. Name a blogging platform** · `blogging-platform` · everyday-computing · entry 1 · ~60 answers
+  - head: WordPress, Blogger, Tumblr, Medium, Substack
+  - tail: LiveJournal → Xanga → Movable Type → TypePad → Ghost → Posterous → Dreamwidth → Diaryland → Vox → Svbtle → Greymatter → Write.as
+  - Bit Flip: Open Diary (why: 1998, the site that invented reader comments on blogs) · Works on my machine: none
+  - source: Wikipedia "Blog software" and "Blog hosting services" categories
+  - why: early-web nostalgia
+  - risks: twin of live cms (WordPress, website builders); tail ~60
+  - calendar: —
+  - peer-of: —
+
+- [ ] **33. Name a Stack Exchange site** · `stack-exchange-site` · everyday-computing · entry 2 · ~180 answers
+  - head: Stack Overflow, Super User, Server Fault, Ask Ubuntu, Mathematics
+  - tail: Arqade → Seasoned Advice → Code Golf → Retrocomputing → Bricks → Puzzling → Worldbuilding → Academia → The Workplace → Cross Validated → MathOverflow → Ask Different → Unix & Linux
+  - Bit Flip: Mi Yodeya (why: the Judaism site, whose Hebrew name is the network's famous oddity) · Works on my machine: Meta Stack Exchange (why: the insider pick)
+  - source: Stack Exchange API /sites (the project already holds a key); traffic gives rarity
+  - why: clean registry and a free rarity signal
+  - risks: entry is 2-3 for non-developers; one company's site list is narrow for an everyday prompt
+  - calendar: 15 September (Stack Overflow opened, 2008)
+  - peer-of: —
+
+- [ ] **34. Name a URL shortener** · `url-shortener` · everyday-computing · entry 2 · ~40 answers
+  - head: bit.ly, TinyURL, goo.gl, t.co, ow.ly
+  - tail: is.gd → v.gd → tr.im → cli.gs → Rebrandly → lnkd.in → youtu.be → amzn.to → j.mp → adf.ly → tiny.cc
+  - Bit Flip: tr.im (why: its 2009 shutdown notice set off the first link-rot scare) · Works on my machine: none
+  - source: Wikipedia "URL shortening" service list
+  - why: everyone has clicked one
+  - risks: thin tail (~40), below the brief's floor; branded short domains blur membership
+  - calendar: —
+  - peer-of: —
+
+- [ ] **35. Name a video editing program** · `video-editor` · everyday-computing · entry 1 · ~90 answers
+  - head: Adobe Premiere, Final Cut Pro, iMovie, Windows Movie Maker, DaVinci Resolve
+  - tail: Avid Media Composer → Vegas → Kdenlive → Shotcut → OpenShot → Lightworks → CapCut → Pinnacle Studio → Cinelerra → Avidemux → VirtualDub → Media 100
+  - Bit Flip: Video Toaster (why: NewTek's Amiga card that brought broadcast effects to the desktop, used for TV in the 1990s) · Works on my machine: none
+  - source: Wikipedia "List of video editing software"
+  - why: creator-economy head
+  - risks: the owner rejected image editor and word processor for thin tails; this one's tail (~90) may be judged the same way
+  - calendar: —
+  - peer-of: —

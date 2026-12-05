@@ -1,0 +1,349 @@
+- [x] **1. Name a software Easter egg** · `software-easter-egg` · everyday-computing · entry 1 · ~150 answers
+  - head: Chrome Dino, do a barrel roll, Excel 97 flight simulator, Adventure's secret room, apt-get moo
+  - tail: Word 97 pinball → about:mozilla (The Book of Mozilla) → about:robots → import this → import antigravity → Emacs M-x doctor → Excel 2000 Dev Hunter → Windows 3.1 credits bear → Google askew → Mac SE ROM team photos
+  - Bit Flip: Hall of Tortured Souls (why: a hidden Doom-style 3D maze inside Excel 95, with the developers' names on the walls) · Works on my machine: import antigravity (insider Python pick)
+  - source: Wikipedia "Easter egg (media)" software section, "List of Google Easter eggs", Category:Easter eggs in software, Mozilla about: pages list
+  - why: every answer is a small story; head is shared nostalgia, tail rewards people who poke at software
+  - risks: video-game Easter eggs blur into glitches (owner rejected "famous glitch"); Accepts must say hidden on purpose by the developers, in software or games; naming of eggs is loose (needs aliases)
+  - calendar: Easter Sunday
+  - peer-of: —
+
+- [x] **2. Name a macOS or Mac OS version** · `macos-version` · everyday-computing · entry 1 · ~60 answers
+  - head: Catalina, Big Sur, Monterey, Sonoma, Snow Leopard
+  - tail: System 1 → System 7 → Mac OS 8 → Mac OS 9 → Cheetah → Puma → Jaguar → Panther → Tiger → Mavericks → El Capitan → Mojave → Ventura → Sequoia → Tahoe → Rhapsody
+  - Bit Flip: Copland (why: the cancelled System 8 whose failure made Apple buy NeXT and bring back Jobs) · Works on my machine: Kodiak (insider: the Mac OS X Public Beta's codename)
+  - source: Wikipedia "macOS version history", "Classic Mac OS" and "Mac OS X Server" articles
+  - why: entry 1 for anyone who has owned a Mac (big cats, California places), deep tail in System N and cancelled projects
+  - risks: twin of windows-version (same shape, other vendor; that is the point). Accepts must say whether iOS, A/UX, Mac OS X Server and cancelled projects count (mirror windows-version: cancelled yes). Overlaps operating-system answers
+  - calendar: WWDC keynote (early June); 24 Jan (Mac launch)
+  - peer-of: windows-version
+
+- [x] **3. Name a program that came with a Mac** · `mac-bundled-app` · everyday-computing · entry 1 · ~120 answers
+  - head: Safari, iTunes, GarageBand, iMovie, TextEdit
+  - tail: MacPaint → MacWrite → HyperCard → Stickies → Key Caps → Note Pad → Scrapbook → Puzzle → Chess → SimpleText → Sherlock → Font Book → Grapher → Automator → Dashboard → Front Row → Photo Booth → Disk Utility
+  - Bit Flip: Graphing Calculator (why: written by contractors who kept sneaking into Apple after their project was cancelled, and shipped in Mac OS 7.5) · Works on my machine: Key Caps (insider)
+  - source: Wikipedia "List of Macintosh software", "Desk accessory", the "Classic Mac OS" and per-version macOS articles' bundled app lists
+  - why: nostalgia head, deep classic tail (desk accessories), one of the best stories in the bank
+  - risks: twin of pending windows-accessory (deliberately its peer); "came with" needs a rule for iLife apps that were bundled on new Macs only (count them)
+  - calendar: 24 Jan (Mac launch, 1984)
+  - peer-of: windows-accessory (pending)
+
+- [x] **4. Name a video game made before 1980** · `early-video-game` · everyday-computing · entry 2 · ~120 answers
+  - head: Pong, Spacewar!, Tennis for Two, Space Invaders, The Oregon Trail
+  - tail: OXO → Nimrod → Colossal Cave Adventure → Hunt the Wumpus → Maze War → Empire (PLATO) → dnd (PLATO) → Star Trek (1971) → Computer Space → Galaxy Game → Breakout → Lunar Lander → Gun Fight → Night Driver → Asteroids
+  - Bit Flip: Bertie the Brain (why: a 4-metre tic-tac-toe machine at the 1950 Canadian National Exhibition, arguably the first game on a computer) · Works on my machine: Hunt the Wumpus (insider)
+  - source: Wikipedia "Early history of video games", "List of video games" by year (1947-1979), Category:Mainframe games, PLATO games
+  - why: a list of firsts; every tail answer has a story; cutoff year makes membership exact
+  - risks: interactive-fiction (pending) shares Colossal Cave Adventure and Zork; arcade-game (below) shares 1970s arcade titles; release years before 1980 are sometimes disputed
+  - calendar: 18 Oct (Tennis for Two shown, 1958)
+  - peer-of: —
+
+- [x] **5. Name a video game cheat code** · `cheat-code` · everyday-computing · entry 1 · ~200 answers
+  - head: Konami Code, IDDQD, IDKFA, rosebud, motherlode
+  - tail: show me the money → power overwhelming → there is no cow level → whosyourdaddy → HESOYAM → BAGUVIX → thereisnospoon → impulse 101 → noclip → kaching → XYZZY → IDSPISPOPD → DNKROZ → Justin Bailey
+  - Bit Flip: Justin Bailey (why: the Metroid password that put Samus in a leotard, with decades of legend about who Justin Bailey was) · Works on my machine: IDSPISPOPD (insider: Doom's original noclip cheat)
+  - source: Wikipedia "Cheating in video games", "Konami Code", per-game articles; tail needs a curated wiki (PCGamingWiki / StrategyWiki cheat pages, not checked this session)
+  - why: everyone has typed one; codes are the computing culture of games
+  - risks: source is the weak point (no clean Wikipedia list; guessed, not checked); answers are strings with spacing and case variants; passwords vs cheats needs a rule
+  - calendar: —
+  - peer-of: —
+
+- [x] **6. Name a film or TV series about computers or hackers** · `computer-film` · everyday-computing · entry 1 · ~150 answers
+  - head: WarGames, Hackers, The Matrix, Tron, The Social Network
+  - tail: Sneakers → The Net → Antitrust → Pirates of Silicon Valley → Mr. Robot → Halt and Catch Fire → Silicon Valley → The IT Crowd → Ex Machina → Colossus: The Forbin Project → Electric Dreams → Takedown → Blackhat → The Imitation Game → Tetris (2023)
+  - Bit Flip: Desk Set (why: 1957 Hepburn/Tracy comedy about the EMERAC computer replacing a research staff; IBM supplied the machines and got a screen credit) · Works on my machine: Swordfish (joke pick: the famous worst hacking scene)
+  - source: Wikipedia "List of films about computers", Category:Films about computing, Category:Television series about computing
+  - why: computing pop culture with a broad head and a deep cult tail
+  - risks: scope fuzz ("about" computers: is 2001 or Terminator in?); fictional-computer (pending) shares the films through their AIs; Accepts must say computers or hacking are central
+  - calendar: Oscars night; 3 Jun (WarGames release, 1983)
+  - peer-of: —
+
+- [x] **7. Name a piece of vaporware** · `vaporware` · everyday-computing · entry 2 · ~100 answers
+  - head: Duke Nukem Forever, Half-Life 2: Episode Three, Phantom (console), Copland, Project Xanadu
+  - tail: Taligent → Cairo → StarCraft: Ghost → Chandler → AirPower → Ubuntu Edge → Silent Hills → Nintendo PlayStation → Courier → Team Fortress 2 → The Last Guardian → Infinium Labs Phantom Lapboard → Pink → Longhorn
+  - Bit Flip: Project Xanadu (why: Ted Nelson's hypertext system, announced 1960, first release 2014; Wired called it the longest-running vaporware story) · Works on my machine: Half-Life 3 (joke pick)
+  - source: Wikipedia "List of vaporware" (sections by year), Category:Vaporware
+  - why: every answer is a story of hype and collapse; gamers and Mac/Windows nerds both enter
+  - risks: overlaps windows-version (Longhorn, Cairo) and macos-version (Copland); "shipped very late" items (DNF) need Accepts to count them as the list does
+  - calendar: 10 Jun (Duke Nukem Forever finally released, 2011)
+  - peer-of: —
+
+- [x] **8. Name a smartwatch or fitness tracker** · `smartwatch` · everyday-computing · entry 1 · ~80 answers
+  - head: Apple Watch, Fitbit, Galaxy Watch, Pebble, Garmin Forerunner
+  - tail: Pixel Watch → Moto 360 → Microsoft Band → Sony SmartWatch → Jawbone UP → Casio Databank → Seiko Ruputer → Hamilton Pulsar → IBM WatchPad → Fossil Wrist PDA → Microsoft SPOT → Amazfit → Withings ScanWatch → Whoop → Oura Ring
+  - Bit Flip: Timex Datalink (why: loaded appointments by pointing the watch at a CRT that flashed bars; NASA-certified, worn on the Space Shuttle) · Works on my machine: Microsoft SPOT (insider: watches that got data over FM radio)
+  - source: Wikipedia Category:Smartwatches, "Smartwatch" history section, Category:Activity trackers
+  - why: everyone has worn one; tail is a 40-year history of wrist computers
+  - risks: product line vs model (mirror xr-headset and portable-media-player: lines); rings and bands need an Accepts call; calculator watches overlap pending calculator
+  - calendar: 24 Apr (Apple Watch release, 2015)
+  - peer-of: —
+
+- [x] **9. Name a smartphone line** · `smartphone` · everyday-computing · entry 1 · ~150 answers
+  - head: iPhone, Galaxy S, Pixel, OnePlus, Nexus
+  - tail: Lumia → HTC Dream → Motorola Droid → Fire Phone → Essential Phone → Galaxy Note → Palm Pre → Galaxy Fold → BlackBerry KEYone → Xperia → Fairphone → Nothing Phone → Redmi → PinePhone → LG Wing
+  - Bit Flip: Nokia N9 (why: the MeeGo phone critics loved, killed before launch by Elop's "burning platform" memo) · Works on my machine: PinePhone (insider Linux-phone pick)
+  - source: Wikipedia Category:Smartphones, "List of Android smartphones", per-maker product lists
+  - why: entry 1 for everyone; tail is the phone wars after 2007
+  - risks: twin of pending pre-iphone-phone (same shape, other era: set the boundary at 2007 so they don't overlap) and neighbours mobile-operating-system (Palm Pre vs webOS); model vs line needs a rule
+  - calendar: 9 Jan (iPhone announced, 2007)
+  - peer-of: —
+
+- [x] **10. Name a personal computer from the 1970s** · `personal-computer-1970s` · hardware-security-history · entry 2 · ~80 answers
+  - head: Altair 8800, Apple II, Apple I, Commodore PET, TRS-80
+  - tail: IMSAI 8080 → Micral N → Sol-20 → Exidy Sorcerer → Compucolor II → SWTPC 6800 → Cromemco Z-1 → Heathkit H8 → Scelbi-8H → Mark-8 → Datapoint 2200 → HP 9830 → Atari 800 → TI-99/4 → Xerox Alto
+  - Bit Flip: Kenbak-1 (why: 1971, about 50 sold, named the first personal computer by the Computer History Museum) · Works on my machine: IBM 5100 (joke-insider: the machine John Titor time-travelled to fetch)
+  - source: Wikipedia "History of personal computers", Category:Early microcomputers, "List of early microcomputers"
+  - why: the origin story of the PC; head known from every Jobs/Gates biopic
+  - risks: twin of home-computer-1980s (same shape, previous decade); release-year edge cases (Atari 800, TI-99/4 in 1979) need the 1970-1979 rule; minicomputers need excluding
+  - calendar: January (Altair on the Popular Electronics cover, 1975)
+  - peer-of: —
+
+- [x] **11. Name a graphics setting in a PC game** · `game-graphics-setting` · everyday-computing · entry 1 · ~80 answers
+  - head: anti-aliasing, V-Sync, ray tracing, motion blur, DLSS
+  - tail: anisotropic filtering → ambient occlusion → HBAO+ → tessellation → FXAA → SMAA → TAA → bloom → depth of field → film grain → FSR → XeSS → frame generation → parallax occlusion mapping → Reflex → field of view
+  - Bit Flip: TressFX (why: AMD's hair simulation built for Lara Croft in Tomb Raider 2013, a setting that famously halved framerates) · Works on my machine: chromatic aberration (joke pick: the first thing everyone turns off)
+  - source: PCGamingWiki settings glossary and Nvidia GeForce game-tweak guides (not checked this session); Wikipedia articles per technique
+  - why: every PC gamer has stared at this menu; tail reaches into rendering research
+  - risks: overlaps live shading-technique (ambient occlusion, bloom) and texture-compression-format; source is not a single clean list
+  - calendar: —
+  - peer-of: —
+
+- [x] **12. Name a law of computing** · `computing-law` · everyday-computing · entry 2 · ~70 answers
+  - head: Moore's law, Murphy's law, Conway's law, Amdahl's law, Brooks's law
+  - tail: Hofstadter's law → Wirth's law → Kryder's law → Metcalfe's law → Gustafson's law → Koomey's law → Linus's law → Zawinski's law → Godwin's law → Poe's law → Greenspun's tenth rule → Kernighan's law → Gall's law → Betteridge's law → Rock's law → Bell's law → Dennard scaling
+  - Bit Flip: Cunningham's law (why: "post the wrong answer to get the right one", attributed to Ward Cunningham, who says he never said it) · Works on my machine: Hyrum's law (insider)
+  - source: Wikipedia "List of eponymous laws" (filtered to computing and the internet), "Moore's law" related laws section
+  - why: adages every developer quotes; tail is the culture of the field
+  - risks: overlaps design-principle (Postel's law, Law of Demeter); general adages (Murphy, Parkinson) need an in/out rule; cs-theorem was retired, so this must stay about adages, not theorems
+  - calendar: 19 Apr (Moore's paper, 1965)
+  - peer-of: —
+
+- [x] **13. Name a famous hacker** · `famous-hacker` · hardware-security-history · entry 2 · ~100 answers
+  - head: Kevin Mitnick, Gary McKinnon, Adrian Lamo, Kevin Poulsen, George Hotz
+  - tail: John Draper → Robert Tappan Morris → Jonathan James → Albert Gonzalez → Marcus Hutchins → Peiter Zatko → Mark Abene → Loyd Blankenship → Michael Calce → Hector Monsegur → Samy Kamkar → Kristoffer von Hassel → Joybubbles
+  - Bit Flip: Markus Hess (why: the KGB-paid intruder Clifford Stoll tracked from a 75-cent accounting error, told in The Cuckoo's Egg) · Works on my machine: none (people category)
+  - source: Wikipedia "List of hackers", Category:Hackers, Category:Phreakers
+  - why: people stories with a broad head from news and films
+  - risks: twin of pending hacker-group (people vs groups); scope fuzz with security researchers and whistleblowers (Snowden, Assange): Accepts must say known for breaking into systems or phones
+  - calendar: 15 Feb (Mitnick arrested, 1995); DEF CON week
+  - peer-of: —
+
+- [x] **14. Name an Apple product that isn't a Mac** · `apple-product` · everyday-computing · entry 1 · ~100 answers
+  - head: iPhone, iPod, iPad, Apple Watch, AirPods
+  - tail: Newton → eMate 300 → QuickTake → Apple Lisa → Apple I → Apple II → Apple III → iPod Hi-Fi → AirPort → Apple TV → HomePod → Vision Pro → iSight → AirTag → LaserWriter → Apple Pro Mouse
+  - Bit Flip: Pippin (why: Apple's game console with Bandai, about 42,000 sold, a fixture of worst-tech-ever lists) · Works on my machine: Polishing Cloth (joke pick: the $19 cloth)
+  - source: Wikipedia "Timeline of Apple Inc. products", "List of Apple products"
+  - why: entry 1 for everyone; tail is Apple's forgotten experiments
+  - risks: twin-adjacent to apple-macintosh-model (Macs excluded); shares answers with portable-media-player (iPod), xr-headset (Vision Pro), smartwatch, pending tablet and pda (Newton); software counts or not needs a rule (hardware only recommended)
+  - calendar: 1 Apr (Apple founded, 1976)
+  - peer-of: —
+
+- [x] **15. Name a piece of educational software** · `educational-software` · everyday-computing · entry 1 · ~120 answers
+  - head: The Oregon Trail, Mavis Beacon Teaches Typing, Where in the World Is Carmen Sandiego?, Reader Rabbit, Math Blaster
+  - tail: Number Munchers → Kid Pix → The Incredible Machine → Lemonade Stand → Gizmos & Gadgets → Treasure Mountain → Zoombinis → Mario Is Missing! → JumpStart → Putt-Putt → Freddi Fish → The Magic School Bus → Typing Tutor → Brain Age → Duolingo
+  - Bit Flip: The Sumerian Game (why: 1964 IBM mainframe game, the first educational game, written by teacher Mabel Addis; the code is lost) · Works on my machine: The Typing of the Dead (joke pick)
+  - source: Wikipedia Category:Educational video games, Category:Children's educational video games, MECC article
+  - why: school-computer-lab nostalgia anyone over 25 can enter
+  - risks: overlaps early-video-game (Oregon Trail, Lemonade Stand) and programming-game (pending); apps vs games needs a line
+  - calendar: back-to-school (early September)
+  - peer-of: —
+
+- [x] **16. Name an arcade video game** · `arcade-game` · everyday-computing · entry 1 · ~300 answers
+  - head: Pac-Man, Space Invaders, Donkey Kong, Street Fighter II, Galaga
+  - tail: Asteroids → Defender → Robotron: 2084 → Dragon's Lair → Tempest → Battlezone → Joust → Q*bert → Dig Dug → Centipede → Gauntlet → Missile Command → Marble Madness → Computer Space → Crazy Climber
+  - Bit Flip: Galaxy Game (why: one Stanford installation in 1971, the first coin-operated video game, beating Computer Space by months) · Works on my machine: none
+  - source: Wikipedia "List of arcade video games", Killer List of Videogames (KLOV) for the tail
+  - why: huge head, huge tail; gaming's most shared memories
+  - risks: computing link is thinner than most (it is games); 1970s titles overlap early-video-game, so run only one of the two in a given month
+  - calendar: 22 May (Pac-Man released, 1980)
+  - peer-of: —
+
+- [x] **17. Name a video game designer or programmer** · `game-developer` · everyday-computing · entry 1 · ~200 answers
+  - head: John Carmack, Shigeru Miyamoto, Hideo Kojima, Sid Meier, Will Wright
+  - tail: John Romero → Roberta Williams → Richard Garriott → Jordan Mechner → Dona Bailey → Gunpei Yokoi → Satoru Iwata → Tim Schafer → Ron Gilbert → Markus Persson → Toby Fox → Eric Barone → Hironobu Sakaguchi → Lucas Pope → Warren Robinett
+  - Bit Flip: Carol Shaw (why: one of the first women to design video games, River Raid) · Works on my machine: none (people category)
+  - source: Wikipedia Category:Video game designers, Category:Video game programmers
+  - why: a people category gamers can enter, with pioneers in the tail
+  - risks: overlaps woman-in-computing and black-computing-pioneer (Jerry Lawson) on a few names; designer vs producer vs studio head needs Accepts
+  - calendar: GDC week (March)
+  - peer-of: —
+
+- [x] **18. Name a software company, current or defunct** · `software-company` · everyday-computing · entry 1 · ~250 answers
+  - head: Microsoft, Adobe, Oracle, Salesforce, Autodesk
+  - tail: Borland → Lotus → Ashton-Tate → WordPerfect Corporation → Novell → Netscape → Corel → Symantec → Infocom → Brøderbund → MicroPro → VisiCorp → Be Inc. → General Magic → Red Hat → Atlassian → Software Arts
+  - Bit Flip: Digital Research (why: CP/M's maker, which famously missed the IBM PC deal that went to Microsoft) · Works on my machine: none
+  - source: Wikipedia Category:Software companies (by country), Category:Defunct software companies
+  - why: the business history of computing; head everyone knows
+  - risks: scope fuzz (Apple, Google, game studios: Accepts should say mainly sold software); overlaps defunct-computer-company on mixed hardware/software firms
+  - calendar: —
+  - peer-of: —
+
+- [x] **19. Name an MS-DOS game** · `dos-game` · everyday-computing · entry 1 · ~400 answers
+  - head: Doom, Wolfenstein 3D, Prince of Persia, Commander Keen, SimCity
+  - tail: Duke Nukem 3D → Lemmings → Jazz Jackrabbit → Alley Cat → Digger → Scorched Earth → The Secret of Monkey Island → Day of the Tentacle → Wing Commander → Ultima Underworld → Stunts → One Must Fall: 2097 → Raptor → Jill of the Jungle → NetHack → Paku Paku
+  - Bit Flip: ZZT (why: Tim Sweeney's first game, shipped from his parents' house; the company it started became Epic Games) · Works on my machine: Gorillas (insider: the QBasic sample game)
+  - source: Wikipedia Category:DOS games, MobyGames DOS platform list
+  - why: enormous tail, 1990s PC nostalgia, the platform's own games
+  - risks: game titles, not computing concepts; multiplatform games (SimCity) need "had a DOS release" rule; overlaps early-video-game and educational-software lightly
+  - calendar: 12 Aug (IBM PC launch, 1981)
+  - peer-of: —
+
+- [x] **20. Name an electronic toy** · `electronic-toy` · everyday-computing · entry 1 · ~100 answers
+  - head: Tamagotchi, Furby, Speak & Spell, Simon, Bop It
+  - tail: Big Trak → Merlin → 2-XL → Teddy Ruxpin → Digimon (Digital Monster) → Lego Mindstorms → AIBO → LeapPad → Leapster → Talkboy → Yak Bak → VTech Socrates → Little Professor → Dataman → Hit Clips → VideoNow
+  - Bit Flip: 20Q (why: a handheld that played twenty questions with a neural network trained online by millions of players) · Works on my machine: Big Trak (insider: a programmable tank from 1979)
+  - source: Wikipedia Category:Electronic toys, Category:Educational toys, Tiger Electronics and VTech product lists
+  - why: everyone had one; tail is toys with chips in them
+  - risks: computing link fuzz (Simon is a game of lights): Accepts should require a microchip or program; overlaps pending calculator and video-game-console (handhelds like Game & Watch)
+  - calendar: holiday shopping season (late November to December)
+  - peer-of: —
+
+- [x] **21. Name a real robot** · `robot` · hardware-security-history · entry 1 · ~150 answers
+  - head: Roomba, ASIMO, Spot, AIBO, Curiosity
+  - tail: Unimate → Elektro → Sojourner → Pepper → BigDog → Kismet → Genghis → Stanley → Baxter → Sophia → Nao → Canadarm → Robonaut → Elmer and Elsie → Johns Hopkins Beast → Atlas
+  - Bit Flip: Shakey (why: SRI's first robot to reason about its own actions; the A* search algorithm was invented for it) · Works on my machine: Sophia (insider-joke: the robot granted Saudi citizenship)
+  - source: Wikipedia "List of robots" (real section), Category:Robots, Category:Mars rovers
+  - why: entry 1 head, storied tail from cybernetics to rovers
+  - risks: fictional robots must be out (fictional-computer is pending); rovers and industrial arms need explicit in; overlaps electronic-toy on AIBO and Mindstorms
+  - calendar: National Robotics Week (April)
+  - peer-of: —
+
+- [x] **22. Name an AMD microarchitecture** · `amd-microarchitecture` · hardware-security-history · entry 2 · ~40 answers
+  - head: Zen, Zen 2, Zen 3, Zen 4, Bulldozer
+  - tail: K5 → K6 → K7 → K8 → K10 → Bobcat → Jaguar → Piledriver → Steamroller → Excavator → Puma → Zen+ → Zen 5 → Husky → Barcelona
+  - Bit Flip: Barcelona (why: the first native quad-core Opteron, whose TLB erratum halted shipments in 2007) · Works on my machine: none
+  - source: Wikipedia "List of AMD CPU microarchitectures"
+  - why: gamers know Zen; tail is AMD's rise, fall and return
+  - risks: tail is thin (~40); core codenames vs microarchitectures (Barcelona is a K10 core) need Accepts to take both, as intel-microarchitecture does; entry 2 only for PC builders
+  - calendar: 1 May (AMD founded, 1969); 2 Mar (Zen launch, 2017)
+  - peer-of: intel-microarchitecture
+
+- [x] **23. Name a file extension** · `file-extension` · everyday-computing · entry 1 · ~300 answers
+  - head: .exe, .txt, .pdf, .jpg, .mp3
+  - tail: .doc → .zip → .com → .bat → .dll → .ini → .sys → .iso → .bak → .tmp → .lnk → .hqx → .sit → .dmg → .apk → .ipynb → .torrent → .swf
+  - Bit Flip: .pif (why: DOS Program Information Files that Windows would run as programs, which made them a classic email-worm disguise) · Works on my machine: none
+  - source: Wikipedia "List of filename extensions" (A-E, F-L, M-R, S-Z), FileInfo
+  - why: the platform-neutral head the brief asks for; everyone has renamed one
+  - risks: same strings as image-file-format, pending audio/archive/document formats and mime-type: format days and this day will feel alike; extension vs format name matching (".jpg" vs "JPEG")
+  - calendar: —
+  - peer-of: —
+
+- [x] **24. Name an internet slang acronym** · `internet-acronym` · everyday-computing · entry 1 · ~120 answers
+  - head: LOL, BRB, AFK, OMG, TL;DR
+  - tail: ROFL → IIRC → AFAIK → IMHO → RTFM → FTW → GG → NSFW → IRL → TTYL → YMMV → FWIW → ICYMI → ELI5 → SMH → IANAL → LMGTFY → FOAF
+  - Bit Flip: PEBKAC (why: help-desk code for "problem exists between keyboard and chair", sibling of the ID-10-T error) · Works on my machine: RTFM (insider)
+  - source: Wikipedia "List of acronyms" internet slang entries, Jargon File, Wiktionary Category:English internet slang
+  - why: entry 1 for anyone who has chatted online; tail from Usenet and IRC
+  - risks: membership fuzz (OMG predates the internet): Accepts should say coined or popularised online; programmer folklore was rejected for "definitions are hard": this is narrower (acronyms only) but the owner should judge
+  - calendar: 19 Sep (first :-) emoticon, 1982)
+  - peer-of: —
+
+- [ ] **25. Name a Microsoft product (not a Windows version)** · `microsoft-product` · everyday-computing · entry 1 · ~150 answers
+  - head: Xbox, Office, Teams, Surface, Bing
+  - tail: Microsoft Bob → Clippy → Zune → Kin → Encarta → Kinect → Microsoft Band → Tay → Hotmail → MSN Messenger → Visual Basic → Flight Simulator → Xenix → Courier → Comic Chat → Silverlight
+  - Bit Flip: Z-80 SoftCard (why: a CP/M card for the Apple II that was Microsoft's biggest revenue source in 1980) · Works on my machine: Microsoft Bob (joke pick)
+  - source: Wikipedia "List of Microsoft software", "List of Microsoft hardware"
+  - why: the Microsoft peer of killed-by-google and apple-product
+  - risks: answers scatter across many live categories (windows-accessory, instant-messenger, search-engine, emulator, ide); recommend apple-product instead unless the owner wants both
+  - calendar: 4 Apr (Microsoft founded, 1975)
+  - peer-of: killed-by-google (pending)
+
+- [ ] **26. Name an e-reader** · `e-reader` · everyday-computing · entry 1 · ~50 answers
+  - head: Kindle, Kobo, Nook, reMarkable, Sony Reader
+  - tail: Rocket eBook → SoftBook → Franklin eBookMan → iRex iLiad → PocketBook → Onyx Boox → Hanvon → BeBook → Cybook → Tolino → Kindle Oasis → Boox Note → Supernote
+  - Bit Flip: Sony Librié (why: 2004, the first E Ink reader, Japan-only, whose rented books expired after 60 days) · Works on my machine: none
+  - source: Wikipedia "Comparison of e-readers", Category:Dedicated e-book devices
+  - why: entry 1 head
+  - risks: tail ~50 is thin; twin-adjacent to pending tablet; product line vs model
+  - calendar: 19 Nov (Kindle launch, 2007)
+  - peer-of: —
+
+- [ ] **27. Name a video game company** · `game-company` · everyday-computing · entry 1 · ~300 answers
+  - head: Nintendo, Sega, Atari, Electronic Arts, Valve
+  - tail: id Software → Sierra On-Line → LucasArts → Looking Glass Studios → Westwood Studios → Origin Systems → Activision → Rare → Bungie → Epic Games → Blizzard → Squaresoft → Hudson Soft → Psygnosis → Bullfrog → Ocean Software → 3DO
+  - Bit Flip: Ion Storm (why: the studio of Daikatana and the "John Romero's about to make you his bitch" ad, which also made Deus Ex) · Works on my machine: none
+  - source: Wikipedia Category:Video game companies, "List of video game developers", "List of video game publishers"
+  - why: huge head and tail for gamers
+  - risks: overlaps software-company (Sierra, Infocom); weaker computing link; recommend running software-company instead
+  - calendar: —
+  - peer-of: —
+
+- [ ] **28. Name a unit of information** · `data-unit` · everyday-computing · entry 1 · ~40 answers
+  - head: bit, byte, kilobyte, megabyte, gigabyte
+  - tail: terabyte → petabyte → exabyte → zettabyte → yottabyte → ronnabyte → quettabyte → kibibyte → mebibyte → nibble → octet → word → shannon → nat → trit → qubit
+  - Bit Flip: hartley (why: also called the ban, from Turing's Banburismus at Bletchley Park, where sheets printed in Banbury measured evidence) · Works on my machine: nibble (insider)
+  - source: Wikipedia "Units of information", "Binary prefix", "Metric prefix"
+  - why: entry 1 head, a good story in the tail
+  - risks: tail is thin and mechanical (prefix x byte); prefixes alone (kibi) vs units
+  - calendar: 18 Nov (ronna and quetta adopted, 2022)
+  - peer-of: —
+
+- [ ] **29. Name a wireless technology (not cellular)** · `wireless-technology` · everyday-computing · entry 1 · ~60 answers
+  - head: Wi-Fi, Bluetooth, NFC, Zigbee, IrDA
+  - tail: Z-Wave → LoRa → Thread → UWB → WiMAX → WiGig → ANT+ → Li-Fi → RFID → DECT → Wireless USB → Qi → EnOcean → Sigfox → Insteon → HiperLAN
+  - Bit Flip: HomeRF (why: the home wireless standard backed by Intel and others that lost to Wi-Fi and disbanded in 2003) · Works on my machine: Li-Fi (insider)
+  - source: Wikipedia "Wireless" standards navbox, "List of wireless network protocols"
+  - why: entry 1 head, platform-neutral
+  - risks: overlaps ieee-802-standard (802.11, 802.15.4), bluetooth-profile, pending mobile-network-standard; computer-port excludes wireless, so this is its gap
+  - calendar: —
+  - peer-of: —
+
+- [ ] **30. Name a motherboard form factor** · `motherboard-form-factor` · hardware-security-history · entry 2 · ~40 answers
+  - head: ATX, microATX, Mini-ITX, E-ATX, BTX
+  - tail: AT → Baby AT → LPX → NLX → WTX → FlexATX → DTX → Mini-DTX → Nano-ITX → Pico-ITX → Mobile-ITX → SSI CEB → SSI EEB → XTX → COM Express
+  - Bit Flip: BTX (why: Intel's ATX replacement, adopted by Dell and Gateway, then dropped) · Works on my machine: Mobile-ITX (insider)
+  - source: Wikipedia "Comparison of computer form factors"
+  - why: every PC builder picks one
+  - risks: thin tail; entry 2 only for builders
+  - calendar: —
+  - peer-of: —
+
+- [ ] **31. Name an Android version** · `android-version` · everyday-computing · entry 1 · ~30 answers
+  - head: KitKat, Lollipop, Oreo, Pie, Marshmallow
+  - tail: Cupcake → Donut → Eclair → Froyo → Gingerbread → Honeycomb → Ice Cream Sandwich → Jelly Bean → Nougat → Android 10 → Android 12 → Android Go → Android 15
+  - Bit Flip: Petit Four (why: the internal name of Android 1.1 before the dessert names went public) · Works on my machine: Astro (insider: the rumoured 1.0 codename)
+  - source: Wikipedia "Android version history"
+  - why: entry 1 dessert head
+  - risks: ~30 answers is too thin; better folded in as aliases of mobile-operating-system or merged with macos-version as a "name an OS release codename" day
+  - calendar: 23 Sep (Android 1.0, 2008)
+  - peer-of: windows-version
+
+- [ ] **32. Name a famous computer error message** · `error-message` · everyday-computing · entry 1 · ~80 answers
+  - head: Blue Screen of Death, Abort, Retry, Fail?, PC LOAD LETTER, Keyboard not found press F1, Segmentation fault
+  - tail: lp0 on fire → Guru Meditation → Sad Mac → Bad command or file name → Kernel panic → General protection fault → This program has performed an illegal operation → ?SYNTAX ERROR → Out of memory → Task failed successfully → Missing operating system → NTLDR is missing
+  - Bit Flip: Not a typewriter (why: Unix's ENOTTY text, which surfaced for decades when a program asked a file to behave like a terminal) · Works on my machine: lp0 on fire (insider)
+  - source: Wikipedia "Error message" notable examples, per-message articles; no clean list
+  - why: shared pain, great stories
+  - risks: "famous" plus rare is the contradiction the owner rejected for glitches; overlaps pending windows-bug-check and live linux-errno, http-status-code; exact wording matching is hard
+  - calendar: —
+  - peer-of: —
+
+- [ ] **33. Name an early internet meme** · `early-internet-meme` · everyday-computing · entry 1 · ~100 answers
+  - head: Rickroll, All your base are belong to us, Dancing Baby, Hampster Dance, Numa Numa
+  - tail: Peanut Butter Jelly Time → Badger Badger Badger → Leeroy Jenkins → O RLY? → Star Wars Kid → Zombo.com → Bert is Evil → lolcats → Ate My Balls → Charlie the Unicorn → Shoes → Keyboard Cat
+  - Bit Flip: Mahir Çağrı (why: the 1999 Turkish homepage "I kiss you!", one of the first people to go viral) · Works on my machine: Zombo.com (insider)
+  - source: Wikipedia "List of Internet phenomena" (pre-2010 sections)
+  - why: computing pop culture, entry 1
+  - risks: not strictly computing; meme membership is fuzzy and the owner rejected similar for churn (crypto); a year cutoff (before 2010) is needed
+  - calendar: —
+  - peer-of: —
+
+- [ ] **34. Name a part inside a computer** · `computer-component` · everyday-computing · entry 1 · ~60 answers
+  - head: CPU, RAM, motherboard, power supply, SSD
+  - tail: heatsink → northbridge → southbridge → CMOS battery → BIOS chip → VRM → DIMM → jumper → riser card → NIC → sound card → backplane → front-panel header → thermal paste → case fan
+  - Bit Flip: turbo button (why: the 1980s case button that made a PC slower, for old games timed to the 4.77 MHz IBM PC) · Works on my machine: thermal paste (joke pick)
+  - source: Wikipedia "Personal computer hardware" and the Computer hardware navbox
+  - why: entry 1 head for builders and students
+  - risks: membership fuzz (is thermal paste a part?); overlaps computer-port, graphics-card, memory-technology, bus-standard
+  - calendar: —
+  - peer-of: —
+
+- [ ] **35. Name a classic book about computing** · `computing-book` · languages-tools · entry 2 · ~120 answers
+  - head: The Art of Computer Programming, SICP, The C Programming Language, Design Patterns, The Mythical Man-Month
+  - tail: Hackers (Levy) → The Cuckoo's Egg → The Soul of a New Machine → Code (Petzold) → Gödel, Escher, Bach → The Pragmatic Programmer → Clean Code → Refactoring → Programming Pearls → Dragon Book → CLRS → Snow Crash → Neuromancer → Lions' Commentary on UNIX
+  - Bit Flip: Lions' Commentary on UNIX (why: the most photocopied book in computing, circulated illicitly for 20 years before AT&T allowed publication) · Works on my machine: Gödel, Escher, Bach (insider)
+  - source: Wikipedia "List of important publications in computer science", Category:Computer books
+  - why: developer culture; storied tail
+  - risks: "classic" is fuzzy and the head is entry 2-3, not 1-2; fiction (Neuromancer) needs an in/out rule
+  - calendar: World Book Day (23 Apr)
+  - peer-of: —

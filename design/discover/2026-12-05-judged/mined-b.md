@@ -1,0 +1,576 @@
+- [x] **1. Name a law of computing** · `computing-law` · everyday-computing · entry 2 · ~80 answers
+  - head: Moore's law, Murphy's law, Conway's law, Amdahl's law, Brooks's law
+  - tail: Wirth's law → Metcalfe's law → Kryder's law → Dennard scaling → Koomey's law → Hofstadter's law → Gustafson's law → Zawinski's law → Greenspun's tenth rule → Hyrum's law → Postel's law → Linus's law → Kerckhoffs's principle → Gall's law → Lehman's laws
+  - Bit Flip: Zawinski's law (why: "every program expands until it can read mail", jwz's Netscape-era joke that Emacs and every browser then proved) · Works on my machine: Greenspun's tenth rule (the Lisper's in-joke pick)
+  - source: Wikipedia "Computer architecture statements", "Adages", "List of eponymous laws" (computing subset)
+  - why: every answer is a quotable one-liner, so the reveal reads like a fortune-cookie file; head is shared folklore
+  - risks: membership needs "a named, stated regularity or adage about computing"; Postel's law and Kerckhoffs's principle may already pass design-principle (twin edge); general adages (Goodhart's, Parkinson's) need a computing-use rule
+  - calendar: Apr 19 (Moore's 1965 paper)
+  - peer-of: —
+  - mined: Computer architecture statements · 31 members · head 6054 · covered 19%
+
+- [x] **2. Name a famous hacker** · `famous-hacker` · hardware-security-history · entry 2 · ~200 answers
+  - head: Kevin Mitnick, Julian Assange, Aaron Swartz, Edward Snowden, Gary McKinnon
+  - tail: Adrian Lamo → Kevin Poulsen → John Draper → Robert Tappan Morris → George Hotz → Mudge → Kevin Mitnick → Albert Gonzalez → Marcus Hutchins → Jonathan James → Mafiaboy → Markus Hess → Karl Koch → Sabu → Gottfrid Svartholm
+  - Bit Flip: Joybubbles (why: blind eight-year-old who could whistle 2600 Hz and seize phone trunks; father of phreaking) · Works on my machine: none (people category)
+  - source: Wikipedia "Hackers" and "Computer security specialists" (real people only)
+  - why: the stories are the point (Captain Crunch whistle, Cuckoo's Egg, NASA via a dial-up); everyday players know three names
+  - risks: the category holds fictional entries (Batman, Iron Man): fictional characters out (they go to item 3); whistleblowers like Snowden need a ruling; companion to pending hacker-group (groups vs people)
+  - calendar: Nov 2 (Morris worm, 1988)
+  - peer-of: —
+  - mined: Hackers · 215 members · head 40009 · covered 5%
+
+- [x] **3. Name a fictional hacker or programmer** · `fictional-hacker` · everyday-computing · entry 1 · ~100 answers
+  - head: Neo, Elliot Alderson, Lisbeth Salander, Zero Cool, Richard Hendricks
+  - tail: Acid Burn → Kevin Flynn → David Lightman → Penelope Garcia → Chloe O'Brian → Felicity Smoak → Dennis Nedry → Gilfoyle → Maurice Moss → Hiro Protagonist → Case → Lex Murphy → Trinity → Abby Sciuto → Harold Finch
+  - Bit Flip: Case (why: Neuromancer's console cowboy, the character the word "cyberspace" was coined around; almost nobody types the 1984 original) · Works on my machine: Hackerman (Kung Fury's joke pick)
+  - source: Wikipedia "Fictional computer scientists", "Fictional hackers"; TV Tropes "Hollywood Hacking" as a cross-check
+  - why: entry-1 pop culture, an everyday-lane prompt with a real deep tail in books and anime
+  - risks: twin edge with pending fictional-computer (machines vs people: AIs like HAL go there); scope of "programmer" (Tony Stark?) needs a rule
+  - calendar: —
+  - peer-of: —
+  - mined: Fictional computer scientists · 62 members · head 41049 · covered 2%
+
+- [x] **4. Name an AI system from 2012 on** · `modern-ai-system` · data-graphics-algorithms · entry 2 · ~150 answers
+  - head: ChatGPT, AlphaGo, Stable Diffusion, DALL-E, Midjourney
+  - tail: AlexNet → DeepDream → AlphaFold → AlphaZero → MuZero → AlphaStar → OpenAI Five → Libratus → Pluribus → Cicero → GPT-3 → BERT → Watson Health → Tay → Sora
+  - Bit Flip: Cicero (why: Meta's Diplomacy bot that ranked in the top 10% by negotiating and bluffing in plain English with humans who didn't know) · Works on my machine: none
+  - source: Wikipedia "Applied machine learning", "Deep learning software", "Large language models" (systems with articles)
+  - why: the natural sequel to classic-ai-program (which stops at 2012); landmarks with match results and scandals
+  - risks: chatbot accepts ChatGPT and Tay (twin edge: say products as chatbots stay valid in both); fast-moving head needs a "has a Wikipedia article" bar
+  - calendar: Mar 9-15 (AlphaGo v Lee Sedol, 2016)
+  - peer-of: classic-ai-program
+  - mined: Applied machine learning · 113 members · head 35799 · covered 18%
+
+- [x] **5. Name a cloud storage or file sync service** · `cloud-storage` · everyday-computing · entry 1 · ~70 answers
+  - head: Dropbox, Google Drive, OneDrive, iCloud, Box
+  - tail: Mega → SugarSync → Syncthing → Nextcloud → ownCloud → Resilio Sync → SpiderOak → Ubuntu One → Wuala → Mozy → Unison → Tresorit → pCloud → Windows Briefcase → Megaupload
+  - Bit Flip: Windows Briefcase (why: Windows 95's sync-a-folder-to-a-floppy icon that sat on every desktop and nobody understood) · Works on my machine: curlftpfs (the HN "you can already build such a system yourself" Dropbox comment)
+  - source: Wikipedia "Data synchronization", "File hosting services", "Comparison of file synchronization software"
+  - why: everyone uses one; the tail is dead startups and the famous HN comment
+  - risks: file-sharing excludes cloud storage (clean split); pending backup-tool overlaps on rsync-like tools; file lockers (Megaupload, RapidShare) need a ruling
+  - calendar: —
+  - peer-of: —
+  - mined: Data synchronization · 87 members · head 4274 · covered 8%
+
+- [x] **6. Name a voice or video calling app** · `video-calling` · everyday-computing · entry 1 · ~80 answers
+  - head: Zoom, Microsoft Teams, Skype, FaceTime, Google Meet
+  - tail: Webex → GoToMeeting → BlueJeans → Jitsi → Whereby → NetMeeting → iChat AV → ooVoo → Ventrilo → TeamSpeak → Mumble → Vonage → Ekiga → Polycom → Tox
+  - Bit Flip: CU-SeeMe (why: Cornell's 1992 grayscale webcam app; carried the first internet TV broadcast and NASA shuttle launches) · Works on my machine: none
+  - source: Wikipedia "Voice over IP", "VoIP software", "Videotelephony"
+  - why: universal head since 2020; tail runs through gaming voice chat and 90s webcam lore
+  - risks: twin edge with instant-messenger (Skype, WhatsApp calls): accept in both, or require calling as the main purpose; hardware (Polycom) needs a rule
+  - calendar: —
+  - peer-of: —
+  - mined: Voice over IP · 209 members · head 14510 · covered 12%
+
+- [x] **7. Name a machine translation system** · `machine-translation` · everyday-computing · entry 1 · ~60 answers
+  - head: Google Translate, DeepL, Babel Fish, Bing Translator, Papago
+  - tail: SYSTRAN → Yandex Translate → PROMT → Reverso → Apertium → Moses → METEO → Babylon → Lingvo → Baidu Translate → Pocket translator → GramTrans → Google Neural Machine Translation → OpenNMT → NLLB
+  - Bit Flip: Georgetown–IBM experiment (why: 1954 demo translated 60 Russian sentences and promised MT in five years; the ALPAC report killed funding a decade later) · Works on my machine: none
+  - source: Wikipedia "Machine translation", "Machine translation software"
+  - why: everyone has used one; the history is a 70-year cautionary tale
+  - risks: tail around 60; overlap with chatbot when LLMs translate (products only)
+  - calendar: Jan 7 (Georgetown–IBM demo, 1954); Sep 30 (International Translation Day)
+  - peer-of: —
+  - mined: Machine translation · 132 members · head 11975 · covered 6%
+
+- [x] **8. Name a law about computers or the internet** · `tech-law` · everyday-computing · entry 2 · ~120 answers
+  - head: GDPR, DMCA, COPPA, HIPAA, Section 230
+  - tail: CFAA → ECPA → CAN-SPAM Act → SOPA → PIPA → CCPA → Digital Markets Act → Digital Services Act → ePrivacy Directive → Investigatory Powers Act → Online Safety Act → KOSA → Patriot Act → Communications Decency Act → TAKE IT DOWN Act
+  - Bit Flip: Computer Misuse Act 1990 (why: passed because two men read Prince Philip's Prestel mailbox and were acquitted, since hacking wasn't yet a crime) · Works on my machine: none
+  - source: Wikipedia "Internet law", "Privacy law", "Computer law" (statutes and directives, any country)
+  - why: entry-2 heads from cookie banners and takedowns; stories in how each law was provoked
+  - risks: companion to pending tech-court-case (statutes vs cases); bills that never passed (SOPA) need an explicit yes; country spread
+  - calendar: May 25 (GDPR in force); Jan 18 (SOPA blackout, 2012)
+  - peer-of: —
+  - mined: Internet law · 83 members · head 2769 · covered 0%
+
+- [x] **9. Name a real robot** · `real-robot` · hardware-security-history · entry 1 · ~150 answers
+  - head: Roomba, ASIMO, Spot, AIBO, Sophia
+  - tail: Shakey → Unimate → Elektro → Kismet → Cog → Genghis → Robonaut → Pepper → Nao → Baxter → PackBot → BigDog → Stanley → Kilobot → Digesting Duck → Silver Swan
+  - Bit Flip: Gakutensoku (why: Japan's first robot, 1928, wrote calligraphy with a moving face; lost while touring Germany) · Works on my machine: The Mechanical Turk (the joke: the 1770 chess robot was a man in a box)
+  - source: Wikipedia "Historical robots", "Robots" (named individual robots and robot models)
+  - why: entry-1 head from vacuums and viral videos; tail runs from 18th-century automata to DARPA
+  - risks: (not mined at the broad level: "Historical robots" is the mined seed); scope of rovers and drones (Curiosity, Predator) needs a rule; fictional robots out (pending fictional-computer)
+  - calendar: —
+  - peer-of: —
+  - mined: Historical robots · 44 members · head 2730 · covered 5%
+
+- [x] **10. Name a darknet market or dark web site** · `darknet-site` · hardware-security-history · entry 2 · ~70 answers
+  - head: Silk Road, AlphaBay, The Hidden Wiki, Dream Market, Hydra
+  - tail: Agora → Evolution → Sheep Marketplace → Black Market Reloaded → Silk Road 2.0 → Atlantis → Wall Street Market → Empire Market → DarkMarket → Playpen → Utopia → Valhalla → Abraxas → Hansa → Freedom Hosting
+  - Bit Flip: Hansa (why: Dutch police secretly ran it for a month after AlphaBay fell and logged the refugees) · Works on my machine: Facebook's .onion (the insider pick: facebookcorewwwi.onion)
+  - source: Wikipedia "Dark web", "Darknet markets"
+  - why: heists, exit scams and Ross Ulbricht; a tail of storied busts
+  - risks: dark subject for a daily game (owner call); forums vs markets scope; network names (Tor, I2P) are a different kind and go out
+  - calendar: Oct 2 (Silk Road seized, 2013)
+  - peer-of: —
+  - mined: Dark web · 157 members · head 123528 · covered 11%
+
+- [x] **11. Name an AI researcher** · `ai-researcher` · data-graphics-algorithms · entry 2 · ~300 answers
+  - head: Geoffrey Hinton, Yann LeCun, Andrew Ng, Fei-Fei Li, Demis Hassabis
+  - tail: Yoshua Bengio → Ilya Sutskever → Marvin Minsky → John McCarthy → Frank Rosenblatt → Judea Pearl → Jürgen Schmidhuber → Sepp Hochreiter → Richard Sutton → Rodney Brooks → Joseph Weizenbaum → Cynthia Breazeal → Andrej Karpathy → Alex Krizhevsky → Kaiming He
+  - Bit Flip: Walter Pitts (why: homeless teenage runaway who co-wrote the 1943 neuron paper and later burned his work) · Works on my machine: none (people category)
+  - source: Wikipedia "Artificial intelligence researchers", "Computer vision researchers"
+  - why: names in the news, a deep historical tail back to Dartmouth
+  - risks: overlap with turing-award-winner (Hinton, LeCun, Bengio, Pearl, Minsky); influencers and executives need an "authored research" rule
+  - calendar: Aug 31 (Dartmouth AI proposal, 1955)
+  - peer-of: —
+  - mined: Artificial intelligence researchers · 883 members · head 44982 · covered 6%
+
+- [x] **12. Name a cryptographer** · `cryptographer` · hardware-security-history · entry 3 · ~200 answers
+  - head: Alan Turing, Whitfield Diffie, Ron Rivest, Bruce Schneier, Claude Shannon
+  - tail: Martin Hellman → Adi Shamir → Ralph Merkle → Phil Zimmermann → David Chaum → Daniel J. Bernstein → Hal Finney → Joan Clarke → Elizebeth Friedman → William Friedman → Marian Rejewski → Agnes Meyer Driscoll → Moxie Marlinspike → Satoshi Nakamoto → James Ellis
+  - Bit Flip: Clifford Cocks (why: invented RSA at GCHQ in 1973; it stayed classified for 24 years) · Works on my machine: none (people category)
+  - source: Wikipedia "Cryptographers", "Cypherpunks", Bletchley Park staff lists
+  - why: from Bletchley to cypherpunks; most tail names carry a story
+  - risks: the category contains the Zodiac Killer, Poe and Jefferson: need a "designed or broke ciphers as notable work" rule; overlap with turing-award-winner (RSA, Diffie–Hellman)
+  - calendar: —
+  - peer-of: —
+  - mined: Cryptographers · 280 members · head 72044 · covered 5%
+
+- [x] **13. Name a hacker movie or TV show** · `hacker-film` · everyday-computing · entry 1 · ~80 answers
+  - head: The Matrix, Hackers, WarGames, Mr. Robot, The Social Network
+  - tail: Sneakers → Tron → The Net → Swordfish → Blackhat → Who Am I → Person of Interest → Halt and Catch Fire → Silicon Valley → The IT Crowd → Takedown → Pirates of Silicon Valley → Antitrust → Ghost in the Shell → Snowden
+  - Bit Flip: 23 (why: 1998 German film about Karl Koch, the Hanover hacker who sold to the KGB and died in a forest) · Works on my machine: Swordfish (the joke pick for the worst hacking scene)
+  - source: Wikipedia "Films about computer hacking", "Hacking (computer security)" members that are films and series
+  - why: entry 1, perfect for the everyday lane; "bad hacking scene" lore
+  - risks: (not mined: points from the mined "Hacking (computer security)", which lists Office Space and Person of Interest); scope of "about hacking vs about tech" (The Social Network) needs a rule
+  - calendar: Jun 3 (WarGames release, 1983)
+  - peer-of: —
+  - mined: Hacking (computer security) · 508 members · head 68346 · covered 8% (not mined as this kind)
+
+- [x] **14. Name a math program or computer algebra system** · `math-software` · data-graphics-algorithms · entry 2 · ~100 answers
+  - head: MATLAB, Mathematica, Wolfram Alpha, Desmos, GeoGebra
+  - tail: Maple → Maxima → SageMath → Derive → Reduce → Axiom → MuPAD → Magma → GAP → PARI/GP → SymPy → GNU Octave → Scilab → Cabri Geometry → Mathcad
+  - Bit Flip: Macsyma (why: MIT 1968, one of the first big Lisp programs; its descendant Maxima still runs) · Works on my machine: none
+  - source: Wikipedia "Computer algebra systems", "Mathematical software", "Educational math software"
+  - why: students know three; tail is a history of symbolic computing
+  - risks: covered 27%; overlap with pending stats-software (MATLAB, R) and programming-language (Julia, Wolfram Language); proof assistants out
+  - calendar: Mar 14 (Pi Day)
+  - peer-of: —
+  - mined: Computer algebra · 112 members · head 4636 · covered 27%
+
+- [x] **15. Name a TV streaming box or media player device** · `streaming-device` · everyday-computing · entry 1 · ~60 answers
+  - head: Roku, Apple TV, Chromecast, Fire TV Stick, Nvidia Shield
+  - tail: TiVo → Slingbox → Boxee Box → Google TV → WD TV → MSN TV → ReplayTV → Moxi → Vudu → Logitech Revue → Sezmi → Kaleidescape → Xiaomi Mi Box → Netflix Player by Roku → Popcorn Hour
+  - Bit Flip: Nexus Q (why: Google's $299 sphere that streamed only from Google; cancelled after preview and given free to everyone who preordered) · Works on my machine: none
+  - source: Wikipedia "Information appliances", "Digital media players", "Smart TV platforms"
+  - why: in every living room; the tail is a graveyard of startups
+  - risks: (narrowed from a broad mined category); DVRs and smart-TV OSes need a scope rule; overlap with portable-media-player is small
+  - calendar: —
+  - peer-of: —
+  - mined: Information appliances · 379 members · head 31945 · covered 8%
+
+- [x] **16. Name a unit of information** · `information-unit` · everyday-computing · entry 1 · ~50 answers
+  - head: bit, byte, kilobyte, megabyte, gigabyte
+  - tail: terabyte → nibble → octet → word → kibibyte → mebibyte → yottabyte → shannon → nat → hartley → qubit → trit → qutrit → crumb → deciban
+  - Bit Flip: ban (why: Turing's unit, named after Banbury where the Bletchley sheets were printed; Banburismus weighed Enigma guesses in decibans) · Works on my machine: quettabyte (the show-off pick: the SI prefix added in 2022)
+  - source: Wikipedia "Units of information"
+  - why: entry-1 head for literally anyone, with a nerdy tail
+  - risks: tail thin unless prefixes count separately; rates (Mbps) and file sizes out
+  - calendar: Nov 18 (ronna- and quetta- adopted, 2022)
+  - peer-of: —
+  - mined: Units of information · 49 members · head 7932 · covered 6%
+
+- [x] **17. Name a Soviet or Eastern Bloc computer** · `soviet-computer` · hardware-security-history · entry 4 · ~100 answers
+  - head: Elektronika 60, BESM, Elbrus, Setun, MESM
+  - tail: Ural → Strela → Minsk → Nairi → ES EVM → SM EVM → Agat → Pravetz 82 → Robotron KC 85 → Elektronika BK-0010 → Mikrosha → Vector-06C → Korvet → Didaktik → MIR
+  - Bit Flip: Setun (why: Moscow State's 1958 ternary computer, the only balanced-ternary machine built in series) · Works on my machine: none
+  - source: Wikipedia "Computing in the Soviet Union", "Soviet computer systems", "Computers in Eastern Bloc"
+  - why: platform balance (the bank is DEC/IBM/Intel-heavy); Tetris was born on an Elektronika 60
+  - risks: head is thin (entry 4); ZX Spectrum clones are many and need a rule
+  - calendar: Jun 6 (Tetris, 1984)
+  - peer-of: dec-computer, home-computer-1980s
+  - mined: Computing in the Soviet Union · 137 members · head 1945 · covered 24%
+
+- [x] **18. Name a computer graphics pioneer** · `graphics-pioneer` · data-graphics-algorithms · entry 3 · ~120 answers
+  - head: Ed Catmull, Ivan Sutherland, John Carmack, Bui Tuong Phong, Pierre Bézier
+  - tail: Henri Gouraud → Jim Blinn → Jack Bresenham → Ken Perlin → Turner Whitted → Jim Kajiya → Loren Carpenter → Alvy Ray Smith → Pat Hanrahan → Paul Debevec → Jim Clark → Lance Williams → Frank Crow → Robert Cook
+  - Bit Flip: Martin Newell (why: modelled the Utah teapot from his wife's tea set) · Works on my machine: none (people category)
+  - source: Wikipedia "Computer graphics professionals", SIGGRAPH Coons and Achievement award lists
+  - why: players know the names from techniques (Phong, Gouraud, Bézier, Perlin) and discover they were people
+  - risks: category mixes animators and execs (Don Bluth, Jensen Huang): need a "made techniques, hardware or landmark CGI" rule; overlap shading-technique by name
+  - calendar: —
+  - peer-of: —
+  - mined: Computer graphics professionals · 221 members · head 24199 · covered 5%
+
+- [x] **19. Name a W3C standard** · `w3c-standard` · languages-tools · entry 2 · ~150 answers
+  - head: HTML, CSS, XML, SVG, WCAG
+  - tail: XSLT → XPath → SMIL → MathML → RDF → OWL → SPARQL → WebAssembly → WebRTC → WebAuthn → PNG → XForms → VoiceXML → XHTML 2.0 → PICS
+  - Bit Flip: P3P (why: privacy-policy headers IE6 enforced; sites shipped fake ones, Google's said "This is not a P3P policy!") · Works on my machine: none
+  - source: W3C Technical Reports index (Recommendations and Notes), Wikipedia "World Wide Web Consortium standards"
+  - why: clean registry, entry-2 head, a tail of failed futures (XHTML 2, PICS)
+  - risks: overlap with markup-language (HTML, XML, SVG) and pending web-api/css-property; specs vs versions
+  - calendar: Oct 1 (W3C founded, 1994)
+  - peer-of: —
+  - mined: World Wide Web Consortium · 288 members · head 46109 · covered 17%
+
+- [x] **20. Name a video game programmer** · `game-programmer` · languages-tools · entry 2 · ~120 answers
+  - head: John Carmack, John Romero, Sid Meier, Markus Persson, Toby Fox
+  - tail: Chris Sawyer → Jordan Mechner → Rebecca Heineman → Danielle Bunten Berry → Jeff Minter → David Braben → Ian Bell → Tim Sweeney → Michael Abrash → Ken Silverman → Eric Barone → Lucas Pope → Jonathan Blow → Al Lowe → Minh Le
+  - Bit Flip: Warren Robinett (why: hid his name in Atari's Adventure because Atari credited nobody, the first famous Easter egg) · Works on my machine: none (people category)
+  - source: Wikipedia "Video game programmers", "Video game developers" (programmer role)
+  - why: gamers enter the head; tail stories (RollerCoaster Tycoon in assembly, Elite in 22 KB)
+  - risks: mined category is thin (58), needs the broader developers list; designers who didn't program (Miyamoto, Kojima) out
+  - calendar: —
+  - peer-of: —
+  - mined: Video game programmers · 58 members · head 3416 · covered 3%
+
+- [x] **21. Name a free or open-source software developer** · `open-source-developer` · languages-tools · entry 3 · ~200 answers
+  - head: Linus Torvalds, Richard Stallman, Guido van Rossum, Rasmus Lerdorf, Theo de Raadt
+  - tail: Ian Murdock → Patrick Volkerding → Miguel de Icaza → Bram Moolenaar → Daniel Stenberg → Fabrice Bellard → Matt Mullenweg → Lennart Poettering → Alan Cox → Andrew Tridgell → Eric S. Raymond → Larry Wall → Drew DeVault → Werner Koch → Terry A. Davis
+  - Bit Flip: Werner Koch (why: maintained GnuPG nearly alone and almost quit for lack of money until a 2015 article raised funds overnight) · Works on my machine: none (people category)
+  - source: Wikipedia "Free software programmers"
+  - why: names behind tools everyone runs; xkcd 2347 in person form
+  - risks: overlap with language-designer (van Rossum, Wall, Lerdorf) and item 22; "developer" vs "advocate" (ESR) needs a rule
+  - calendar: Aug 25 (Linux announced, 1991)
+  - peer-of: —
+  - mined: Free software programmers · 294 members · head 18866 · covered 9%
+
+- [x] **22. Name a volunteer computing project** · `volunteer-computing` · everyday-computing · entry 2 · ~60 answers
+  - head: SETI@home, Folding@home, BOINC, Great Internet Mersenne Prime Search, Rosetta@home
+  - tail: distributed.net → Einstein@Home → World Community Grid → climateprediction.net → MilkyWay@home → PrimeGrid → LHC@home → Asteroids@home → Collatz Conjecture → GPUGRID → Quake-Catcher Network → Cosmology@Home → Gridcoin → SZTAKI Desktop Grid → MalariaControl.net
+  - Bit Flip: distributed.net (why: its volunteers and EFF's Deep Crack broke the DES challenge in 22 hours in 1999, ending DES) · Works on my machine: none
+  - source: Wikipedia "Volunteer computing", BOINC project list
+  - why: the screensaver era; GIMPS still finds the largest known primes
+  - risks: (not mined: points from the mined "Crowdsourcing"); overlap with pending screensaver (SETI@home); human crowdsourcing (Zooniverse, Foldit) needs a rule
+  - calendar: May 17 (SETI@home launch, 1999)
+  - peer-of: —
+  - mined: Crowdsourcing · 541 members · head 43065 · covered 8% (not mined as this kind)
+
+- [ ] **23. Name an undeciphered code or text** · `undeciphered-code` · hardware-security-history · entry 2 · ~45 answers
+  - head: Voynich manuscript, Zodiac cipher, Kryptos, Beale ciphers, Linear A
+  - tail: Dorabella cipher → Phaistos Disc → Rongorongo → Codex Seraphinianus → Tamam Shud → D'Agapeyeff cipher → Shugborough inscription → Rohonc Codex → Chaocipher → Copiale cipher → Voynich → Indus script → Ricky McCormick's notes → Cicada 3301
+  - Bit Flip: Copiale cipher (why: an 18th-century secret society's book cracked in 2011 with machine-translation tools) · Works on my machine: none
+  - source: Wikipedia "Undeciphered historical codes and ciphers"
+  - why: mysteries with Reddit-scale lore, entry 2
+  - risks: twin edge with historical-cipher (systems vs texts); "undeciphered" goes stale when solved (Z340, 2020); scripts (Linear A) need a ruling; tail ~45
+  - calendar: —
+  - peer-of: —
+  - mined: Undeciphered historical codes and ciphers · 38 members · head 19877 · covered 0%
+
+- [ ] **24. Name a cellular automaton** · `cellular-automaton` · data-graphics-algorithms · entry 3 · ~60 answers
+  - head: Game of Life, Rule 110, Rule 30, Langton's ant, Wireworld
+  - tail: Brian's Brain → Seeds → HighLife → Day and Night → Codd's cellular automaton → von Neumann universal constructor → Langton's loops → Lenia → Rule 90 → Critters → Turmite → Larger than Life → Nobili → SmoothLife
+  - Bit Flip: Codd's cellular automaton (why: E. F. Codd built an 8-state self-replicator before he invented the relational model) · Works on my machine: none
+  - source: Wikipedia "Cellular automata", "Cellular automaton rules", LifeWiki rule list
+  - why: visual, nerdy, Wolfram's Rule 30 random number story
+  - risks: theory-leaning (bank is heavy here); twin edge with pending game-of-life-pattern; category holds people (Wolfram, Ulam); covered 25%
+  - calendar: Oct 1970 (Gardner's Life column)
+  - peer-of: —
+  - mined: Cellular automata · 161 members · head 13218 · covered 25%
+
+- [ ] **25. Name an artificial life simulation** · `artificial-life` · data-graphics-algorithms · entry 3 · ~50 answers
+  - head: Creatures, Boids, Spore, Conway's Game of Life, SimLife
+  - tail: Tierra → Avida → Polyworld → Framsticks → Darwinbots → Biomorphs → Core War → Evolve → Lenia → Ecosim → Species: Artificial Life, Real Evolution → The Bibites → Primordial Life
+  - Bit Flip: Tierra (why: Tom Ray's 1991 digital soup where parasites evolved unprogrammed) · Works on my machine: none
+  - source: Wikipedia "Artificial life", "Evolutionary computation" (named systems only)
+  - why: games and research overlap; good stories
+  - risks: scope fuzz (concepts like gray goo in the category); overlap with item 24 and game-ai-technique
+  - calendar: —
+  - peer-of: —
+  - mined: Artificial life · 138 members · head 14170 · covered 6%
+
+- [ ] **26. Name a kernel developer** · `kernel-developer` · os-systems · entry 4 · ~60 answers
+  - head: Linus Torvalds, Ken Thompson, Andrew S. Tanenbaum, Dave Cutler, Greg Kroah-Hartman
+  - tail: Avie Tevanian → Theo de Raadt → Hans Reiser → Andy Hertzfeld → Alan Cox → Ingo Molnár → Con Kolivas → Jordan Hubbard → Bill Jolitz → Lynne Jolitz → Matthew Dillon → Richard Rashid → Jochen Liedtke → Robert Love
+  - Bit Flip: Con Kolivas (why: anaesthetist who wrote Linux schedulers in his spare time and quit after his work was rejected) · Works on my machine: none
+  - source: Wikipedia "Kernel programmers"
+  - why: platform spread (Cutler's NT, Mach, BSD, L4)
+  - risks: thin head beyond Torvalds; heavy overlap with item 21
+  - calendar: —
+  - peer-of: —
+  - mined: Kernel programmers · 59 members · head 3995 · covered 14%
+
+- [ ] **27. Name a computer science award** · `cs-award` · hardware-security-history · entry 3 · ~60 answers
+  - head: Turing Award, Gödel Prize, Knuth Prize, Loebner Prize, Hutter Prize
+  - tail: Dijkstra Prize → Grace Murray Hopper Award → IEEE John von Neumann Medal → Nevanlinna Prize → Kyoto Prize → Pwnie Awards → Millennium Technology Prize → ACM Prize in Computing → Lovelace Medal → Emanuel R. Piore Award → Eckert–Mauchly Award → Gordon Bell Prize → Japan Prize → Draper Prize
+  - Bit Flip: Loebner Prize bronze medal for "most human" (why: the annual Turing-test contest whose judges once picked a human as a computer) · Works on my machine: none
+  - source: Wikipedia "Computer science awards"
+  - why: a twin-free complement to turing-award-winner
+  - risks: thin head; category includes people (laureates)
+  - calendar: Mar (Turing Award announcement)
+  - peer-of: —
+  - mined: Computer science awards · 126 members · head 1469 · covered 7%
+
+- [ ] **28. Name a transit card or contactless smart card** · `smart-card` · everyday-computing · entry 1 · ~100 answers
+  - head: Oyster card, Octopus card, Suica, SIM card, Clipper card
+  - tail: Opal → Presto → Navigo → OV-chipkaart → EZ-Link → T-money → Myki → Charlie Card → Leap card → MIFARE → FeliCa → Java Card → Common Access Card → eSIM → EMV
+  - Bit Flip: Octopus card (why: Hong Kong's 1997 card, the world's first contactless stored-value transit card) · Works on my machine: none
+  - source: Wikipedia "Smart cards", "Contactless smart cards", "List of smart cards"
+  - why: travel-collector fun; MIFARE Classic crack story
+  - risks: transit trivia more than computing; card brands vs chip platforms mixed; overlap payment-system (EMV)
+  - calendar: —
+  - peer-of: —
+  - mined: Smart cards · 207 members · head 8242 · covered 9%
+
+- [ ] **29. Name a mechanical calculating aid** · `calculating-aid` · hardware-security-history · entry 2 · ~70 answers
+  - head: abacus, slide rule, Napier's bones, Pascaline, Difference Engine
+  - tail: Curta → Arithmometer → Comptometer → Antikythera mechanism → nomogram → planimeter → quipu → sector → Stepped reckoner → Millionaire calculator → Addiator → sectograph → Genaille–Lucas rulers → Leibniz wheel
+  - Bit Flip: Curta (why: designed by Curt Herzstark in Buchenwald, the "pepper grinder" rally drivers used until the 1970s) · Works on my machine: fingers (the joke pick)
+  - source: Wikipedia "Mathematical tools", "Mechanical calculators"
+  - why: storied pre-electronic tail, entry 2
+  - risks: twin of pending calculator if that accepts mechanical calculators; ask before building
+  - calendar: —
+  - peer-of: —
+  - mined: Mathematical tools · 135 members · head 6109 · covered 14%
+
+- [ ] **30. Name a minicomputer** · `minicomputer` · hardware-security-history · entry 4 · ~120 answers
+  - head: PDP-11, PDP-8, VAX, Data General Nova, AS/400
+  - tail: HP 3000 → Wang VS → Prime 50 → Interdata 7/32 → Eclipse MV/8000 → IBM System/3 → Honeywell 316 → SDS 940 → CDC 160 → Norsk Data Nord → Perkin-Elmer 3200 → TI-990 → ICL 2900 → Tandem NonStop → Elektronika 60
+  - Bit Flip: Honeywell 316 (why: the "Kitchen Computer" sold in a 1969 Neiman Marcus catalogue for recipes; none sold) · Works on my machine: none
+  - source: Wikipedia "Minicomputers"
+  - why: platform balance beyond DEC
+  - risks: twin of dec-computer for its whole head; covered 29%; would need "not DEC" which reads oddly
+  - calendar: —
+  - peer-of: dec-computer
+  - mined: Minicomputers · 220 members · head 4842 · covered 29%
+
+- [ ] **31. Name a job scheduler or workload manager** · `job-scheduler` · os-systems · entry 3 · ~50 answers
+  - head: cron, Kubernetes CronJob, Windows Task Scheduler, Apache Airflow, Slurm
+  - tail: at → anacron → systemd timers → PBS → LSF → HTCondor → Nomad → Quartz → Control-M → Oozie → Grid Engine → Mesos → Luigi → Dagster → JCL
+  - Bit Flip: Control-M (why: the mainframe batch scheduler most banks still run nightly, from 1987) · Works on my machine: a while-sleep loop in screen (joke pick)
+  - source: Wikipedia "Job scheduling", "Job scheduler" comparison
+  - why: cross-platform peer (Windows, mainframe, HPC, cloud) to the Linux-only trench
+  - risks: overlap with systemd-directive, kubernetes-resource-kind, unix-daemon (cron); workflow engines vs schedulers fuzz
+  - calendar: —
+  - peer-of: systemd-directive
+  - mined: Job scheduling · 68 members · head 4266 · covered 19%
+
+- [ ] **32. Name an RPC framework or protocol** · `rpc-framework` · languages-tools · entry 3 · ~50 answers
+  - head: gRPC, SOAP, JSON-RPC, CORBA, Java RMI
+  - tail: XML-RPC → Apache Thrift → DCOM → .NET Remoting → WCF → Cap'n Proto → ONC RPC → DCE/RPC → D-Bus → Avro RPC → Finagle → tRPC → Twirp → ZeroC Ice → MSRPC
+  - Bit Flip: ONC RPC (why: Sun's 1980s RPC under NFS, still answering on port 111) · Works on my machine: HTTP POST (the joke pick)
+  - source: Wikipedia "Middleware", "Remote procedure call" implementations
+  - why: platform spread (.NET, Java, Sun, Microsoft)
+  - risks: overlap with pending message-broker, serialization-format, network-protocol
+  - calendar: —
+  - peer-of: —
+  - mined: Middleware · 138 members · head 5027 · covered 22%
+
+- [ ] **33. Name a large language model** · `llm` · data-graphics-algorithms · entry 2 · ~120 answers
+  - head: GPT-4, Claude, Gemini, LLaMA, Mistral
+  - tail: BERT → GPT-2 → GPT-3 → BLOOM → Falcon → Qwen → DeepSeek → Grok → PaLM → Chinchilla → T5 → OPT → Phi → Gemma → Megatron-Turing NLG
+  - Bit Flip: GPT-2 (why: OpenAI first withheld it in 2019 as "too dangerous to release") · Works on my machine: none
+  - source: Wikipedia "Natural language generation", "Large language models"
+  - why: current and hot
+  - risks: chatbot already accepts model names as aliases (near twin); fluctuates like the rejected cryptocurrency category
+  - calendar: Nov 30 (ChatGPT, 2022)
+  - peer-of: —
+  - mined: Natural language generation · 136 members · head 51451 · covered 18%
+
+- [ ] **34. Name a Flash cartoon or web animation** · `web-animation` · everyday-computing · entry 2 · ~60 answers
+  - head: Homestar Runner, Salad Fingers, Happy Tree Friends, Charlie the Unicorn, Hazbin Hotel
+  - tail: Weebl and Bob → Badger Badger Badger → Llamas with Hats → Asdfmovie → Making Fiends → Joe Cartoon → Animator vs. Animation → Xiao Xiao → Eddsworld → Strindberg and Helium → Zombo.com → Peanut Butter Jelly Time → End of Ze World → Dumb Ways to Die
+  - Bit Flip: Xiao Xiao (why: stick-figure fights that seeded Newgrounds' animation culture and Animator vs. Animation) · Works on my machine: none
+  - source: Wikipedia "Web animation", "Flash cartoons"
+  - why: nostalgic entry-2 culture for the everyday lane
+  - risks: mined category is mostly studios (Pixar, Don Bluth): needs a narrower source; overlap with pending browser-game (Newgrounds); thin sourcing
+  - calendar: Dec 31 (Flash end of life, 2020)
+  - peer-of: —
+  - mined: Web animation · 162 members · head 32893 · covered 2%
+
+- [ ] **35. Name a dot-com bubble company** · `dot-com-company` · everyday-computing · entry 2 · ~60 answers
+  - head: Pets.com, Webvan, Netscape, GeoCities, AOL
+  - tail: Boo.com → eToys → Kozmo.com → theGlobe.com → Excite@Home → Broadcast.com → Flooz → Beenz → iVillage → MicroStrategy → Global Crossing → Kibu → drkoop.com → Razorfish → Value America
+  - Bit Flip: Flooz (why: Whoopi Goldberg's online currency, used by Russian fraudsters to launder stolen cards before it folded) · Works on my machine: none
+  - source: Wikipedia "Dot-com bubble" companies, "E-commerce" defunct members
+  - why: storied failures, calendar hook
+  - risks: (not mined as this kind: points from "E-commerce"); business more than computing; overlap with social-network and search-engine
+  - calendar: Mar 10 (NASDAQ peak, 2000)
+  - peer-of: —
+  - mined: E-commerce · 750 members · head 50986 · covered 12% (not mined as this kind)
+
+- [ ] **36. Name a quantum computing researcher** · `quantum-researcher` · data-graphics-algorithms · entry 4 · ~80 answers
+  - head: Peter Shor, David Deutsch, Richard Feynman, Lov Grover, Scott Aaronson
+  - tail: Charles Bennett → Gilles Brassard → Alexei Kitaev → John Preskill → Michel Devoret → Seth Lloyd → Umesh Vazirani → Ignacio Cirac → Peter Zoller → Artur Ekert → Juan Maldacena → Michelle Simmons → Raymond Laflamme → Daniel Gottesman
+  - Bit Flip: Stephen Wiesner (why: invented quantum money in the late 1960s; rejected by journals, published 13 years later, then left science to farm) · Works on my machine: none
+  - source: Wikipedia "Quantum information scientists"
+  - why: complements quantum-algorithm
+  - risks: theory-heavy; thin head
+  - calendar: Apr 14 (World Quantum Day)
+  - peer-of: —
+  - mined: Quantum information scientists · 93 members · head 2604 · covered 5%
+
+- [ ] **37. Name a web pioneer** · `web-pioneer` · languages-tools · entry 3 · ~80 answers
+  - head: Tim Berners-Lee, Marc Andreessen, Brendan Eich, Rasmus Lerdorf, David Heinemeier Hansson
+  - tail: Robert Cailliau → John Resig → Ian Hickson → Håkon Wium Lie → Bert Bos → Jeffrey Zeldman → Eric Meyer → Ted Nelson → Lou Montulli → Jon Postel → Douglas Crockford → Aaron Swartz → Steve Huffman → David Filo
+  - Bit Flip: Lou Montulli (why: invented the cookie and the blink tag at Netscape, and wrote Lynx) · Works on my machine: none
+  - source: Wikipedia "Web developers"
+  - why: names behind daily web tech
+  - risks: overlap with language-designer and item 21; category includes founders (Brin, Huffman)
+  - calendar: Aug 6 (first website, 1991)
+  - peer-of: —
+  - mined: Web developers · 84 members · head 14549 · covered 6%
+
+- [ ] **38. Name an optimization solver** · `optimization-solver` · data-graphics-algorithms · entry 4 · ~50 answers
+  - head: CPLEX, Gurobi, Excel Solver, GLPK, OR-Tools
+  - tail: SCIP → IPOPT → MOSEK → FICO Xpress → Knitro → CVXPY → CBC → HiGHS → BARON → SNOPT → MINOS → lp_solve → AMPL → GAMS → JuMP
+  - Bit Flip: MINOS (why: Stanford's 1970s Fortran solver still embedded in modern modelling tools) · Works on my machine: Excel Solver (the joke pick)
+  - source: Wikipedia "Mathematical optimization software"
+  - why: applied, clean list
+  - risks: thin head; covered 29% (overlap with stats-software and math-software, item 14)
+  - calendar: —
+  - peer-of: —
+  - mined: Mathematical optimization software · 78 members · head 1929 · covered 29%
+
+## Dropped
+
+- Computer programmers (639): superset of every people category, live and proposed; split into items 2, 20, 21, 26, 37.
+- Software engineers (180): mixes fictional characters with pioneers; twin of the people items and language-designer.
+- Computer scientists (465): too broad; overlaps turing-award-winner and the pioneer categories.
+- Theoretical computer scientists (557): theory is saturated; overlaps turing-award-winner.
+- Women computer scientists (133): twin of live woman-in-computing.
+- Researchers in distributed computing (86): thin head; overlaps turing-award-winner.
+- IBM Research computer scientists (65): employer, not a kind.
+- Database researchers (77): thin head (Codd, Stonebraker, Gray), overlaps turing-award-winner.
+- Computer security specialists (487): folded into item 2.
+- Writers about computer security (76): thin, not a playable kind.
+- Cypherpunks (51): folded into item 12.
+- Computer vision researchers (129): folded into item 11.
+- Researchers of artificial life (51): thin; see item 25.
+- Graph theorists (243): theory saturated; head beyond Erdős/Euler too thin.
+- Soviet computer scientists (48): thin; machines are item 17.
+- Hacking (computer security) (508): too broad as a kind; mined for item 13.
+- WikiLeaks (96): one organisation's article cluster, not a kind.
+- Hacker groups (196): pending hacker-group.
+- Computer security software (894): too broad; antivirus, password-manager, firewall, VPN already pending.
+- Internet privacy (442): broad grab-bag.
+- Privacy law (309): folded into item 8.
+- Disclosure (106): not computing (Watergate, Pentagon Papers).
+- Computer security (1342): too broad.
+- Information privacy (336): broad grab-bag.
+- Database security (57): mis-categorised leaks; pending data-breach.
+- Data brokers (53): thin head, business not computing.
+- Computer surveillance (102): twin of live sigint-codename and malware-family (Pegasus).
+- Information appliances (379): too broad; narrowed into item 15.
+- Computing-related controversies (291): not a kind.
+- Data breaches (156): pending data-breach.
+- Personal computers (435): twin of home-computer-1980s, apple-macintosh-model, pending laptop and ibm-computer.
+- Data journalism (88): not computing.
+- Service-oriented (business computing) (417): Google-product grab-bag; pending killed-by-google.
+- Artificial intelligence controversies (164): not a kind.
+- Digital humanities (250): not a playable kind.
+- Internet governance (248): twin of live top-level-domain.
+- Sexuality and computing (98): not suitable.
+- Personal computing (219): broad grab-bag.
+- Social information processing (1126): twin of social-network and wiki.
+- Electronic games (180): twin of video-game-console and game categories.
+- Computing culture (1105): too broad.
+- Internet culture (1613): too broad (memes would hit the rejected jargon/definitions problem).
+- Fictional computers (109): pending fictional-computer.
+- Computer jargon (232): rejected before ("definitions are hard").
+- Programming contests (132): twin of live programming-contest.
+- Computer science competitions (112): twin of live programming-contest.
+- Copyright enforcement (41): thin; overlaps copy-protection and pending tech-court-case.
+- Programming games (41): pending programming-game.
+- Computer hardware tuning (40): thin grab-bag (tools, ACPI, TDP).
+- Computer programming folklore (30): rejected before (programmer folklore).
+- Bletchley Park (240): people and places; folded into item 12.
+- National Security Agency (261): twin of live sigint-codename; not a kind.
+- Venona project (118): espionage history, not computing.
+- Blockchains (213): cryptocurrency rejected before ("fluctuates too much").
+- Applications of cryptography (495): grab-bag.
+- Elliptic curve cryptography (89): twin of live elliptic-curve.
+- United States Army Signals Intelligence Service (56): people, mostly not computing.
+- GCHQ (89): twin of live sigint-codename.
+- Cryptographic hardware (156): mixed (Enigma, TPM, SIM); Enigma side twins historical-cipher.
+- Public-key cryptography (210): public-key-encryption-scheme retired; theory saturated.
+- Asymmetric-key algorithms (72): same as above; post-quantum-signature-scheme live.
+- National cyber security centres (30): thin, agency trivia.
+- Encryption devices (101): cipher machines; live historical-cipher accepts mechanical ciphers (twin), covered 28%.
+- Resource Description Framework (57): thin standards cluster; RDF/OWL/SPARQL folded into item 19.
+- Impact of events on the video game industry (71): not a kind.
+- Legacy systems (391): not a kind ("legacy" is a judgement).
+- Information Age (793): too broad.
+- Singularitarianism (41): ideology, not computing.
+- Gesture recognition (62): pending console-accessory covers Kinect/Wii Remote.
+- Human computers (45): twin of woman-in-computing for its whole head.
+- Early British computers (54): twin of pending computer-pre-1960.
+- Unit record equipment (40): thin; overlaps pending ibm-computer.
+- Soviet computer systems (53): folded into item 17.
+- Information geometry (38): pending distance-measure.
+- Computational physics (574): broad, mostly physics.
+- Quantum information science (435): broad; quantum-algorithm live.
+- Tag variants (82): misclassified (playground games).
+- Computational statistics (441): broad grab-bag.
+- Computer arithmetic algorithms (44): live multiplication-algorithm and numerical categories cover it.
+- Logic gates (52): logic-gate retired.
+- Evolutionary computation (103): folded into item 25.
+- Automated theorem proving (72): covered 25%; theory saturated (proof-system, formal-logic).
+- Fair division protocols (53): voting maths, not computing.
+- Video game console clones (31): thin; cheat devices overlap console-accessory.
+- Online-only retailers of video games (79): pending app-store.
+- Archaeological corpora (315): misclassified (Dead Sea Scrolls).
+- New media art (467): not a kind.
+- Cartography (1360): map-projection retired; map-software live.
+- Bioinformatics (1360): broad; pending bioinformatics-tool.
+- Avionics (373): defence hardware, not playable.
+- Nuclear command and control (135): not computing.
+- Enterprise architecture (445): grab-bag.
+- Computational biology (461): broad; pending bioinformatics-tool.
+- Cyberwarfare (1171): grab-bag of conspiracies; malware-family live.
+- Online banks (79): twin of payment-system; regional, fluctuates.
+- Data centers (124): head too thin to name three.
+- Bioinformatics software (237): pending bioinformatics-tool.
+- 5G (telecommunication) (30): pending mobile-network-standard.
+- 3D imaging (419): grab-bag.
+- Computer-aided design (481): live cad-software.
+- Rankings (226): misclassified.
+- Raster graphics editors (141): "image editor" rejected before (too little tail).
+- Image processing software (337): twin of game-engine, pending 3d-modeling-software.
+- Artificial intelligence (1533): too broad; see items 4, 11.
+- Natural language processing (767): broad; see items 7, 33.
+- Virtual reality (610): live xr-headset.
+- Computer vision software (122): thin head.
+- Biometrics (260): about ten modalities, no tail.
+- Computer graphics (1870): too broad.
+- Browser games (790): pending browser-game.
+- Crowdsourcing (541): too broad as a kind; mined for item 22.
+- Online advertising services and affiliate networks (128): not computing.
+- Web services (551): too broad.
+- Email (612): pending email-client.
+- Web browsers (750): live web-browser.
+- Web applications (551): too broad.
+- Mashup songs (100): misclassified.
+- Wikis (211): live wiki.
+- Email clients (184): pending email-client.
+- Pre–World Wide Web online services (103): pending pre-web-online-service.
+- Online chat (348): live chatbot and instant-messenger.
+- Online advertising (503): grab-bag.
+- Blogs (133): mostly non-tech blogs; a tech-news-site idea is too weakly mined to propose.
+- Mathematical software (588): folded into item 14.
+- Theorems in discrete mathematics (182): cs-theorem retired; theory saturated.
+- Statistical software (277): pending stats-software.
+- Functional analysis (1043): pending mathematical-transform; theory.
+- Educational mathematical software (63): folded into item 14.
+- Combinatorics (1668): too broad; integer-sequence live.
+- Numerical analysis (1568): too broad; numerical categories live.
+- Discrete geometry (373): broad; computational-geometry-algorithm live.
+- Discrete mathematics (738): too broad.
+- Markov processes (63): thin; mcmc-sampling-algorithm live.
+- Approximations (401): grab-bag.
+- Mathematics of computing (471): too broad.
+- Additive combinatorics (51): pure maths.
+- Mesh generation (51): mesh-simplification-algorithm retired; thin.
+- Input/output (413): grab-bag; pointing device rejected before.
+- Interoperability (839): too broad.
+- Fair use case law (52): pending tech-court-case.
+- Recursion (250): grab-bag; pending fractal.
+- Software architecture (544): broad; architectural-pattern live.
+- IT risk management (105): compliance standards, low fun.
+- Domain-specific knowledge representation languages (49): thin; markup-language live.
+- Synchronization (313): grab-bag; lock live.
+- Software performance management (169): live monitoring-system.
+- Agile software development (102): pending development-methodology.
+- Nintendo Network games (219): misclassified.
+- Computers (1308): too broad.
+- Cryptographic protocols (227): pending authentication-protocol, live network-protocol.
+- Human–computer interaction (1447): too broad.
+- Computing (1960): too broad.
+- Data modeling languages (210): pending query-language, live markup-language; covered 27%.
+- Data modeling (481): grab-bag.
+- 1950s computers (44): pending computer-pre-1960.
+- Automated reasoning (267): grab-bag.

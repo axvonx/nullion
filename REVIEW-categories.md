@@ -1,0 +1,1896 @@
+# New categories, round 4 (2026-12-05)
+
+**Why this round:** every category recurs about monthly today (222 approved; the median repeat gap in the schedule is
+29 days). The target agreed on 2026-12-05 is a 100-day minimum gap, about 700 approved. The everyday-computing lane
+(one prompt every day, 31 categories) is the binding one, and the bank leans on Linux and x86 trenches without their
+peers (owner, 2026-12-05).
+
+**How it was made** (phases in `docs/review-sheets.md`): `discover.py` re-mined today (268 shortlisted), two agents
+judged that shortlist and four drafted to a brief: two on everyday-computing at entry 1-2, two on platform peers (OS;
+hardware and language ecosystems), each naming the live category it balances (`peer-of`). 205 items, 39 merged as
+duplicates, then `overlap.py sheet` on all 166: every near-duplicate is unticked in section C with its numbers.
+Examples, Bit Flip and Works on my machine lines are the agents' drafts from memory: the pipeline replaces them.
+
+**Ticked: 100** (everyday-computing 52, hardware-security-history 17, languages-tools 16, os-systems 13,
+data-graphics-algorithms 2). Section A is everyday-computing first, then the rest, each by entry level.
+
+**Round 2's 45 recommended categories are already building** (section D): the round-2 sheet was never decided, and
+the owner's "settle all outstanding reviews with the recommendations" covered it. They stay drafts until approved.
+
+**How to hand back:** tick, untick or annotate, then tell Claude: it writes the scope specs and runs the ticked ones
+through the pipeline (`build.py drafts`, Sonnet).
+
+## A. Recommended (ticked)
+
+- [x] **1. Name an internet meme** · `internet-meme` · everyday-computing · entry 1 · ~400 answers
+  - head: Rickroll, Doge, Nyan Cat, Trollface, Distracted Boyfriend
+  - tail: Harlem Shake → Leeroy Jenkins → All your base are belong to us → Hampster Dance → Numa Numa → Peanut Butter Jelly Time → O RLY? → Mahir Çağrı ("I kiss you") → Bert is Evil
+  - Bit Flip: Dancing Baby (why: a 1996 3D Studio Max sample file that spread by email and ended up on Ally McBeal, one of the first viral memes; few remember its name) · Works on my machine: Loss (why: the four-panel Ctrl+Alt+Del comic, typed purely as the insider joke)
+  - source: Wikipedia "List of Internet phenomena" (and its sub-lists), Know Your Meme "confirmed" entries for the tail
+  - why: everyone has a meme; the tail is a tour of 25 years of internet history
+  - risks: scope fuzz (meme vs viral video vs phenomenon: define "a named image, phrase, video or joke that spread online"); offensive entries need filtering; new memes keep appearing (but old ones never leave, unlike crypto); retired traffic-takedown brushes it
+  - calendar: 1 April (Rickroll, YouTube's 2008 April Fools)
+  - peer-of: —
+  - from: everyday-a
+- [x] **2. Name an emoji** · `emoji` · everyday-computing · entry 1 · ~1,900 answers (base emoji, no skin-tone variants)
+  - head: 😂 face with tears of joy, 👍 thumbs up, 💩 pile of poo, ❤️ red heart, 🔥 fire
+  - tail: 🍆 eggplant → 🗿 moai → 🫠 melting face → 🏩 love hotel → 🧿 nazar amulet → 🦤 dodo → 🗾 map of Japan → 🎌 crossed flags → 🛐 place of worship
+  - Bit Flip: 🕴 man in business suit levitating (why: inherited from the Webdings font, where Vincent Connare drew it after the 2 Tone Records logo; rare in use, storied) · Works on my machine: none
+  - source: Unicode emoji-test.txt with CLDR short names; Unicode's published emoji frequency data gives a ready rarity signal
+  - why: universal head, huge tail, and a built-in frequency ranking
+  - risks: matching (players will paste the glyph or type a common name like "crying laughing": glyph and CLDR name both need to be keys); ZWJ sequences and skin tones count once; twin with emoticon (item 18) only in theme
+  - calendar: 17 July (World Emoji Day)
+  - peer-of: —
+  - from: everyday-a
+- [x] **3. Name a common password** · `common-password` · everyday-computing · entry 1 · ~1,000 answers (capped list)
+  - head: 123456, password, qwerty, letmein, abc123
+  - tail: iloveyou → monkey → dragon → sunshine → football → 1q2w3e4r → passw0rd → shadow → master → baseball → 654321 → michael
+  - Bit Flip: trustno1 (why: Fox Mulder's password in The X-Files, which then became a real top-100 password) · Works on my machine: hunter2 (why: the bash.org IRC joke where the password shows as *******)
+  - source: SecLists' breach-derived top-10k lists and NordPass/SplashData yearly lists; the rank is the tier
+  - why: instant head, a rarity signal for free, and a quiet security lesson
+  - risks: needs a hard cutoff (top 1,000 or 10,000) or membership is infinite; hunter2 must be on the chosen list to be accepted; number strings need exact matching
+  - calendar: World Password Day (first Thursday in May)
+  - peer-of: —
+  - from: everyday-a
+- [x] **4. Name a file extension** · `file-extension` · everyday-computing · entry 1 · ~300 answers (scoped)
+  - head: .exe, .txt, .dll, .bat, .iso
+  - tail: .ini → .lnk → .torrent → .DS_Store → .tmp → .pif → .msi → .ico → .vbs → .com → .sys → .reg → .cab → .apk
+  - Bit Flip: .scr (why: every Windows screensaver is a renamed executable, which is why worms hid as .scr files and mail filters still block them) · Works on my machine: .DS_Store (why: the Mac litter on every USB stick, typed as the insider joke)
+  - source: Wikipedia "List of filename extensions" (all alphabetical sub-lists)
+  - why: the brief's platform-neutral head; everyone has seen these
+  - risks: heavy overlap with image-file-format, 3d-model-file-format and pending audio-format, document-file-format, archive-file-format; recommend scoping to program, system and config extensions (media, document and archive formats out), or accept the overlap
+  - calendar: —
+  - peer-of: —
+  - from: everyday-a
+- [x] **5. Name a video game cheat code** · `cheat-code` · everyday-computing · entry 1 · ~200 answers
+  - head: Konami Code, IDDQD, rosebud, motherlode, HESOYAM
+  - tail: IDKFA → power overwhelming → show me the money → black sheep wall → whosyourdaddy → impulse 101 → noclip → AEZAKMI → thereisnospoon → kaching → big head mode → iddt
+  - Bit Flip: JUSTIN BAILEY (why: the Metroid password that starts Samus in a leotard; who Justin Bailey was is still an urban legend) · Works on my machine: there is no cow level (why: a Diablo rumour that became a StarCraft cheat and then a real Diablo II level)
+  - source: Wikipedia "Cheating in video games" and per-game articles; StrategyWiki and The Cutting Room Floor for the tail
+  - why: gamers enter instantly; every code has a story
+  - risks: no single clean list (more vetting); cap to codes notable enough for a wiki mention; button-combo codes need a typed form (Konami Code by name)
+  - calendar: —
+  - peer-of: —
+  - from: everyday-a
+- [x] **6. Name a smartphone line** · `smartphone-line` · everyday-computing · entry 1 · ~120 answers
+  - head: iPhone, Galaxy, Pixel, BlackBerry, Lumia
+  - tail: Nexus → Xperia → Moto X → HTC One → OnePlus → Fairphone → Essential Phone → Palm Pre → Fire Phone → LG G → Redmi → Treo → Huawei P → Nokia N-series
+  - Bit Flip: Microsoft Kin (why: pulled from sale 48 days after launch in 2010) · Works on my machine: none
+  - source: Wikipedia smartphone categories by manufacturer, "List of Android smartphones"
+  - why: every player owns one; the tail is the 2007-2015 phone wars
+  - risks: overlaps pending pre-iphone-phone (Treo, BlackBerry); set the product-line level like xr-headset (iPhone, not iPhone 12)
+  - calendar: 9 January (iPhone announced, 2007)
+  - peer-of: —
+  - from: everyday-a
+- [x] **7. Name an online shopping site** · `online-shopping-site` · everyday-computing · entry 1 · ~150 answers
+  - head: Amazon, eBay, Etsy, AliExpress, Craigslist
+  - tail: Temu → Shein → Wish → Rakuten → Mercado Libre → Taobao → Flipkart → Zalando → Overstock → Newegg → Groupon → Webvan → Pets.com → Boo.com
+  - Bit Flip: Woot (why: one deal a day and the infamous "Bag of Crap"; bought by Amazon in 2010) · Works on my machine: none
+  - source: Wikipedia "List of online marketplaces", "Online retailers" categories
+  - why: Cyber Monday is the events pilot, and this is its natural prompt
+  - risks: computing-ness is via the internet only; overlaps dot-com-company (item 20) and payment-system
+  - calendar: Cyber Monday (events pilot)
+  - peer-of: —
+  - from: everyday-a
+- [x] **8. Name a browser extension** · `browser-extension` · everyday-computing · entry 1 · ~150 answers
+  - head: uBlock Origin, Adblock Plus, Grammarly, Honey, LastPass
+  - tail: NoScript → Greasemonkey → Tampermonkey → Stylus → Dark Reader → HTTPS Everywhere → Privacy Badger → Ghostery → Vimium → SponsorBlock → Return YouTube Dislike → FoxyProxy → Bitwarden
+  - Bit Flip: The Great Suspender (why: a beloved tab-saver sold to an unknown buyer, turned into malware and removed by Google in 2021) · Works on my machine: Cloud to Butt (why: replaces "the cloud" with "my butt"; leaked into news stories)
+  - source: Chrome Web Store and addons.mozilla.org listings with user counts (rarity signal)
+  - why: everyone has one installed; strong stories in the tail
+  - risks: overlaps pending password-manager; needs a user-count floor to keep out junk
+  - calendar: —
+  - peer-of: —
+  - from: everyday-a
+- [x] **9. Name a type of malware** · `malware-type` · everyday-computing · entry 1 · ~50 answers
+  - head: virus, worm, trojan horse, ransomware, spyware
+  - tail: rootkit → keylogger → adware → botnet → scareware → logic bomb → bootkit → RAT → cryptojacker → wiper → dropper → fileless malware → macro virus → polymorphic virus
+  - Bit Flip: rabbit (why: a 1974 program that copied itself until the machine choked, among the first self-replicating malware) · Works on my machine: none
+  - source: Wikipedia "Malware" navbox and category; NIST glossary
+  - why: entry-1 head with a real security tail
+  - risks: tail ~50; same shape as live bug ("type of"); malware-family (named families) is a different axis but players will type family names
+  - calendar: 30 November (Computer Security Day); October (Cybersecurity Awareness Month)
+  - peer-of: —
+  - from: everyday-a
+- [x] **10. Name an emoticon** · `emoticon` · everyday-computing · entry 1 · ~120 answers
+  - head: :-), :(, ;), :D, <3, ¯\_(ツ)_/¯
+  - tail: :-P → XD → :O → o_O → ^_^ → (╯°□°)╯︵ ┻━┻ → :3 → >:( → T_T → D: → 8-) → :-* → \o/ → (>_<)
+  - Bit Flip: -) (why: Kevin MacKenzie's 1979 MsgGroup "tongue in cheek", three years before Fahlman's smiley) · Works on my machine: ( ͡° ͜ʖ ͡°) (why: the Lenny face, typed to show off)
+  - source: Wikipedia "List of emoticons" (Western and Eastern tables)
+  - why: instant head; calendar date with a story
+  - risks: matching punctuation strings and variants (:) vs :-)); a Western/Eastern rule; twin in theme with emoji (item 2)
+  - calendar: 19 September (Fahlman's smiley post, 1982)
+  - peer-of: —
+  - from: everyday-a
+- [x] **11. Name a mobile game** · `mobile-game` · everyday-computing · entry 1 · ~400 answers
+  - head: Angry Birds, Candy Crush Saga, Flappy Bird, Pokémon Go, Snake
+  - tail: Temple Run → Fruit Ninja → Clash of Clans → Doodle Jump → Cut the Rope → Monument Valley → Subway Surfers → Crossy Road → Words with Friends → Infinity Blade → Tiny Wings → Draw Something → Space Impact
+  - Bit Flip: Space Impact (why: the Nokia 3310's bundled shooter, one of the first phone games people actually played) · Works on my machine: none
+  - source: Wikipedia "List of best-selling mobile games", "iOS games"/"Android games" categories
+  - why: everybody has one; the tail runs from Nokia to now
+  - risks: games scope; cross-platform games (Plants vs. Zombies) need a "released on phones" rule; overlaps pending browser-game
+  - calendar: —
+  - peer-of: —
+  - from: everyday-a
+- [x] **12. Name a type of online scam** · `online-scam` · everyday-computing · entry 1 · ~60 answers
+  - head: phishing, 419 scam, catfishing, tech support scam, smishing
+  - tail: vishing → spear phishing → whaling → pig butchering → romance scam → pump and dump → rug pull → typosquatting → SIM swapping → business email compromise → sextortion → advance-fee fraud → scareware
+  - Bit Flip: Spanish Prisoner (why: the 16th-to-19th-century letter con that the 419 email copies almost word for word) · Works on my machine: none
+  - source: FBI IC3 crime-type list, Wikipedia "Internet fraud" and "Social engineering (security)"
+  - why: everyone has been targeted; useful to know
+  - risks: overlaps web-attack (phishing may live there) and malware-type (scareware); tail ~60
+  - calendar: October (Cybersecurity Awareness Month)
+  - peer-of: —
+  - from: everyday-a
+- [x] **13. Name a dating app or site** · `dating-app` · everyday-computing · entry 1 · ~80 answers
+  - head: Tinder, Bumble, Hinge, Match.com, Grindr
+  - tail: OkCupid → Plenty of Fish → eHarmony → Coffee Meets Bagel → Feeld → Raya → Badoo → Happn → Lavalife → JDate → Ashley Madison → Zoosk → Her → Kiss.com
+  - Bit Flip: Operation Match (why: a 1965 Harvard computer-dating service run on an IBM 7090 from punch-card questionnaires) · Works on my machine: none
+  - source: Wikipedia "Comparison of online dating services", "Online dating services" category
+  - why: a Valentine's Day prompt with a computing-history Bit Flip
+  - risks: computing-ness via the internet only; Ashley Madison overlaps pending data-breach; tail ~80
+  - calendar: 14 February
+  - peer-of: —
+  - from: everyday-a
+- [x] **14. Name a smartwatch or fitness tracker line** · `wearable` · everyday-computing · entry 1 · ~70 answers
+  - head: Apple Watch, Fitbit, Galaxy Watch, Garmin, Pebble
+  - tail: Jawbone UP → Nike+ FuelBand → Misfit → Moto 360 → Withings → Amazfit → Whoop → Oura → Microsoft Band → Sony SmartWatch → Casio Databank → Seiko Ruputer → IBM WatchPad → Fossil Wrist PDA
+  - Bit Flip: Timex Datalink (why: 1994, loaded appointments by watching a flashing CRT screen; NASA flew it) · Works on my machine: none
+  - source: Wikipedia "Smartwatch" and "Activity tracker" categories
+  - why: entry 1 head, surprising pre-2010 tail
+  - risks: same shape as xr-headset (product-line level); tail ~70
+  - calendar: —
+  - peer-of: —
+  - from: everyday-a
+- [x] **15. Name a webcomic** · `webcomic` · everyday-computing · entry 1 · ~300 answers
+  - head: xkcd, Penny Arcade, Cyanide & Happiness, Homestuck, SMBC
+  - tail: User Friendly → Questionable Content → Ctrl+Alt+Del → Hark! A Vagrant → Dinosaur Comics → Achewood → Megatokyo → Sluggy Freelance → PvP → The Order of the Stick → Gunnerkrigg Court → CommitStrip → Goats
+  - Bit Flip: Doctor Fun (why: 1993, the first comic published on the web) · Works on my machine: none
+  - source: Wikipedia "List of webcomics" and category
+  - why: internet culture with a deep, nameable tail
+  - risks: computing-ness is via the internet only; print comics with web versions (Dilbert) need a rule
+  - calendar: —
+  - peer-of: —
+  - from: everyday-a
+- [x] **16. Name a tech product flop** · `tech-flop` · everyday-computing · entry 1 · ~100 answers
+  - head: Google Glass, Zune, Apple Newton, Juicero, Quibi
+  - tail: Microsoft Bob → Segway → Fire Phone → Microsoft Kin → HD DVD → CueCat → Apple Pippin → Google Wave → Nokia N-Gage → Ouya → Humane AI Pin → Rabbit R1 → Virtual Boy
+  - Bit Flip: CueCat (why: a cat-shaped barcode scanner mailed free to magazine readers in 2000 so they could scan ads) · Works on my machine: Microsoft Bob (why: the joke pick)
+  - source: Wikipedia commercial-failure lists; less clean
+  - why: schadenfreude; every answer is a story
+  - risks: "flop" is judgement, not membership; overlaps pending killed-by-google, software-failure, video-game-console
+  - calendar: —
+  - peer-of: —
+  - from: everyday-a
+  - overlap.py: cross-tags: video-game-console 3/18: Apple Pippin, Ouya, Virtual Boy; xr-headset 2/18: Google Glass, Virtual Boy; video-game-console-1990s 2/18: Apple Pippin, Virtual Boy
+- [x] **17. Name a software Easter egg** · `software-easter-egg` · everyday-computing · entry 1 · ~150 answers
+  - head: Chrome Dino, do a barrel roll, Excel 97 flight simulator, Adventure's secret room, apt-get moo
+  - tail: Word 97 pinball → about:mozilla (The Book of Mozilla) → about:robots → import this → import antigravity → Emacs M-x doctor → Excel 2000 Dev Hunter → Windows 3.1 credits bear → Google askew → Mac SE ROM team photos
+  - Bit Flip: Hall of Tortured Souls (why: a hidden Doom-style 3D maze inside Excel 95, with the developers' names on the walls) · Works on my machine: import antigravity (insider Python pick)
+  - source: Wikipedia "Easter egg (media)" software section, "List of Google Easter eggs", Category:Easter eggs in software, Mozilla about: pages list
+  - why: every answer is a small story; head is shared nostalgia, tail rewards people who poke at software
+  - risks: video-game Easter eggs blur into glitches (owner rejected "famous glitch"); Accepts must say hidden on purpose by the developers, in software or games; naming of eggs is loose (needs aliases)
+  - calendar: Easter Sunday
+  - peer-of: —
+  - from: everyday-b
+- [x] **18. Name a program that came with a Mac** · `mac-bundled-app` · everyday-computing · entry 1 · ~120 answers
+  - head: Safari, iTunes, GarageBand, iMovie, TextEdit
+  - tail: MacPaint → MacWrite → HyperCard → Stickies → Key Caps → Note Pad → Scrapbook → Puzzle → Chess → SimpleText → Sherlock → Font Book → Grapher → Automator → Dashboard → Front Row → Photo Booth → Disk Utility
+  - Bit Flip: Graphing Calculator (why: written by contractors who kept sneaking into Apple after their project was cancelled, and shipped in Mac OS 7.5) · Works on my machine: Key Caps (insider)
+  - source: Wikipedia "List of Macintosh software", "Desk accessory", the "Classic Mac OS" and per-version macOS articles' bundled app lists
+  - why: nostalgia head, deep classic tail (desk accessories), one of the best stories in the bank
+  - risks: twin of pending windows-accessory (deliberately its peer); "came with" needs a rule for iLife apps that were bundled on new Macs only (count them)
+  - calendar: 24 Jan (Mac launch, 1984)
+  - peer-of: windows-accessory (pending)
+  - from: everyday-b
+- [x] **19. Name a film or TV series about computers or hackers** · `computer-film` · everyday-computing · entry 1 · ~150 answers
+  - head: WarGames, Hackers, The Matrix, Tron, The Social Network
+  - tail: Sneakers → The Net → Antitrust → Pirates of Silicon Valley → Mr. Robot → Halt and Catch Fire → Silicon Valley → The IT Crowd → Ex Machina → Colossus: The Forbin Project → Electric Dreams → Takedown → Blackhat → The Imitation Game → Tetris (2023)
+  - Bit Flip: Desk Set (why: 1957 Hepburn/Tracy comedy about the EMERAC computer replacing a research staff; IBM supplied the machines and got a screen credit) · Works on my machine: Swordfish (joke pick: the famous worst hacking scene)
+  - source: Wikipedia "List of films about computers", Category:Films about computing, Category:Television series about computing
+  - why: computing pop culture with a broad head and a deep cult tail
+  - risks: scope fuzz ("about" computers: is 2001 or Terminator in?); fictional-computer (pending) shares the films through their AIs; Accepts must say computers or hacking are central
+  - calendar: Oscars night; 3 Jun (WarGames release, 1983)
+  - peer-of: —
+  - from: everyday-b
+- [x] **20. Name a graphics setting in a PC game** · `game-graphics-setting` · everyday-computing · entry 1 · ~80 answers
+  - head: anti-aliasing, V-Sync, ray tracing, motion blur, DLSS
+  - tail: anisotropic filtering → ambient occlusion → HBAO+ → tessellation → FXAA → SMAA → TAA → bloom → depth of field → film grain → FSR → XeSS → frame generation → parallax occlusion mapping → Reflex → field of view
+  - Bit Flip: TressFX (why: AMD's hair simulation built for Lara Croft in Tomb Raider 2013, a setting that famously halved framerates) · Works on my machine: chromatic aberration (joke pick: the first thing everyone turns off)
+  - source: PCGamingWiki settings glossary and Nvidia GeForce game-tweak guides (not checked this session); Wikipedia articles per technique
+  - why: every PC gamer has stared at this menu; tail reaches into rendering research
+  - risks: overlaps live shading-technique (ambient occlusion, bloom) and texture-compression-format; source is not a single clean list
+  - calendar: —
+  - peer-of: —
+  - from: everyday-b
+  - overlap.py: cross-tags: shading-technique 3/23: ray tracing, ambient occlusion, parallax occlusion mapping
+- [x] **21. Name an Apple product that isn't a Mac** · `apple-product` · everyday-computing · entry 1 · ~100 answers
+  - head: iPhone, iPod, iPad, Apple Watch, AirPods
+  - tail: Newton → eMate 300 → QuickTake → Apple Lisa → Apple I → Apple II → Apple III → iPod Hi-Fi → AirPort → Apple TV → HomePod → Vision Pro → iSight → AirTag → LaserWriter → Apple Pro Mouse
+  - Bit Flip: Pippin (why: Apple's game console with Bandai, about 42,000 sold, a fixture of worst-tech-ever lists) · Works on my machine: Polishing Cloth (joke pick: the $19 cloth)
+  - source: Wikipedia "Timeline of Apple Inc. products", "List of Apple products"
+  - why: entry 1 for everyone; tail is Apple's forgotten experiments
+  - risks: twin-adjacent to apple-macintosh-model (Macs excluded); shares answers with portable-media-player (iPod), xr-headset (Vision Pro), smartwatch, pending tablet and pda (Newton); software counts or not needs a rule (hardware only recommended)
+  - calendar: 1 Apr (Apple founded, 1976)
+  - peer-of: —
+  - from: everyday-b
+- [x] **22. Name a piece of educational software** · `educational-software` · everyday-computing · entry 1 · ~120 answers
+  - head: The Oregon Trail, Mavis Beacon Teaches Typing, Where in the World Is Carmen Sandiego?, Reader Rabbit, Math Blaster
+  - tail: Number Munchers → Kid Pix → The Incredible Machine → Lemonade Stand → Gizmos & Gadgets → Treasure Mountain → Zoombinis → Mario Is Missing! → JumpStart → Putt-Putt → Freddi Fish → The Magic School Bus → Typing Tutor → Brain Age → Duolingo
+  - Bit Flip: The Sumerian Game (why: 1964 IBM mainframe game, the first educational game, written by teacher Mabel Addis; the code is lost) · Works on my machine: The Typing of the Dead (joke pick)
+  - source: Wikipedia Category:Educational video games, Category:Children's educational video games, MECC article
+  - why: school-computer-lab nostalgia anyone over 25 can enter
+  - risks: overlaps early-video-game (Oregon Trail, Lemonade Stand) and programming-game (pending); apps vs games needs a line
+  - calendar: back-to-school (early September)
+  - peer-of: —
+  - from: everyday-b
+- [x] **23. Name an arcade video game** · `arcade-game` · everyday-computing · entry 1 · ~300 answers
+  - head: Pac-Man, Space Invaders, Donkey Kong, Street Fighter II, Galaga
+  - tail: Asteroids → Defender → Robotron: 2084 → Dragon's Lair → Tempest → Battlezone → Joust → Q*bert → Dig Dug → Centipede → Gauntlet → Missile Command → Marble Madness → Computer Space → Crazy Climber
+  - Bit Flip: Galaxy Game (why: one Stanford installation in 1971, the first coin-operated video game, beating Computer Space by months) · Works on my machine: none
+  - source: Wikipedia "List of arcade video games", Killer List of Videogames (KLOV) for the tail
+  - why: huge head, huge tail; gaming's most shared memories
+  - risks: computing link is thinner than most (it is games); 1970s titles overlap early-video-game, so run only one of the two in a given month
+  - calendar: 22 May (Pac-Man released, 1980)
+  - peer-of: —
+  - from: everyday-b
+- [x] **24. Name a video game designer or programmer** · `game-developer` · everyday-computing · entry 1 · ~200 answers
+  - head: John Carmack, Shigeru Miyamoto, Hideo Kojima, Sid Meier, Will Wright
+  - tail: John Romero → Roberta Williams → Richard Garriott → Jordan Mechner → Dona Bailey → Gunpei Yokoi → Satoru Iwata → Tim Schafer → Ron Gilbert → Markus Persson → Toby Fox → Eric Barone → Hironobu Sakaguchi → Lucas Pope → Warren Robinett
+  - Bit Flip: Carol Shaw (why: one of the first women to design video games, River Raid) · Works on my machine: none (people category)
+  - source: Wikipedia Category:Video game designers, Category:Video game programmers
+  - why: a people category gamers can enter, with pioneers in the tail
+  - risks: overlaps woman-in-computing and black-computing-pioneer (Jerry Lawson) on a few names; designer vs producer vs studio head needs Accepts
+  - calendar: GDC week (March)
+  - peer-of: —
+  - from: everyday-b
+- [x] **25. Name a software company, current or defunct** · `software-company` · everyday-computing · entry 1 · ~250 answers
+  - head: Microsoft, Adobe, Oracle, Salesforce, Autodesk
+  - tail: Borland → Lotus → Ashton-Tate → WordPerfect Corporation → Novell → Netscape → Corel → Symantec → Infocom → Brøderbund → MicroPro → VisiCorp → Be Inc. → General Magic → Red Hat → Atlassian → Software Arts
+  - Bit Flip: Digital Research (why: CP/M's maker, which famously missed the IBM PC deal that went to Microsoft) · Works on my machine: none
+  - source: Wikipedia Category:Software companies (by country), Category:Defunct software companies
+  - why: the business history of computing; head everyone knows
+  - risks: scope fuzz (Apple, Google, game studios: Accepts should say mainly sold software); overlaps defunct-computer-company on mixed hardware/software firms
+  - calendar: —
+  - peer-of: —
+  - from: everyday-b
+- [x] **26. Name an MS-DOS game** · `dos-game` · everyday-computing · entry 1 · ~400 answers
+  - head: Doom, Wolfenstein 3D, Prince of Persia, Commander Keen, SimCity
+  - tail: Duke Nukem 3D → Lemmings → Jazz Jackrabbit → Alley Cat → Digger → Scorched Earth → The Secret of Monkey Island → Day of the Tentacle → Wing Commander → Ultima Underworld → Stunts → One Must Fall: 2097 → Raptor → Jill of the Jungle → NetHack → Paku Paku
+  - Bit Flip: ZZT (why: Tim Sweeney's first game, shipped from his parents' house; the company it started became Epic Games) · Works on my machine: Gorillas (insider: the QBasic sample game)
+  - source: Wikipedia Category:DOS games, MobyGames DOS platform list
+  - why: enormous tail, 1990s PC nostalgia, the platform's own games
+  - risks: game titles, not computing concepts; multiplatform games (SimCity) need "had a DOS release" rule; overlaps early-video-game and educational-software lightly
+  - calendar: 12 Aug (IBM PC launch, 1981)
+  - peer-of: —
+  - from: everyday-b
+- [x] **27. Name an electronic toy** · `electronic-toy` · everyday-computing · entry 1 · ~100 answers
+  - head: Tamagotchi, Furby, Speak & Spell, Simon, Bop It
+  - tail: Big Trak → Merlin → 2-XL → Teddy Ruxpin → Digimon (Digital Monster) → Lego Mindstorms → AIBO → LeapPad → Leapster → Talkboy → Yak Bak → VTech Socrates → Little Professor → Dataman → Hit Clips → VideoNow
+  - Bit Flip: 20Q (why: a handheld that played twenty questions with a neural network trained online by millions of players) · Works on my machine: Big Trak (insider: a programmable tank from 1979)
+  - source: Wikipedia Category:Electronic toys, Category:Educational toys, Tiger Electronics and VTech product lists
+  - why: everyone had one; tail is toys with chips in them
+  - risks: computing link fuzz (Simon is a game of lights): Accepts should require a microchip or program; overlaps pending calculator and video-game-console (handhelds like Game & Watch)
+  - calendar: holiday shopping season (late November to December)
+  - peer-of: —
+  - from: everyday-b
+  - overlap.py: cross-tags: video-game-console 3/22: Merlin, Leapster, VTech Socrates
+- [x] **28. Name an internet slang acronym** · `internet-acronym` · everyday-computing · entry 1 · ~120 answers
+  - head: LOL, BRB, AFK, OMG, TL;DR
+  - tail: ROFL → IIRC → AFAIK → IMHO → RTFM → FTW → GG → NSFW → IRL → TTYL → YMMV → FWIW → ICYMI → ELI5 → SMH → IANAL → LMGTFY → FOAF
+  - Bit Flip: PEBKAC (why: help-desk code for "problem exists between keyboard and chair", sibling of the ID-10-T error) · Works on my machine: RTFM (insider)
+  - source: Wikipedia "List of acronyms" internet slang entries, Jargon File, Wiktionary Category:English internet slang
+  - why: entry 1 for anyone who has chatted online; tail from Usenet and IRC
+  - risks: membership fuzz (OMG predates the internet): Accepts should say coined or popularised online; programmer folklore was rejected for "definitions are hard": this is narrower (acronyms only) but the owner should judge
+  - calendar: 19 Sep (first :-) emoticon, 1982)
+  - peer-of: —
+  - from: everyday-b
+- [x] **29. Name an e-reader** · `e-reader` · everyday-computing · entry 1 · ~50 answers
+  - head: Kindle, Kobo, Nook, reMarkable, Sony Reader
+  - tail: Rocket eBook → SoftBook → Franklin eBookMan → iRex iLiad → PocketBook → Onyx Boox → Hanvon → BeBook → Cybook → Tolino → Kindle Oasis → Boox Note → Supernote
+  - Bit Flip: Sony Librié (why: 2004, the first E Ink reader, Japan-only, whose rented books expired after 60 days) · Works on my machine: none
+  - source: Wikipedia "Comparison of e-readers", Category:Dedicated e-book devices
+  - why: entry 1 head
+  - risks: tail ~50 is thin; twin-adjacent to pending tablet; product line vs model
+  - calendar: 19 Nov (Kindle launch, 2007)
+  - peer-of: —
+  - from: everyday-b
+- [x] **30. Name a video game company** · `game-company` · everyday-computing · entry 1 · ~300 answers
+  - head: Nintendo, Sega, Atari, Electronic Arts, Valve
+  - tail: id Software → Sierra On-Line → LucasArts → Looking Glass Studios → Westwood Studios → Origin Systems → Activision → Rare → Bungie → Epic Games → Blizzard → Squaresoft → Hudson Soft → Psygnosis → Bullfrog → Ocean Software → 3DO
+  - Bit Flip: Ion Storm (why: the studio of Daikatana and the "John Romero's about to make you his bitch" ad, which also made Deus Ex) · Works on my machine: none
+  - source: Wikipedia Category:Video game companies, "List of video game developers", "List of video game publishers"
+  - why: huge head and tail for gamers
+  - risks: overlaps software-company (Sierra, Infocom); weaker computing link; recommend running software-company instead
+  - calendar: —
+  - peer-of: —
+  - from: everyday-b
+- [x] **31. Name a wireless technology (not cellular)** · `wireless-technology` · everyday-computing · entry 1 · ~60 answers
+  - head: Wi-Fi, Bluetooth, NFC, Zigbee, IrDA
+  - tail: Z-Wave → LoRa → Thread → UWB → WiMAX → WiGig → ANT+ → Li-Fi → RFID → DECT → Wireless USB → Qi → EnOcean → Sigfox → Insteon → HiperLAN
+  - Bit Flip: HomeRF (why: the home wireless standard backed by Intel and others that lost to Wi-Fi and disbanded in 2003) · Works on my machine: Li-Fi (insider)
+  - source: Wikipedia "Wireless" standards navbox, "List of wireless network protocols"
+  - why: entry 1 head, platform-neutral
+  - risks: overlaps ieee-802-standard (802.11, 802.15.4), bluetooth-profile, pending mobile-network-standard; computer-port excludes wireless, so this is its gap
+  - calendar: —
+  - peer-of: —
+  - from: everyday-b
+  - overlap.py: cross-tags: ieee-802-standard 5/22: Wi-Fi, Bluetooth, Zigbee, WiMAX, WiGig; network-protocol 3/22: Wi-Fi, Bluetooth, Z-Wave; socket-address-family 3/22: Bluetooth, NFC, IrDA
+- [x] **32. Name a part inside a computer** · `computer-component` · everyday-computing · entry 1 · ~60 answers
+  - head: CPU, RAM, motherboard, power supply, SSD
+  - tail: heatsink → northbridge → southbridge → CMOS battery → BIOS chip → VRM → DIMM → jumper → riser card → NIC → sound card → backplane → front-panel header → thermal paste → case fan
+  - Bit Flip: turbo button (why: the 1980s case button that made a PC slower, for old games timed to the 4.77 MHz IBM PC) · Works on my machine: thermal paste (joke pick)
+  - source: Wikipedia "Personal computer hardware" and the Computer hardware navbox
+  - why: entry 1 head for builders and students
+  - risks: membership fuzz (is thermal paste a part?); overlaps computer-port, graphics-card, memory-technology, bus-standard
+  - calendar: —
+  - peer-of: —
+  - from: everyday-b
+- [x] **33. Name a file manager** · `file-manager` · everyday-computing · entry 1 · ~120 answers
+  - head: File Explorer, Finder, Nautilus, Dolphin, Total Commander
+  - tail: Norton Commander → Midnight Commander → XTree Gold → Far Manager → Thunar → PCManFM → Konqueror → ranger → nnn → Path Finder → ForkLift → Directory Opus → Volkov Commander → Program Manager
+  - Bit Flip: Directory Opus (why: rare AND a story: began on the Amiga in 1990 and is still sold and updated, now for Windows, by the same Australian developer) · Works on my machine: none
+  - source: Wikipedia "Comparison of file managers", "File manager" (orthodox file managers list), Category:File managers
+  - why: a platform-neutral head that every Windows, Mac and Linux user can enter; the orthodox (two-pane) family gives a deep tail with DOS and Soviet-era history
+  - risks: Program Manager is a launcher, not a file manager (needs a ruling); terminal file managers (ranger, nnn) are fine
+  - calendar: —
+  - peer-of: — (platform-neutral head the Linux trenches skipped)
+  - from: peers-os
+- [x] **34. Name a discontinued Microsoft product** · `killed-by-microsoft` · everyday-computing · entry 1 · ~150 answers
+  - head: Internet Explorer, Zune, Windows Phone, Clippy, Skype
+  - tail: Microsoft Bob → Encarta → Silverlight → Kinect → Groove Music → Mixer → Cortana → MSN TV → Microsoft Band → Windows Media Center → Movie Maker → Wunderlist → HoloLens → Courier → Kin
+  - Bit Flip: Kin (why: rare AND a story: Microsoft's 2010 social phone, pulled 48 days after launch, after a reported $1 billion spent on Danger) · Works on my machine: Microsoft Bob (why: the joke pick for Microsoft's oddest flop)
+  - source: Wikipedia Category:Discontinued Microsoft software, "List of Microsoft software", "List of Microsoft hardware"
+  - why: same joy as killed-by-google: everyone remembers one; the tail is a museum of Microsoft's bets
+  - risks: Clippy is a feature (Office Assistant), not a product, so needs a ruling; killed-by-google (pending) is the template, so space the two
+  - calendar: Internet Explorer retirement (June 15, 2022)
+  - peer-of: killed-by-google (pending)
+  - from: peers-os
+  - overlap.py: cross-tags: media-player 3/23: Zune, Groove Music, Windows Media Center
+- [x] **35. Name a Microsoft Office program** · `office-program` · everyday-computing · entry 1 · ~50 answers
+  - head: Word, Excel, PowerPoint, Outlook, Access
+  - tail: OneNote → Publisher → Visio → Project → InfoPath → FrontPage → Binder → Entourage → Groove → Lync → Picture Manager → PhotoDraw → Sway → Delve → Loop → Clipchamp → Works
+  - Bit Flip: Binder (why: rare AND a story: Office 95-2000's tool for stapling documents from different apps into one file, a forgotten attempt at compound documents) · Works on my machine: none
+  - source: Wikipedia "Microsoft Office" history table (apps by version), "List of Microsoft Office programs"
+  - why: entry 1 for everyone, and a tail of dead suite members
+  - risks: tail is only ~50; Works was never part of Office (needs a ruling); overlap with killed-by-microsoft on dead apps
+  - calendar: —
+  - peer-of: —
+  - from: peers-os
+- [x] **36. Name a smart home device or platform** · `smart-home` · everyday-computing · entry 1 · ~150 answers
+  - head: Amazon Alexa, Google Home, Ring, Philips Hue, Nest
+  - tail: HomeKit → SmartThings → Home Assistant → openHAB → Zigbee → Z-Wave → Matter → Thread → X10 → Insteon → Wink → Ecobee → August → Logitech Harmony → Amazon Dash
+  - Bit Flip: Insteon (why: the company shut its servers overnight in April 2022 and bricked people's homes, until users bought it back) · Works on my machine: X10 (the 1975 powerline protocol still running in some basements)
+  - source: Wikipedia "Home automation" and "Home automation companies" categories, Home Assistant integrations list
+  - why: everyone has a smart speaker; the tail is full of shutdowns and standards wars
+  - risks: scope mixes products, platforms and protocols (state all three count); overlaps assistive-technology barely; Home Assistant also fits self-hosted-app
+  - calendar: CES (early January)
+  - peer-of: —
+  - mined: Home automation · 206 members · head 10488 · covered 7%
+  - from: mined-a
+- [x] **37. Name an internet access technology** · `internet-access-technology` · everyday-computing · entry 1 · ~60 answers
+  - head: dial-up, DSL, cable, fibre, Wi-Fi
+  - tail: ISDN → ADSL → VDSL → DOCSIS → FTTH → satellite → Starlink → WiMAX → LTE → 5G → broadband over power lines → Li-Fi → acoustic coupler → leased line → Project Loon
+  - Bit Flip: Ricochet (why: Metricom's 1990s pole-top wireless network that ran mobile internet in US cities before 3G, then went bankrupt in 2001) · Works on my machine: none
+  - source: Wikipedia "Internet access" category and "Internet access" article's technology list
+  - why: everyone remembers their dial-up tone; good everyday-lane head
+  - risks: overlaps pending mobile-network-standard (LTE, 5G) and ieee-802-standard (Wi-Fi); tail ~60
+  - calendar: —
+  - peer-of: —
+  - mined: Internet access · 494 members · head 112096 · covered 3%
+  - from: mined-a
+  - overlap.py: cross-tags: network-protocol 3/22: Wi-Fi, ISDN, DOCSIS
+- [x] **38. Name an internet service provider** · `isp` · everyday-computing · entry 1 · ~150 answers
+  - head: Comcast, AOL, Verizon, BT, Virgin Media
+  - tail: EarthLink → NetZero → Juno → Mindspring → Demon Internet → Freeserve → T-Online → Orange → Telstra → Rogers → Cox → Charter → Sonic → Andrews & Arnold → PSINet
+  - Bit Flip: The World (why: in 1989 the first commercial ISP to sell dial-up internet access to the public) · Works on my machine: none
+  - source: Wikipedia "Internet service providers" categories by country
+  - why: everyone has one; dial-up nostalgia
+  - risks: strongly country-biased head; overlaps pending pre-web-online-service (AOL, CompuServe, Prodigy)
+  - calendar: —
+  - peer-of: —
+  - mined: Network service · 607 members · head 28226 · covered 11%
+  - from: mined-a
+- [x] **39. Name a fictional hacker or programmer** · `fictional-hacker` · everyday-computing · entry 1 · ~100 answers
+  - head: Neo, Elliot Alderson, Lisbeth Salander, Zero Cool, Richard Hendricks
+  - tail: Acid Burn → Kevin Flynn → David Lightman → Penelope Garcia → Chloe O'Brian → Felicity Smoak → Dennis Nedry → Gilfoyle → Maurice Moss → Hiro Protagonist → Case → Lex Murphy → Trinity → Abby Sciuto → Harold Finch
+  - Bit Flip: Case (why: Neuromancer's console cowboy, the character the word "cyberspace" was coined around; almost nobody types the 1984 original) · Works on my machine: Hackerman (Kung Fury's joke pick)
+  - source: Wikipedia "Fictional computer scientists", "Fictional hackers"; TV Tropes "Hollywood Hacking" as a cross-check
+  - why: entry-1 pop culture, an everyday-lane prompt with a real deep tail in books and anime
+  - risks: twin edge with pending fictional-computer (machines vs people: AIs like HAL go there); scope of "programmer" (Tony Stark?) needs a rule
+  - calendar: —
+  - peer-of: —
+  - mined: Fictional computer scientists · 62 members · head 41049 · covered 2%
+  - from: mined-b
+- [x] **40. Name a cloud storage or file sync service** · `cloud-storage` · everyday-computing · entry 1 · ~70 answers
+  - head: Dropbox, Google Drive, OneDrive, iCloud, Box
+  - tail: Mega → SugarSync → Syncthing → Nextcloud → ownCloud → Resilio Sync → SpiderOak → Ubuntu One → Wuala → Mozy → Unison → Tresorit → pCloud → Windows Briefcase → Megaupload
+  - Bit Flip: Windows Briefcase (why: Windows 95's sync-a-folder-to-a-floppy icon that sat on every desktop and nobody understood) · Works on my machine: curlftpfs (the HN "you can already build such a system yourself" Dropbox comment)
+  - source: Wikipedia "Data synchronization", "File hosting services", "Comparison of file synchronization software"
+  - why: everyone uses one; the tail is dead startups and the famous HN comment
+  - risks: file-sharing excludes cloud storage (clean split); pending backup-tool overlaps on rsync-like tools; file lockers (Megaupload, RapidShare) need a ruling
+  - calendar: —
+  - peer-of: —
+  - mined: Data synchronization · 87 members · head 4274 · covered 8%
+  - from: mined-b
+  - overlap.py: cross-tags: file-sharing 2/20: Syncthing, Resilio Sync
+- [x] **41. Name a voice or video calling app** · `video-calling` · everyday-computing · entry 1 · ~80 answers
+  - head: Zoom, Microsoft Teams, Skype, FaceTime, Google Meet
+  - tail: Webex → GoToMeeting → BlueJeans → Jitsi → Whereby → NetMeeting → iChat AV → ooVoo → Ventrilo → TeamSpeak → Mumble → Vonage → Ekiga → Polycom → Tox
+  - Bit Flip: CU-SeeMe (why: Cornell's 1992 grayscale webcam app; carried the first internet TV broadcast and NASA shuttle launches) · Works on my machine: none
+  - source: Wikipedia "Voice over IP", "VoIP software", "Videotelephony"
+  - why: universal head since 2020; tail runs through gaming voice chat and 90s webcam lore
+  - risks: twin edge with instant-messenger (Skype, WhatsApp calls): accept in both, or require calling as the main purpose; hardware (Polycom) needs a rule
+  - calendar: —
+  - peer-of: —
+  - mined: Voice over IP · 209 members · head 14510 · covered 12%
+  - from: mined-b
+  - overlap.py: cross-tags: instant-messenger 3/21: Microsoft Teams, Skype, Tox
+- [x] **42. Name a machine translation system** · `machine-translation` · everyday-computing · entry 1 · ~60 answers
+  - head: Google Translate, DeepL, Babel Fish, Bing Translator, Papago
+  - tail: SYSTRAN → Yandex Translate → PROMT → Reverso → Apertium → Moses → METEO → Babylon → Lingvo → Baidu Translate → Pocket translator → GramTrans → Google Neural Machine Translation → OpenNMT → NLLB
+  - Bit Flip: Georgetown–IBM experiment (why: 1954 demo translated 60 Russian sentences and promised MT in five years; the ALPAC report killed funding a decade later) · Works on my machine: none
+  - source: Wikipedia "Machine translation", "Machine translation software"
+  - why: everyone has used one; the history is a 70-year cautionary tale
+  - risks: tail around 60; overlap with chatbot when LLMs translate (products only)
+  - calendar: Jan 7 (Georgetown–IBM demo, 1954); Sep 30 (International Translation Day)
+  - peer-of: —
+  - mined: Machine translation · 132 members · head 11975 · covered 6%
+  - from: mined-b
+- [x] **43. Name a TV streaming box or media player device** · `streaming-device` · everyday-computing · entry 1 · ~60 answers
+  - head: Roku, Apple TV, Chromecast, Fire TV Stick, Nvidia Shield
+  - tail: TiVo → Slingbox → Boxee Box → Google TV → WD TV → MSN TV → ReplayTV → Moxi → Vudu → Logitech Revue → Sezmi → Kaleidescape → Xiaomi Mi Box → Netflix Player by Roku → Popcorn Hour
+  - Bit Flip: Nexus Q (why: Google's $299 sphere that streamed only from Google; cancelled after preview and given free to everyone who preordered) · Works on my machine: none
+  - source: Wikipedia "Information appliances", "Digital media players", "Smart TV platforms"
+  - why: in every living room; the tail is a graveyard of startups
+  - risks: (narrowed from a broad mined category); DVRs and smart-TV OSes need a scope rule; overlap with portable-media-player is small
+  - calendar: —
+  - peer-of: —
+  - mined: Information appliances · 379 members · head 31945 · covered 8%
+  - from: mined-b
+- [x] **44. Name a unit of information** · `information-unit` · everyday-computing · entry 1 · ~50 answers
+  - head: bit, byte, kilobyte, megabyte, gigabyte
+  - tail: terabyte → nibble → octet → word → kibibyte → mebibyte → yottabyte → shannon → nat → hartley → qubit → trit → qutrit → crumb → deciban
+  - Bit Flip: ban (why: Turing's unit, named after Banbury where the Bletchley sheets were printed; Banburismus weighed Enigma guesses in decibans) · Works on my machine: quettabyte (the show-off pick: the SI prefix added in 2022)
+  - source: Wikipedia "Units of information"
+  - why: entry-1 head for literally anyone, with a nerdy tail
+  - risks: tail thin unless prefixes count separately; rates (Mbps) and file sizes out
+  - calendar: Nov 18 (ronna- and quetta- adopted, 2022)
+  - peer-of: —
+  - mined: Units of information · 49 members · head 7932 · covered 6%
+  - from: mined-b
+- [x] **45. Name a dot-com bubble company** · `dot-com-company` · everyday-computing · entry 2 · ~120 answers
+  - head: Pets.com, Webvan, GeoCities, Netscape, Boo.com
+  - tail: eToys → theGlobe.com → Kozmo.com → Excite@Home → Broadcast.com → Beenz → iVillage → Razorfish → MicroStrategy → Lernout & Hauspie → Digital Entertainment Network → Kibu → Value America
+  - Bit Flip: Flooz (why: an online currency with Whoopi Goldberg ads that collapsed in 2001, entangled with a Russian fraud ring) · Works on my machine: none
+  - source: Wikipedia "Dot-com bubble" and its companies category
+  - why: the internet's most storied crash; sock puppets and Super Bowl ads
+  - risks: membership rule (internet business founded or IPO'd 1995-2001); overlaps defunct-computer-company (hardware) and online-shopping-site (item 10)
+  - calendar: 10 March (NASDAQ peak, 2000)
+  - peer-of: —
+  - from: everyday-a
+  - overlap.py: cross-tags: social-network 2/20: GeoCities, theGlobe.com
+- [x] **46. Name a video game made before 1980** · `early-video-game` · everyday-computing · entry 2 · ~120 answers
+  - head: Pong, Spacewar!, Tennis for Two, Space Invaders, The Oregon Trail
+  - tail: OXO → Nimrod → Colossal Cave Adventure → Hunt the Wumpus → Maze War → Empire (PLATO) → dnd (PLATO) → Star Trek (1971) → Computer Space → Galaxy Game → Breakout → Lunar Lander → Gun Fight → Night Driver → Asteroids
+  - Bit Flip: Bertie the Brain (why: a 4-metre tic-tac-toe machine at the 1950 Canadian National Exhibition, arguably the first game on a computer) · Works on my machine: Hunt the Wumpus (insider)
+  - source: Wikipedia "Early history of video games", "List of video games" by year (1947-1979), Category:Mainframe games, PLATO games
+  - why: a list of firsts; every tail answer has a story; cutoff year makes membership exact
+  - risks: interactive-fiction (pending) shares Colossal Cave Adventure and Zork; arcade-game (below) shares 1970s arcade titles; release years before 1980 are sometimes disputed
+  - calendar: 18 Oct (Tennis for Two shown, 1958)
+  - peer-of: —
+  - from: everyday-b
+- [x] **47. Name a piece of vaporware** · `vaporware` · everyday-computing · entry 2 · ~100 answers
+  - head: Duke Nukem Forever, Half-Life 2: Episode Three, Phantom (console), Copland, Project Xanadu
+  - tail: Taligent → Cairo → StarCraft: Ghost → Chandler → AirPower → Ubuntu Edge → Silent Hills → Nintendo PlayStation → Courier → Team Fortress 2 → The Last Guardian → Infinium Labs Phantom Lapboard → Pink → Longhorn
+  - Bit Flip: Project Xanadu (why: Ted Nelson's hypertext system, announced 1960, first release 2014; Wired called it the longest-running vaporware story) · Works on my machine: Half-Life 3 (joke pick)
+  - source: Wikipedia "List of vaporware" (sections by year), Category:Vaporware
+  - why: every answer is a story of hype and collapse; gamers and Mac/Windows nerds both enter
+  - risks: overlaps windows-version (Longhorn, Cairo) and macos-version (Copland); "shipped very late" items (DNF) need Accepts to count them as the list does
+  - calendar: 10 Jun (Duke Nukem Forever finally released, 2011)
+  - peer-of: —
+  - from: everyday-b
+  - overlap.py: cross-tags: operating-system 3/22: Copland, Taligent, Cairo
+- [x] **48. Name a system alert sound** · `system-sound` · everyday-computing · entry 2 · ~90 answers
+  - head: The Microsoft Sound, tada, Mac startup chime, Ding, Chord
+  - tail: Basso → Funk → Glass → Hero → Ping → Purr → Submarine → Tink → Frog → Bottle → Quack → Wild Eep → Droplet → Indigo → Monkey → Simple Beep → Chimes → Logjam
+  - Bit Flip: Sosumi (why: rare AND a story: named "so sue me" after Apple Corps sued Apple Computer over music; it got past the lawyers by pretending to be Japanese) · Works on my machine: The Microsoft Sound (why: the insider fact that Brian Eno composed it, so "the Brian Eno one" gets typed)
+  - source: the file names in macOS /System/Library/Sounds, the Windows C:\Windows\Media folder per version, the classic Mac OS sound list in the Mac OS 7-9 Sound control panel (documented on Wikipedia "Sosumi" and Apple tech notes)
+  - why: everyone knows the sounds and few know their names; fits the game's sound language
+  - risks: names are file names, so the source is a directory listing per OS version (stable but manual); startup chimes of consoles are out of scope unless named
+  - calendar: —
+  - peer-of: —
+  - from: peers-os
+- [x] **49. Name a product codename** · `product-codename` · everyday-computing · entry 2 · ~300 answers
+  - head: Longhorn, Revolution, Chicago, Durango, NX
+  - tail: Whistler → Blackcomb → Cairo → Copland → Rhapsody → Pink → Taligent → Project Reality → Dolphin → Katana → Orbis → Scorpio → Project Natal → Purple (iPhone) → Marklar
+  - Bit Flip: Star Trek (why: Apple and Novell's 1992 project that ran Mac OS on Intel x86, working and then killed, 13 years before the real switch) · Works on my machine: Marklar (why: the insider pick, Apple's secret x86 build of OS X)
+  - source: Wikipedia "List of Microsoft codenames", "List of Apple codenames", "List of video game console codenames" sections, "Category:Code names"
+  - why: a head that every gamer and Windows user knows (Longhorn, Revolution) and a tail full of cancelled futures
+  - risks: chip microarchitecture codenames (Skylake, Zen, Pascal) must be out, they are intel-microarchitecture and gpu-microarchitecture; Android dessert names and macOS release names are public names, not codenames, so say whether they count; sigint-codename is a different domain (surveillance programs)
+  - calendar: Jan 30 (Windows Vista, ex-Longhorn, retail launch 2007)
+  - peer-of: windows-version (codenames across Apple, Sony, Nintendo, Sega and Microsoft, not just Windows)
+  - from: peers-hw-lang
+  - overlap.py: cross-tags: windows-version 4/23: Longhorn, Chicago, Blackcomb, Cairo; operating-system 4/23: Cairo, Copland, Rhapsody, Taligent
+- [x] **50. Name a project management or team collaboration tool** · `collaboration-tool` · everyday-computing · entry 2 · ~100 answers
+  - head: Slack, Trello, Asana, Notion, Microsoft Teams
+  - tail: Basecamp → Monday.com → ClickUp → Wrike → Microsoft Project → Smartsheet → Lotus Notes → Google Wave → Yammer → HipChat → Mattermost → Zulip → Campfire → Airtable
+  - Bit Flip: Google Wave (why: Google's 2009 everything-inbox launched to huge hype and invite scarcity, then was shut within 15 months) · Works on my machine: none
+  - source: Wikipedia "Management systems", "Project management software" and "Collaborative software" categories
+  - why: the office worker's daily stack
+  - risks: overlaps instant-messenger (Slack, Teams), bug-tracker (Jira), wiki (Confluence); scope is broad, may need to split chat from PM
+  - calendar: —
+  - peer-of: —
+  - mined: Management systems · 664 members · head 26734 · covered 23%
+  - from: mined-a
+  - overlap.py: cross-tags: instant-messenger 4/21: Slack, Microsoft Teams, Mattermost, Zulip
+- [x] **51. Name a law about computers or the internet** · `tech-law` · everyday-computing · entry 2 · ~120 answers
+  - head: GDPR, DMCA, COPPA, HIPAA, Section 230
+  - tail: CFAA → ECPA → CAN-SPAM Act → SOPA → PIPA → CCPA → Digital Markets Act → Digital Services Act → ePrivacy Directive → Investigatory Powers Act → Online Safety Act → KOSA → Patriot Act → Communications Decency Act → TAKE IT DOWN Act
+  - Bit Flip: Computer Misuse Act 1990 (why: passed because two men read Prince Philip's Prestel mailbox and were acquitted, since hacking wasn't yet a crime) · Works on my machine: none
+  - source: Wikipedia "Internet law", "Privacy law", "Computer law" (statutes and directives, any country)
+  - why: entry-2 heads from cookie banners and takedowns; stories in how each law was provoked
+  - risks: companion to pending tech-court-case (statutes vs cases); bills that never passed (SOPA) need an explicit yes; country spread
+  - calendar: May 25 (GDPR in force); Jan 18 (SOPA blackout, 2012)
+  - peer-of: —
+  - mined: Internet law · 83 members · head 2769 · covered 0%
+  - from: mined-b
+- [x] **52. Name a volunteer computing project** · `volunteer-computing` · everyday-computing · entry 2 · ~60 answers
+  - head: SETI@home, Folding@home, BOINC, Great Internet Mersenne Prime Search, Rosetta@home
+  - tail: distributed.net → Einstein@Home → World Community Grid → climateprediction.net → MilkyWay@home → PrimeGrid → LHC@home → Asteroids@home → Collatz Conjecture → GPUGRID → Quake-Catcher Network → Cosmology@Home → Gridcoin → SZTAKI Desktop Grid → MalariaControl.net
+  - Bit Flip: distributed.net (why: its volunteers and EFF's Deep Crack broke the DES challenge in 22 hours in 1999, ending DES) · Works on my machine: none
+  - source: Wikipedia "Volunteer computing", BOINC project list
+  - why: the screensaver era; GIMPS still finds the largest known primes
+  - risks: (not mined: points from the mined "Crowdsourcing"); overlap with pending screensaver (SETI@home); human crowdsourcing (Zooniverse, Foldit) needs a rule
+  - calendar: May 17 (SETI@home launch, 1999)
+  - peer-of: —
+  - mined: Crowdsourcing · 541 members · head 43065 · covered 8% (not mined as this kind)
+  - from: mined-b
+- [x] **53. Name a hardware defect or design flaw** · `hardware-flaw` · hardware-security-history · entry 1 · ~120 answers
+  - head: Red Ring of Death, Joy-Con drift, Antennagate, Galaxy Note 7 battery fires, Pentium FDIV bug
+  - tail: Yellow Light of Death → Bendgate → butterfly keyboard → Nvidia bumpgate → Seagate 7200.11 BSY bug → Intel Cougar Point SATA bug → Atom C2000 clock failure → Raptor Lake Vmin instability → F00F bug → Cyrix coma bug → 6502 JMP indirect page bug → AMD Barcelona TLB erratum → Xbox 360 E74
+  - Bit Flip: capacitor plague (why: millions of motherboards bulged and leaked in 2000-2007, reportedly because of an electrolyte formula stolen incomplete by industrial espionage) · Works on my machine: F00F bug (why: the insider pick, a four-byte instruction that froze any Pentium)
+  - source: Wikipedia "Category:Computer hardware defects", "Pentium FDIV bug" family, product-recall lists, Intel/AMD errata sheets for the chip tail
+  - why: everyone has lived one (drift, red ring); the tail is a museum of engineering mistakes with a story each
+  - risks: software-failure accepts the Pentium FDIV bug, so state the split (silicon, solder, battery, mechanics here; code there); side-channel attacks (Meltdown) are cpu-side-channel-attack's and must be excluded; "affected many units" needs to be in Accepts so one broken laptop doesn't count
+  - calendar: Oct 30 (Thomas Nicely reports FDIV, 1994); Sep 2 (Note 7 recall, 2016)
+  - peer-of: — (platform-neutral head the chip trenches skipped)
+  - from: peers-hw-lang
+  - overlap.py: cross-tags: software-failure 3/20: Pentium FDIV bug, F00F bug, Cyrix coma bug
+- [x] **54. Name a robot** · `robot` · hardware-security-history · entry 1 · ~250 answers
+  - head: Roomba, ASIMO, Boston Dynamics Spot, Atlas, Curiosity
+  - tail: AIBO → Pepper → Sophia → Shakey → Unimate → Kismet → BigDog → Sojourner → Lunokhod 1 → Canadarm → Dextre → Robonaut → Genghis → da Vinci Surgical System
+  - Bit Flip: Elektro (why: Westinghouse's 1939 World's Fair robot that walked, talked and smoked cigarettes) · Works on my machine: none
+  - source: Wikipedia "Robots" category and its subcategories (humanoid, industrial, rovers), "List of robots"
+  - why: a huge head for everyone, a deep tail of space, research and industrial machines with stories
+  - risks: fictional robots (R2-D2, Bender) belong to pending fictional-computer, so Accepts must say real, built robots only; rovers and drones need a line
+  - calendar: R.U.R. premiere, 25 January (1921, the word "robot"); National Robotics Week (April)
+  - peer-of: —
+  - mined: Robots · 373 members · head 17827 · covered 4%
+  - from: mined-a
+- [x] **55. Name a tech company founder or CEO** · `tech-business-person` · hardware-security-history · entry 1 · ~400 answers
+  - head: Steve Jobs, Bill Gates, Mark Zuckerberg, Elon Musk, Jeff Bezos
+  - tail: Jensen Huang → Larry Ellison → Michael Dell → Lisa Su → Andy Grove → Ken Olsen → Jack Tramiel → An Wang → Gary Kildall → Nolan Bushnell → Masayoshi Son → Ren Zhengfei → Stewart Butterfield
+  - Bit Flip: Gary Kildall (why: CP/M's creator, famously "out flying" when IBM came to license an OS, so Gates got the PC deal) · Works on my machine: none (people category)
+  - source: Wikipedia "Businesspeople in the computer industry" and its subcategories (938 members, all named)
+  - why: everyone can name five; the tail is computing history told through companies
+  - risks: overlaps the pioneer categories (Turing Award winners, women in computing) for founders who were also engineers; living, controversial people; "tech" scope needs a line (no pure investors?)
+  - calendar: —
+  - peer-of: —
+  - mined: Businesspeople in the computer industry · 938 members · head 323210 · covered 4%
+  - from: mined-a
+  - overlap.py: cross-tags: aapi-computing-pioneer 3/21: Jensen Huang, Lisa Su, An Wang
+- [x] **56. Name an electronic component** · `electronic-component` · hardware-security-history · entry 1 · ~120 answers
+  - head: resistor, capacitor, transistor, diode, LED
+  - tail: inductor → relay → thyristor → triac → Zener diode → varistor → thermistor → crystal oscillator → vacuum tube → Nixie tube → IGBT → JFET → optocoupler → magnetic amplifier → tunnel diode
+  - Bit Flip: memristor (why: predicted in 1971 as the "missing" fourth passive element, claimed found by HP Labs in 2008, still argued over) · Works on my machine: flux capacitor (the joke pick; decide whether to accept it as WOMM or reject)
+  - source: Wikipedia "Electronic component" list and the "Transistors", "Diodes", "Capacitors" categories
+  - why: the bottom of the stack; school physics gives everyone a head, the tail is real hardware lore
+  - risks: generic nouns ("chip") need an Accepts line; overlaps pending integrated-circuit and display-technology (Nixie tube)
+  - calendar: transistor demonstration anniversary, 23 December (1947)
+  - peer-of: —
+  - mined: Transistors · 106 members · head 6176 · covered 0% (also pointed at by Printed circuit board manufacturing · 138 members)
+  - from: mined-a
+- [x] **57. Name a personal computer from the 1970s** · `personal-computer-1970s` · hardware-security-history · entry 2 · ~80 answers
+  - head: Altair 8800, Apple II, Apple I, Commodore PET, TRS-80
+  - tail: IMSAI 8080 → Micral N → Sol-20 → Exidy Sorcerer → Compucolor II → SWTPC 6800 → Cromemco Z-1 → Heathkit H8 → Scelbi-8H → Mark-8 → Datapoint 2200 → HP 9830 → Atari 800 → TI-99/4 → Xerox Alto
+  - Bit Flip: Kenbak-1 (why: 1971, about 50 sold, named the first personal computer by the Computer History Museum) · Works on my machine: IBM 5100 (joke-insider: the machine John Titor time-travelled to fetch)
+  - source: Wikipedia "History of personal computers", Category:Early microcomputers, "List of early microcomputers"
+  - why: the origin story of the PC; head known from every Jobs/Gates biopic
+  - risks: twin of home-computer-1980s (same shape, previous decade); release-year edge cases (Atari 800, TI-99/4 in 1979) need the 1970-1979 rule; minicomputers need excluding
+  - calendar: January (Altair on the Popular Electronics cover, 1975)
+  - peer-of: —
+  - from: everyday-b
+  - overlap.py: cross-tags: home-computer-1980s 5/23: Altair 8800, Apple II, Apple I, Commodore PET, Atari 800
+- [x] **58. Name a Windows system file** · `windows-system-file` · os-systems · entry 2 · ~100 answers
+  - head: explorer.exe, svchost.exe, pagefile.sys, System32, desktop.ini
+  - tail: hiberfil.sys → ntoskrnl.exe → hal.dll → lsass.exe → csrss.exe → smss.exe → winlogon.exe → boot.ini → AUTOEXEC.BAT → CONFIG.SYS → COMMAND.COM → IO.SYS → MSDOS.SYS → WIN.INI → KRNL386.EXE → Thumbs.db
+  - Bit Flip: NTLDR (why: rare AND a story: "NTLDR is missing, press Ctrl+Alt+Del to restart", the error that stranded a generation of XP machines with a floppy left in) · Works on my machine: none
+  - source: Microsoft Learn file and boot references, Wikipedia articles on each (Category:Windows components, "Windows NT startup process", "DOS" boot files)
+  - why: every Windows user has met svchost.exe in Task Manager; the DOS and NT boot chain gives the tail
+  - risks: twin of etc-file (pending) and linux-device-node in shape; keep it to files Windows or MS-DOS ships, not Program Files apps
+  - calendar: —
+  - peer-of: etc-file (pending) / linux-device-node
+  - from: peers-os
+- [x] **59. Name a BASIC keyword** · `basic-keyword` · languages-tools · entry 2 · ~250 answers
+  - head: PRINT, GOTO, GOSUB, INPUT, REM
+  - tail: POKE → PEEK → RANDOMIZE → DATA → RESTORE → DEF FN → ON ERROR → LOCATE → BLOAD → SYS → USR → TRON → WEND → CHAIN
+  - Bit Flip: WAIT (why: in Commodore PET BASIC, WAIT 6502,x printed "MICROSOFT!", an easter egg Bill Gates hid to prove the code was Microsoft's) · Works on my machine: none (people type GOTO as the joke, and GOTO is the head)
+  - source: GW-BASIC and QBasic keyword references, Commodore BASIC V2 keyword table, Dartmouth BASIC manual, Sinclair BASIC keyword list; Wikipedia per-dialect articles
+  - why: every home-computer kid and QBasic user can enter; dialect keywords (BLOAD, SYS) make a deep retro tail
+  - risks: dialect sprawl (VB.NET, FreeBASIC have hundreds), so Accepts should name the classic dialects or "a statement or function of an 8/16-bit-era or Microsoft BASIC"; function names (RND, CHR$) need a yes/no
+  - calendar: May 1 (Dartmouth BASIC's first run, 1964)
+  - peer-of: python-stdlib-module (a language's core vocabulary, for the language most players started with)
+  - from: peers-hw-lang
+- [x] **60. Name a console or phone jailbreak exploit** · `device-jailbreak` · hardware-security-history · entry 2 · ~150 answers
+  - head: checkm8, Twilight Hack, unc0ver, Homebrew Channel exploits (Letterbomb), Pandora battery
+  - tail: Fusée Gelée → Free McBoot → Bannerbomb → Smash Stack → evasi0n → JailbreakMe → redsn0w → Pangu → ntrboot → Reset Glitch Hack → JTAG hack → 007: Agent Under Fire savegame exploit → Swap Magic → PS3 PSJailbreak → HEN
+  - Bit Flip: Fusée Gelée (why: a USB recovery-mode bug in the Nvidia Tegra X1 boot ROM, unpatchable in silicon, which opened every launch Switch for good) · Works on my machine: none
+  - source: switchbrew, wiibrew, 3dbrew, psdevwiki and iPhone Wiki exploit pages; Wikipedia "iOS jailbreaking" and "Homebrew (video games)"
+  - why: gamers and phone tinkerers did these themselves; each exploit has a story (a Zelda horse name, a James Bond save)
+  - risks: names vs tools (the Homebrew Channel is a launcher, not an exploit; say whether jailbreak tools like unc0ver count, which they should); copy-protection excludes cracking tools, so this fills the gap rather than overlapping
+  - calendar: Apr 23 (Fusée Gelée disclosed, 2018)
+  - peer-of: copy-protection (the other side of the same fight)
+  - from: peers-hw-lang
+- [x] **61. Name a self-hosted app** · `self-hosted-app` · os-systems · entry 2 · ~250 answers
+  - head: Nextcloud, Plex, Jellyfin, Home Assistant, Pi-hole
+  - tail: Vaultwarden → Immich → Paperless-ngx → Syncthing → Gitea → Uptime Kuma → FreshRSS → Navidrome → Audiobookshelf → PhotoPrism → ownCloud → Emby
+  - Bit Flip: ownCloud (why: forked into Nextcloud in 2016 when its founder and most of the core team walked out) · Works on my machine: Pi-hole on a Raspberry Pi (the homelab badge)
+  - source: awesome-selfhosted list (curated, categorised, has a machine-readable data repo); Wikipedia "Free software for cloud computing"
+  - why: the homelab crowd is large and loves this; a real deep tail
+  - risks: overlaps git-hosting-service (Gitea), wiki, cms, bug-tracker; Accepts should say "an app you run on your own server, as listed by awesome-selfhosted"
+  - calendar: —
+  - peer-of: —
+  - mined: Free software for cloud computing · 44 members · head 4028 · covered 9%
+  - from: mined-a
+- [x] **62. Name a classic computer science book** · `cs-book` · languages-tools · entry 2 · ~150 answers
+  - head: The C Programming Language, The Art of Computer Programming, Design Patterns, Clean Code, SICP
+  - tail: Introduction to Algorithms → Compilers: Principles, Techniques, and Tools → The Mythical Man-Month → Code Complete → The Pragmatic Programmer → Gödel, Escher, Bach → Hacker's Delight → Programming Pearls → Computer Architecture: A Quantitative Approach → Programming Perl → Refactoring → Operating Systems: Design and Implementation
+  - Bit Flip: Lions' Commentary on UNIX (why: banned from print by AT&T for 20 years, so it became the most photocopied book in computing) · Works on my machine: The Art of Computer Programming (owned, never finished)
+  - source: Wikipedia "Computer science books" and "Computer programming books" categories (not mined: the educators category points at their books)
+  - why: nicknames make it fun (Dragon Book, Wizard Book, Camel Book, K&R, CLRS, GoF)
+  - risks: alias load for nicknames and author initials; "classic" must not gate membership (Accepts: any published CS or programming book with a Wikipedia article)
+  - calendar: Knuth's birthday, 10 January
+  - peer-of: —
+  - mined: Computer science educators · 110 members · head 8035 · covered 16% (not mined: books pointed at by their authors)
+  - from: mined-a
+- [x] **63. Name a well-known IP address** · `well-known-ip-address` · os-systems · entry 2 · ~80 answers
+  - head: 127.0.0.1, 192.168.0.1, 8.8.8.8, 1.1.1.1, 0.0.0.0
+  - tail: 255.255.255.255 → 10.0.0.1 → 169.254.0.0/16 → ::1 → 9.9.9.9 → 208.67.222.222 → 224.0.0.1 → 224.0.0.251 → 239.255.255.250 → 198.51.100.0/24 → 100.64.0.0/10 → 192.0.2.0/24
+  - Bit Flip: 4.2.2.2 (why: Level 3's resolver that was never officially public yet ended up in a generation of router configs) · Works on my machine: none
+  - source: IANA IPv4/IPv6 Special-Purpose Address Registries and IANA multicast address registry; public DNS resolver list
+  - why: the head is muscle memory; the tail is IANA's registries and anycast lore
+  - risks: answers are numbers, so matching must normalise; scope line for ranges vs single addresses; same shape as pending well-known-port (schedule apart)
+  - calendar: —
+  - peer-of: —
+  - mined: Network layer protocols · 179 members · head 16543 · covered 21%
+  - from: mined-a
+- [x] **64. Name an analog computer or mechanical calculating device** · `analog-computer` · hardware-security-history · entry 2 · ~80 answers
+  - head: abacus, slide rule, Antikythera mechanism, astrolabe, differential analyser
+  - tail: Norden bombsight → tide-predicting machine → planimeter → Kerrison Predictor → Mark 1 Fire Control Computer → nomogram → Torpedo Data Computer → Curta → Napier's bones → Pascaline → castle clock → Water integrator
+  - Bit Flip: MONIAC (why: a 1949 computer that modelled the British economy with coloured water flowing through tanks) · Works on my machine: none
+  - source: Wikipedia "Analog computers" category (190 members) and "Mechanical calculators"
+  - why: storied, physical, ancient-to-WWII; the Antikythera mechanism is an easy head
+  - risks: strong overlap with pending calculator (abacus, Curta, Pascaline) and computer-pre-1960; decide whether to merge into one of them; 51% named
+  - calendar: —
+  - peer-of: —
+  - mined: Analog computers · 190 members · head 8792 · covered 1%
+  - from: mined-a
+- [x] **65. Name a famous hacker** · `famous-hacker` · hardware-security-history · entry 2 · ~200 answers
+  - head: Kevin Mitnick, Julian Assange, Aaron Swartz, Edward Snowden, Gary McKinnon
+  - tail: Adrian Lamo → Kevin Poulsen → John Draper → Robert Tappan Morris → George Hotz → Mudge → Kevin Mitnick → Albert Gonzalez → Marcus Hutchins → Jonathan James → Mafiaboy → Markus Hess → Karl Koch → Sabu → Gottfrid Svartholm
+  - Bit Flip: Joybubbles (why: blind eight-year-old who could whistle 2600 Hz and seize phone trunks; father of phreaking) · Works on my machine: none (people category)
+  - source: Wikipedia "Hackers" and "Computer security specialists" (real people only)
+  - why: the stories are the point (Captain Crunch whistle, Cuckoo's Egg, NASA via a dial-up); everyday players know three names
+  - risks: the category holds fictional entries (Batman, Iron Man): fictional characters out (they go to item 3); whistleblowers like Snowden need a ruling; companion to pending hacker-group (groups vs people)
+  - calendar: Nov 2 (Morris worm, 1988)
+  - peer-of: —
+  - mined: Hackers · 215 members · head 40009 · covered 5%
+  - from: mined-b
+- [x] **66. Name an AI system from 2012 on** · `modern-ai-system` · data-graphics-algorithms · entry 2 · ~150 answers
+  - head: ChatGPT, AlphaGo, Stable Diffusion, DALL-E, Midjourney
+  - tail: AlexNet → DeepDream → AlphaFold → AlphaZero → MuZero → AlphaStar → OpenAI Five → Libratus → Pluribus → Cicero → GPT-3 → BERT → Watson Health → Tay → Sora
+  - Bit Flip: Cicero (why: Meta's Diplomacy bot that ranked in the top 10% by negotiating and bluffing in plain English with humans who didn't know) · Works on my machine: none
+  - source: Wikipedia "Applied machine learning", "Deep learning software", "Large language models" (systems with articles)
+  - why: the natural sequel to classic-ai-program (which stops at 2012); landmarks with match results and scandals
+  - risks: chatbot accepts ChatGPT and Tay (twin edge: say products as chatbots stay valid in both); fast-moving head needs a "has a Wikipedia article" bar
+  - calendar: Mar 9-15 (AlphaGo v Lee Sedol, 2016)
+  - peer-of: classic-ai-program
+  - mined: Applied machine learning · 113 members · head 35799 · covered 18%
+  - from: mined-b
+  - overlap.py: cross-tags: chatbot 2/20: ChatGPT, Tay; neural-network-architecture 2/20: AlexNet, BERT; game-ai-technique 2/20: AlphaZero, MuZero
+- [x] **67. Name a Windows service** · `windows-service` · os-systems · entry 3 · ~200 answers
+  - head: Print Spooler, Windows Update, Windows Defender, Windows Search, Remote Desktop Services
+  - tail: BITS → WinRM → W32Time → SysMain (Superfetch) → Remote Registry → DHCP Client → DNS Client → Task Scheduler → Themes → Windows Audio → Alerter → Telnet → Plug and Play → Netlogon → Secondary Logon
+  - Bit Flip: Messenger (why: rare AND a story: the "net send" service that spammers abused for pop-up ads in the early 2000s, until XP SP2 turned it off) · Works on my machine: none
+  - source: Microsoft Learn "Guidance on disabling system services on Windows Server" (full service table with short and display names), `sc query` on a clean install
+  - why: the Windows twin of daemons, with display and short names as aliases
+  - risks: two names each (Spooler / Print Spooler), so aliases matter; the service list per version must be pinned
+  - calendar: Patch Tuesday (second Tuesday)
+  - peer-of: unix-daemon
+  - from: peers-os
+  - overlap.py: cross-tags: well-known-port 3/22: WinRM, DHCP Client, Telnet
+- [x] **68. Name a PowerShell cmdlet** · `powershell-cmdlet` · languages-tools · entry 3 · ~300 answers
+  - head: Get-ChildItem, Get-Process, Get-Help, Set-ExecutionPolicy, Invoke-WebRequest
+  - tail: Where-Object → ForEach-Object → Select-String → Test-NetConnection → Get-Member → Start-Job → Out-GridView → Get-WinEvent → New-PSDrive → Enter-PSSession → ConvertTo-Json → Measure-Command → Get-Verb → Get-Clipboard
+  - Bit Flip: Invoke-Expression (why: rare AND a story: the "IEX download cradle" that much fileless Windows malware runs, and why PowerShell grew script-block logging) · Works on my machine: Get-Verb (why: the insider pick: PowerShell's own list of approved verbs)
+  - source: Microsoft Learn PowerShell module reference (Microsoft.PowerShell.* modules), `Get-Command -CommandType Cmdlet`
+  - why: the Windows peer of shell commands, with a Verb-Noun grammar players can guess their way into
+  - risks: aliases (ls, dir, gci) should map to cmdlets; restrict to the built-in PowerShell 7 and Windows PowerShell 5.1 modules or the tail becomes thousands of Azure cmdlets
+  - calendar: —
+  - peer-of: unix-command / git-subcommand
+  - from: peers-os
+- [x] **69. Name an Apple framework** · `apple-framework` · languages-tools · entry 3 · ~250 answers
+  - head: SwiftUI, UIKit, AppKit, Foundation, Core Data
+  - tail: Metal → ARKit → Core ML → HealthKit → AVFoundation → Core Animation → WebKit → SpriteKit → SceneKit → CloudKit → Carbon → QuickTime → Quartz → Bonjour → Grand Central Dispatch → IOKit
+  - Bit Flip: QuickDraw (why: rare AND a story: Bill Atkinson's 1984 graphics engine, whose fast round rectangles came from Steve Jobs pointing at every rounded sign on a walk) · Works on my machine: none
+  - source: developer.apple.com/documentation technology index (current), Apple's "Documentation Archive" and Wikipedia "Carbon (API)", "Classic Mac OS" toolbox lists (historic)
+  - why: every iOS developer can enter; the -Kit names are guessable; the Toolbox era gives the tail
+  - risks: a framework vs a "technology" (Bonjour, GCD) needs a ruling; private frameworks are out
+  - calendar: WWDC (June)
+  - peer-of: win32-api-function / python-stdlib-module
+  - from: peers-os
+  - overlap.py: cross-tags: css-framework 3/23: UIKit, Foundation, Carbon
+- [x] **70. Name a macOS command** · `macos-command` · os-systems · entry 3 · ~120 answers
+  - head: open, pbcopy, say, defaults, caffeinate
+  - tail: diskutil → launchctl → mdfind → sips → networksetup → scutil → softwareupdate → tmutil → codesign → xcrun → ditto → hdiutil → plutil → afplay → screencapture → system_profiler → osascript → csrutil → spctl → sw_vers
+  - Bit Flip: airport (why: rare AND a story: a Wi-Fi tool hidden deep in a private framework that a generation of Mac users symlinked into their PATH, until Apple removed it in macOS Sonoma) · Works on my machine: say (why: the joke pick: the command that makes the Mac talk)
+  - source: the macOS man pages in /usr/bin and /usr/sbin minus the BSD and GNU ones (compare to FreeBSD's base), ss64.com/mac
+  - why: every Mac developer has a favourite; Apple-only tools are a clean peer of unix-command
+  - risks: unix-command (live) accepts BSD userland, so state Apple-only commands (not ls, grep); per-version removals need a ruling (accept historic ones)
+  - calendar: —
+  - peer-of: unix-command
+  - from: peers-os
+- [x] **71. Name an Android permission** · `android-permission` · os-systems · entry 3 · ~170 answers
+  - head: CAMERA, INTERNET, ACCESS_FINE_LOCATION, READ_CONTACTS, RECORD_AUDIO
+  - tail: SYSTEM_ALERT_WINDOW → READ_PHONE_STATE → RECEIVE_BOOT_COMPLETED → WAKE_LOCK → REQUEST_INSTALL_PACKAGES → MANAGE_EXTERNAL_STORAGE → POST_NOTIFICATIONS → BIND_DEVICE_ADMIN → VIBRATE → QUERY_ALL_PACKAGES → USE_BIOMETRIC → SCHEDULE_EXACT_ALARM
+  - Bit Flip: BIND_ACCESSIBILITY_SERVICE (why: rare AND a story: the permission meant for screen readers that banking trojans abuse to read and tap the screen) · Works on my machine: none
+  - source: developer.android.com Manifest.permission reference (constants list)
+  - why: every Android user has granted the head; the tail has security stories
+  - risks: a mirror of linux-capability in shape; match should ignore the android.permission. prefix and case
+  - calendar: —
+  - peer-of: linux-capability
+  - from: peers-os
+- [x] **72. Name an executable file format** · `executable-format` · os-systems · entry 3 · ~45 answers
+  - head: ELF, PE, Mach-O, a.out, COM
+  - tail: MZ → NE → LE → LX → COFF → XCOFF → PEF → Hunk → CMD (CP/M-86) → APK → WebAssembly → fat binary → FatELF → Universal binary
+  - Bit Flip: Actually Portable Executable (why: rare AND a story: Justine Tunney's 2020 format, one file that runs on seven OSes and boots on bare metal) · Works on my machine: none
+  - source: Wikipedia "Comparison of executable file formats"
+  - why: one level up from elf-section and macho-load-command, covering every platform
+  - risks: only ~45; Mach-O and ELF are their own live categories' parents (fine, different answers)
+  - calendar: —
+  - peer-of: elf-section / macho-load-command
+  - from: peers-os
+  - overlap.py: cross-tags: top-level-domain 4/21: PE, COM, MZ, NE; text-editor 3/21: PE, NE, LE
+- [x] **73. Name an arcade system board** · `arcade-system-board` · hardware-security-history · entry 3 · ~200 answers
+  - head: Neo Geo MVS, CPS-2, NAOMI, CPS-1, Sega Model 2
+  - tail: CPS-3 → System 16 → Model 3 → Atomiswave → Triforce → Chihiro → Lindbergh → Taito Type X → ZN-1 → Namco System 22 → PlayChoice-10 → Hikaru → Konami GX → PGM
+  - Bit Flip: CPS-3 (why: its suicide battery wipes the decryption keys when it dies, so surviving boards are slowly killing themselves, the reason it went undumped for years) · Works on my machine: none
+  - source: Wikipedia "List of arcade system boards", MAME driver list (system names)
+  - why: a gamer head (Neo Geo) with a hardware tail; fills the gap video-game-console explicitly leaves (it excludes arcade boards)
+  - risks: game-specific PCBs without a system name are out; JAMMA is a wiring standard, not a board
+  - calendar: Nov 29 (Pong arcade debut, 1972)
+  - peer-of: video-game-console
+  - from: peers-hw-lang
+- [x] **74. Name a JavaScript built-in** · `javascript-builtin` · languages-tools · entry 3 · ~350 answers
+  - head: Array, Promise, JSON, Math, parseInt
+  - tail: Map → Proxy → Reflect → Symbol → WeakRef → FinalizationRegistry → Atomics → SharedArrayBuffer → Intl → globalThis → structuredClone → escape → Array.prototype.flat → Date.prototype.getYear
+  - Bit Flip: getYear (why: returns the year minus 1900, so it printed "100" on 1 January 2000; deprecated but still in the spec's Annex B) · Works on my machine: none
+  - source: ECMAScript spec index and MDN "Standard built-in objects" (objects, global functions, and their methods)
+  - why: every web developer can type five; methods give a long tail with stories (SmooshGate behind flat)
+  - risks: decide whether methods count (they should; that is the tail); DOM and browser APIs are web-api (pending) and must be out, which a judge can check against the spec
+  - calendar: Dec 4 (JavaScript announced, 1995)
+  - peer-of: python-stdlib-module (python-builtin is pending)
+  - from: peers-hw-lang
+  - overlap.py: cross-tags: python-stdlib-module 4/21: Array, JSON, Math, WeakRef
+- [x] **75. Name a CPU register** · `cpu-register` · hardware-security-history · entry 3 · ~400 answers
+  - head: EAX, program counter, stack pointer, accumulator, RIP
+  - tail: CR3 → EFLAGS → MXCSR → FS → HL → IX → CPSR → link register → TTBR0 → $zero → HI/LO → CTR → XER → %o7 → satp → mtvec
+  - Bit Flip: R (Z80) (why: the Z80's DRAM refresh counter, which games abused as a random number source and copy-protection schemes as a check) · Works on my machine: none
+  - source: architecture manuals' register tables (Intel SDM, ARM ARM, MIPS, PowerPC, SPARC, RISC-V privileged spec, 6502/Z80 datasheets); Wikipedia "Processor register"
+  - why: cross-ISA by construction; a developer names EAX or "stack pointer", a retro coder HL, a kernel person CR3
+  - risks: the same name on several ISAs (SP, PC) is one answer; generic roles (accumulator) vs named registers needs a line in Accepts; MSRs (thousands) should be out or the tail swamps the head
+  - calendar: —
+  - peer-of: x86-instruction
+  - from: peers-hw-lang
+- [x] **76. Name an AMD microarchitecture** · `amd-microarchitecture` · hardware-security-history · entry 3 · ~110 answers
+  - head: Zen, Zen 2, Zen 4, Bulldozer, K8
+  - tail: K5 → K6 → K7 → K10 → Bobcat → Jaguar → Piledriver → Steamroller → Excavator → Puma → Thunderbird → Barton → Clawhammer → Thuban → Zen 5c
+  - Bit Flip: K12 (why: the 64-bit ARM core Jim Keller's team designed alongside Zen as a sister project, then shelved) · Works on my machine: none
+  - source: Wikipedia "List of AMD CPU microarchitectures" and per-family core codename tables
+  - why: the exact twin the owner asked for; gamers know the Zen generations and the Bulldozer saga
+  - risks: twin of intel-microarchitecture (deliberate); include die/core codenames (Barton, Thuban) or the set is ~35; GPU architectures (RDNA) are gpu-microarchitecture's
+  - calendar: Mar 2 (first Ryzen, Zen, launch 2017)
+  - peer-of: intel-microarchitecture
+  - from: peers-hw-lang
+- [x] **77. Name a PHP function** · `php-function` · languages-tools · entry 3 · ~1000 answers
+  - head: strlen, explode, implode, str_replace, array_merge
+  - tail: htmlspecialchars → nl2br → array_walk_recursive → levenshtein → soundex → metaphone → similar_text → str_rot13 → gzdeflate → cal_days_in_month → hebrev → extract → mysql_query → easter_date
+  - Bit Flip: mysql_real_escape_string (why: the "real" one exists because mysql_escape_string ignored the connection charset; removed with the whole mysql_ extension in PHP 7) · Works on my machine: easter_date (why: the joke pick, PHP ships a function to compute Easter)
+  - source: php.net function index (one page per function, including removed ones)
+  - why: the web's most deployed language, absent from the bank; the tail is full of oddities (early function names were picked partly by length, because the function table hashed with strlen)
+  - risks: language constructs (echo, isset) need a ruling; extension functions (Imagick) out unless in the php.net manual
+  - calendar: Jun 8 (PHP announced, 1995)
+  - peer-of: python-stdlib-module (c-stdlib-function and python-builtin are pending)
+  - from: peers-hw-lang
+- [x] **78. Name a Java standard library class** · `java-stdlib-class` · languages-tools · entry 3 · ~4000 answers
+  - head: String, ArrayList, HashMap, Scanner, Thread
+  - tail: StringBuilder → Optional → Vector → Hashtable → StringTokenizer → BitSet → WeakHashMap → IdentityHashMap → Phaser → Exchanger → ServiceLoader → VarHandle → ThreadLocalRandom → java.awt.Robot
+  - Bit Flip: Applet (why: the class that put Java on the web in 1995, deprecated in JDK 9 and removed by JEP 504, guessed to be JDK 26) · Works on my machine: none
+  - source: Java SE API docs "All Classes and Interfaces" (java.* and javax.* modules)
+  - why: the most-taught enterprise language has no category; the head is classroom Java, the tail is decades of API archaeology
+  - risks: java-exception is pending, so exceptions and errors (Throwable subclasses) must be out here; jdk.internal and sun.misc (Unsafe) out
+  - calendar: May 23 (Java 1.0 announced, 1995)
+  - peer-of: python-stdlib-module
+  - from: peers-hw-lang
+  - overlap.py: cross-tags: data-structure 5/22: ArrayList, HashMap, Vector, BitSet, IdentityHashMap
+- [x] **79. Name a Go standard library package** · `go-stdlib-package` · languages-tools · entry 3 · ~180 answers
+  - head: fmt, net/http, os, strings, sync
+  - tail: context → encoding/json → errors → embed → log/slog → slices → maps → iter → unique → weak → unsafe → syscall/js → expvar → index/suffixarray → testing/synctest
+  - Bit Flip: container/ring (why: the standard library's least-used package, proposed for removal, which survives only because of the Go 1 compatibility promise; guessed, verify the proposal) · Works on my machine: none
+  - source: pkg.go.dev/std (the complete package list per release)
+  - why: the cloud's language; a compact, fully enumerable list with a clear yes/no
+  - risks: package paths vs leaf names (encoding/json vs json) need matching aliases; internal/ and vendor/ out
+  - calendar: Nov 10 (Go open-sourced, 2009)
+  - peer-of: python-stdlib-module
+  - from: peers-hw-lang
+  - overlap.py: cross-tags: unix-command 3/24: fmt, strings, sync
+- [x] **80. Name a C++ standard library component** · `cpp-stdlib-name` · languages-tools · entry 3 · ~600 answers
+  - head: vector, cout, map, unique_ptr, sort
+  - tail: string_view → optional → variant → shared_ptr → unordered_map → valarray → bitset → deque → std::function → regex → span → mdspan → jthread → expected → inplace_vector
+  - Bit Flip: std::launder (why: a C++17 function that does nothing at runtime and exists only to tell the optimiser an object's lifetime changed; famously understood by almost nobody) · Works on my machine: auto_ptr (why: the insider pick, removed in C++17)
+  - source: cppreference "Symbol index" (std:: names, with removed ones marked)
+  - why: second-biggest systems language; head from every C++ course, tail from 30 years of standards
+  - risks: cpp-keyword and c-stdlib-function are pending; inherited C functions (printf, malloc) must be c-stdlib-function's, so Accepts says "declared in a C++ header, not inherited from C"
+  - calendar: Dec 15 (C++17 published, 2017)
+  - peer-of: rust-crate (and pending c-stdlib-function)
+  - from: peers-hw-lang
+  - overlap.py: cross-tags: data-structure 5/21: vector, map, unordered_map, bitset, deque
+- [x] **81. Name a .NET class** · `dotnet-class` · languages-tools · entry 3 · ~3000 answers
+  - head: Console, List, Dictionary, String, Task
+  - tail: StringBuilder → HttpClient → Span → Regex → Stopwatch → Lazy → Interlocked → ConditionalWeakTable → ReaderWriterLockSlim → BigInteger → Marshal → AppDomain → SecureString → Enumerable
+  - Bit Flip: BinaryFormatter (why: .NET's original serializer, a remote-code-execution gadget so dangerous Microsoft removed its implementation in .NET 9) · Works on my machine: none
+  - source: learn.microsoft.com .NET API browser (System.* namespaces of the base class library)
+  - why: the Windows developer's core vocabulary; balances the bank's Linux tilt
+  - risks: exceptions overlap pending java-exception's shape (keep them in or out consistently); WinForms/WPF/ASP.NET types should be out (BCL only) or the set is huge
+  - calendar: Feb 13 (.NET 1.0, 2002)
+  - peer-of: python-stdlib-module, win32-api-function
+  - from: peers-hw-lang
+- [x] **82. Name a 6502 instruction** · `6502-instruction` · hardware-security-history · entry 3 · ~160 answers
+  - head: LDA, STA, JMP, NOP, BRK
+  - tail: JSR → RTS → RTI → BNE → BEQ → CMP → ADC → SBC → TAX → TXS → BIT → ROR → LAX → SAX → DCP → ISC → SLO
+  - Bit Flip: XAA (why: an undocumented opcode whose result depends on a "magic constant" that varies with the chip batch and even temperature) · Works on my machine: none
+  - source: the MOS 6502 datasheet (56 documented), NMOS undocumented opcode tables (Visual6502 wiki, "No More Secrets"), 65C02 additions
+  - why: the CPU of the Apple II, C64, NES and Atari 2600; retro coders type a dozen, and undocumented opcodes make a storied tail
+  - risks: twin shape of x86-instruction (deliberate); undocumented opcodes have several names each (ISC/ISB), merge as aliases
+  - calendar: Sep 16 (6502 introduced at WESCON, 1975)
+  - peer-of: x86-instruction
+  - from: peers-hw-lang
+  - overlap.py: cross-tags: x86-instruction 5/23: JMP, NOP, CMP, ADC, ROR
+- [x] **83. Name an npm command** · `npm-command` · languages-tools · entry 3 · ~60 answers
+  - head: install, run, init, publish, test
+  - tail: ci → audit → link → pack → dedupe → fund → prune → shrinkwrap → deprecate → doctor → explain → query → sbom → owner → whoami
+  - Bit Flip: unpublish (why: left-pad's removal in 2016 broke thousands of builds, and npm rewrote unpublish's rules) · Works on my machine: xmas (why: the joke pick, npm's old easter-egg command)
+  - source: docs.npmjs.com CLI commands index (per major version, with removed commands)
+  - why: every JavaScript developer types these daily; a direct peer of a live category
+  - risks: small set (~60), near the 40 floor; npm-package is pending (different thing: packages, not commands)
+  - calendar: Mar 22 (left-pad unpublished, 2016)
+  - peer-of: git-subcommand
+  - from: peers-hw-lang
+  - overlap.py: cross-tags: unix-command 4/22: install, test, link, whoami
+- [x] **84. Name a Ruby gem** · `ruby-gem` · languages-tools · entry 3 · ~600 answers
+  - head: rails, rake, bundler, rspec, devise
+  - tail: nokogiri → sinatra → puma → sidekiq → pry → rubocop → capistrano → haml → sass → camping → shoes → rest-client → strong_password → bootstrap-sass
+  - Bit Flip: hpricot (why: the HTML parser by _why the lucky stiff, who in 2009 vanished and deleted his code from the internet) · Works on my machine: none
+  - source: rubygems.org (ranked by downloads), Ruby Toolbox categories
+  - why: Ruby's ecosystem shaped modern web tooling; the tail holds hijacked gems and _why's legacy
+  - risks: twin shape of rust-crate and pending npm-package; cap the tail by downloads so judges aren't flooded with junk gems
+  - calendar: Aug 19 (Whyday, _why's disappearance, 2009)
+  - peer-of: rust-crate
+  - from: peers-hw-lang
+- [x] **85. Name an Apache Software Foundation project** · `apache-project` · languages-tools · entry 3 · ~350 answers
+  - head: Apache HTTP Server, Kafka, Spark, Hadoop, Tomcat
+  - tail: Cassandra → Lucene → Maven → Ant → Struts → Log4j → Groovy → Cordova → Flink → Airflow → Subversion → OpenOffice → Zookeeper → Thrift → Wave
+  - Bit Flip: Struts (why: an unpatched Struts flaw was how attackers got into Equifax in 2017) · Works on my machine: Wave (why: the insider pick, Google Wave's retired afterlife at Apache)
+  - source: projects.apache.org (active) and attic.apache.org (retired)
+  - why: names Java and big-data developers use daily, with a graveyard tail
+  - risks: twin shape of pending cncf-project; podling (incubator-only) projects need a yes/no
+  - calendar: Mar 25 (ASF founded, 1999)
+  - peer-of: — (pending cncf-project's twin)
+  - from: peers-hw-lang
+  - overlap.py: cross-tags: programming-language 3/20: Spark, Ant, Groovy; web-server 2/20: Apache HTTP Server, Tomcat; well-known-port 2/20: Kafka, Subversion
+- [x] **86. Name a Node.js core module** · `nodejs-core-module` · languages-tools · entry 3 · ~55 answers
+  - head: fs, http, path, os, crypto
+  - tail: events → stream → child_process → cluster → worker_threads → vm → async_hooks → inspector → diagnostics_channel → perf_hooks → dgram → string_decoder → wasi → sqlite → punycode
+  - Bit Flip: domain (why: Node's failed attempt at async error handling, deprecated since 2015 and still shipped because too much depends on it) · Works on my machine: none
+  - source: nodejs.org/api index (per release, including deprecated modules)
+  - why: a direct peer of python-stdlib-module for the other huge scripting runtime
+  - risks: small (~55); node: prefixed and unprefixed names are one answer
+  - calendar: May 27 (Node.js first released, 2009)
+  - peer-of: python-stdlib-module
+  - from: peers-hw-lang
+- [x] **87. Name a Microsoft API or framework** · `microsoft-api` · os-systems · entry 3 · ~150 answers
+  - head: DirectX, .NET, Win32, Direct3D, ASP.NET
+  - tail: COM → DCOM → OLE → ActiveX → MFC → ATL → WinForms → WPF → WinRT → MAPI → TAPI → ODBC → DDE → WMI → GDI+ → DirectWrite → XNA → Silverlight → DirectInput
+  - Bit Flip: WinG (why: the 1994 stopgap graphics API that first let Windows run fast games, the seed of DirectX) · Works on my machine: none
+  - source: Wikipedia "Microsoft application programming interfaces" (182 members, 93% named)
+  - why: a deep Windows peer for the Linux trenches; every Windows developer has scars from three of these
+  - risks: overlaps graphics-api (Direct3D) and win32-api-function (functions, not APIs); scope line for products (.NET MAUI?) vs APIs
+  - calendar: —
+  - peer-of: linux-system-call, linux-ioctl-request
+  - mined: Microsoft application programming interfaces · 182 members · head 3675 · covered 13%
+  - from: mined-a
+- [x] **88. Name a certificate authority** · `certificate-authority` · hardware-security-history · entry 3 · ~80 answers
+  - head: Let's Encrypt, DigiCert, VeriSign, Comodo, GlobalSign
+  - tail: Sectigo → Entrust → Thawte → GoDaddy → GeoTrust → Symantec → StartCom → WoSign → CNNIC → TrustCor → Buypass → HARICA → QuoVadis → Actalis → ISRG
+  - Bit Flip: DigiNotar (why: hacked in 2011, its forged google.com certificate was used against Iranian users, and the CA went bankrupt within weeks) · Works on my machine: none
+  - source: Mozilla's CA Certificate Program / CCADB included-roots report (an official registry), plus the removed-CA history
+  - why: everyone clicks the padlock; the tail is a list of distrust scandals
+  - risks: corporate renames (Comodo → Sectigo, Symantec's sub-brands) need aliases; mid-size vetting load
+  - calendar: —
+  - peer-of: —
+  - mined: Computational trust · 52 members · head 7948 · covered 13%
+  - from: mined-a
+- [x] **89. Name a GUI toolkit** · `gui-toolkit` · languages-tools · entry 3 · ~100 answers
+  - head: Qt, GTK, Tkinter, Swing, WinForms
+  - tail: wxWidgets → WPF → Cocoa → Carbon → Motif → FLTK → Dear ImGui → Flutter → SwiftUI → MFC → VCL → Xaw → AWT → JavaFX → Avalonia → Lazarus LCL → Intuition
+  - Bit Flip: Intuition (why: the AmigaOS GUI library written in months for the 1985 Amiga, with preemptive windows on a 7 MHz machine) · Works on my machine: none
+  - source: Wikipedia "Widget toolkits" category and "List of widget toolkits"
+  - why: cross-platform peer at developer depth: Windows, macOS, Unix and retro all at once
+  - risks: overlaps frontend-ui-library (web UI) and pending gui-widget (widgets, not toolkits); Accepts must say native or desktop UI toolkit
+  - calendar: —
+  - peer-of: window-manager
+  - mined: Graphical user interfaces · 738 members · head 26406 · covered 13%
+  - from: mined-a
+- [x] **90. Name an identity or single sign-on product** · `identity-provider` · os-systems · entry 3 · ~60 answers
+  - head: Active Directory, Okta, Auth0, Keycloak, Azure AD
+  - tail: Ping Identity → OneLogin → FreeIPA → Authentik → Authelia → OpenLDAP → 389 Directory Server → Novell eDirectory → Shibboleth → Gluu → CAS → Duo Security → Sun Java System Directory Server
+  - Bit Flip: Novell NDS (why: the directory service that beat Active Directory to market by six years and still lost) · Works on my machine: none
+  - source: Wikipedia "Access control software" and "Directory services" categories
+  - why: every working developer has fought one of these
+  - risks: overlaps pending authentication-protocol (LDAP, SAML, Kerberos are protocols, not products); Accepts must separate them
+  - calendar: —
+  - peer-of: —
+  - mined: Access control software · 107 members · head 7948 · covered 7%
+  - from: mined-a
+- [x] **91. Name a content delivery network** · `cdn` · os-systems · entry 3 · ~40 answers
+  - head: Cloudflare, Akamai, Fastly, CloudFront, jsDelivr
+  - tail: Limelight → Edgio → Bunny.net → StackPath → Imperva → CDNetworks → ChinaCache → Netflix Open Connect → Google Global Cache → cdnjs → unpkg → Level 3 → Digital Island
+  - Bit Flip: Sandpiper Networks (why: the first commercial CDN, 1996, merged into Digital Island) · Works on my machine: none
+  - source: Wikipedia "Content delivery networks" category
+  - why: outage-famous (Fastly 2021, Cloudflare)
+  - risks: thin tail; overlaps pending cloud-provider and it-outage
+  - calendar: —
+  - peer-of: —
+  - mined: Distributed computing architecture · 959 members · head 25283 · covered 15%
+  - from: mined-a
+- [x] **92. Name an email standard or anti-spam scheme** · `email-standard` · os-systems · entry 3 · ~50 answers
+  - head: SMTP, IMAP, POP3, SPF, DKIM
+  - tail: DMARC → MIME → S/MIME → PGP → ARC → BIMI → MTA-STS → DANE → Sender Rewriting Scheme → greylisting → Hashcash → DNSBL → Sender ID → DomainKeys → UUCP mail
+  - Bit Flip: Hashcash (why: Adam Back's 1997 anti-spam proof-of-work, which Bitcoin later borrowed) · Works on my machine: none
+  - source: Wikipedia "Email authentication" category; IETF RFC index for mail
+  - why: everyone fights spam; the stack behind the inbox
+  - risks: overlaps network-protocol (SMTP, IMAP), pending http-header and email-client; tail ~50
+  - calendar: —
+  - peer-of: —
+  - mined: Email authentication · 123 members · head 10960 · covered 5%
+  - from: mined-a
+  - overlap.py: cross-tags: network-protocol 3/22: SMTP, IMAP, POP3; well-known-port 3/22: SMTP, IMAP, POP3
+- [x] **93. Name a cryptographer** · `cryptographer` · hardware-security-history · entry 3 · ~200 answers
+  - head: Alan Turing, Whitfield Diffie, Ron Rivest, Bruce Schneier, Claude Shannon
+  - tail: Martin Hellman → Adi Shamir → Ralph Merkle → Phil Zimmermann → David Chaum → Daniel J. Bernstein → Hal Finney → Joan Clarke → Elizebeth Friedman → William Friedman → Marian Rejewski → Agnes Meyer Driscoll → Moxie Marlinspike → Satoshi Nakamoto → James Ellis
+  - Bit Flip: Clifford Cocks (why: invented RSA at GCHQ in 1973; it stayed classified for 24 years) · Works on my machine: none (people category)
+  - source: Wikipedia "Cryptographers", "Cypherpunks", Bletchley Park staff lists
+  - why: from Bletchley to cypherpunks; most tail names carry a story
+  - risks: the category contains the Zodiac Killer, Poe and Jefferson: need a "designed or broke ciphers as notable work" rule; overlap with turing-award-winner (RSA, Diffie–Hellman)
+  - calendar: —
+  - peer-of: —
+  - mined: Cryptographers · 280 members · head 72044 · covered 5%
+  - from: mined-b
+  - overlap.py: cross-tags: turing-award-winner 4/21: Whitfield Diffie, Ron Rivest, Martin Hellman, Adi Shamir
+- [x] **94. Name a computer graphics pioneer** · `graphics-pioneer` · data-graphics-algorithms · entry 3 · ~120 answers
+  - head: Ed Catmull, Ivan Sutherland, John Carmack, Bui Tuong Phong, Pierre Bézier
+  - tail: Henri Gouraud → Jim Blinn → Jack Bresenham → Ken Perlin → Turner Whitted → Jim Kajiya → Loren Carpenter → Alvy Ray Smith → Pat Hanrahan → Paul Debevec → Jim Clark → Lance Williams → Frank Crow → Robert Cook
+  - Bit Flip: Martin Newell (why: modelled the Utah teapot from his wife's tea set) · Works on my machine: none (people category)
+  - source: Wikipedia "Computer graphics professionals", SIGGRAPH Coons and Achievement award lists
+  - why: players know the names from techniques (Phong, Gouraud, Bézier, Perlin) and discover they were people
+  - risks: category mixes animators and execs (Don Bluth, Jensen Huang): need a "made techniques, hardware or landmark CGI" rule; overlap shading-technique by name
+  - calendar: —
+  - peer-of: —
+  - mined: Computer graphics professionals · 221 members · head 24199 · covered 5%
+  - from: mined-b
+  - overlap.py: cross-tags: turing-award-winner 3/20: Ed Catmull, Ivan Sutherland, Pat Hanrahan
+- [x] **95. Name a free or open-source software developer** · `open-source-developer` · languages-tools · entry 3 · ~200 answers
+  - head: Linus Torvalds, Richard Stallman, Guido van Rossum, Rasmus Lerdorf, Theo de Raadt
+  - tail: Ian Murdock → Patrick Volkerding → Miguel de Icaza → Bram Moolenaar → Daniel Stenberg → Fabrice Bellard → Matt Mullenweg → Lennart Poettering → Alan Cox → Andrew Tridgell → Eric S. Raymond → Larry Wall → Drew DeVault → Werner Koch → Terry A. Davis
+  - Bit Flip: Werner Koch (why: maintained GnuPG nearly alone and almost quit for lack of money until a 2015 article raised funds overnight) · Works on my machine: none (people category)
+  - source: Wikipedia "Free software programmers"
+  - why: names behind tools everyone runs; xkcd 2347 in person form
+  - risks: overlap with language-designer (van Rossum, Wall, Lerdorf) and item 22; "developer" vs "advocate" (ESR) needs a rule
+  - calendar: Aug 25 (Linux announced, 1991)
+  - peer-of: —
+  - mined: Free software programmers · 294 members · head 18866 · covered 9%
+  - from: mined-b
+  - overlap.py: cross-tags: language-designer 4/20: Guido van Rossum, Rasmus Lerdorf, Larry Wall, Terry A. Davis
+- [x] **96. Name a job scheduler or workload manager** · `job-scheduler` · os-systems · entry 3 · ~50 answers
+  - head: cron, Kubernetes CronJob, Windows Task Scheduler, Apache Airflow, Slurm
+  - tail: at → anacron → systemd timers → PBS → LSF → HTCondor → Nomad → Quartz → Control-M → Oozie → Grid Engine → Mesos → Luigi → Dagster → JCL
+  - Bit Flip: Control-M (why: the mainframe batch scheduler most banks still run nightly, from 1987) · Works on my machine: a while-sleep loop in screen (joke pick)
+  - source: Wikipedia "Job scheduling", "Job scheduler" comparison
+  - why: cross-platform peer (Windows, mainframe, HPC, cloud) to the Linux-only trench
+  - risks: overlap with systemd-directive, kubernetes-resource-kind, unix-daemon (cron); workflow engines vs schedulers fuzz
+  - calendar: —
+  - peer-of: systemd-directive
+  - mined: Job scheduling · 68 members · head 4266 · covered 19%
+  - from: mined-b
+- [x] **97. Name a Sysinternals tool** · `sysinternals-tool` · os-systems · entry 4 · ~70 answers
+  - head: Process Explorer, Process Monitor, Autoruns, PsExec, TCPView
+  - tail: Sysmon → BgInfo → ZoomIt → RAMMap → VMMap → Handle → ListDLLs → Strings → SDelete → Desktops → Coreinfo → AccessChk → NotMyFault → BlueScreen → PsKill
+  - Bit Flip: RootkitRevealer (why: rare AND a story: Mark Russinovich used it in 2005 to find the Sony BMG CD rootkit, a scandal that ended in recalls and lawsuits) · Works on my machine: BlueScreen (why: the joke pick: a screensaver that fakes a BSOD and a reboot)
+  - source: Microsoft Learn Sysinternals index (learn.microsoft.com/sysinternals/downloads), plus Wikipedia "Sysinternals" for retired tools
+  - why: every Windows admin has a favourite; small, clean, story-rich set
+  - risks: only ~70 answers; entry 4 for non-Windows players
+  - calendar: —
+  - peer-of: linux-tracing-tool
+  - from: peers-os
+- [x] **98. Name an ARM instruction** · `arm-instruction` · hardware-security-history · entry 4 · ~900 answers
+  - head: MOV, LDR, STR, BL, ADD
+  - tail: B → CMP → LDM → STM → SVC → MRS → MSR → DMB → ISB → WFI → CSEL → ADRP → LDXR → STLR → BTI → PACIA → SMC
+  - Bit Flip: FJCVTZS (why: ARMv8.3 added a single instruction to convert a double to an integer exactly as JavaScript does, because browsers spend so long doing it) · Works on my machine: none
+  - source: Arm A64 and A32/T32 instruction set references (developer.arm.com)
+  - why: the ISA in every phone and Apple Silicon Mac; balances x86-instruction
+  - risks: entry 4 is above the preferred band; condition-code variants (BEQ, BNE) need a rule (one answer per base mnemonic or not)
+  - calendar: Apr 26 (first ARM1 silicon, 1985)
+  - peer-of: x86-instruction
+  - from: peers-hw-lang
+  - overlap.py: cross-tags: x86-instruction 4/23: MOV, STR, ADD, CMP
+- [x] **99. Name a cartridge enhancement chip or mapper** · `cartridge-chip` · hardware-security-history · entry 4 · ~80 answers
+  - head: Super FX, SA-1, MMC3, MMC1, DSP-1
+  - tail: Super FX 2 → MMC5 → Cx4 → S-DD1 → SPC7110 → ST018 → OBC1 → VRC6 → SVP → CIC → UxROM → AxROM → Namco 163 → Sunsoft 5B
+  - Bit Flip: VRC7 (why: Konami's mapper with a built-in FM synthesizer, used in exactly one game, Lagrange Point) · Works on my machine: SVP (why: the insider pick, the DSP that made Virtua Racing the most expensive Mega Drive cartridge)
+  - source: NESdev wiki mapper list, SNES enhancement-chip list (Wikipedia "List of Super NES enhancement chips"), Sega Retro
+  - why: a gamer head (Star Fox's Super FX) with a deep retro tail, each chip tied to a game
+  - risks: entry 4; iNES mapper numbers without names should be out; soundchip-only parts belong to pending sound-chip
+  - calendar: Feb 21 (Star Fox, the Super FX debut, Japan 1993)
+  - peer-of: gpu-microarchitecture
+  - from: peers-hw-lang
+- [x] **100. Name a Soviet or Eastern Bloc computer** · `soviet-computer` · hardware-security-history · entry 4 · ~100 answers
+  - head: Elektronika 60, BESM, Elbrus, Setun, MESM
+  - tail: Ural → Strela → Minsk → Nairi → ES EVM → SM EVM → Agat → Pravetz 82 → Robotron KC 85 → Elektronika BK-0010 → Mikrosha → Vector-06C → Korvet → Didaktik → MIR
+  - Bit Flip: Setun (why: Moscow State's 1958 ternary computer, the only balanced-ternary machine built in series) · Works on my machine: none
+  - source: Wikipedia "Computing in the Soviet Union", "Soviet computer systems", "Computers in Eastern Bloc"
+  - why: platform balance (the bank is DEC/IBM/Intel-heavy); Tetris was born on an Elektronika 60
+  - risks: head is thin (entry 4); ZX Spectrum clones are many and need a rule
+  - calendar: Jun 6 (Tetris, 1984)
+  - peer-of: dec-computer, home-computer-1980s
+  - mined: Computing in the Soviet Union · 137 members · head 1945 · covered 24%
+  - from: mined-b
+
+## B. Drafted, not recommended
+
+- [ ] **101. Name an online learning platform** · `online-learning-platform` · everyday-computing · entry 1 · ~70 answers
+  - head: Khan Academy, Duolingo, Coursera, Codecademy, Udemy
+  - tail: edX → freeCodeCamp → Brilliant → Skillshare → MasterClass → Udacity → Treehouse → Lynda.com → Pluralsight → MIT OpenCourseWare → Blackboard → Moodle → Canvas → Google Classroom
+  - Bit Flip: PLATO (why: a 1960 Illinois teaching system that also invented online forums, chat and multiplayer games) · Works on my machine: none
+  - source: Wikipedia "Learning management system" and "Massive open online course" lists
+  - why: every student has used several
+  - risks: PLATO is also in pending pre-web-online-service; LMS vs MOOC scope; tail ~70
+  - calendar: September (back to school)
+  - peer-of: —
+  - from: everyday-a
+- [ ] **102. Name a feed reader** · `feed-reader` · everyday-computing · entry 2 · ~70 answers
+  - head: Google Reader, Feedly, Inoreader, NetNewsWire, Flipboard
+  - tail: Bloglines → FeedDemon → NewsBlur → The Old Reader → Feedbin → Reeder → Liferea → Tiny Tiny RSS → Miniflux → Newsboat → Akregator → Netvibes → My Yahoo! → Digg Reader
+  - Bit Flip: My Netscape (why: the 1999 portal RSS was invented for) · Works on my machine: none
+  - source: Wikipedia "Comparison of feed aggregators"
+  - why: Google Reader grief is a shared memory
+  - risks: thin head beyond Google Reader for under-30s; tail ~70
+  - calendar: 1 July (Google Reader shutdown, 2013)
+  - peer-of: —
+  - from: everyday-a
+- [ ] **103. Name a Stack Exchange site** · `stack-exchange-site` · everyday-computing · entry 2 · ~180 answers
+  - head: Stack Overflow, Super User, Server Fault, Ask Ubuntu, Mathematics
+  - tail: Arqade → Seasoned Advice → Code Golf → Retrocomputing → Bricks → Puzzling → Worldbuilding → Academia → The Workplace → Cross Validated → MathOverflow → Ask Different → Unix & Linux
+  - Bit Flip: Mi Yodeya (why: the Judaism site, whose Hebrew name is the network's famous oddity) · Works on my machine: Meta Stack Exchange (why: the insider pick)
+  - source: Stack Exchange API /sites (the project already holds a key); traffic gives rarity
+  - why: clean registry and a free rarity signal
+  - risks: entry is 2-3 for non-developers; one company's site list is narrow for an everyday prompt
+  - calendar: 15 September (Stack Overflow opened, 2008)
+  - peer-of: —
+  - from: everyday-a
+- [ ] **104. Name a URL shortener** · `url-shortener` · everyday-computing · entry 2 · ~40 answers
+  - head: bit.ly, TinyURL, goo.gl, t.co, ow.ly
+  - tail: is.gd → v.gd → tr.im → cli.gs → Rebrandly → lnkd.in → youtu.be → amzn.to → j.mp → adf.ly → tiny.cc
+  - Bit Flip: tr.im (why: its 2009 shutdown notice set off the first link-rot scare) · Works on my machine: none
+  - source: Wikipedia "URL shortening" service list
+  - why: everyone has clicked one
+  - risks: thin tail (~40), below the brief's floor; branded short domains blur membership
+  - calendar: —
+  - peer-of: —
+  - from: everyday-a
+- [ ] **105. Name a video editing program** · `video-editor` · everyday-computing · entry 1 · ~90 answers
+  - head: Adobe Premiere, Final Cut Pro, iMovie, Windows Movie Maker, DaVinci Resolve
+  - tail: Avid Media Composer → Vegas → Kdenlive → Shotcut → OpenShot → Lightworks → CapCut → Pinnacle Studio → Cinelerra → Avidemux → VirtualDub → Media 100
+  - Bit Flip: Video Toaster (why: NewTek's Amiga card that brought broadcast effects to the desktop, used for TV in the 1990s) · Works on my machine: none
+  - source: Wikipedia "List of video editing software"
+  - why: creator-economy head
+  - risks: the owner rejected image editor and word processor for thin tails; this one's tail (~90) may be judged the same way
+  - calendar: —
+  - peer-of: —
+  - from: everyday-a
+- [ ] **106. Name a Microsoft product (not a Windows version)** · `microsoft-product` · everyday-computing · entry 1 · ~150 answers
+  - head: Xbox, Office, Teams, Surface, Bing
+  - tail: Microsoft Bob → Clippy → Zune → Kin → Encarta → Kinect → Microsoft Band → Tay → Hotmail → MSN Messenger → Visual Basic → Flight Simulator → Xenix → Courier → Comic Chat → Silverlight
+  - Bit Flip: Z-80 SoftCard (why: a CP/M card for the Apple II that was Microsoft's biggest revenue source in 1980) · Works on my machine: Microsoft Bob (joke pick)
+  - source: Wikipedia "List of Microsoft software", "List of Microsoft hardware"
+  - why: the Microsoft peer of killed-by-google and apple-product
+  - risks: answers scatter across many live categories (windows-accessory, instant-messenger, search-engine, emulator, ide); recommend apple-product instead unless the owner wants both
+  - calendar: 4 Apr (Microsoft founded, 1975)
+  - peer-of: killed-by-google (pending)
+  - from: everyday-b
+- [ ] **107. Name a motherboard form factor** · `motherboard-form-factor` · hardware-security-history · entry 2 · ~40 answers
+  - head: ATX, microATX, Mini-ITX, E-ATX, BTX
+  - tail: AT → Baby AT → LPX → NLX → WTX → FlexATX → DTX → Mini-DTX → Nano-ITX → Pico-ITX → Mobile-ITX → SSI CEB → SSI EEB → XTX → COM Express
+  - Bit Flip: BTX (why: Intel's ATX replacement, adopted by Dell and Gateway, then dropped) · Works on my machine: Mobile-ITX (insider)
+  - source: Wikipedia "Comparison of computer form factors"
+  - why: every PC builder picks one
+  - risks: thin tail; entry 2 only for builders
+  - calendar: —
+  - peer-of: —
+  - from: everyday-b
+- [ ] **108. Name a computer error message or error screen** · `error-message` · everyday-computing · entry 1 · ~100 answers
+  - head: Blue Screen of Death, Kernel panic, Segmentation fault, 404 Not Found, Not Responding
+  - tail: Abort, Retry, Fail? → Bad command or file name → Guru Meditation → Sad Mac → Red Ring of Death → Yellow Light of Death → PC LOAD LETTER → Keyboard not found, press F1 → It is now safe to turn off your computer → General protection fault → Chimes of death → Black screen of death
+  - Bit Flip: lp0 on fire (why: rare AND a story: a real Linux printer-driver message that dates from 1970s line printers that could actually set paper alight) · Works on my machine: Not a typewriter (why: the ENOTTY text Unix prints for the wrong thing, an insider favourite)
+  - source: Wikipedia "Screen of death" (error screens by platform), "Error message", Category:Computer errors; the Jargon File for the folklore messages
+  - why: every player has seen one; the tail belongs to every platform (Amiga, classic Mac, consoles, DOS, Unix)
+  - risks: needs a criterion: a message or screen with its own name or a fixed text, documented in a source; http-status-code overlaps on 404 and 500 (say whether those count); windows-bug-check (pending) covers stop codes such as IRQL_NOT_LESS_OR_EQUAL, so leave codes out here; this is not a "famous glitch" prompt (rejected): it counts messages, not incidents
+  - calendar: Friday the 13th
+  - peer-of: linux-errno (the same idea for everyone, not Linux only)
+  - from: peers-os
+- [ ] **109. Name an Apple app** · `apple-app` · everyday-computing · entry 1 · ~180 answers
+  - head: Safari, Finder, iTunes, GarageBand, Keynote
+  - tail: TextEdit → Preview → Activity Monitor → Automator → Stickies → Chess → Photo Booth → Front Row → Aperture → iWeb → iSync → Grapher → Font Book → Script Editor → HyperCard → MacPaint → Sherlock
+  - Bit Flip: Graphing Calculator (why: rare AND a story: after Apple cancelled his contract, Ron Avitzur kept sneaking into the building to finish it, and it shipped with the PowerPC Macs in 1994) · Works on my machine: Sherlock (why: the insider pick, the app that gave developers the word "Sherlocked")
+  - source: Wikipedia "List of Apple software" and "List of macOS built-in apps"; Apple's App Store developer page for current titles
+  - why: everyone has used half a dozen; the classic Mac and dead iLife apps give a story-rich tail
+  - risks: windows-accessory (pending) is its twin on Windows, so keep both from landing the same week; state that it means software Apple published (macOS, iOS, classic Mac OS), not hardware or services such as iCloud
+  - calendar: WWDC (June), Apple's founding day (April 1)
+  - peer-of: windows-accessory (pending)
+  - from: peers-os
+- [ ] **110. Name a discontinued Apple product** · `killed-by-apple` · everyday-computing · entry 1 · ~120 answers
+  - head: iPod, Newton, AirPort, iTunes, Lisa
+  - tail: QuickTake → eMate → iBook → Xserve → Aperture → iWeb → Ping → Dashboard → MobileMe → Apple III → Power Mac G4 Cube → iSight → AirPower → Butterfly keyboard → Apple Bandai Pippin
+  - Bit Flip: Pippin (why: rare AND a story: Apple's 1996 game console made with Bandai, which sold about 42,000 units) · Works on my machine: AirPower (why: the joke pick: announced in 2017 and cancelled in 2019 without shipping)
+  - source: Wikipedia "Timeline of Apple Inc. products", Category:Discontinued Apple Inc. products
+  - why: entry-1 nostalgia with a story tail
+  - risks: twin of killed-by-microsoft (item 5) and killed-by-google (pending): build at most two of the three; apple-macintosh-model (live) overlaps on old Macs (exclude Mac models)
+  - calendar: iPod launch (October 23)
+  - peer-of: killed-by-google (pending)
+  - from: peers-os
+- [ ] **111. Name an Android Jetpack library** · `jetpack-library` · languages-tools · entry 3 · ~100 answers
+  - head: Room, Jetpack Compose, ViewModel, LiveData, Navigation
+  - tail: WorkManager → Paging → DataStore → CameraX → Hilt → Lifecycle → Media3 → Benchmark → Glance → Emoji2 → Startup → Slice → Window → Biometric
+  - Bit Flip: Slices (why: a 2018 API for app snippets in search that Google quietly abandoned) · Works on my machine: none
+  - source: developer.android.com/jetpack/androidx/explorer (the AndroidX library index)
+  - why: Android's standard library, a peer of python-stdlib-module
+  - risks: head only for Android developers; names collide with generic words (Room, Paging, Window); the Bit Flip story is thin
+  - calendar: Google I/O (May)
+  - peer-of: python-stdlib-module / rust-crate
+  - from: peers-os
+- [ ] **112. Name a Windows Control Panel applet** · `control-panel-applet` · everyday-computing · entry 2 · ~70 answers
+  - head: Device Manager, Programs and Features, Display, Mouse, Power Options
+  - tail: Fonts → Game Controllers → Infrared → Speech Recognition → Windows Sidebar → Parental Controls → Mail → Java → Flash Player → QuickTime → Sound → Regional Settings → Add Hardware
+  - Bit Flip: Windows CardSpace (why: Microsoft's 2006 identity selector, removed in 2011) · Works on my machine: God Mode (why: the insider trick folder that lists every setting; needs a ruling, it is not an applet)
+  - source: Microsoft Learn canonical names of Control Panel items, the .cpl list per Windows version
+  - why: everyone has clicked one
+  - risks: windows-accessory (pending) overlaps on admin tools; names drift across versions; weak Bit Flip
+  - calendar: —
+  - peer-of: windows-accessory (pending)
+  - from: peers-os
+  - overlap.py: cross-tags: programming-language 2/20: Mouse, Java
+- [ ] **113. Name a Windows event ID** · `windows-event-id` · os-systems · entry 4 · ~100 answers
+  - head: 4624, 4625, 4688, 1102, 41
+  - tail: 4672 → 4720 → 4740 → 4768 → 4769 → 4776 → 5140 → 7045 → 6005 → 6006 → 6008 → 1074 → 4104 → 4663
+  - Bit Flip: 1102 (why: "the audit log was cleared", the event attackers create while erasing their tracks) · Works on my machine: none
+  - source: Microsoft Learn "Advanced security audit policies" event reference, Ultimate Windows Security event encyclopedia
+  - why: a Windows SOC analyst's http-status-code
+  - risks: numeric answers are hard to type and match from memory; entry 4; a mirror of linux-errno in shape
+  - calendar: —
+  - peer-of: linux-errno / http-status-code
+  - from: peers-os
+- [ ] **114. Name an OS install or disk imaging tool** · `disk-imaging-tool` · everyday-computing · entry 2 · ~60 answers
+  - head: Rufus, balenaEtcher, Ventoy, Media Creation Tool, Clonezilla
+  - tail: UNetbootin → Norton Ghost → Acronis True Image → Win32 Disk Imager → Raspberry Pi Imager → Boot Camp Assistant → Startup Disk Creator → WinToUSB → Macrium Reflect → dd → DriveImage XML → PartImage
+  - Bit Flip: Norton Ghost (why: the 1990s cloning tool whose name became the verb "to ghost" a machine) · Works on my machine: dd (why: the insider pick, "disk destroyer")
+  - source: Wikipedia "List of tools to create Live USB systems", "Comparison of disk cloning software"
+  - why: anyone who has installed an OS used one
+  - risks: backup-tool (pending) overlaps on cloning tools; Norton Ghost is not rare among older players
+  - calendar: —
+  - peer-of: bootloader
+  - from: peers-os
+- [ ] **115. Name an assembler** · `assembler` · languages-tools · entry 3 · ~120 answers
+  - head: NASM, MASM, GAS, TASM, FASM
+  - tail: YASM → ca65 → DASM → ACME → vasm → 64tass → RGBDS → WLA-DX → sjasmplus → Kick Assembler → Merlin → Devpac → A86 → ASM-One
+  - Bit Flip: SOAP (why: IBM 650's Symbolic Optimal Assembly Program placed each instruction on the drum where it would be under the read head just in time) · Works on my machine: none
+  - source: Wikipedia "Comparison of assemblers" and "Category:Assemblers"
+  - why: cross-ISA tools the x86 trench skipped
+  - risks: the live compiler category accepts "any program that translates source code" and may already take assemblers; check its accepted answers before building
+  - calendar: —
+  - peer-of: compiler
+  - from: peers-hw-lang
+  - overlap.py: cross-tags: programming-language 4/20: NASM, MASM, GAS, FASM; malware-family 2/20: ACME, Merlin; network-protocol 2/20: ACME, SOAP
+- [ ] **116. Name an Apple chip** · `apple-chip` · hardware-security-history · entry 2 · ~70 answers
+  - head: M1, M2, A17 Pro, M4, T2
+  - tail: A4 → A6 → A7 → A11 Bionic → M1 Ultra → S1 → W1 → H1 → U1 → R1 → C1 → Firestorm → Icestorm → Avalanche
+  - Bit Flip: A6 (why: Apple's first in-house CPU core, Swift, after buying PA Semi) · Works on my machine: none
+  - source: Wikipedia "Apple silicon" tables
+  - why: everyone with an iPhone or Mac knows the head
+  - risks: heavy overlap with system-on-chip (accepts phone and laptop processors) and arm-core (custom cores); weak Bit Flip
+  - calendar: Nov 10 (M1 launch event, 2020)
+  - peer-of: intel-microarchitecture
+  - from: peers-hw-lang
+  - overlap.py: cross-tags: system-on-chip 5/22: M1, M2, A17 Pro, M4, M1 Ultra; arm-core 4/22: M4, Firestorm, Icestorm, Swift
+- [ ] **117. Name a JVM bytecode instruction** · `jvm-opcode` · languages-tools · entry 4 · ~205 answers
+  - head: invokevirtual, aload, iadd, return, new
+  - tail: invokedynamic → athrow → monitorenter → tableswitch → lookupswitch → checkcast → instanceof → iinc → dup_x2 → multianewarray → ldc2_w → wide → breakpoint → impdep1
+  - Bit Flip: jsr (why: the subroutine instruction that made bytecode verification so hard that class files from Java 7 on may not use it) · Works on my machine: none
+  - source: JVM Specification chapter 6 (instruction set)
+  - why: the bytecode peer of x86-instruction
+  - risks: entry 4; process-vm covers the VMs, not opcodes
+  - calendar: —
+  - peer-of: x86-instruction
+  - from: peers-hw-lang
+- [ ] **118. Name a language version manager** · `version-manager` · languages-tools · entry 3 · ~45 answers
+  - head: nvm, pyenv, rustup, rbenv, asdf
+  - tail: rvm → sdkman → volta → fnm → mise → n → nodenv → jenv → goenv → ghcup → juliaup → perlbrew → kerl → tfenv
+  - Bit Flip: rvm (why: the original Ruby manager whose shell-function overrides of cd started the rbenv rebellion) · Works on my machine: none
+  - source: each tool's repository; no single list
+  - why: every developer juggles toolchain versions
+  - risks: no clean source; overlaps package-manager loosely; small set
+  - calendar: —
+  - peer-of: package-manager
+  - from: peers-hw-lang
+- [ ] **119. Name a JDK command-line tool** · `jdk-tool` · languages-tools · entry 3 · ~60 answers
+  - head: javac, java, jar, javadoc, jshell
+  - tail: jstack → jmap → jcmd → jconsole → jlink → jpackage → keytool → jarsigner → javap → jdeps → jfr → jwebserver → serialver → rmic → native2ascii → appletviewer
+  - Bit Flip: jjs (why: the Nashorn JavaScript shell, shipped in Java 8 and removed in 15 when Nashorn was dropped) · Works on my machine: none
+  - source: Oracle JDK tool specifications index (per release, removed tools in older indexes)
+  - why: Java developers' daily CLI, peer of unix-command for one ecosystem
+  - risks: narrow; a near-mirror of the platform-command trenches the brief warns about
+  - calendar: —
+  - peer-of: unix-command
+  - from: peers-hw-lang
+- [ ] **120. Name a digital rights or free software organization** · `digital-rights-org` · hardware-security-history · entry 3 · ~70 answers
+  - head: Electronic Frontier Foundation, Free Software Foundation, Creative Commons, Internet Archive, Mozilla Foundation
+  - tail: Open Source Initiative → Software Freedom Conservancy → Open Rights Group → La Quadrature du Net → EDRi → noyb → Chaos Computer Club → Pirate Party → Fight for the Future → Wikimedia Foundation → Apache Software Foundation → Linux Foundation → Public Knowledge
+  - Bit Flip: League for Programming Freedom (why: Stallman's 1989 group that marched against Apple's look-and-feel lawsuit and software patents) · Works on my machine: none
+  - source: Wikipedia "Intellectual property activism" and "Free and open-source software organizations" categories
+  - why: the politics behind the licences; good calendar dates
+  - risks: overlaps software-license and pending tech-court-case thematically; foundations vs activist groups scope
+  - calendar: Public Domain Day (1 January); Software Freedom Day (third Saturday of September)
+  - peer-of: —
+  - mined: Intellectual property activism · 428 members · head 90269 · covered 6%
+  - from: mined-a
+- [ ] **121. Name an AI accelerator chip** · `ai-accelerator` · hardware-security-history · entry 3 · ~80 answers
+  - head: TPU, Nvidia H100, A100, Apple Neural Engine, Cerebras WSE
+  - tail: Graphcore IPU → Habana Gaudi → AWS Trainium → Inferentia → Groq LPU → Tesla Dojo → SambaNova → Intel Movidius → Coral Edge TPU → AMD Instinct MI300 → Nvidia V100 → Blackwell B200 → Huawei Ascend
+  - Bit Flip: Intel Nervana NNP (why: Intel bought Nervana for ~$400M in 2016 and killed its chips three years later for Habana) · Works on my machine: none
+  - source: Wikipedia "Application-specific integrated circuits" and "AI accelerators" categories
+  - why: the hottest hardware story of the decade, with a graveyard tail
+  - risks: churns yearly (the owner disliked fast-moving sets for crypto); overlaps gpu-microarchitecture and graphics-card
+  - calendar: —
+  - peer-of: intel-microarchitecture
+  - mined: Application-specific integrated circuits · 190 members · head 10240 · covered 23%
+  - from: mined-a
+  - overlap.py: cross-tags: graphics-card 3/19: Nvidia H100, A100, Blackwell B200
+- [ ] **122. Name an industrial or vehicle bus protocol** · `fieldbus` · hardware-security-history · entry 4 · ~70 answers
+  - head: Modbus, CAN bus, PROFIBUS, OBD-II, EtherCAT
+  - tail: PROFINET → DeviceNet → BACnet → KNX → HART → OPC UA → DNP3 → LIN → FlexRay → MIL-STD-1553 → ARINC 429 → SpaceWire → CC-Link → Foundation Fieldbus → Interbus
+  - Bit Flip: MIL-STD-1553 (why: a 1973 avionics bus still flying in F-16s, the ISS and Mars missions) · Works on my machine: none
+  - source: Wikipedia "Industrial computing", "Serial buses" and "Industrial Ethernet" categories
+  - why: Stuxnet-era trivia; the bus under every car and factory
+  - risks: overlaps bus-standard (live) and network-protocol; entry 4 head
+  - calendar: —
+  - peer-of: —
+  - mined: Industrial computing · 117 members · head 9902 · covered 12%
+  - from: mined-a
+  - overlap.py: cross-tags: network-protocol 5/22: Modbus, BACnet, HART, DNP3, FlexRay
+- [ ] **123. Name a battery size or chemistry** · `battery` · hardware-security-history · entry 1 · ~70 answers
+  - head: AA, AAA, lithium-ion, 9-volt, CR2032
+  - tail: NiMH → NiCd → lead-acid → alkaline → zinc-carbon → 18650 → LiFePO4 → lithium polymer → mercury battery → Daniell cell → Leclanché cell → voltaic pile → zinc-air → solid-state battery → C cell
+  - Bit Flip: Oxford Electric Bell (why: a battery-driven bell ringing since 1840, one of the longest-running experiments) · Works on my machine: Baghdad Battery (the "ancient battery" joke pick)
+  - source: Wikipedia "Electric battery" category and "List of battery sizes", "List of battery types"
+  - why: instant entry-1 head; CR2032 is the CMOS battery on every motherboard
+  - risks: computing link is thin (electronics, not computing); two kinds (sizes and chemistries) in one prompt
+  - calendar: —
+  - peer-of: —
+  - mined: Electric battery · 617 members · head 17021 · covered 1%
+  - from: mined-a
+- [ ] **124. Name an ERP or CRM system** · `erp-crm` · languages-tools · entry 3 · ~80 answers
+  - head: SAP, Salesforce, Oracle E-Business Suite, Microsoft Dynamics, NetSuite
+  - tail: Odoo → Workday → PeopleSoft → JD Edwards → Baan → ServiceNow → HubSpot → Zoho CRM → SugarCRM → Infor → Epicor → Sage → ERPNext → Siebel → Lawson
+  - Bit Flip: Baan (why: once number two in ERP, collapsed in a 1998 accounting scandal) · Works on my machine: Excel (the ERP of most companies)
+  - source: Wikipedia "ERP software" and "Customer relationship management software" categories
+  - why: enterprise depth; IT-failure stories (Lidl, Hershey's 1999 Halloween)
+  - risks: low fun for students; overlaps it-outage via failed rollouts
+  - calendar: —
+  - peer-of: —
+  - mined: Data management software · 466 members · head 18472 · covered 24%
+  - from: mined-a
+- [ ] **125. Name an access control model** · `access-control-model` · hardware-security-history · entry 4 · ~40 answers
+  - head: RBAC, ACL, discretionary access control, mandatory access control, Unix permissions
+  - tail: ABAC → Bell–LaPadula → Biba → Clark–Wilson → Brewer–Nash → take-grant → capability-based security → lattice-based → ReBAC → Zanzibar → HRU model → Graham–Denning → context-based access control
+  - Bit Flip: Brewer–Nash (why: the "Chinese Wall" model built for conflicts of interest in finance firms) · Works on my machine: none
+  - source: Wikipedia "Computer access control" category; NIST access-control glossary
+  - why: textbook security with famous names
+  - risks: tail ~40, entry 4; overlaps item 18 (SELinux implements MAC)
+  - calendar: —
+  - peer-of: —
+  - mined: Computer access control · 433 members · head 27620 · covered 12%
+  - from: mined-a
+- [ ] **126. Name an IC package type** · `ic-package` · hardware-security-history · entry 4 · ~60 answers
+  - head: DIP, BGA, QFP, SOIC, PGA
+  - tail: LGA → QFN → PLCC → TO-220 → SOT-23 → TSOP → CSP → SIP → ZIP → CerDIP → TQFP → WLCSP → MCM → flip chip → DO-35
+  - Bit Flip: ZIP (zig-zag in-line package) (why: the vertical memory package of 1980s machines that nobody misses) · Works on my machine: none
+  - source: Wikipedia "List of integrated circuit packaging types" and "Chip carriers" category
+  - why: hardware-hobbyist depth, a peer to cpu-socket
+  - risks: acronym-heavy; entry 4 head; overlaps cpu-socket (LGA, PGA)
+  - calendar: —
+  - peer-of: cpu-socket
+  - mined: Printed circuit board manufacturing · 138 members · head 4257 · covered 5%
+  - from: mined-a
+  - overlap.py: cross-tags: network-protocol 2/20: SIP, ZIP
+- [ ] **127. Name a network device** · `network-device` · everyday-computing · entry 1 · ~50 answers
+  - head: router, switch, modem, hub, access point
+  - tail: repeater → bridge → gateway → firewall → load balancer → NIC → network tap → terminal server → CSU/DSU → multiplexer → acoustic coupler → Interface Message Processor → brouter → KVM switch
+  - Bit Flip: Interface Message Processor (why: the Honeywell box that was ARPANET's first router; the first message crashed it after "LO") · Works on my machine: none
+  - source: Wikipedia "Networking hardware" category
+  - why: entry-1 head for the everyday lane
+  - risks: generic nouns, thin tail, overlaps computer-port; fuzzy "device" scope
+  - calendar: ARPANET first message, 29 October (1969)
+  - peer-of: —
+  - mined: Networking hardware · 818 members · head 37261 · covered 10%
+  - from: mined-a
+  - overlap.py: cross-tags: design-pattern 2/19: bridge, gateway
+- [ ] **128. Name a RAID level or storage redundancy scheme** · `raid-level` · os-systems · entry 3 · ~35 answers
+  - head: RAID 0, RAID 1, RAID 5, RAID 6, RAID 10
+  - tail: RAID 2 → RAID 3 → RAID 4 → RAID 50 → RAID 60 → JBOD → RAID-Z → RAID-DP → RAID 1E → Drobo BeyondRAID → unRAID → Synology Hybrid RAID → MAID
+  - Bit Flip: RAID 2 (why: Hamming-code striping at bit level, used only on 1980s supercomputers like the Thinking Machines CM-2) · Works on my machine: none
+  - source: Wikipedia "Standard RAID levels", "Non-standard RAID levels", "Nested RAID levels"
+  - why: every sysadmin's head
+  - risks: thin (~35); near-twin of retired erasure-code (retired, so check why before reviving the shape)
+  - calendar: —
+  - peer-of: —
+  - mined: Fault-tolerant computer systems · 349 members · head 10441 · covered 21%
+  - from: mined-a
+- [ ] **129. Name a famous chart or data visualization** · `famous-visualization` · data-graphics-algorithms · entry 3 · ~50 answers
+  - head: London Tube map, periodic table, Keeling Curve, hockey stick graph, Gantt chart
+  - tail: Minard's map of Napoleon's march → John Snow's cholera map → Nightingale's rose diagram → Pioneer plaque → Arecibo message → Gapminder → Hertzsprung–Russell diagram → Mercator world map → Phillips curve → W. E. B. Du Bois's data portraits
+  - Bit Flip: Minard's map (why: Tufte called the 1869 chart of Napoleon's army shrinking "the best statistical graphic ever drawn") · Works on my machine: none
+  - source: Wikipedia "Data and information visualization" category, Tufte's canonical examples
+  - why: storied, cross-disciplinary
+  - risks: weak computing link; overlaps pending chart-type (Gantt chart is a type) and retired map-projection
+  - calendar: —
+  - peer-of: —
+  - mined: Data and information visualization · 320 members · head 11690 · covered 5%
+  - from: mined-a
+- [ ] **130. Name a darknet market or dark web site** · `darknet-site` · hardware-security-history · entry 2 · ~70 answers
+  - head: Silk Road, AlphaBay, The Hidden Wiki, Dream Market, Hydra
+  - tail: Agora → Evolution → Sheep Marketplace → Black Market Reloaded → Silk Road 2.0 → Atlantis → Wall Street Market → Empire Market → DarkMarket → Playpen → Utopia → Valhalla → Abraxas → Hansa → Freedom Hosting
+  - Bit Flip: Hansa (why: Dutch police secretly ran it for a month after AlphaBay fell and logged the refugees) · Works on my machine: Facebook's .onion (the insider pick: facebookcorewwwi.onion)
+  - source: Wikipedia "Dark web", "Darknet markets"
+  - why: heists, exit scams and Ross Ulbricht; a tail of storied busts
+  - risks: dark subject for a daily game (owner call); forums vs markets scope; network names (Tor, I2P) are a different kind and go out
+  - calendar: Oct 2 (Silk Road seized, 2013)
+  - peer-of: —
+  - mined: Dark web · 157 members · head 123528 · covered 11%
+  - from: mined-b
+- [ ] **131. Name an undeciphered code or text** · `undeciphered-code` · hardware-security-history · entry 2 · ~45 answers
+  - head: Voynich manuscript, Zodiac cipher, Kryptos, Beale ciphers, Linear A
+  - tail: Dorabella cipher → Phaistos Disc → Rongorongo → Codex Seraphinianus → Tamam Shud → D'Agapeyeff cipher → Shugborough inscription → Rohonc Codex → Chaocipher → Copiale cipher → Voynich → Indus script → Ricky McCormick's notes → Cicada 3301
+  - Bit Flip: Copiale cipher (why: an 18th-century secret society's book cracked in 2011 with machine-translation tools) · Works on my machine: none
+  - source: Wikipedia "Undeciphered historical codes and ciphers"
+  - why: mysteries with Reddit-scale lore, entry 2
+  - risks: twin edge with historical-cipher (systems vs texts); "undeciphered" goes stale when solved (Z340, 2020); scripts (Linear A) need a ruling; tail ~45
+  - calendar: —
+  - peer-of: —
+  - mined: Undeciphered historical codes and ciphers · 38 members · head 19877 · covered 0%
+  - from: mined-b
+  - overlap.py: cross-tags: historical-cipher 2/19: Chaocipher, Copiale cipher
+- [ ] **132. Name an artificial life simulation** · `artificial-life` · data-graphics-algorithms · entry 3 · ~50 answers
+  - head: Creatures, Boids, Spore, Conway's Game of Life, SimLife
+  - tail: Tierra → Avida → Polyworld → Framsticks → Darwinbots → Biomorphs → Core War → Evolve → Lenia → Ecosim → Species: Artificial Life, Real Evolution → The Bibites → Primordial Life
+  - Bit Flip: Tierra (why: Tom Ray's 1991 digital soup where parasites evolved unprogrammed) · Works on my machine: none
+  - source: Wikipedia "Artificial life", "Evolutionary computation" (named systems only)
+  - why: games and research overlap; good stories
+  - risks: scope fuzz (concepts like gray goo in the category); overlap with item 24 and game-ai-technique
+  - calendar: —
+  - peer-of: —
+  - mined: Artificial life · 138 members · head 14170 · covered 6%
+  - from: mined-b
+  - overlap.py: cross-tags: computational-model 2/19: Conway's Game of Life, Lenia
+- [ ] **133. Name a kernel developer** · `kernel-developer` · os-systems · entry 4 · ~60 answers
+  - head: Linus Torvalds, Ken Thompson, Andrew S. Tanenbaum, Dave Cutler, Greg Kroah-Hartman
+  - tail: Avie Tevanian → Theo de Raadt → Hans Reiser → Andy Hertzfeld → Alan Cox → Ingo Molnár → Con Kolivas → Jordan Hubbard → Bill Jolitz → Lynne Jolitz → Matthew Dillon → Richard Rashid → Jochen Liedtke → Robert Love
+  - Bit Flip: Con Kolivas (why: anaesthetist who wrote Linux schedulers in his spare time and quit after his work was rejected) · Works on my machine: none
+  - source: Wikipedia "Kernel programmers"
+  - why: platform spread (Cutler's NT, Mach, BSD, L4)
+  - risks: thin head beyond Torvalds; heavy overlap with item 21
+  - calendar: —
+  - peer-of: —
+  - mined: Kernel programmers · 59 members · head 3995 · covered 14%
+  - from: mined-b
+- [ ] **134. Name a computer science award** · `cs-award` · hardware-security-history · entry 3 · ~60 answers
+  - head: Turing Award, Gödel Prize, Knuth Prize, Loebner Prize, Hutter Prize
+  - tail: Dijkstra Prize → Grace Murray Hopper Award → IEEE John von Neumann Medal → Nevanlinna Prize → Kyoto Prize → Pwnie Awards → Millennium Technology Prize → ACM Prize in Computing → Lovelace Medal → Emanuel R. Piore Award → Eckert–Mauchly Award → Gordon Bell Prize → Japan Prize → Draper Prize
+  - Bit Flip: Loebner Prize bronze medal for "most human" (why: the annual Turing-test contest whose judges once picked a human as a computer) · Works on my machine: none
+  - source: Wikipedia "Computer science awards"
+  - why: a twin-free complement to turing-award-winner
+  - risks: thin head; category includes people (laureates)
+  - calendar: Mar (Turing Award announcement)
+  - peer-of: —
+  - mined: Computer science awards · 126 members · head 1469 · covered 7%
+  - from: mined-b
+- [ ] **135. Name a transit card or contactless smart card** · `smart-card` · everyday-computing · entry 1 · ~100 answers
+  - head: Oyster card, Octopus card, Suica, SIM card, Clipper card
+  - tail: Opal → Presto → Navigo → OV-chipkaart → EZ-Link → T-money → Myki → Charlie Card → Leap card → MIFARE → FeliCa → Java Card → Common Access Card → eSIM → EMV
+  - Bit Flip: Octopus card (why: Hong Kong's 1997 card, the world's first contactless stored-value transit card) · Works on my machine: none
+  - source: Wikipedia "Smart cards", "Contactless smart cards", "List of smart cards"
+  - why: travel-collector fun; MIFARE Classic crack story
+  - risks: transit trivia more than computing; card brands vs chip platforms mixed; overlap payment-system (EMV)
+  - calendar: —
+  - peer-of: —
+  - mined: Smart cards · 207 members · head 8242 · covered 9%
+  - from: mined-b
+- [ ] **136. Name a mechanical calculating aid** · `calculating-aid` · hardware-security-history · entry 2 · ~70 answers
+  - head: abacus, slide rule, Napier's bones, Pascaline, Difference Engine
+  - tail: Curta → Arithmometer → Comptometer → Antikythera mechanism → nomogram → planimeter → quipu → sector → Stepped reckoner → Millionaire calculator → Addiator → sectograph → Genaille–Lucas rulers → Leibniz wheel
+  - Bit Flip: Curta (why: designed by Curt Herzstark in Buchenwald, the "pepper grinder" rally drivers used until the 1970s) · Works on my machine: fingers (the joke pick)
+  - source: Wikipedia "Mathematical tools", "Mechanical calculators"
+  - why: storied pre-electronic tail, entry 2
+  - risks: twin of pending calculator if that accepts mechanical calculators; ask before building
+  - calendar: —
+  - peer-of: —
+  - mined: Mathematical tools · 135 members · head 6109 · covered 14%
+  - from: mined-b
+- [ ] **137. Name a minicomputer** · `minicomputer` · hardware-security-history · entry 4 · ~120 answers
+  - head: PDP-11, PDP-8, VAX, Data General Nova, AS/400
+  - tail: HP 3000 → Wang VS → Prime 50 → Interdata 7/32 → Eclipse MV/8000 → IBM System/3 → Honeywell 316 → SDS 940 → CDC 160 → Norsk Data Nord → Perkin-Elmer 3200 → TI-990 → ICL 2900 → Tandem NonStop → Elektronika 60
+  - Bit Flip: Honeywell 316 (why: the "Kitchen Computer" sold in a 1969 Neiman Marcus catalogue for recipes; none sold) · Works on my machine: none
+  - source: Wikipedia "Minicomputers"
+  - why: platform balance beyond DEC
+  - risks: twin of dec-computer for its whole head; covered 29%; would need "not DEC" which reads oddly
+  - calendar: —
+  - peer-of: dec-computer
+  - mined: Minicomputers · 220 members · head 4842 · covered 29%
+  - from: mined-b
+  - overlap.py: cross-tags: dec-computer 3/20: PDP-11, PDP-8, VAX; instruction-set-architecture 3/20: PDP-11, PDP-8, VAX
+- [ ] **138. Name a Flash cartoon or web animation** · `web-animation` · everyday-computing · entry 2 · ~60 answers
+  - head: Homestar Runner, Salad Fingers, Happy Tree Friends, Charlie the Unicorn, Hazbin Hotel
+  - tail: Weebl and Bob → Badger Badger Badger → Llamas with Hats → Asdfmovie → Making Fiends → Joe Cartoon → Animator vs. Animation → Xiao Xiao → Eddsworld → Strindberg and Helium → Zombo.com → Peanut Butter Jelly Time → End of Ze World → Dumb Ways to Die
+  - Bit Flip: Xiao Xiao (why: stick-figure fights that seeded Newgrounds' animation culture and Animator vs. Animation) · Works on my machine: none
+  - source: Wikipedia "Web animation", "Flash cartoons"
+  - why: nostalgic entry-2 culture for the everyday lane
+  - risks: mined category is mostly studios (Pixar, Don Bluth): needs a narrower source; overlap with pending browser-game (Newgrounds); thin sourcing
+  - calendar: Dec 31 (Flash end of life, 2020)
+  - peer-of: —
+  - mined: Web animation · 162 members · head 32893 · covered 2%
+  - from: mined-b
+- [ ] **139. Name a quantum computing researcher** · `quantum-researcher` · data-graphics-algorithms · entry 4 · ~80 answers
+  - head: Peter Shor, David Deutsch, Richard Feynman, Lov Grover, Scott Aaronson
+  - tail: Charles Bennett → Gilles Brassard → Alexei Kitaev → John Preskill → Michel Devoret → Seth Lloyd → Umesh Vazirani → Ignacio Cirac → Peter Zoller → Artur Ekert → Juan Maldacena → Michelle Simmons → Raymond Laflamme → Daniel Gottesman
+  - Bit Flip: Stephen Wiesner (why: invented quantum money in the late 1960s; rejected by journals, published 13 years later, then left science to farm) · Works on my machine: none
+  - source: Wikipedia "Quantum information scientists"
+  - why: complements quantum-algorithm
+  - risks: theory-heavy; thin head
+  - calendar: Apr 14 (World Quantum Day)
+  - peer-of: —
+  - mined: Quantum information scientists · 93 members · head 2604 · covered 5%
+  - from: mined-b
+- [ ] **140. Name a web pioneer** · `web-pioneer` · languages-tools · entry 3 · ~80 answers
+  - head: Tim Berners-Lee, Marc Andreessen, Brendan Eich, Rasmus Lerdorf, David Heinemeier Hansson
+  - tail: Robert Cailliau → John Resig → Ian Hickson → Håkon Wium Lie → Bert Bos → Jeffrey Zeldman → Eric Meyer → Ted Nelson → Lou Montulli → Jon Postel → Douglas Crockford → Aaron Swartz → Steve Huffman → David Filo
+  - Bit Flip: Lou Montulli (why: invented the cookie and the blink tag at Netscape, and wrote Lynx) · Works on my machine: none
+  - source: Wikipedia "Web developers"
+  - why: names behind daily web tech
+  - risks: overlap with language-designer and item 21; category includes founders (Brin, Huffman)
+  - calendar: Aug 6 (first website, 1991)
+  - peer-of: —
+  - mined: Web developers · 84 members · head 14549 · covered 6%
+  - from: mined-b
+  - overlap.py: cross-tags: language-designer 3/21: Tim Berners-Lee, Brendan Eich, Rasmus Lerdorf
+- [ ] **141. Name an optimization solver** · `optimization-solver` · data-graphics-algorithms · entry 4 · ~50 answers
+  - head: CPLEX, Gurobi, Excel Solver, GLPK, OR-Tools
+  - tail: SCIP → IPOPT → MOSEK → FICO Xpress → Knitro → CVXPY → CBC → HiGHS → BARON → SNOPT → MINOS → lp_solve → AMPL → GAMS → JuMP
+  - Bit Flip: MINOS (why: Stanford's 1970s Fortran solver still embedded in modern modelling tools) · Works on my machine: Excel Solver (the joke pick)
+  - source: Wikipedia "Mathematical optimization software"
+  - why: applied, clean list
+  - risks: thin head; covered 29% (overlap with stats-software and math-software, item 14)
+  - calendar: —
+  - peer-of: —
+  - mined: Mathematical optimization software · 78 members · head 1929 · covered 29%
+  - from: mined-b
+  - overlap.py: cross-tags: programming-language 4/20: Knitro, AMPL, GAMS, JuMP; domain-specific-language 2/20: AMPL, GAMS
+
+## C. Near-duplicates of a live category (unticked by the overlap rule)
+
+A narrower day of a live category can still be worth it (windows-version is 83% inside operating-system and was
+approved). Tick one here and say so; its overlap stays in its risks.
+
+- [ ] **142. Name a note-taking app** · `note-taking-app` · everyday-computing · entry 1 · ~80 answers
+  - head: Evernote, OneNote, Notion, Google Keep, Apple Notes
+  - tail: Obsidian → Simplenote → Bear → Roam Research → Joplin → Logseq → Standard Notes → Tomboy → Zim → Org mode → Workflowy → Dynalist → Stickies → TiddlyWiki
+  - Bit Flip: Notational Velocity (why: a 2002 Mac app whose search-or-create box inspired nvALT and Simplenote) · Works on my machine: Org mode (why: the Emacs insider pick)
+  - source: Wikipedia "Comparison of note-taking software"
+  - why: everyone uses one; tribal tail
+  - risks: overlaps wiki (TiddlyWiki), text-editor; tail ~80
+  - calendar: —
+  - peer-of: —
+  - from: everyday-a
+  - overlap.py: NEAR-DUPLICATE : wiki 6/20: Notion, Obsidian, Roam Research, Logseq, Zim, TiddlyWiki
+- [ ] **143. Name a blogging platform** · `blogging-platform` · everyday-computing · entry 1 · ~60 answers
+  - head: WordPress, Blogger, Tumblr, Medium, Substack
+  - tail: LiveJournal → Xanga → Movable Type → TypePad → Ghost → Posterous → Dreamwidth → Diaryland → Vox → Svbtle → Greymatter → Write.as
+  - Bit Flip: Open Diary (why: 1998, the site that invented reader comments on blogs) · Works on my machine: none
+  - source: Wikipedia "Blog software" and "Blog hosting services" categories
+  - why: early-web nostalgia
+  - risks: twin of live cms (WordPress, website builders); tail ~60
+  - calendar: —
+  - peer-of: —
+  - from: everyday-a
+  - overlap.py: near-duplicate: cms 11/19: WordPress, Blogger, Tumblr, Medium, Substack, LiveJournal
+- [ ] **144. Name a real-time operating system** · `rtos` · os-systems · entry 3 · ~90 answers
+  - head: FreeRTOS, VxWorks, QNX, Zephyr, RTEMS
+  - tail: ThreadX → µC/OS → ChibiOS → NuttX → INTEGRITY → LynxOS → eCos → Contiki → RIOT → TinyOS → Mbed OS → OSE → iRMX → pSOS → Nucleus → embOS → PikeOS → seL4
+  - Bit Flip: ITRON (why: rare AND a story: the Japanese TRON spec runs in billions of devices, after US trade pressure in 1989 kept the TRON PC out of schools) · Works on my machine: none
+  - source: Wikipedia "Comparison of real-time operating systems"
+  - why: embedded developers' head, with Mars Pathfinder (VxWorks priority inversion) and Apollo-era stories in reach
+  - risks: operating-system (live) accepts any OS, so this is a subset of it, not a twin in shape; fine if spaced
+  - calendar: Mars Pathfinder landing (July 4)
+  - peer-of: linux-kernel-config-option (the non-Linux kernels)
+  - from: peers-os
+  - overlap.py: NEAR-DUPLICATE : operating-system 17/25: FreeRTOS, VxWorks, QNX, Zephyr, RTEMS, ThreadX
+- [ ] **145. Name a router firmware or network OS** · `router-firmware` · os-systems · entry 3 · ~60 answers
+  - head: OpenWrt, DD-WRT, pfSense, OPNsense, Cisco IOS
+  - tail: Tomato → FreshTomato → Gargoyle → RouterOS → EdgeOS → Junos → VyOS → IPFire → Smoothwall → m0n0wall → Asuswrt-Merlin → Freifunk → NX-OS → FortiOS
+  - Bit Flip: LEDE (why: rare AND a story: the 2016 fork of OpenWrt by its own core developers, which merged back in 2018 under the old name) · Works on my machine: none
+  - source: Wikipedia "List of router and firewall distributions", "List of router firmware projects"
+  - why: home-lab players know the head; the WRT54G-era tail has stories
+  - risks: firewall (pending) overlaps on pfSense/OPNsense; the tail is ~60
+  - calendar: —
+  - peer-of: linux-network-interface-type
+  - from: peers-os
+  - overlap.py: NEAR-DUPLICATE : operating-system 15/21: OpenWrt, DD-WRT, pfSense, OPNsense, Cisco IOS, Tomato
+- [ ] **146. Name an IBM mainframe operating system or subsystem** · `mainframe-software` · os-systems · entry 4 · ~70 answers
+  - head: z/OS, CICS, MVS, JCL, DB2
+  - tail: OS/360 → z/VM → VM/CMS → z/VSE → TSO → ISPF → IMS → JES2 → JES3 → RACF → VTAM → SMP/E → MTS → MUSIC/SP → TSS/360 → OS/400 → TPF
+  - Bit Flip: TPF (why: rare AND a story: grew out of the 1960s SABRE airline reservation system and still runs airline and card-payment transactions) · Works on my machine: none
+  - source: Wikipedia "History of IBM mainframe operating systems", Category:IBM mainframe operating systems, Category:IBM mainframe software
+  - why: the first platform without a single prompt in the bank; banks and airlines still run it
+  - risks: entry 4; JCL is a language, not a subsystem (state software and system components); ibm-computer (pending) covers the hardware
+  - calendar: System/360 announcement (April 7)
+  - peer-of: linux-system-call (the other platform underneath everything)
+  - from: peers-os
+  - overlap.py: NEAR-DUPLICATE : operating-system 10/22: z/OS, MVS, OS/360, z/VM, z/VSE, MTS
+- [ ] **147. Name a custom Android ROM** · `android-rom` · os-systems · entry 3 · ~60 answers
+  - head: LineageOS, CyanogenMod, GrapheneOS, CalyxOS, /e/OS
+  - tail: Paranoid Android → AOKP → Resurrection Remix → Pixel Experience → crDroid → OmniROM → DivestOS → Replicant → MIUI.eu → SlimROM → Evolution X → ArrowOS
+  - Bit Flip: Replicant (why: rare AND a story: the FSF-backed ROM that removes every proprietary blob, at the cost of most hardware) · Works on my machine: none
+  - source: Wikipedia "List of custom Android distributions"
+  - why: Android hobbyists' head
+  - risks: mobile-operating-system (live) already accepts most of these (LineageOS is an OS for phones), so it is near-duplicate; vendor skins (MIUI, One UI) are out there too
+  - calendar: —
+  - peer-of: mobile-operating-system
+  - from: peers-os
+  - overlap.py: near-duplicate: mobile-operating-system 11/19: LineageOS, CyanogenMod, GrapheneOS, CalyxOS, Paranoid Android, AOKP; operating-system 9/19: LineageOS, GrapheneOS, CalyxOS, /e/OS, Paranoid Android, crDroid
+- [ ] **148. Name a program born in the OpenBSD project** · `openbsd-program` · os-systems · entry 4 · ~40 answers
+  - head: OpenSSH, tmux, pf, LibreSSL, doas
+  - tail: OpenNTPD → OpenBGPD → OpenSMTPD → relayd → httpd → mandoc → signify → CARP → pfsync → spamd → OpenIKED → rpki-client → acme-client
+  - Bit Flip: CARP (why: built from scratch in 2003 because Cisco's VRRP patent made the open protocol unusable; its logo is a fish swallowing a VRRP-shaped one) · Works on my machine: none
+  - source: openbsd.org "Projects" list, Wikipedia "OpenBSD" (subprojects)
+  - why: the head is tools everyone uses without knowing where they came from
+  - risks: only ~40; membership by origin needs care (tmux joined OpenBSD later)
+  - calendar: OpenBSD release (April/October)
+  - peer-of: unix-daemon (BSD side)
+  - from: peers-os
+  - overlap.py: near-duplicate: unix-daemon 6/18: OpenSSH, OpenNTPD, OpenBGPD, OpenSMTPD, httpd, OpenIKED
+- [ ] **149. Name an esoteric programming language** · `esoteric-language` · languages-tools · entry 2 · ~400 answers
+  - head: Brainfuck, Whitespace, Malbolge, LOLCODE, INTERCAL
+  - tail: Befunge → Piet → Chef → Shakespeare → Ook! → ArnoldC → Unlambda → HQ9+ → Rockstar → Hexagony → GolfScript → 05AB1E → Velato → Folders → Whenever
+  - Bit Flip: FALSE (why: Wouter van Oortmerssen's 1993 stack language with a 1 KB compiler, which Urban Müller set out to beat, producing Brainfuck) · Works on my machine: JSFuck (why: the clever-sounding pick, JavaScript written in six characters)
+  - source: esolangs.org language list (thousands; cut to those with a Wikipedia article or an implementation), Wikipedia "Esoteric programming language"
+  - why: a joke-loving audience, a famous head and a long, very funny tail
+  - risks: subset of the live programming-language, which accepts these too (same shape as video-game-console-1990s inside video-game-console); esolangs.org has thousands of one-day joke pages, so Accepts needs a bar (an implementation or a Wikipedia article)
+  - calendar: Apr 1 (fits the April-fools spirit; Brainfuck appeared in 1993)
+  - peer-of: —
+  - from: peers-hw-lang
+  - overlap.py: NEAR-DUPLICATE : programming-language 14/23: Brainfuck, Whitespace, Malbolge, LOLCODE, INTERCAL, Befunge
+- [ ] **150. Name an Atari product** · `atari-product` · hardware-security-history · entry 2 · ~80 answers
+  - head: Atari 2600, Pong, Atari ST, Atari Jaguar, Atari Lynx
+  - tail: Atari 5200 → Atari 7800 → Atari 800 → 130XE → Falcon030 → Portfolio → Mega STE → TT030 → Jaguar CD → Mindlink → Cosmos → XEGS → VCS (2021)
+  - Bit Flip: Atari Portfolio (why: the first DOS palmtop, which John Connor uses to crack an ATM in Terminator 2) · Works on my machine: Transputer Workstation (why: the insider pick, Atari's parallel workstation)
+  - source: Wikipedia "List of Atari products" and Atari Inc./Corp. hardware categories
+  - why: a vendor peer for the Apple and DEC lists, spanning consoles and computers
+  - risks: overlaps video-game-console and home-computer-1980s in the head (as apple-macintosh-model does); games and arcade cabinets need a yes/no (recommend hardware only, Pong as a console and cabinet counts)
+  - calendar: Jun 27 (Atari founded, 1972)
+  - peer-of: apple-macintosh-model, dec-computer
+  - from: peers-hw-lang
+  - overlap.py: NEAR-DUPLICATE : video-game-console 6/20: Atari 2600, Atari Jaguar, Atari Lynx, Atari 5200, Atari 7800, VCS
+- [ ] **151. Name a Z80 instruction** · `z80-instruction` · hardware-security-history · entry 4 · ~120 answers
+  - head: LD, JP, NOP, HALT, CALL
+  - tail: DJNZ → LDIR → LDDR → EXX → EX AF,AF' → IM 2 → OTIR → INIR → CPIR → RLD → RRD → NEG → DAA → SLL
+  - Bit Flip: SLL (why: an undocumented shift that sets bit 0 instead of clearing it, nicknamed "shift left logical" though it isn't) · Works on my machine: none
+  - source: Zilog Z80 CPU User Manual, "The Undocumented Z80 Documented"
+  - why: CPU of the Spectrum, MSX, Game Boy (variant) and TI calculators
+  - risks: a second retro instruction day beside 6502-instruction, the mirror the brief warns against; pick one
+  - calendar: Jul 1976 (Z80 release)
+  - peer-of: x86-instruction
+  - from: peers-hw-lang
+  - overlap.py: near-duplicate: x86-instruction 6/22: JP, NOP, HALT, CALL, NEG, DAA
+- [ ] **152. Name a Commodore computer** · `commodore-computer` · hardware-security-history · entry 2 · ~50 answers
+  - head: Commodore 64, Amiga 500, VIC-20, PET, Commodore 128
+  - tail: Plus/4 → C16 → SX-64 → CBM-II → MAX Machine → KIM-1 → Amiga 1000 → Amiga 1200 → CDTV → CD32 → Amiga 4000
+  - Bit Flip: Commodore 65 (why: a finished-looking prototype cancelled in 1991, sold off in the bankruptcy liquidation) · Works on my machine: none
+  - source: Wikipedia "List of Commodore products"
+  - why: vendor peer for Apple and DEC
+  - risks: most answers are also home-computer-1980s answers; small set
+  - calendar: Apr 29 (Commodore's bankruptcy, 1994)
+  - peer-of: apple-macintosh-model
+  - from: peers-hw-lang
+  - overlap.py: near-duplicate: home-computer-1980s 7/18: Commodore 64, Amiga 500, VIC-20, Commodore 128, C16, KIM-1
+- [ ] **153. Name a package registry** · `package-registry` · languages-tools · entry 3 · ~60 answers
+  - head: npm, PyPI, crates.io, Maven Central, RubyGems
+  - tail: NuGet → CPAN → CRAN → Packagist → Hackage → Hex → pub.dev → CocoaPods → Clojars → opam → LuaRocks → JSR → conda-forge → MELPA → CTAN
+  - Bit Flip: CTAN (why: the 1992 TeX archive whose design CPAN copied, the ancestor of every registry) · Works on my machine: none
+  - source: Wikipedia "List of software package management systems", libraries.io platform list
+  - why: cross-ecosystem head
+  - risks: package-manager is live and accepts most heads (npm is both manager and registry); thin
+  - calendar: —
+  - peer-of: package-manager
+  - from: peers-hw-lang
+  - overlap.py: near-duplicate: package-manager 7/22: npm, RubyGems, NuGet, CPAN, Hex, CocoaPods
+- [ ] **154. Name a macOS or classic Mac OS version** · `macos-version` · everyday-computing · entry 2 · ~50 answers
+  - head: Catalina, Big Sur, Mojave, Snow Leopard, Sonoma
+  - tail: Cheetah → Puma → Jaguar → Panther → Tiger → Leopard → Lion → Mountain Lion → Mavericks → El Capitan → High Sierra → Ventura → Sequoia → Tahoe → System 7 → Mac OS 9 → Rhapsody
+  - Bit Flip: Copland (why: Apple's failed 1990s next-gen OS, whose collapse led Apple to buy NeXT and bring back Steve Jobs) · Works on my machine: Kodiak (the Mac OS X Public Beta's codename, an insider pick)
+  - source: Wikipedia "macOS version history" and "Classic Mac OS" version history
+  - why: the cats and California places are memorable; the tail reaches System 1 and the cancelled ones
+  - risks: tail is thinnish (~50); define whether cancelled releases (Copland, Gershwin) and Server editions count
+  - calendar: WWDC (early June); Mac launch anniversary, 24 January
+  - peer-of: windows-version
+  - mined: Tablet computers · 580 members · head 59159 · covered 6% (members include iOS and Android version history; the macOS item is pointed at, not mined directly)
+  - from: mined-a
+  - overlap.py: NEAR-DUPLICATE : operating-system 7/24: Catalina, Big Sur, Snow Leopard, Mountain Lion, System 7, Mac OS 9
+- [ ] **155. Name an Android version** · `android-version` · everyday-computing · entry 2 · ~45 answers
+  - head: KitKat, Lollipop, Oreo, Pie, Marshmallow
+  - tail: Cupcake → Donut → Eclair → Froyo → Gingerbread → Honeycomb → Ice Cream Sandwich → Jelly Bean → Nougat → Quince Tart → Red Velvet Cake → Upside Down Cake → Vanilla Ice Cream
+  - Bit Flip: Petit Four (why: Android 1.1's internal name, before Cupcake started the public dessert alphabet) · Works on my machine: Astro (the rumoured 1.0 robot codename, an insider pick)
+  - source: Wikipedia "Android version history"; source.android.com codenames table
+  - why: the dessert alphabet is beloved; the internal dessert names after Pie are true deep cuts
+  - risks: numbers alone ("Android 12") need an alias rule; tail under 50; twin-shaped with macos-version, schedule them apart
+  - calendar: —
+  - peer-of: windows-version
+  - mined: Tablet computers · 580 members · head 59159 · covered 6%
+  - from: mined-a
+  - overlap.py: NEAR-DUPLICATE : operating-system 9/20: KitKat, Cupcake, Eclair, Froyo, Gingerbread, Ice Cream Sandwich
+- [ ] **156. Name a programming language or tool for teaching kids to code** · `educational-programming` · languages-tools · entry 1 · ~80 answers
+  - head: Scratch, Logo, BASIC, Code.org, Python
+  - tail: Alice → Snap! → Blockly → Karel the Robot → Hedy → Squeak Etoys → Kodu → App Inventor → Swift Playgrounds → MakeCode → BlueJ → Greenfoot → Thonny → Processing → Turtle graphics
+  - Bit Flip: Karel the Robot (why: Richard Pattis's 1981 robot that taught Stanford students to program before they ever saw a variable) · Works on my machine: none
+  - source: Wikipedia "Educational programming languages" and "Computer science education" categories
+  - why: almost everyone's first program was in one of these
+  - risks: overlaps programming-language (Logo, BASIC, Pascal); Accepts must say "designed or chiefly used to teach programming"; Python in the head is fuzzy
+  - calendar: Computer Science Education Week and Hour of Code (week of 9 December, Grace Hopper's birthday)
+  - peer-of: —
+  - mined: Computer science education · 315 members · head 11638 · covered 25%
+  - from: mined-a
+  - overlap.py: NEAR-DUPLICATE : programming-language 10/20: Scratch, Logo, BASIC, Python, Alice, Snap!
+- [ ] **157. Name a custom firmware or homebrew ROM** · `custom-firmware` · os-systems · entry 2 · ~80 answers
+  - head: OpenWrt, DD-WRT, LineageOS, Rockbox, Tasmota
+  - tail: Tomato → Magic Lantern → CHDK → Atmosphère → Homebrew Channel → Marlin → Klipper → ESPHome → Libreboot → coreboot → Valetudo → OpenIPC → GrapheneOS → CyanogenMod
+  - Bit Flip: Magic Lantern (why: a hack of Canon DSLRs that added RAW video Canon never sold, and was used on feature films) · Works on my machine: none
+  - source: Wikipedia "Custom firmware" and "Firmware" categories
+  - why: the hobbyist's "I flashed my router/camera/console" pride; very platform-neutral
+  - risks: overlaps bootloader (coreboot, Libreboot), mobile-operating-system (LineageOS), portable-media-player (Rockbox); define "replacement firmware for a device you own"
+  - calendar: —
+  - peer-of: —
+  - mined: Firmware · 182 members · head 8991 · covered 24%
+  - from: mined-a
+  - overlap.py: NEAR-DUPLICATE : operating-system 7/21: OpenWrt, DD-WRT, LineageOS, Rockbox, Tomato, OpenIPC
+- [ ] **158. Name an OS sandbox or isolation mechanism** · `os-isolation-mechanism` · os-systems · entry 3 · ~60 answers
+  - head: chroot, SELinux, AppArmor, UAC, seccomp
+  - tail: FreeBSD jail → Capsicum → pledge → unveil → Gatekeeper → System Integrity Protection → App Sandbox → AppContainer → Windows Sandbox → Firejail → Bubblewrap → gVisor → Solaris Zones → TOMOYO → Landlock
+  - Bit Flip: pledge (why: OpenBSD's two-line answer to seccomp, which Theo de Raadt shipped across the whole base system) · Works on my machine: none
+  - source: Wikipedia "Operating system security" category and Linux Security Modules list; each OS's security docs
+  - why: one category covers Linux, BSD, macOS and Windows at the same depth
+  - risks: overlaps exploit-mitigation (live), linux-capability and pending container-technology; needs a crisp Accepts ("restricts what a process can access")
+  - calendar: —
+  - peer-of: linux-capability
+  - mined: Operating system security · 112 members · head 5468 · covered 28%
+  - from: mined-a
+  - overlap.py: NEAR-DUPLICATE : exploit-mitigation 6/22: seccomp, Capsicum, pledge, unveil, App Sandbox, Landlock
+- [ ] **159. Name a networking hardware company** · `networking-company` · hardware-security-history · entry 2 · ~100 answers
+  - head: Cisco, Netgear, TP-Link, Linksys, Juniper
+  - tail: D-Link → Ubiquiti → Arista → MikroTik → Zyxel → 3Com → Nortel → Bay Networks → Ascend Communications → Foundry Networks → Cabletron → Proteon → Fore Systems → Extreme Networks → Huawei
+  - Bit Flip: Proteon (why: sold the first commercial router and token ring cards in the 1980s, before Cisco existed as a business) · Works on my machine: none
+  - source: Wikipedia "Networking hardware companies" and "Routers (computing)" categories
+  - why: everyone has a router brand on their shelf; the tail is the dot-com boom and bust
+  - risks: overlaps defunct-computer-company (3Com, Nortel) and pending semiconductor-company; company vs brand line (Linksys under Cisco)
+  - calendar: —
+  - peer-of: —
+  - mined: Networking hardware · 818 members · head 37261 · covered 10% (also Routers (computing) · 76 members)
+  - from: mined-a
+  - overlap.py: NEAR-DUPLICATE : defunct-computer-company 8/22: 3Com, Nortel, Bay Networks, Ascend Communications, Foundry Networks, Cabletron
+- [ ] **160. Name a law of computing** · `computing-law` · everyday-computing · entry 2 · ~80 answers
+  - head: Moore's law, Murphy's law, Conway's law, Amdahl's law, Brooks's law
+  - tail: Wirth's law → Metcalfe's law → Kryder's law → Dennard scaling → Koomey's law → Hofstadter's law → Gustafson's law → Zawinski's law → Greenspun's tenth rule → Hyrum's law → Postel's law → Linus's law → Kerckhoffs's principle → Gall's law → Lehman's laws
+  - Bit Flip: Zawinski's law (why: "every program expands until it can read mail", jwz's Netscape-era joke that Emacs and every browser then proved) · Works on my machine: Greenspun's tenth rule (the Lisper's in-joke pick)
+  - source: Wikipedia "Computer architecture statements", "Adages", "List of eponymous laws" (computing subset)
+  - why: every answer is a quotable one-liner, so the reveal reads like a fortune-cookie file; head is shared folklore
+  - risks: membership needs "a named, stated regularity or adage about computing"; Postel's law and Kerckhoffs's principle may already pass design-principle (twin edge); general adages (Goodhart's, Parkinson's) need a computing-use rule
+  - calendar: Apr 19 (Moore's 1965 paper)
+  - peer-of: —
+  - mined: Computer architecture statements · 31 members · head 6054 · covered 19%
+  - from: mined-b
+  - overlap.py: NEAR-DUPLICATE : design-principle 8/22: Conway's law, Amdahl's law, Brooks's law, Gustafson's law, Hyrum's law, Postel's law
+- [ ] **161. Name an AI researcher** · `ai-researcher` · data-graphics-algorithms · entry 2 · ~300 answers
+  - head: Geoffrey Hinton, Yann LeCun, Andrew Ng, Fei-Fei Li, Demis Hassabis
+  - tail: Yoshua Bengio → Ilya Sutskever → Marvin Minsky → John McCarthy → Frank Rosenblatt → Judea Pearl → Jürgen Schmidhuber → Sepp Hochreiter → Richard Sutton → Rodney Brooks → Joseph Weizenbaum → Cynthia Breazeal → Andrej Karpathy → Alex Krizhevsky → Kaiming He
+  - Bit Flip: Walter Pitts (why: homeless teenage runaway who co-wrote the 1943 neuron paper and later burned his work) · Works on my machine: none (people category)
+  - source: Wikipedia "Artificial intelligence researchers", "Computer vision researchers"
+  - why: names in the news, a deep historical tail back to Dartmouth
+  - risks: overlap with turing-award-winner (Hinton, LeCun, Bengio, Pearl, Minsky); influencers and executives need an "authored research" rule
+  - calendar: Aug 31 (Dartmouth AI proposal, 1955)
+  - peer-of: —
+  - mined: Artificial intelligence researchers · 883 members · head 44982 · covered 6%
+  - from: mined-b
+  - overlap.py: NEAR-DUPLICATE : turing-award-winner 7/21: Geoffrey Hinton, Yann LeCun, Yoshua Bengio, Marvin Minsky, John McCarthy, Judea Pearl
+- [ ] **162. Name a math program or computer algebra system** · `math-software` · data-graphics-algorithms · entry 2 · ~100 answers
+  - head: MATLAB, Mathematica, Wolfram Alpha, Desmos, GeoGebra
+  - tail: Maple → Maxima → SageMath → Derive → Reduce → Axiom → MuPAD → Magma → GAP → PARI/GP → SymPy → GNU Octave → Scilab → Cabri Geometry → Mathcad
+  - Bit Flip: Macsyma (why: MIT 1968, one of the first big Lisp programs; its descendant Maxima still runs) · Works on my machine: none
+  - source: Wikipedia "Computer algebra systems", "Mathematical software", "Educational math software"
+  - why: students know three; tail is a history of symbolic computing
+  - risks: covered 27%; overlap with pending stats-software (MATLAB, R) and programming-language (Julia, Wolfram Language); proof assistants out
+  - calendar: Mar 14 (Pi Day)
+  - peer-of: —
+  - mined: Computer algebra · 112 members · head 4636 · covered 27%
+  - from: mined-b
+  - overlap.py: NEAR-DUPLICATE : programming-language 10/22: MATLAB, Mathematica, Maple, MuPAD, Magma, GAP
+- [ ] **163. Name a W3C standard** · `w3c-standard` · languages-tools · entry 2 · ~150 answers
+  - head: HTML, CSS, XML, SVG, WCAG
+  - tail: XSLT → XPath → SMIL → MathML → RDF → OWL → SPARQL → WebAssembly → WebRTC → WebAuthn → PNG → XForms → VoiceXML → XHTML 2.0 → PICS
+  - Bit Flip: P3P (why: privacy-policy headers IE6 enforced; sites shipped fake ones, Google's said "This is not a P3P policy!") · Works on my machine: none
+  - source: W3C Technical Reports index (Recommendations and Notes), Wikipedia "World Wide Web Consortium standards"
+  - why: clean registry, entry-2 head, a tail of failed futures (XHTML 2, PICS)
+  - risks: overlap with markup-language (HTML, XML, SVG) and pending web-api/css-property; specs vs versions
+  - calendar: Oct 1 (W3C founded, 1994)
+  - peer-of: —
+  - mined: World Wide Web Consortium · 288 members · head 46109 · covered 17%
+  - from: mined-b
+  - overlap.py: NEAR-DUPLICATE : markup-language 7/22: HTML, XML, SVG, SMIL, MathML, XForms; programming-language 6/22: XML, XSLT, XPath, SMIL, SPARQL, WebAssembly
+- [ ] **164. Name a cellular automaton** · `cellular-automaton` · data-graphics-algorithms · entry 3 · ~60 answers
+  - head: Game of Life, Rule 110, Rule 30, Langton's ant, Wireworld
+  - tail: Brian's Brain → Seeds → HighLife → Day and Night → Codd's cellular automaton → von Neumann universal constructor → Langton's loops → Lenia → Rule 90 → Critters → Turmite → Larger than Life → Nobili → SmoothLife
+  - Bit Flip: Codd's cellular automaton (why: E. F. Codd built an 8-state self-replicator before he invented the relational model) · Works on my machine: none
+  - source: Wikipedia "Cellular automata", "Cellular automaton rules", LifeWiki rule list
+  - why: visual, nerdy, Wolfram's Rule 30 random number story
+  - risks: theory-leaning (bank is heavy here); twin edge with pending game-of-life-pattern; category holds people (Wolfram, Ulam); covered 25%
+  - calendar: Oct 1970 (Gardner's Life column)
+  - peer-of: —
+  - mined: Cellular automata · 161 members · head 13218 · covered 25%
+  - from: mined-b
+  - overlap.py: near-duplicate: computational-model 8/19: Game of Life, Rule 110, Rule 30, Langton's ant, Wireworld, Codd's cellular automaton
+- [ ] **165. Name an RPC framework or protocol** · `rpc-framework` · languages-tools · entry 3 · ~50 answers
+  - head: gRPC, SOAP, JSON-RPC, CORBA, Java RMI
+  - tail: XML-RPC → Apache Thrift → DCOM → .NET Remoting → WCF → Cap'n Proto → ONC RPC → DCE/RPC → D-Bus → Avro RPC → Finagle → tRPC → Twirp → ZeroC Ice → MSRPC
+  - Bit Flip: ONC RPC (why: Sun's 1980s RPC under NFS, still answering on port 111) · Works on my machine: HTTP POST (the joke pick)
+  - source: Wikipedia "Middleware", "Remote procedure call" implementations
+  - why: platform spread (.NET, Java, Sun, Microsoft)
+  - risks: overlap with pending message-broker, serialization-format, network-protocol
+  - calendar: —
+  - peer-of: —
+  - mined: Middleware · 138 members · head 5027 · covered 22%
+  - from: mined-b
+  - overlap.py: near-duplicate: network-protocol 6/22: gRPC, SOAP, XML-RPC, DCOM, DCE/RPC, MSRPC
+- [ ] **166. Name a large language model** · `llm` · data-graphics-algorithms · entry 2 · ~120 answers
+  - head: GPT-4, Claude, Gemini, LLaMA, Mistral
+  - tail: BERT → GPT-2 → GPT-3 → BLOOM → Falcon → Qwen → DeepSeek → Grok → PaLM → Chinchilla → T5 → OPT → Phi → Gemma → Megatron-Turing NLG
+  - Bit Flip: GPT-2 (why: OpenAI first withheld it in 2019 as "too dangerous to release") · Works on my machine: none
+  - source: Wikipedia "Natural language generation", "Large language models"
+  - why: current and hot
+  - risks: chatbot already accepts model names as aliases (near twin); fluctuates like the rejected cryptocurrency category
+  - calendar: Nov 30 (ChatGPT, 2022)
+  - peer-of: —
+  - mined: Natural language generation · 136 members · head 51451 · covered 18%
+  - from: mined-b
+  - overlap.py: near-duplicate: chatbot 5/20: GPT-4, Claude, Gemini, DeepSeek, Grok
+
+## D. Round 2, building now (2026-12-05)
+
+- `keyboard-key` · Name a keyboard key · everyday-computing
+- `well-known-port` · Name a well-known port number · os-systems
+- `http-header` · Name an HTTP header · os-systems
+- `audio-format` · Name an audio file format or codec · everyday-computing
+- `windows-accessory` · Name a program that came with Windows · everyday-computing
+- `killed-by-google` · Name a Google product that was shut down · everyday-computing
+- `java-exception` · Name a Java exception or error · languages-tools
+- `data-breach` · Name a data breach · hardware-security-history
+- `hacker-group` · Name a hacker group · hardware-security-history
+- `computer-pre-1960` · Name a computer built before 1960 · hardware-security-history
+- `calculator` · Name a calculator · hardware-security-history
+- `sql-keyword` · Name a SQL keyword · languages-tools
+- `environment-variable` · Name an environment variable · os-systems
+- `etc-file` · Name a file in /etc · os-systems
+- `antivirus` · Name an antivirus program · everyday-computing
+- `c-stdlib-function` · Name a C standard library function · languages-tools
+- `vim-command` · Name a Vim command · languages-tools
+- `barcode-symbology` · Name a barcode type · everyday-computing
+- `screensaver` · Name a screensaver · everyday-computing
+- `mobile-network-standard` · Name a mobile network standard · everyday-computing
+- `windows-command` · Name a Windows command · os-systems
+- `windows-bug-check` · Name a Windows stop code (BSOD) · os-systems
+- `fractal` · Name a fractal · data-graphics-algorithms
+- `game-of-life-pattern` · Name a Game of Life pattern · data-graphics-algorithms
+- `chess-engine` · Name a chess engine · hardware-security-history
+- `archive-file-format` · Name an archive file format · everyday-computing
+- `email-client` · Name an email client or service · everyday-computing
+- `pre-iphone-phone` · Name a mobile phone from before the iPhone · hardware-security-history
+- `pre-web-online-service` · Name a pre-web online service or network · everyday-computing
+- `console-accessory` · Name a video game controller or accessory · everyday-computing
+- `web-api` · Name a Web API · languages-tools
+- `python-builtin` · Name a Python built-in · languages-tools
+- `probability-distribution` · Name a probability distribution · data-graphics-algorithms
+- `chart-type` · Name a type of chart or plot · data-graphics-algorithms
+- `3d-modeling-software` · Name a 3D modeling or animation program · data-graphics-algorithms
+- `semiconductor-company` · Name a semiconductor company still in business · hardware-security-history
+- `ibm-computer` · Name an IBM computer · hardware-security-history
+- `aws-service` · Name an AWS service · os-systems
+- `backup-tool` · Name a backup tool · os-systems
+- `pda` · Name a PDA or handheld computer · everyday-computing
+- `app-store` · Name an app store or game store · everyday-computing
+- `display-resolution` · Name a display resolution · everyday-computing
+- `gui-widget` · Name a GUI widget · everyday-computing
+- `music-streaming-service` · Name a music streaming service · everyday-computing
+- `single-board-computer` · Name a single-board computer · hardware-security-history
+
+## E. Rejected before (don't re-propose)
+
+- **Map projection** (round 3, 2026-12-02): already retired; "a one-off oddball of cartography". Kept retired for
+  now; could come back if a better way to integrate it turns up.
+
+From the 2026-11-29 sheet and the triage cuts:
+
+- **HTML element**: "Too obscure for the head."
+- **Programmer folklore/jargon**: "definitions are hard."
+- **Word processor, image editor**: "Too little of a tail, not rewarding enough." **Pointing device**: "Not
+  rewarding enough."
+- **Cryptocurrency**: "fluctuates too much and meme coin drops etc. are hard to keep up with."
+- **Famous video game glitch**: "'Famous' and 'rare' are somewhat contradictory."
+- **Language named after a woman**: "small set."
+- Kept as conditions on built ones: emulator ("define sources well and upfront … have a criterion"); Windows version
+  (state up front whether canary and debug builds count).
+- Triage cuts: ioctl, NVMe, Mach-O, TLS extension, DHCP option, BGP attribute, EAP method, TPM2, UEFI protocol, Windows
+  kernel object type, KDF, logic gate, public-key encryption scheme, mesh simplification, query-optimization technique,
+  interconnect topology, vim plugin.
