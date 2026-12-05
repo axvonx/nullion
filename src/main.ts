@@ -84,6 +84,10 @@ async function boot() {
   startFavicon();
   sound.setMode(prefs.get().sound);
   sound.setVolume(prefs.get().volume);
+  prefs.subscribe((p) => {
+    sound.setMode(p.sound);
+    sound.setVolume(p.volume);
+  });
   // `nullion.version` in the browser console says which build is running (quote it in bug reports).
   (window as unknown as { nullion: { version: string; bank: typeof BANK } }).nullion = { version: VERSION, bank: BANK };
   window.addEventListener('pointerdown', () => sound.unlock(), { once: true });
@@ -122,15 +126,16 @@ async function boot() {
   let restartGen = 0;
   const startDay = async (fresh = false) => {
     const gen = ++restartGen;
-    const s = activeSettings();
     // A saved debug setting can name a set that no longer exists (the hand-written sample, deleted 2026-11-27): reset
-    // it to the bank, and say so, rather than quietly playing something else.
-    if (!(s.answerSet in SETS)) {
-      const gone = s.answerSet;
-      settings.set({ answerSet: 'bank' }); // restarts with the bank
+    // it to the bank, and say so, rather than quietly playing something else. Carry on with the bank rather than
+    // returning: on the first start the settings subscriber that would restart isn't attached yet, and returning left
+    // no game for the first frame to tick.
+    if (!(activeSettings().answerSet in SETS)) {
+      const gone = activeSettings().answerSet;
+      settings.set({ answerSet: 'bank' });
       hud.notify(`Debug: the answer set "${gone}" no longer exists; switched to the bank.`, 'info');
-      return;
     }
+    const s = activeSettings();
     const source = SETS[s.answerSet]!;
     const date = s.date ? parseLocalDate(s.date) : new Date();
     const daySeed = puzzleNumber(date);
@@ -224,29 +229,29 @@ async function boot() {
     sound.setLayer(rules.soundLayerId ?? layerAt(game.depth, mode).id);
   };
 
-  // A preference change applies to the game in progress; it never restarts the day.
-  prefs.subscribe((p) => {
-    game.opts.autocorrect = p.autocorrect;
-    sound.setMode(p.sound);
-    sound.setVolume(p.volume);
-  });
 
   const restart = (fresh = false) => {
     startDay(fresh).catch(showFatal);
   };
 
   hud.bind(scene, clock);
-  document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'hidden') flushSave();
-  });
   // All sound stops while the tab is hidden or the window unfocused, and comes back with it (fixed, no setting).
   const syncBackground = () => sound.setBackground(document.visibilityState === 'hidden' || !document.hasFocus());
   document.addEventListener('visibilitychange', syncBackground);
   window.addEventListener('blur', syncBackground);
   window.addEventListener('focus', syncBackground);
   syncBackground();
-  window.addEventListener('pagehide', flushSave);
   await startDay();
+  // Only now is there a game: these read it, and the first startDay() awaits the bank load (hiding the tab during it
+  // used to throw). A pref change made while it loaded is already in the game, which reads prefs when it starts.
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') flushSave();
+  });
+  window.addEventListener('pagehide', flushSave);
+  // A preference change applies to the game in progress; it never restarts the day.
+  prefs.subscribe((p) => {
+    game.opts.autocorrect = p.autocorrect;
+  });
   const quips = mountDynamicQuips({ hud, game: () => game });
 
   // Debug deep link: ?depth=N opens scroll-only mode parked at that depth (not persisted).

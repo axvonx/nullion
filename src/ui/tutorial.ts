@@ -56,6 +56,8 @@ export function loadTutorialAnswerSet(): Promise<AnswerSet> {
       const q: Question = { ...TUTORIAL_QUESTION, prompt: cat.prompt, ...(cat.accepts ? { accepts: cat.accepts } : {}) };
       return buildAnswerSet('tutorial', 'Tutorial', categoryTerms(cat), [q]);
     });
+    // A failed fetch (offline, a deploy replaced the chunk) is not cached: the next "How to play" tries again.
+    cachedSetPromise.catch(() => (cachedSetPromise = undefined));
   }
   return cachedSetPromise;
 }
@@ -94,6 +96,7 @@ export interface TutorialHost {
   /** Called when the tutorial starts or exits so the HUD can suspend/restore live game state cleanly. */
   onStart(): void;
   onExit(): void;
+  notify(message: string, kind: 'info' | 'error'): void;
   /** Optional injected answer-set loader for tests. */
   loadSet?: () => Promise<AnswerSet>;
 }
@@ -334,8 +337,10 @@ export class Tutorial {
     const loader = this.host.loadSet ?? loadTutorialAnswerSet;
     try {
       this.set = await loader();
-    } catch {
+    } catch (e) {
+      // An expected failure (the network): leave the tutorial and say why, instead of quietly doing nothing.
       this.exit(false);
+      this.host.notify(text('notices.tutorial.unavailable', { reason: e instanceof Error ? e.message : String(e) }), 'error');
       return;
     }
     if (this.step !== 'loading') return; // user pressed Escape while loading

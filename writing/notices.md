@@ -9,7 +9,7 @@ max: 140
 vars: {reason}
 status: draft
 
-Your saved stack for today could not be restored ({reason}). Starting fresh.
+Your stack for today could not be restored ({reason}). Restarting the unwind.
 
 ## notices.daily.resumed
 where: the dismissible notice bar at the top of the page
@@ -17,7 +17,7 @@ when: the page loads and today’s unfinished game is restored
 max: 100
 status: draft
 
-Resumed today’s stack. The clock kept running while you were away.
+Resuming today's stack. The clock was ticking while you were away.
 
 ## notices.stats.reset
 where: the notice bar, and under the stats on the end card (an error)
@@ -28,6 +28,15 @@ status: draft
 
 Your saved stats could not be read ({reason}) and were reset.
 
+## notices.tutorial.unavailable
+where: the dismissible notice bar at the top of the page (an error)
+when: the player opens How to play and its answers fail to load (usually the network)
+max: 140
+vars: {reason}
+status: draft
+
+How to play could not load its answers ({reason}). Try again in a moment.
+
 ## notices.manual.unreadable
 where: the dismissible notice bar at the top of the page (an error)
 when: the page loads and the saved Field Manual is unreadable
@@ -35,7 +44,7 @@ max: 140
 vars: {reason}
 status: draft
 
-Your Field Manual could not be read ({reason}), so it starts empty.
+Your Field Manual could not be read ({reason}) and was reset.
 
 ## notices.manual.dropped
 where: the dismissible notice bar at the top of the page (an error)
@@ -53,7 +62,7 @@ max: 140
 vars: {reason}
 status: draft
 
-Your saved Endless run could not be restored ({reason}). Starting a new run.
+Your saved Endless run could not be restored ({reason}). Unwinding a new stack. 
 
 ## notices.endless.resumed
 where: the dismissible notice bar at the top of the page
@@ -61,4 +70,4 @@ when: Endless starts and an unfinished run is restored
 max: 100
 status: draft
 
-Resumed your Endless run. The clock kept running while you were away.
+Resuming your endless run. The clock was ticking while you were away.

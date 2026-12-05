@@ -294,6 +294,7 @@ ${REVEAL_HTML}`;
         }
         this.syncTitle();
       },
+      notify: (message, kind) => this.notify(message, kind),
     });
     this.tableCheck = new TableCheck(mount, () => this.scene);
     this.binder = new FieldManualBinder(document.body); // above the HUD's stacking context (and the debug inspector)

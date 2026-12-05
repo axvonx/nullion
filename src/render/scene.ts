@@ -452,7 +452,7 @@ export class Scene {
       // Don't steal focus from the answer input while logging a background specimen!
       ev.preventDefault();
       const entry = manualEntryById(hit.entryId);
-      if (!entry) return;
+      enforce(entry, `collectible ${hit.entryId} has no Field Manual entry`); // its id came from a manual entry
       const key = `${hit.entryId}|${hit.layer}`;
       const now = performance.now();
       const last = this.toastAckAt.get(key);

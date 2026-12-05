@@ -411,19 +411,13 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     hooks.hud.quipProvider = enabled ? provideQuip : undefined;
   };
   applyHook();
-  try {
-    ensureRun(hooks.game());
-  } catch {
-    /* game may not be ready yet */
-  }
+  // Mounted after the first startDay(), so there is a game; an error here is a bug and must surface, not switch the
+  // quips off without a word.
+  ensureRun(hooks.game());
 
   const syncActiveGame = () => {
-    try {
-      const g = hooks.game();
-      if (g && runGame !== g) ensureRun(g);
-    } catch {
-      /* ignore */
-    }
+    const g = hooks.game();
+    if (g && runGame !== g) ensureRun(g);
   };
 
   return {
