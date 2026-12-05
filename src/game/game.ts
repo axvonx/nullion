@@ -4,7 +4,7 @@ import { enforce } from '../core/enforce';
 import { PROMPTS_PER_DAY, type StackMode } from '../core/layers';
 import { rulesFor, type ModeRules } from '../core/modes';
 import { isNonCanonical, normalize, type CategoryEntry } from '../core/match';
-import type { TierId } from '../core/tiers';
+import { TIER_IDS, type TierId } from '../core/tiers';
 import { text } from '../text';
 import type { Question } from '../core/answers';
 
@@ -44,20 +44,29 @@ export type SubmitResult =
   | { kind: 'rejected'; guess: string }
   | { kind: 'ignored' };
 
+/** A played answer as saved: its name and the tier it scored, so a bank edit never changes a score on reload. */
+export interface SavedAnswer {
+  name: string;
+  tier: TierId;
+}
+
 /**
  * The persisted shape of a game (daily: src/game/daily-save.ts; Endless: src/game/endless-save.ts). `phase` is never
- * 'ready': nothing is saved before Start. Endless runs also carry their mode and prompt seed, so the restored run
- * draws the same prompts in the same order (and its rounds are checked against that draw).
+ * 'ready': nothing is saved before Start. Endless runs also carry their mode and prompt seed; their prompts are the
+ * saved rounds' `q`, so a run survives the pool changing (a category approved or retired) and the next prompt
+ * follows on from the seed.
+ *
+ * Version 2 (2026-12-05) saves each answer's tier. Version 1 saved names only and still loads.
  */
 export interface GameSnapshot {
-  v: 1;
+  v: 2;
   puzzle: number;
   mode?: StackMode;
   seed?: number;
   rounds: {
     q: string;
-    locked?: { name: string; corrected: boolean; guess: string };
-    extra: string[];
+    locked?: SavedAnswer & { corrected: boolean; guess: string };
+    extra: SavedAnswer[];
     rejected: string[];
     timedOut: boolean;
     missed?: boolean;
@@ -136,15 +145,33 @@ export class Game {
     return { question, extra: [], rejected: [], timedOut: false };
   }
 
-  private drawEndlessQuestion(): Question {
-    if (this.endlessBag.length === 0) {
-      this.endlessBag = [...this.set.questions];
-      for (let i = this.endlessBag.length - 1; i > 0; i--) {
-        const j = Math.floor(this.endlessRand() * (i + 1));
-        [this.endlessBag[i], this.endlessBag[j]] = [this.endlessBag[j]!, this.endlessBag[i]!];
-      }
+  private refillEndlessBag() {
+    if (this.endlessBag.length > 0) return;
+    this.endlessBag = [...this.set.questions];
+    for (let i = this.endlessBag.length - 1; i > 0; i--) {
+      const j = Math.floor(this.endlessRand() * (i + 1));
+      [this.endlessBag[i], this.endlessBag[j]] = [this.endlessBag[j]!, this.endlessBag[i]!];
     }
-    const cooldown = Math.min(this.set.questions.length - 1, Math.max(1, Math.floor(this.set.questions.length * 0.6)));
+  }
+
+  private get endlessCooldown(): number {
+    return Math.min(this.set.questions.length - 1, Math.max(1, Math.floor(this.set.questions.length * 0.6)));
+  }
+
+  /** Replay one saved prompt into the bag: what drawEndlessQuestion did when it drew `id`. */
+  private takeEndlessQuestion(id: string) {
+    this.refillEndlessBag();
+    const at = this.endlessBag.findIndex((q) => q.id === id);
+    if (at >= 0) this.endlessBag.splice(at, 1); // absent: the pool changed since; the bag just goes on
+    if (this.endlessCooldown > 0) {
+      this.recentQuestionIds.push(id);
+      if (this.recentQuestionIds.length > this.endlessCooldown) this.recentQuestionIds.shift();
+    }
+  }
+
+  private drawEndlessQuestion(): Question {
+    this.refillEndlessBag();
+    const cooldown = this.endlessCooldown;
     let pickIdx = this.endlessBag.length - 1;
     if (cooldown > 0 && this.recentQuestionIds.length > 0) {
       const recent = new Set(this.recentQuestionIds);
@@ -296,7 +323,7 @@ export class Game {
       r.rejected.push(trimmed);
       return { kind: 'rejected', guess: trimmed };
     }
-    if (r.locked?.entry === res.entry || r.extra.includes(res.entry)) return { kind: 'duplicate', entry: res.entry };
+    if (hasAnswer(r, res.entry)) return { kind: 'duplicate', entry: res.entry };
     // Anything but the canonical name as written (case-insensitive; aliases, other spellings, leading spaces, or typos)
     // is shown corrected and waits for Enter, whatever the preference.
     if (isNonCanonical(guess, res)) return { kind: 'suggestion', entry: res.entry, guess: trimmed };
@@ -377,13 +404,13 @@ export class Game {
     const p = this.phase;
     enforce(p.kind !== 'ready', 'a game that has not started has nothing to save');
     return {
-      v: 1,
+      v: 2,
       puzzle: this.puzzle,
       ...(this.rules.promptSource === 'pool' ? { mode: this.mode, seed: this.seed } : {}),
       rounds: this.rounds.map((r) => ({
         q: r.question.id,
-        ...(r.locked ? { locked: { name: r.locked.entry.name, corrected: r.locked.corrected, guess: r.locked.guess } } : {}),
-        extra: r.extra.map((e) => e.name),
+        ...(r.locked ? { locked: { name: r.locked.entry.name, tier: r.locked.entry.tier, corrected: r.locked.corrected, guess: r.locked.guess } } : {}),
+        extra: r.extra.map((e) => ({ name: e.name, tier: e.tier })),
         rejected: [...r.rejected],
         timedOut: r.timedOut,
         ...(r.missed ? { missed: true } : {}),
@@ -406,38 +433,49 @@ export class Game {
     const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
     const isStrs = (x: unknown): x is string[] => Array.isArray(x) && x.every((v) => typeof v === 'string');
     if (!isObj(raw)) return bad('not an object');
-    if (raw.v !== 1) return bad(`unknown version ${String(raw.v)}`);
+    if (raw.v !== 1 && raw.v !== 2) return bad(`unknown version ${String(raw.v)}`);
+    const v1 = raw.v === 1;
     if (raw.puzzle !== this.puzzle) return bad(`save is for puzzle ${String(raw.puzzle)}, not ${this.puzzle}`);
-    // A pooled run's prompts are the draw of its seed: a scratch game with that seed says what they must be.
-    let expected: Question[] = this.rounds.map((r) => r.question);
+    let expected: Question[];
     if (pool) {
       if (raw.mode !== this.mode) return bad(`save is a ${String(raw.mode)} run, not ${this.mode}`);
       if (raw.seed !== this.seed) return bad(`save has seed ${String(raw.seed)}, this run ${this.seed}`);
       if (!Array.isArray(raw.rounds) || raw.rounds.length < 1 || raw.rounds.length > 100_000) return bad('wrong number of rounds');
-      const scratch = new Game(this.set, this.puzzle, { ...this.opts, mode: this.mode, seed: this.seed });
-      expected = [scratch.rounds[0]!.question];
-      while (expected.length < raw.rounds.length) expected.push(scratch.drawEndlessQuestion());
-    } else if (!Array.isArray(raw.rounds) || raw.rounds.length !== this.rounds.length) return bad('wrong number of rounds');
+      // The run's prompts are what it saved (the pool may have changed since); each must still be askable.
+      const byId = new Map(this.set.questions.map((q) => [q.id, q]));
+      expected = raw.rounds.map((sr: unknown, i: number) => {
+        const id = isObj(sr) ? sr.q : undefined;
+        return (typeof id === 'string' ? byId.get(id) : undefined) ?? bad(`round ${i} asks '${String(id)}', which is no longer in the pool`);
+      });
+    } else {
+      expected = this.rounds.map((r) => r.question);
+      if (!Array.isArray(raw.rounds) || raw.rounds.length !== this.rounds.length) return bad('wrong number of rounds');
+    }
     const rounds: Round[] = [];
     let depth = 0;
     raw.rounds.forEach((sr: unknown, i: number) => {
       const mine = { question: expected[i]! };
       if (!isObj(sr)) return bad(`round ${i} is not an object`);
-      if (sr.q !== mine.question.id) return bad(`round ${i} asks '${String(sr.q)}', the run's prompt is '${mine.question.id}'`);
-      const entries = this.set.entries(mine.question.id);
-      const find = (name: unknown) => {
-        const e = typeof name === 'string' ? entries.find((x) => x.name === name) : undefined;
-        return e ?? bad(`round ${i}: unknown answer ${JSON.stringify(name)}`);
+      if (sr.q !== mine.question.id) return bad(`round ${i} asks '${String(sr.q)}', the day's prompt is '${mine.question.id}'`);
+      const qid = mine.question.id;
+      const answer = (x: unknown, guess?: string): CategoryEntry => {
+        if (v1) {
+          if (typeof x !== 'string') return bad(`round ${i}: an answer is not a name`);
+          return findAnswer(this.set, qid, x, guess) ?? bad(`round ${i}: unknown answer ${JSON.stringify(x)}`);
+        }
+        if (!isObj(x) || typeof x.name !== 'string' || !(TIER_IDS as readonly unknown[]).includes(x.tier))
+          return bad(`round ${i}: malformed answer ${JSON.stringify(x)}`);
+        return savedAnswer(this.set, qid, { name: x.name, tier: x.tier as TierId }, guess);
       };
-      if (!isStrs(sr.extra) || !isStrs(sr.rejected)) return bad(`round ${i}: extra/rejected must be string lists`);
+      if (!Array.isArray(sr.extra) || !isStrs(sr.rejected)) return bad(`round ${i}: extra/rejected must be lists`);
       if (typeof sr.timedOut !== 'boolean') return bad(`round ${i}: timedOut must be a boolean`);
       if (sr.missed !== undefined && typeof sr.missed !== 'boolean') return bad(`round ${i}: missed must be a boolean`);
-      const round: Round = { question: mine.question, extra: sr.extra.map(find), rejected: [...sr.rejected], timedOut: sr.timedOut };
+      const round: Round = { question: mine.question, extra: sr.extra.map((x) => answer(x)), rejected: [...sr.rejected], timedOut: sr.timedOut };
       if (sr.missed) round.missed = true;
       if (sr.locked !== undefined) {
         const l = sr.locked;
         if (!isObj(l) || typeof l.corrected !== 'boolean' || typeof l.guess !== 'string') return bad(`round ${i}: malformed locked answer`);
-        const entry = find(l.name);
+        const entry = answer(v1 ? l.name : l, l.guess);
         const pushed = this.rules.framesFor(entry.tier, depth);
         depth += pushed;
         round.locked = { entry, corrected: l.corrected, guess: l.guess, pushed };
@@ -466,10 +504,42 @@ export class Game {
     if (phase.kind === 'between' && !rounds[phase.round]!.locked && !rounds[phase.round]!.missed && !rounds[phase.round]!.timedOut)
       return bad('round is over but has no outcome');
 
-    // Bring this game's prompt bag to the same point as the saved run's, so its next prompt follows on.
-    if (pool) for (let i = 1; i < rounds.length; i++) this.drawEndlessQuestion();
+    // Bring this game's prompt bag to the same point as the saved run's, so its next prompt follows on: the same
+    // state as drawing them, when the pool is unchanged.
+    if (pool) {
+      this.endlessRand = rng(this.seed);
+      this.endlessBag = [];
+      this.recentQuestionIds = [];
+      for (const r of rounds) this.takeEndlessQuestion(r.question.id);
+    }
     this.rounds.splice(0, this.rounds.length, ...rounds);
     this.phase = phase;
     this.rev++;
   }
+}
+
+/** Is `e` already played in this round (locked or extra)? By name: a restored answer may be a copy (savedAnswer). */
+export function hasAnswer(r: Round, e: CategoryEntry): boolean {
+  return [r.locked?.entry, ...r.extra].some((x) => x !== undefined && (x === e || x.name === e.name));
+}
+
+/** The bank's entry for a saved name: as written, else one answering to it (a rename that kept the old name as an
+ *  alias, or a casing change), else what the player's guess matches now. Undefined when none does. */
+function findAnswer(set: AnswerSet, qid: string, name: string, guess?: string): CategoryEntry | undefined {
+  const entries = set.entries(qid);
+  const key = normalize(name);
+  const hit = entries.find((e) => e.name === name) ?? entries.find((e) => e.keys.includes(key));
+  if (hit) return hit;
+  if (guess === undefined) return undefined;
+  const c = set.check(qid, guess);
+  return c.kind === 'accepted' ? c.entry : undefined;
+}
+
+/** A saved answer, restored with the tier it scored: the bank's entry when it still has it at that tier, a copy at
+ *  the saved tier when the tier changed, and a stand-in when the bank no longer has it at all. */
+function savedAnswer(set: AnswerSet, qid: string, saved: SavedAnswer, guess?: string): CategoryEntry {
+  const e = findAnswer(set, qid, saved.name, guess);
+  if (e && e.tier === saved.tier) return e;
+  if (e) return { ...e, tier: saved.tier };
+  return { name: saved.name, tier: saved.tier, keys: [normalize(saved.name)] };
 }

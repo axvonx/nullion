@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { bankTestSet } from '../test-support/bank-set';
 import { ANSWER_MS, ENDLESS_HEARTS, ENDLESS_HEART_REFILL_FRAMES, endlessAnswerMs, rulesFor } from '../core/modes';
-import { Game, InvalidSaveError, READ_MS } from './game';
+import { Game, InvalidSaveError, READ_MS, hasAnswer } from './game';
+import type { AnswerSet } from '../core/answers';
 import { canPersistDaily, loadDaily, saveDaily } from './daily-save';
 import { browserBackend, openStore, type SaveStorage } from '../storage';
 import { MemStorage } from '../test-support/mem-storage';
@@ -532,7 +533,7 @@ describe('daily save and resume', () => {
       return JSON.parse(JSON.stringify(g.snapshot())) as Record<string, any>;
     };
     const cases: [string, (s: Record<string, any>) => unknown][] = [
-      ['wrong version', (s) => ({ ...s, v: 2 })],
+      ['wrong version', (s) => ({ ...s, v: 3 })],
       ['other puzzle', (s) => ({ ...s, puzzle: 99 })],
       ['missing rounds', (s) => ({ ...s, rounds: s.rounds.slice(1) })],
       ['swapped question', (s) => ({ ...s, rounds: [{ ...s.rounds[1], q: 'nope' }, ...s.rounds.slice(1)] })],
@@ -613,5 +614,115 @@ describe('daily save and resume', () => {
     const r2 = g.rev;
     g.tick(READ_MS + 1);
     expect(g.rev).toBe(r2);
+  });
+});
+
+describe('saves survive bank edits (B4)', () => {
+  type Entries = ReturnType<typeof set.entries>;
+  /** The bank with question `qid`'s entries edited (and, with `rejectAll`, nothing accepted for it any more). */
+  const edited = (qid: string, fn: (es: Entries) => Entries, rejectAll = false): AnswerSet => ({
+    ...set,
+    entries: (q) => (q === qid ? fn(set.entries(q)) : set.entries(q)),
+    check: (q, guess) => (q === qid && rejectAll ? { kind: 'rejected', normalized: guess } : set.check(q, guess)),
+  });
+  /** Today's game with round 0 locked on its Bit Flip and round 1 answered with an extra-free accept. */
+  function played() {
+    const g = fresh();
+    g.start(0);
+    g.tick(READ_MS);
+    g.submit(bitflipFor(g, 0), READ_MS + 10);
+    g.advance(READ_MS + 20);
+    const mem = new MemStorage();
+    saveDaily(S(mem), g);
+    return { g, mem, qid: g.rounds[0]!.question.id, name: g.rounds[0]!.locked!.entry.name };
+  }
+  const reopen = (mem: MemStorage, bank: AnswerSet) => {
+    const g = new Game(bank, 1, { ...OPTS });
+    return { g, res: loadDaily(S(mem), g) };
+  };
+
+  it('a renamed answer (old name kept as an alias or differing only in case) resumes onto the new entry', () => {
+    const { g, mem, qid, name } = played();
+    const renamed = edited(qid, (es) => es.map((e) => (e.name === name ? { ...e, name: `${name} (renamed)` } : e)));
+    const { g: back, res } = reopen(mem, renamed);
+    expect(res.kind).toBe('resumed');
+    expect(back.rounds[0]!.locked!.entry.name).toBe(`${name} (renamed)`);
+    expect(back.depth).toBe(g.depth);
+  });
+
+  it('an answer the bank no longer has keeps its name and the frames it scored', () => {
+    const { g, mem, qid, name } = played();
+    const { g: back, res } = reopen(mem, edited(qid, (es) => es.filter((e) => e.name !== name), true));
+    expect(res.kind).toBe('resumed');
+    expect(back.rounds[0]!.locked!.entry).toMatchObject({ name, tier: 'bitflip' });
+    expect(back.depth).toBe(g.depth);
+  });
+
+  it('a re-tiered answer keeps the tier it scored, and still counts as a duplicate', () => {
+    const { g, mem, qid, name } = played();
+    const { g: back } = reopen(mem, edited(qid, (es) => es.map((e) => (e.name === name ? { ...e, tier: 'off-by-one' } : e))));
+    expect(back.rounds[0]!.locked!.entry.tier).toBe('bitflip');
+    expect(back.depth).toBe(g.depth);
+    expect(hasAnswer(back.rounds[0]!, set.entries(qid).find((e) => e.name === name)!)).toBe(true);
+  });
+
+  it('a version 1 save (names only) still loads', () => {
+    const { g, mem } = played();
+    const snap = JSON.parse(mem.getItem(dailyKey(1))!) as Record<string, any>;
+    const v1 = {
+      ...snap,
+      v: 1,
+      rounds: snap.rounds.map((r: any) => ({ ...r, extra: r.extra.map((e: any) => e.name), ...(r.locked ? { locked: { name: r.locked.name, corrected: r.locked.corrected, guess: r.locked.guess } } : {}) })),
+    };
+    mem.setItem(dailyKey(1), JSON.stringify(v1));
+    const { g: back, res } = reopen(mem, set);
+    expect(res.kind).toBe('resumed');
+    expect(back.depth).toBe(g.depth);
+  });
+
+  describe('Endless', () => {
+    const E = { ...OPTS, mode: 'endless' } as const;
+    function run() {
+      const g = new Game(set, 3, { ...E, seed: 99 });
+      let now = 0;
+      g.start(now);
+      for (let i = 0; i < 3; i++) {
+        now += READ_MS;
+        g.tick(now);
+        g.submit(bitflipFor(g, i), now + 10);
+        g.advance(now + 20);
+        now += 20;
+      }
+      return g;
+    }
+    it('an unchanged pool resumes into the same bag: the next prompts are the ones the run would have drawn', () => {
+      const g = run();
+      const back = new Game(set, 3, { ...E, seed: 99 });
+      back.restore(JSON.parse(JSON.stringify(g.snapshot())));
+      const next = (x: Game) => {
+        for (let i = 0; i < 4; i++) {
+          const r = x.rounds.length - 1;
+          x.tick(1e9 + i * 1e6);
+          x.submit(bitflipFor(x, r), 1e9 + i * 1e6 + 1);
+          x.advance(1e9 + i * 1e6 + 2);
+        }
+        return x.rounds.map((r) => r.question.id);
+      };
+      expect(next(back)).toEqual(next(g));
+    });
+    it('a run survives the pool changing (a category approved or retired) as long as its own prompts remain', () => {
+      const g = run();
+      const asked = new Set(g.rounds.map((r) => r.question.id));
+      const smaller: AnswerSet = { ...set, questions: set.questions.filter((q) => asked.has(q.id) || q !== set.questions.find((x) => !asked.has(x.id))) };
+      expect(smaller.questions.length).toBe(set.questions.length - 1);
+      const back = new Game(smaller, 3, { ...E, seed: 99 });
+      back.restore(JSON.parse(JSON.stringify(g.snapshot())));
+      expect(back.rounds.map((r) => r.question.id)).toEqual(g.rounds.map((r) => r.question.id));
+      expect(back.depth).toBe(g.depth);
+      // A prompt it asked being retired is the one change it can't survive: reported, not guessed.
+      const gone = g.rounds[1]!.question.id;
+      const without = new Game({ ...set, questions: set.questions.filter((q) => q.id !== gone) }, 3, { ...E, seed: 99 });
+      expect(() => without.restore(JSON.parse(JSON.stringify(g.snapshot())))).toThrow(InvalidSaveError);
+    });
   });
 });

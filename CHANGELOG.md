@@ -14,6 +14,9 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 - **Unreadable saved data is reported:** settings (sound, motion, autocorrect) and other saved data that can't be read
   are reset with a notice; settings used to reset silently.
 - **The Field Manual opens at its title page once** after this update (where it remembers the last page changed).
+- **Saves survive bank updates:** renaming, re-tiering or dropping an answer no longer wipes today's game, and
+  approving a category no longer ends an Endless run in progress. Played answers keep the frames they scored.
+  (Save format v2; older saves still load.)
 - **The finale is crisp on big screens:** its foreground sprites were stretched (×1.33 at 1440p, ×2 at 4K).
 
 ## 0.8.3-alpha — 2026-12-05

@@ -4,7 +4,7 @@ import { isSignificantFuzzyMatch } from '../core/match';
 import { layerAt, layerIndexAt, layersFor } from '../core/modes';
 import { InvalidRecord, store, type Codec } from '../storage';
 import { loadBest } from '../game/endless-save';
-import type { Game, Round } from '../game/game';
+import { hasAnswer, type Game, type Round } from '../game/game';
 import {
   createRunState,
   deserializeRunState,
@@ -236,7 +236,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     const val = input.value.trim();
     if (val.length >= 4 && cur) {
       const chk = g.set.check(cur.question.id, val);
-      if (chk.kind === 'accepted' && cur.locked?.entry !== chk.entry && !cur.extra.includes(chk.entry)) {
+      if (chk.kind === 'accepted' && !hasAnswer(cur, chk.entry)) {
         maxDraftRank = Math.max(maxDraftRank, TIER_RANK[chk.entry.tier]);
       }
     }
@@ -269,7 +269,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
             hintProbe = true;
           }
         }
-      } else if (cur.locked?.entry === chk.entry || cur.extra.includes(chk.entry)) {
+      } else if (hasAnswer(cur, chk.entry)) {
         duplicateAttempts += 1;
       } else {
         if (isSignificantFuzzyMatch(val, chk)) {
