@@ -55,7 +55,6 @@ id: disassembler · domain: hardware-security-history · status: approved
 - uncompyle2 (auto)
 - xdis (auto)
 - JBytecodeViewer | Java Bytecode Viewer (auto)
-- WDasm | Windows Disassembler (auto)
 - Sourcer (auto)
 - da65 (auto)
 - DJ Java Decompiler (auto)
@@ -73,9 +72,11 @@ id: disassembler · domain: hardware-security-history · status: approved
 - rellic (auto)
 - decompyle6 (auto)
 - LLVM MC | llvm disassembler (auto)
+- Zydis (auto)
 
 ## Bit Flip
-- Zydis
+- WDasm | Windows Disassembler
+  note: W32Dasm (WDasm) by URSoftware was the standard disassembler of 1990s Windows software cracking and the tool used throughout the era's cracking tutorials for finding and patching serial checks.
 
 ## Inbox
 - Mocha (suggested: heisenbug)

@@ -160,7 +160,7 @@ id: compiler · domain: languages-tools · status: approved
 - erlc (auto)
 - MesCC (auto)
 - Pascal P-compiler (auto)
-- F2c (auto)
+- f2c (auto)
 - Amsterdam Compiler Kit (auto)
 - Portable C Compiler (auto)
 - QuickC (auto)

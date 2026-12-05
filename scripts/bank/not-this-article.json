@@ -30,7 +30,7 @@
   ]
  },
  "architectural-pattern": {
-  "Microkernel architecture": [
+  "microkernel architecture": [
    "Microkernel"
   ]
  },
@@ -95,13 +95,13 @@
   "Cox–de Boor algorithm": [
    "B-spline"
   ],
-  "Crossing number test": [
-   "Point_in_polygon"
-  ],
   "Minkowski sum collision test": [
    "Minkowski_addition"
   ],
-  "Winding number test": [
+  "crossing number test": [
+   "Point_in_polygon"
+  ],
+  "winding number test": [
    "Winding_number"
   ]
  },
@@ -126,7 +126,7 @@
   ]
  },
  "cryptographic-hardness-assumption": {
-  "Elliptic Curve Diffie-Hellman Problem": [
+  "elliptic curve Diffie-Hellman problem": [
    "Elliptic-curve_Diffie–Hellman"
   ],
   "quadratic residuosity problem": [
@@ -166,7 +166,7 @@
   ]
  },
  "display-technology": {
-  "Electrophoretic display": [
+  "electrophoretic display": [
    "Electronic_paper"
   ]
  },
@@ -219,7 +219,7 @@
   ]
  },
  "error-code": {
-  "Modulus 11": [
+  "modulus 11": [
    "Check_digit"
   ]
  },
@@ -293,8 +293,16 @@
   ]
  },
  "graph-algorithm": {
-  "Beam stack search": [
+  "beam stack search": [
    "Beam_search"
+  ]
+ },
+ "graphics-card": {
+  "Intel Extreme Graphics": [
+   "List_of_Intel_graphics_processing_units"
+  ],
+  "Iris Xe Graphics": [
+   "Intel_Xe"
   ]
  },
  "hardware-description-language": {
@@ -343,6 +351,11 @@
   ],
   "Xtensa": [
    "Tensilica"
+  ]
+ },
+ "integer-sequence": {
+  "Collatz sequence": [
+   "Collatz_conjecture"
   ]
  },
  "intel-microarchitecture": {
@@ -427,7 +440,7 @@
   ]
  },
  "linux-kernel-config-option": {
-  "Journaling block device": [
+  "journaling block device": [
    "Journaling_file_system"
   ],
   "livepatch": [
@@ -508,7 +521,7 @@
   ]
  },
  "mcmc-sampling-algorithm": {
-  "Exchange algorithm": [
+  "exchange algorithm": [
    "Greedy_algorithm"
   ]
  },
@@ -539,6 +552,11 @@
    "Systolic_array"
   ]
  },
+ "music-software": {
+  "Reaper": [
+   "Creeper_and_Reaper"
+  ]
+ },
  "network-protocol": {
   "Bitcoin protocol": [
    "Bitcoin"
@@ -561,7 +579,7 @@
   ]
  },
  "numerical-quadrature-rule": {
-  "Midpoint rule": [
+  "midpoint rule": [
    "Riemann_sum"
   ]
  },
@@ -700,9 +718,22 @@
    "Zeta"
   ]
  },
+ "payment-system": {
+  "Accel": [
+   "Accel_(company)"
+  ],
+  "Mercado Pago": [
+   "MercadoLibre"
+  ]
+ },
  "post-quantum-signature-scheme": {
   "ML-DSA": [
    "Lattice-based_cryptography"
+  ]
+ },
+ "programming-contest": {
+  "AI Challenge": [
+   "Competitive_programming"
   ]
  },
  "programming-language": {
@@ -877,9 +908,6 @@
   "Nice": [
    "Nice"
   ],
-  "Nonprocedural language": [
-   "Declarative_programming"
-  ],
   "Nushell": [
    "Nǁng_language"
   ],
@@ -979,12 +1007,15 @@
   "minus": [
    "Plus_and_minus_signs"
   ],
+  "nonprocedural language": [
+   "Declarative_programming"
+  ],
   "wenyan‑lang": [
    "Classical_Chinese"
   ]
  },
  "programming-paradigm": {
-  "Stack-oriented programming": [
+  "stack-oriented programming": [
    "Stack_machine"
   ]
  },
@@ -1060,10 +1091,10 @@
   ]
  },
  "software-metric": {
-  "Mutation score": [
+  "mutation score": [
    "Mutation_testing"
   ],
-  "Technical debt ratio": [
+  "technical debt ratio": [
    "Technical_debt"
   ]
  },
@@ -1179,6 +1210,38 @@
    "Tor_(network)"
   ]
  },
+ "wiki": {
+  "Confluence": [
+   "Confluence"
+  ],
+  "Fossil": [
+   "Fossil"
+  ],
+  "Gamepedia": [
+   "Curse_LLC"
+  ],
+  "Gollum": [
+   "Gollum"
+  ],
+  "JotSpot": [
+   "Google_Sites"
+  ],
+  "Meta-Wiki": [
+   "Wikimedia_Foundation"
+  ],
+  "Miraheze": [
+   "Wiki_hosting_service"
+  ],
+  "Obsidian": [
+   "Obsidian"
+  ],
+  "Phriction": [
+   "Phabricator"
+  ],
+  "Roam Research": [
+   "Roam"
+  ]
+ },
  "window-manager": {
   "Motif Window Manager": [
    "Motif_(software)"
@@ -1210,6 +1273,11 @@
   ],
   "VZEROUPPER": [
    "Advanced_Vector_Extensions"
+  ]
+ },
+ "xr-headset": {
+  "Virtuality": [
+   "Virtual_reality"
   ]
  }
 }

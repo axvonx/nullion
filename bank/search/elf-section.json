@@ -1,6 +1,7 @@
 {
  ".text": "ELF .text section executable code",
  ".data": "ELF .data section initialized data",
+ ".note.GNU-stack": "ELF .note.GNU-stack section executable stack",
  ".symtab": "ELF .symtab symbol table section",
  ".got": "ELF .got global offset table section",
  ".plt": "ELF .plt procedure linkage table section",
@@ -17,7 +18,6 @@
  ".hash": "ELF .hash symbol hash table section",
  ".debug_info": "DWARF .debug_info section",
  ".rodata": "ELF .rodata read-only data section",
- "__param": "Linux kernel __param section module parameters",
  ".gnu.hash": "ELF .gnu.hash GNU symbol hash table section",
  ".note.stapsdt": "SystemTap SDT .note.stapsdt section probes",
  ".stapsdt.base": "SystemTap .stapsdt.base section probe base address",
@@ -30,7 +30,6 @@
  ".linker-options": "ELF .linker-options section linker options",
  ".init.data": "Linux kernel .init.data section",
  ".BTF_ids": "Linux kernel .BTF_ids section BPF type format",
- ".tm_clone_table": "GCC transactional memory .tm_clone_table section",
  "__ksymtab": "Linux kernel __ksymtab exported symbols section",
  "__ex_table": "Linux kernel __ex_table exception table section",
  ".modinfo": "Linux kernel .modinfo section kernel module metadata",
@@ -61,7 +60,6 @@
  ".eh_frame_hdr": "ELF .eh_frame_hdr section",
  ".tdata": "ELF .tdata thread-local initialized data section",
  ".tbss": "ELF .tbss thread-local uninitialized data section",
- ".note.GNU-stack": "ELF .note.GNU-stack section executable stack",
  ".note.gnu.property": "ELF .note.gnu.property section",
  ".rodata.str1.1": "ELF .rodata.str1.1 mergeable string section",
  ".debug_aranges": "DWARF .debug_aranges section address ranges",
@@ -70,5 +68,7 @@
  ".note.ABI-tag": "ELF .note.ABI-tag section",
  ".gnu_debuglink": ".gnu_debuglink section separate debug file link",
  ".BTF": "Linux kernel BTF section BPF type format",
- ".deplibs": "ELF .deplibs section dependent libraries"
+ "__param": "Linux kernel __param section module parameters",
+ ".deplibs": "ELF .deplibs section dependent libraries",
+ ".tm_clone_table": "GCC transactional memory .tm_clone_table section"
 }

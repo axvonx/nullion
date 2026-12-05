@@ -32,12 +32,12 @@
  "CAP_MAC_ADMIN": "CAP_MAC_ADMIN mandatory access control Linux capability",
  "CAP_SYS_PACCT": "CAP_SYS_PACCT Linux kernel capability",
  "CAP_SYS_TIME": "CAP_SYS_TIME Linux kernel capability",
- "CAP_DAC_READ_SEARCH": "CAP_DAC_READ_SEARCH discretionary access control Linux capability",
  "CAP_FOWNER": "CAP_FOWNER Linux kernel capability",
  "CAP_SYS_RESOURCE": "CAP_SYS_RESOURCE Linux kernel capability",
  "CAP_WAKE_ALARM": "CAP_WAKE_ALARM Linux kernel capability",
  "CAP_BPF": "CAP_BPF eBPF Linux kernel capability",
  "CAP_PERFMON": "CAP_PERFMON Linux kernel capability",
  "CAP_SYS_RAWIO": "CAP_SYS_RAWIO Linux kernel capability",
- "CAP_AUDIT_READ": "CAP_AUDIT_READ Linux kernel capability"
+ "CAP_AUDIT_READ": "CAP_AUDIT_READ Linux kernel capability",
+ "CAP_DAC_READ_SEARCH": "CAP_DAC_READ_SEARCH discretionary access control Linux capability"
 }

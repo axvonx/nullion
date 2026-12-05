@@ -3,7 +3,6 @@
  "AFL": "AFL American Fuzzy Lop fuzzer",
  "AFL++": "AFL++ American Fuzzy Lop fuzzer",
  "syzkaller": "syzkaller Linux kernel fuzzer Google",
- "Radamsa": "Radamsa mutation fuzzer",
  "wfuzz": "wfuzz web application fuzzer",
  "Peach": "Peach fuzzing framework",
  "honggfuzz": "honggfuzz feedback-driven fuzzer",
@@ -14,6 +13,7 @@
  "kAFL": "kAFL kernel fuzzer",
  "SPIKE": "SPIKE network protocol fuzzer",
  "go-fuzz": "go-fuzz Go coverage-guided fuzzer",
+ "Radamsa": "Radamsa mutation fuzzer",
  "Nautilus": "Nautilus grammar-aware fuzzer",
  "Jazzer": "Jazzer Java coverage-guided fuzzer",
  "Fuzzilli": "Fuzzilli JavaScript engine fuzzer",
@@ -30,7 +30,6 @@
  "Weizz": "Weizz fuzzer",
  "WingFuzz": "WingFuzz fuzzer",
  "Pythia": "Pythia fuzzer",
- "Csmith": "Csmith C compiler fuzzer",
  "bed": "bed Bruteforce Exploit Detector fuzzer",
  "Defensics": "Defensics Synopsys protocol fuzzer",
  "Grammarinator": "Grammarinator grammar-based fuzzer",
@@ -75,5 +74,6 @@
  "TriforceAFL": "TriforceAFL kernel fuzzer",
  "Angora": "Angora fuzzer",
  "NEUZZ": "NEUZZ neural network fuzzer",
- "TortoiseFuzz": "TortoiseFuzz fuzzer"
+ "TortoiseFuzz": "TortoiseFuzz fuzzer",
+ "Csmith": "Csmith C compiler fuzzer"
 }

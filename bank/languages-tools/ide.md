@@ -59,6 +59,7 @@ id: ide · domain: languages-tools · status: approved
 - GNAT Programming Studio | GPS | GNAT GPS (auto)
 - Gitpod (auto)
 - Lazarus | lazarus-qt5 | lazarus-qt6 | lazarus-gtk3 | Lazarus IDE (auto)
+- Cursor (auto)
 
 ## Race condition
 - Pyzo (auto)
@@ -70,7 +71,6 @@ id: ide · domain: languages-tools · status: approved
 - Ninja-IDE (auto)
 - CPEditor (auto)
 - Symbolics Genera (auto)
-- Interlisp-D (auto)
 - VisualAge for Java | IBM VisualAge for Java (auto)
 - Forte for Java | Sun ONE Studio (auto)
 - Kylix | Borland Kylix (auto)
@@ -82,9 +82,8 @@ id: ide · domain: languages-tools · status: approved
 - Keil µVision | Keil uVision | uVision (auto)
 - IAR Embedded Workbench (auto)
 - Code Composer Studio | CCS (auto)
+- juCi++ | jucipp (auto)
 
 ## Bit Flip
-- juCi++ | jucipp
-
-## Inbox
-- Cursor (suggested: leak)
+- Interlisp-D
+  note: Interlisp, the Xerox PARC environment that Interlisp-D carried onto the D-machine workstations, introduced Warren Teitelman's DWIM ('Do What I Mean'), which automatically corrected the programmer's spelling and other errors as they typed.

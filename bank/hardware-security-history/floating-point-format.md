@@ -21,7 +21,6 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - NVFP4 | NVIDIA FP4 (auto)
 
 ## Heisenbug
-- Microsoft Binary Format | MBF | MS Binary Format (auto)
 - MXFP6 (auto)
 - MXFP8 (auto)
 - Type III unum (auto)
@@ -35,8 +34,8 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - Motorola 68881 extended precision (auto)
 - VAX H_floating (auto)
 - Zilog Z80 BCD-float (auto)
-- Unum type I (auto)
-- Unum type II (auto)
+- unum type I (auto)
+- unum type II (auto)
 - PowerPC double-double (auto)
 - Turbo Pascal Real48 (auto)
 - FP24 | FP24 (ATI R300) | ATI FP24 (auto)
@@ -72,6 +71,8 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - IBM HFP | IBM hexadecimal floating-point | Hexadecimal floating point (auto)
 - posit (auto)
 - FP8 (auto)
+- DLFloat (auto)
 
 ## Bit Flip
-- DLFloat
+- Microsoft Binary Format | MBF | MS Binary Format
+  note: Monte Davidoff, a Harvard student recruited by Bill Gates and Paul Allen, wrote the floating-point math package for the 1975 Altair BASIC, Microsoft's first product, and MBF descends from it.

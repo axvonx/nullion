@@ -1,20 +1,20 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/Markov_chain_Monte_Carlo",
  "answers": {
-  "Coupling from the past": "https://en.wikipedia.org/wiki/Coupling_from_the_past",
-  "Data augmentation": "https://en.wikipedia.org/wiki/Data_augmentation",
-  "Demon algorithm": "https://en.wikipedia.org/wiki/Demon_algorithm",
   "Gibbs sampling": "https://en.wikipedia.org/wiki/Gibbs_sampling",
   "Hamiltonian Monte Carlo": "https://en.wikipedia.org/wiki/Hamiltonian_Monte_Carlo",
   "Metropolis": "https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm",
   "Metropolis-Hastings": "https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm",
   "Metropolis-adjusted Langevin algorithm": "https://en.wikipedia.org/wiki/Metropolis-adjusted_Langevin_algorithm",
-  "Stochastic gradient Langevin dynamics": "https://en.wikipedia.org/wiki/Stochastic_gradient_Langevin_dynamics",
   "Wang-Landau algorithm": "https://en.wikipedia.org/wiki/Wang_and_Landau_algorithm",
   "multiple-try Metropolis": "https://en.wikipedia.org/wiki/Multiple-try_Metropolis",
   "parallel tempering": "https://en.wikipedia.org/wiki/Parallel_tempering",
   "preconditioned Crank–Nicolson algorithm": "https://en.wikipedia.org/wiki/Preconditioned_Crank%E2%80%93Nicolson_algorithm",
   "reversible-jump MCMC": "https://en.wikipedia.org/wiki/Reversible-jump_Markov_chain_Monte_Carlo",
-  "slice sampling": "https://en.wikipedia.org/wiki/Slice_sampling"
+  "slice sampling": "https://en.wikipedia.org/wiki/Slice_sampling",
+  "demon algorithm": "https://en.wikipedia.org/wiki/Demon_algorithm",
+  "stochastic gradient Langevin dynamics": "https://en.wikipedia.org/wiki/Stochastic_gradient_Langevin_dynamics",
+  "data augmentation": "https://en.wikipedia.org/wiki/Data_augmentation",
+  "coupling from the past": "https://en.wikipedia.org/wiki/Coupling_from_the_past"
  }
 }

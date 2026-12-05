@@ -1102,7 +1102,6 @@ id: unix-daemon · domain: os-systems · status: approved
 - ziproxy (auto)
 - hitch (auto)
 - g15daemon (auto)
-- endlessh (auto)
 - svxlink | svxlink-server (auto)
 - conserver | conserver-server (auto)
 - anope (auto)
@@ -1187,7 +1186,9 @@ id: unix-daemon · domain: os-systems · status: approved
 - preload (auto)
 - slim | slimframework (auto)
 - libvirtd | libvirt-daemon (auto)
+- rpc.sprayd (auto)
+  note: Answers the spray RPC, which floods a host with packets to measure network throughput.
 
 ## Bit Flip
-- rpc.sprayd
-  note: Answers the spray RPC, which floods a host with packets to measure network throughput.
+- endlessh
+  note: Endlessh (Chris Wellons, 2019) is an SSH tarpit that sends an endless, randomly generated SSH banner very slowly, a line every 10 seconds by default, trapping automated SSH scanners for hours or days.

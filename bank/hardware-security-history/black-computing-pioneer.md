@@ -22,7 +22,6 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Mary Jackson | Mary Jackson (engineer) | Mary W. Jackson | Mary Winston Jackson (auto)
 - Latanya Sweeney | Latanya Sweeny (auto)
 - Kimberly Bryant | Kimberly Bryant (technologist) (auto)
-- Clarence Ellis | Clarence Ellis (computer scientist) (auto)
 - Juan E. Gilbert (auto)
 - Carlotta Berry (auto)
 - Chinasa T. Okolo (auto)
@@ -49,9 +48,11 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Christine Darden (auto)
 - James Mickens (auto)
 - Evelyn Boyd Granville (auto)
+- Melba Roy Mouton (auto)
 
 ## Bit Flip
-- Melba Roy Mouton
+- Clarence Ellis | Clarence Ellis (computer scientist)
+  note: Clarence 'Skip' Ellis was the first African American to earn a PhD in computer science (University of Illinois, 1969), and he co-developed operational transformation (GROVE, 1989), the technique behind real-time collaborative editors like Google Docs.
 
 ## Inbox
 - Kaya Thomas (suggested: race)

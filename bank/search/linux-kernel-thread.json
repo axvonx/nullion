@@ -9,16 +9,11 @@
  "kjournald": "kjournald Linux kernel journal thread",
  "pdflush": "pdflush Linux kernel writeback thread",
  "watchdog": "watchdog Linux kernel watchdog thread",
- "ext4lazyinit": "ext4lazyinit Linux kernel ext4 lazy inode table thread",
- "events": "events Linux kernel workqueue thread",
- "oom_reaper": "oom_reaper Linux kernel out of memory reaper thread",
- "rcu_bh": "rcu_bh Linux kernel RCU flavor thread",
  "kdamond": "kdamond Linux kernel DAMON monitoring thread",
  "bdflush": "bdflush Linux kernel buffer dirty flush thread",
  "kupdated": "kupdated Linux kernel writeback thread",
  "kintegrityd": "kintegrityd Linux kernel integrity workqueue thread",
  "cpuhp": "cpuhp Linux kernel CPU hotplug thread",
- "idle_inject": "idle_inject Linux kernel idle injection thread",
  "kmpath_rdacd": "kmpath_rdacd Linux kernel multipath RDAC thread",
  "ecryptfs-kthread": "ecryptfs-kthread Linux kernel eCryptfs thread",
  "rcu_tasks_trace_kthread": "rcu_tasks_trace_kthread Linux kernel RCU tasks trace grace period thread",
@@ -58,5 +53,10 @@
  "btrfs-transaction": "btrfs-transaction Linux kernel Btrfs transaction commit thread",
  "lockd": "lockd Linux kernel NFS lock manager thread",
  "kcopyd": "kcopyd Linux kernel device-mapper copy thread",
- "kpsmoused": "kpsmoused Linux kernel PS/2 mouse thread"
+ "ext4lazyinit": "ext4lazyinit Linux kernel ext4 lazy inode table thread",
+ "oom_reaper": "oom_reaper Linux kernel out of memory reaper thread",
+ "rcu_bh": "rcu_bh Linux kernel RCU flavor thread",
+ "events": "events Linux kernel workqueue thread",
+ "kpsmoused": "kpsmoused Linux kernel PS/2 mouse thread",
+ "idle_inject": "idle_inject Linux kernel idle injection thread"
 }

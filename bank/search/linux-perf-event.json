@@ -59,6 +59,6 @@
  "node-load-misses": "Linux perf node-load-misses NUMA event",
  "LLC-store-misses": "Linux perf LLC-store-misses last level cache event",
  "dTLB-store-misses": "Linux perf dTLB-store-misses cache event",
- "dummy": "Linux perf dummy software event",
- "uncore_imc/cas_count_read/": "Linux perf uncore_imc cas_count_read event"
+ "uncore_imc/cas_count_read/": "Linux perf uncore_imc cas_count_read event",
+ "dummy": "Linux perf dummy software event"
 }

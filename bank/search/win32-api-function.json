@@ -44,9 +44,8 @@
  "KeWaitForSingleObject": "KeWaitForSingleObject WDK kernel routine",
  "KeSetEvent": "KeSetEvent WDK kernel routine",
  "WriteProcessMemory": "WriteProcessMemory Windows API",
- "getaddrinfo": "getaddrinfo Windows Sockets function",
  "closesocket": "closesocket Winsock function",
- "KeBugCheckEx": "KeBugCheckEx Windows kernel function",
+ "getaddrinfo": "getaddrinfo Windows Sockets function",
  "CreateBoundaryDescriptor": "CreateBoundaryDescriptor Windows API",
  "DeleteBoundaryDescriptor": "DeleteBoundaryDescriptor Windows API",
  "IoOpenDeviceRegistryKey": "IoOpenDeviceRegistryKey WDK kernel routine",
@@ -66,7 +65,6 @@
  "PoFxRegisterDevice": "PoFxRegisterDevice WDK power framework",
  "NtQueryInformationProcess": "NtQueryInformationProcess Windows native API",
  "RtlCopyMemory": "RtlCopyMemory WDK kernel routine",
- "CryptProtectData": "CryptProtectData Windows API",
  "WSAIoctl": "WSAIoctl Windows Sockets function",
  "GetLargePageMinimum": "GetLargePageMinimum Windows API",
  "SetThreadStackGuarantee": "SetThreadStackGuarantee Windows API",
@@ -120,5 +118,7 @@
  "WSAWaitForMultipleEvents": "WSAWaitForMultipleEvents Windows Sockets function",
  "ZwCreateFile": "ZwCreateFile WDK kernel routine",
  "GetOverlappedResult": "GetOverlappedResult Windows API",
- "AddSIDToBoundaryDescriptor": "AddSIDToBoundaryDescriptor Windows API"
+ "KeBugCheckEx": "KeBugCheckEx Windows kernel function",
+ "AddSIDToBoundaryDescriptor": "AddSIDToBoundaryDescriptor Windows API",
+ "CryptProtectData": "CryptProtectData Windows API"
 }

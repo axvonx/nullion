@@ -183,13 +183,12 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Borland Reflex (auto)
 - C-Store (auto)
 - Comdb2 (auto)
-- EXist (auto)
+- eXist (auto)
 - Elliptics (auto)
 - Fluidinfo (auto)
 - GUN | GUN (graph database) (auto)
 - IMAGE | IMAGE (database) (auto)
 - InfinityDB (auto)
-- Integrated Data Store (auto)
 - LucidDB (auto)
 - NitrosBase (auto)
 - ObjectDatabase++ (auto)
@@ -263,10 +262,12 @@ id: database · domain: data-graphics-algorithms · status: approved
 - Aster Data nCluster | Aster Data Systems (auto)
 - Progress OpenEdge (auto)
 - SESAM | SESAM (database) (auto)
+- Ocient (auto)
+  note: A hyperscale SQL data warehouse from the Chicago startup founded by Cleversafe's creator.
 
 ## Bit Flip
-- Ocient
-  note: A hyperscale SQL data warehouse from the Chicago startup founded by Cleversafe's creator.
+- Integrated Data Store
+  note: Charles Bachman built Integrated Data Store (IDS) at General Electric in the early 1960s; it is widely cited as the first database management system, and Bachman won the 1973 Turing Award largely for it.
 
 ## Inbox
 - DM/BASIS Plus (suggested: heisenbug)

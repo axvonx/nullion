@@ -8,9 +8,9 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 ## Works on my machine
 
 ## Null pointer exception
-- Bisection method | bisection | bisection algorithm | interval halving (auto)
-- Secant method | secant | secant iteration (auto)
-- Fixed-point iteration | fixed-point method (auto)
+- bisection method | bisection | bisection algorithm | interval halving (auto)
+- secant method | secant | secant iteration (auto)
+- fixed-point iteration | fixed-point method (auto)
 
 ## Race condition
 - Brent's method | Brent method | Brent's algorithm | Brent's root-finding method | brent | Brent–Dekker method | zeroin (auto)
@@ -39,7 +39,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Hansen–Sengupta method (auto)
 - Bus–Dekker method (auto)
 - Samanskii's method (auto)
-- False position method | Regula falsi | falsepos | false position | method of false position (auto)
+- false position method | Regula falsi | falsepos | false position | method of false position (auto)
 - Ridders' method | Ridders' algorithm (auto)
 - Muller's method | Muller method | Muller's iteration | Mueller's method (auto)
 - Steffensen's method | Steffenson | Steffensen method | Steffensen's iteration (auto)
@@ -47,13 +47,13 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Halley's method | Halley method | Halley's iteration (auto)
 - Aberth method | Ehrlich–Aberth method (auto)
 - Bairstow's method (auto)
-- Quasi-Newton method | quasi-Newton (auto)
+- quasi-Newton method | quasi-Newton (auto)
 - Newton's method for systems (auto)
 - Chandrupatla's method (auto)
 - Broyden's method | broyden (auto)
 - Powell's dogleg method | dogleg | Powell's hybrid method (auto)
 - Newton–Krylov method (auto)
-- Inverse quadratic interpolation | IQI (auto)
+- inverse quadratic interpolation | IQI (auto)
 - Anderson acceleration | Anderson mixing (auto)
 - TOMS 748 | Algorithm 748 (auto)
 - Chebyshev's method (auto)
@@ -61,7 +61,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Ostrowski's method (auto)
 - Anderson–Björck method (auto)
 - Dekker's method (auto)
-- Interval Newton method (auto)
+- interval Newton method (auto)
 - Halley's method for systems (auto)
 - Laguerre's method (auto)
 - Durand–Kerner method (auto)
@@ -69,7 +69,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Pegasus method | Pegasus algorithm (auto)
 
 ## Bit Flip
-- Splitting circle method
+- splitting circle method
 
 ## Inbox
 - Mann iteration (suggested: race)

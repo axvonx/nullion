@@ -55,7 +55,6 @@ id: test-framework · domain: languages-tools · status: approved
 - SmallCheck (auto)
 - Check | libcheck (auto)
 - Criterion (auto)
-- Pester (auto)
 - shunit2 (auto)
 - Behave (auto)
 - Greatest (auto)
@@ -91,6 +90,8 @@ id: test-framework · domain: languages-tools · status: approved
 - easytest (auto)
 - nanospec (auto)
 - Hedgehog (auto)
+- HTF (auto)
 
 ## Bit Flip
-- HTF
+- Pester
+  note: Pester, the community-built PowerShell test framework, was bundled with Windows 10, an early case of Microsoft shipping a community open-source project inside Windows itself.

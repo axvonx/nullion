@@ -71,17 +71,15 @@ id: windows-version · domain: everyday-computing · status: approved
 - Vienna (auto)
 - Cairo (auto)
 - Neptune (auto)
+- Windows 3.2 (auto)
+- Windows/286 (auto)
+- Windows/386 (auto)
 
 ## Bit Flip
 - Windows Embedded Automotive
 
 ## Inbox
-- Windows/386 (suggested: heisenbug)
-- Windows/286 (suggested: heisenbug)
-- Windows 3.2 (suggested: heisenbug)
 - Windows NT Server (suggested: race)
-- Windows Storage Server (suggested: heisenbug)
-- Windows IoT (suggested: race)
 - Pocket PC (suggested: race)
 - Windows CE .NET (suggested: heisenbug)
 - Windows 10 IoT Core (suggested: heisenbug)

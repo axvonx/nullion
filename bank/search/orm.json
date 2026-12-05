@@ -25,7 +25,6 @@
  "Cayenne": "Apache Cayenne Java ORM",
  "LLBLGen Pro": "LLBLGen Pro .NET ORM",
  "Propel": "Propel PHP ORM",
- "DataMapper": "DataMapper pattern ORM",
  "Room": "Room Android persistence ORM SQLite",
  "MikroORM": "MikroORM TypeScript ORM",
  "Ebean": "Ebean Java ORM",
@@ -54,12 +53,13 @@
  "rbatis": "rbatis Rust ORM",
  "Yii ActiveRecord": "Yii framework ActiveRecord PHP",
  "Morphia": "Morphia MongoDB Java ODM",
- "Java Data Objects": "Java Data Objects JDO ORM",
  "Persistent": "Persistent Haskell database ORM",
  "Waterline": "Waterline Node.js ORM Sails",
  "Objectify": "Objectify Google Cloud Datastore Java",
  "Beego ORM": "Beego ORM Go framework",
  "Odoo ORM": "Odoo ORM Python framework",
  "Peewee": "Peewee Python ORM",
- "minidb": "minidb Python ORM SQLite"
+ "DataMapper": "DataMapper pattern ORM",
+ "minidb": "minidb Python ORM SQLite",
+ "Java Data Objects": "Java Data Objects JDO ORM"
 }

@@ -52,7 +52,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - Diners Club International | Diners Club (auto)
 - Wero | European Payments Initiative | EPI (auto)
 - GCash (auto)
-- Hawala (auto)
+- hawala (auto)
 - M-Pesa (auto)
 - Pix | Pix (payment system) | Pix Brazil (auto)
 - TWINT (auto)
@@ -214,7 +214,6 @@ id: payment-system · domain: everyday-computing · status: approved
 - Meeza (auto)
 - MintChip (auto)
 - Mojaloop (auto)
-- Mondex (auto)
 - Moneo (auto)
 - Multicaixa (auto)
 - National Financial Switch | NFS (auto)
@@ -258,7 +257,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - Mozido (auto)
 - Merchant Customer Exchange | MCX | CurrentC (auto)
 - GreenZap (auto)
-- Hundi (auto)
+- hundi (auto)
 - Universal Air Travel Plan | UATP (auto)
 - ASEAN Integrated QR Code Payment System (auto)
 - Belkart (auto)
@@ -418,9 +417,11 @@ id: payment-system · domain: everyday-computing · status: approved
 - Interledger | ILP | Interledger Protocol (auto)
 - EZ-Link (auto)
 - Bancontact (auto)
+- Zimswitch (auto)
 
 ## Bit Flip
-- Zimswitch
+- Mondex
+  note: The Mondex smart-card electronic purse was one of the first commercial systems formally proved correct in Z, earning ITSEC E6, the highest assurance level, and it later became a pilot problem of the Verified Software Grand Challenge.
 
 ## Inbox
 - Faster Payment System (Hong Kong) | FPS Hong Kong (suggested: heisenbug)

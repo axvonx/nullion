@@ -120,19 +120,20 @@ id: lock · domain: os-systems · status: approved
 - ROW SHARE lock | RowShareLock
 - SHARE ROW EXCLUSIVE lock | ShareRowExclusiveLock
 - SHARE UPDATE EXCLUSIVE lock | ShareUpdateExclusiveLock
-- Fair lock | FIFO lock (auto)
+- fair lock | FIFO lock (auto)
 - Eisenberg & McGuire algorithm (auto)
-- Locks with ordered sharing (auto)
+- locks with ordered sharing (auto)
 - Maekawa's algorithm (auto)
 - Naimi–Trehel algorithm (auto)
 - Szymański's algorithm (auto)
 - Raymond's algorithm (auto)
-- Priority ceiling protocol (auto)
-- Priority inheritance (auto)
+- priority ceiling protocol (auto)
 - Lamport's distributed mutual exclusion algorithm (auto)
-- Multiple granularity locking (auto)
+- multiple granularity locking (auto)
 - room synchronization (auto)
+- fissile lock (auto)
+  note: Dice & Kogan, 2020: a TAS fast path that fissions into an MCS-like slow path.
 
 ## Bit Flip
-- fissile lock
-  note: Dice & Kogan, 2020: a TAS fast path that fissions into an MCS-like slow path.
+- priority inheritance
+  note: In 1997, priority inversion on a VxWorks mutex kept resetting NASA's Mars Pathfinder lander on Mars. Engineers fixed it remotely by uploading a patch that turned on the mutex's priority-inheritance option.

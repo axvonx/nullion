@@ -18,7 +18,7 @@ id: routing-protocol · domain: os-systems · status: approved
 ## Heisenbug
 - HSLS | Hazy Sighted Link State Routing Protocol (auto)
 - BGMP | Border Gateway Multicast Protocol (auto)
-- Abiding Geocast | Stored Geocast (auto)
+- abiding geocast | Stored Geocast (auto)
 - Associativity-based routing | ABR (auto)
 - Augmented tree-based routing (auto)
 - CBRP | Cluster Based Routing Protocol (auto)
@@ -45,7 +45,6 @@ id: routing-protocol · domain: os-systems · status: approved
 - AOMDV | Ad hoc On-demand Multipath Distance Vector (auto)
 - AURP | AppleTalk Update-based Routing Protocol (auto)
 - ISO-IGRP (auto)
-- DCN Hello (auto)
 - IDPR | Inter-Domain Policy Routing (auto)
 - CBT | Core Based Trees (auto)
 - BIDIR-PIM (auto)
@@ -77,16 +76,18 @@ id: routing-protocol · domain: os-systems · status: approved
 - PNNI | Private Network-to-Network Interface (auto)
 - NLSP | NetWare Link Services Protocol (auto)
 - LEACH | Low-Energy Adaptive Clustering Hierarchy (auto)
-- Directed Diffusion (auto)
+- directed diffusion (auto)
 - SRv6 | Segment Routing over IPv6 (auto)
 - SR-MPLS | Segment Routing over MPLS (auto)
 - OLSRv2 (auto)
 - DYMO (auto)
 - Babel | Babel (protocol) | Babel protocol | Babel routing protocol (auto)
 - RTMP | Routing Table Maintenance Protocol (auto)
+- Collection Tree Protocol (auto)
 
 ## Bit Flip
-- Collection Tree Protocol
+- DCN Hello
+  note: David Mills' HELLO protocol (RFC 891) ran on the Fuzzball routers of the original 1986 NSFNET backbone, routing by measured delay using the routers' synchronised clocks.
 
 ## Inbox
 - PIM-SSM (suggested: race)

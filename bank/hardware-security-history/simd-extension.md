@@ -24,6 +24,9 @@ id: simd-extension · domain: hardware-security-history · status: approved
 ## Memory leak
 - AltiVec | VMX | Velocity Engine (auto)
 
+## Race condition
+- FMA3 (auto)
+
 ## Heisenbug
 - SSE5 (auto)
 - AVX-VNNI-INT8 (auto)
@@ -41,7 +44,6 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - AVX512-4FMAPS (auto)
 - AVX512-4VNNIW (auto)
 - AVX-NE-CONVERT (auto)
-- XTheadVector (auto)
 - SSE4A (auto)
 - I8MM | Int8 Matrix Multiplication (auto)
 - F16C (auto)
@@ -84,11 +86,10 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - VSX | Vector Scalar Extension (auto)
 - VXE (auto)
 - IMCI | Initial Many Core Instructions (auto)
+- Extended MMX (auto)
+- FMA4 (auto)
+- MIPS-3D (auto)
 
 ## Bit Flip
-- Extended MMX
-
-## Inbox
-- FMA3 (suggested: race)
-- FMA4 (suggested: heisenbug)
-- MIPS-3D (suggested: heisenbug)
+- XTheadVector
+  note: T-Head's XuanTie C910 implemented this pre-ratification RVV 0.7.1 vector extension. In 2024 CISPA researchers disclosed GhostWrite, a hardware bug in its vector store instructions that let unprivileged code write arbitrary physical memory. The fix was to disable the vector unit.

@@ -7,13 +7,13 @@ id: memory-allocator · domain: os-systems · status: approved
 
 ## Null pointer exception
 - first-fit allocator | first fit (auto)
-- Free list allocator | freelist (auto)
+- free list allocator | freelist (auto)
 - kmalloc (auto)
 - vmalloc (auto)
 - buddy allocator | buddy memory allocation (auto)
 - slab allocator | SLAB (auto)
-- Arena allocator | region allocator | zone allocator (auto)
-- Pool allocator | memory pool | fixed-size block allocator (auto)
+- arena allocator | region allocator | zone allocator (auto)
+- pool allocator | memory pool | fixed-size block allocator (auto)
 - ptmalloc | ptmalloc2 | glibc malloc (auto)
 - dlmalloc | Doug Lea's malloc | Doug Lea malloc (auto)
 - tcmalloc | Thread-Caching Malloc (auto)
@@ -29,7 +29,6 @@ id: memory-allocator · domain: os-systems · status: approved
 
 ## Race condition
 - talloc | Samba talloc (auto)
-- Mesh | Mesh allocator (auto)
 - hardened_malloc (auto)
 - snmalloc (auto)
 - rpmalloc (auto)
@@ -63,10 +62,12 @@ id: memory-allocator · domain: os-systems · status: approved
 - segregated free list allocator | segregated fit (auto)
 - pymalloc (auto)
 - DieHarder (auto)
+- Scudo | Scudo Hardened Allocator (auto)
+  note: Google's hardened user-mode allocator built to mitigate heap exploitation in Android and Fuchsia.
 
 ## Bit Flip
-- Scudo | Scudo Hardened Allocator
-  note: Google's hardened user-mode allocator built to mitigate heap exploitation in Android and Fuchsia.
+- Mesh | Mesh allocator
+  note: Mesh (Powers, Tench, Berger, Ma; PLDI 2019) compacts the heap of unmodified C/C++ programs without moving any pointers: it remaps physical pages whose live objects do not overlap onto a single page, and the paper reports Firefox memory cut by about 16% and Redis by about 39%.
 
 ## Inbox
 - PostgreSQL memory contexts (suggested: race)

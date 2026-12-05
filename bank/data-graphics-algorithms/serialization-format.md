@@ -23,12 +23,12 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - Java serialization | Java object serialization | Java serialisation (auto)
 - INI | INI file (auto)
 - Java properties | properties file | .properties (auto)
-- Plist | property list | Apple property list (auto)
+- plist | property list | Apple property list (auto)
 - YAML | YAML Ain't Markup Language | yml (auto)
 - FlatBuffers | flatbuffer (auto)
 - GeoJSON (auto)
 - JSON-LD (auto)
-- Delimiter-separated values | DSV (auto)
+- delimiter-separated values | DSV (auto)
 - Protocol Buffers | protobuf | protocol buffer | Google Protocol Buffers (auto)
   note: Google's schema-compiled binary format, the pick that says you've shipped gRPC.
 - HDF5 (auto)
@@ -53,6 +53,8 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - Hjson (auto)
 - JSON5 (auto)
 - Simple Binary Encoding (auto)
+- HOCON (auto)
+- JSONC (auto)
 
 ## Heisenbug
 - Bencode | BitTorrent bencode (auto)
@@ -66,7 +68,6 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - SDXF | Structured Data eXchange Formats (auto)
 - HDT (auto)
 - JsonML (auto)
-- Data Interchange Format | DIF (auto)
 - JData (auto)
 - Efficient XML Interchange (auto)
 - PHP serialize | PHP serialization format (auto)
@@ -82,16 +83,16 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - XER (auto)
 - JER (auto)
 - CER (auto)
+- Ion | Amazon Ion (auto)
+  note: Amazon's typed superset of JSON, with interchangeable text and binary forms.
 
 ## Bit Flip
-- Ion | Amazon Ion
-  note: Amazon's typed superset of JSON, with interchangeable text and binary forms.
+- Data Interchange Format | DIF
+  note: DIF was created in 1980 by Software Arts, the makers of VisiCalc, the first spreadsheet program, so that spreadsheet data could move between programs, and spreadsheets still import it today.
 
 ## Inbox
 - XML-RPC (suggested: leak)
 - HL7 | Health Level 7 (suggested: leak)
 - FHIR | Fast Healthcare Interoperability Resources (suggested: leak)
-- HOCON (suggested: race)
-- JSONC (suggested: race)
 - EDI (suggested: race)
 - FIX (suggested: race)

@@ -1,14 +1,13 @@
 {
  "malloc": "malloc C standard library memory allocation",
- "jemalloc": "jemalloc memory allocator",
  "first-fit allocator": "first-fit memory allocator algorithm",
- "Free list allocator": "free list memory allocator",
+ "free list allocator": "free list memory allocator",
  "kmalloc": "kmalloc Linux kernel memory allocator",
  "vmalloc": "vmalloc Linux kernel virtually contiguous memory allocator",
  "buddy allocator": "buddy memory allocator algorithm",
  "slab allocator": "slab memory allocator",
- "Arena allocator": "arena allocator memory",
- "Pool allocator": "pool allocator memory",
+ "arena allocator": "arena allocator memory",
+ "pool allocator": "pool allocator memory",
  "ptmalloc": "ptmalloc glibc malloc",
  "dlmalloc": "dlmalloc Doug Lea memory allocator",
  "tcmalloc": "tcmalloc thread-caching malloc",
@@ -19,8 +18,8 @@
  "BumpPtrAllocator": "BumpPtrAllocator LLVM bump pointer allocator",
  "SLUB allocator": "SLUB Linux kernel slab allocator",
  "bitmap allocator": "bitmap memory allocator",
+ "jemalloc": "jemalloc memory allocator",
  "talloc": "talloc Samba hierarchical memory allocator",
- "Mesh": "Mesh memory allocator compaction",
  "hardened_malloc": "hardened_malloc GrapheneOS memory allocator",
  "snmalloc": "snmalloc memory allocator",
  "rpmalloc": "rpmalloc memory allocator",
@@ -52,5 +51,6 @@
  "segregated free list allocator": "segregated free list memory allocator",
  "pymalloc": "pymalloc Python memory allocator",
  "DieHarder": "DieHarder randomized memory allocator",
- "Scudo": "Scudo hardened memory allocator"
+ "Scudo": "Scudo hardened memory allocator",
+ "Mesh": "Mesh memory allocator compaction"
 }

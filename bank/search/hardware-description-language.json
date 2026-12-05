@@ -2,8 +2,6 @@
  "Verilog": "Verilog hardware description language",
  "VHDL": "VHDL hardware description language",
  "SystemVerilog": "SystemVerilog hardware description language",
- "HILO": "HILO hardware description language",
- "Hydra": "Hydra Haskell hardware description language",
  "SystemC": "SystemC hardware modeling language C++",
  "MyHDL": "MyHDL Python hardware description language",
  "Bluespec": "Bluespec SystemVerilog hardware description language",
@@ -13,7 +11,6 @@
  "AHPL": "AHPL A Hardware Programming Language",
  "VerilogCSP": "VerilogCSP hardware description language",
  "Ruby HDL": "Ruby HDL hardware description language",
- "Lola": "Lola hardware description language",
  "Network Definition Language": "Network Definition Language hardware description",
  "Lava": "Lava Haskell hardware description language",
  "Clash": "Clash Haskell hardware description language",
@@ -58,5 +55,8 @@
  "Handel-C": "Handel-C hardware description language C",
  "Silage": "Silage signal processing hardware description language",
  "CONLAN": "CONLAN hardware description language",
- "ELLA": "ELLA hardware description language"
+ "HILO": "HILO hardware description language",
+ "Hydra": "Hydra Haskell hardware description language",
+ "ELLA": "ELLA hardware description language",
+ "Lola": "Lola hardware description language"
 }

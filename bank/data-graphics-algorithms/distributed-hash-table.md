@@ -9,7 +9,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 ## Works on my machine
 
 ## Null pointer exception
-- Consistent hashing (auto)
+- consistent hashing (auto)
 - Dynamo | Amazon Dynamo | Dynamo paper (auto)
 - BitTorrent Mainline DHT | Mainline DHT | BitTorrent DHT (auto)
 - IPFS Kademlia DHT | IPFS DHT (auto)
@@ -22,7 +22,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 ## Race condition
 - OpenDHT (auto)
 - Hyperswarm (auto)
-- Rendezvous hashing (auto)
+- rendezvous hashing (auto)
 
 ## Heisenbug
 - Symphony (auto)
@@ -35,7 +35,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Pastry's locality variant (auto)
 - DKS | Distributed k-ary Search (auto)
 - D2B | Distributed De Bruijn (auto)
-- Anchor hashing (auto)
+- anchor hashing (auto)
 - GNUnet R5N | R5N (auto)
 - Brocade (auto)
 - eCAN (auto)
@@ -46,8 +46,8 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Pastry | Pastry DHT | FreePastry (auto)
 - Viceroy (auto)
 - Tapestry | Tapestry DHT | OceanStore Tapestry (auto)
-- Skip Graphs (auto)
-- Bounded-load consistent hashing (auto)
+- skip graphs (auto)
+- bounded-load consistent hashing (auto)
 - Pastry routing table (auto)
 - PAST (auto)
 - OceanStore (auto)
@@ -56,25 +56,26 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Chord finger tables (auto)
 - Kademlia k-buckets (auto)
 - Pastry leaf sets (auto)
-- Jump consistent hashing | Jump hash (auto)
+- jump consistent hashing | Jump hash (auto)
 - Coral | Coral DSHT | Distributed sloppy hash table (DSHT) | Distributed sloppy hash table (auto)
 - CoralCDN (auto)
 - SkipNet (auto)
 - Plaxton mesh | Plaxton (auto)
-- Multi-probe consistent hashing (auto)
+- multi-probe consistent hashing (auto)
 - Tox DHT (auto)
 - Swarm Kademlia (auto)
 - Ethereum discv4 | discv4 | Node Discovery Protocol v4 (auto)
 - CFS | Cooperative File System (auto)
-- Overnet (auto)
 - Chord successor list (auto)
 - Koorde (auto)
 - Vivaldi-coordinate overlays (auto)
 - Cassandra token ring (auto)
 - Maglev hashing | Maglev (auto)
+- Kelips (auto)
 
 ## Bit Flip
-- Kelips
+- Overnet
+  note: Overnet was an early large-scale Kademlia network from eDonkey maker MetaMachine. MetaMachine shut it down after agreeing in 2006 to pay the RIAA $30 million, and in 2007 the Storm worm botnet used the Overnet protocol for peer-to-peer command and control.
 
 ## Inbox
 - Vivaldi (suggested: heisenbug)

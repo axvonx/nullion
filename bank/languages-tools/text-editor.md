@@ -22,7 +22,7 @@ id: text-editor · domain: languages-tools · status: approved
 - Atom | Atom editor | GitHub Atom | Atom (text editor) (auto)
 - TextMate (auto)
 - Brackets | Adobe Brackets | Brackets (text editor) (auto)
-- Textpad (auto)
+- TextPad (auto)
 - MacVim | macvim-app (auto)
 - UltraEdit (auto)
 - neovim | nvim (auto)
@@ -94,7 +94,6 @@ id: text-editor · domain: languages-tools · status: approved
 - CygnusEd (auto)
 - RJ TextEd (auto)
 - gPHPedit (auto)
-- QED | QED (text editor) (auto)
 - Alphatk (auto)
 - Hemlock | Hemlock (text editor) (auto)
 - Language-Sensitive Editor (auto)
@@ -218,10 +217,12 @@ id: text-editor · domain: languages-tools · status: approved
 - ConTEXT (auto)
 - Pulsar (auto)
 - VimR (auto)
+- SciTECO (auto)
+  note: A modern revival of TECO, the editor language Emacs began as macros for, built on Scintilla.
 
 ## Bit Flip
-- SciTECO
-  note: A modern revival of TECO, the editor language Emacs began as macros for, built on Scintilla.
+- QED | QED (text editor)
+  note: Ken Thompson's QED for CTSS was one of the first programs to implement regular-expression search, described in his 1968 CACM paper 'Regular Expression Search Algorithm', and it led to ed, grep and sed.
 
 ## Inbox
 - iA Writer (suggested: leak)

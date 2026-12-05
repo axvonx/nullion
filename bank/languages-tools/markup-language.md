@@ -22,7 +22,7 @@ id: markup-language · domain: languages-tools · status: approved
 ## Memory leak
 - DocBook | DocBook XML (auto)
 - DokuWiki (auto)
-- Roff (auto)
+- roff (auto)
 - SGML | Standard Generalized Markup Language | CERN SGML (auto)
 - BBCode | Bulletin Board Code (auto)
 - AsciiDoc | AsciiDoc markup (auto)
@@ -89,7 +89,7 @@ id: markup-language · domain: languages-tools · status: approved
 - Chemical Markup Language | CML (auto)
 - Continuous Media Markup Language | CMML (auto)
 - Simple Outline XML (auto)
-- Enriched text (auto)
+- enriched text (auto)
 - Xdime (auto)
 - Vimdoc (auto)
 - 3DXML (auto)
@@ -138,12 +138,12 @@ id: markup-language · domain: languages-tools · status: approved
 - QuakeML (auto)
 - R2ML | REWERSE Rule Markup Language (auto)
 - RIF-CS | Registry Interchange Format - Collections and Services (auto)
-- RailML | Railway Markup Language (auto)
+- railML | Railway Markup Language (auto)
 - RoadXML (auto)
 - RuleML | Rule Markup Language (auto)
 - SAMI | Synchronized Accessible Media Interchange (auto)
 - SED-ML | Simulation Experiment Description Markup Language (auto)
-- SrcML | Source Code Markup Language (auto)
+- srcML | Source Code Markup Language (auto)
 - SensorML | Sensor Model Language (auto)
 - Theological Markup Language | ThML (auto)
 - TimeML | Time Markup Language (auto)
@@ -188,7 +188,6 @@ id: markup-language · domain: languages-tools · status: approved
 - Fountain (auto)
 - JATS | Journal Article Tag Suite (auto)
 - HyTime (auto)
-- IBM Generalized Markup Language (auto)
 - WML | Wireless Markup Language (auto)
 - Haddock (auto)
 - Akoma Ntoso (auto)
@@ -202,9 +201,11 @@ id: markup-language · domain: languages-tools · status: approved
 - GPX (auto)
 - DARPA Agent Markup Language | DAML (auto)
 - International Development Markup Language | IDML (auto)
+- Information Presentation Facility (auto)
 
 ## Bit Flip
-- Information Presentation Facility
+- IBM Generalized Markup Language
+  note: GML, created at IBM in 1969 by Charles Goldfarb, Edward Mosher and Raymond Lorie, was the direct ancestor of SGML (and so of HTML and XML), and its name was chosen to match its inventors' initials G, M and L.
 
 ## Inbox
 - SCRIPT (suggested: leak)

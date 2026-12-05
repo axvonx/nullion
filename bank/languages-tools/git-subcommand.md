@@ -134,7 +134,6 @@ id: git-subcommand · domain: languages-tools · status: approved
 - symbolic-ref | git-symbolic-ref (auto)
 - update-index | git-update-index (auto)
 - update-ref | git-update-ref (auto)
-- whatchanged | git-whatchanged (auto)
 - bugreport | git-bugreport (auto)
 - check-attr | git-check-attr (auto)
 - check-ref-format | git-check-ref-format (auto)
@@ -172,10 +171,12 @@ id: git-subcommand · domain: languages-tools · status: approved
 - repo | git-repo (auto)
 - url-parse | git-url-parse (auto)
 - fast-export | git-fast-export (auto)
+- stripspace | git-stripspace (auto)
+  note: Normalizes whitespace and strips comment lines from commit messages and patches.
 
 ## Bit Flip
-- stripspace | git-stripspace
-  note: Normalizes whitespace and strips comment lines from commit messages and patches.
+- whatchanged | git-whatchanged
+  note: git whatchanged is an early command that predates the modern git log; it was deprecated for Git 3.0, and since Git 2.51 it refuses to run unless you pass the flag --i-still-use-this.
 
 ## Inbox
 - scalar (suggested: race)

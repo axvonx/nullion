@@ -1,0 +1,471 @@
+# Inbox promotions: what is left of the gap sweep's 468 lines (2026-12-04)
+
+Every line the gap sweep added to an approved bank's Inbox (`design/recall/gaps-claude-sonnet-5-5.md`), each exactly
+once (the promoted ones are in each bank's report, under "Inbox triage"). A tick means **promote**: the line moves
+to its suggested tier as an `(auto)` answer. Tick or untick, then tell Claude: it promotes the ticked lines through the bank's edit gate, files unticked rejects in `design/inbox-rejected/`
+and leaves every other unticked line in the Inbox. Nothing is promoted until you do.
+
+**Applied 2026-12-04 (owner's yes):** 293 lines the judge accepted or read as an alias are promoted and no longer
+listed here. What is left: 113 the judge would not call, 4 that need a name from you, 46 held back when applied,
+and 12 it rejects. Inside a section the shallowest suggested tier is first, then by category.
+
+How the verdicts are known: each line was judged twice. Haiku judged it "real" during the sweep; on 2026-12-03 the
+Inbox triage's Sonnet judge (`scripts/bank/inbox-triage.py`, read-only here) judged it again against the category's
+scope spec, which for game-ai-technique includes the new rule excluding general ML and search methods. The `judge:`
+line is Sonnet's reason. In section 1 the ticks and the `Claude:` reasons are Claude's own calls from memory, not
+checked against a source: 43 ticked of 113.
+
+## 1. The judge was unsure (113)
+
+- [ ] `computational-model` · **Artificial neural network** (npe)
+  - judge: Neural models in scope, but generic ML term, not a formal model of computation; owner decides.
+- [ ] `game-ai-technique` · **deep reinforcement learning** (npe)
+  - judge: Broad learning approach used in game agents; not clearly separate from reinforcement learning.
+- [x] `game-ai-technique` · **genetic algorithm** (npe)
+  - judge: General optimisation; related to neuroevolution, game-AI naming unclear.
+  - Claude: Buckland's game-AI book is built on it
+- [x] `game-ai-technique` · **neural network** (npe)
+  - judge: General ML term; source names NNUE, a game-specific variant.
+  - Claude: Buckland's game-AI book teaches it, and NNUE is already in scope
+- [x] `programming-paradigm` · **parallel programming** (npe)
+  - judge: Parallel programming model is a recognised model, but it may be a technique or overlap with concurrent.
+  - Claude: taught as a paradigm
+- [ ] `chatbot` · **Sydney** (leak)
+  - judge: Internal codename and persona of Bing Chat; could alias Microsoft Copilot, owner should decide.
+- [ ] `column-encoding-scheme` · **Huffman coding** (leak)
+  - judge: Entropy coder; Rice coding is in scope but Huffman is also general-purpose compression.
+- [ ] `computational-model` · **Recurrent neural network** (leak)
+  - judge: RNNs are Turing-complete in theory, but mainly an ML architecture; owner decides.
+- [x] `design-principle` · **Inversion of control** (leak)
+  - judge: Often a principle (Hollywood principle) but also a technique/pattern; owner should decide.
+  - Claude: commonly taught as a principle
+- [ ] `display-technology` · **LED-backlit LCD** (leak)
+  - judge: LED backlighting of LCD: variant of LCD or separate technology? Owner decides.
+- [ ] `game-ai-technique` · **expert system** (leak)
+  - judge: Rule-based AI used in games, but general AI term; owner decide.
+- [x] `game-ai-technique` · **fuzzy logic** (leak)
+  - judge: Used in game AI literature, but general method; owner decide.
+  - Claude: game-AI books give it a chapter (Millington; Buckland)
+- [ ] `game-ai-technique` · **genetic programming** (leak)
+  - judge: Used to evolve game agents, but general technique; owner decide.
+- [x] `game-ai-technique` · **temporal difference learning** (leak)
+  - judge: Game-relevant (TD-Gammon) but general RL method; owner decide.
+  - Claude: TD-Gammon is the textbook game example
+- [ ] `garbage-collection-algorithm` · **Tracing garbage collection** (leak)
+  - judge: Umbrella class of mark-sweep/copying, not a specific algorithm; scope lists reference counting and generational as answers.
+- [ ] `git-hosting-service` · **Stash** (leak)
+  - judge: Atlassian Stash was Bitbucket Server's old name; alias or separate entry is the owner's call. Also clashes with git stash.
+- [ ] `gpu-microarchitecture` · **RDNA 3.5** (leak)
+  - judge: Real AMD revision of RDNA 3; unclear whether counted separately or as RDNA alias.
+- [x] `ide` · **Cursor** (leak)
+  - judge: Cursor is a VS Code-fork AI code editor; makers say editor, not IDE. Needs owner ruling.
+  - Claude: players will type it; widely called an AI IDE
+- [x] `image-filter` · **Chromatic aberration** (leak)
+  - judge: Optical phenomenon; as a photo effect it is borderline
+  - Claude: a common post-processing filter
+- [x] `intel-microarchitecture` · **i486** (leak)
+  - judge: i486 is a CPU product name; the P4 core is the microarchitecture. Scope says i486 era, ambiguous.
+  - Claude: the scope's own era name, and what players type
+- [ ] `monitoring-system` · **SolarWinds** (leak)
+  - judge: Mainly a company name; its monitoring products are Orion/NPM. Owner should decide on the vendor name.
+- [x] `parsing-algorithm` · **predictive parsing** (leak)
+  - judge: Standard textbook term, but could be an alias of LL(1) or recursive descent, or a family name.
+  - Claude: a textbook name
+- [ ] `proof-system` · **Homotopy type theory** (leak)
+  - judge: Homotopy type theory is a type-theoretic system, but it's more a framework/extension of MLTT than a calculus.
+- [x] `social-network` · **SoundCloud** (leak)
+  - judge: SoundCloud is audio sharing with follows; borderline media-sharing network, owner should decide.
+  - Claude: profiles, follows, reposts and comments
+- [x] `software-metric` · **requests per second** (leak)
+  - judge: Throughput measure, but may count as alias of throughput; owner should decide.
+  - Claude: a throughput metric players name
+- [x] `string-similarity-measure` · **Trigram similarity** (leak)
+  - judge: Trigram overlap (pg_trgm); could be a q-gram variant or Jaccard-like, owner to rule.
+  - Claude: pg_trgm's measure
+- [ ] `testing-technique` · **Dogfooding** (leak)
+  - judge: Dogfooding is a practice, but not a standard testing technique in literature.
+- [x] `testing-technique` · **Edge coverage** (leak)
+  - judge: Edge coverage is used in fuzzing and graph testing; may overlap branch coverage.
+  - Claude: the fuzzers' coverage measure
+- [x] `web-attack` · **Code injection** (leak)
+  - judge: Generic injection class; not web-specific, though web code injection is common (PHP, eval).
+  - Claude: a web attack class as much as SQL injection
+- [x] `web-attack` · **Drive-by download** (leak)
+  - judge: Web-delivered malware attack on browsers, but arguably malware delivery rather than web-app attack.
+  - Claude: delivered through the browser
+- [x] `web-browser` · **Opera GX** (leak)
+  - judge: Opera GX is a distinct gaming edition of Opera; alias or separate is the owner's call.
+  - Claude: shipped and branded as its own browser
+- [ ] `architectural-pattern` · **Primary-replica** (race)
+  - judge: Replication pattern (master-slave); distribution-level, but not clearly listed in scope sub-kinds.
+- [x] `bootloader` · **shim** (race)
+  - judge: shim is a UEFI first-stage loader for Secure Boot; borderline, owner decides.
+  - Claude: a first-stage loader is still a bootloader
+- [ ] `bug` · **thundering herd** (race)
+  - judge: Thundering herd is a performance/concurrency problem; unclear whether it counts as a bug type.
+- [x] `combinatorial-optimization-heuristic` · **quantum annealing** (race)
+  - judge: Quantum annealing is a metaheuristic for combinatorial optimization, but hardware-based; scope ambiguous.
+  - Claude: a named metaheuristic, whatever runs it
+- [ ] `cryptographic-hardness-assumption` · **Knapsack problem** (race)
+  - judge: Generic optimization problem; scope lists subset sum and Merkle-Hellman knapsack, not this name.
+- [ ] `design-principle` · **Secure by design** (race)
+  - judge: Named security approach, but more a methodology/umbrella than a single principle.
+- [ ] `distributed-hash-table` · **ScyllaDB** (race)
+  - judge: Cassandra-compatible with a token ring, but scope doesn't name it as a DHT.
+- [ ] `domain-specific-language` · **BBCode** (race)
+  - judge: Lightweight markup, but a markup 'language' with no formal spec; owner decides.
+- [x] `domain-specific-language` · **Vimscript** (race)
+  - judge: Editor scripting language; domain-specific to Vim, but scope doesn't clearly cover it.
+  - Claude: a language for one program's domain
+- [ ] `dynamic-programming-problem` · **Binomial coefficient** (race)
+  - judge: Computing it via Pascal's triangle is DP, but it's a quantity, not clearly a problem.
+- [ ] `dynamic-programming-problem` · **Shortest path in a DAG** (race)
+  - judge: DAG shortest path uses DP over topological order, but it's a variant of shortest path.
+- [ ] `game-ai-technique` · **Bayesian network** (race)
+  - judge: General ML model; some game AI use, not clearly named as game technique.
+- [ ] `game-ai-technique` · **Markov decision process** (race)
+  - judge: General formalism underlying RL; not clearly a named game-AI technique.
+- [ ] `game-ai-technique` · **actor-critic** (race)
+  - judge: General RL architecture; not clearly named as game technique.
+- [ ] `game-ai-technique` · **inverse reinforcement learning** (race)
+  - judge: Used for game agent imitation, but general ML method.
+- [x] `game-ai-technique` · **pushdown automaton** (race)
+  - judge: Used for stack-based game state machines, but general automata term; owner decide.
+  - Claude: named for game state stacks in Game Programming Patterns
+- [ ] `historical-cipher` · **Commercial Enigma** (race)
+  - judge: Commercial Enigma covers several models; family name, unclear if separate from Enigma.
+- [ ] `home-computer-1980s` · **Amiga 2000** (race)
+  - judge: Real 1987 Amiga model, but business-oriented; owner to decide on model-level scope.
+- [ ] `home-computer-1980s` · **Atari Mega ST** (race)
+  - judge: Professional ST variant, possibly alias of Atari ST; owner to decide.
+- [x] `image-filter` · **CRT scanlines** (race)
+  - judge: Named CRT-emulation effect in shaders; not clearly an algorithm
+  - Claude: a common shader filter
+- [ ] `javascript-engine` · **Mocha** (race)
+  - judge: Mocha was Netscape's original JS interpreter codename, but evidence points to the test framework; owner decides.
+- [ ] `lgbtq-person-in-computing` · **Zoe Quinn** (race)
+  - judge: Publicly queer game developer (Depression Quest), but notability in computing rather than games or Gamergate is borderline.
+- [ ] `memory-allocator` · **PostgreSQL memory contexts** (race)
+  - judge: Region-style C allocator like APR pools, but name is a phrase; palloc is the interface.
+- [ ] `memory-consistency-model` · **z/Architecture memory model** (race)
+  - judge: Real IBM ISA ordering rules, but not listed in scope and rarely named as a model.
+- [x] `network-protocol` · **RIPng** (race)
+  - judge: RIPng is a distinct IPv6 routing protocol (RFC 2080); unclear if RIP variant counts separately.
+  - Claude: its own RFC (2080)
+- [x] `penetration-testing-tool` · **SearchSploit** (race)
+  - judge: SearchSploit is a CLI search tool for Exploit-DB; a utility, not clearly a pentest tool.
+  - Claude: ships with Kali as a pentest tool
+- [ ] `procedural-noise-function` · **1/f noise** (race)
+  - judge: 1/f is pink noise, a spectral noise type; not clearly a named procedural noise function.
+- [ ] `profiler` · **function_graph tracer** (race)
+  - judge: Scope lists ftrace's function_graph tracer as example; 'function_graph tracer' alone may be accepted or alias of ftrace.
+- [ ] `scheduling-algorithm` · **Bin-packing scheduling** (race)
+  - judge: Scope lists bin-packing as in Borg under cluster; generic technique, not a named policy.
+- [ ] `serialization-format` · **EDI** (race)
+  - judge: EDI is a general data interchange concept, not a single format.
+- [ ] `serialization-format` · **FIX** (race)
+  - judge: FIX protocol tag-value encoding is a format, but name is ambiguous.
+- [x] `serialization-format` · **HOCON** (race)
+  - judge: HOCON is mainly a config format; borderline serialization format.
+  - Claude: a config serialization with a spec
+- [x] `serialization-format` · **JSONC** (race)
+  - judge: JSONC is JSON with comments; informal variant, not clearly separate spec.
+  - Claude: what VS Code and tsconfig call their format
+- [x] `simd-extension` · **FMA3** (race)
+  - judge: Packed FMA on AVX registers; scope doesn't say whether FMA counts as its own SIMD extension.
+  - Claude: listed with the x86 vector extensions
+- [ ] `software-metric` · **burnup chart** (race)
+  - judge: A chart type rather than a metric; may be variant of burndown.
+- [ ] `testing-technique` · **Loop coverage** (race)
+  - judge: Loop coverage appears in literature but is less standard; owner should decide.
+- [x] `typeface` · **Wingdings 2** (race)
+  - judge: Real Microsoft font family with distinct glyphs; unclear if separate answer or alias of Wingdings.
+  - Claude: a separate font with its own glyphs
+- [ ] `web-attack` · **Padding oracle attack** (race)
+  - judge: Crypto side channel, applied to web (ASP.NET, TLS); not web-specific in general.
+- [x] `web-attack` · **XML bomb** (race)
+  - judge: XML parser DoS; not strictly web-specific, though relevant to XML endpoints.
+  - Claude: billion laughs, sent to web endpoints
+- [ ] `web-browser` · **Gosub** (race)
+  - judge: Gosub is a new independent-engine browser project, but evidence points only to BASIC keyword.
+- [x] `web-browser` · **Spyglass Mosaic** (race)
+  - judge: Spyglass Mosaic was a licensed commercial Mosaic; may be a separate product or alias of Mosaic.
+  - Claude: a separate product; Internet Explorer was built from it
+- [x] `web-browser` · **Vanadium** (race)
+  - judge: Vanadium is GrapheneOS's Chromium-based browser; real, but obscure fork needing owner ruling.
+  - Claude: GrapheneOS's browser
+- [ ] `windows-version` · **Pocket PC** (race)
+  - judge: Pocket PC was a platform that preceded Windows Mobile; borderline for the CE line
+- [ ] `windows-version` · **Windows NT Server** (race)
+  - judge: Generic product name for the NT Server line, not a specific version
+- [ ] `architectural-pattern` · **Data lakehouse** (heisenbug)
+  - judge: Data lakehouse is a data platform architecture; unclear if it counts as a software architectural pattern.
+- [ ] `chatbot` · **Agentforce** (heisenbug)
+  - judge: Salesforce agent platform; may be a bot-building platform (out) rather than a named agent.
+- [ ] `ci-service` · **Integrity** (heisenbug)
+  - judge: Possibly the obscure Ruby 'Integrity' CI server, but no source confirms it; generic word otherwise.
+- [x] `cryptographic-attack` · **Dragonblood** (heisenbug)
+  - judge: Named vulnerability set in WPA3 Dragonfly; includes downgrade and side-channel attacks, product-style name.
+  - Claude: a named attack on WPA3's handshake
+- [x] `cryptographic-attack` · **Plundervolt** (heisenbug)
+  - judge: Named SGX voltage fault attack extracting keys; may count as vulnerability name.
+  - Claude: a named fault attack that extracts keys
+- [ ] `display-technology` · **Nipkow disk** (heisenbug)
+  - judge: Mechanical scanning disk for early television; image-forming but not clearly a display technology.
+- [ ] `distributed-hash-table` · **OpenStack Swift ring** (heisenbug)
+  - judge: Named consistent-hashing ring for object placement, but not listed in scope.
+- [x] `emulator` · **FreeDO** (heisenbug)
+  - judge: Real 3DO emulator, but notability and distribution packaging are unconfirmed.
+  - Claude: the 3DO emulator later cores descend from
+- [x] `emulator` · **Kronos** (heisenbug)
+  - judge: Real Saturn emulator (Yabause fork), but no distribution package or Wikipedia article confirmed.
+  - Claude: a maintained Saturn emulator
+- [x] `exploit-mitigation` · **Scudo** (heisenbug)
+  - judge: Scudo is a hardened memory allocator (Android); allocator hardening not listed in scope sub-kinds.
+  - Claude: a hardened allocator exists to mitigate heap exploits
+- [ ] `game-ai-technique` · **AlphaStar league training** (heisenbug)
+  - judge: Named self-play training scheme from AlphaStar; but tied to one agent.
+- [ ] `game-ai-technique` · **particle filter** (heisenbug)
+  - judge: General estimation method; some game tracking use, like Kalman filter.
+- [x] `game-engine` · **Z-machine** (heisenbug)
+  - judge: Infocom's Z-machine is a virtual machine; may count as an adventure engine or an interpreter.
+  - Claude: Infocom's games ran on it, as an engine
+- [ ] `game-engine` · **Zero Engine** (heisenbug)
+  - judge: Possibly DigiPen's Zero Engine; unsourced and not clearly a notable public engine.
+- [ ] `gpu-microarchitecture` · **Cell Broadband Engine** (heisenbug)
+  - judge: Cell is a CPU; scope only admits Cell SPE arrays where the architecture is named.
+- [ ] `gpu-microarchitecture` · **Reality Coprocessor** (heisenbug)
+  - judge: N64 graphics/audio coprocessor; unclear if it counts as a GPU architecture name.
+- [ ] `hypervisor` · **KQEMU** (heisenbug)
+  - judge: QEMU accelerator kernel module, not clearly a hypervisor itself or a QEMU alias; owner decides.
+- [ ] `image-filter` · **CIELAB transform** (heisenbug)
+  - judge: Colour-space transform in scope, but name is a generic description
+- [ ] `image-filter` · **Hann window** (heisenbug)
+  - judge: Window function; used as resampling filter in ImageMagick, but borderline
+- [ ] `image-filter` · **Interleaved gradient noise** (heisenbug)
+  - judge: Named noise function for dithering/TAA (Jimenez); a shader technique, borderline
+- [ ] `image-filter` · **YCbCr transform** (heisenbug)
+  - judge: Colour-space transform in scope, but name is a generic description
+- [ ] `intel-microarchitecture` · **P54C** (heisenbug)
+  - judge: P54C is Intel's core codename for the Pentium at 90-200MHz, but is a P5 variant.
+- [ ] `mobile-operating-system` · **LiMo** (heisenbug)
+  - judge: LiMo is both a foundation and a mobile Linux platform; the name is ambiguous.
+- [ ] `monitoring-system` · **Bluepill** (heisenbug)
+  - judge: Real Ruby process monitor like Monit, but obscure; also names a rootkit and a meme.
+- [ ] `non-cryptographic-hash-function` · **CRC-32K** (heisenbug)
+  - judge: Koopman CRC-32K is a real polynomial variant, but whether it counts apart from CRC-32 is unclear.
+- [ ] `parser-generator` · **SPARK** (heisenbug)
+  - judge: Aycock's Python SPARK toolkit parses at runtime; the name also means SPARK Ada.
+- [ ] `post-quantum-signature-scheme` · **Limbo** (heisenbug)
+  - judge: Limbo is an MPCitH proof system; its signature is Limbo-Sign, so the bare name is ambiguous.
+- [ ] `post-quantum-signature-scheme` · **PRISM** (heisenbug)
+  - judge: PRISM is a recent isogeny-based signature paper (2025), but I'm not sure it's established.
+- [x] `removable-storage` · **CD-ROM XA** (heisenbug)
+  - judge: CD-ROM XA is an extension of CD-ROM; separate answer or alias is the owner's call.
+  - Claude: a distinct format (Yellow Book extension)
+- [ ] `removable-storage` · **Famicom Disk System disk** (heisenbug)
+  - judge: Famicom Disk System uses Disk Cards, a Quick Disk variant; naming and separateness unclear.
+- [ ] `removable-storage` · **Nintendo 64DD disk** (heisenbug)
+  - judge: 64DD used proprietary magnetic disks; real removable medium, but naming as answer is uncertain.
+- [x] `simd-extension` · **FMA4** (heisenbug)
+  - judge: AMD packed FMA extension; scope silent on whether FMA is a SIMD extension in itself.
+  - Claude: listed with the x86 vector extensions
+- [x] `simd-extension` · **MIPS-3D** (heisenbug)
+  - judge: MIPS-3D ASE adds paired-single operations; unclear whether it counts as a SIMD extension.
+  - Claude: a named MIPS vector extension
+- [ ] `windows-version` · **Windows 10 IoT Core** (heisenbug)
+  - judge: Windows 10 IoT Core is an edition of Windows 10; borderline
+- [x] `windows-version` · **Windows 3.2** (heisenbug)
+  - judge: Windows 3.2 was a real Chinese-market release; not clearly a separate answer
+  - Claude: a real release (Simplified Chinese)
+- [ ] `windows-version` · **Windows Embedded Industry** (heisenbug)
+  - judge: Windows Embedded Industry is a named embedded release line; borderline vs edition
+- [x] `windows-version` · **Windows/286** (heisenbug)
+  - judge: Windows/286 is a distinct 2.x release; owner decides on standalone or alias
+  - Claude: a distinct retail release
+- [x] `windows-version` · **Windows/386** (heisenbug)
+  - judge: Windows/386 is a distinct 2.x release; owner decides on standalone or alias
+  - Claude: a distinct retail release
+
+## 2. Needs a name from you (4)
+
+The Inbox line carries a qualifier in brackets, and the bare name may be taken. Write the name to use under the item.
+
+- [ ] `historical-cipher` · **Enigma G (Abwehr Enigma)** (race) · judge says accept
+  - judge: Named Enigma variant (Abwehr Enigma, G), a distinct system under In rules.
+- [ ] `collision-detection-algorithm` · **PQP (Proximity Query Package)** (heisenbug) · judge says accept
+  - judge: PQP is a real library for collision and distance queries on polygon meshes (UNC, OBB/RSS trees).
+- [ ] `error-code` · **CRC-32K (Koopman)** (heisenbug) · judge says accept
+  - judge: Koopman's CRC-32K is a named CRC-32 variant, like CRC-32C Castagnoli.
+- [ ] `game-ai-technique` · **POMDP (partially observable Markov decision process)** (heisenbug) · judge says unsure
+  - judge: General formalism; game-AI naming unclear.
+
+## 3. Held back when applied (46)
+
+Sonnet accepted these (or read them as an alias), but the write on 2026-12-04 kept them in the Inbox: the Haiku
+precision reviewer flagged the name, its category's sample fell below 90%, the name clashes with a tiered answer,
+or the alias had no answer to attach to. Unticked: tick one to promote it anyway.
+
+- [ ] `apple-macintosh-model` · **Power Macintosh 5200** (heisenbug)
+  - judge: Real Apple model, Power Macintosh 5200 LC, sold 1995; Apple documentation names it.
+  - reviewer: The only evidence is a Wikipedia article titled 'Power Macintosh 5200 LC', which is a namesake for a different model name. Apple's model name is the LC-suffixed form, so the bare name is a truncated variant, not a separate Apple model. Heisenbug is plausible for an obscure 1995 budget machine.
+- [ ] `approximate-nearest-neighbor-index` · **GNAT** (heisenbug)
+  - judge: Brin's Geometric Near-neighbor Access Tree, a metric-space index like vp-tree, which the scope accepts.
+  - reviewer: The only evidence is a Wikipedia article for the Ada compiler, a namesake. The Geometric Near-neighbor Access Tree is an exact metric-space index, which the scope excludes, and no source line names it. Its tier is also off because the Ada compiler name is widely known.
+- [ ] `arm-core` · **Blizzard** (heisenbug)
+  - judge: Apple A15 efficiency core, successor to Icestorm; a licensee custom ARM core.
+  - reviewer: Not an ARM core. The Wikipedia article is about the game company or a namesake, not a CPU core design. Heisenbug tier is also implausible for a non-answer.
+- [ ] `bootloader` · **Little Kernel** (heisenbug)
+  - judge: Little Kernel (LK) is a bootloader used on Android devices, despite its name.
+  - reviewer: Little Kernel is the name of a small kernel project, which the scope excludes. Its bootloader use goes by 'LK', and the only evidence cited is a namesake article (Fuchsia) that does not support it.
+- [ ] `bug` · **phase-of-the-moon bug** (heisenbug)
+  - judge: Phase-of-the-moon bug is a well-known folklore bug name in the Jargon File.
+  - reviewer: No source line names it, and I cannot confirm it as an established named kind of defect. It reads as a joke or folklore phrase rather than a term experts use. Heisenbug is too deep a tier for an unverified, obscure name.
+- [ ] `cache-replacement-policy` · **LIFO** (leak)
+  - judge: LIFO/FILO is a real, named eviction policy, listed among basic cache replacement policies.
+  - reviewer: No source line names LIFO as a cache policy; the only evidence is a Wikipedia disambiguation page, which covers a namesake (the stack discipline), not a cache eviction rule. LIFO is a generic stack ordering, not a named eviction policy in the cache literature. Its tier would also be far too deep for such a common CS term (off-by-one at most).
+- [ ] `compiler` · **g++** (npe)
+  - judge: g++ is GNU's C++ compiler driver; a real, commonly named compiler.
+  - reviewer: g++ is the C++ driver invocation of GCC, not a separate compiler project. Scope excludes invocations, and the only evidence is the GCC article.
+- [ ] `complexity-class` · **NQP** (heisenbug)
+  - judge: NQP is a Complexity Zoo quantum class (nondeterministic quantum poly-time), equal to coC=P.
+  - reviewer: No source line names it, and the only evidence is a Wikipedia article on the Raku language, which is a namesake (NQP is Raku's 'Not Quite Perl' compiler). That article does not show a complexity class exists, and I can't confirm one from memory. Heisenbug is a plausible tier for an obscure Zoo-level class.
+- [ ] `computer-port` · **6.35 mm jack** (race) → alias of **3.5 mm TRS jack**
+  - judge: Same phone-connector family, larger size; category has 3.5 mm TRS jack; unsure if separate.
+- [ ] `computer-port` · **TRRS** (race) → alias of **3.5 mm TRS jack**
+  - judge: TRRS is a four-conductor variant of the 3.5 mm phone connector.
+- [ ] `cpu-socket` · **Socket 615** (heisenbug)
+  - judge: Real Intel mobile Pentium II/Celeron micro-PGA2 socket (615 pins), historical x86 socket.
+  - reviewer: No source line names it. The only evidence is a Wikipedia title match whose note says it may be a namesake, and I cannot confirm a real Socket 615 CPU socket. Unsure it exists, so false. Heisenbug tier fits an obscure socket if it were real.
+- [ ] `cryptographic-attack` · **Hill climbing cryptanalysis** (heisenbug)
+  - judge: Named cryptanalysis method for classical ciphers, used in literature.
+  - reviewer: Descriptive phrase for applying the generic hill-climbing optimisation technique to ciphers, not a named attack of its own. No source line names it.
+- [ ] `css-framework` · **Bamboo CSS** (heisenbug)
+  - judge: Bamboo CSS is a real classless CSS library, like Water.css and Sakura.
+  - reviewer: No source line names it; it was kept from memory, and I am not sure it exists as a published CSS framework. Heisenbug is plausible for an obscure kit if it is real.
+- [ ] `disassembler` · **Mocha** (heisenbug)
+  - judge: Mocha is the historical 1996 Java bytecode decompiler by Hanpeter van Vliet.
+  - reviewer: The only evidence is a Wikipedia disambiguation page for the title, which may list a namesake rather than a disassembler. No source line names it, and I know of no disassembler or decompiler called Mocha. Mocha is better known as a coffee drink and as a JavaScript test framework, so the answer is not a valid member and the heisenbug tier has no support.
+- [ ] `documentation-generator` · **Scalar** (race)
+  - judge: Scalar is a real API documentation generator for OpenAPI, with an API reference renderer.
+  - reviewer: The only evidence is a Wikipedia disambiguation page that may refer to a namesake, not an API documentation tool, and no source line names Scalar as a documentation generator. Because existence here rests on memory and the evidence does not confirm it, membership cannot be established. If it were kept, its tier would not be race; an API-spec renderer of this kind is closer to npe or leak.
+- [ ] `domain-specific-language` · **m4** (race)
+  - judge: m4 is a macro processor language with documentation; text-processing domain.
+  - reviewer: m4 is a general-purpose macro processor, not a language built for one domain, so it falls under the scope's general-purpose exclusion. The vim line only shows a syntax file exists. The tier is specialist-level in any case.
+- [ ] `dynamic-programming-problem` · **Seam carving** (heisenbug)
+  - judge: Seam carving finds minimal energy seam via a standard DP; named algorithm.
+  - reviewer: Seam carving is a named image-resizing technique (Avidan and Shamir). Its DP minimum-energy seam search is a subroutine, not the named problem itself, so it is closer to an application than a DP problem. If counted, a niche heisenbug tier is plausible.
+- [ ] `fuzzer` · **CATS** (heisenbug)
+  - judge: CATS is Endava's REST API fuzzer for OpenAPI endpoints; a named tool, in scope as web/HTTP.
+  - reviewer: No source line names it, and the only evidence is a disambiguation page for the title, which does not show a fuzzer. I cannot confirm a fuzzer by this name exists, so it is not a member, and the Heisenbug tier is not supported.
+- [ ] `game-ai-technique` · **OpenAI Gym** (heisenbug)
+  - judge: OpenAI Gym-style environments are listed under tooling sub-kind.
+  - reviewer: Gym is a toolkit product, and the scope excludes tools as products; only named features count, and the scope's 'Gym-style environments' is not this name. Also, no source line names it. If it were a member, heisenbug would be far too deep for a tool many RL practitioners know.
+- [ ] `game-engine` · **Disrupt Engine** (race)
+  - judge: Disrupt Engine is Ubisoft's in-house engine for Watch Dogs, with a public name.
+  - reviewer: No source line names it and I cannot confirm it exists as a game engine, so I judge it unsure. Its tier cannot be validated.
+- [ ] `game-engine` · **Void Engine** (race)
+  - judge: Void Engine is Arkane's public name for its id Tech 5-derived engine in Dishonored 2.
+  - reviewer: Void Engine is the marketing name of id Tech 5, an engine version of id Tech. Engine versions are out of scope, and the bank already covers id Tech. Race is too deep for a name that gaming enthusiasts know, so the tier is also off.
+- [ ] `git-hosting-service` · **GitGud** (race)
+  - judge: GitGud (gitgud.io) is a community-run GitLab-based git hosting instance.
+  - reviewer: No source line names it, and I can't confirm a git hosting service by this name from memory. Unsure it exists, so not a member. Tier 'race' is not plausible for an unverified name.
+- [ ] `hardware-description-language` · **Confluence** (heisenbug)
+  - judge: Confluence is Tom Hawkins' functional HDL compiling to Verilog/VHDL, listed among HDLs.
+  - reviewer: Confluence is Atlassian's wiki and collaboration product, not a hardware description language. The only evidence is a Wikipedia article of that title, which is a namesake, and no source line names it in this category. Its tier is also wrong: a widely known product would not be a heisenbug.
+- [ ] `hispanic-latino-computing-pioneer` · **Cecilia Aragon** (race)
+  - judge: Chilean-American computer scientist (UW, data visualization); Latina per Wikipedia descent categories.
+  - reviewer: The only evidence is a Wikipedia article whose title match may be a namesake, and nothing confirms Wikipedia classifies her as Hispanic or Latina. Specialist tier fits a data-science and HCI researcher.
+- [ ] `hispanic-latino-computing-pioneer` · **Fernando Pérez** (heisenbug)
+  - judge: Colombian-born creator of IPython and Project Jupyter co-founder.
+  - reviewer: The only evidence is a disambiguation page, which does not confirm the article is for the Jupyter developer or that Wikipedia classifies him as Hispanic or Latino. Deep-internals tier fits a scientific-Python niche figure.
+- [ ] `home-computer-1980s` · **Apple IIc** (leak)
+  - judge: Distinct 1984 Apple II-family home model, named in its own article.
+  - reviewer: Apple IIc is a variant of the Apple II line; the scope says Apple II variants count under Apple II, not separately. Wikipedia article 'Apple IIc' is evidence of existence, not of a separate entry.
+- [ ] `home-computer-1980s` · **Atari 130XE** (leak)
+  - judge: 1985 Atari 8-bit home model, widely named as its own machine.
+  - reviewer: A revision within the Atari 8-bit XL/XE line, analogous to excluded per-variant revision names. Wikipedia article 'Atari 8-bit computers' is the only evidence; it covers the family, not a separate entry.
+- [ ] `home-computer-1980s` · **NEC PC-9801** (race)
+  - judge: NEC PC-98 series, 1982; major Japanese home and business micro line.
+  - reviewer: Primarily a business-oriented Japanese PC line, not one marketed for home use, so it fails the home-oriented qualifier. Wikipedia article 'PC-98' is evidence of existence. Race-tier specialist knowledge is plausible.
+- [ ] `intel-microarchitecture` · **Lunar Lake** (race)
+  - judge: Lunar Lake is a documented Intel mobile codename (Lion Cove/Skymont), same kind as Tiger Lake.
+  - reviewer: Intel's codename for a low-power client platform (Core Ultra Series 2), not a core microarchitecture. The scope excludes platforms. The only evidence is a same-titled Wikipedia article, and its cores (Lion Cove, Skymont) are the designs that should be named instead. Specialist-level tier is plausible.
+- [ ] `intel-microarchitecture` · **Meteor Lake** (race)
+  - judge: Meteor Lake is a documented Intel client codename (Redwood Cove/Crestmont); fits Core line codenames.
+  - reviewer: Intel's codename for a client processor platform (the Core Ultra Series 1 SoC), not a core microarchitecture. The scope excludes platforms. The only evidence is a same-titled Wikipedia article, and the names of its cores (Redwood Cove, Crestmont) are the designs that should be named instead. Specialist-level tier is plausible.
+- [ ] `keyboard-layout` · **QZERTY** (race)
+  - judge: QZERTY is a real historical Italian keyboard layout, named as such.
+  - reviewer: No source line names it, and I cannot confirm it as a named layout. It looks like a spelling variant of QWERTY/AZERTY, and the Wikipedia 'Keyboard layout' match is only a namesake. Unsure it exists, so false.
+- [ ] `microprocessor` · **iAPX 432** (leak)
+  - judge: Intel iAPX 432 is a named commercial 32-bit processor, a multi-chip set but called a microprocessor.
+  - reviewer: Intel's iAPX 432 was a multi-chip processor set, not a single-chip CPU, so it falls outside the category's 'single-chip' requirement. The Wikipedia article is the only evidence.
+- [ ] `network-protocol` · **MPTCP** (race) → alias of **Multipath TCP**
+  - judge: MPTCP is the acronym of Multipath TCP (RFC 8684); same protocol.
+- [ ] `proof-system` · **Paramodulation** (race)
+  - judge: Paramodulation is a named refutation calculus extending resolution with equality; fits resolution sub-kind.
+  - reviewer: Paramodulation is a real equality inference rule (Robinson and Wos, 1969), but the scope's Out list excludes individual rules taken alone. The only evidence is a Wikipedia article on resolution, which does not establish the name. Race fits specialists who know it.
+- [ ] `socket-address-family` · **AF_MPLS** (heisenbug)
+  - judge: AF_MPLS is defined in Linux socket.h (family 28) and used for MPLS routing.
+  - reviewer: No source line names it, and I am not confident Linux or BSD socket headers define AF_MPLS as a socket domain, so it cannot be confirmed to exist. Heisenbug is plausible for an obscure family.
+- [ ] `string-matching-algorithm` · **Simon algorithm** (heisenbug)
+  - judge: Imre Simon's automaton-based string matching algorithm, in Charras-Lecroq handbook; not the quantum Simon's algorithm.
+  - reviewer: No source line names it. The Wikipedia evidence is Simon's problem, a quantum period-finding problem and namesake, not a pattern-search method. The listed alias Simon's algorithm is the same name, and the method is out of scope.
+- [ ] `string-matching-algorithm` · **Smith algorithm** (heisenbug)
+  - judge: Smith's string search (1991), combining Horspool and Quick Search shifts; in Charras-Lecroq handbook.
+  - reviewer: No source line names it. The only evidence is the Wikipedia article Smith–Waterman, a local sequence-alignment method that is out of scope. I know of no string-matching method by this name, so I cannot confirm it exists.
+- [ ] `string-similarity-measure` · **Block distance** (race)
+  - judge: Block (Manhattan) distance is a named token-vector string metric in SimMetrics.
+  - reviewer: No source line names it as a string measure. The only evidence is a Wikipedia article on Taxicab geometry, which is the L1 metric on numeric vectors, not a string measure. Block distance is not a bag distance or any other in-scope string measure. The race tier cannot be justified for a non-member.
+- [ ] `template-engine` · **Stencil** (race)
+  - judge: Stencil is a Swift template language by Kyle Fuller, used by Sourcery and SwiftGen.
+  - reviewer: No source line and no evidence of a template engine by this name. The Wikipedia hit is a namesake, and Stencil.js is a web-component compiler, which is out of scope as a build tool. Tier is moot.
+- [ ] `testing-technique` · **Static testing** (npe)
+  - judge: Static testing is an ISTQB technique: reviews and static analysis without executing code.
+  - reviewer: A broad ISTQB category (static versus dynamic testing) that does not exercise software, so it falls outside the scope's 'finding defects by exercising software'. Its only evidence is the 'Static program analysis' article, which is a neighbouring tooling topic rather than this testing term. Tier is plausible for testers.
+- [ ] `timekeeping-bug` · **Year 2010 problem** (race)
+  - judge: Real named date bug: 2010 BCD/hex year handling errors (bank cards, Symantec, mobile phones).
+  - reviewer: No source line names it, and the only Wikipedia hit is the Year 2000 problem article, which is a namesake rather than evidence of a separate 2010 bug. I know of no named 2010 date bug, so existence is unconfirmed. Even if it existed, a date-field rollover would not be a race-condition tier.
+- [ ] `unix-command` · **bunzip2** (leak)
+  - judge: Standalone bzip2-suite executable with its own man page.
+  - reviewer: Same program as bzip2 under another name (bzip2 -d via link); a variant of bzip2, not a separate entry. Tier would fit if kept.
+- [ ] `unix-command` · **gunzip** (npe)
+  - judge: Standalone gzip-suite executable with its own man page.
+  - reviewer: Same program as gzip under another name (gzip -d via link); a variant of gzip, not a separate entry. Tier would fit if kept.
+- [ ] `video-game-console` · **Apple Bandai Pippin** (leak) → alias of **Pippin**
+  - judge: Full maker-prefixed name of the Pippin console, already an example answer.
+- [ ] `windows-version` · **Windows CE .NET** (heisenbug)
+  - judge: Windows CE .NET was a released CE version (4.x)
+  - reviewer: This is a version suffix on the Windows CE line, so it is a version variant of the Windows CE answer. Heisenbug is also too deep: specialists would name it at race level at most.
+- [ ] `woman-in-computing` · **Lisa Su** (leak)
+  - judge: AMD CEO, electrical engineer and semiconductor expert; computing hardware industry.
+  - reviewer: Wikipedia leads with business executive; her electrical engineering is secondary. That classification falls outside the computing-role In rule. Her recognition is also broad, not specialist, so the race tier does not fit.
+
+## 4. The judge rejects (12)
+
+Unticked means: out of the Inbox, kept with its reason in `design/inbox-rejected/`.
+
+- [ ] `game-ai-technique` · **breadth-first search** (leak)
+  - judge: General search algorithm; scope names breadth-first search as excluded example.
+- [ ] `game-ai-technique` · **depth-first search** (leak)
+  - judge: General search algorithm, not named as game-AI technique; same as BFS exclusion.
+- [ ] `collision-detection-algorithm` · **R-tree** (race)
+  - judge: R-tree is a spatial index for databases; not a collision detection method per scope.
+- [ ] `game-ai-technique` · **hidden Markov model** (race)
+  - judge: Scope explicitly excludes hidden Markov model as general method.
+- [ ] `game-ai-technique` · **policy gradient** (race)
+  - judge: Scope explicitly excludes policy gradient as general ML method.
+- [ ] `windows-version` · **Windows IoT** (race)
+  - judge: Windows IoT is a product family brand, not a version
+- [ ] `game-ai-technique` · **Kalman filter** (heisenbug)
+  - judge: Scope explicitly lists Kalman filter as excluded general method.
+- [ ] `game-ai-technique` · **trust region policy optimization** (heisenbug)
+  - judge: General RL algorithm like policy gradient; not a game-AI technique.
+- [ ] `linux-device-node` · **/dev/network_latency** (heisenbug)
+  - judge: /dev/network_latency is a legacy PM QoS node, long removed from kernel; not in devices.txt.
+- [ ] `linux-device-node` · **/dev/network_throughput** (heisenbug)
+  - judge: /dev/network_throughput is a legacy PM QoS node, long removed from kernel; not in devices.txt.
+- [ ] `parser-generator` · **Mouse** (heisenbug)
+  - judge: Mouse is a programming language, not a parser generator.
+- [ ] `windows-version` · **Windows Storage Server** (heisenbug)
+  - judge: Windows Storage Server is an edition/SKU, not a version

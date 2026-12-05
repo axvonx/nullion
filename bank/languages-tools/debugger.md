@@ -70,7 +70,6 @@ id: debugger · domain: languages-tools · status: approved
 - HyperDbg (auto)
 - xxgdb (auto)
 - Ladebug (auto)
-- acid (auto)
 - kadb (auto)
 - SADE (auto)
 - jdb | Java Debugger (auto)
@@ -97,6 +96,8 @@ id: debugger · domain: languages-tools · status: approved
 - dbx | Dbx (debugger) (auto)
 - Venkman (auto)
 - Omniscient Debugger (auto)
+- BugStalker (auto)
 
 ## Bit Flip
-- BugStalker
+- acid
+  note: Acid, Phil Winterbottom's debugger for Plan 9 from Bell Labs, is itself a programming language: users debug by writing programs in the Acid language, and the stack traces and breakpoints are library functions written in Acid.

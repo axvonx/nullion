@@ -83,7 +83,6 @@ id: dns-record-type · domain: os-systems · status: approved
 - DOA (auto)
 - TA (auto)
 - NBSTAT (auto)
-- NULL (auto)
 - HINFO | host info | host information (auto)
   note: Names a host's CPU and OS; nearly unused until RFC 8482 recycled it for minimal ANY answers.
 - NAPTR | naming authority pointer | NAPTR record (auto)
@@ -106,10 +105,12 @@ id: dns-record-type · domain: os-systems · status: approved
 - CERT | certificate | CERT record (auto)
 - DLV (auto)
 - EID (auto)
+- X25 (auto)
+  note: RFC 1183's record mapping a name to an X.25 packet-switched network address.
 
 ## Bit Flip
-- X25
-  note: RFC 1183's record mapping a name to an X.25 packet-switched network address.
+- NULL
+  note: The experimental NULL record (type 10, RFC 1035) can carry arbitrary binary data up to 65535 bytes, so the iodine DNS-tunnelling tool uses it by default to smuggle IP traffic through DNS.
 
 ## Inbox
 - NXNAME (suggested: heisenbug)

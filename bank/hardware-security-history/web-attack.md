@@ -41,9 +41,12 @@ id: web-attack · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - mass assignment | autobinding (auto)
+- Code injection (auto)
+- Drive-by download (auto)
 
 ## Race condition
 - DNS rebinding (auto)
+- XML bomb (auto)
 
 ## Heisenbug
 - XSLT injection (auto)
@@ -58,7 +61,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 - BEAST (auto)
 - Client-side desync | CSD (auto)
 - Response queue poisoning (auto)
-- Likejacking (auto)
+- likejacking (auto)
 - Session puzzling | session variable overloading (auto)
 - CRLF injection | carriage return line feed injection (auto)
 - HTTP response splitting (auto)
@@ -87,20 +90,18 @@ id: web-attack · domain: hardware-security-history · status: approved
 - Drag-and-drop clickjacking (auto)
 - Server-side JavaScript injection | SSJI (auto)
 - Cross-site script inclusion | XSSI (auto)
-- JSON hijacking (auto)
 - Cross-site WebSocket hijacking | CSWSH (auto)
 - DOM clobbering (auto)
 - Sweet32 (auto)
 - Cookie poisoning (auto)
 - Universal XSS (auto)
-- Cursorjacking (auto)
+- cursorjacking (auto)
 - Null byte injection (auto)
+- ORM leak (auto)
 
 ## Bit Flip
-- ORM leak
+- JSON hijacking
+  note: In 2006 Jeremiah Grossman showed that a malicious site could steal a logged-in user's Gmail contact list via JSON hijacking, which is why Google prefixes JSON responses with unparseable guards like while(1); or )]}'.
 
 ## Inbox
-- Code injection (suggested: leak)
-- Drive-by download (suggested: leak)
-- XML bomb (suggested: race)
 - Padding oracle attack (suggested: race)

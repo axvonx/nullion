@@ -13,10 +13,7 @@
  "SSE4.2": "SSE4.2 Streaming SIMD Extensions 4.2 x86",
  "AVX512F": "AVX512F AVX-512 Foundation x86",
  "AltiVec": "AltiVec Power ISA vector extension",
- "HVX": "HVX Hexagon Vector Extensions DSP",
- "VSX": "VSX Vector Scalar Extension Power ISA",
- "VXE": "VXE IBM z/Architecture vector extensions",
- "IMCI": "IMCI Initial Many Core Instructions Intel Xeon Phi",
+ "FMA3": "FMA3 fused multiply-add x86 extension",
  "SSE5": "SSE5 AMD SIMD extension",
  "AVX-VNNI-INT8": "AVX-VNNI-INT8 x86 instruction set extension",
  "AVX-VNNI-INT16": "AVX-VNNI-INT16 x86 instruction set extension",
@@ -33,7 +30,6 @@
  "AVX512-4FMAPS": "AVX-512 4FMAPS Xeon Phi fused multiply-accumulate packed single",
  "AVX512-4VNNIW": "AVX-512 4VNNIW Xeon Phi vector neural network word",
  "AVX-NE-CONVERT": "AVX-NE-CONVERT x86 instruction set extension",
- "XTheadVector": "XTheadVector T-Head RISC-V vector extension",
  "SSE4A": "SSE4a AMD SIMD extension",
  "I8MM": "Arm I8MM int8 matrix multiply extension",
  "F16C": "F16C half-precision floating point conversion x86",
@@ -72,5 +68,12 @@
  "Enhanced 3DNow!": "Enhanced 3DNow! AMD SIMD extension",
  "SPE": "SPE Signal Processing Engine PowerPC",
  "iWMMXt": "iWMMXt Intel Wireless MMX SIMD extension",
- "Extended MMX": "Extended MMX AMD SIMD extension"
+ "HVX": "HVX Hexagon Vector Extensions DSP",
+ "VSX": "VSX Vector Scalar Extension Power ISA",
+ "VXE": "VXE IBM z/Architecture vector extensions",
+ "IMCI": "IMCI Initial Many Core Instructions Intel Xeon Phi",
+ "Extended MMX": "Extended MMX AMD SIMD extension",
+ "FMA4": "FMA4 AMD fused multiply-add x86 extension",
+ "MIPS-3D": "MIPS-3D MIPS SIMD extension",
+ "XTheadVector": "XTheadVector T-Head RISC-V vector extension"
 }

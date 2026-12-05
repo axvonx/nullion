@@ -1,15 +1,12 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/C_dynamic_memory_allocation",
  "answers": {
-  "Arena allocator": "https://en.wikipedia.org/wiki/Region-based_memory_management",
   "DieHard": "https://github.com/emeryberger/DieHard",
   "DieHarder": "https://github.com/emeryberger/DieHard",
   "Electric Fence": "https://en.wikipedia.org/wiki/Electric_Fence",
-  "Free list allocator": "https://en.wikipedia.org/wiki/Free_list",
   "Hoard": "https://en.wikipedia.org/wiki/Hoard_memory_allocator",
   "Low Fragmentation Heap": "https://learn.microsoft.com/en-us/windows/win32/memory/low-fragmentation-heap",
   "Mesh": "https://github.com/plasma-umass/Mesh",
-  "Pool allocator": "https://en.wikipedia.org/wiki/Memory_pool",
   "SLOB allocator": "https://en.wikipedia.org/wiki/SLOB",
   "SLUB allocator": "https://en.wikipedia.org/wiki/SLUB_(software)",
   "Scalloc": "https://github.com/cksystemsgroup/scalloc",
@@ -33,6 +30,9 @@
   "snmalloc": "https://github.com/microsoft/snmalloc",
   "stack allocator": "https://en.wikipedia.org/wiki/Stack-based_memory_allocation",
   "vmalloc": "https://docs.kernel.org/core-api/memory-allocation.html",
-  "zsmalloc": "https://docs.kernel.org/mm/zsmalloc.html"
+  "zsmalloc": "https://docs.kernel.org/mm/zsmalloc.html",
+  "free list allocator": "https://en.wikipedia.org/wiki/Free_list",
+  "arena allocator": "https://en.wikipedia.org/wiki/Region-based_memory_management",
+  "pool allocator": "https://en.wikipedia.org/wiki/Memory_pool"
  }
 }

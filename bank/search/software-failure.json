@@ -15,7 +15,7 @@
  "Spectre": "Spectre CPU speculative execution vulnerability",
  "Meltdown": "Meltdown CPU vulnerability speculative execution",
  "goto fail bug": "Apple goto fail SSL bug",
- "Ping of death": "Ping of death ICMP vulnerability 1996",
+ "ping of death": "Ping of death ICMP vulnerability 1996",
  "Dirty Pipe": "Dirty Pipe Linux kernel vulnerability",
  "Dirty COW": "Dirty COW copy-on-write Linux kernel",
  "KRACK": "KRACK Wi-Fi WPA2 key reinstallation attack",
@@ -32,8 +32,8 @@
  "Zune 30GB leap year bug": "Zune 30GB leap year bug 2008",
  "Therac-25": "Therac-25 radiation therapy machine",
  "Knight Capital": "Knight Capital 2012 trading software incident",
- "Qantas Flight 72": "Qantas Flight 72 2008 autopilot incident",
  "GPS week number rollover": "GPS week number rollover 1999 2019",
+ "Qantas Flight 72": "Qantas Flight 72 2008 autopilot incident",
  "Hertzbleed": "Hertzbleed CPU frequency side channel attack",
  "DROWN attack": "DROWN attack SSLv2 vulnerability",
  "London Ambulance Service CAD failure": "London Ambulance Service CAD system failure 1992",
@@ -46,10 +46,10 @@
  "Foreshadow": "Foreshadow L1TF Intel CPU vulnerability",
  "Retbleed": "Retbleed return instruction speculation vulnerability",
  "Downfall": "Downfall GDS Intel CPU vulnerability",
- "Excel gene name bug": "Excel gene name conversion bug",
  "Bitcoin value overflow incident": "Bitcoin value overflow incident 2010",
  "Mariner 1": "Mariner 1 Venus probe launch failure 1962 software",
  "Rowhammer": "Rowhammer DRAM bit flip attack",
  "Ghost glibc vulnerability": "GHOST glibc gethostbyname vulnerability",
- "Ripple20": "Ripple20 Treck TCP/IP vulnerabilities"
+ "Ripple20": "Ripple20 Treck TCP/IP vulnerabilities",
+ "Excel gene name bug": "Excel gene name conversion bug"
 }

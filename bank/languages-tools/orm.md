@@ -67,7 +67,6 @@ id: orm · domain: languages-tools · status: approved
 - rbatis (auto)
 - Yii ActiveRecord (auto)
 - Morphia | Morphia ODM (auto)
-- Java Data Objects | JDO (auto)
 - Persistent (auto)
 - Waterline | Sails Waterline (auto)
 - Objectify (auto)
@@ -75,9 +74,11 @@ id: orm · domain: languages-tools · status: approved
 - Odoo ORM (auto)
 - Peewee (auto)
 - DataMapper (auto)
+- minidb (auto)
 
 ## Bit Flip
-- minidb
+- Java Data Objects | JDO
+  note: The JDO 2.0 spec (JSR 243) failed its first JCP Executive Committee ballot in early 2005, during the vendor fight over EJB 3/JPA, and passed only on a re-vote.
 
 ## Inbox
 - upper/db (suggested: heisenbug)

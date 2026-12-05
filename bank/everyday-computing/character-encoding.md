@@ -12,9 +12,9 @@ id: character-encoding · domain: everyday-computing · status: approved
 - UTF-32 (auto)
 - Windows-1252 | cp1252 | MS1252 | ibm-1252_P100-2000 | ibm-5348 (auto)
 - Shift JIS | SJIS | PCK (auto)
-- Percent-encoding | URL encoding (auto)
+- percent-encoding | URL encoding (auto)
 - ISO 8859 | ISO/IEC 8859 (auto)
-- Extended ASCII (auto)
+- extended ASCII (auto)
 - ISO 8859-1 | Latin-1 | 8859-1 | nls_iso8859-1 | ISO/IEC 8859-1 | ISO Latin 1 (auto)
 - Base64 | base64_codec (auto)
 - UTF-16BE (auto)
@@ -28,7 +28,7 @@ id: character-encoding · domain: everyday-computing · status: approved
 - Windows-1251 | cp1251 | MS1251 | nls_cp1251 | ibm-1251_P100-1995 | ibm-5347 (auto)
 - Mac OS Roman | mac_roman | macintosh | macROMnn | Macintosh Latin encoding | Macintosh Roman (auto)
 - EUC-CN | GB 2312 (auto)
-- Quoted-Printable | quopri_codec | quopri | quoted-printable encoding (auto)
+- quoted-printable | quopri_codec | quopri | quoted-printable encoding (auto)
 - UUencode | uu_codec | Uuencoding (auto)
 - Base32 | RFC 4648 Base32 (auto)
 - EBCDIC | Extended Binary Coded Decimal Interchange Code (auto)
@@ -251,11 +251,11 @@ id: character-encoding · domain: everyday-computing · status: approved
 - Code page 1104 | CP1104 (auto)
 - Code page 1105 | CP1105 (auto)
 - Code page 1106 | CP1106 (auto)
-- Code page 1107 | CP1107 (auto)
-- Code page 1115 | CP1115 (auto)
-- Code page 1127 | CP1127 (auto)
-- Code page 1287 | CP1287 (auto)
-- Code page 1288 | CP1288 (auto)
+- code page 1107 | CP1107 (auto)
+- code page 1115 | CP1115 (auto)
+- code page 1127 | CP1127 (auto)
+- code page 1287 | CP1287 (auto)
+- code page 1288 | CP1288 (auto)
 - DEC Hebrew (auto)
 - DEC RADIX 50 | Radix-50 | RAD50 (auto)
 - DEC Special Graphics (auto)
@@ -374,7 +374,7 @@ id: character-encoding · domain: everyday-computing · status: approved
 - IBM 970 | ibm-970_P110_P110-2006_U2 (auto)
 - IBM 33722 | ibm-33722_P120-1999 (auto)
 - IBM 300 (auto)
-- Code page 936 (IBM) | IBM CP936 (auto)
+- code page 936 (IBM) | IBM CP936 (auto)
 - ECMA-23 (auto)
 - ALCOR (auto)
 - ISO 646 | ISO/IEC 646 | T.50 | T.50 (standard) | IA5 (auto)
@@ -430,12 +430,13 @@ id: character-encoding · domain: everyday-computing · status: approved
 - BCD | BCD (character encoding) | BCDIC | Binary-coded decimal (auto)
 - PETSCII | PET ASCII | Commodore ASCII (auto)
 - BinHex | BinHex 4.0 | HQX (auto)
-- YEnc (auto)
+- yEnc (auto)
 - American Morse code (auto)
-- Chinese telegraph code (auto)
+- Stanford/ITS character set (auto)
 
 ## Bit Flip
-- Stanford/ITS character set
+- Chinese telegraph code
+  note: Hong Kong identity cards still print the holder's Chinese name as four-digit Chinese telegraph (commercial) code numbers, a 19th-century telegraph encoding in use today.
 
 ## Inbox
 - CP932 | Windows-31J | MS932 | ibm-943 | nls_cp932 | Windows-932 | Code page 932 (Microsoft Windows) (suggested: race)

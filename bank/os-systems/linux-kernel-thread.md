@@ -24,7 +24,6 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - kupdated | update daemon (auto)
 - kintegrityd (auto)
 - cpuhp | cpu hotplug thread (auto)
-- idle_inject | idle injection thread (auto)
 - kmpath_rdacd (auto)
 - ecryptfs-kthread (auto)
 - rcu_tasks_trace_kthread (auto)
@@ -68,6 +67,8 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - oom_reaper (auto)
 - rcu_bh (auto)
 - events (auto)
+- kpsmoused (auto)
 
 ## Bit Flip
-- kpsmoused
+- idle_inject | idle injection thread
+  note: The idle_inject kernel threads (drivers/powercap/idle_inject.c) cool an overheating CPU by forcing it to run idle cycles, so their whole job is to make the CPU do nothing.

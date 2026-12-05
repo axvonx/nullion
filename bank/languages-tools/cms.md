@@ -48,7 +48,7 @@ id: cms · domain: languages-tools · status: approved
 - Backdrop CMS | Backdrop (auto)
 - Bolt | Bolt CMS (auto)
 - CMS Made Simple | CMSMS (auto)
-- Django CMS (auto)
+- django CMS (auto)
 - DNN | DotNetNuke (auto)
 - Dreamwidth (auto)
 - eZ Publish (auto)

@@ -102,7 +102,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - plow (auto)
 - ARC-AGI (auto)
 - GPQA | Graduate-Level Google-Proof Q&A (auto)
-- Y-cruncher (auto)
+- y-cruncher (auto)
 
 ## Heisenbug
 - BIG-Bench Hard | BBH (auto)

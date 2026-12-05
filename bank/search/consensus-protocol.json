@@ -9,7 +9,6 @@
  "Tendermint": "Tendermint consensus algorithm",
  "Gasper": "Gasper Ethereum consensus protocol",
  "Hashgraph": "Hashgraph consensus algorithm",
- "Oral Messages": "Oral Messages Byzantine generals algorithm",
  "M2Paxos": "M2Paxos consensus protocol",
  "Slush": "Slush Avalanche consensus protocol",
  "Caesar": "Caesar consensus protocol Paxos",
@@ -38,7 +37,6 @@
  "Sync HotStuff": "Sync HotStuff synchronous BFT consensus",
  "Ouroboros": "Ouroboros proof of stake consensus protocol",
  "Casper FFG": "Casper FFG Ethereum finality gadget",
- "Synod": "Synod protocol Paxos Lamport",
  "Mencius": "Mencius consensus protocol Paxos",
  "DiemBFT": "DiemBFT consensus protocol",
  "HoneyBadgerBFT": "HoneyBadgerBFT asynchronous consensus protocol",
@@ -66,5 +64,7 @@
  "Flexible Paxos": "Flexible Paxos consensus algorithm",
  "CASPaxos": "CASPaxos consensus protocol",
  "Disk Paxos": "Disk Paxos consensus algorithm",
- "Bosco": "Bosco Byzantine consensus one-step protocol"
+ "Oral Messages": "Oral Messages Byzantine generals algorithm",
+ "Bosco": "Bosco Byzantine consensus one-step protocol",
+ "Synod": "Synod protocol Paxos Lamport"
 }

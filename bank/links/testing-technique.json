@@ -2,13 +2,6 @@
  "prompt": "https://en.wikipedia.org/wiki/Software_testing",
  "answers": {
   "A/B testing": "https://en.wikipedia.org/wiki/A/B_testing",
-  "Canary testing": "https://en.wikipedia.org/wiki/Canary_release",
-  "Change impact analysis": "https://en.wikipedia.org/wiki/Change_impact_analysis",
-  "Condition coverage": "https://en.wikipedia.org/wiki/Code_coverage#Basic_coverage_criteria",
-  "Fault tree analysis": "https://en.wikipedia.org/wiki/Fault_tree_analysis",
-  "Model checking": "https://en.wikipedia.org/wiki/Model_checking",
-  "Orthogonal array testing": "https://en.wikipedia.org/wiki/Orthogonal_array",
-  "Symbolic execution": "https://en.wikipedia.org/wiki/Symbolic_execution",
   "X-machine testing": "https://en.wikipedia.org/wiki/Stream_X-Machine",
   "acceptance test-driven development": "https://en.wikipedia.org/wiki/Acceptance_test-driven_development",
   "acceptance testing": "https://en.wikipedia.org/wiki/Acceptance_testing",
@@ -89,6 +82,13 @@
   "unit testing": "https://en.wikipedia.org/wiki/Unit_testing",
   "usability testing": "https://en.wikipedia.org/wiki/Usability_testing",
   "volume testing": "https://en.wikipedia.org/wiki/Volume_testing",
-  "white-box testing": "https://en.wikipedia.org/wiki/White-box_testing"
+  "white-box testing": "https://en.wikipedia.org/wiki/White-box_testing",
+  "condition coverage": "https://en.wikipedia.org/wiki/Code_coverage#Basic_coverage_criteria",
+  "symbolic execution": "https://en.wikipedia.org/wiki/Symbolic_execution",
+  "model checking": "https://en.wikipedia.org/wiki/Model_checking",
+  "fault tree analysis": "https://en.wikipedia.org/wiki/Fault_tree_analysis",
+  "orthogonal array testing": "https://en.wikipedia.org/wiki/Orthogonal_array",
+  "canary testing": "https://en.wikipedia.org/wiki/Canary_release",
+  "change impact analysis": "https://en.wikipedia.org/wiki/Change_impact_analysis"
  }
 }

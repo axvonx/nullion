@@ -1,21 +1,21 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/Procedural_generation",
  "answers": {
-  "Diamond-square algorithm": "https://en.wikipedia.org/wiki/Diamond-square_algorithm",
   "Gaussian random field": "https://en.wikipedia.org/wiki/Random_field",
-  "Gradient noise": "https://en.wikipedia.org/wiki/Perlin_noise",
   "OpenSimplex": "https://github.com/KdotJPG/OpenSimplex2",
   "OpenSimplex2": "https://github.com/KdotJPG/OpenSimplex2",
   "OpenSimplex2S": "https://github.com/KdotJPG/OpenSimplex2",
   "Perlin noise": "https://en.wikipedia.org/wiki/Perlin_noise",
-  "Simplex noise": "https://en.wikipedia.org/wiki/Simplex_noise",
-  "Value noise": "https://en.wikipedia.org/wiki/Value_noise",
-  "Wavelet noise": "https://en.wikipedia.org/wiki/Wavelet_noise",
   "Weierstrass–Mandelbrot function": "https://en.wikipedia.org/wiki/Weierstrass%E2%80%93Mandelbrot_function",
   "Worley noise": "https://en.wikipedia.org/wiki/Worley_noise",
   "cellular noise": "https://en.wikipedia.org/wiki/Worley_noise",
   "fBm": "https://en.wikipedia.org/wiki/Fractional_Brownian_motion",
   "psrdnoise": "https://github.com/stegu/psrdnoise",
-  "turbulence": "https://en.wikipedia.org/wiki/Perlin_noise"
+  "turbulence": "https://en.wikipedia.org/wiki/Perlin_noise",
+  "gradient noise": "https://en.wikipedia.org/wiki/Perlin_noise",
+  "value noise": "https://en.wikipedia.org/wiki/Value_noise",
+  "simplex noise": "https://en.wikipedia.org/wiki/Simplex_noise",
+  "wavelet noise": "https://en.wikipedia.org/wiki/Wavelet_noise",
+  "diamond-square algorithm": "https://en.wikipedia.org/wiki/Diamond-square_algorithm"
  }
 }

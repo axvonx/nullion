@@ -759,7 +759,6 @@ id: rust-crate · domain: languages-tools · status: approved
 - wayland-server | wayland-server-0.29 (auto)
 - web-time (auto)
 - webpki (auto)
-- wycheproof (auto)
 - x11-clipboard (auto)
 - x11-dl (auto)
 - x11rb (auto)
@@ -889,6 +888,8 @@ id: rust-crate · domain: languages-tools · status: approved
 - replace-with (auto)
 - matchit (auto)
 - xshell (auto)
+- dlv-list (auto)
 
 ## Bit Flip
-- dlv-list
+- wycheproof
+  note: It packages the test vectors of Google's Project Wycheproof, which is named after Mount Wycheproof in Australia, billed as the smallest mountain in the world.

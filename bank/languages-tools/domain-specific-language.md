@@ -126,8 +126,8 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - Karel (auto)
 - NetLogo (auto)
 - Nyquist (auto)
-- IMacros (auto)
-- XBase (auto)
+- iMacros (auto)
+- xBase (auto)
 - AutoIt (auto)
 - Starlark | Bazel Starlark | bzl (auto)
 - Dhall (auto)
@@ -167,6 +167,7 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - Attempto Controlled English (auto)
 - DataFlex (auto)
 - Bluespec (auto)
+- Vimscript (auto)
 
 ## Heisenbug
 - CUPL | Compiler for Universal Programmable Logic (auto)
@@ -207,7 +208,6 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - KUKA Robot Language | KRL (auto)
 - Hierarchical Music Specification Language | HMSL (auto)
 - Structured Audio Orchestra Language | SAOL (auto)
-- Game Oriented Assembly Lisp | GOAL (auto)
 - TimeML | ISO-TimeML (auto)
 - DATR (auto)
 - GDMO | Guidelines for the Definition of Managed Objects (auto)
@@ -365,9 +365,11 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - Common Algebraic Specification Language | CASL (auto)
 - Net.Data (auto)
 - Kyma (auto)
+- GNU poke (auto)
 
 ## Bit Flip
-- GNU poke
+- Game Oriented Assembly Lisp | GOAL
+  note: Andy Gavin created GOAL at Naughty Dog, implementing its compiler in Allegro Common Lisp, and the studio wrote most of Jak and Daxter (2001) for the PlayStation 2 in it.
 
 ## Inbox
 - GYP (suggested: heisenbug)
@@ -375,4 +377,3 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - RTML (suggested: heisenbug)
 - BBCode (suggested: race)
 - m4 (suggested: race)
-- Vimscript (suggested: race)

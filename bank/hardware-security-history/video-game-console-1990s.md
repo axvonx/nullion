@@ -21,6 +21,8 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Bandai Pippin | Apple Pippin | Pippin (auto)
 - WonderSwan | Bandai WonderSwan (auto)
 - Atari Jaguar | Jaguar (auto)
+- 3DO | 3DO Interactive Multiplayer | 3DO Multiplayer | 3DO Interactive
+- Neo Geo AES | Neo Geo Advanced Entertainment System
 
 ## Race condition
 - FM Towns Marty | Marty | FM Towns (auto)
@@ -34,19 +36,18 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 
 ## Heisenbug
 - Bandai Playdia | Playdia (auto)
-- 3DO | 3DO Interactive Multiplayer | 3DO Multiplayer | 3DO Interactive (auto)
-- Neo Geo AES | Neo Geo Advanced Entertainment System (auto)
 - Pioneer LaserActive | LaserActive (auto)
 - Neo Geo CD (auto)
 - Sega Nomad | Nomad (auto)
 - Amstrad GX4000 | GX4000 (auto)
-- Casio Loopy | Loopy (auto)
 - Gamate (auto)
 - Watara Supervision (auto)
 - Mega Duck (auto)
 - Tiger R-Zone (auto)
 - Commodore CDTV (auto)
 - Commodore 64 Games System (auto)
+- Super A'Can | Funtech Super A'Can (auto)
 
 ## Bit Flip
-- Super A'Can | Funtech Super A'Can
+- Casio Loopy | Loopy
+  note: Casio's 1995 Japan-only console was marketed to girls and had a built-in thermal printer that printed screenshots as stickers.

@@ -70,10 +70,11 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - sect163r2 (auto)
 - brainpoolP224r1 (auto)
 - brainpoolP512r1 (auto)
-- FourQ (auto)
 - Stark curve (auto)
 - Grumpkin (auto)
 - Vesta (auto)
+- BW6-633 (auto)
 
 ## Bit Flip
-- BW6-633
+- FourQ
+  note: FourQ (Costello and Longa, Microsoft Research, 2015) uses a four-dimensional scalar decomposition over a Mersenne-prime field and was the fastest known curve at the 128-bit security level when it was published.

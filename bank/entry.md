@@ -14,7 +14,7 @@ Edit freely. Every approved category needs a line (`npm test` fails without one)
 |---|---|
 | apple-macintosh-model | 1 |
 | chatbot | 1 |
-| color-space | 1 |
+| color-space | 2 |
 | computer-port | 1 |
 | database | 1 |
 | display-technology | 1 |
@@ -30,7 +30,7 @@ Edit freely. Every approved category needs a line (`npm test` fails without one)
 | keyboard-layout | 1 |
 | logic-gate | 1 |
 | map-software | 1 |
-| markup-language | 1 |
+| markup-language | 2 |
 | media-player | 1 |
 | mobile-operating-system | 1 |
 | network-protocol | 1 |
@@ -51,7 +51,7 @@ Edit freely. Every approved category needs a line (`npm test` fails without one)
 | web-browser | 1 |
 | wiki | 1 |
 | windows-version | 1 |
-| woman-in-computing | 1 |
+| woman-in-computing | 2 |
 | 3d-model-file-format | 2 |
 | architectural-pattern | 2 |
 | assistive-technology | 2 |
@@ -67,7 +67,7 @@ Edit freely. Every approved category needs a line (`npm test` fails without one)
 | clustering-algorithm | 2 |
 | cms | 2 |
 | compiler | 2 |
-| complexity-class | 2 |
+| complexity-class | 3 |
 | computational-model | 2 |
 | computing-benchmark | 2 |
 | copy-protection | 2 |
@@ -90,7 +90,7 @@ Edit freely. Every approved category needs a line (`npm test` fails without one)
 | image-filter | 2 |
 | instruction-set-architecture | 2 |
 | integer-sequence | 2 |
-| it-outage | 2 |
+| it-outage | 1 |
 | javascript-engine | 2 |
 | language-designer | 2 |
 | language-feature | 2 |
@@ -106,7 +106,7 @@ Edit freely. Every approved category needs a line (`npm test` fails without one)
 | programming-contest | 2 |
 | programming-paradigm | 2 |
 | public-key-encryption-scheme | 2 |
-| quantum-algorithm | 2 |
+| quantum-algorithm | 4 |
 | scheduling-algorithm | 2 |
 | software-failure | 2 |
 | sorting-algorithm | 2 |
@@ -197,14 +197,14 @@ Edit freely. Every approved category needs a line (`npm test` fails without one)
 | string-similarity-measure | 3 |
 | template-engine | 3 |
 | time-series-database | 3 |
-| timekeeping-bug | 3 |
+| timekeeping-bug | 2 |
 | turing-award-winner | 3 |
 | unix-daemon | 3 |
 | unix-signal | 3 |
 | win32-api-function | 3 |
 | window-manager | 3 |
 | x86-instruction | 3 |
-| aapi-computing-pioneer | 4 |
+| aapi-computing-pioneer | 3 |
 | approximate-nearest-neighbor-index | 4 |
 | bgp-path-attribute | 4 |
 | column-encoding-scheme | 4 |

@@ -24,7 +24,6 @@
   "AX.25": "https://en.wikipedia.org/wiki/AX.25",
   "AYIYA": "https://en.wikipedia.org/wiki/AYIYA",
   "AgentX": "https://www.rfc-editor.org/rfc/rfc2741",
-  "Alternating bit protocol": "https://en.wikipedia.org/wiki/Alternating_bit_protocol",
   "AppleTalk": "https://en.wikipedia.org/wiki/AppleTalk",
   "Art-Net": "https://en.wikipedia.org/wiki/Art-Net",
   "Automatic Certificate Management Environment": "https://en.wikipedia.org/wiki/Automatic_Certificate_Management_Environment",
@@ -62,7 +61,6 @@
   "COPS": "https://en.wikipedia.org/wiki/Common_Open_Policy_Service",
   "CSLIP": "https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol",
   "CTP": "https://en.wikipedia.org/wiki/Collection_Tree_Protocol",
-  "CcTalk": "https://en.wikipedia.org/wiki/CcTalk",
   "Central Authentication Service": "https://en.wikipedia.org/wiki/Central_Authentication_Service",
   "Certificate Management Protocol": "https://en.wikipedia.org/wiki/Certificate_Management_Protocol",
   "Certificate Management over CMS": "https://en.wikipedia.org/wiki/Certificate_Management_over_CMS",
@@ -212,7 +210,6 @@
   "IS-IS": "https://en.wikipedia.org/wiki/IS-IS",
   "ISDN": "https://en.wikipedia.org/wiki/ISDN",
   "ISOBUS": "https://en.wikipedia.org/wiki/ISO_11783",
-  "IWARP": "https://en.wikipedia.org/wiki/IWARP",
   "Ident protocol": "https://en.wikipedia.org/wiki/Ident_protocol",
   "Identifier-Locator Network Protocol": "https://en.wikipedia.org/wiki/Identifier-Locator_Network_Protocol",
   "Independent Computing Architecture": "https://en.wikipedia.org/wiki/Independent_Computing_Architecture",
@@ -378,7 +375,6 @@
   "Static Context Header Compression": "https://en.wikipedia.org/wiki/Static_Context_Header_Compression",
   "Streaming Text Oriented Messaging Protocol": "https://en.wikipedia.org/wiki/Streaming_Text_Oriented_Messaging_Protocol",
   "Structured Stream Transport": "https://en.wikipedia.org/wiki/Structured_Stream_Transport",
-  "Syslog": "https://en.wikipedia.org/wiki/Syslog",
   "Systat": "https://en.wikipedia.org/wiki/Systat_(protocol)",
   "Systems Network Architecture": "https://en.wikipedia.org/wiki/Systems_Network_Architecture",
   "T-MPLS": "https://en.wikipedia.org/wiki/T-MPLS",
@@ -454,6 +450,10 @@
   "iFCP": "https://en.wikipedia.org/wiki/IFCP",
   "iSCSI": "https://en.wikipedia.org/wiki/ISCSI",
   "tinc": "https://en.wikipedia.org/wiki/Tinc_(protocol)",
-  "uTP": "https://en.wikipedia.org/wiki/Micro_Transport_Protocol"
+  "uTP": "https://en.wikipedia.org/wiki/Micro_Transport_Protocol",
+  "syslog": "https://en.wikipedia.org/wiki/Syslog",
+  "ccTalk": "https://en.wikipedia.org/wiki/CcTalk",
+  "iWARP": "https://en.wikipedia.org/wiki/IWARP",
+  "alternating bit protocol": "https://en.wikipedia.org/wiki/Alternating_bit_protocol"
  }
 }

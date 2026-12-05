@@ -49,7 +49,6 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - Sync HotStuff (auto)
 - Ouroboros | Ouroboros Praos | Ouroboros protocol (auto)
 - Casper FFG | Casper | Casper the Friendly Finality Gadget (auto)
-- Synod | Synod protocol | Lamport Synod (auto)
 - Mencius | Mencius protocol (auto)
 - DiemBFT | LibraBFT (auto)
 - HoneyBadgerBFT (auto)
@@ -78,6 +77,8 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - CASPaxos (auto)
 - Disk Paxos (auto)
 - Oral Messages | Oral Messages algorithm | Lamport Oral Messages (auto)
+- Bosco (auto)
 
 ## Bit Flip
-- Bosco
+- Synod | Synod protocol | Lamport Synod
+  note: The Synod protocol is the single-decree core of Lamport's 'The Part-Time Parliament', which presented consensus as the rediscovered law-making of a fictional ancient Greek island's parliament; the paper was submitted around 1990 and only published in 1998.

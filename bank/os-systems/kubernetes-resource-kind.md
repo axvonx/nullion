@@ -65,7 +65,6 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - ValidatingAdmissionPolicy | validating-admission-policy-v1 (auto)
 - APIService | api-service-v1 (auto)
 - ControllerRevision | controller-revision-v1 (auto)
-- ComponentStatus | component-status-v1 (auto)
 - PodTemplate | pod-template-v1 (auto)
 - ResourceClaim | resource-claim-v1 (auto)
 - PodGroup | pod-group-v1beta1 (auto)
@@ -81,9 +80,11 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - StorageVersion (auto)
 - Endpoints | endpoints-v1 | ep (auto)
 - LimitRange | limit-range-v1 | limits (auto)
+- FlowSchema | flow-schema-v1 (auto)
+  note: Part of API Priority and Fairness — classifies incoming API requests into priority queues.
 
 ## Bit Flip
-- FlowSchema | flow-schema-v1
-  note: Part of API Priority and Fairness — classifies incoming API requests into priority queues.
+- ComponentStatus | component-status-v1
+  note: ComponentStatus (kubectl get cs) has been deprecated since v1.19 because its health checks assumed the scheduler and controller-manager were reachable on localhost insecure ports. Many healthy clusters therefore reported them as Unhealthy.
 
 ## Inbox

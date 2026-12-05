@@ -65,7 +65,8 @@ id: language-feature · domain: languages-tools · status: approved
 - attribute macro (auto)
 - concept-based polymorphism (auto)
 - algebraic effects (auto)
-- macro hygiene (auto)
+- generator-based coroutine | generator coroutine (auto)
 
 ## Bit Flip
-- generator-based coroutine | generator coroutine
+- macro hygiene
+  note: Hygienic macro expansion was introduced by Kohlbecker, Friedman, Felleisen and Duba in their 1986 paper 'Hygienic Macro Expansion' for Scheme, the origin of the term.

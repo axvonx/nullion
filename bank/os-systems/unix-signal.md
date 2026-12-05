@@ -61,14 +61,15 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGPWR | PWR | power failure (auto)
 - SIGRTMAX | RTMAX (auto)
 - SIGRTMIN | RTMIN (auto)
-- SIGDANGER (auto)
 - SIGVIRT | VIRT (auto)
 - SIGMSG | MSG (auto)
 - SIGSAK | secure attention key (auto)
 - SIGINFO (auto)
+- SIGLWP | LWP (auto)
 
 ## Bit Flip
-- SIGLWP | LWP
+- SIGDANGER
+  note: On AIX, the kernel sends SIGDANGER to warn processes that paging space is running low, before it starts killing processes with SIGKILL to free memory.
 
 ## Inbox
 - SIGPRIO (suggested: heisenbug)

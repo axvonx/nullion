@@ -138,10 +138,11 @@ id: web-framework · domain: languages-tools · status: approved
 - Falcon (auto)
 - Klein (auto)
 - Pippo (auto)
-- Seaside (auto)
 - Emmett | emmett55 (auto)
 - Proteus (auto)
 - Gemini (auto)
+- Binding.scala | binding-scala (auto)
 
 ## Bit Flip
-- Binding.scala | binding-scala
+- Seaside
+  note: Seaside is a Smalltalk web framework built on continuations, so a multi-page web flow is written as ordinary sequential code that 'calls' a page and waits for its answer; Avi Bryant co-created it and later built DabbleDB with it.

@@ -58,6 +58,7 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 
 ## Race condition
 - Reaver (auto)
+- SearchSploit (auto)
 
 ## Heisenbug
 - Canvas | Immunity CANVAS (auto)
@@ -81,6 +82,3 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 
 ## Bit Flip
 - Garak
-
-## Inbox
-- SearchSploit (suggested: race)

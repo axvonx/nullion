@@ -70,7 +70,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - ABNT2 | Brazilian ABNT2 (auto)
 
 ## Bit Flip
-- Bit-paired keyboard
+- bit-paired keyboard
 
 ## Inbox
 - Greek (suggested: race)

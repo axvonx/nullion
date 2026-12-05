@@ -22,7 +22,7 @@ id: template-engine · domain: languages-tools · status: approved
 - Blade (auto)
 - Dust | dustjs (auto)
 - eco | Embedded CoffeeScript (auto)
-- ERuby | ERB | Embedded Ruby (auto)
+- eRuby | ERB | Embedded Ruby (auto)
 - Inja (auto)
 - Lustache (auto)
 - Smarty (auto)

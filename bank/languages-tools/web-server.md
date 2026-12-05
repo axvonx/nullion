@@ -75,7 +75,6 @@ id: web-server · domain: languages-tools · status: approved
 - Lwan (auto)
 - GoAhead WebServer | GoAhead (auto)
 - Appweb (auto)
-- khttpd (auto)
 - Stronghold (auto)
 - ZServer (auto)
 - Oracle Web Listener (auto)
@@ -102,6 +101,8 @@ id: web-server · domain: languages-tools · status: approved
 - Zeus Web Server | Zeus (auto)
 - Jigsaw | W3C Jigsaw (auto)
 - O'Reilly WebSite | WebSite (auto)
+- bozohttpd (auto)
 
 ## Bit Flip
-- bozohttpd
+- khttpd
+  note: khttpd was a web server that ran inside the Linux kernel itself; it shipped in the 2.4 kernel and was removed during the 2.5 development series.

@@ -15,7 +15,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - beta testing | beta test | beta tests (auto)
 - white-box testing | glass box testing | clear box testing (auto)
 - stress testing | stress test | stress tests (auto)
-- Alpha testing (auto)
+- alpha testing (auto)
 
 ## Works on my machine
 - mutation testing | mutation analysis | mutation test
@@ -41,7 +41,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - snapshot testing | golden master testing | golden testing (auto)
 - behaviour-driven development | BDD | behavior-driven development (auto)
 - dynamic testing (auto)
-- Path coverage | path testing (auto)
+- path coverage | path testing (auto)
 - smoke testing | smoke test | smoke tests | build verification testing (auto)
 - fuzzing | fuzz testing | coverage-guided fuzzing | fuzzer testing (auto)
 - performance testing | software performance testing (auto)
@@ -63,8 +63,8 @@ id: testing-technique · domain: languages-tools · status: approved
 - crowdsourced testing (auto)
 - domain testing (auto)
 - pair testing (auto)
-- State transition testing (auto)
-- Condition coverage (auto)
+- state transition testing (auto)
+- condition coverage (auto)
 - acceptance test-driven development | ATDD (auto)
 - gray-box testing | grey-box testing (auto)
 - chaos engineering | chaos testing | chaos experiments (auto)
@@ -73,18 +73,19 @@ id: testing-technique · domain: languages-tools · status: approved
 - ad hoc testing (auto)
 - non-functional testing (auto)
 - playtest (auto)
-- Use case testing (auto)
+- use case testing (auto)
 - fault injection | error injection | fault injection testing (auto)
-- Function coverage (auto)
+- function coverage (auto)
 
 ## Memory leak
-- Symbolic execution | symbolic execution testing (auto)
-- Model checking (auto)
+- symbolic execution | symbolic execution testing (auto)
+- model checking (auto)
+- Edge coverage (auto)
 
 ## Race condition
 - modified condition/decision coverage | MC/DC (auto)
 - pseudolocalization (auto)
-- Fault tree analysis | FTA (auto)
+- fault tree analysis | FTA (auto)
 - model-based testing | MBT (auto)
 
 ## Heisenbug
@@ -98,12 +99,12 @@ id: testing-technique · domain: languages-tools · status: approved
 - modularity-driven testing (auto)
 - hierarchical integration testing (auto)
 - combinatorial testing | combinatorial interaction testing (auto)
-- Adaptive random testing (auto)
+- adaptive random testing (auto)
 - ioco testing (auto)
-- Orthogonal array testing (auto)
-- Cause-effect graphing (auto)
+- orthogonal array testing (auto)
+- cause-effect graphing (auto)
 - conformance testing (auto)
-- Canary testing (auto)
+- canary testing (auto)
 - concolic testing (auto)
 - metamorphic testing (auto)
 - operational acceptance testing (auto)
@@ -114,23 +115,22 @@ id: testing-technique · domain: languages-tools · status: approved
 - characterization test (auto)
 - documentation testing (auto)
 - think aloud protocol (auto)
-- Contract testing (auto)
+- contract testing (auto)
 - differential testing | back-to-back testing (auto)
 - specification by example | SBE (auto)
 - recovery testing (auto)
 - torture testing (auto)
 - loopback testing (auto)
-- Change impact analysis (auto)
-- Spike testing (auto)
-- Data-flow testing (auto)
-- Approval testing (auto)
-- Shadow testing (auto)
+- change impact analysis (auto)
+- spike testing (auto)
+- data-flow testing (auto)
+- approval testing (auto)
+- shadow testing (auto)
 
 ## Bit Flip
 - X-machine testing | stream X-machine testing | Stream X-Machine
 
 ## Inbox
 - Loop coverage (suggested: race)
-- Edge coverage (suggested: leak)
 - Dogfooding (suggested: leak)
 - Static testing (suggested: npe)

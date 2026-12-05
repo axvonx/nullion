@@ -51,7 +51,7 @@ id: ieee-802-standard · domain: os-systems · status: approved
 - 802.6 | DQDB (auto)
 - Provider Backbone Bridge Traffic Engineering | PBB-TE | 802.1Qay (auto)
 - Resilient Packet Ring | 802.17 | RPR (auto)
-- Token bus network (auto)
+- token bus network (auto)
 - 100BaseVG (auto)
 - 10BROAD36 (auto)
 - EPON Protocol over Coax | EPoC | 802.3bn (auto)
@@ -113,8 +113,9 @@ id: ieee-802-standard · domain: os-systems · status: approved
 - 802.15.3 (auto)
 - 802.16e (auto)
 - 802.3an | 10GBASE-T (auto)
-- 10BASE5 | Thicknet (auto)
 - 802.1AS | gPTP (auto)
+- 802.9 (auto)
 
 ## Bit Flip
-- 802.9
+- 10BASE5 | Thicknet
+  note: Thicknet stations attached through 'vampire taps' drilled into the thick coax, which was marked every 2.5 m to show where taps could be placed.

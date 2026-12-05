@@ -1,6 +1,5 @@
 {
  "802.11": "IEEE 802.11 wireless LAN standard",
- "Token Ring": "IEEE 802.5 Token Ring network",
  "802.11a": "IEEE 802.11a 5 GHz Wi-Fi amendment",
  "802.11ac": "IEEE 802.11ac Wi-Fi 5 standard",
  "802.11b": "IEEE 802.11b 2.4 GHz Wi-Fi amendment",
@@ -22,10 +21,10 @@
  "802.15": "IEEE 802.15 wireless personal area network working group",
  "10 Gigabit Ethernet": "10 Gigabit Ethernet IEEE 802.3ae",
  "802.1X": "IEEE 802.1X port-based network access control",
+ "Token Ring": "IEEE 802.5 Token Ring network",
  "802.1": "IEEE 802.1 LAN MAN bridging working group",
  "802.1AX": "IEEE 802.1AX link aggregation standard",
  "802.16": "IEEE 802.16 WiMAX broadband wireless standard",
- "802.1AS": "IEEE 802.1AS timing and synchronization standard",
  "802.15.4": "IEEE 802.15.4 low-rate wireless PAN standard",
  "100 Gigabit Ethernet": "100 Gigabit Ethernet IEEE 802.3ba",
  "Terabit Ethernet": "Terabit Ethernet IEEE 802.3bs",
@@ -40,7 +39,7 @@
  "802.6": "IEEE 802.6 metropolitan area network standard",
  "Provider Backbone Bridge Traffic Engineering": "IEEE 802.1Qay Provider Backbone Bridge Traffic Engineering",
  "Resilient Packet Ring": "Resilient Packet Ring IEEE 802.17 standard",
- "Token bus network": "Token bus network IEEE 802.4",
+ "token bus network": "Token bus network IEEE 802.4",
  "100BaseVG": "100BaseVG demand priority IEEE 802.12",
  "10BROAD36": "10BROAD36 broadband Ethernet IEEE 802.3",
  "EPON Protocol over Coax": "EPoC Ethernet Passive Optical Network Protocol over Coax IEEE 802.3bn",
@@ -75,7 +74,6 @@
  "802.21": "IEEE 802.21 media independent handover standard",
  "802.1p": "IEEE 802.1p traffic class priority standard",
  "10BASE2": "10BASE2 thin Ethernet IEEE 802.3a",
- "10BASE5": "10BASE5 thick Ethernet IEEE 802.3",
  "Time-Sensitive Networking": "Time-Sensitive Networking TSN IEEE 802.1",
  "802.11af": "IEEE 802.11af TV white space Wi-Fi amendment",
  "802.11d": "IEEE 802.11d regulatory domain amendment",
@@ -103,5 +101,7 @@
  "802.15.3": "IEEE 802.15.3 high-rate WPAN UWB standard",
  "802.16e": "IEEE 802.16e mobile WiMAX amendment",
  "802.3an": "IEEE 802.3an 10GBASE-T standard",
- "802.9": "IEEE 802.9 integrated services LAN standard"
+ "802.1AS": "IEEE 802.1AS timing and synchronization standard",
+ "802.9": "IEEE 802.9 integrated services LAN standard",
+ "10BASE5": "10BASE5 thick Ethernet IEEE 802.3"
 }

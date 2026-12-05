@@ -53,7 +53,7 @@ id: process-vm · domain: languages-tools · status: approved
 - JerryScript (auto)
 - MoarVM | Metamodel On A Runtime (auto)
 - NekoVM | Neko (auto)
-- P-code machine | p-machine | UCSD p-machine | UCSD Pascal (auto)
+- p-code machine | p-machine | UCSD p-machine | UCSD Pascal (auto)
 - Wren (auto)
 - Squirrel | Squirrel VM (auto)
 - Move VM | Move Virtual Machine (auto)
@@ -88,14 +88,15 @@ id: process-vm · domain: languages-tools · status: approved
 - ocamlrun | OCaml bytecode interpreter (auto)
 - SCUMM | Script Creation Utility for Maniac Mansion (auto)
 - Dis | Dis virtual machine (auto)
-- SWEET16 (auto)
 - Da Vinci Machine | Multi Language Virtual Machine (auto)
 - Jinitiator (auto)
 - AML interpreter | ACPI Machine Language interpreter (auto)
 - GHCi bytecode interpreter | GHCi (auto)
+- Transterpreter (auto)
 
 ## Bit Flip
-- Transterpreter
+- SWEET16
+  note: Steve Wozniak wrote SWEET16 in about 300 bytes of the Apple II Integer BASIC ROM as a bytecode interpreter that gave the 8-bit 6502 a virtual 16-bit register machine.
 
 ## Inbox
 - Emacs Lisp bytecode (suggested: heisenbug)

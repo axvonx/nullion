@@ -215,7 +215,6 @@ id: linux-system-call · domain: os-systems · status: approved
 - stat64 (auto)
 - statfs64 (auto)
 - truncate64 (auto)
-- tuxcall (auto)
 - uselib (auto)
 - userfaultfd (auto)
 - ustat (auto)
@@ -512,10 +511,12 @@ id: linux-system-call · domain: os-systems · status: approved
 - statmount (auto)
 - syslog (auto)
 - breakpoint (auto)
+- subpage_prot (auto)
+  note: PowerPC-specific syscall that sets per-4KiB page permissions inside a 64KiB base page.
 
 ## Bit Flip
-- subpage_prot
-  note: PowerPC-specific syscall that sets per-4KiB page permissions inside a 64KiB base page.
+- tuxcall
+  note: tuxcall's x86-64 syscall slot was reserved for TUX, Ingo Molnar's in-kernel web server that Red Hat shipped but that was never merged into mainline Linux, so the number points at nothing.
 
 ## Inbox
 - syscall (suggested: npe)

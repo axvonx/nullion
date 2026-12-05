@@ -3,12 +3,12 @@ id: removable-storage · domain: everyday-computing · status: approved
 > Any optical disc or removable storage medium format (CD, MiniDisc, Zip, Jaz, UMD, floppy disk); fixed internal drives and memory chip technologies are out.
 
 ## Off-by-one
-- Compact disc | CD | Compact Disk | CD-DA (auto)
+- compact disc | CD | Compact Disk | CD-DA (auto)
 - CD-ROM | Compact Disc Read-Only Memory (auto)
 - DVD | DVD-Video | Digital Versatile Disc | Digital Video Disc (auto)
 - Blu-ray | Blu-ray Disc | BD (auto)
 - CD-R | CD Recordable (auto)
-- Floppy disk | Diskette | Floppy | Floppy disc (auto)
+- floppy disk | Diskette | Floppy | Floppy disc (auto)
 - 3.5-inch floppy disk | 3.5in floppy (auto)
 - DVD-ROM (auto)
 - DVD+R (auto)
@@ -65,7 +65,6 @@ id: removable-storage · domain: everyday-computing · status: approved
 - Super Video CD | SVCD (auto)
 - Enhanced CD | CD Extra (auto)
 - DVD+R DL | DVD+R Dual Layer (auto)
-- DiscoVision (auto)
 - Hi-MD (auto)
 - DualDisc (auto)
 - DataPlay (auto)
@@ -102,13 +101,15 @@ id: removable-storage · domain: everyday-computing · status: approved
 - Castlewood Orb (auto)
 - SyQuest SyJet (auto)
 - Quick Disk (auto)
+- Stacked Volumetric Optical Disc (auto)
+- CD-ROM XA (auto)
 
 ## Bit Flip
-- Stacked Volumetric Optical Disc
+- DiscoVision
+  note: DiscoVision was MCA's brand for the first consumer optical video disc, the format later sold as LaserDisc, and its first North American title was Jaws in December 1978.
 
 ## Inbox
 - MD Data 2 (suggested: heisenbug)
 - Iomega Clik! (suggested: race)
-- CD-ROM XA (suggested: heisenbug)
 - Famicom Disk System disk (suggested: heisenbug)
 - Nintendo 64DD disk (suggested: heisenbug)

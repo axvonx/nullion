@@ -120,6 +120,23 @@
    "ufs"
   ]
  },
+ "cad-software": {
+  "Medusa": [
+   "medusa"
+  ],
+  "Proteus Design Suite": [
+   "proteus"
+  ],
+  "Revit": [
+   "revit-api"
+  ]
+ },
+ "character-encoding": {
+  "Mac OS Roman": [
+   "mac",
+   "macintosh"
+  ]
+ },
  "chatbot": {
   "Artificial Linguistic Internet Computer Entity": [
    "alice"
@@ -128,6 +145,20 @@
  "ci-service": {
   "Hydra": [
    "hydra"
+  ]
+ },
+ "classic-ai-program": {
+  "Komodo": [
+   "komodo-ide"
+  ],
+  "LEGO": [
+   "lego-mindstorms"
+  ],
+  "Lenny": [
+   "lenny"
+  ],
+  "Polaris": [
+   "polaris"
   ]
  },
  "complexity-class": {
@@ -195,6 +226,11 @@
   ],
   "HPC Challenge Benchmark": [
    "hpcc"
+  ]
+ },
+ "copy-protection": {
+  "Janus (DRM)": [
+   "janus"
   ]
  },
  "cpu-side-channel-attack": {
@@ -282,7 +318,7 @@
   ]
  },
  "design-pattern": {
-  "View Helper": [
+  "view helper": [
    "view-helpers"
   ]
  },
@@ -383,7 +419,7 @@
   ]
  },
  "game-engine": {
-  "HUGO": [
+  "Hugo": [
    "hugo"
   ],
   "Jedi Engine": [
@@ -442,6 +478,14 @@
   ],
   "Lookahead": [
    "regex-lookarounds"
+  ]
+ },
+ "graphics-card": {
+  "SGI VPro": [
+   "vpro"
+  ],
+  "VideoCore": [
+   "videocore"
   ]
  },
  "hardware-description-language": {
@@ -515,7 +559,7 @@
   "KCOV": [
    "kcov"
   ],
-  "Lockdown": [
+  "lockdown": [
    "lockdown"
   ]
  },
@@ -594,6 +638,35 @@
    "thanos"
   ]
  },
+ "map-software": {
+  "Fiona": [
+   "fiona"
+  ],
+  "Garmin BaseCamp": [
+   "basecamp"
+  ],
+  "Multimap": [
+   "multimap"
+  ],
+  "OSSIM": [
+   "ossim"
+  ],
+  "RemoteView": [
+   "remoteview"
+  ],
+  "Terracotta": [
+   "terracotta"
+  ],
+  "Wayfinder": [
+   "wayfinder"
+  ],
+  "Whitebox Geospatial Analysis Tools": [
+   "white-box"
+  ],
+  "WorldMap": [
+   "world-map"
+  ]
+ },
  "markup-language": {
   "DARPA Agent Markup Language": [
    "daml"
@@ -603,7 +676,7 @@
   ]
  },
  "mcmc-sampling-algorithm": {
-  "Data augmentation": [
+  "data augmentation": [
    "data-augmentation"
   ]
  },
@@ -615,6 +688,20 @@
  "mobile-operating-system": {
   "GEOS": [
    "geos"
+  ]
+ },
+ "music-software": {
+  "Deluxe Music Construction Set": [
+   "dmcs"
+  ],
+  "Kyma": [
+   "kyma"
+  ],
+  "Mozart": [
+   "mozart"
+  ],
+  "Tracktion Waveform": [
+   "waveform"
   ]
  },
  "network-protocol": {
@@ -653,7 +740,7 @@
   ]
  },
  "neural-network-architecture": {
-  "Cerebellar model articulation controller": [
+  "cerebellar model articulation controller": [
    "cmac"
   ]
  },
@@ -743,6 +830,17 @@
    "datamapper"
   ]
  },
+ "payment-system": {
+  "PE-ACH": [
+   "peach"
+  ],
+  "SHAZAM": [
+   "shazam"
+  ],
+  "TWINT": [
+   "twint"
+  ]
+ },
  "penetration-testing-tool": {
   "Medusa": [
    "medusa"
@@ -754,6 +852,11 @@
   ],
   "Project Chrono": [
    "c++-chrono"
+  ]
+ },
+ "portable-media-player": {
+  "Mpio": [
+   "mpio"
   ]
  },
  "programming-language": {
@@ -892,7 +995,7 @@
   ]
  },
  "programming-paradigm": {
-  "Dataflow programming": [
+  "dataflow programming": [
    "google-cloud-dataflow"
   ]
  },
@@ -1028,6 +1131,17 @@
    "publish-subscribe"
   ]
  },
+ "sigint-codename": {
+  "NIGHTWATCH": [
+   "nightwatch"
+  ],
+  "PICASSO": [
+   "picasso"
+  ],
+  "Trailblazer": [
+   "trailblazer"
+  ]
+ },
  "social-network": {
   "Spaces": [
    "space"
@@ -1135,6 +1249,20 @@
    "loki"
   ]
  },
+ "system-on-chip": {
+  "AMD Dalí": [
+   "dali"
+  ],
+  "AMD Picasso": [
+   "picasso"
+  ],
+  "Tegra Thor": [
+   "thor"
+  ],
+  "VEGA Microprocessors": [
+   "vega"
+  ]
+ },
  "systemd-directive": {
   "KeepAlive": [
    "keep-alive"
@@ -1144,6 +1272,35 @@
   ],
   "Tags": [
    "tags"
+  ]
+ },
+ "tech-conference": {
+  "Algorithmic Number Theory Symposium": [
+   "ants"
+  ],
+  "CRYPTO": [
+   "cryptography"
+  ],
+  "DEMO conference": [
+   "demo"
+  ],
+  "DebConf": [
+   "debconf"
+  ],
+  "International Conference on Web Services": [
+   "icws"
+  ],
+  "MoDELS": [
+   "model"
+  ],
+  "Over the Air": [
+   "over-the-air"
+  ],
+  "SIGINT": [
+   "sigint"
+  ],
+  "TOOLS conference series": [
+   "utilities"
   ]
  },
  "terminal-emulator": {

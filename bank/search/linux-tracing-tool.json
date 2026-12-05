@@ -1,7 +1,6 @@
 {
  "strace": "strace Linux system call tracer",
  "tcpdump": "tcpdump network packet capture tool",
- "SystemTap": "SystemTap Linux tracing tool",
  "eBPF": "eBPF extended Berkeley Packet Filter Linux",
  "ltrace": "ltrace Linux library call tracer",
  "execsnoop": "execsnoop bcc Linux process execution tracing",
@@ -23,13 +22,10 @@
  "auditd": "auditd Linux audit daemon",
  "gprof": "gprof GNU profiler call graph",
  "perf": "perf Linux kernel profiling tool",
+ "SystemTap": "SystemTap Linux tracing tool",
  "OProfile": "OProfile Linux system profiler",
- "javathreads": "javathreads bcc Java thread tracing",
- "wakeup": "wakeup ftrace tracer Linux scheduler latency",
  "function": "function ftrace tracer Linux kernel",
  "function_graph": "function_graph ftrace tracer Linux kernel",
- "CTF": "CTF Common Trace Format",
- "javaflow": "javaflow bcc Java method flow tracing",
  "Tracee": "Tracee Aqua Security eBPF runtime tracing",
  "ply": "ply dynamic tracer Linux eBPF",
  "pwru": "pwru packet where are you Linux eBPF",
@@ -37,7 +33,6 @@
  "blktrace": "blktrace Linux block layer I/O tracing",
  "uftrace": "uftrace function graph tracer user-space",
  "LTTng-UST": "LTTng-UST user-space tracing library",
- "mmiotrace": "mmiotrace ftrace Linux MMIO tracer",
  "osnoise": "osnoise Linux kernel tracer OS noise",
  "timerlat": "timerlat Linux kernel timer latency tracer",
  "hwlat": "hwlat Linux ftrace hardware latency tracer",
@@ -204,5 +199,10 @@
  "wakeup_dl": "ftrace wakeup_dl deadline tracer Linux",
  "preemptirqsoff": "ftrace preemptirqsoff tracer Linux",
  "branch": "ftrace branch tracer Linux likely unlikely",
- "criticalstat": "criticalstat Linux latency tracing tool"
+ "CTF": "CTF Common Trace Format",
+ "javathreads": "javathreads bcc Java thread tracing",
+ "wakeup": "wakeup ftrace tracer Linux scheduler latency",
+ "javaflow": "javaflow bcc Java method flow tracing",
+ "criticalstat": "criticalstat Linux latency tracing tool",
+ "mmiotrace": "mmiotrace ftrace Linux MMIO tracer"
 }

@@ -73,15 +73,16 @@ id: monitoring-system · domain: os-systems · status: approved
 - Lightstep (auto)
 - Pinpoint (auto)
 - Scout APM (auto)
-- Xymon | Hobbit (auto)
 - Pandora FMS (auto)
 - Honeycomb (auto)
 - IBM Tivoli Monitoring | Tivoli Monitoring | ITM (auto)
 - HP OpenView | OpenView | HPOV (auto)
 - Nimsoft | CA UIM (auto)
+- Performance Co-Pilot | pcp (auto)
 
 ## Bit Flip
-- Performance Co-Pilot | pcp
+- Xymon | Hobbit
+  note: Xymon was originally called Hobbit, a Big Brother replacement by Henrik Størner, and was renamed around 2009 because of trademark concerns over Tolkien's 'Hobbit' name.
 
 ## Inbox
 - SolarWinds (suggested: leak)

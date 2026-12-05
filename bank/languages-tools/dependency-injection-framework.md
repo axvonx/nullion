@@ -71,7 +71,6 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - dry-container (auto)
 - HiveMind (auto)
 - Apache OpenWebBeans | OWB (auto)
-- Apache Avalon | Avalon (auto)
 - Jodd Petite (auto)
 - Pinject (auto)
 - Hypodermic (auto)
@@ -163,6 +162,8 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - katana (auto)
 - metro (auto)
 - Castle MicroKernel | MicroKernel (auto)
+- Auryn (auto)
 
 ## Bit Flip
-- Auryn
+- Apache Avalon | Avalon
+  note: Apache Avalon (1999-2004) was one of the earliest Java inversion-of-control containers, and Martin Fowler's 2004 essay that popularised the term 'dependency injection' cites it as an example of interface injection.

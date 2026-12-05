@@ -65,13 +65,14 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - SPCR | console redirection table | Serial Port Console Redirection Table (auto)
 - BGRT | Boot Graphics Resource Table (auto)
 - SLIC | software licensing table | Software Licensing Description Table (auto)
-- WPBT (auto)
 - MCFG | mapped configuration table (auto)
 - TPM2 | TPM 2.0 table | Trusted Platform Module 2.0 table (auto)
 - BERT | error record table (auto)
+- PMTT | memory topology table (auto)
 
 ## Bit Flip
-- PMTT | memory topology table
+- WPBT
+  note: The Windows Platform Binary Table lets firmware hand Windows an executable to run at every boot; Lenovo used it in 2015 (Lenovo Service Engine) to reinstall its software even after a clean Windows install, and Eclypsium showed in 2021 that Windows would accept WPBT binaries signed with revoked or expired certificates.
 
 ## Inbox
 - WDRT (suggested: heisenbug)

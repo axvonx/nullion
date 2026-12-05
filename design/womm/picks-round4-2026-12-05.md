@@ -1,6 +1,6 @@
 # Picks review: Bit Flip and Works on my machine for draft categories
 
-14 drafts (regenerate: `python3 -I scripts/bank/picks-review.py`; format: `docs/review-sheets.md`).
+19 drafts (regenerate: `python3 -I scripts/bank/picks-review.py`; format: `docs/review-sheets.md`).
 Closest to approval first (fewest open pipeline warnings). Ticked boxes are the pipeline's preliminary picks,
 already pinned in the bank files; contenders are unticked. Works on my machine follows `WOMM_RULE`: none is the
 default, people categories never get one. Each draft is linked under `bank/drafts/` to read in full.
@@ -9,19 +9,18 @@ default, people categories never get one. Each draft is linked under `bank/draft
 item, then tell Claude: it pins what you ticked (owner edits through bankedit) and flips the approved ones.
 
 ## cad-software
-_Name a CAD program_ · 124 answers · `bank/drafts/data-graphics-algorithms/cad-software.md`
+_Name a CAD program_ · 129 answers · `bank/drafts/data-graphics-algorithms/cad-software.md`
 
 Bit Flip (tick one):
-- [x] UNISURF: Pierre Bézier's late-1960s Renault surface-design system, where Bézier curves were first used in CAD; it is real and well documented, but almost nobody would type it.
-- [ ] Romulus: Shape Data's 1970s system was the first commercial B-rep solid modeler and the ancestor of Parasolid, but it is deep history that almost no one would type.
-- [ ] Digigraphics: Itek's early-1960s light-pen CAD system is real and little known, so it is a very unlikely answer.
-- [ ] SCALD: Stanford's Structured Computer-Aided Logic Design system, later used by Valid Logic, is a verifiable but near-forgotten EDA ancestor.
+- [x] UNISURF: Pierre Bézier's 1960s Renault surface-design system is real and well documented, but almost nobody would type it.
+- [ ] SCALD: Stanford's Structured Computer Aided Logic Design system, later used at Valid Logic, is a real but nearly forgotten EDA ancestor.
+- [ ] Romulus: The 1970s Shape Data solid modeler was an ancestor of Parasolid, so it is verifiable but almost no one would think of it.
+- [ ] DAC-1: GM and IBM's 1960s Design Augmented by Computers is a landmark system, but it is more recalled by historians than typed.
 - [ ] other: 
 
 Works on my machine (none is the default; at most two):
-- [x] BRL-CAD (insider): Mike Muuss's US Army Ballistic Research Lab solid-modeling system dates to 1979 and is open-sourced, and insiders cite it as the oldest still-active open-source CAD to show they know the field's roots. _Sceptic: Ordinary players would type FreeCAD, AutoCAD or SolidWorks sincerely, not BRL-CAD, so it is not a popular answer; its reputation as the CAD deep cut is nameable: the 1979 US Army BRL system by Mike Muuss (of ping fame), the go-to 'oldest open-source CAD still in active development' trivia that insiders cite to signal they know the field's roots, so the case it is merely obscure does not hold._
-- [ ] Magic (insider): Berkeley's VLSI layout editor, famed in chip-design circles for being the tool Ousterhout built before Tcl, so chip people type it to signal depth, but its in-joke reputation is thin.
-- [ ] SolveSpace (insider): The tiny, elegant open-source parametric modeler is a hacker favorite, but HN readers may type it sincerely so it may not pass the sincerity test.
+- [ ] BRL-CAD (insider): Mike Muuss's US Army solid modeler, from 1979 and among the oldest open-source projects, is a hacker-lore deep cut, but it is close to specialist trivia.
+- none: No candidate passes all three tests: the famous names are sincere answers, and the deep cuts (Parasolid, gEDA, SolveSpace) are specialist knowledge without a nameable in-joke reputation.
 - [ ] other: 
 
 - [ ] **approve** (status: draft → approved, with the picks ticked above)
@@ -74,6 +73,22 @@ Bit Flip (tick one):
 Works on my machine (none is the default; at most two):
 - [x] Lenslok (joke): Retro players bring up the ZX Spectrum's cumbersome plastic prism code-reader, famous for being hated and for the lenses that never lined up, as a nostalgic in-joke about copy-protection pain. _Sceptic: Strongest case against: it is a mid-depth 1980s ZX Spectrum/Amstrad-era scheme that many modern players would not know, and an ordinary tech-literate player would more likely type Denuvo, SecuROM or StarForce sincerely; but it holds as a joke pick because retro-computing circles famously bring it up to tease the absurd plastic-prism code-reader that never lined up (Elite shipped with it), making it the show-off's in-joke for copy-protection pain._
 - [ ] StarForce (insider): Its notorious kernel-driver behaviour made it a gamer-forum byword for invasive DRM, but many tech-literate players would type it sincerely, so it only nearly passes.
+- [ ] other: 
+
+- [ ] **approve** (status: draft → approved, with the picks ticked above)
+
+## graphics-card
+_Name a graphics card_ · 238 answers · `bank/drafts/hardware-security-history/graphics-card.md`
+
+Bit Flip (tick one):
+- [x] PC Weasel 2000: A real ISA card that fakes a VGA adapter and redirects the text console to a serial port, so it is a 'graphics card' that draws nothing, and almost nobody would type it.
+- [ ] Cromemco Dazzler: The 1976 S-100 color graphics card for the Altair-era hobbyist machines, a real and verifiable early-PC oddity that few would think of.
+- [ ] Inmos G364: An obscure transputer-maker framebuffer and RAMDAC chip used in MIPS workstations, real and documented in Linux and NetBSD but rarely named.
+- [ ] MicroAngelo: A 1980s Scion graphics board for the Apple II and similar machines, a real period product that almost nobody remembers.
+- [ ] other: 
+
+Works on my machine (none is the default; at most two):
+- none: The proposed names (Voodoo2, RIVA TNT, NV1, GeForce 256, Radeon 9700 Pro and so on) are ones tech-literate players type sincerely as plain answers; none is known as an in-joke or a shibboleth, and the obscure ones like IBM 8514/A are only specialist facts.
 - [ ] other: 
 
 - [ ] **approve** (status: draft → approved, with the picks ticked above)
@@ -147,6 +162,23 @@ Works on my machine (none is the default; at most two):
 
 - [ ] **approve** (status: draft → approved, with the picks ticked above)
 
+## named-graph
+_Name a named graph or graph family_ · 377 answers · `bank/drafts/data-graphics-algorithms/named-graph.md`
+
+Bit Flip (tick one):
+- [x] Krackhardt kite graph: A real 10-vertex social-network example graph (shipped in NetworkX) that almost no one would type.
+- [ ] Wiener–Araya graph: A real 42-vertex planar hypohamiltonian graph with a Wikipedia entry that almost no one would name.
+- [ ] Kittell graph: A real 23-vertex planar graph made of triangles, known only to specialists.
+- [ ] Moser spindle: A real 7-vertex unit-distance graph from the Hadwiger–Nelson problem, but graph theorists do know it.
+- [ ] other: 
+
+Works on my machine (none is the default; at most two):
+- [x] Zachary's karate club (joke): Network scientists run the in-joke of the 'Zachary Karate Club Club', which gives a prize to the first speaker to show this graph, so typing it is a wink at that tradition. _Sceptic: Strongest case against: it is the textbook example in every network-science course, so a tech-literate player might type it sincerely, but most HN-level readers wouldn't name it unprompted for 'named graph' (they'd say Petersen or complete graphs), and its reputation as the clever answer is well known: the 'Zachary Karate Club Club' prize for the first speaker to show it in a network-science talk, plus the famous community-detection benchmark meme, so the objection fails and it is kept._
+- [ ] Petersen graph (joke): It has the in-joke reputation of being the counterexample to everything, but every tech-literate player would type it sincerely, so it signals nothing.
+- [ ] other: 
+
+- [ ] **approve** (status: draft → approved, with the picks ticked above)
+
 ## portable-media-player
 _Name a portable media player_ · 47 answers · `bank/drafts/everyday-computing/portable-media-player.md`
 
@@ -177,6 +209,57 @@ Bit Flip (tick one):
 Works on my machine (none is the default; at most two):
 - [x] Parrot virtual machine (joke): Showoffs type it for the Perl 6 VM that was long hyped and then eclipsed, a name tied to the Monty Python dead parrot gag and the 2001 O'Reilly April Fools' Python/Perl merger. _Sceptic: Strongest case against: it is obscure and mid-depth now, so a tech-literate player would more sincerely type JVM, CPython or .NET CLR, but Parrot is the famous in-joke answer, known as the long-hyped Perl 6 VM that was eclipsed (Rakudo moved to MoarVM), with the dead-parrot Monty Python gag and the 2001 O'Reilly April Fools' Python/Perl merger (Parrot) giving it a nameable reputation, so it holds._
 - [ ] Z-machine (insider): Infocom's portable text-adventure VM is a deep cut that hackers and interactive-fiction fans cite, but it is a fairly well-known answer and may count as sincere.
+- [ ] other: 
+
+- [ ] **approve** (status: draft → approved, with the picks ticked above)
+
+## programming-contest
+_Name a programming contest or online judge (not a national or regional olympiad)_ · 33 answers · `bank/drafts/languages-tools/programming-contest.md`
+
+Bit Flip (tick one):
+- [x] Multi-Agent Programming Contest: A real, long-running academic contest (since 2005, Clausthal) where teams program cooperating agents, and almost no one would think to type it.
+- [ ] Zero Robotics: A real programming contest where teams code satellites on the ISS SPHERES platform, which almost nobody would name.
+- [ ] Obfuscated Perl Contest: A real contest run by The Perl Journal that is rarely recalled, even by people who know IOCCC.
+- [ ] ICFP Programming Contest: A real annual 72-hour contest known mainly to functional-programming circles, so few would type it, though it is more recognised than the other options.
+- [ ] other: 
+
+Works on my machine (none is the default; at most two):
+- [x] IOCCC (joke): Players type it to flaunt the famous obfuscated-C in-joke, with its unreadable winners like the flight simulator and the Best Abuse of the Rules prize, rather than a standard judge like Codeforces. _Sceptic: Strongest case against: it is a niche contest an ordinary player might not know sincerely, but few tech-literate HN readers would type it as a plain 'programming contest' answer (they'd say Codeforces, LeetCode, ICPC), and its fame is precisely the in-joke: the International Obfuscated C Code Contest, famed for unreadable winners and a Best Abuse of the Rules prize, so it passes as the show-off joke pick._
+- [ ] Underhanded C Contest (insider): Security-minded programmers cite it as the contest for hiding malicious bugs in innocent-looking C, but it is likely too niche for most players to bring up.
+- [ ] other: 
+
+- [ ] **approve** (status: draft → approved, with the picks ticked above)
+
+## sigint-codename
+_Name a leaked NSA or GCHQ program codename_ · 96 answers · `bank/drafts/hardware-security-history/sigint-codename.md`
+
+Bit Flip (tick one):
+- [x] Royal Concierge: A real GCHQ program from the Der Spiegel 2013 reporting that tracked hotel bookings to target diplomats, and almost nobody would type it.
+- [ ] TAWDRYYARD: An ANT-catalog radar retro-reflector beacon with an absurd name that is real and verifiable but almost never recalled.
+- [ ] MONKEYCALENDAR: A GCHQ implant that sends a phone's location back by SMS, known only to readers of the leaked document.
+- [ ] MonsterMind: The autonomous cyber-retaliation program Snowden described to Wired in 2014, memorable but known only to a few.
+- [ ] other: 
+
+Works on my machine (none is the default; at most two):
+- [ ] COTTONMOUTH (insider): Players who know the ANT catalog would type this USB-implant name to show depth, but it has no widely named in-joke reputation.
+- none: Every plausible pick is either a household name for Hacker News readers (PRISM, XKeyscore, Tempora, EternalBlue) or a catalog entry with no in-joke reputation of its own, so none of them passes all three tests.
+- [ ] other: 
+
+- [ ] **approve** (status: draft → approved, with the picks ticked above)
+
+## tech-conference
+_Name a tech conference or trade show_ · 480 answers · `bank/drafts/everyday-computing/tech-conference.md`
+
+Bit Flip (tick one):
+- [x] Gulaschprogrammiernacht: A real, long-running CCC-adjacent hacker event in Karlsruhe, with a name almost no one would think to type.
+- [ ] KansasFest: A real annual Apple II enthusiast convention, still running and almost never named.
+- [ ] Wizards of OS: A real Berlin conference on free software and open culture, now mostly forgotten.
+- [ ] Koli Calling: A real Finnish computing education research conference that very few people know.
+- [ ] other: 
+
+Works on my machine (none is the default; at most two):
+- [ ] Developer! Developer! Developer! (joke): The event is named after Steve Ballmer's sweaty-keynote chant, so typing it is an in-joke, but few players would know the event itself.
+- none: No answer passes all three tests: COMDEX, ShmooCon and Interop are sincere answers for older or security-minded players, and the academic conferences are textbook answers. Developer! Developer! Developer! is the nearest joke pick, but it is too obscure for most players to reach for.
 - [ ] other: 
 
 - [ ] **approve** (status: draft → approved, with the picks ticked above)

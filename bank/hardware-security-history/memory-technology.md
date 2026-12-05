@@ -57,10 +57,11 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - phase-change memory | PCM | PRAM | PCRAM (auto)
 - mercury delay line (auto)
 - twistor (auto)
-- core rope (auto)
+- DataFlash (auto)
 
 ## Bit Flip
-- DataFlash
+- core rope
+  note: The Apollo Guidance Computer's software was stored in core rope memory that Raytheon workers wove by hand, threading wires through or around magnetic cores to encode each bit, hence the nickname 'LOL memory' (little old lady).
 
 ## Inbox
 - CXL memory (suggested: heisenbug)

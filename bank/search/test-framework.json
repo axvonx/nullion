@@ -1,6 +1,7 @@
 {
  "JUnit": "JUnit Java testing framework",
  "Jest": "Jest JavaScript testing framework",
+ "QuickCheck": "QuickCheck Haskell property-based testing",
  "MSTest": "MSTest Microsoft unit testing framework",
  "Vitest": "Vitest JavaScript testing framework",
  "QUnit": "QUnit JavaScript unit testing framework",
@@ -30,7 +31,6 @@
  "cmocka": "cmocka C unit testing framework",
  "Boost.Test": "Boost.Test C++ unit testing framework",
  "HUnit": "HUnit Haskell unit testing framework",
- "QuickCheck": "QuickCheck Haskell property-based testing",
  "Hypothesis": "Hypothesis Python property-based testing",
  "ScalaTest": "ScalaTest Scala testing framework",
  "ExUnit": "ExUnit Elixir testing framework",
@@ -43,7 +43,6 @@
  "SmallCheck": "SmallCheck Haskell property-based testing",
  "Check": "Check C unit testing framework",
  "Criterion": "Criterion C unit testing framework",
- "Pester": "Pester PowerShell testing framework",
  "shunit2": "shunit2 shell unit testing framework",
  "Behave": "Behave Python behavior-driven testing framework",
  "Greatest": "Greatest C testing framework",
@@ -77,5 +76,6 @@
  "easytest": "easytest Python testing framework",
  "nanospec": "nanospec C++ testing framework",
  "Hedgehog": "Hedgehog Haskell property-based testing",
- "HTF": "HTF Haskell test framework"
+ "HTF": "HTF Haskell test framework",
+ "Pester": "Pester PowerShell testing framework"
 }

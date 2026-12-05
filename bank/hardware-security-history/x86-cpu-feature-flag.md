@@ -62,7 +62,6 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - TSC-deadline timer (auto)
 - XSAVEOPT (auto)
 - CLWB (auto)
-- MPX | Intel MPX | Memory Protection Extensions (auto)
 - TDX | Trust Domain Extensions | Intel TDX (auto)
 - LA57 | Intel 5-level paging | 5-level paging (auto)
 - CLDEMOTE (auto)
@@ -91,6 +90,8 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - avx_vnni (auto)
 - fma4 (auto)
 - gfni (auto)
+- PSE-36 (auto)
 
 ## Bit Flip
-- PSE-36
+- MPX | Intel MPX | Memory Protection Extensions
+  note: Intel's Memory Protection Extensions shipped in Skylake for hardware bounds checking, then GCC dropped support in GCC 9, Linux removed it in kernel 5.6, and Intel left it out of later CPUs.

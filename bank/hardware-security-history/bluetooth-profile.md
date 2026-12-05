@@ -24,7 +24,6 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 ## Heisenbug
 - HCRP | Hardcopy Cable Replacement Profile | Hardcopy Cable Replacement (auto)
 - VDP | Video Distribution Profile (auto)
-- ICP | Intercom Profile (auto)
 - HRP | Heart Rate Profile (auto)
 - HTP | Health Thermometer Profile (auto)
 - GLP | Glucose Profile (auto)
@@ -66,6 +65,8 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - CTP | Cordless Telephony Profile | Cordless Telephony (auto)
 - WSP (auto)
 - BPP | Basic Printing Profile | Basic Printing (auto)
+- CSIP (auto)
 
 ## Bit Flip
-- CSIP
+- ICP | Intercom Profile
+  note: The Intercom Profile, from Bluetooth's original 'three-in-one phone' vision, let two phones talk directly as walkie-talkies without any cellular network, and was later withdrawn.

@@ -62,7 +62,6 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - noirqdebug (auto)
 - irqpoll (auto)
 - tsx_async_abort | tsx asynchronous abort (auto)
-- srbds | special register buffer data sampling (auto)
 - dma_debug (auto)
 - rcu_nocb_poll (auto)
 - bootconfig (auto)
@@ -162,6 +161,8 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - nokaslr (auto)
 - cgroup_disable (auto)
 - slub_debug (auto)
+- nopat (auto)
 
 ## Bit Flip
-- nopat
+- srbds | special register buffer data sampling
+  note: srbds mitigates CrossTalk (VU Amsterdam, 2020), billed as the first transient-execution attack to leak data across CPU cores. It leaked RDRAND/RDSEED output through a shared staging buffer, and Intel's fix made those random-number instructions much slower.

@@ -44,7 +44,6 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 - vm.min_unmapped_ratio | /proc/sys/vm/min_unmapped_ratio (auto)
 - vm.min_slab_ratio | /proc/sys/vm/min_slab_ratio (auto)
 - vm.lowmem_reserve_ratio | /proc/sys/vm/lowmem_reserve_ratio (auto)
-- net.ipv4.tcp_challenge_ack_limit | /proc/sys/net/ipv4/tcp_challenge_ack_limit (auto)
 - net.ipv4.tcp_pacing_ss_ratio | /proc/sys/net/ipv4/tcp_pacing_ss_ratio (auto)
 - net.ipv4.tcp_pacing_ca_ratio | /proc/sys/net/ipv4/tcp_pacing_ca_ratio (auto)
 - net.core.optmem_max | /proc/sys/net/core/optmem_max (auto)
@@ -89,6 +88,8 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 - kernel.hardlockup_panic | /proc/sys/kernel/hardlockup_panic (auto)
 - kernel.unknown_nmi_panic | /proc/sys/kernel/unknown_nmi_panic (auto)
 - kernel.io_uring_disabled (auto)
+- net.ipv4.vs.sync_qlen_max | /proc/sys/net/ipv4/vs/sync_qlen_max (auto)
 
 ## Bit Flip
-- net.ipv4.vs.sync_qlen_max | /proc/sys/net/ipv4/vs/sync_qlen_max
+- net.ipv4.tcp_challenge_ack_limit | /proc/sys/net/ipv4/tcp_challenge_ack_limit
+  note: Its global fixed limit of 100 challenge ACKs per second was the side channel behind CVE-2016-5696 (Cao et al., USENIX Security 2016), which let off-path attackers infer TCP sequence numbers and hijack connections; Linux then randomized the limit and raised the default to 1000.

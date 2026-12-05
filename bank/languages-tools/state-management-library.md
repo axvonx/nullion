@@ -44,7 +44,6 @@ id: state-management-library · domain: languages-tools · status: approved
 ## Heisenbug
 - Fulcro (auto)
 - Fluxxor (auto)
-- Flummox (auto)
 - Fluxible (auto)
 - Marty.js (auto)
 - Satcheljs (auto)
@@ -73,9 +72,11 @@ id: state-management-library · domain: languages-tools · status: approved
 - Constate (auto)
 - dva (auto)
 - Kea (auto)
+- concent (auto)
 
 ## Bit Flip
-- concent
+- Flummox
+  note: Flummox's author Andrew Clark deprecated his own Flux library in favour of Redux, which he helped shape and whose README credits him, and he later joined the React core team.
 
 ## Inbox
 - Svelte stores (suggested: npe)

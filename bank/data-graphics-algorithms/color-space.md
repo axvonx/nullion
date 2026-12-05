@@ -6,7 +6,7 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - RGB | RGB color | RGB color space | Red Green Blue (auto)
 - HSL | Hue Saturation Lightness | HLS | HSL color space (auto)
 - sRGB | standard RGB | IEC 61966-2-1 | sRGB color space (auto)
-- Grayscale | Greyscale | Gray | Grey (auto)
+- grayscale | Greyscale | Gray | Grey (auto)
 
 ## Null pointer exception
 - DCI-P3 | DCI-P3 color (auto)
@@ -52,7 +52,7 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - HWB | Hue Whiteness Blackness (auto)
 - Rec. 601 | BT.601 | ITU-R BT.601 | CCIR 601 (auto)
 - Rec. 2100 | BT.2100 | ITU-R BT.2100 (auto)
-- Linear RGB | RGB linear | Linear light RGB (auto)
+- linear RGB | RGB linear | Linear light RGB (auto)
 - scRGB | IEC 61966-2-2 (auto)
 - ACES | ACEScg | ACES AP1 | Academy Color Encoding System (auto)
 - Adobe Wide Gamut RGB | Adobe Wide Gamut (auto)
@@ -78,12 +78,13 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - ITU-R BT.470 | BT.470 | itur_bt_470 (auto)
 - HSI | Hue Saturation Intensity (auto)
 - Display P3 (auto)
-- CIE RGB | CIE 1931 RGB (auto)
 - CIE xyY | xyY | CIE xyY color | Yxy (auto)
 - Hunter Lab (auto)
 - P3-D65 (auto)
 - ICtCp (auto)
 - PAL/SECAM | pal_secam (auto)
+- IgPgTg (auto)
 
 ## Bit Flip
-- IgPgTg
+- CIE RGB | CIE 1931 RGB
+  note: The 1931 CIE RGB space, the root of nearly all colorimetry, was built from color-matching experiments by W. D. Wright and John Guild on just 17 observers (10 and 7).

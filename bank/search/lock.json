@@ -105,17 +105,17 @@
  "ROW SHARE lock": "PostgreSQL ROW SHARE lock",
  "SHARE ROW EXCLUSIVE lock": "PostgreSQL SHARE ROW EXCLUSIVE lock",
  "SHARE UPDATE EXCLUSIVE lock": "PostgreSQL SHARE UPDATE EXCLUSIVE lock",
- "Fair lock": "fair lock mutual exclusion",
+ "fair lock": "fair lock mutual exclusion",
  "Eisenberg & McGuire algorithm": "Eisenberg McGuire mutual exclusion algorithm",
- "Locks with ordered sharing": "Locks with ordered sharing concurrency lock",
+ "locks with ordered sharing": "Locks with ordered sharing concurrency lock",
  "Maekawa's algorithm": "Maekawa's algorithm distributed mutual exclusion quorum",
  "Naimi–Trehel algorithm": "Naimi Trehel distributed mutual exclusion algorithm",
  "Szymański's algorithm": "Szymanski's mutual exclusion algorithm",
  "Raymond's algorithm": "Raymond's tree-based distributed mutual exclusion algorithm",
- "Priority ceiling protocol": "Priority ceiling protocol real-time scheduling lock",
- "Priority inheritance": "Priority inheritance protocol real-time scheduling",
+ "priority ceiling protocol": "Priority ceiling protocol real-time scheduling lock",
  "Lamport's distributed mutual exclusion algorithm": "Lamport distributed mutual exclusion algorithm logical clocks",
- "Multiple granularity locking": "Multiple granularity locking database hierarchy intention locks",
+ "multiple granularity locking": "Multiple granularity locking database hierarchy intention locks",
  "room synchronization": "room synchronization mutual exclusion concurrency",
- "fissile lock": "fissile lock NUMA"
+ "fissile lock": "fissile lock NUMA",
+ "priority inheritance": "Priority inheritance protocol real-time scheduling"
 }

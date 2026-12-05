@@ -203,6 +203,7 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Cooper Black (auto)
 - Sudo (auto)
 - Dante | Dante (typeface) (auto)
+- Wingdings 2 (auto)
 
 ## Heisenbug
 - Annotation Mono (auto)
@@ -2758,4 +2759,3 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - City | City (typeface) (suggested: heisenbug)
 - Bell (suggested: heisenbug)
 - Px437 (suggested: heisenbug)
-- Wingdings 2 (suggested: race)

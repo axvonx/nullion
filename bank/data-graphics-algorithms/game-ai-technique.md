@@ -29,19 +29,23 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - influence maps (auto)
 - deep Q-network | DQN (auto)
 - AI Director (auto)
-- Hierarchical Pathfinding A* | HPA* (auto)
+- hierarchical pathfinding A* | HPA* (auto)
 - sense-think-act loop (auto)
 - dynamic difficulty adjustment | DDA (auto)
 - alpha-beta pruning | alpha-beta | Alpha–beta pruning | αβ pruning | AB pruning (auto)
 - Monte Carlo tree search | MCTS (auto)
 - AlphaZero (auto)
 - wander behaviour (auto)
+- genetic algorithm (auto)
+- neural network (auto)
 
 ## Memory leak
 - negamax (auto)
 - bitboard (auto)
 - Rete | Rete algorithm (auto)
 - Recast/Detour | Recast Navigation (auto)
+- fuzzy logic (auto)
+- temporal difference learning (auto)
 
 ## Race condition
 - PettingZoo (auto)
@@ -49,6 +53,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Proximal Policy Optimization | proximal policy optimisation | PPO (auto)
 - CMA-ES | Covariance Matrix Adaptation Evolution Strategy (auto)
 - Deep Deterministic Policy Gradient | DDPG (auto)
+- pushdown automaton (auto)
 
 ## Heisenbug
 - B* (auto)
@@ -95,7 +100,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - evolution strategies (auto)
 - hierarchical reinforcement learning | HRL (auto)
 - SARSA | State-Action-Reward-State-Action (auto)
-- Upper Confidence Bounds for Trees | UCT | Upper Confidence Bound applied to Trees (auto)
+- upper confidence bounds for trees | UCT | Upper Confidence Bound applied to Trees (auto)
 - subsumption architecture (auto)
 - OpenAI Gym-style environments (auto)
 - behavior selection algorithm | behaviour selection algorithm (auto)
@@ -107,25 +112,14 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - proof-number search | PNS
 
 ## Inbox
-- breadth-first search (suggested: leak)
-- depth-first search (suggested: leak)
-- pushdown automaton (suggested: race)
 - expert system (suggested: leak)
-- fuzzy logic (suggested: leak)
 - Bayesian network (suggested: race)
-- hidden Markov model (suggested: race)
 - Markov decision process (suggested: race)
 - POMDP (partially observable Markov decision process) | POMDP (suggested: heisenbug)
-- neural network (suggested: npe)
-- genetic algorithm (suggested: npe)
 - deep reinforcement learning (suggested: npe)
-- temporal difference learning (suggested: leak)
-- policy gradient (suggested: race)
 - actor-critic (suggested: race)
 - inverse reinforcement learning (suggested: race)
-- trust region policy optimization (suggested: heisenbug)
 - AlphaStar league training (suggested: heisenbug)
 - genetic programming (suggested: leak)
 - particle filter (suggested: heisenbug)
-- Kalman filter (suggested: heisenbug)
 - OpenAI Gym (suggested: heisenbug)

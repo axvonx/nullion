@@ -4,7 +4,7 @@
  "SIGTERM": "SIGTERM Unix signal terminate",
  "SIGKILL": "SIGKILL Unix signal kill",
  "SIGABRT": "SIGABRT Unix signal abort",
- "SIGINFO": "SIGINFO Unix signal BSD status request",
+ "SIGSTKFLT": "SIGSTKFLT Unix signal Linux coprocessor stack fault",
  "SIGALRM": "SIGALRM Unix signal alarm clock",
  "SIGCHLD": "SIGCHLD Unix signal child process status",
  "SIGFPE": "SIGFPE Unix signal floating-point exception",
@@ -36,7 +36,6 @@
  "SIGKAP": "SIGKAP Unix signal keep alive",
  "SIGGRANT": "SIGGRANT Unix signal HFT grant monitor",
  "SIGEMT": "SIGEMT Unix signal emulator trap",
- "SIGSTKFLT": "SIGSTKFLT Unix signal Linux coprocessor stack fault",
  "SIGIO": "SIGIO Unix signal asynchronous I/O",
  "SIGPROF": "SIGPROF Unix signal profiling timer",
  "SIGSYS": "SIGSYS Unix signal bad system call",
@@ -50,9 +49,10 @@
  "SIGPWR": "SIGPWR Unix signal power failure",
  "SIGRTMAX": "SIGRTMAX Unix signal real-time maximum",
  "SIGRTMIN": "SIGRTMIN Unix signal real-time minimum",
- "SIGDANGER": "SIGDANGER Unix signal AIX paging space",
  "SIGVIRT": "SIGVIRT Unix signal AIX virtual timer",
  "SIGMSG": "SIGMSG Unix signal STREAMS message",
  "SIGSAK": "SIGSAK Unix signal secure attention key",
- "SIGLWP": "SIGLWP Unix signal Solaris lightweight process"
+ "SIGINFO": "SIGINFO Unix signal BSD status request",
+ "SIGLWP": "SIGLWP Unix signal Solaris lightweight process",
+ "SIGDANGER": "SIGDANGER Unix signal AIX paging space"
 }

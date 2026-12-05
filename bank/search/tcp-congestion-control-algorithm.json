@@ -1,6 +1,6 @@
 {
  "Reno": "TCP Reno congestion control algorithm",
- "Additive increase/multiplicative decrease": "AIMD additive increase multiplicative decrease TCP congestion control",
+ "additive increase/multiplicative decrease": "AIMD additive increase multiplicative decrease TCP congestion control",
  "BBR": "BBR congestion control algorithm TCP",
  "TCP Tahoe": "TCP Tahoe congestion control algorithm",
  "NewReno": "TCP NewReno congestion control algorithm",
@@ -13,7 +13,6 @@
  "CHD": "CHD TCP delay-based congestion control algorithm",
  "Compound TCP": "Compound TCP congestion control algorithm",
  "TCP Westwood+": "TCP Westwood+ congestion control algorithm",
- "LEDBAT": "LEDBAT low extra delay background transport congestion control",
  "BBRv2": "BBRv2 congestion control algorithm TCP",
  "BBRv3": "BBRv3 congestion control algorithm TCP",
  "Copa": "Copa delay-based TCP congestion control algorithm",
@@ -35,10 +34,11 @@
  "Elastic-TCP": "Elastic-TCP congestion control algorithm high bandwidth",
  "Agile-TCP": "Agile-TCP congestion control algorithm",
  "TCP Vegas": "TCP Vegas congestion control algorithm",
- "Binomial congestion control": "Binomial congestion control TCP",
+ "binomial congestion control": "Binomial congestion control TCP",
  "GAIMD": "GAIMD Generalized AIMD TCP congestion control",
  "TCP Jersey": "TCP Jersey congestion control algorithm wireless",
  "TCP Prague": "TCP Prague ECN congestion control",
  "Agile-SD": "Agile-SD TCP congestion control algorithm",
- "CDG": "CDG CAIA delay-gradient TCP congestion control algorithm"
+ "CDG": "CDG CAIA delay-gradient TCP congestion control algorithm",
+ "LEDBAT": "LEDBAT low extra delay background transport congestion control"
 }

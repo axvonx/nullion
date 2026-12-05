@@ -3,14 +3,14 @@ id: assistive-technology · domain: everyday-computing · status: approved
 > Any assistive or accessibility technology, product or feature (screen reader, JAWS, NVDA, braille display, Sticky Keys, switch access); general input devices are out.
 
 ## Off-by-one
-- Screen reader (auto)
+- screen reader (auto)
 - JAWS | JAWS (screen reader) | Job Access With Speech | Jaws for Windows (auto)
 - Voice Control (auto)
 
 ## Null pointer exception
 - NVDA | NonVisual Desktop Access | NV Access (auto)
 - Narrator | Narrator (Windows) | Windows Narrator (auto)
-- Screen magnifier | Video magnifier (auto)
+- screen magnifier | Video magnifier (auto)
 - Dragon NaturallySpeaking | Dragon | DNS (auto)
 - Windows Magnifier | Magnifier | Microsoft Magnifier (auto)
 - macOS Zoom | Mac Zoom | Screen Zoom (auto)
@@ -21,10 +21,10 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - ZoomText | ZoomText Magnifier | ZoomText Fusion (auto)
 - TalkBack | Android TalkBack | Google TalkBack (auto)
 - Mouse Keys (auto)
-- Refreshable braille display | Braille display | Refreshable Braille (auto)
-- Speech-generating device | SGD | Voice output communication aid | VOCA (auto)
+- refreshable braille display | Braille display | Refreshable Braille (auto)
+- speech-generating device | SGD | Voice output communication aid | VOCA (auto)
 - Voice Access | Android Voice Access (auto)
-- Braille embosser (auto)
+- braille embosser (auto)
 - Color Filters | Colour Filters (auto)
 - Accessibility Keyboard (auto)
 - Ease of Access | Easy Access (auto)
@@ -47,7 +47,6 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Slow Keys (auto)
 - K-NFB Reader (auto)
 - Optacon (auto)
-- Optophone (auto)
 - Kurzweil 1000 | K1000 (auto)
 - Dolphin SuperNova (auto)
 - Braigo (auto)
@@ -67,7 +66,7 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Albatross (auto)
 - RoboBraille (auto)
 - Dasher | Dasher (software) (auto)
-- Remote infrared audible signage | RIAS (auto)
+- remote infrared audible signage | RIAS (auto)
 - Vinux (auto)
 - Fenrir (auto)
 - Screen Reader/2 | SR/2 (auto)
@@ -96,7 +95,7 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Braille Sense (auto)
 - DotPad (auto)
 - DECtalk (auto)
-- Sip-and-puff | Sip n puff (auto)
+- sip-and-puff | Sip n puff (auto)
 - Kurzweil 3000 | K3000 (auto)
 - System Access (auto)
 - Voice Dream Reader (auto)
@@ -110,9 +109,11 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Grid 3 (auto)
 - LAMP Words for Life (auto)
 - Tobii Communicator (auto)
+- Gnopernicus (auto)
 
 ## Bit Flip
-- Gnopernicus
+- Optophone
+  note: Invented by Edmund Fournier d'Albe in 1913, the optophone scanned printed text and turned the letters into musical tones that a blind reader learned to recognise, making it one of the first reading machines for the blind.
 
 ## Inbox
 - IBM ViaVoice (suggested: heisenbug)

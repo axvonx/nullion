@@ -76,7 +76,6 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - kondo | clj-kondo (auto)
 
 ## Heisenbug
-- Astrée | Astree (auto)
 - CPAchecker (auto)
 - Polyspace | MathWorks Polyspace (auto)
 - BLAST | BLAST model checker (auto)
@@ -126,6 +125,8 @@ id: static-analysis-tool · domain: languages-tools · status: approved
 - SPARK (auto)
 - GCC -fanalyzer (auto)
 - ThreadSafe (auto)
+- Fluctuat (auto)
 
 ## Bit Flip
-- Fluctuat
+- Astrée | Astree
+  note: In 2003 Astrée proved the absence of run-time errors in the primary fly-by-wire flight control software of the Airbus A340, and later did the same for the A380.

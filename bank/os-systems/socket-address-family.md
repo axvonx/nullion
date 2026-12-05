@@ -47,7 +47,6 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_IMPLINK | PF_IMPLINK (auto)
 - AF_LAT | PF_LAT | Local Area Transport (auto)
 - AF_DLI | PF_DLI (auto)
-- AF_CHAOS | PF_CHAOS | CHAOSnet (auto)
 - AF_ASH (auto)
 - AF_PACKET | packet family | PF_PACKET | Linux packet (auto)
 - AF_KEY | pfkeyv2 | PF_KEY (auto)
@@ -74,9 +73,11 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_PPPOX | PF_PPPOX | PPPoX (auto)
 - AF_ATM | PF_ATM (auto)
 - AF_NETGRAPH | PF_NETGRAPH | Netgraph (auto)
+- AF_QIPCRTR | qrtr | PF_QIPCRTR (auto)
 
 ## Bit Flip
-- AF_QIPCRTR | qrtr | PF_QIPCRTR
+- AF_CHAOS | PF_CHAOS | CHAOSnet
+  note: AF_CHAOS is the 4.2BSD family for Chaosnet, MIT's Lisp Machine network, and Chaosnet still survives as the DNS 'CH' class used by queries such as 'dig CH TXT version.bind'.
 
 ## Inbox
 - AF_MPLS (suggested: heisenbug)

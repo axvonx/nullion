@@ -40,7 +40,6 @@ id: elf-section · domain: os-systems · status: approved
 - .linker-options (auto)
 - .init.data (auto)
 - .BTF_ids (auto)
-- .tm_clone_table (auto)
 - __ksymtab (auto)
 - __ex_table | exception table (auto)
 - .modinfo (auto)
@@ -80,6 +79,8 @@ id: elf-section · domain: os-systems · status: approved
 - .gnu_debuglink (auto)
 - .BTF | btf (auto)
 - __param (auto)
+- .deplibs (auto)
 
 ## Bit Flip
-- .deplibs
+- .tm_clone_table
+  note: GCC's crtstuff startup code adds deregister_tm_clones and register_tm_clones, which manage the .tm_clone_table for GCC's rarely used -fgnu-tm transactional-memory support, so these functions appear in the disassembly of almost every GCC-built Linux executable.

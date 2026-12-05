@@ -11,8 +11,8 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 ## Null pointer exception
 - MRU | Most Recently Used (auto)
 - LFU | Least Frequently Used (auto)
-- Random replacement | random eviction | random (auto)
-- Second chance | second chance algorithm (auto)
+- random replacement | random eviction | random (auto)
+- second chance | second chance algorithm (auto)
 - CLOCK | clock algorithm | clock replacement (auto)
 - NRU | Not Recently Used (auto)
 - LFRU | Least Frequently Recently Used (auto)
@@ -47,9 +47,8 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - GD* (auto)
 - LRU-MIN (auto)
 - AdaptSize (auto)
-- 2Q | Two-Queue | 2-queue (auto)
 - SLRU | Segmented LRU | segmented least recently used (auto)
-- Tree-PLRU | Tree pseudo-LRU | pseudo-LRU (auto)
+- tree-PLRU | Tree pseudo-LRU | pseudo-LRU (auto)
 - LRU-K (auto)
 - CLOCK-Pro (auto)
 - TinyLFU (auto)
@@ -59,18 +58,20 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - LRFU (auto)
 - MQ | Multi-Queue (auto)
 - MGLRU | Multi-Gen LRU (auto)
-- Bit-PLRU (auto)
+- bit-PLRU (auto)
 - LFU-DA (auto)
-- Segmented FIFO (auto)
+- segmented FIFO (auto)
 - RRIP | Re-Reference Interval Prediction (auto)
 - DIP | Dynamic Insertion Policy (auto)
 - SIZE (auto)
 - W-TinyLFU | Window TinyLFU (auto)
 - LIRS | Low Inter-reference Recency Set (auto)
 - ARC | Adaptive Replacement Cache | adaptive replacement (auto)
+- LeCaR (auto)
 
 ## Bit Flip
-- LeCaR
+- 2Q | Two-Queue | 2-queue
+  note: PostgreSQL 8.0.2 replaced its ARC buffer replacement with 2Q because IBM held a patent on ARC, and 8.1 then moved to clock sweep.
 
 ## Inbox
 - LIFO (suggested: leak)

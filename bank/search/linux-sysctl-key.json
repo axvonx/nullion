@@ -27,7 +27,6 @@
  "vm.min_free_kbytes": "Linux sysctl vm.min_free_kbytes",
  "net.core.default_qdisc": "Linux sysctl net.core.default_qdisc queueing discipline",
  "fs.nr_open": "Linux sysctl fs.nr_open",
- "kernel.io_uring_disabled": "Linux sysctl kernel.io_uring_disabled io_uring",
  "kernel.ctrl-alt-del": "Linux kernel sysctl ctrl-alt-del key",
  "kernel.hung_task_panic": "Linux sysctl kernel.hung_task_panic",
  "kernel.softlockup_panic": "Linux sysctl kernel.softlockup_panic soft lockup",
@@ -35,7 +34,6 @@
  "vm.min_unmapped_ratio": "Linux sysctl vm.min_unmapped_ratio",
  "vm.min_slab_ratio": "Linux sysctl vm.min_slab_ratio",
  "vm.lowmem_reserve_ratio": "Linux sysctl vm.lowmem_reserve_ratio",
- "net.ipv4.tcp_challenge_ack_limit": "Linux sysctl net.ipv4.tcp_challenge_ack_limit",
  "net.ipv4.tcp_pacing_ss_ratio": "Linux sysctl net.ipv4.tcp_pacing_ss_ratio TCP pacing",
  "net.ipv4.tcp_pacing_ca_ratio": "Linux sysctl net.ipv4.tcp_pacing_ca_ratio TCP pacing",
  "net.core.optmem_max": "Linux sysctl net.core.optmem_max socket option memory",
@@ -79,5 +77,7 @@
  "net.core.bpf_jit_enable": "Linux sysctl net.core.bpf_jit_enable BPF JIT",
  "kernel.hardlockup_panic": "Linux sysctl kernel.hardlockup_panic hard lockup",
  "kernel.unknown_nmi_panic": "Linux sysctl kernel.unknown_nmi_panic NMI",
- "net.ipv4.vs.sync_qlen_max": "Linux sysctl net.ipv4.vs.sync_qlen_max IPVS"
+ "kernel.io_uring_disabled": "Linux sysctl kernel.io_uring_disabled io_uring",
+ "net.ipv4.vs.sync_qlen_max": "Linux sysctl net.ipv4.vs.sync_qlen_max IPVS",
+ "net.ipv4.tcp_challenge_ack_limit": "Linux sysctl net.ipv4.tcp_challenge_ack_limit"
 }

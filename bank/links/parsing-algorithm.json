@@ -1,11 +1,7 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/Parsing",
  "answers": {
-  "Augmented transition network parsing": "https://en.wikipedia.org/wiki/Augmented_transition_network",
   "CYK algorithm": "https://en.wikipedia.org/wiki/CYK_algorithm",
-  "Canonical LR parser": "https://en.wikipedia.org/wiki/LR_parser",
-  "Canonical LR(1) parsing": "https://en.wikipedia.org/wiki/LR_parser",
-  "Chart parser": "https://en.wikipedia.org/wiki/Chart_parser",
   "Earley parser": "https://en.wikipedia.org/wiki/Earley_parser",
   "GLR parser": "https://en.wikipedia.org/wiki/GLR_parser",
   "Kasami's algorithm": "https://en.wikipedia.org/wiki/CYK_algorithm",
@@ -15,13 +11,17 @@
   "LR parser": "https://en.wikipedia.org/wiki/LR_parser",
   "LR(0) parsing": "https://en.wikipedia.org/wiki/LR_parser",
   "LR(k) parsing": "https://en.wikipedia.org/wiki/LR_parser",
-  "Operator-precedence parser": "https://en.wikipedia.org/wiki/Operator-precedence_parser",
   "PEG parsing": "https://en.wikipedia.org/wiki/Parsing_expression_grammar",
-  "Packrat parser": "https://en.wikipedia.org/wiki/Packrat_parser",
   "Pratt parsing": "https://en.wikipedia.org/wiki/Pratt_parser",
-  "Recursive descent parser": "https://en.wikipedia.org/wiki/Recursive_descent_parser",
-  "Shunting yard algorithm": "https://en.wikipedia.org/wiki/Shunting_yard_algorithm",
-  "Simple LR parser": "https://en.wikipedia.org/wiki/LR_parser",
-  "Simple precedence parsing": "https://en.wikipedia.org/wiki/Operator-precedence_parser"
+  "recursive descent parser": "https://en.wikipedia.org/wiki/Recursive_descent_parser",
+  "simple LR parser": "https://en.wikipedia.org/wiki/LR_parser",
+  "operator-precedence parser": "https://en.wikipedia.org/wiki/Operator-precedence_parser",
+  "shunting yard algorithm": "https://en.wikipedia.org/wiki/Shunting_yard_algorithm",
+  "augmented transition network parsing": "https://en.wikipedia.org/wiki/Augmented_transition_network",
+  "canonical LR parser": "https://en.wikipedia.org/wiki/LR_parser",
+  "canonical LR(1) parsing": "https://en.wikipedia.org/wiki/LR_parser",
+  "simple precedence parsing": "https://en.wikipedia.org/wiki/Operator-precedence_parser",
+  "chart parser": "https://en.wikipedia.org/wiki/Chart_parser",
+  "packrat parser": "https://en.wikipedia.org/wiki/Packrat_parser"
  }
 }

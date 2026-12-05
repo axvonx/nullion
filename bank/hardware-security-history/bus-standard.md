@@ -85,7 +85,6 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - AHB | AMBA AHB | Advanced High-performance Bus (auto)
 - SDIO (auto)
 - AMBA | Advanced Microcontroller Bus Architecture (auto)
-- Greybus (auto)
 - VMEbus | VME | VERSAmodule Eurocard bus (auto)
 - NuBus | Apple NuBus (auto)
 - Zorro (auto)
@@ -93,6 +92,8 @@ id: bus-standard · domain: hardware-security-history · status: approved
 - ADB | Apple Desktop Bus | Apple ADB (auto)
 - LPC | Low Pin Count (auto)
 - DIO (auto)
+- IPMB (auto)
 
 ## Bit Flip
-- IPMB
+- Greybus
+  note: Greybus was built as the module bus for Google's Project Ara modular phone; it was merged into the Linux kernel (4.9, 2016) the same year Google cancelled Ara, so the bus outlived the phone it was made for.

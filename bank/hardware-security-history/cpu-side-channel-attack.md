@@ -10,8 +10,8 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 ## Null pointer exception
 - Flush+Reload | Flush and Reload (auto)
 - Rowhammer (auto)
-- Timing attack | cache timing attack (auto)
-- Power analysis | DPA | differential power analysis | SPA (auto)
+- timing attack | cache timing attack (auto)
+- power analysis | DPA | differential power analysis | SPA (auto)
 - ZombieLoad (auto)
 - Spectre v1 (auto)
 - Spectre v2 (auto)
@@ -33,8 +33,8 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - SpectrePrime (auto)
 - Prime+Probe | Prime and Probe (auto)
 - Plundervolt (auto)
-- Acoustic cryptanalysis | acoustic side-channel (auto)
-- Electromagnetic attack | EM side-channel | TEMPEST (auto)
+- acoustic cryptanalysis | acoustic side-channel (auto)
+- electromagnetic attack | EM side-channel | TEMPEST (auto)
 - GhostRace (auto)
 - Gather Data Sampling | Downfall | GDS (auto)
 - TSX Async Abort | TAA | TSX Asynchronous Abort (auto)
@@ -56,12 +56,11 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Hertzbleed (auto)
 - Zenbleed (auto)
 - GoFetch (auto)
-- NetSpectre (auto)
 - TLBleed (auto)
 - PLATYPUS (auto)
 - Spectre v4 | Speculative store bypass | SSB (auto)
 - Branch target injection | BTI (auto)
-- Bounds check bypass | BCB (auto)
+- bounds check bypass | BCB (auto)
 - Microarchitectural Data Sampling | MDS (auto)
 - Spoiler (auto)
 - cross-thread-rsb | Cross-thread Return Address Predictions (auto)
@@ -78,10 +77,12 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - PortSmash (auto)
 - PACMAN (auto)
 - Special Register Buffer Data Sampling | SRBDS | CrossTalk (auto)
+- Collide+Power (auto)
+  note: Leaks secrets across cores by measuring power-draw differences when cache lines collide.
 
 ## Bit Flip
-- Collide+Power
-  note: Leaks secrets across cores by measuring power-draw differences when cache lines collide.
+- NetSpectre
+  note: NetSpectre (Schwarz et al., 2018) was a fully remote Spectre attack over the network, with no attacker code on the victim, leaking about 15 bits per hour through a cache channel and about 60 bits per hour through an AVX-timing channel.
 
 ## Inbox
 - Meltdown-PK and Meltdown-BND (suggested: leak)

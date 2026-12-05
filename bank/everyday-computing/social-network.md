@@ -26,7 +26,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Friendster | Friendster.com (auto)
 - Foursquare | foursquare.com (auto)
 - Nextdoor | nextdoor.com (auto)
-- Geocities (auto)
+- GeoCities (auto)
 - Classmates.com | Classmates (auto)
 - LiveJournal | LiveJournal.com (auto)
 - VK | VKontakte | VK (service) | VKontakte.ru (auto)
@@ -62,6 +62,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Triller (auto)
 - Amino | Amino (app) (auto)
 - Habbo | Habbo Hotel (auto)
+- SoundCloud (auto)
 
 ## Race condition
 - Plaxo (auto)
@@ -172,7 +173,6 @@ id: social-network · domain: everyday-computing · status: approved
 - MiGente (auto)
 - Identi.ca (auto)
 - Kaixin001 | Kaixin (auto)
-- theglobe.com (auto)
 - Netlog (auto)
 - Renren | Renren.com | Xiaonei (auto)
 - Mixi | Mixi.jp (auto)
@@ -218,10 +218,11 @@ id: social-network · domain: everyday-computing · status: approved
 - 500px (auto)
 - Spaces | Spaces (social network) (auto)
 - Xfire (auto)
+- Plazes (auto)
 
 ## Bit Flip
-- Plazes
+- theglobe.com
+  note: At its November 1998 IPO, theglobe.com's shares were priced at $9 and closed the first day near $63.50, a record first-day gain of about 606% at the time; the stock was delisted from Nasdaq in 2001, making it a textbook symbol of the dot-com bubble.
 
 ## Inbox
 - Photobucket (suggested: heisenbug)
-- SoundCloud (suggested: leak)

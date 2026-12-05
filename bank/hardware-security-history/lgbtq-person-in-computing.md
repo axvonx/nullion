@@ -22,11 +22,12 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Ian Coldwater (auto)
 - Mary Ann Horton (auto)
 - Danielle Bunten Berry | Dani Bunten Berry | Dani Bunten | Danielle Bunten (auto)
-- Rebecca Heineman (auto)
 - Tim Gill (auto)
+- Emma Haruka Iwao (auto)
 
 ## Bit Flip
-- Emma Haruka Iwao
+- Rebecca Heineman
+  note: Rebecca Heineman won the 1980 Atari National Space Invaders Championship, widely cited as the first national video game tournament, and went on to co-found Interplay.
 
 ## Inbox
 - Zoe Quinn (suggested: race)

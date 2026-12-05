@@ -41,6 +41,7 @@ id: web-browser · domain: everyday-computing · status: approved
 - Nyxt (auto)
 - Comet (auto)
 - Iceweasel (auto)
+- Opera GX (auto)
 
 ## Race condition
 - NetSurf (auto)
@@ -63,6 +64,8 @@ id: web-browser · domain: everyday-computing · status: approved
 - Amazon Silk (auto)
 - WorldWideWeb (auto)
 - Mullvad Browser (auto)
+- Spyglass Mosaic (auto)
+- Vanadium (auto)
 
 ## Heisenbug
 - ViolaWWW (auto)
@@ -112,7 +115,7 @@ id: web-browser · domain: everyday-computing · status: approved
 - Bolt | Bolt (web browser) | Fulguris | Fulguris Web Browser (auto)
 - Mercury Browser (auto)
 - Iris Browser (auto)
-- ICab (auto)
+- iCab (auto)
 - OmniWeb (auto)
 - Cliqz (auto)
 - Puffin Browser (auto)
@@ -126,7 +129,7 @@ id: web-browser · domain: everyday-computing · status: approved
 - Dolphin Anty (auto)
 - Ceno Browser (auto)
 - K-Meleon (auto)
-- Eww | Emacs Web Wowser (auto)
+- EWW | Emacs Web Wowser (auto)
 - GreenBrowser (auto)
 - Mozilla Application Suite | Mozilla Suite (auto)
 - Avast Secure Browser | Avast Browser (auto)
@@ -147,7 +150,4 @@ id: web-browser · domain: everyday-computing · status: approved
 ## Inbox
 - LibreLynx Lite (suggested: heisenbug)
 - Edbrowse (suggested: race)
-- Spyglass Mosaic (suggested: race)
-- Vanadium (suggested: race)
-- Opera GX (suggested: leak)
 - Gosub (suggested: race)

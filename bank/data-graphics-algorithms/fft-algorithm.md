@@ -16,8 +16,7 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Heisenbug
 - Bailey's FFT algorithm | four-step FFT | Bailey's FFT (auto)
-- Irrational base discrete weighted transform | IBDWT (auto)
-- Sliding DFT | SDFT (auto)
+- sliding DFT | SDFT (auto)
 - decimation-in-frequency FFT | DIF FFT (auto)
 - radix-16 FFT (auto)
 - Duhamel-Hollmann algorithm (auto)
@@ -66,6 +65,8 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - Schönhage-Strassen (auto)
 - split-radix FFT | Split-radix FFT algorithm (auto)
 - Schönhage-Strassen transform (auto)
+- cyclotomic fast Fourier transform (auto)
 
 ## Bit Flip
-- Cyclotomic fast Fourier transform
+- irrational base discrete weighted transform | IBDWT
+  note: Crandall and Fagin's 1994 IBDWT does multiplication modulo a Mersenne number without zero-padding, and it is the FFT at the heart of GIMPS's Prime95, which has found every record Mersenne prime since 1996.

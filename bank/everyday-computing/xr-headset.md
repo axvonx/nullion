@@ -40,7 +40,6 @@ id: xr-headset · domain: everyday-computing · status: approved
 - Google Daydream | Daydream View | Daydream (auto)
 - Bigscreen Beyond | Beyond (auto)
 - Huawei VR Glass (auto)
-- Sega VR (auto)
 - Virtuality | Virtuality (product) | Virtuality VR (auto)
 - Ivan Sutherland's head-mounted 3D display | Sword of Damocles (auto)
 - Nintendo Labo VR | Nintendo Labo | Labo VR (auto)
@@ -63,9 +62,11 @@ id: xr-headset · domain: everyday-computing · status: approved
 - VPL EyePhone | EyePhone (auto)
 - EyeTap (auto)
 - Lenovo Mirage | Mirage Solo | Lenovo Mirage Solo (auto)
+- Q-Warrior | BAE Q-Warrior (auto)
 
 ## Bit Flip
-- Q-Warrior | BAE Q-Warrior
+- Sega VR
+  note: Sega announced a VR headset for the Mega Drive/Genesis in 1993 but never released it. Sega publicly claimed the experience was 'too realistic' and players might hurt themselves, while testers reportedly suffered headaches and motion sickness.
 
 ## Inbox
 - Pimax 8K (suggested: race)

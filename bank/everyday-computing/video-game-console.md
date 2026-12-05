@@ -82,7 +82,7 @@ id: video-game-console · domain: everyday-computing · status: approved
 - Game.com | Tiger Game.com (auto)
 - Genesis Nomad | Nomad (auto)
 - Gizmondo (auto)
-- IQue Player | iQue (auto)
+- iQue Player | iQue (auto)
 - Microvision (auto)
 - Nvidia Shield Portable (auto)
 - TurboGrafx-16 Mini (auto)

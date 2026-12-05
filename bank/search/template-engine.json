@@ -14,7 +14,7 @@
  "Blade": "Laravel Blade template engine",
  "Dust": "Dust.js template engine",
  "eco": "eco CoffeeScript embedded template engine",
- "ERuby": "ERuby Ruby template engine",
+ "eRuby": "ERuby Ruby template engine",
  "Inja": "Inja C++ template engine",
  "Lustache": "Lustache Lua Mustache template engine",
  "Smarty": "Smarty PHP template engine",
@@ -28,6 +28,7 @@
  "Text::Template": "Text::Template Perl module",
  "Genshi": "Genshi Python template engine Edgewall",
  "Closure Templates": "Closure Templates Soy Google template engine",
+ "Emblem.js": "Emblem.js template engine",
  "MiniJinja": "MiniJinja Rust Jinja template engine",
  "Jakarta Server Pages": "Jakarta Server Pages JSP template",
  "Pystache": "Pystache Python Mustache template engine",
@@ -66,6 +67,5 @@
  "Chameleon": "Chameleon Python template engine Zope",
  "Plates": "Plates PHP template engine",
  "Squirrelly": "Squirrelly JavaScript template engine",
- "Emblem.js": "Emblem.js template engine",
  "WebMacro": "WebMacro Java template engine"
 }

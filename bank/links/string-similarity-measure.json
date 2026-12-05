@@ -2,7 +2,6 @@
  "prompt": "https://en.wikipedia.org/wiki/String_metric",
  "answers": {
   "Bray-Curtis dissimilarity": "https://en.wikipedia.org/wiki/Bray%E2%80%93Curtis_dissimilarity",
-  "Cosine similarity": "https://en.wikipedia.org/wiki/Cosine_similarity",
   "Damerau-Levenshtein distance": "https://en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance",
   "Hamming distance": "https://en.wikipedia.org/wiki/Hamming_distance",
   "Jaccard index": "https://en.wikipedia.org/wiki/Jaccard_index",
@@ -11,17 +10,18 @@
   "LCSseq": "https://en.wikipedia.org/wiki/Longest_common_subsequence",
   "Lee distance": "https://en.wikipedia.org/wiki/Lee_distance",
   "Levenshtein distance": "https://en.wikipedia.org/wiki/Levenshtein_distance",
-  "Longest common substring": "https://en.wikipedia.org/wiki/Longest_common_substring_problem",
-  "Mismatch kernel": "https://en.wikipedia.org/wiki/String_kernel",
   "Needleman-Wunsch": "https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm",
-  "Normalized compression distance": "https://en.wikipedia.org/wiki/Normalized_compression_distance",
-  "Optimal string alignment distance": "https://en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance",
-  "Overlap coefficient": "https://en.wikipedia.org/wiki/Overlap_coefficient",
   "Ratcliff/Obershelp": "https://en.wikipedia.org/wiki/Gestalt_pattern_matching",
   "Smith-Waterman": "https://en.wikipedia.org/wiki/Smith%E2%80%93Waterman_algorithm",
   "Sorensen-Dice coefficient": "https://en.wikipedia.org/wiki/S%C3%B8rensen%E2%80%93Dice_coefficient",
-  "Spectrum kernel": "https://en.wikipedia.org/wiki/String_kernel",
-  "String subsequence kernel": "https://en.wikipedia.org/wiki/String_kernel",
-  "Tversky index": "https://en.wikipedia.org/wiki/Tversky_index"
+  "Tversky index": "https://en.wikipedia.org/wiki/Tversky_index",
+  "cosine similarity": "https://en.wikipedia.org/wiki/Cosine_similarity",
+  "mismatch kernel": "https://en.wikipedia.org/wiki/String_kernel",
+  "overlap coefficient": "https://en.wikipedia.org/wiki/Overlap_coefficient",
+  "longest common substring": "https://en.wikipedia.org/wiki/Longest_common_substring_problem",
+  "optimal string alignment distance": "https://en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein_distance",
+  "spectrum kernel": "https://en.wikipedia.org/wiki/String_kernel",
+  "string subsequence kernel": "https://en.wikipedia.org/wiki/String_kernel",
+  "normalized compression distance": "https://en.wikipedia.org/wiki/Normalized_compression_distance"
  }
 }

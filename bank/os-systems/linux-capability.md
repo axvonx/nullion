@@ -44,13 +44,14 @@ id: linux-capability · domain: os-systems · status: approved
 - CAP_MAC_ADMIN | MAC_ADMIN (auto)
 - CAP_SYS_PACCT | SYS_PACCT (auto)
 - CAP_SYS_TIME | SYS_TIME (auto)
-- CAP_DAC_READ_SEARCH | DAC_READ_SEARCH (auto)
 - CAP_FOWNER | FOWNER (auto)
 - CAP_SYS_RESOURCE | SYS_RESOURCE (auto)
 - CAP_WAKE_ALARM | WAKE_ALARM (auto)
 - CAP_BPF (auto)
 - CAP_PERFMON (auto)
 - CAP_SYS_RAWIO (auto)
+- CAP_AUDIT_READ (auto)
 
 ## Bit Flip
-- CAP_AUDIT_READ
+- CAP_DAC_READ_SEARCH | DAC_READ_SEARCH
+  note: In 2014 Sebastian Krahmer's 'shocker' exploit used CAP_DAC_READ_SEARCH and open_by_handle_at() to escape a Docker container and read the host's /etc/shadow, and Docker then dropped it from its default capabilities.

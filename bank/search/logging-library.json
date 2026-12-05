@@ -51,7 +51,6 @@
  "go-kit/log": "go-kit log Go logging package",
  "seelog": "seelog Go logging library",
  "hclog": "hclog Go logging library HashiCorp",
- "NanoLog": "NanoLog C++ nanosecond logging library",
  "quill": "quill C++ logging library",
  "g3log": "g3log C++ logging library",
  "LuaLogging": "LuaLogging Lua logging library",
@@ -71,5 +70,6 @@
  "flexi_logger": "flexi_logger Rust logging library",
  "log4rs": "log4rs Rust logging library",
  "reload4j": "reload4j Java logging library",
- "console_bridge": "console_bridge ROS C++ logging library"
+ "console_bridge": "console_bridge ROS C++ logging library",
+ "NanoLog": "NanoLog C++ nanosecond logging library"
 }

@@ -69,7 +69,8 @@ id: linux-perf-event · domain: os-systems · status: approved
 - node-load-misses (auto)
 - LLC-store-misses | last level cache store misses (auto)
 - dTLB-store-misses | data TLB store misses (auto)
-- dummy (auto)
+- uncore_imc/cas_count_read/ (auto)
 
 ## Bit Flip
-- uncore_imc/cas_count_read/
+- dummy
+  note: perf_event_open(2) documents PERF_COUNT_SW_DUMMY as 'a placeholder event that counts nothing'; it exists so perf can collect side-band records such as mmap and comm without counting anything.

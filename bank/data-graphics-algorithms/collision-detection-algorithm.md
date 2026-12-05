@@ -10,7 +10,7 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 
 ## Null pointer exception
 - AABB tree | dynamic AABB tree | BB tree | bounding volume hierarchy | BVH | bounding box tree | bvh tree | bounding volume tree (auto)
-- Binary space partitioning | BSP | BSP tree (auto)
+- binary space partitioning | BSP | BSP tree (auto)
 - spatial hash | spatial hashing | spatial hash grid | hash grid (auto)
 - sweep and prune | sort and sweep | SaP (auto)
 - k-d tree | k-dimensional tree (auto)
@@ -20,7 +20,7 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - octree | oct tree | octree collision (auto)
 
 ## Memory leak
-- Cell list | linked cell method (auto)
+- cell list | linked cell method (auto)
 - interval tree (auto)
 
 ## Race condition
@@ -30,19 +30,19 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - Lin–Canny | Lin-Canny closest features | Lin-Canny (auto)
 - V-Clip (auto)
 - RAPID (auto)
-- Loose octree (auto)
+- loose octree (auto)
 - I-COLLIDE (auto)
-- Linear quadtree (auto)
+- linear quadtree (auto)
 - Johnson's distance subalgorithm | Johnson's distance algorithm (auto)
 - Guigue–Devillers triangle test (auto)
 - Chung–Wang (auto)
-- Kinetic AABB tree (auto)
+- kinetic AABB tree (auto)
 - XenoCollide (auto)
 - SWIFT (auto)
 - CULLIDE (auto)
 - V-COLLIDE (auto)
 - DEEP (auto)
-- Linear octree (auto)
+- linear octree (auto)
 - MX-CIF quadtree | MX-CIF (auto)
 - Chipmunk BBTree (auto)
 - Chazelle–Dobkin (auto)
@@ -50,20 +50,20 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - Möller triangle–triangle intersection test | Moller triangle-triangle test | Möller triangle-triangle intersection test (auto)
 - conservative advancement | Time of impact (auto)
 - Minkowski portal refinement | MPR (auto)
-- Sphere tree (auto)
-- Bounding interval hierarchy | BIH (auto)
+- sphere tree (auto)
+- bounding interval hierarchy | BIH (auto)
 - k-DOP tree | DOP tree (auto)
 - Shamos–Hoey (auto)
-- Linear BVH | LBVH (auto)
+- linear BVH | LBVH (auto)
 - Bentley–Ottmann (auto)
-- Tight-Inclusion CCD (auto)
-- Loose quadtree (auto)
+- loose quadtree (auto)
 - Verlet list (auto)
+- Dobkin–Kirkpatrick hierarchy | Dobkin-Kirkpatrick hierarchy (auto)
+- PQP | Proximity Query Package (auto)
 
 ## Bit Flip
-- Dobkin–Kirkpatrick hierarchy | Dobkin-Kirkpatrick hierarchy
+- Tight-Inclusion CCD
+  note: Its 2021 ACM TOG paper (Wang, Ferguson, Schneider, Jiang, Attene, Panozzo) built a large continuous-collision benchmark and showed that established CCD methods could miss real collisions; Tight-Inclusion was designed to guarantee no false negatives.
 
 ## Inbox
 - Bounding volume test tree (suggested: heisenbug)
-- R-tree (suggested: race)
-- PQP (Proximity Query Package) | PQP (suggested: heisenbug)

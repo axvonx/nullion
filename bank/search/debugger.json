@@ -56,7 +56,6 @@
  "HyperDbg": "HyperDbg hypervisor debugger",
  "xxgdb": "xxgdb X Window gdb front end",
  "Ladebug": "Ladebug Digital Unix debugger",
- "acid": "acid Plan 9 debugger",
  "kadb": "kadb SunOS kernel debugger",
  "SADE": "SADE Sun debugger",
  "jdb": "jdb Java debugger",
@@ -83,5 +82,6 @@
  "dbx": "dbx Unix source-level debugger",
  "Venkman": "Venkman JavaScript debugger Mozilla",
  "Omniscient Debugger": "Omniscient Debugger Java debugger",
- "BugStalker": "BugStalker Rust debugger"
+ "BugStalker": "BugStalker Rust debugger",
+ "acid": "acid Plan 9 debugger"
 }

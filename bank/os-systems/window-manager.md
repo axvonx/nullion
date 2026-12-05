@@ -14,7 +14,7 @@ id: window-manager · domain: os-systems · status: approved
 - Hyprland | hyprland wm | hypr (auto)
 - Xfwm4 | xfwm | xfwm wm (auto)
 - yabai | yabai wm (auto)
-- Xmonad | xmonad wm | xmonad window manager (auto)
+- xmonad | xmonad wm | xmonad window manager (auto)
 - awesome | Awesome (window manager) | awesome wm (auto)
 - Openbox | openbox wm (auto)
 - KWin | kwin wm | kwin window manager (auto)
@@ -45,21 +45,20 @@ id: window-manager · domain: os-systems · status: approved
 
 ## Heisenbug
 - CTWM (auto)
-- Olwm | OpenLook Window Manager (auto)
+- olwm | OpenLook Window Manager (auto)
 - FLWM | Fast Light Window Manager (auto)
-- Scwm | Scheme Configurable Window Manager (auto)
 - Swm (auto)
 - WindowLab (auto)
-- Wm2 (auto)
-- Larswm (auto)
+- wm2 (auto)
+- larswm (auto)
 - Metisse (auto)
 - Notion (auto)
-- Amiwm | Amiga Window Manager (auto)
+- amiwm | Amiga Window Manager (auto)
 - Ardent | Ardent Window Manager (auto)
 - DeskSpace (auto)
 - Ultrix Window Manager (auto)
 - Macintosh-Like Virtual Window Manager | MLVWM (auto)
-- Cwm | Cwm (window manager) (auto)
+- cwm | Cwm (window manager) (auto)
 - Moksha | Moksha (window manager) (auto)
 - wlmaker (auto)
 - Visual User Environment | VUE | vuewm (auto)
@@ -78,8 +77,8 @@ id: window-manager · domain: os-systems · status: approved
 - wmii (auto)
 - Amethyst (auto)
 - Ion | Ion (window manager) (auto)
-- Twm | Tab Window Manager (auto)
-- Vtwm | Virtual Tab Window Manager (auto)
+- twm | Tab Window Manager (auto)
+- vtwm | Virtual Tab Window Manager (auto)
 - AfterStep (auto)
 - Matchbox | Matchbox (window manager) (auto)
 - Joe's Window Manager | JWM (auto)
@@ -92,6 +91,8 @@ id: window-manager · domain: os-systems · status: approved
 - Motif Window Manager | mwm (auto)
 - dtwm | CDE Window Manager (auto)
 - Blackbox (auto)
+- qvwm (auto)
 
 ## Bit Flip
-- Qvwm
+- Scwm | Scheme Configurable Window Manager
+  note: Scwm (Scheme Constraints Window Manager) used Greg Badros and Alan Borning's Cassowary linear-constraint solver to lay out windows, and Cassowary later became the basis of Apple's Auto Layout.

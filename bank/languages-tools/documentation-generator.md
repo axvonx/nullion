@@ -61,7 +61,6 @@ id: documentation-generator · domain: languages-tools · status: approved
 - mandown (auto)
 - Imagix 4D | Imagix (auto)
 - makeinfo | texi2any (auto)
-- TestDox (auto)
 - pve-doc-generator (auto)
 - Pycco (auto)
 - docbook2man (auto)
@@ -81,9 +80,11 @@ id: documentation-generator · domain: languages-tools · status: approved
 - odoc (auto)
 - Jazzy (auto)
 - Haddock | haddock software (auto)
+- VBdocman (auto)
 
 ## Bit Flip
-- VBdocman
+- TestDox
+  note: TestDox began as Chris Stevenson's agiledox, which turned JUnit test method names into readable sentences, and Dan North credits it in 'Introducing BDD' as a seed of Behaviour-Driven Development.
 
 ## Inbox
 - QuickBook (suggested: race)

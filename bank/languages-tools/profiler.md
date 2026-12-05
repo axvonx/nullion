@@ -10,7 +10,7 @@ id: profiler · domain: languages-tools · status: approved
 
 ## Null pointer exception
 - perf | Perf (Linux) | linux perf | perf tools (auto)
-- Flame graph (auto)
+- flame graph (auto)
 - JProfiler (auto)
 - VisualVM | jvisualvm (auto)
 - Firefox Profiler | Gecko Profiler (auto)
@@ -19,7 +19,7 @@ id: profiler · domain: languages-tools · status: approved
 - Chrome DevTools profiler (auto)
 - AddressSanitizer | ASan (auto)
 - heaptrack (auto)
-- Gprof | GNU gprof | gnu profiler (auto)
+- gprof | GNU gprof | gnu profiler (auto)
 - Instruments | Instruments (software) (auto)
 - pprof | go pprof | google pprof (auto)
 - OProfile (auto)
@@ -75,7 +75,6 @@ id: profiler · domain: languages-tools · status: approved
 - tprof (auto)
 - DHAT | Dynamic Heap Analysis Tool (auto)
 - Shark (auto)
-- Quantify | Rational Quantify (auto)
 - Pixie (auto)
 - Sun Studio Performance Analyzer (auto)
 - HPCToolkit (auto)
@@ -92,9 +91,11 @@ id: profiler · domain: languages-tools · status: approved
 - TAU | TAU Performance System (auto)
 - offcputime (auto)
 - LatencyTOP (auto)
+- AMD CodeAnalyst (auto)
 
 ## Bit Flip
-- AMD CodeAnalyst
+- Quantify | Rational Quantify
+  note: Quantify was a performance profiler from Pure Software, the company Reed Hastings founded in 1991 before he co-founded Netflix.
 
 ## Inbox
 - function_graph tracer (suggested: race)

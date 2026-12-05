@@ -12,7 +12,6 @@
  "Uvicorn": "Uvicorn ASGI web server Python",
  "OpenResty": "OpenResty nginx web platform",
  "Traefik": "Traefik reverse proxy web server",
- "Zeus Web Server": "Zeus Web Server",
  "lighttpd": "lighttpd web server",
  "uWSGI": "uWSGI application server Python web",
  "WEBrick": "WEBrick Ruby HTTP server",
@@ -24,11 +23,9 @@
  "NanoHTTPD": "NanoHTTPD Java HTTP server",
  "Daphne": "Daphne ASGI server Django Channels",
  "miniserve": "miniserve Rust static file web server",
- "Jigsaw": "Jigsaw W3C web server",
  "HTTP.sys": "HTTP.sys Windows kernel web server driver",
  "Mongoose": "Mongoose embedded web server",
  "Cherokee": "Cherokee web server",
- "O'Reilly WebSite": "O'Reilly WebSite Windows web server",
  "CivetWeb": "CivetWeb embedded web server",
  "Mongrel2": "Mongrel2 web server",
  "Thin": "Thin Ruby web server",
@@ -64,7 +61,6 @@
  "Lwan": "Lwan high performance web server",
  "GoAhead WebServer": "GoAhead WebServer embedded web server",
  "Appweb": "Appweb embedded web server",
- "khttpd": "khttpd Linux kernel web server",
  "Stronghold": "Stronghold web server",
  "ZServer": "ZServer Zope web server",
  "Oracle Web Listener": "Oracle Web Listener web server",
@@ -88,5 +84,9 @@
  "NaviServer": "NaviServer web server",
  "Resin": "Resin Java web server",
  "Monkey HTTP Server": "Monkey HTTP Server",
- "bozohttpd": "bozohttpd web server"
+ "Zeus Web Server": "Zeus Web Server",
+ "Jigsaw": "Jigsaw W3C web server",
+ "O'Reilly WebSite": "O'Reilly WebSite Windows web server",
+ "bozohttpd": "bozohttpd web server",
+ "khttpd": "khttpd Linux kernel web server"
 }

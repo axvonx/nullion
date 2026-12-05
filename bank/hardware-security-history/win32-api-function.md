@@ -77,7 +77,6 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 - PoFxRegisterDevice (auto)
 - NtQueryInformationProcess (auto)
 - RtlCopyMemory (auto)
-- CryptProtectData (auto)
 - WSAIoctl (auto)
 - GetLargePageMinimum (auto)
 - SetThreadStackGuarantee (auto)
@@ -132,6 +131,8 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 - ZwCreateFile (auto)
 - GetOverlappedResult (auto)
 - KeBugCheckEx (auto)
+- AddSIDToBoundaryDescriptor (auto)
 
 ## Bit Flip
-- AddSIDToBoundaryDescriptor
+- CryptProtectData
+  note: Chrome's saved passwords and cookies on Windows were protected with DPAPI's CryptProtectData, which any process running as the user could undo, so infostealer malware harvested them routinely until Chrome 127 (2024) added app-bound encryption.

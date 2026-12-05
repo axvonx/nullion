@@ -54,13 +54,14 @@ id: unix-shell · domain: os-systems · status: approved
 - scsh | Scheme shell (auto)
 - psh (auto)
 - ksh88 (auto)
-- Thompson shell (auto)
 - Mashey shell (auto)
 - Hilbish (auto)
 - lksh | Legacy Korn shell | legacy ksh (auto)
+- schemesh (auto)
 
 ## Bit Flip
-- schemesh
+- Thompson shell
+  note: Ken Thompson's shell was the first Unix shell (1971). Its 'if' and 'goto' were separate external programs, and goto worked by seeking within the shell's own input file.
 
 ## Inbox
 - klish (suggested: heisenbug)

@@ -23,7 +23,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Spectre (auto)
 - Meltdown (auto)
 - goto fail bug | Apple goto fail (auto)
-- Ping of death (auto)
+- ping of death (auto)
 - Dirty Pipe (auto)
 - Dirty COW | CVE-2016-5195 (auto)
 - KRACK | Key Reinstallation Attack (auto)
@@ -58,14 +58,15 @@ id: software-failure · domain: everyday-computing · status: approved
 - Foreshadow | L1TF | L1 Terminal Fault (auto)
 - Retbleed (auto)
 - Downfall | GDS | Gather Data Sampling (auto)
-- Excel gene name bug (auto)
 - Bitcoin value overflow incident (auto)
 - Mariner 1 (auto)
 - Rowhammer (auto)
 - Ghost glibc vulnerability (auto)
+- Ripple20 (auto)
 
 ## Bit Flip
-- Ripple20
+- Excel gene name bug
+  note: Excel's automatic conversion of gene symbols such as SEPT2 and MARCH1 into dates corrupted gene lists in roughly a fifth of sampled genomics papers (2016 study), so in 2020 the HGNC renamed 27 human genes, for example SEPT1 to SEPTIN1 and MARCH1 to MARCHF1.
 
 ## Inbox
 - Year 2038 problem (suggested: leak)

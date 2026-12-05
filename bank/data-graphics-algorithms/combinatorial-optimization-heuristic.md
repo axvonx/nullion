@@ -25,6 +25,9 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - ant system (auto)
 - random-restart hill climbing (auto)
 
+## Race condition
+- quantum annealing (auto)
+
 ## Heisenbug
 - Kernighan–Lin algorithm | Kernighan-Lin | Kernighan-Lin algorithm | KL heuristic (auto)
 - guided local search | GLS (auto)
@@ -89,11 +92,9 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - rollout algorithm (auto)
 - farthest insertion | farthest insertion heuristic (auto)
 - WalkSAT (auto)
-- min-conflicts heuristic (auto)
 - Lin-Kernighan heuristic | Lin-Kernighan | LK heuristic (auto)
+- rider optimization algorithm (auto)
 
 ## Bit Flip
-- rider optimization algorithm
-
-## Inbox
-- quantum annealing (suggested: race)
+- min-conflicts heuristic
+  note: Minton, Johnston, Philips and Laird (1990) derived it from the neural network used to schedule Hubble Space Telescope observations and showed it solving the million-queens problem in minutes.

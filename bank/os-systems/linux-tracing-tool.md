@@ -44,7 +44,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - blktrace (auto)
 - uftrace (auto)
 - LTTng-UST (auto)
-- mmiotrace
 - osnoise | osnoise-tracer
 - timerlat | timerlat-tracer
 - hwlat | hwlat_detector
@@ -217,10 +216,12 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - javathreads (auto)
 - wakeup (auto)
 - javaflow (auto)
+- criticalstat (auto)
+  note: An eBPF/bcc tool that tracks long preemption-off and interrupt-disabled kernel sections.
 
 ## Bit Flip
-- criticalstat
-  note: An eBPF/bcc tool that tracks long preemption-off and interrupt-disabled kernel sections.
+- mmiotrace
+  note: mmiotrace is an ftrace tracer written for the Nouveau project to record every memory-mapped I/O access made by NVIDIA's closed binary driver, so its GPU register programming could be reverse-engineered.
 
 ## Inbox
 - Perfetto trace processor (suggested: race)

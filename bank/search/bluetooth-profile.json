@@ -9,15 +9,9 @@
  "SPP": "SPP Serial Port Profile Bluetooth",
  "GAP": "GAP Generic Access Profile Bluetooth",
  "DUN": "DUN Dial-up Networking Profile Bluetooth",
- "HDP": "HDP Health Device Profile Bluetooth",
- "TMAP": "TMAP Telephony and Media Audio Profile Bluetooth",
- "CTP": "CTP Cordless Telephony Profile Bluetooth",
  "FAX": "FAX Fax Profile Bluetooth",
- "WSP": "WSP Wireless Session Protocol Bluetooth profile",
- "BPP": "BPP Basic Printing Profile Bluetooth",
  "HCRP": "HCRP Hardcopy Cable Replacement Profile Bluetooth",
  "VDP": "VDP Video Distribution Profile Bluetooth",
- "ICP": "ICP Intercom Profile Bluetooth",
  "HRP": "HRP Heart Rate Profile Bluetooth",
  "HTP": "HTP Health Thermometer Profile Bluetooth",
  "GLP": "GLP Glucose Profile Bluetooth",
@@ -54,5 +48,11 @@
  "GMAP": "GMAP Gaming Audio Profile Bluetooth",
  "MCP": "MCP Media Control Profile Bluetooth",
  "MICP": "MICP Microphone Control Profile Bluetooth",
- "CSIP": "CSIP Coordinated Set Identification Profile Bluetooth"
+ "HDP": "HDP Health Device Profile Bluetooth",
+ "TMAP": "TMAP Telephony and Media Audio Profile Bluetooth",
+ "CTP": "CTP Cordless Telephony Profile Bluetooth",
+ "WSP": "WSP Wireless Session Protocol Bluetooth profile",
+ "BPP": "BPP Basic Printing Profile Bluetooth",
+ "CSIP": "CSIP Coordinated Set Identification Profile Bluetooth",
+ "ICP": "ICP Intercom Profile Bluetooth"
 }

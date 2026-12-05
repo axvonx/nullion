@@ -30,37 +30,37 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - palindrome partitioning | palindrome partitioning problem (auto)
 - wildcard matching (auto)
 - regex matching | regex match | regular expression matching (auto)
-- Bounded knapsack problem | Bounded knapsack (auto)
-- Weighted interval scheduling | weighted job scheduling (auto)
-- Longest bitonic subsequence (auto)
-- Maximum sum increasing subsequence (auto)
-- Longest palindromic substring (auto)
+- bounded knapsack problem | Bounded knapsack (auto)
+- weighted interval scheduling | weighted job scheduling (auto)
+- longest bitonic subsequence (auto)
+- maximum sum increasing subsequence (auto)
+- longest palindromic substring (auto)
 
 ## Memory leak
 - integer partition (auto)
 - Viterbi algorithm | Viterbi (auto)
 
 ## Race condition
-- Dynamic time warping | DTW (auto)
+- dynamic time warping | DTW (auto)
 - Needleman–Wunsch | Needleman-Wunsch algorithm (auto)
 - Smith–Waterman | Smith-Waterman algorithm (auto)
 - Baum–Welch algorithm (auto)
 
 ## Heisenbug
 - optimal polygon triangulation (auto)
-- Optimal string alignment | OSA distance (auto)
-- Linear partition problem (auto)
-- Backward algorithm (auto)
-- Multiple-choice knapsack problem | MCKP (auto)
-- Tree edit distance (auto)
+- optimal string alignment | OSA distance (auto)
+- linear partition problem (auto)
+- backward algorithm (auto)
+- multiple-choice knapsack problem | MCKP (auto)
+- tree edit distance (auto)
 - Gotoh's algorithm (auto)
 - Sankoff algorithm (auto)
-- Bitonic tour (auto)
-- Segmented least squares (auto)
+- bitonic tour (auto)
+- segmented least squares (auto)
 - BCJR algorithm | Bahl–Cocke–Jelinek–Raviv algorithm (auto)
-- Box stacking problem (auto)
+- box stacking problem (auto)
 - Nussinov algorithm (auto)
-- Assembly-line scheduling (auto)
+- assembly-line scheduling (auto)
 - Hirschberg's algorithm (auto)
 - Sellers algorithm (auto)
 - Myers–Miller algorithm (auto)
@@ -68,14 +68,15 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Cocke–Younger–Kasami algorithm | CYK algorithm | CYK (auto)
 - shortest common supersequence | SCS (auto)
 - Damerau–Levenshtein distance (auto)
-- Forward algorithm (auto)
-- Forward–backward algorithm (auto)
+- forward algorithm (auto)
+- forward–backward algorithm (auto)
 - Warshall's algorithm (auto)
-- Word wrap problem (auto)
-- Knuth–Plass line breaking algorithm | Knuth–Plass algorithm (auto)
+- word wrap problem (auto)
+- longest repeating subsequence (auto)
 
 ## Bit Flip
-- longest repeating subsequence
+- Knuth–Plass line breaking algorithm | Knuth–Plass algorithm
+  note: Donald Knuth and Michael Plass's 1981 paper 'Breaking Paragraphs into Lines' describes TeX's total-fit algorithm, which uses dynamic programming to choose line breaks for a whole paragraph at once and still sets TeX's paragraphs today.
 
 ## Inbox
 - Multiple sequence alignment (suggested: leak)

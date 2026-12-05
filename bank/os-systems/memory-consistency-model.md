@@ -3,8 +3,8 @@ id: memory-consistency-model · domain: os-systems · status: approved
 > Any named model that specifies the allowed orderings of memory reads and writes across processors or replicas, from hardware, language or distributed-systems literature.
 
 ## Off-by-one
-- Sequential consistency | sequential memory consistency | Lamport sequential consistency | sequential consistency model (auto)
-- Strict consistency (auto)
+- sequential consistency | sequential memory consistency | Lamport sequential consistency | sequential consistency model (auto)
+- strict consistency (auto)
 
 ## Works on my machine
 - Alpha memory model | DEC Alpha memory model
@@ -15,36 +15,36 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - C++11 memory model | C11 memory model | C++ memory model | C/C++11 memory model (auto)
 - ARMv8 | ARM memory model | ARMv8 memory model | AArch64 memory model (auto)
 - Go memory model | Golang memory model | Go language memory model (auto)
-- Processor consistency (auto)
-- Causal memory | Causal consistency (auto)
-- Linearizability (auto)
+- processor consistency (auto)
+- causal memory | Causal consistency (auto)
+- linearizability (auto)
 - SPARC TSO (auto)
 - JavaScript memory model | ECMAScript memory model (auto)
-- Weak ordering (auto)
-- Release-acquire model (auto)
+- weak ordering (auto)
+- release-acquire model (auto)
 - RC11 | Repaired C11 (auto)
 
 ## Heisenbug
 - AMDGPU memory model (auto)
-- Scope consistency (auto)
-- Lazy release consistency | LRC (auto)
+- scope consistency (auto)
+- lazy release consistency | LRC (auto)
 - RCpc (auto)
 - DRF-1 (auto)
 - SPARC PSO | PSO | Partial Store Order (auto)
-- Lazy caching (auto)
-- Eager release consistency (auto)
-- Home-based lazy release consistency | HLRC (auto)
-- Automatic update release consistency | AURC (auto)
-- Hybrid consistency (auto)
+- lazy caching (auto)
+- eager release consistency (auto)
+- home-based lazy release consistency | HLRC (auto)
+- automatic update release consistency | AURC (auto)
+- hybrid consistency (auto)
 - RCsc (auto)
-- Mixed consistency (auto)
+- mixed consistency (auto)
 - HRF-direct (auto)
 - HRF-indirect (auto)
 - SC-DRF (auto)
 - IMM | Intermediate Memory Model (auto)
 - Promising semantics (auto)
-- Location consistency (auto)
-- Release consistency | release consistency model | Gharachorloo release consistency (auto)
+- location consistency (auto)
+- release consistency | release consistency model | Gharachorloo release consistency (auto)
 - RISC-V RVWMO | RVWMO | RISC-V memory model | RISC-V weak memory ordering (auto)
 - Linux kernel memory model | LKMM | Linux memory model | kernel memory model (auto)
 - PTX memory model | PTX | NVIDIA PTX memory model | CUDA memory model (auto)
@@ -63,15 +63,15 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - HRF | HRF (heterogeneous-race-free) | heterogeneous-race-free (auto)
 - SPARC RMO | RMO | Relaxed Memory Order (auto)
 - HSA memory model | Heterogeneous System Architecture memory model (auto)
-- Original Java memory model (auto)
+- original Java memory model (auto)
 - RISC-V RVTSO | RVTSO (auto)
 - LoongArch memory model (auto)
 - OCaml memory model (auto)
 - WebAssembly memory model | Wasm memory model (auto)
-- Slow memory (auto)
+- slow memory (auto)
 
 ## Bit Flip
-- Entry consistency
+- entry consistency
 
 ## Inbox
 - z/Architecture memory model (suggested: race)

@@ -73,7 +73,6 @@ id: computer-port · domain: everyday-computing · status: approved
 - Berg connector (auto)
 - Amiga video connector (auto)
 - Apple Display Connector | ADC (auto)
-- XJACK (auto)
 - HDI-45 connector (auto)
 - MICTOR (auto)
 - DMS-59 (auto)
@@ -125,9 +124,11 @@ id: computer-port · domain: everyday-computing · status: approved
 - SC connector (auto)
 - ST connector (auto)
 - Apple 30-pin dock connector (auto)
+- concentric twinax connector (auto)
 
 ## Bit Flip
-- concentric twinax connector
+- XJACK
+  note: XJACK, created by Megahertz and sold by 3Com after it bought Megahertz in 1995, was a full-size RJ-11/RJ-45 jack that slid out of the edge of a thin PC Card modem or network card, so a standard phone or Ethernet plug could clip into a card too thin to hold one.
 
 ## Inbox
 - 2.5 mm TRS (suggested: race)

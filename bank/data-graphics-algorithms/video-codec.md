@@ -45,7 +45,7 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - CYUV | Creative YUV (auto)
 - DXA | Feeble Files DXA (auto)
 - Mirillis FIC | FIC (auto)
-- GoToMeeting Codec | G2M (auto)
+- GoToMeeting codec | G2M (auto)
 - Canopus HQX | HQX (auto)
 - IMM4 | Infinity IMM4 (auto)
 - IMM5 | Infinity IMM5 (auto)
@@ -74,7 +74,6 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - LCL (auto)
 - LSCR (auto)
 - M101 (auto)
-- MDEC | PlayStation Motion Decoder (auto)
 - MidiVid (auto)
 - EA MAD (auto)
 - EA TGV (auto)
@@ -120,6 +119,8 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - DFA (auto)
 - Lagarith | LAGS (auto)
 - EVC | Essential Video Coding | MPEG-5 Part 1 | MPEG-5 EVC | MPEG-5 | ISO/IEC 23094-1 (auto)
+- Escape 130 (auto)
 
 ## Bit Flip
-- Escape 130
+- MDEC | PlayStation Motion Decoder
+  note: The original Sony PlayStation had a dedicated hardware chip, the MDEC (Motion Decoder), whose only job was decompressing the console's intra-frame, JPEG-like FMV video so cutscenes could play on a 33 MHz CPU.

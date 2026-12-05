@@ -9,7 +9,6 @@
  "csh": "C shell csh Unix",
  "nushell": "Nushell nu shell",
  "PowerShell": "Microsoft PowerShell command shell",
- "lksh": "lksh Loadable Korn shell MirBSD",
  "elvish": "Elvish shell programming language",
  "tcsh": "tcsh TENEX C shell",
  "xonsh": "xonsh Python shell",
@@ -43,8 +42,9 @@
  "scsh": "scsh Scheme shell",
  "psh": "psh Unix shell",
  "ksh88": "ksh88 Korn shell 1988",
- "Thompson shell": "Thompson shell Unix sh version 1",
  "Mashey shell": "Mashey shell PWB Unix",
  "Hilbish": "Hilbish Lua shell",
- "schemesh": "schemesh Scheme shell"
+ "lksh": "lksh Loadable Korn shell MirBSD",
+ "schemesh": "schemesh Scheme shell",
+ "Thompson shell": "Thompson shell Unix sh version 1"
 }

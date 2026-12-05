@@ -135,7 +135,6 @@
  "ENOTBLK": "Linux errno ENOTBLK block device required",
  "ERESTART": "Linux kernel ERESTART restart system call errno",
  "EIOCBQUEUED": "Linux kernel EIOCBQUEUED async I/O queued errno",
- "EJUKEBOX": "Linux errno EJUKEBOX jukebox removable media delayed",
  "ENOGRACE": "Linux kernel ENOGRACE NFS grace period errno",
  "ENOIOCTLCMD": "Linux kernel ENOIOCTLCMD no ioctl command errno",
  "ENOPARAM": "Linux kernel ENOPARAM unknown parameter errno",
@@ -150,5 +149,6 @@
  "EILSEQ": "Linux errno EILSEQ illegal byte sequence",
  "ENOTRECOVERABLE": "Linux errno ENOTRECOVERABLE state not recoverable mutex",
  "EOVERFLOW": "Linux errno EOVERFLOW value too large for defined data type",
- "ERECALLCONFLICT": "Linux errno ERECALLCONFLICT NFS delegation recall conflict"
+ "ERECALLCONFLICT": "Linux errno ERECALLCONFLICT NFS delegation recall conflict",
+ "EJUKEBOX": "Linux errno EJUKEBOX jukebox removable media delayed"
 }

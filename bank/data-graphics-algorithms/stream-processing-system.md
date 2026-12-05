@@ -36,7 +36,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 
 ## Heisenbug
 - Lossy Count Algorithm | Lossy Counting (auto)
-- Asynchronous barrier snapshotting | ABS (auto)
+- asynchronous barrier snapshotting | ABS (auto)
 - Apache Gearpump | Gearpump (auto)
 - Bytewax (auto)
 - Wallaroo (auto)
@@ -45,7 +45,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Muppet (auto)
 - Cayuga (auto)
 - SASE (auto)
-- Punctuations (auto)
+- punctuations (auto)
 - Google Photon (auto)
 - S-Store (auto)
 - Mantis | Netflix Mantis (auto)
@@ -57,8 +57,8 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Apache Heron (auto)
 - Borealis (auto)
 - Kappa architecture (auto)
-- Watermarks (auto)
-- The Dataflow model (auto)
+- watermarks (auto)
+- the Dataflow model (auto)
 - Pulsar Functions (auto)
 - Aurora (auto)
 - TelegraphCQ (auto)

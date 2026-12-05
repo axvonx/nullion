@@ -24,20 +24,21 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Enigma I (auto)
 
 ## Memory leak
-- Pigpen cipher | pigpen | Freemason cipher (auto)
+- pigpen cipher | pigpen | Freemason cipher (auto)
 - Lorenz cipher | Lorenz machine | Lorenz SZ40 | Tunny (auto)
 
 ## Race condition
 - Baconian cipher | Bacon's cipher | Bacon cipher (auto)
-- Scytale | Skytale | Spartan scytale (auto)
+- scytale | Skytale | Spartan scytale (auto)
 - Hill cipher | Hill (auto)
 - Purple cipher | Purple machine | Angooki Taipu B (auto)
 - Book cipher | book code (auto)
 - Tap code (auto)
 - Copiale cipher (auto)
+- Abwehr Enigma | Enigma G | Enigma Abwehr (auto)
 
 ## Heisenbug
-- Fractionated Morse | fracmorse | Fractionated Morse cipher (auto)
+- fractionated Morse | fracmorse | Fractionated Morse cipher (auto)
 - Porta cipher | porta (auto)
 - patristocrat (auto)
 - Alberti cipher | Alberti disk | Alberti cipher disk (auto)
@@ -47,7 +48,6 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Jefferson wheel cipher | Jefferson disk | Jefferson cipher (auto)
 - Bazeries cylinder | Bazeries (auto)
 - Cardan grille | Cardano grille | grille cipher | Grille | Grille (cryptography) (auto)
-- VIC cipher | VIC (auto)
 - ADFGX | ADFGX cipher (auto)
 - Beaufort cipher | beaufort (auto)
 - Bifid cipher | bifid (auto)
@@ -97,14 +97,15 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Double transposition cipher (auto)
 - Null cipher | Null (auto)
 - Autokey cipher | autokey (auto)
+- M-209 | Hagelin M-209 | Hagelin cipher machine (auto)
+  note: Hagelin's pin-and-lug cipher machine, a lunchbox-sized field unit of the US Army in WWII and Korea.
 
 ## Bit Flip
-- M-209 | Hagelin M-209 | Hagelin cipher machine
-  note: Hagelin's pin-and-lug cipher machine, a lunchbox-sized field unit of the US Army in WWII and Korea.
+- VIC cipher | VIC
+  note: In 1953 a Brooklyn newsboy found a hollow nickel holding a VIC-enciphered message that the NSA could not break until Soviet spy Reino Häyhänen defected in 1957 and explained the system.
 
 ## Inbox
 - D'Agapeyeff cipher | D'Agapeyeff (suggested: race)
 - Zodiac cipher | Zodiac (suggested: leak)
 - FISH (suggested: heisenbug)
-- Enigma G (Abwehr Enigma) | Enigma Abwehr (suggested: race)
 - Commercial Enigma | Enigma Commercial (suggested: race)

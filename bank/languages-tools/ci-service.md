@@ -69,11 +69,12 @@ id: ci-service · domain: languages-tools · status: approved
 - Taskcluster (auto)
 - Dagger (auto)
 - Appcircle (auto)
-- Tinderbox (auto)
 - Hydra (auto)
+- AnthillPro (auto)
 
 ## Bit Flip
-- AnthillPro
+- Tinderbox
+  note: Mozilla's Tinderbox, built at Netscape in the late 1990s, was one of the earliest continuous integration systems, and its colour-coded status page gave rise to 'the tree is burning' and closing the tree to check-ins when the build broke.
 
 ## Inbox
 - Open Build Service (suggested: heisenbug)

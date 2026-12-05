@@ -87,8 +87,9 @@ id: build-tool · domain: languages-tools · status: approved
 - EasyBuild (auto)
 - Mix (auto)
 - Nx (auto)
-- redo | goredo (auto)
 - Cons (auto)
+- icmake (auto)
 
 ## Bit Flip
-- icmake
+- redo | goredo
+  note: Daniel J. Bernstein designed redo and published only its design notes on cr.yp.to, without ever releasing code; Avery Pennarun (apenwarr) and others later built working versions from those notes.

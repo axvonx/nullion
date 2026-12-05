@@ -60,7 +60,6 @@ id: turing-award-winner · domain: hardware-security-history · status: approved
 - Yoshua Bengio | Bengio | Joshua Bengio (auto)
 
 ## Race condition
-- Gilles Brassard | Brassard (auto)
 - Manuel Blum | Blum (auto)
 - Stephen Cook | Stephen A. Cook | Steve Cook | Cook (auto)
 - Allen Newell | Newell (auto)
@@ -93,6 +92,8 @@ id: turing-award-winner · domain: hardware-security-history · status: approved
 - Ole-Johan Dahl | Dahl (auto)
 - William Kahan | Kahan (auto)
 - Charles Bennett | Charles H. Bennett (auto)
+- Joseph Sifakis | Sifakis (auto)
 
 ## Bit Flip
-- Joseph Sifakis | Sifakis
+- Gilles Brassard | Brassard
+  note: Brassard co-invented the BB84 quantum key distribution protocol with Charles Bennett. Their first working prototype (1989) leaked the bits through its power supplies, which made audibly different noises for different photon polarisations; Brassard joked that it was secure against any eavesdropper who happened to be deaf.

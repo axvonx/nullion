@@ -17,7 +17,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 ## Memory leak
 - fuzzy c-means | FCM (auto)
 - OPTICS | Ordering Points To Identify the Clustering Structure | OPTICS algorithm (auto)
-- Mean Shift (auto)
+- mean shift (auto)
   note: The go-to non-parametric mode-seeker everyone names right after k-means and DBSCAN.
 
 ## Race condition
@@ -39,7 +39,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - PROCLUS (auto)
 - SUBCLU (auto)
 - Chinese whispering | Chinese whispers | Chinese whispers clustering method | Chinese whispers (clustering method) (auto)
-- Leader algorithm (auto)
+- leader algorithm (auto)
 - CLINK (auto)
 - feature agglomeration (auto)
 - k-modes (auto)
@@ -60,25 +60,25 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - CHAMELEON (auto)
 - canopy clustering | Canopy | Canopy clustering algorithm (auto)
 - CLIQUE | Clustering In Quest (auto)
-- Affinity Propagation | AP (auto)
+- affinity propagation | AP (auto)
 - k-medoids | PAM | partitioning around medoids (auto)
 - Markov clustering | MCL (auto)
 - BFR | BFR algorithm (auto)
 - Linde-Buzo-Gray | LBG | Linde-Buzo-Gray algorithm | Linde–Buzo–Gray algorithm (auto)
 - FLAME | FLAME clustering (auto)
-- Farthest-first traversal (auto)
+- farthest-first traversal (auto)
 - Brown clustering | Brown cluster (auto)
-- Cluster-weighted modeling (auto)
-- K q-flats (auto)
+- cluster-weighted modeling (auto)
+- k q-flats (auto)
 - Jenks natural breaks | Jenks natural breaks optimization (auto)
 - WACA | WACA clustering algorithm (auto)
 - quantum clustering (auto)
 - k-medians | K-medians clustering (auto)
-- Neighbor joining (auto)
+- neighbor joining (auto)
 - WPGMA | weighted pair group method average (auto)
 - HCS clustering (auto)
-- Latent class analysis (auto)
-- Possibilistic c-means (auto)
+- latent class analysis (auto)
+- possibilistic c-means (auto)
 
 ## Bit Flip
 - BIRCH | Balanced Iterative Reducing and Clustering using Hierarchies

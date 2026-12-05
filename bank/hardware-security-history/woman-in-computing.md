@@ -19,7 +19,6 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Limor Fried (auto)
 
 ## Race condition
-- Kathleen Booth | Kathleen Britten (auto)
 - Sophie Wilson (auto)
 - Daphne Koller (auto)
 - Shafi Goldwasser | Shafrira Goldwasser | Shafi Goldwasser Turing (auto)
@@ -93,9 +92,11 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Betty Holberton (auto)
 - Mary Kenneth Keller (auto)
 - Regina Barzilay (auto)
+- Tsong Yueh Chen (auto)
 
 ## Bit Flip
-- Tsong Yueh Chen
+- Kathleen Booth | Kathleen Britten
+  note: Wikipedia credits Kathleen Booth with writing the first assembly language, her 'Contracted Notation' for the ARC computer at Birkbeck in 1947.
 
 ## Inbox
 - Kathleen McNulty (suggested: heisenbug)

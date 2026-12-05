@@ -119,11 +119,11 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Fermat's factorization attack (auto)
 - ROBOT attack (auto)
 - power analysis | differential power analysis | simple power analysis | DPA (auto)
+- Dragonblood (auto)
+- Plundervolt (auto)
 
 ## Bit Flip
 - Bar mitzvah attack
 
 ## Inbox
 - Hill climbing cryptanalysis (suggested: heisenbug)
-- Dragonblood (suggested: heisenbug)
-- Plundervolt (suggested: heisenbug)

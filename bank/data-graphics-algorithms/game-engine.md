@@ -122,7 +122,6 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - CraftStudio (auto)
 - Vengeance Engine (auto)
 - Vicious Engine (auto)
-- Filmation | Filmation (game engine) (auto)
 - Ignite | Ignite (game engine) (auto)
 - Pie in the Sky | Pie in the Sky (game engine) (auto)
 - Odyssey Engine (auto)
@@ -182,13 +181,16 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Jade (auto)
 - Plasma | Plasma (game engine) (auto)
 - Sherlock engine | Sherlock (auto)
-- HUGO (auto)
+- Hugo (auto)
 - Jedi Engine | Jedi (auto)
 - Kinetica | Kinetica (game engine) (auto)
+- Tinsel (auto)
+  note: Perfect Entertainment's engine behind the Discworld adventure games, now playable in ScummVM.
+- Z-machine (auto)
 
 ## Bit Flip
-- Tinsel
-  note: Perfect Entertainment's engine behind the Discworld adventure games, now playable in ScummVM.
+- Filmation | Filmation (game engine)
+  note: Ultimate Play the Game's Filmation engine powered Knight Lore (1984) on the ZX Spectrum, which popularised the isometric 3D flip-screen adventure that many games then copied.
 
 ## Inbox
 - Sim RPG Maker (suggested: race)
@@ -196,4 +198,3 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 - Void Engine (suggested: race)
 - Disrupt Engine (suggested: race)
 - Zero Engine (suggested: heisenbug)
-- Z-machine (suggested: heisenbug)

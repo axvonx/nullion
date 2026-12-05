@@ -43,11 +43,12 @@ id: programming-contest · domain: languages-tools · status: approved
 ## Heisenbug
 - Underhanded C Contest | UCC (auto)
 - Obfuscated Perl Contest | OPC (auto)
-- Zero Robotics (auto)
 - IEEEmadC | IEEE Madness Programming Contest (auto)
+- Multi-Agent Programming Contest | MAPC (auto)
 
 ## Bit Flip
-- Multi-Agent Programming Contest | MAPC
+- Zero Robotics
+  note: An MIT/NASA student contest whose finalists' code is run on SPHERES robotic satellites aboard the International Space Station, with astronauts conducting the final matches live.
 
 ## Inbox
 - Baltic Olympiad in Informatics (suggested: race)

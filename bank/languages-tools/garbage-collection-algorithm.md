@@ -13,8 +13,8 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - mark-sweep | Mark-and-sweep (auto)
 - mark-compact | mark and compact | mark-sweep-compact (auto)
 - generational garbage collection | generational GC | generational (auto)
-- Copying garbage collection | stop-and-copy | semispace GC | semi-space | copying collector | copying collection | copying GC | semispace collector (auto)
-- Concurrent garbage collection | concurrent GC (auto)
+- copying garbage collection | stop-and-copy | semispace GC | semi-space | copying collector | copying collection | copying GC | semispace collector (auto)
+- concurrent garbage collection | concurrent GC (auto)
 - Parallel GC | Parallel Scavenge | Parallel Old | Parallel Collector (auto)
 - Serial GC | Serial Collector (auto)
 - incremental garbage collection | incremental GC (auto)
@@ -43,23 +43,23 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Beltway (auto)
 - snapshot-at-the-beginning (auto)
 - Brooks forwarding pointer (auto)
-- Mostly Parallel GC (auto)
+- mostly parallel GC (auto)
 - RC Immix (auto)
 - Ulterior reference counting | URC (auto)
 - conservative garbage collection | conservative GC | conservative collector (auto)
-- Trial deletion | cycle collection (auto)
+- trial deletion | cycle collection (auto)
 - Oilpan | Blink Oilpan (auto)
 - accurate garbage collection | precise garbage collection | exact garbage collection (auto)
 - tri-color marking | tri-color abstraction (auto)
 - Orinoco | V8 Orinoco (auto)
-- Generational ZGC (auto)
+- generational ZGC (auto)
 - Metronome (auto)
 - C4 | Pauseless GC | Continuously Concurrent Compacting Collector (auto)
 - deferred reference counting | DRC (auto)
 - LXR | Low-Latency, High-Throughput Garbage Collector (auto)
 
 ## Bit Flip
-- Train algorithm | Mature Object Space
+- train algorithm | Mature Object Space
   note: Hudson and Moss's mature-object-space collector that evacuates cyclic garbage car by car.
 
 ## Inbox

@@ -2,11 +2,8 @@
  "prompt": "https://en.wikipedia.org/wiki/Software_metric",
  "answers": {
   "Apdex": "https://en.wikipedia.org/wiki/Apdex",
-  "Branch coverage": "https://en.wikipedia.org/wiki/Code_coverage#Basic_coverage_criteria",
   "COSMIC functional size measurement": "https://en.wikipedia.org/wiki/COSMIC_functional_size_measurement",
-  "Condition coverage": "https://en.wikipedia.org/wiki/Code_coverage#Basic_coverage_criteria",
   "DSQI": "https://en.wikipedia.org/wiki/DSQI",
-  "Fan-in": "https://en.wikipedia.org/wiki/Fan-in",
   "Halstead complexity measures": "https://en.wikipedia.org/wiki/Halstead_complexity_measures",
   "Halstead difficulty": "https://en.wikipedia.org/wiki/Halstead_complexity_measures#Halstead_difficulty",
   "Halstead effort": "https://en.wikipedia.org/wiki/Halstead_complexity_measures#Halstead_effort",
@@ -17,8 +14,6 @@
   "MC/DC coverage": "https://en.wikipedia.org/wiki/Modified_condition/decision_coverage",
   "MK II FPA": "https://en.wikipedia.org/wiki/MK_II_FPA",
   "MTTR": "https://en.wikipedia.org/wiki/Mean_time_to_repair",
-  "Mean time to failure": "https://en.wikipedia.org/wiki/Mean_time_to_failure",
-  "Path coverage": "https://en.wikipedia.org/wiki/Code_coverage#Basic_coverage_criteria",
   "Weighted Micro Function Points": "https://en.wikipedia.org/wiki/Weighted_Micro_Function_Points",
   "Weissman score": "https://en.wikipedia.org/wiki/Weissman_score",
   "availability": "https://en.wikipedia.org/wiki/Availability",
@@ -32,6 +27,11 @@
   "lines of code": "https://en.wikipedia.org/wiki/Source_lines_of_code",
   "mean time between failures": "https://en.wikipedia.org/wiki/Mean_time_between_failures",
   "use case points": "https://en.wikipedia.org/wiki/Use_case_points",
-  "throughput": "https://en.wikipedia.org/wiki/Throughput"
+  "throughput": "https://en.wikipedia.org/wiki/Throughput",
+  "branch coverage": "https://en.wikipedia.org/wiki/Code_coverage#Basic_coverage_criteria",
+  "mean time to failure": "https://en.wikipedia.org/wiki/Mean_time_to_failure",
+  "fan-in": "https://en.wikipedia.org/wiki/Fan-in",
+  "path coverage": "https://en.wikipedia.org/wiki/Code_coverage#Basic_coverage_criteria",
+  "condition coverage": "https://en.wikipedia.org/wiki/Code_coverage#Basic_coverage_criteria"
  }
 }

@@ -35,7 +35,6 @@ id: http-status-code · domain: os-systems · status: approved
 
 ## Race condition
 - 451 Unavailable For Legal Reasons | 451 | Unavailable For Legal Reasons (auto)
-- 402 Payment Required | 402 | Payment Required (auto)
 
 ## Heisenbug
 - 303 See Other | 303 | See Other (auto)
@@ -73,7 +72,9 @@ id: http-status-code · domain: os-systems · status: approved
 - 506 Variant Also Negotiates | 506 | Variant Also Negotiates (auto)
 - 508 Loop Detected | 508 | Loop Detected (auto)
 - 510 Not Extended | 510 | Not Extended (auto)
+- 226 IM Used | 226 | IM Used (auto)
+  note: RFC 3229 delta-encoding response indicating the server applied instance manipulations.
 
 ## Bit Flip
-- 226 IM Used | 226 | IM Used
-  note: RFC 3229 delta-encoding response indicating the server applied instance manipulations.
+- 402 Payment Required | 402 | Payment Required
+  note: 402 Payment Required was 'reserved for future use' for web payments in HTTP/1.1 (RFC 2068, 1997), and it is still marked reserved in RFC 9110 (2022), never given standard semantics.

@@ -65,7 +65,7 @@ id: media-player · domain: everyday-computing · status: approved
 - mikmod (auto)
 - QMPlay2 | QMPlay (auto)
 - Showtime (auto)
-- Timidity++ (auto)
+- TiMidity++ (auto)
 
 ## Heisenbug
 - moc | Music on Console (auto)
@@ -80,7 +80,6 @@ id: media-player · domain: everyday-computing · status: approved
 - sidplayfp (auto)
 - Ecoute | Ecoute (application) (auto)
 - RealJukebox (auto)
-- SoundJam MP | SoundJam (auto)
 - Viewpoint Media Player (auto)
 - WinPlay3 (auto)
 - Yahoo Music Jukebox (auto)
@@ -155,6 +154,8 @@ id: media-player · domain: everyday-computing · status: approved
 - Bomi (auto)
 - Freevo (auto)
 - FreeAmp (auto)
+- ocp | Open Cubic Player (auto)
 
 ## Bit Flip
-- ocp | Open Cubic Player
+- SoundJam MP | SoundJam
+  note: Apple bought SoundJam MP from Casady & Greene's developers in 2000 and turned it into iTunes 1.0, released in January 2001.

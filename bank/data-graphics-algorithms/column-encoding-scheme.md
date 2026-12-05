@@ -11,7 +11,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 ## Null pointer exception
 - delta encoding | delta | delta coding | delta compression (auto)
 - bit packing | bit packed (auto)
-- Variable-byte encoding | VByte (auto)
+- variable-byte encoding | VByte (auto)
 - Gorilla (auto)
 
 ## Heisenbug
@@ -26,8 +26,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - Elf (auto)
 - TSXor (auto)
 - Masked VByte (auto)
-- Group varint (auto)
-- Varint-G8IU (auto)
+- group varint (auto)
 - Varint-SU (auto)
 - Rice coding | Golomb-Rice (auto)
 - Simple16 (auto)
@@ -36,7 +35,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - SIMD-BP128 | BP128 (auto)
 - BitWeaving (auto)
 - frame of reference | FOR (auto)
-- Front coding | incremental encoding (auto)
+- front coding | incremental encoding (auto)
 - Byte stream split (auto)
 - Delta-length byte array (auto)
 - Simple-8b (auto)
@@ -53,15 +52,17 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - FFOR | fused frame of reference (auto)
 - Delta-of-delta encoding (auto)
 - ORC RLE v2 (auto)
-- Delta binary packed | DBP (auto)
-- Delta byte array (auto)
+- delta binary packed | DBP (auto)
+- delta byte array (auto)
 - PForDelta | PFD (auto)
 - FastLanes (auto)
 - Sprintz (auto)
 - FastPFOR (auto)
+- pseudodecimal encoding (auto)
 
 ## Bit Flip
-- pseudodecimal encoding
+- Varint-G8IU
+  note: Varint-G8IU was introduced in the CIKM 2011 paper 'SIMD-Based Decoding of Posting Lists' from Amazon's A9, co-authored by Alexander Stepanov, creator of the C++ Standard Template Library.
 
 ## Inbox
 - Huffman coding (suggested: leak)

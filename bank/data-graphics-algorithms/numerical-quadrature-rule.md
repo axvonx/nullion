@@ -12,7 +12,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Gauss–Legendre quadrature | Gauss-Legendre quadrature | Gauss–Legendre | Legendre quadrature (auto)
 - Simpson's rule | Simpson rule | Simpson's | Simpson quadrature | Simpson's 1/3 rule (auto)
 - Romberg integration | Romberg method | Romberg quadrature | Romberg (auto)
-- Midpoint rule | midpoint rectangle rule | midpoint quadrature (auto)
+- midpoint rule | midpoint rectangle rule | midpoint quadrature (auto)
 - Gaussian quadrature | Gauss quadrature (auto)
 
 ## Race condition
@@ -28,7 +28,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Stroud cube rules (auto)
 - Strang–Fix rules (auto)
 - Hammer–Stroud rules (auto)
-- Rank-1 lattice rule (auto)
+- rank-1 lattice rule (auto)
 - Korobov rule | Korobov lattice rule (auto)
 - Niederreiter sequence (auto)
 - Weddle's rule (auto)
@@ -61,19 +61,20 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Fejér quadrature | Fejér's first rule (auto)
 - Richardson-extrapolated trapezoid rule (auto)
 - Richardson-extrapolated Simpson rule (auto)
-- Tensor-product Gauss rule (auto)
+- tensor-product Gauss rule (auto)
 - Radon's rules (auto)
-- Tensor-product Clenshaw–Curtis rule (auto)
+- tensor-product Clenshaw–Curtis rule (auto)
 - Faure sequence (auto)
 - Hammersley point set | Hammersley sequence (auto)
 - Fibonacci lattice rule | Fibonacci lattice (auto)
-- Sinc quadrature (auto)
-- Bode's rule (auto)
+- sinc quadrature (auto)
 - Gauss–Gegenbauer quadrature | Gegenbauer quadrature (auto)
 - Gauss–Chebyshev quadrature of the second kind (auto)
 - Fejér's second rule (auto)
 - sparse-grid quadrature (auto)
 - van den Bos quadrature | van den Bos rule (auto)
+- exp–sinh quadrature | exp-sinh quadrature (auto)
 
 ## Bit Flip
-- exp–sinh quadrature | exp-sinh quadrature
+- Bode's rule
+  note: 'Bode's rule' is a misnomer for Boole's rule, spread by a typographical error in Abramowitz and Stegun's Handbook of Mathematical Functions (p. 886), as MathWorld notes.

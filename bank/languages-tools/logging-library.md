@@ -65,7 +65,6 @@ id: logging-library · domain: languages-tools · status: approved
 - go-kit/log (auto)
 - seelog (auto)
 - hclog | go-hclog (auto)
-- NanoLog (auto)
 - quill (auto)
 - g3log (auto)
 - LuaLogging (auto)
@@ -85,9 +84,11 @@ id: logging-library · domain: languages-tools · status: approved
 - flexi_logger (auto)
 - log4rs (auto)
 - reload4j (auto)
+- console_bridge (auto)
 
 ## Bit Flip
-- console_bridge
+- NanoLog
+  note: Stanford's NanoLog, by Stephen Yang, Seo Jin Park and John Ousterhout and presented at USENIX ATC 2018, logs with a median latency of about 7 nanoseconds by extracting static log text at compile time and formatting messages later, offline.
 
 ## Inbox
 - python-json-logger (suggested: heisenbug)

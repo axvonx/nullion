@@ -253,7 +253,8 @@ describe('the answer bank', () => {
   it('places the user-specified lock answers', () => {
     const fissile = set.check('lock', 'fissile lock');
     const cna = set.check('lock', 'CNA lock');
-    expect(fissile.kind === 'accepted' && fissile.entry.tier).toBe('bitflip');
+    // fissile lock was the Bit Flip until the storied-rarity review (owner, 2026-12-05); now Heisenbug.
+    expect(fissile.kind === 'accepted' && fissile.entry.tier).toBe('heisenbug');
     expect(cna.kind === 'accepted' && cna.entry.tier).toBe('heisenbug');
   });
 

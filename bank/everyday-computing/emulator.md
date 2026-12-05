@@ -99,6 +99,8 @@ id: emulator · domain: everyday-computing · status: approved
 - Gens | Gens/GS (auto)
 - Kega Fusion (auto)
 - SheepShaver (auto)
+- FreeDO (auto)
+- Kronos (auto)
 
 ## Bit Flip
 - PearPC
@@ -106,5 +108,3 @@ id: emulator · domain: everyday-computing · status: approved
 ## Inbox
 - Cxbx-Reloaded (suggested: heisenbug)
 - Vita3K (suggested: heisenbug)
-- Kronos (suggested: heisenbug)
-- FreeDO (suggested: heisenbug)

@@ -23,7 +23,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Galil-Seiferas algorithm | Galil-Seiferas (auto)
 - Backward DAWG Matching | BDM (auto)
 - McCreight (auto)
-- Failure function | prefix function (auto)
+- failure function | prefix function (auto)
 - Turbo-BM (auto)
 - Multiple Shift-And (auto)
 - Franek-Jennings-Smyth | FJS (auto)
@@ -39,7 +39,6 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Amir-Lewenstein-Porat (auto)
 - Galil-Giancarlo (auto)
 - Galil-Park (auto)
-- Weiner's algorithm (auto)
 - Farach's algorithm (auto)
 - Larsson-Sadakane (auto)
 - Colussi (auto)
@@ -59,18 +58,20 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Manber-Myers (auto)
 - Morris-Pratt (auto)
 - Tuned Boyer-Moore (auto)
-- Alpha-skip search (auto)
+- alpha-skip search (auto)
 - Hash-q (auto)
 - Reverse Factor (auto)
 - DC3 | skew algorithm (auto)
 - SA-IS | Nong-Zhang-Chan (auto)
-- Two-way string-matching | Two-way string-matching algorithm | Two-Way algorithm | Crochemore-Perrin (auto)
+- two-way string-matching | Two-way string-matching algorithm | Two-Way algorithm | Crochemore-Perrin (auto)
 - Bitap | Bitap algorithm | Baeza-Yates-Gonnet (auto)
 - Burrows-Wheeler search (auto)
 - Quick Search | Sunday algorithm (auto)
+- Zhu-Takaoka | Zhu–Takaoka string matching algorithm | Zhu-Takaoka string matching algorithm (auto)
 
 ## Bit Flip
-- Zhu-Takaoka | Zhu–Takaoka string matching algorithm | Zhu-Takaoka string matching algorithm
+- Weiner's algorithm
+  note: Peter Weiner's 1973 algorithm was the first linear-time suffix tree construction, and Donald Knuth called it the 'Algorithm of the Year 1973'.
 
 ## Inbox
 - Cole-Gottlieb-Lewenstein (suggested: heisenbug)

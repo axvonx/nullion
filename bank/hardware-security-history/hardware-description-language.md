@@ -25,7 +25,6 @@ id: hardware-description-language · domain: hardware-security-history · status
 - AHPL | A Hardware Programming Language (auto)
 - VerilogCSP (auto)
 - Ruby HDL | Ruby (hardware description language) (auto)
-- Lola (auto)
 - Network Definition Language (auto)
 - Lava (auto)
 - Clash (auto)
@@ -72,9 +71,11 @@ id: hardware-description-language · domain: hardware-security-history · status
 - CONLAN (auto)
 - HILO | HILO HDL (auto)
 - Hydra (auto)
+- ELLA (auto)
 
 ## Bit Flip
-- ELLA
+- Lola
+  note: Lola is a hardware description language designed by Niklaus Wirth, creator of Pascal, and used with his Project Oberon hardware work.
 
 ## Inbox
 - Veriloggen (suggested: race)

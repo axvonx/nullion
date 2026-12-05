@@ -74,7 +74,6 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Backbone.Marionette | Marionette.js | Marionette (auto)
 
 ## Race condition
-- Hyperapp (auto)
 - Inferno | Inferno.js (auto)
 - Emotion | Emotion.js (auto)
 
@@ -90,6 +89,8 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Chosen | Chosen.js (auto)
 - Astro (auto)
 - Polymer (auto)
+- ChocolateChip-JS (auto)
 
 ## Bit Flip
-- ChocolateChip-JS
+- Hyperapp
+  note: Hyperapp shipped a complete view layer with a virtual DOM and state management in about 1 kB of minified, gzipped JavaScript.

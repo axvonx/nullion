@@ -82,7 +82,8 @@ id: package-manager · domain: languages-tools · status: approved
 - Synaptic (auto)
 - Npackd (auto)
 - AppGet (auto)
-- Cabal (auto)
+- akku (auto)
 
 ## Bit Flip
-- akku
+- Cabal
+  note: Haskell's Cabal gave its name to "cabal hell", the widely retold term for its notoriously unresolvable dependency-version conflicts.

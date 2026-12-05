@@ -131,7 +131,6 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - BQP/mlog (auto)
 - BQP/qlog (auto)
 - BQP-OBDD (auto)
-- BQP_CTC (auto)
 - k-BWBP (auto)
 - CC^0 (auto)
 - C_kP (auto)
@@ -206,10 +205,12 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - CH | counting hierarchy (auto)
 - NL | NLOGSPACE | nondeterministic log space (auto)
 - SC (auto)
+- A_0PP (auto)
+  note: A Complexity Zoo oddity from Vyalyi's work on QMA, later proved equal to PP by Kuperberg.
 
 ## Bit Flip
-- A_0PP
-  note: A Complexity Zoo oddity from Vyalyi's work on QMA, later proved equal to PP by Kuperberg.
+- BQP_CTC
+  note: Aaronson and Watrous (2008) proved that quantum computers with access to closed timelike curves (time travel) decide exactly PSPACE, the same as classical computers with time travel.
 
 ## Inbox
 - ⊕SAC^0 (suggested: race)

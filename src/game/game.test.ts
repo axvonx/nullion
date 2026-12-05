@@ -70,7 +70,7 @@ describe('game loop', () => {
       expect(r.locked!.entry.name).toBe('fissile lock');
       expect(r.timedOut).toBe(false);
       expect(r.buzzer).toEqual({ guess: 'fissile lock', accepted: true });
-      expect(g.depth).toBe(13);
+      expect(g.depth).toBe(8); // Heisenbug since the Bit Flip review (2026-12-05)
     });
 
     it('a typo is corrected even in confirm mode (there is no time left to confirm)', () => {

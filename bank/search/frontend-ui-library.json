@@ -4,6 +4,7 @@
  "jQuery": "jQuery JavaScript library",
  "Tailwind CSS": "Tailwind CSS utility-first CSS framework",
  "Bootstrap": "Bootstrap front-end CSS framework",
+ "MooTools": "MooTools JavaScript framework",
  "AngularJS": "AngularJS JavaScript MVC framework",
  "Angular Material": "Angular Material UI component library",
  "Backbone": "Backbone.js JavaScript framework",
@@ -23,7 +24,6 @@
  "MobX": "MobX JavaScript state management library",
  "Gatsby": "Gatsby React static site framework",
  "ExtJS": "Ext JS JavaScript UI framework Sencha",
- "MooTools": "MooTools JavaScript framework",
  "Carbon": "Carbon Design System IBM React components",
  "Angular UI Bootstrap": "Angular UI Bootstrap AngularJS directives",
  "Bootstrap Select": "Bootstrap Select jQuery plugin dropdown",
@@ -62,7 +62,6 @@
  "Stimulus": "Stimulus Hotwire JavaScript framework",
  "Recoil": "Recoil React state management library Meta",
  "Backbone.Marionette": "Backbone.Marionette JavaScript application framework",
- "Hyperapp": "Hyperapp minimal JavaScript UI library",
  "Inferno": "Inferno JavaScript UI library React-like",
  "Emotion": "Emotion CSS-in-JS library",
  "Angular Gridster": "angular-gridster AngularJS dashboard grid",
@@ -76,5 +75,6 @@
  "Chosen": "Chosen jQuery select box plugin",
  "Astro": "Astro web framework islands",
  "Polymer": "Polymer library Google web components",
- "ChocolateChip-JS": "ChocolateChip-JS mobile JavaScript framework"
+ "ChocolateChip-JS": "ChocolateChip-JS mobile JavaScript framework",
+ "Hyperapp": "Hyperapp minimal JavaScript UI library"
 }

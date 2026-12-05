@@ -1,14 +1,12 @@
 {
  "Curve25519": "Curve25519 elliptic curve",
  "P-256": "NIST P-256 elliptic curve secp256r1",
- "Grumpkin": "Grumpkin elliptic curve cycle with BN254",
  "secp256k1": "secp256k1 elliptic curve Bitcoin",
  "P-521": "NIST P-521 elliptic curve",
  "P-192": "NIST P-192 elliptic curve secp192r1",
  "P-224": "NIST P-224 elliptic curve secp224r1",
  "P-384": "NIST P-384 elliptic curve secp384r1",
  "Curve41417": "Curve41417 elliptic curve",
- "Vesta": "Vesta elliptic curve Pasta curves Mina",
  "BLS24-315": "BLS24-315 pairing-friendly elliptic curve",
  "BLS24-317": "BLS24-317 pairing-friendly elliptic curve",
  "BW6-761": "BW6-761 pairing-friendly elliptic curve",
@@ -64,7 +62,9 @@
  "sect163r2": "sect163r2 SEC 2 binary elliptic curve",
  "brainpoolP224r1": "brainpoolP224r1 Brainpool elliptic curve RFC 5639",
  "brainpoolP512r1": "brainpoolP512r1 Brainpool elliptic curve RFC 5639",
- "FourQ": "FourQ elliptic curve Costello Longa",
  "Stark curve": "Stark curve elliptic curve StarkWare",
- "BW6-633": "BW6-633 pairing-friendly elliptic curve"
+ "Grumpkin": "Grumpkin elliptic curve cycle with BN254",
+ "Vesta": "Vesta elliptic curve Pasta curves Mina",
+ "BW6-633": "BW6-633 pairing-friendly elliptic curve",
+ "FourQ": "FourQ elliptic curve Costello Longa"
 }

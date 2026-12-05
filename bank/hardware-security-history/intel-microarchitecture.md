@@ -33,6 +33,9 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Conroe (auto)
 - Penryn (auto)
 
+## Memory leak
+- i486 (auto)
+
 ## Race condition
 - Knights Landing | KNL (auto)
 - P6 (auto)
@@ -80,7 +83,6 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Larrabee
 
 ## Inbox
-- i486 (suggested: leak)
 - P54C (suggested: heisenbug)
 - Meteor Lake (suggested: race)
 - Lunar Lake (suggested: race)

@@ -71,7 +71,7 @@ id: network-protocol · domain: os-systems · status: approved
 - DNS over HTTPS | DoH (auto)
 - Universal Plug and Play | UPnP (auto)
 - WHOIS (auto)
-- Syslog (auto)
+- syslog (auto)
 - QOTD | Quote of the Day (auto)
 - STP | STP Spanning Tree Protocol (auto)
 - RIP | RIP Routing Information Protocol (auto)
@@ -168,6 +168,7 @@ id: network-protocol · domain: os-systems · status: approved
 - Registration Data Access Protocol | RDAP (auto)
 - Dante | Dante (networking) (auto)
 - Gemini | Gemini (protocol) (auto)
+- RIPng (auto)
 
 ## Heisenbug
 - ES-IS (auto)
@@ -295,7 +296,7 @@ id: network-protocol · domain: os-systems · status: approved
 - Bearer-Independent Call Control | BICC (auto)
 - Bolt | Bolt (network protocol) (auto)
 - CIMD (auto)
-- CcTalk (auto)
+- ccTalk (auto)
 - Central Authentication Service | CAS (auto)
 - Certificate Management Protocol | CMP (auto)
 - Certificate Management over CMS | CMC (auto)
@@ -324,7 +325,7 @@ id: network-protocol · domain: os-systems · status: approved
 - ICMP Router Discovery Protocol | IRDP (auto)
 - IP Flow Information Export | IPFIX (auto)
 - IPOP (auto)
-- IWARP (auto)
+- iWARP (auto)
 - Independent Computing Architecture | ICA (auto)
 - IndieAuth (auto)
 - Internet Gateway Device Protocol | IGD (auto)
@@ -332,7 +333,6 @@ id: network-protocol · domain: os-systems · status: approved
 - Internet Open Trading Protocol | IOTP (auto)
 - Internet Protocol Control Protocol | IPCP (auto)
 - Internet Protocol Device Control | IPDC (auto)
-- Internet Stream Protocol (auto)
 - L2TPv3 (auto)
 - LAPB (auto)
 - Lightweight Access Point Protocol | LWAPP (auto)
@@ -534,7 +534,7 @@ id: network-protocol · domain: os-systems · status: approved
 - AFS | Andrew File System (auto)
 - AWDL | Apple Wireless Direct Link (auto)
 - EDHOC (auto)
-- Alternating bit protocol (auto)
+- alternating bit protocol (auto)
 - ALC | Asynchronous Layered Coding (auto)
 - IBM Advanced Peer-to-Peer Networking | APPN (auto)
 - Link-Local Multicast Name Resolution | LLMNR (auto)
@@ -590,10 +590,12 @@ id: network-protocol · domain: os-systems · status: approved
 - Next Steps in Signaling | NSIS (auto)
 - DICT (auto)
 - SDLC (auto)
+- EtherIP (auto)
+  note: RFC 3378's tunnel of whole Ethernet frames inside IP packets, as IP protocol 97.
 
 ## Bit Flip
-- EtherIP
-  note: RFC 3378's tunnel of whole Ethernet frames inside IP packets, as IP protocol 97.
+- Internet Stream Protocol
+  note: The experimental ST/ST2 real-time streaming protocol was assigned IP version number 5, which is why the successor to IPv4 is IPv6 and there is no 'IPv5'.
 
 ## Inbox
 - I.430 (suggested: heisenbug)
@@ -608,4 +610,3 @@ id: network-protocol · domain: os-systems · status: approved
 - X.25 PAD | X.25 Packet Assembler/Disassembler Protocol (suggested: leak)
 - SSH File Transfer (suggested: leak)
 - MPTCP (suggested: race)
-- RIPng (suggested: race)

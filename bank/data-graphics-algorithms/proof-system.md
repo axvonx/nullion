@@ -9,7 +9,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 ## Null pointer exception
 - Sequent calculus (auto)
 - Martin-Löf type theory | MLTT | intuitionistic type theory (auto)
-- Resolution | Resolution (logic) (auto)
+- resolution | Resolution (logic) (auto)
 - Lean kernel | Lean's kernel | Lean | Lean 4 kernel (auto)
 
 ## Memory leak
@@ -25,8 +25,8 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 
 ## Heisenbug
 - System U (auto)
-- Lambda-mu calculus | λμ-calculus (auto)
-- Hypersequent (auto)
+- lambda-mu calculus | λμ-calculus (auto)
+- hypersequent (auto)
 - Model elimination (auto)
 - Ligero (auto)
 - Aurora (auto)
@@ -48,7 +48,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Isabelle/Pure (auto)
 - Incorrectness logic (auto)
 - Connection calculus | Connection method (auto)
-- Lambda-Pi calculus modulo | λΠ-calculus modulo (auto)
+- lambda-Pi calculus modulo | λΠ-calculus modulo (auto)
 - Sum-of-squares proof system | SOS (auto)
 - Ordered resolution (auto)
 - Lovász-Schrijver proof system (auto)
@@ -66,14 +66,13 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Gentzen's NK (auto)
 - Frege's Begriffsschrift | Begriffsschrift (auto)
 - Lambek calculus | Lambek's calculus (auto)
-- Hyperresolution (auto)
+- hyperresolution (auto)
 - Superposition calculus (auto)
 - Linear logic (auto)
 - Method of analytic tableaux (auto)
 - Nested sequent calculus (auto)
 - Proof net (auto)
-- Logic for Computable Functions | LCF (auto)
-- Epsilon calculus | Hilbert's epsilon calculus (auto)
+- epsilon calculus | Hilbert's epsilon calculus (auto)
 - KeY (auto)
 - Gentzen's NJ (auto)
 - Gentzen's LJ (auto)
@@ -82,20 +81,22 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Girard's LL (auto)
 - Display calculus (auto)
 - Hypersequent calculus (auto)
-- Calculus of structures (auto)
+- calculus of structures (auto)
 - Prefixed tableaux (auto)
 - Polynomial calculus (auto)
 - Cutting planes | Cutting planes proof system (auto)
 - Extensional type theory | ETT (auto)
 - Rely-guarantee logic (auto)
-- Extended Frege system (auto)
+- extended Frege system (auto)
 - Separation logic | Reynolds separation logic | Concurrent separation logic (auto)
 - Automath (auto)
 - Nullstellensatz certificates | Nullstellensatz proof system (auto)
 - Spartan (auto)
+- Cirquent calculus (auto)
 
 ## Bit Flip
-- Cirquent calculus
+- Logic for Computable Functions | LCF
+  note: Robin Milner's LCF prover (Edinburgh, 1970s) introduced the ML programming language as its 'meta language' and the LCF approach of theorems as an abstract type, which HOL and Isabelle inherited.
 
 ## Inbox
 - Paramodulation (suggested: race)

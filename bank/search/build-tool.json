@@ -1,7 +1,6 @@
 {
  "make": "GNU make build tool",
  "Maven": "Apache Maven build tool",
- "redo": "redo recursive build system djb",
  "Ant": "Apache Ant build tool",
  "Autoconf": "GNU Autoconf configure script generator",
  "Bazel": "Bazel build tool Google",
@@ -36,7 +35,6 @@
  "qmake": "qmake Qt build tool",
  "Stack": "Stack Haskell build tool",
  "Buildr": "Buildr Ruby build tool",
- "Cons": "Cons Perl software construction tool",
  "Premake": "Premake build configuration generator",
  "Just": "just command runner justfile",
  "Dune": "Dune OCaml build system",
@@ -77,5 +75,7 @@
  "EasyBuild": "EasyBuild HPC software build tool",
  "Mix": "Mix Elixir build tool",
  "Nx": "Nx monorepo build system Nrwl",
- "icmake": "icmake build utility"
+ "Cons": "Cons Perl software construction tool",
+ "icmake": "icmake build utility",
+ "redo": "redo recursive build system djb"
 }

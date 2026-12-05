@@ -2,13 +2,9 @@
  "Cooley-Tukey": "Cooley-Tukey FFT algorithm",
  "decimation-in-time FFT": "decimation-in-time FFT algorithm",
  "FFTW": "FFTW fast Fourier transform library",
- "Schönhage-Strassen": "Schönhage-Strassen FFT integer multiplication algorithm",
- "split-radix FFT": "split-radix FFT algorithm",
- "Schönhage-Strassen transform": "Schönhage-Strassen transform FFT",
  "Goertzel algorithm": "Goertzel algorithm DFT single frequency",
  "Bailey's FFT algorithm": "Bailey's FFT algorithm four-step",
- "Irrational base discrete weighted transform": "irrational base discrete weighted transform IBDWT FFT",
- "Sliding DFT": "sliding DFT discrete Fourier transform",
+ "sliding DFT": "sliding DFT discrete Fourier transform",
  "decimation-in-frequency FFT": "decimation-in-frequency FFT algorithm",
  "radix-16 FFT": "radix-16 FFT algorithm",
  "Duhamel-Hollmann algorithm": "Duhamel-Hollmann split-radix FFT",
@@ -54,5 +50,9 @@
  "radix-4 Stockham FFT": "radix-4 Stockham FFT algorithm",
  "Good-Thomas algorithm": "Good-Thomas prime-factor FFT algorithm",
  "Winograd FFT": "Winograd FFT algorithm",
- "Cyclotomic fast Fourier transform": "cyclotomic fast Fourier transform algorithm"
+ "Schönhage-Strassen": "Schönhage-Strassen FFT integer multiplication algorithm",
+ "split-radix FFT": "split-radix FFT algorithm",
+ "Schönhage-Strassen transform": "Schönhage-Strassen transform FFT",
+ "cyclotomic fast Fourier transform": "cyclotomic fast Fourier transform algorithm",
+ "irrational base discrete weighted transform": "irrational base discrete weighted transform IBDWT FFT"
 }

@@ -66,7 +66,6 @@ id: code-formatter · domain: languages-tools · status: approved
 
 ## Heisenbug
 - cabal-fmt (auto)
-- fourmolu (auto)
 - hindent (auto)
 - gdformat (auto)
 - fantomas (auto)
@@ -162,9 +161,11 @@ id: code-formatter · domain: languages-tools · status: approved
 - hackfmt (auto)
 - JuliaFormatter (auto)
 - jq (auto)
+- txtpbfmt (auto)
 
 ## Bit Flip
-- txtpbfmt
+- fourmolu
+  note: Fourmolu is a fork of the Haskell formatter Ormolu, which deliberately offers almost no configuration; the fork exists to add configuration options, and its name puns on its default of four-space indentation.
 
 ## Inbox
 - terraform fmt (suggested: heisenbug)

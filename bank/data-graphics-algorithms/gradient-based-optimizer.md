@@ -12,7 +12,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - L-BFGS | Limited-memory BFGS (auto)
 - Newton's method | Newton-Raphson (auto)
 - RMSProp | Root Mean Square Propagation (auto)
-- Momentum | SGD with momentum | heavy ball | momentum SGD (auto)
+- momentum | SGD with momentum | heavy ball | momentum SGD (auto)
 - Nesterov accelerated gradient | NAG | Nesterov momentum (auto)
 
 ## Memory leak
@@ -22,7 +22,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - BFGS | Broyden-Fletcher-Goldfarb-Shanno (auto)
 - Gauss-Newton | Gauss-Newton algorithm (auto)
 - Ranger (auto)
-- Conjugate gradient | CG (auto)
+- conjugate gradient | CG (auto)
 
 ## Heisenbug
 - Schedule-Free AdamW | Schedule-Free (auto)
@@ -38,9 +38,9 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - AdaGrad-Norm (auto)
 - diffGrad (auto)
 - nonlinear conjugate gradient | Nonlinear conjugate gradient method (auto)
-- Proximal gradient descent | proximal gradient | ISTA | Proximal gradient method (auto)
-- Coordinate descent | stochastic coordinate descent (auto)
-- Mirror descent (auto)
+- proximal gradient descent | proximal gradient | ISTA | Proximal gradient method (auto)
+- coordinate descent | stochastic coordinate descent (auto)
+- mirror descent (auto)
 - Frank-Wolfe | conditional gradient | Frank–Wolfe algorithm (auto)
 - Adadelta (auto)
 - LAMB | Layer-wise Adaptive Moments | Layer-wise Adaptive Moments optimizer for Batch training (auto)

@@ -169,7 +169,6 @@ id: music-software · domain: everyday-computing · status: approved
 - Kyma | Kyma (sound design language) (auto)
 - LinuxSampler (auto)
 - Liquid Rhythm (auto)
-- Songsmith | Microsoft Research Songsmith (auto)
 - Music Macro Language | MML (auto)
 - OpenMusic (auto)
 - Orchidée | Orchidee (auto)
@@ -197,9 +196,11 @@ id: music-software · domain: everyday-computing · status: approved
 - KORG DS-10 | DS-10 (auto)
 - Vanguard | Vanguard (synthesizer) (auto)
 - Sweep | Sweep (software) (auto)
+- Hierarchical Music Specification Language | HMSL (auto)
 
 ## Bit Flip
-- Hierarchical Music Specification Language | HMSL
+- Songsmith | Microsoft Research Songsmith
+  note: Microsoft Research's 2009 Songsmith generated chord accompaniment for a sung melody, and its awkward promotional video and the 'Songsmith remixes' of famous rock vocals became an internet meme.
 
 ## Inbox
 - Furnace (suggested: heisenbug)

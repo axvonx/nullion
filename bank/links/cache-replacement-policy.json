@@ -4,7 +4,6 @@
   "2Q": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
   "ARC": "https://en.wikipedia.org/wiki/Adaptive_replacement_cache",
   "BRRIP": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
-  "Bit-PLRU": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
   "CAR": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
   "CLOCK": "https://en.wikipedia.org/wiki/Page_replacement_algorithm#Clock",
   "CLOCK-Pro": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
@@ -22,12 +21,13 @@
   "MRU": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
   "NRU": "https://en.wikipedia.org/wiki/Page_replacement_algorithm#Not_recently_used",
   "RRIP": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
-  "Random replacement": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
   "SLRU": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
   "SRRIP": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
-  "Second chance": "https://en.wikipedia.org/wiki/Page_replacement_algorithm#Second-chance",
-  "Segmented FIFO": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
-  "Tree-PLRU": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
-  "W-TinyLFU": "https://github.com/ben-manes/caffeine"
+  "W-TinyLFU": "https://github.com/ben-manes/caffeine",
+  "random replacement": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
+  "second chance": "https://en.wikipedia.org/wiki/Page_replacement_algorithm#Second-chance",
+  "tree-PLRU": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
+  "bit-PLRU": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
+  "segmented FIFO": "https://en.wikipedia.org/wiki/Cache_replacement_policies"
  }
 }

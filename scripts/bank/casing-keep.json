@@ -1,20 +1,242 @@
 {
- "computational-model": [
-  "API-Calculus",
-  "Warren Abstract Machine"
- ],
- "computer-port": [
-  "Attachment Unit Interface",
-  "Pmod Interface"
- ],
- "data-structure": [
-  "K-D heap",
-  "K-D-B-tree",
-  "Retrieval Data Structure"
- ],
- "software-metric": [
-  "Maintainability Index",
-  "Simple Function Point",
-  "Weighted Micro Function Points"
- ]
+  "approximate-nearest-neighbor-index": [
+    "LSH Forest"
+  ],
+  "assistive-technology": [
+    "Talking tactile tablet"
+  ],
+  "chatbot": [
+    "Character.ai"
+  ],
+  "classic-ai-program": [
+    "Advice taker",
+    "LISP",
+    "Procedural reasoning system"
+  ],
+  "combinatorial-optimization-heuristic": [
+    "Bees algorithm",
+    "MAX-MIN ant system"
+  ],
+  "compiler": [
+    "IAR C/C++ Compiler",
+    "Salford C++ Compiler"
+  ],
+  "computational-geometry-algorithm": [
+    "Minkowski Portal Refinement"
+  ],
+  "computational-model": [
+    "API-Calculus",
+    "Warren Abstract Machine"
+  ],
+  "computer-port": [
+    "Attachment Unit Interface",
+    "Pmod Interface"
+  ],
+  "conflict-free-replicated-data-type": [
+    "2P-Set",
+    "2P2P-Graph",
+    "G-Counter",
+    "G-Set",
+    "LWW-Element-Set",
+    "LWW-Register",
+    "MV-Register",
+    "OR-Set",
+    "PN-Counter",
+    "PN-Set",
+    "RW-Set"
+  ],
+  "data-structure": [
+    "K-D heap",
+    "K-D-B-tree",
+    "Retrieval Data Structure"
+  ],
+  "defunct-computer-company": [
+    "Calcomp"
+  ],
+  "design-pattern": [
+    "Command Query Responsibility Segregation",
+    "Single Table Inheritance"
+  ],
+  "design-principle": [
+    "Law of Demeter"
+  ],
+  "distributed-hash-table": [
+    "Content-addressable network"
+  ],
+  "domain-specific-language": [
+    "Design By Numbers"
+  ],
+  "error-code": [
+    "Tornado code"
+  ],
+  "file-sharing": [
+    "Bitblinder"
+  ],
+  "gradient-based-optimizer": [
+    "Madgrad",
+    "Novograd"
+  ],
+  "graphics-card": [
+    "Riva"
+  ],
+  "historical-cipher": [
+    "Arnold Cipher"
+  ],
+  "ieee-802-standard": [
+    "Data center bridging"
+  ],
+  "linux-kernel-config-option": [
+    "Completely fair queueing",
+    "IIO Framework"
+  ],
+  "linux-network-interface-type": [
+    "Frame relay"
+  ],
+  "lock": [
+    "ACCESS EXCLUSIVE lock",
+    "ACCESS SHARE lock",
+    "ROW EXCLUSIVE lock",
+    "ROW SHARE lock",
+    "SHARE ROW EXCLUSIVE lock",
+    "SHARE UPDATE EXCLUSIVE lock"
+  ],
+  "lossless-compression-algorithm": [
+    "Algorithm BSTW",
+    "Context Tree Weighting (CTW)",
+    "Modified Huffman coding"
+  ],
+  "malware-family": [
+    "Babylonrat",
+    "Bitrat",
+    "BootKitty",
+    "Buerloader",
+    "Cryptbot",
+    "Danabot",
+    "Donutloader",
+    "Ipstorm",
+    "Kirk Ransomware",
+    "Limerat",
+    "MagicRat",
+    "Pingpull",
+    "Revcoderat",
+    "Revengerat",
+    "Rotajakiro",
+    "Wirelurker",
+    "Xpertrat"
+  ],
+  "map-software": [
+    "Geohash"
+  ],
+  "multiplication-algorithm": [
+    "Ancient Egyptian multiplication"
+  ],
+  "network-protocol": [
+    "Dynamic synchronous transfer mode"
+  ],
+  "non-cryptographic-hash-function": [
+    "Toeplitz Hash Algorithm"
+  ],
+  "operating-system": [
+    "Debris linux",
+    "Wando linux"
+  ],
+  "programming-language": [
+    "Advice taker",
+    "Design By Numbers",
+    "Maxscript",
+    "Reversed brainfuck",
+    "Robotc",
+    "Rpal"
+  ],
+  "pseudorandom-number-generator": [
+    "Feedback with Carry Shift Registers"
+  ],
+  "removable-storage": [
+    "Double-density compact disc",
+    "Mini CD"
+  ],
+  "routing-protocol": [
+    "Associativity-based routing",
+    "Augmented tree-based routing",
+    "Fisheye State Routing",
+    "Multipath On-demand Routing",
+    "On Demand Routing",
+    "Scalable Source Routing",
+    "Vehicular Reactive Routing"
+  ],
+  "scheduling-algorithm": [
+    "Deficit Weighted Round Robin",
+    "Least Attained Service",
+    "Self-Clocked Fair Queueing",
+    "Stochastic Fair Queueing"
+  ],
+  "shading-technique": [
+    "Forward+"
+  ],
+  "social-network": [
+    "Lego Life"
+  ],
+  "software-metric": [
+    "Maintainability Index",
+    "Simple Function Point",
+    "Weighted Micro Function Points"
+  ],
+  "static-analysis-tool": [
+    "Ikos"
+  ],
+  "stream-processing-system": [
+    "Lossy Count Algorithm"
+  ],
+  "string-matching-algorithm": [
+    "Backward DAWG Matching",
+    "Backward Oracle Matching",
+    "Forward DAWG Matching",
+    "Multiple Shift-And",
+    "Quick Search",
+    "Reverse Factor",
+    "Set Backward Oracle Matching",
+    "Set Horspool",
+    "Tuned Boyer-Moore"
+  ],
+  "system-on-chip": [
+    "VEGA Microprocessors"
+  ],
+  "tech-conference": [
+    "EUROCRYPT",
+    "Fosscomm",
+    "INTERSPEECH",
+    "Webist"
+  ],
+  "texture-compression-format": [
+    "Neural Texture Compression"
+  ],
+  "typeface": [
+    "Sans forgetica",
+    "Sil Abyssinica",
+    "Sil Andikanewbasic",
+    "Sil Annapurna",
+    "Sil Awami Nastaliq",
+    "Sil Doulos",
+    "Sil Ezra",
+    "Sil Galatia",
+    "Sil Gentium",
+    "Sil Gentium Basic",
+    "Sil Gentiumplus",
+    "Sil Mondulkiri",
+    "Sil Nuosusil",
+    "Sil Scheherazade",
+    "Sil Shimenkan",
+    "Sil Sophia Nubian",
+    "Sil Tagmukay",
+    "Sil Taiheritagepro",
+    "Sil Zaghawa Beria",
+    "Wqy Microhei",
+    "Wqy Zenhei"
+  ],
+  "x86-cpu-feature-flag": [
+    "Extended MMX"
+  ],
+  "window-manager": [
+    "Scwm"
+  ]
 }

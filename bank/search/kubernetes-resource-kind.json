@@ -1,7 +1,6 @@
 {
  "Deployment": "Kubernetes Deployment resource",
  "Pod": "Kubernetes Pod",
- "PodDisruptionBudget": "Kubernetes PodDisruptionBudget",
  "DaemonSet": "Kubernetes DaemonSet",
  "ReplicaSet": "Kubernetes ReplicaSet",
  "StatefulSet": "Kubernetes StatefulSet",
@@ -22,13 +21,9 @@
  "Ingress": "Kubernetes Ingress resource",
  "ResourceQuota": "Kubernetes ResourceQuota",
  "Role": "Kubernetes Role RBAC",
- "Endpoints": "Kubernetes Endpoints resource",
- "LimitRange": "Kubernetes LimitRange",
  "IPAddress": "Kubernetes IPAddress networking API",
- "Binding": "Kubernetes Binding API resource",
  "CSIDriver": "Kubernetes CSIDriver storage",
  "CertificateSigningRequest": "Kubernetes CertificateSigningRequest",
- "StorageVersion": "Kubernetes StorageVersion API resource",
  "MutatingAdmissionPolicyBinding": "Kubernetes MutatingAdmissionPolicyBinding",
  "MutatingAdmissionPolicy": "Kubernetes MutatingAdmissionPolicy",
  "ClusterTrustBundle": "Kubernetes ClusterTrustBundle",
@@ -58,7 +53,6 @@
  "ValidatingAdmissionPolicy": "Kubernetes ValidatingAdmissionPolicy",
  "APIService": "Kubernetes APIService aggregation",
  "ControllerRevision": "Kubernetes ControllerRevision",
- "ComponentStatus": "Kubernetes ComponentStatus",
  "PodTemplate": "Kubernetes PodTemplate",
  "ResourceClaim": "Kubernetes ResourceClaim",
  "PodGroup": "Kubernetes PodGroup",
@@ -68,5 +62,11 @@
  "Workload": "Kubernetes Workload API",
  "StorageClass": "Kubernetes StorageClass",
  "StorageVersionMigration": "Kubernetes StorageVersionMigration API resource",
- "FlowSchema": "Kubernetes FlowSchema API Priority and Fairness"
+ "PodDisruptionBudget": "Kubernetes PodDisruptionBudget",
+ "Binding": "Kubernetes Binding API resource",
+ "StorageVersion": "Kubernetes StorageVersion API resource",
+ "Endpoints": "Kubernetes Endpoints resource",
+ "LimitRange": "Kubernetes LimitRange",
+ "FlowSchema": "Kubernetes FlowSchema API Priority and Fairness",
+ "ComponentStatus": "Kubernetes ComponentStatus"
 }

@@ -16,6 +16,7 @@
  "stochastic hill climbing": "stochastic hill climbing optimization",
  "ant system": "ant system ant colony optimization",
  "random-restart hill climbing": "random-restart hill climbing optimization heuristic",
+ "quantum annealing": "quantum annealing optimization heuristic",
  "Kernighan–Lin algorithm": "Kernighan-Lin algorithm graph partitioning heuristic",
  "guided local search": "guided local search metaheuristic",
  "cross-entropy method": "cross-entropy method optimization",
@@ -79,7 +80,7 @@
  "rollout algorithm": "rollout algorithm approximate dynamic programming heuristic",
  "farthest insertion": "farthest insertion TSP heuristic",
  "WalkSAT": "WalkSAT local search satisfiability heuristic",
- "min-conflicts heuristic": "min-conflicts heuristic constraint satisfaction",
  "Lin-Kernighan heuristic": "Lin-Kernighan heuristic TSP",
- "rider optimization algorithm": "rider optimization algorithm metaheuristic"
+ "rider optimization algorithm": "rider optimization algorithm metaheuristic",
+ "min-conflicts heuristic": "min-conflicts heuristic constraint satisfaction"
 }

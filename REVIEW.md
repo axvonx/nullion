@@ -7,50 +7,30 @@ queue current").
 
 ## Review sheets, most important first
 
-Format: `docs/review-sheets.md` (WIP). Each sheet is ranked inside too: read from the top, stop anywhere.
+None open. All six were settled on 2026-12-05 with Claude's recommendations (owner: "settle all outstanding
+reviews with the recommendations you've set, I agree on them"):
 
-1. **`REVIEW-bitflips.md`: every Bit Flip re-judged as rare AND storied (2026-12-02).** 221 categories (approved and
-   passing drafts) judged by Opus: 56 tricky ones first (no clean candidate, or a close call), then 112 picks that fail
-   the new rule with a replacement ticked, then 53 that pass. Tick one per category, then tell Claude to pin them (it
-   rewrites each `note:` from the story). For the drafts it supersedes the Bit Flip lines in `REVIEW-picks.md`.
-2. **`REVIEW-picks.md`: the picks of the 20 categories approved 2026-12-05 are still the pipeline's.** All 20
-   drafts are approved on your word ("approve them"; the bank has 222 approved categories and no draft), each with the
-   Bit Flip and Works on my machine pick the pipeline had pinned (the ticked boxes on the sheet; 9 of the 20 have a
-   Works on my machine). The sheet keeps the contenders: to swap a pick, tick another and tell Claude, it repins as
-   an owner edit. The approve boxes on it no longer mean anything.
-3. **`REVIEW-tiers.md`: answers both probe models call common but banked as Heisenbug (2026-12-02).** 8 ranked cases
-   with view evidence (3DO, Neo Geo AES ticked). Tick, then tell Claude: it moves them as owner edits.
-
-4. **`REVIEW-layers.md`: the Endless kernel split, four candidate layers and 22 renames (2026-12-03).** Kernel Core
-   split along one disk request (five layers recommended, with a warning that thin bands get jumped), Microcode and
-   three other additions, and every compound name reduced to one noun phrase. Tick, then tell Claude: nothing is
-   renamed or built until you do. The rules are pinned in `docs/decisions.md` ("Machines, zones and layer names").
-
-5. **`REVIEW-inbox.md`: what is left of the gap sweep's 468 Inbox lines (2026-12-04).** 293 are promoted (262 new
-   `(auto)` answers and 31 aliases, on your yes). Left for you: 113 the Sonnet judge would not call (43 ticked on
-   Claude's own call, from memory), 4 that need a name, 46 the precision reviewer or a name clash held back, and 12
-   rejects. Tick, then tell Claude.
-
-6. **`REVIEW-casing.md`: the casing rule over the whole bank (2026-12-05, dry run; nothing applied).** 222
-   categories read, 1,598 case-only renames proposed in 111 of them. 1,484 `(auto)` renames nobody objected to
-   are listed in `design/casing/passed.md` and wait for your go: 380 of them are title-cased catalogue names in
-   refactoring, design-pattern, code-smell and architectural-pattern (Extract Method, Null Object), and 44 add
-   capitals instead (Sil Gentium to SIL Gentium, Limerat to LimeRAT). On the sheet: 96 a check objected to
-   (unticked) and 18 confirmed lines or picks (ticked). Tick, then `python3 -I scripts/bank/casing.py --apply`;
-   `--keep-unticked` records the rest as keeping their capitals. Done so far: 165 renames in the five trial
-   categories, 10 names kept (`scripts/bank/casing-keep.json`).
+- Bit Flips: 221 categories, 122 picks changed to the ticked contender (each with the judge's story as its
+  `note:`; the old pin went to Heisenbug as `(auto)`), 99 kept. Sheet: `design/bitflip/review-2026-12-02.md`.
+- Picks of the 20 categories approved 2026-12-05: the pipeline's Works on my machine picks stand (their Bit Flips
+  were on the Bit Flip sheet). Sheet: `design/womm/picks-round4-2026-12-05.md`.
+- Tiers: 3DO and Neo Geo AES to Memory leak, confirmed. Sheet: `design/tiers/review-2026-12-02.md`.
+- Inbox: 43 ticked plus 3 named (Abwehr Enigma, PQP, CRC-32K) promoted as `(auto)`, 12 rejects filed in
+  `design/inbox-rejected/`, the rest left in the Inboxes. Sheet: `design/recall/inbox-review-2026-12-04.md`.
+- Casing: 1,466 renames applied, 36 names keep their capitals (`scripts/bank/casing-keep.json`). Sheet:
+  `design/casing/review-2026-12-05.md`.
+- Layers: A1 (five kernel layers), B1 (Microcode) and the 22 renames decided; nothing built yet
+  (`pins/endless-layer-split.md`). Sheet: `design/layers/review-2026-12-03.md`.
 
 Archived (decided): round 3's category sheet at `design/discover/round-3-sheet-2026-12-02.md` (20 ticked, all built),
 round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `design/womm/picks-round2-2026-11-30.md`.
 
 ## 0. Open decisions from the bank work
 
-- **Entry levels now steer every daily (live 2026-12-03, unvetted):** `bank/entry.md` rates each category 1 (anyone)
-  to 5 (deep internals), and the schedule uses it: one prompt at 1-2 opens each day, at most two are at 4-5, and the
-  day runs broad to deep. All 241 ratings are Haiku's. The ones most likely wrong, since they decide who can enter a
-  day: rated too easy (color-space 1, markup-language 1, complexity-class 2, quantum-algorithm 2, woman-in-computing 1
-  while black-computing-pioneer is 3 and aapi-computing-pioneer 4) and too hard (timekeeping-bug 3, it-outage 2).
-  Edit the file directly (or tell Claude the changes), then `npm run bank:schedule`: only days after today move.
+- **Entry levels (settled 2026-12-05 on Claude's recommendations):** the suspect Haiku ratings were corrected:
+  color-space and markup-language 1 to 2, complexity-class 2 to 3, quantum-algorithm 2 to 4, woman-in-computing 1
+  to 2, aapi-computing-pioneer 4 to 3, timekeeping-bug 3 to 2, it-outage 2 to 1. The other ratings are still
+  Haiku's; edit `bank/entry.md` freely, then `npm run bank:schedule`.
 - **Re-score applied (2026-12-04): pin anything you disagree with.** `score.py --recency --apply` moved 859 `(auto)`
   lines in 145 approved categories (675 toward rarer, 184 toward commoner; 42 are recency lifts,
   `design/recency/summary.md`), after 339 borrowed Wikipedia articles stopped counting
@@ -65,9 +45,6 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   Jsonnet ([json.net]), Wolfram Language ([wolfram-mathematica]), FreeDOS ([dos]) and SunOS ([solaris]) to Memory
   leak. A parent's tag with the answer's own name still counts (owner; 280 tags, listed at the foot of the report:
   the Rust crate `numpy` on [numpy]'s Python questions is the weakest kind).
-- **system-on-chip approved with the other drafts (2026-12-05); its picks were never on a sheet:** the Bit Flip is
-  the pipeline's preliminary one (Sony Handheld Engine) and there is no Works on my machine. `REVIEW-picks.md` lists
-  the other 19; say if you want it regenerated with this one's contenders.
 - **Notes to vet:** every Bit Flip and Works on my machine pick has a `note:` whisper, written from model memory; a
   skim for anything wrong is worth it (the Bit Flip review rewrites the ones you change).
 - Keep copying Settings → Missed guesses into `design/misses/<date>.md` as you play; `scripts/bank/misses.py` triages it.

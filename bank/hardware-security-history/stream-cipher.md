@@ -10,7 +10,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Null pointer exception
 - ChaCha20 | ChaCha | chacha20poly1305 | ChaCha6 | ChaCha7 | ChaCha10 (auto)
-- One-time pad | OTP | Vernam cipher (auto)
+- one-time pad | OTP | Vernam cipher (auto)
 
 ## Race condition
 - FISH (auto)
@@ -39,8 +39,8 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - A5/1 (auto)
 - RC4A (auto)
 - SOBER-128 | SOBER (auto)
-- Shrinking generator (auto)
-- Alternating step generator | ASG (auto)
+- shrinking generator (auto)
+- alternating step generator | ASG (auto)
 - MICKEY | MICKEY 2.0 | MICKEY v1 | MICKEY-128 v1 | MICKEY v2 | MICKEY-128 v2 (auto)
 - Rabbit | Rabbit (cipher) (auto)
 - E0 | E0 (cipher) (auto)
@@ -55,7 +55,6 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - A5/2 (auto)
 - Crypto1 (auto)
 - Spritz | Spritz (cipher) (auto)
-- Content Scramble System | CSS cipher (auto)
 - Fruit (auto)
 - SNOW 3G | SNOW (auto)
 - SEAL | SEAL (cipher) (auto)
@@ -97,10 +96,12 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Turing | Turing (cipher) (auto)
 - Pypy (auto)
 - ORYX (auto)
+- Lorenz cipher | SZ40 | SZ42 (auto)
+  note: The WWII German teleprinter Vernam cipher broken at Bletchley Park by Colossus.
 
 ## Bit Flip
-- Lorenz cipher | SZ40 | SZ42
-  note: The WWII German teleprinter Vernam cipher broken at Bletchley Park by Colossus.
+- Content Scramble System | CSS cipher
+  note: DVD's CSS cipher was cracked by DeCSS in 1999, leading to the prosecution and acquittal of Norwegian teenager Jon Lech Johansen and to the 'illegal prime' whose digits encode the DeCSS program.
 
 ## Inbox
 - MAG (suggested: heisenbug)

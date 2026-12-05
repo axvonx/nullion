@@ -26,6 +26,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 - GRUB4DOS (auto)
 - m1n1 (auto)
 - barebox (auto)
+- shim (auto)
 
 ## Heisenbug
 - rEFInd (auto)
@@ -55,7 +56,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 - boot1 (auto)
 - gptboot (auto)
 - ELILO (auto)
-- BOOTX (auto)
+- BootX (auto)
 - PXELINUX (auto)
 - SILO | SPARC Improved Boot Loader (auto)
 - aboot (auto)
@@ -68,15 +69,15 @@ id: bootloader · domain: hardware-security-history · status: approved
 - FreeLoader | FreeLDR (auto)
 - U-Boot SPL | Secondary Program Loader | SPL (auto)
 - MCUboot (auto)
-- iBoot (auto)
 - Petitboot (auto)
 - Clover (auto)
 - Smart Boot Manager (auto)
 - OpenCore (auto)
+- PALO (auto)
 
 ## Bit Flip
-- PALO
+- iBoot
+  note: In February 2018 source code for iBoot, the iPhone's second-stage boot loader, was posted to GitHub, and Apple filed a DMCA takedown to remove it.
 
 ## Inbox
-- shim (suggested: race)
 - Little Kernel (suggested: heisenbug)

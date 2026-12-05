@@ -4,7 +4,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 
 ## Off-by-one
 - Reno | TCP Reno (auto)
-- Additive increase/multiplicative decrease | AIMD (auto)
+- additive increase/multiplicative decrease | AIMD (auto)
 
 ## Null pointer exception
 - BBR | TCP BBR | Bottleneck Bandwidth and Round-trip propagation time (auto)
@@ -21,7 +21,6 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - CHD | cc_chd (auto)
 - Compound TCP | CTCP (auto)
 - TCP Westwood+ | Westwood+ (auto)
-- LEDBAT | Low Extra Delay Background Transport (auto)
 - BBRv2 | BBR2 (auto)
 - BBRv3 | BBR3 (auto)
 - Copa (auto)
@@ -44,15 +43,17 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - Agile-TCP (auto)
 - TCP Vegas | cc_vegas | Vegas (auto)
   note: The delay-based classic everyone names right after Reno, CUBIC, and BBR.
-- Binomial congestion control | Binomial Mechanisms (auto)
+- binomial congestion control | Binomial Mechanisms (auto)
 - GAIMD (auto)
 - TCP Jersey (auto)
 - TCP Prague | Prague (auto)
 - Agile-SD (auto)
+- CDG | tcp_cdg | cc_cdg | CAIA Delay-Gradient (auto)
+  note: CAIA Delay-Gradient — infers queue buildup from RTT gradients while coexisting with loss-based flows.
 
 ## Bit Flip
-- CDG | tcp_cdg | cc_cdg | CAIA Delay-Gradient
-  note: CAIA Delay-Gradient — infers queue buildup from RTT gradients while coexisting with loss-based flows.
+- LEDBAT | Low Extra Delay Background Transport
+  note: LEDBAT (RFC 6817) grew out of BitTorrent's uTP, built so that torrent traffic deliberately yields to everything else; it was later used for Apple software updates, and a variant (LEDBAT++) is used for Windows background transfers.
 
 ## Inbox
 - Generalized FAST TCP (suggested: race)

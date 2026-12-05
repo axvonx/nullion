@@ -30,7 +30,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Separation of content and presentation (auto)
 - Command–query separation | CQS (auto)
 - Three-click rule (auto)
-- Defence in depth | Defense in depth (auto)
+- defence in depth | Defense in depth (auto)
 - Separation of duties | segregation of duties (auto)
 - Principle of least astonishment | POLA | Principle of least surprise | Rule of least surprise (auto)
 - Principle of locality | Locality of reference (auto)
@@ -54,11 +54,11 @@ id: design-principle · domain: languages-tools · status: approved
 - Amdahl's law (auto)
 - Kerckhoffs's principle | Kerckhoffs's law (auto)
 - Brooks's law (auto)
+- Inversion of control (auto)
 
 ## Heisenbug
 - Hollywood principle | Don't call us, we'll call you (auto)
 - Gall's law (auto)
-- Mechanical sympathy (auto)
 - Complete mediation (auto)
 - Stable dependencies principle | SDP (auto)
 - Economy of mechanism (auto)
@@ -83,10 +83,11 @@ id: design-principle · domain: languages-tools · status: approved
 - Rule of composition (auto)
 - Natural mapping | Natural mapping (interface design) (auto)
 - Hyrum's law (auto)
+- Uniform access principle (auto)
 
 ## Bit Flip
-- Uniform access principle
+- Mechanical sympathy
+  note: The term comes from Formula One champion Jackie Stewart, who said drivers need 'mechanical sympathy' with their car; Martin Thompson borrowed it for writing software that works with the hardware.
 
 ## Inbox
-- Inversion of control (suggested: leak)
 - Secure by design (suggested: race)

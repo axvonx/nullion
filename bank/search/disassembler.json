@@ -1,6 +1,7 @@
 {
  "Ghidra": "Ghidra NSA reverse engineering disassembler decompiler",
  "IDA Pro": "IDA Pro disassembler",
+ "radare2": "radare2 reverse engineering framework disassembler",
  "javap": "javap Java class file disassembler",
  "ILSpy": "ILSpy .NET decompiler",
  "Hex-Rays": "Hex-Rays decompiler IDA plugin",
@@ -17,9 +18,7 @@
  "Hopper": "Hopper disassembler reverse engineering",
  "udis86": "udis86 x86 disassembler library",
  "Binary Ninja": "Binary Ninja reverse engineering disassembler",
- "radare2": "radare2 reverse engineering framework disassembler",
  "RetDec": "RetDec retargetable decompiler Avast",
- "LLVM MC": "LLVM MC machine code layer disassembler",
  "ildasm": "ildasm .NET IL disassembler",
  "Androguard": "Androguard Android analysis Python disassembler",
  "Recaf": "Recaf Java bytecode editor decompiler",
@@ -42,7 +41,6 @@
  "uncompyle2": "uncompyle2 Python bytecode decompiler",
  "xdis": "xdis Python bytecode disassembler",
  "JBytecodeViewer": "JBytecodeViewer Java decompiler",
- "WDasm": "WDasm Windows disassembler",
  "Sourcer": "Sourcer disassembler Polytron",
  "da65": "da65 6502 disassembler cc65",
  "DJ Java Decompiler": "DJ Java Decompiler",
@@ -59,5 +57,7 @@
  "JD-Core": "JD-Core Java decompiler library",
  "rellic": "rellic LLVM decompiler",
  "decompyle6": "decompyle6 Python bytecode decompiler",
- "Zydis": "Zydis x86 disassembler library"
+ "LLVM MC": "LLVM MC machine code layer disassembler",
+ "Zydis": "Zydis x86 disassembler library",
+ "WDasm": "WDasm Windows disassembler"
 }

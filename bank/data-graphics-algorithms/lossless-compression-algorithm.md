@@ -23,12 +23,12 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - Snappy | Zippy | Snappy (compression) (auto)
 - bzip2 (auto)
 - FLAC | Free Lossless Audio Codec (auto)
-- Dictionary coder (auto)
+- dictionary coder (auto)
 - LZW | Lempel-Ziv-Welch (auto)
   note: The GIF/TIFF dictionary coder everyone remembers from the Unisys patent drama.
 
 ## Memory leak
-- Byte-pair encoding (auto)
+- byte-pair encoding (auto)
 - QOI (auto)
 - Fibonacci coding | Fibonacci (auto)
 
@@ -54,7 +54,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - cmix (auto)
 - Lizard (auto)
 - Finite State Entropy (auto)
-- Delta encoding | delta compression (auto)
+- delta encoding | delta compression (auto)
 - Rice coding (auto)
 - Canonical Huffman coding | Canonical Huffman code (auto)
 - CABAC | Context-adaptive binary arithmetic coding (auto)
@@ -88,23 +88,23 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - Algorithm BSTW | BSTW (auto)
 - LZWL (auto)
 - YULS (auto)
-- Modulo-N code (auto)
-- Package-merge algorithm (auto)
-- Unary coding (auto)
+- modulo-N code (auto)
+- package-merge algorithm (auto)
+- unary coding (auto)
 - PackBits (auto)
 - Monkey's Audio (auto)
 - Modified Huffman coding (auto)
 - Shannon coding (auto)
 - Elias delta coding (auto)
 - Exponential-Golomb coding | Exp-Golomb (auto)
-- Context mixing (auto)
+- context mixing (auto)
 - 842 | 842 (compression algorithm) (auto)
 - Dolby TrueHD (auto)
 - DTS-HD Master Audio (auto)
 - Meridian Lossless Packing (auto)
 - OptimFROG (auto)
 - Shannon–Fano–Elias coding | Shannon–Fano–Elias (auto)
-- Grammar-based code (auto)
+- grammar-based code (auto)
 - Sequitur algorithm | Sequitur (auto)
 - Lossless JPEG (auto)
 - JBIG (auto)
@@ -114,16 +114,17 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - TTA (auto)
 - Lempel–Ziv 842 (auto)
 - Context Tree Weighting (CTW) | CTW (auto)
-- LZS | LZS (Lempel-Ziv-Stac) | Lempel-Ziv-Stac (auto)
 - WMA Lossless | Windows Media Audio 9 Lossless (auto)
 - JPEG-LS (auto)
 - CCITT Group 4 (auto)
 - Levenshtein coding | Levenshtein (auto)
 - Re-Pair | Grammar Re-Pair (auto)
+- Tunstall coding (auto)
+  note: Variable-to-fixed-length prefix-free coding — the dual of Huffman coding.
 
 ## Bit Flip
-- Tunstall coding
-  note: Variable-to-fixed-length prefix-free coding — the dual of Huffman coding.
+- LZS | LZS (Lempel-Ziv-Stac) | Lempel-Ziv-Stac
+  note: Stac Electronics' Lempel-Ziv-Stac compression, used in Stacker, was at the centre of Stac v. Microsoft, where a 1994 jury awarded Stac about $120 million over MS-DOS 6's DoubleSpace.
 
 ## Inbox
 - LZH | LZSS + Huffman LHA/LZH (suggested: heisenbug)

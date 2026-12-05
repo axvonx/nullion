@@ -1,5 +1,6 @@
 {
  "Redux": "Redux JavaScript state container",
+ "The Elm Architecture": "The Elm Architecture pattern Elm",
  "TanStack Query": "TanStack Query React Query data fetching",
  "Apollo Client": "Apollo Client GraphQL state management",
  "NgRx": "NgRx Angular state management",
@@ -25,12 +26,10 @@
  "Ampersand.js": "Ampersand.js MVC JavaScript framework",
  "Jotai": "Jotai atomic React state management",
  "Alt.js": "Alt.js Flux implementation",
- "The Elm Architecture": "The Elm Architecture pattern Elm",
  "Overmind": "Overmind React state management",
  "Baobab": "Baobab JavaScript immutable tree state",
  "Fulcro": "Fulcro Clojure React state library",
  "Fluxxor": "Fluxxor Flux library",
- "Flummox": "Flummox Flux library",
  "Fluxible": "Fluxible Flux framework Yahoo",
  "Marty.js": "Marty.js Flux framework",
  "Satcheljs": "Satchel.js Flux state management",
@@ -59,5 +58,6 @@
  "Constate": "Constate React context state hooks",
  "dva": "dva React Redux framework",
  "Kea": "Kea Redux state management library",
- "concent": "concent React state management library"
+ "concent": "concent React state management library",
+ "Flummox": "Flummox Flux library"
 }

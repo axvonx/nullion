@@ -124,7 +124,6 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Expected delay scheduling (auto)
 - Borrowed virtual time | BVT (auto)
 - MuQSS | Multiple Queue Skiplist Scheduler (auto)
-- Anticipatory scheduler | AS scheduler | Anticipatory I/O scheduler (auto)
 - Pfair scheduling | Proportionate fair scheduling (auto)
 - Virtual Clock (auto)
 - Least Attained Service (auto)
@@ -142,9 +141,11 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Kyber | kyber-iosched | Kyber scheduler (auto)
 - BEAM scheduler (auto)
 - Tetris | Tetris scheduler (auto)
+- Interleaved polling with adaptive cycle time | IPACT (auto)
 
 ## Bit Flip
-- Interleaved polling with adaptive cycle time | IPACT
+- Anticipatory scheduler | AS scheduler | Anticipatory I/O scheduler
+  note: It deliberately left the disk idle for a few milliseconds after a read, betting the same process would soon ask for a nearby block, and this beat serving the next queued request; it was Linux's default I/O scheduler from 2.6.0 until CFQ replaced it in 2.6.18.
 
 ## Inbox
 - Drift plus penalty (suggested: heisenbug)
