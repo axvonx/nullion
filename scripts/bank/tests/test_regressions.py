@@ -1627,3 +1627,84 @@ class WriteRaces(unittest.TestCase):
         with self.assertRaises(SystemExit) as cm:
             _s.getsignal(_s.SIGTERM)(_s.SIGTERM, None)
         self.assertEqual(cm.exception.code, 143)
+
+
+LLM = load("llm_mod", "scripts/bank/llm.py")
+
+
+class LlmFailures(unittest.TestCase):
+    """llm.call retried a failed CLI process with its stderr pasted in as "YOUR PREVIOUS ANSWER WAS REJECTED", and
+    retried timeouts (another 30 minutes) and spent usage limits (2026-12-05 review)."""
+
+    def run_with(self, error: str):
+        prompts = []
+
+        def once(model, p, *a):
+            prompts.append(p)
+            raise LLM.LLMError(error)
+        with mock.patch.object(LLM, "_once", once), self.assertRaises(LLM.LLMError):
+            LLM.call("haiku", "PROMPT", lambda o: o)
+        return prompts
+
+    def test_a_crash_is_retried_once_with_the_prompt_as_it_was(self):
+        self.assertEqual(self.run_with("claude exited 1: segfault"), ["PROMPT", "PROMPT"])
+
+    def test_a_timeout_or_spent_usage_limit_is_not_retried(self):
+        self.assertEqual(self.run_with("claude timed out after 1800s"), ["PROMPT"])
+        self.assertEqual(self.run_with("Claude AI usage limit reached|1764000000"), ["PROMPT"])
+
+    def test_bad_output_is_still_retried_with_the_complaint(self):
+        prompts = []
+
+        def once(model, p, *a):
+            prompts.append(p)
+            return {"n": len(prompts)}
+
+        def validate(o):
+            if o["n"] == 1:
+                raise ValueError("missing key x")
+        with mock.patch.object(LLM, "_once", once):
+            LLM.call("haiku", "PROMPT", validate)
+        self.assertIn("REJECTED: ValueError: missing key x", prompts[1])
+
+
+class FailureReport(unittest.TestCase):
+    """run_stages swallowed a failure to write the failure report, so the desk kept showing the last run's passing
+    report for a category whose stage had just failed (2026-12-05 review)."""
+
+    def test_a_failed_report_still_replaces_the_old_pipeline_section(self):
+        with Sandbox() as sb:
+            (sb.root / "bank" / "reports").mkdir()
+            rp = sb.root / "bank" / "reports" / "thing.md"
+            rp.write_text("# Scoring report\n\nscores\n\n## Pipeline report\n\nALL GATES PASS\n")
+            run = P.Run("thing")
+            for s in P.STAGES[:P.STAGES.index("merge")]:
+                run.state["stages"][s] = {"status": "done"}
+
+            def boom(*a, **k):
+                raise P.PipelineError("GATE FAILED: precision")
+            with mock.patch.object(P, "execute", boom), \
+                    mock.patch.object(P, "stage_report", lambda *a, **k: (_ for _ in ()).throw(KeyError("tiers"))), \
+                    contextlib.redirect_stderr(io.StringIO()), self.assertRaisesRegex(P.PipelineError, "precision"):
+                P.run_stages(run, P.STAGES, False, False)
+            text = rp.read_text()
+            self.assertNotIn("ALL GATES PASS", text)
+            self.assertIn("INCOMPLETE RUN: stage merge failed", text)
+            self.assertIn("could not be written (KeyError", text)
+            self.assertIn("scores", text)  # the scoring part is kept
+
+
+class RepinOnlyDrafts(unittest.TestCase):
+    """The recall gate's automatic Bit Flip repin ran on approved categories too (resource.py runs recall on them):
+    an owner-accepted pick that later matched the obvious list was moved to Null pointer exception as (auto), where any
+    script may delete it (2026-12-05 review)."""
+
+    def test_only_a_drafts_own_pin_is_repinned_automatically(self):
+        with Sandbox():
+            run = P.Run("thing")
+            run.state["pins"] = {"bitflip": "Flip"}
+            self.assertFalse(P.may_auto_repin(run, {"status": "approved"}, "Flip"))  # the owner's: the gate fails
+            self.assertTrue(P.may_auto_repin(run, {"status": "draft"}, "Flip"))
+            self.assertFalse(P.may_auto_repin(run, {"status": "draft"}, "Other"))  # a pick someone changed by hand
+            run.state["repinned"] = {"from": "X", "to": "Flip"}
+            self.assertFalse(P.may_auto_repin(run, {"status": "draft"}, "Flip"))  # once only

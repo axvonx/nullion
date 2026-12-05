@@ -520,6 +520,17 @@ describe('daily save and resume', () => {
     expect(store.getItem(dailyKey(2))).not.toBeNull();
   });
 
+  it("a tab still on yesterday's day keeps today's save (only earlier days are dropped)", () => {
+    const store = new MemStorage();
+    const today = fresh(2);
+    today.start(0);
+    saveDaily(store, today); // another tab, after midnight
+    const yesterday = fresh(1);
+    yesterday.start(0);
+    saveDaily(store, yesterday); // the old tab answers
+    expect(store.getItem(dailyKey(2))).not.toBeNull();
+  });
+
   it('nothing is saved before Start', () => {
     const store = new MemStorage();
     saveDaily(store, fresh());

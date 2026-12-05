@@ -4,7 +4,7 @@ import { LAYER_ART } from '../layers';
 import { look, reducedMotion } from '../looks';
 import { sound } from '../audio/sound';
 import { FORMS, type FormId } from '../ui/forms';
-import { toCss, uiZoom } from '../ui/ui-scale';
+import { backingScale, toCss, uiZoom } from '../ui/ui-scale';
 import type { Band } from './art-common';
 import { drawEntity, setPaint } from './v4/kit';
 import { V4_LIBRARIES } from './v4/libraries';
@@ -760,12 +760,13 @@ export class SingularityFinale {
     this.bgCtx?.setTransform(bgScale, 0, 0, bgScale, 0, 0);
     this.warpGL?.resize(this.bgCanvas.width, this.bgCanvas.height);
 
-    this.fgCanvas.width = Math.max(1, Math.round(vw * dpr));
-    this.fgCanvas.height = Math.max(1, Math.round(vh * dpr));
+    const fgScale = backingScale(window.devicePixelRatio || 1, uiZoom());
+    this.fgCanvas.width = Math.max(1, Math.round(vw * fgScale));
+    this.fgCanvas.height = Math.max(1, Math.round(vh * fgScale));
     this.fgCanvas.style.width = `${vw}px`;
     this.fgCanvas.style.height = `${vh}px`;
     if (this.fgCtx) {
-      this.fgCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      this.fgCtx.setTransform(fgScale, 0, 0, fgScale, 0, 0);
       this.fgCtx.imageSmoothingEnabled = false;
     }
   }

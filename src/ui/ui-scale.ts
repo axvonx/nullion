@@ -22,6 +22,15 @@ export function uiZoom(): number {
   return current;
 }
 
+/**
+ * Backing pixels per CSS pixel for a canvas inside the zoomed page: one per device pixel. The page's CSS zoom
+ * enlarges the canvas on screen, so without the zoom factor its pixel art is stretched (×1.33 at 1440p, ×2 at 4K).
+ * Device pixel ratio is capped at 2, as everywhere.
+ */
+export function backingScale(devicePixelRatio: number, zoom: number): number {
+  return Math.min(2, devicePixelRatio) * zoom;
+}
+
 /** A screen-pixel length (a bounding rect, innerWidth, a pointer position) as CSS pixels inside the zoomed page. */
 export function toCss(screenPx: number): number {
   return screenPx / current;

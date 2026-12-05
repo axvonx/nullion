@@ -107,6 +107,17 @@ class LLMError(RuntimeError):
     """An LLM call failed or kept returning output that does not validate."""
 
 
+# The CLI's words for a spent usage allowance (build.py waits for the reset on these).
+QUOTA_MARKERS = ("usage limit", "Usage limit", "limit reached", "credits balance is too low", "out of extra usage",
+                 "hit your 5-hour limit", "hit your weekly limit", "out of usage credits")
+
+
+def _retryable_failure(msg: str) -> bool:
+    """A failed call worth one more try as is: not a timeout (another TIMEOUT for the same answer) and not a spent
+    usage limit (it fails again at once; build.py waits for the reset)."""
+    return "timed out" not in msg and not any(m in msg for m in QUOTA_MARKERS)
+
+
 def run_group(cmd: list[str], *, stdin: str | None = None, cwd: pathlib.Path = REPO, timeout: int = TIMEOUT,
               env: dict[str, str] | None = None) -> subprocess.CompletedProcess:
     """subprocess.run in its own process group, so a timeout, Ctrl-C or SIGTERM kills the whole tree (agy spawns helpers).
@@ -205,8 +216,11 @@ def call(model: str, prompt: str, validate: Callable[[Any], Any], *, out_path: p
             err = f"{type(e).__name__}: {e}"[:600]
             _log(log, f"!!! attempt {attempt + 1} rejected: {err}")
         except LLMError as e:
-            err = str(e)[:600]
-            _log(log, f"!!! attempt {attempt + 1} failed: {err}")
+            # The call itself failed: retried as it was (its stderr is not a complaint about an answer, so it is never
+            # pasted into the prompt), and not at all for a timeout or a spent usage limit.
+            _log(log, f"!!! attempt {attempt + 1} failed: {str(e)[:600]}")
+            if attempt == retries or not _retryable_failure(str(e)):
+                raise
     raise LLMError(f"{model} failed after {retries + 1} attempts: {err}")
 
 
@@ -223,8 +237,10 @@ def call_text(model: str, prompt: str, validate: Callable[[str], Any], *, log: p
         r = claude_text(HAIKU_MODEL, p)
         _log(log, f"--- haiku text call, {time.time() - t0:.0f}s, exit {r.returncode}, {r.stderr.strip()[-80:]}\n{r.stdout[-1500:]}")
         if r.returncode != 0:
-            err = f"exit {r.returncode}: {(r.stderr or r.stdout).strip()[-300:]}"
-            continue
+            failed = f"exit {r.returncode}: {(r.stderr or r.stdout).strip()[-300:]}"
+            if attempt == retries or not _retryable_failure(failed):
+                raise LLMError(f"{model} call failed: {failed}")
+            continue  # as it was: the CLI's error is not a complaint about an answer
         text = re.sub(r"^\[\d\d:\d\d:\d\d\] ", "", r.stdout.strip())
         try:
             return validate(text)

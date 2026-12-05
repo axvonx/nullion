@@ -41,6 +41,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import pipeline  # noqa: E402
+import llm  # noqa: E402
 
 PY = [sys.executable, "-I"]
 def read_domains(path: pathlib.Path) -> list[str]:
@@ -180,8 +181,7 @@ players saying what counts. Reply with only the spec and that line."""
 
 
 TRANSIENT = ("Throttled", "URLError", "Connection reset", "timed out", "HTTP Error 5", "RESOURCE_EXHAUSTED", "rate limit")
-QUOTA_MARKERS = ("usage limit", "Usage limit", "limit reached", "credits balance is too low", "out of extra usage",
-                 "hit your 5-hour limit", "hit your weekly limit", "out of usage credits")
+QUOTA_MARKERS = llm.QUOTA_MARKERS
 QUOTA_RESET = re.compile(r"resets (\d{1,2})(?::(\d\d))?\s*(am|pm)", re.I)
 
 

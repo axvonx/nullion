@@ -1374,7 +1374,7 @@ def apply_obvious(run: Run, path: pathlib.Path) -> None:
     # a bad pin, whoever chose it.
     obvious_keys = {wm.key(n) for g in groups for n in [g["name"], *g.get("aliases", [])]}
     flips = [a for a in b["tiers"].get("Bit Flip", []) if any(wm.key(n) in obvious_keys for n in [a["name"], *a["aliases"]])]
-    if flips and run.state.get("pins", {}).get("bitflip") == flips[0]["name"] and not run.state.get("repinned"):
+    if flips and may_auto_repin(run, b, flips[0]["name"]):
         # An LLM pin this run chose, contradicted by the (also LLM-drafted) obvious list: pick again once among the
         # non-obvious answers instead of stopping a batch; both stay flagged for the owner.
         repin_bitflip(run, flips[0]["name"], obvious_keys, wm.key)
@@ -1385,6 +1385,15 @@ def apply_obvious(run: Run, path: pathlib.Path) -> None:
                  f"(edit the bank file's ## Bit Flip, then rerun with --from recall)")
     run.gate("recall", "obvious coverage", "pass", f"{len(groups) - len(missing)}/{len(groups)} obvious answers accepted"
              + (f"; {run.state['obvious'].split('; ', 1)[1]}" if "; skipped" in run.state["obvious"] else ""))
+
+
+def may_auto_repin(run: Run, b: dict, pick: str) -> bool:
+    """Whether the recall gate may replace an obvious Bit Flip by itself: only a draft's pick that this pipeline chose
+    (the stored pin) and has not repinned yet. An approved category's pick is the owner's, even when it is still the
+    pipeline's original pin: a later --from recall (promote-inbox resets to it) must fail the gate for the owner, not
+    move the pick to Null pointer exception as (auto), where any script may then delete it."""
+    return (b["status"] == "draft" and run.state.get("pins", {}).get("bitflip") == pick
+            and not run.state.get("repinned"))
 
 
 def repin_bitflip(run: Run, old: str, obvious_keys: set[str], key) -> None:
@@ -2010,10 +2019,15 @@ def stage_report(run: Run, partial: str | None = None) -> None:
         e = st["stages"].get(s, {})
         lines.append(f"| {s} | {e.get('status', 'pending')} | {e.get('seconds', '')} |")
     lines.append("")
+    write_pipeline_section(run, lines)
+
+
+def write_pipeline_section(run: Run, lines: list[str]) -> None:
+    """Replace the report's "## Pipeline report" section (bank/reports/<id>.md, which the review desk reads)."""
     rp = REPO / "bank" / "reports" / f"{run.cid}.md"
     text = rp.read_text() if rp.exists() else f"# Scoring report\n\nNo scoring report was written for {run.cid}.\n"
     text = re.sub(r"\n## Pipeline report\n.*?(?=\n## |\Z)", "", text, flags=re.S).rstrip("\n")
-    rp.write_text(text + "\n\n" + "\n".join(lines))
+    BE.atomic_write(rp, text + "\n\n" + "\n".join(lines))
     run.state["report"] = str(rp.relative_to(REPO))
 
 
@@ -2050,8 +2064,17 @@ def run_stages(run: Run, stages: list[str], dry: bool, force: bool) -> None:
             entry["error"] = str(e)[:800]
             run.save()
             if entry["status"] == "failed" and STAGES.index(stage) >= STAGES.index("merge"):
-                with contextlib.suppress(Exception):  # the report is how a failed gate gets read
+                try:  # the report is how a failed gate gets read
                     stage_report(run, partial=f"stage {stage} failed: {str(e)[:300]}")
+                except Exception as rep:
+                    # Never leave the previous run's (maybe passing) report standing: say what failed, and why the
+                    # full report is missing. A failure here too propagates (chained to the stage's).
+                    why = f"{type(rep).__name__}: {str(rep)[:300]}"
+                    write_pipeline_section(run, ["## Pipeline report", "", f"**INCOMPLETE RUN: stage {stage} failed: "
+                                                 f"{str(e)[:300]}**", "", f"The full report could not be written ({why}).", ""])
+                    entry["report_error"] = why
+                    run.save()
+                    print(f"[{run.cid}] the failure report could not be written: {why}", file=sys.stderr, flush=True)
             raise
         entry["seconds"] = round(time.time() - t0)
         entry["status"] = "done"

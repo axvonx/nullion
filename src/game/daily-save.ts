@@ -59,12 +59,13 @@ export function saveDaily(storage: SaveStorage | null, game: Game): void {
   enforce(game.rules.persistsDaily, 'saveDaily on a non-daily game');
   if (game.phase.kind === 'ready') return;
   try {
-    const mine = dailyKey(game.puzzle);
-    storage.setItem(mine, JSON.stringify(game.snapshot()));
+    storage.setItem(dailyKey(game.puzzle), JSON.stringify(game.snapshot()));
+    // Only earlier days are stale. A tab still playing yesterday's day after midnight must not delete the save of
+    // today's day, being played in another tab.
     const stale: string[] = [];
     for (let i = 0; i < storage.length; i++) {
       const k = storage.key(i);
-      if (k && k.startsWith(PREFIX) && k !== mine) stale.push(k);
+      if (k && k.startsWith(PREFIX) && Number(k.slice(PREFIX.length)) < game.puzzle) stale.push(k);
     }
     for (const k of stale) storage.removeItem(k);
   } catch {
