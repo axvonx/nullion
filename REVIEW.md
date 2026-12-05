@@ -29,12 +29,14 @@ Format: `docs/review-sheets.md` (WIP). Each sheet is ranked inside too: read fro
    Claude's own call, from memory), 4 that need a name, 46 the precision reviewer or a name clash held back, and 12
    rejects. Tick, then tell Claude.
 
-6. **`REVIEW-casing.md`: 17 capitals a reader would keep, on the five trial categories (2026-12-04).** 158 of the
-   trial's 175 case-only renames are applied (on your yes), one of them a confirmed line. Left unticked: 10 where the
-   answer's Wikipedia title or Opus keeps the capital (Warren Abstract Machine, Pmod Interface, K-D-B-tree) and 7
-   named metrics Claude held back that both checks passed (Method Hiding Factor and the other MOOD names). Tick the
-   ones to lowercase, then tell Claude. The rest of the bank (about 197 categories) has not been run:
-   `scripts/bank/casing.py --all`.
+6. **`REVIEW-casing.md`: the casing rule over the whole bank (2026-12-05, dry run; nothing applied).** 222
+   categories read, 1,598 case-only renames proposed in 111 of them. 1,484 `(auto)` renames nobody objected to
+   are listed in `design/casing/passed.md` and wait for your go: 380 of them are title-cased catalogue names in
+   refactoring, design-pattern, code-smell and architectural-pattern (Extract Method, Null Object), and 44 add
+   capitals instead (Sil Gentium to SIL Gentium, Limerat to LimeRAT). On the sheet: 96 a check objected to
+   (unticked) and 18 confirmed lines or picks (ticked). Tick, then `python3 -I scripts/bank/casing.py --apply`;
+   `--keep-unticked` records the rest as keeping their capitals. Done so far: 165 renames in the five trial
+   categories, 10 names kept (`scripts/bank/casing-keep.json`).
 
 Archived (decided): round 3's category sheet at `design/discover/round-3-sheet-2026-12-02.md` (20 ticked, all built),
 round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `design/womm/picks-round2-2026-11-30.md`.
