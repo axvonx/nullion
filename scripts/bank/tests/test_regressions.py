@@ -818,6 +818,56 @@ class ScopeDraftTakesTheProposalVet(unittest.TestCase):
         self.assertIn("Hero", brief)
         self.assertNotIn("moo", brief)  # a fair rejection is not the spec's business
 
+    def test_brief_never_asks_to_widen(self):
+        """Review, 2026-12-05: the brief said "Accept them" while draft_scope's anchor for a staged stub says never widen
+        past its Accepts line; the model got both."""
+        VT = load("vet", "scripts/bank/vet.py")
+        with tempfile.TemporaryDirectory() as d:
+            j = pathlib.Path(d) / "r" / "proposals-s" / "judge" / "system-sound.json"
+            j.parent.mkdir(parents=True)
+            j.write_text(json.dumps(self.JUDGE))
+            brief = VT.scope_brief("system-sound", pathlib.Path(d))
+        self.assertNotIn("Accept them", brief)
+        self.assertIn("never widen", brief)
+
+    def test_several_vets_of_one_category_fail_loudly(self):
+        """Review, 2026-12-05: "newest by mtime" is whatever a checkout wrote last."""
+        VT = load("vet", "scripts/bank/vet.py")
+        with tempfile.TemporaryDirectory() as d:
+            for run in ("round-4", "round-5"):
+                j = pathlib.Path(d) / run / "proposals-s" / "judge" / "x.json"
+                j.parent.mkdir(parents=True)
+                j.write_text(json.dumps(self.JUDGE))
+            with self.assertRaises(SystemExit):
+                VT.scope_brief("x", pathlib.Path(d))
+
+    def test_cache_is_keyed_by_the_prompt(self):
+        """Review, 2026-12-05: `vet.py draft` reused read/reveal/judge files after a rebuild and printed the old verdict."""
+        VT = load("vet", "scripts/bank/vet.py")
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d) / "judge.json"
+            self.assertFalse(VT.cached(f, "prompt A"))
+            VT.write(f, {"input": VT.digest("prompt A"), "clarity": 0})
+            self.assertTrue(VT.cached(f, "prompt A"))
+            self.assertFalse(VT.cached(f, "prompt A, reworded"))
+            VT.write(f, {"clarity": 0})  # written before the key existed: stale
+            self.assertFalse(VT.cached(f, "prompt A"))
+
+    def test_sheet_items_fail_loudly_on_an_unparsable_item(self):
+        """Review, 2026-12-05: an item without its `id`, or in another shape, was skipped without a word."""
+        VT = load("vet", "scripts/bank/vet.py")
+        good = "- [x] **1. Name a thing** · `thing` · d · entry 1\n  - head: a\n- [X] **2. Name b** · `b` · d\n"
+        with tempfile.TemporaryDirectory() as d:
+            p = pathlib.Path(d) / "sheet.md"
+            p.write_text(good)
+            items = VT.sheet_items(p)
+            self.assertEqual([(i["id"], i["ticked"]) for i in items], [("thing", True), ("b", True)])
+            self.assertEqual(items[0]["detail"][1], "  - head: a")
+            for bad in ("- [x] **3. Name c** · d · entry 1\n", "- [x] **Name d** · `d`\n"):
+                p.write_text(good + bad)
+                with self.assertRaises(SystemExit):
+                    VT.sheet_items(p)
+
     def test_draft_scope_prompt_includes_the_brief(self):
         BD = load("bank_build", "scripts/bank/build.py")
         asked = []

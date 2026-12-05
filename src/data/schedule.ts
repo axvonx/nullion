@@ -377,7 +377,11 @@ export function extendSchedule(
     if (entry && !day.some((id) => entryOf(id) <= OPENER_MAX) && day.length < PROMPTS_PER_DAY) {
       const easy = order.filter((c) => entryOf(c.id) <= OPENER_MAX);
       const opener =
-        easy.find((c) => c.lane === REST && fits(c, 2)) ?? easy.find((c) => fits(c, 2)) ?? easy.find((c) => fits(c, 1)) ?? easy.find((c) => fits(c, 0));
+        easy.find((c) => c.lane === REST && fits(c, 2)) ??
+        easy.find((c) => fits(c, 2)) ??
+        easy.find((c) => c.lane === REST && fits(c, 1)) ??
+        easy.find((c) => fits(c, 1)) ??
+        easy.find((c) => fits(c, 0));
       enforce(opener, `schedule: no category at entry <= ${OPENER_MAX} for puzzle ${p}'s opener`);
       add(opener.id);
     }

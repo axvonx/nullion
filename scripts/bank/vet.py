@@ -25,6 +25,7 @@ Stages (each caches its output; rerunning skips what exists):
 import argparse
 import collections
 import datetime
+import hashlib
 import json
 import os
 import pathlib
@@ -67,6 +68,17 @@ def approved() -> dict[str, dict]:
 def write(path: pathlib.Path, obj) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n")
+
+
+def digest(prompt: str) -> str:
+    return hashlib.sha256(prompt.encode()).hexdigest()[:16]
+
+
+def cached(path: pathlib.Path, prompt: str) -> bool:
+    """A stage's output is reused only when it was made from this exact prompt. The prompt holds everything the
+    verdict depends on (prompt text, scope, bank, matcher verdicts, reveal), so a reworded or rebuilt category is
+    vetted again (review, 2026-12-05: `vet.py draft` printed a stale verdict after a rebuild)."""
+    return path.exists() and json.loads(path.read_text()).get("input") == digest(prompt)
 
 
 def fan(fn, ids: list[str], jobs: int, what: str) -> None:
@@ -122,10 +134,11 @@ def check_read(o) -> None:
 def stage_read(cats: dict, ids: list[str], jobs: int) -> None:
     def one(cid: str) -> None:
         path = OUT / "read" / f"{cid}.json"
-        if path.exists():
+        ask = read_prompt(cats[cid]["prompt"])
+        if cached(path, ask):
             return
-        o = llm.call("sonnet", read_prompt(cats[cid]["prompt"]), check_read, log=OUT / "logs" / f"read-{cid}.log")
-        write(path, {"prompt": cats[cid]["prompt"], "model": llm.model_id("sonnet"), **o})
+        o = llm.call("sonnet", ask, check_read, log=OUT / "logs" / f"read-{cid}.log")
+        write(path, {"prompt": cats[cid]["prompt"], "model": llm.model_id("sonnet"), "input": digest(ask), **o})
     fan(one, ids, jobs, "read")
 
 
@@ -195,12 +208,13 @@ def check_reveal(names: set[str]):
 def stage_reveal(cats: dict, ids: list[str], jobs: int) -> None:
     def one(cid: str) -> None:
         path = OUT / "reveal" / f"{cid}.json"
-        if path.exists():
-            return
         b = cats[cid]
         read = json.loads((OUT / "read" / f"{cid}.json").read_text())
-        o = llm.call("sonnet", reveal_prompt(b, read), check_reveal(set(reveal_names(b))), log=OUT / "logs" / f"reveal-{cid}.log")
-        write(path, {"model": llm.model_id("sonnet"), **o})
+        ask = reveal_prompt(b, read)
+        if cached(path, ask):
+            return
+        o = llm.call("sonnet", ask, check_reveal(set(reveal_names(b))), log=OUT / "logs" / f"reveal-{cid}.log")
+        write(path, {"model": llm.model_id("sonnet"), "input": digest(ask), **o})
     fan(one, ids, jobs, "reveal")
 
 
@@ -330,15 +344,15 @@ def stage_judge(cats: dict, ids: list[str], jobs: int) -> None:
 
     def one(cid: str) -> None:
         path = OUT / "judge" / f"{cid}.json"
-        if path.exists():
-            return
         read = json.loads((OUT / "read" / f"{cid}.json").read_text())
         m = match[cid]
-        rejected = {a.strip() for p in read["players"] for a in p["answers"] if m.get(a.strip()) is None}
+        rejected = {a.strip() for p in read["players"] for a in p["answers"] if m[a.strip()] is None}
         reveal = json.loads((OUT / "reveal" / f"{cid}.json").read_text())
-        o = llm.call("sonnet", judge_prompt(cid, cats[cid], read, m, reveal), check_judge(rejected),
-                     log=OUT / "logs" / f"judge-{cid}.log")
-        write(path, {"model": llm.model_id("sonnet"), **o})
+        ask = judge_prompt(cid, cats[cid], read, m, reveal)
+        if cached(path, ask):
+            return
+        o = llm.call("sonnet", ask, check_judge(rejected), log=OUT / "logs" / f"judge-{cid}.log")
+        write(path, {"model": llm.model_id("sonnet"), "input": digest(ask), **o})
     fan(one, ids, jobs, "judge")
 
 
@@ -408,7 +422,9 @@ def stage_schedule() -> None:
             if c in last:
                 gaps[c].append(n - last[c])
             last[c] = n
-    out = {"days": len(rows), "first": rows[0][1], "last": rows[-1][1], "clusters": {}}
+    # Prompts approved after the clustering have no cluster: counted, so the table says what it leaves out.
+    unclustered = sorted({i for _, _, ids in rows for i in ids if i not in cluster})
+    out = {"days": len(rows), "first": rows[0][1], "last": rows[-1][1], "clusters": {}, "unclustered": unclustered}
     for c in sorted(set(cluster.values())):
         g = gaps.get(c, [])
         out["clusters"][c] = {"size": sum(1 for v in cluster.values() if v == c), "same_day": same_day[c],
@@ -423,7 +439,7 @@ def risk_of(j: dict, rv: dict | None) -> int:
     """The model's clarity score put 200 of 222 at 2+ (2026-12-05), so it ranks nothing. Mild objections are
     near-universal (the gamer objects to most banks). What separates: guesses a sensible reading includes but the scope
     turns away (2 each), strong reveal objections (3), readings of another question (4), and non-gamer players
-    objecting to 3+ revealed answers (1). A proposal has no bank yet, so rv is None and only the first and third count."""
+    objecting to 3+ revealed answers (1). A proposal has no bank yet, so rv is None and only the turned-away guesses and other-question readings count."""
     out = sum(1 for x in j["rejected"] if x["verdict"] == "scope-out")
     diff = sum(1 for q in j["readings"] if q["relation"] == "different")
     if rv is None:
@@ -542,8 +558,9 @@ def stage_report(cats: dict) -> None:
             L.append(f"- {p['kind']}: `{p['a']}` / `{p['b']}` · shared {p['shared_share']:.0%}: {p['why']}")
     if sch:
         L += ["", f"### How today's schedule spaces clusters ({sch['days']} days, {sch['first']} to {sch['last']})", "",
-              "The scheduler limits prompts per *domain* per day (`MAX_PER_DOMAIN` = 3) and rests each category; it "
-              "knows nothing of topic clusters. Clusters with the most same-day or back-to-back appearances:", "",
+              "How close `bank/schedule.md` puts prompts of one cluster (`vet.py neighbours`' clusters; the scheduler "
+              "spaces `bank/clusters.md`'s). Clusters with the most same-day or back-to-back appearances" +
+              (f" ({len(sch['unclustered'])} scheduled prompts have no cluster and are left out)" if sch.get("unclustered") else "") + ":", "",
               "| cluster | prompts | days with 2+ | gaps of ≤1 day | gaps of ≤3 days | example |", "|---|---|---|---|---|---|"]
         rows = sorted(sch["clusters"].items(), key=lambda kv: (-kv[1]["same_day"], -kv[1]["within_1"]))
         for c, v in rows[:15]:
@@ -607,11 +624,12 @@ Reply with JSON only:
 def stage_fix(cats: dict, top: list[str], jobs: int) -> None:
     def one(cid: str) -> None:
         path = OUT / "fix" / f"{cid}.json"
-        if path.exists():
-            return
         b = cats[cid]
         j = json.loads((OUT / "judge" / f"{cid}.json").read_text())
         rv = json.loads((OUT / "reveal" / f"{cid}.json").read_text())
+        ask = fix_prompt(cid, b, j, rv)
+        if cached(path, ask):
+            return
         names = {a["name"] for t in b["tiers"].values() for a in t}
 
         def check(o) -> None:
@@ -626,8 +644,8 @@ def stage_fix(cats: dict, top: list[str], jobs: int) -> None:
                 raise ValueError(f"remove must name bank answers exactly; not in the bank: {bad[:5]}")
             if o["fix"] == "widen" and not o.get("scope_in"):
                 raise ValueError("a widen needs the In lines it adds")
-        o = llm.call("opus", fix_prompt(cid, b, j, rv), check, log=OUT / "logs" / f"fix-{cid}.log")
-        write(path, {"model": llm.model_id("opus"), **o})
+        o = llm.call("opus", ask, check, log=OUT / "logs" / f"fix-{cid}.log")
+        write(path, {"model": llm.model_id("opus"), "input": digest(ask), **o})
     fan(one, top, jobs, "fix")
 
 
@@ -642,7 +660,7 @@ def top_ids(cats: dict) -> list[str]:
 
 # ---------------------------------------------------------------- proposals (before the owner sees a category sheet)
 
-ITEM = re.compile(r"^- \[(x| )\] \*\*(\d+)\. (.+?)\*\* · `([^`]+)`")
+ITEM = re.compile(r"^- \[([xX ])\] \*\*(\d+)\. (.+?)\*\*(?: · `([^`]+)`)?")
 
 
 def sheet_items(path: pathlib.Path) -> list[dict]:
@@ -652,8 +670,12 @@ def sheet_items(path: pathlib.Path) -> list[dict]:
     for line in path.read_text().splitlines():
         m = ITEM.match(line)
         if m:
-            cur = {"ticked": m.group(1) == "x", "n": int(m.group(2)), "prompt": m.group(3), "id": m.group(4), "detail": [line]}
+            if not m.group(4):
+                raise SystemExit(f"{path}: item {m.group(2)} ({m.group(3)}) has no `id`: the vet keys everything by it")
+            cur = {"ticked": m.group(1) in "xX", "n": int(m.group(2)), "prompt": m.group(3), "id": m.group(4), "detail": [line]}
             items.append(cur)
+        elif re.match(r"^- \[.\] \*\*", line):  # an item line in another shape would be skipped without a word
+            raise SystemExit(f"{path}: an item line the vet cannot parse: {line[:120]}")
         elif cur and line.startswith("  "):
             cur["detail"].append(line)
         else:
@@ -701,23 +723,34 @@ def stage_proposals(sheet: pathlib.Path, jobs: int, everything: bool) -> None:
 
     def one(item: dict) -> None:
         rp, jp = base / "read" / f"{item['id']}.json", base / "judge" / f"{item['id']}.json"
-        if not rp.exists():
-            o = llm.call("sonnet", read_prompt(item["prompt"]), check_read, log=base / "logs" / f"read-{item['id']}.log")
-            write(rp, {"prompt": item["prompt"], "model": llm.model_id("sonnet"), **o})
-        if jp.exists():
-            return
+        ask = read_prompt(item["prompt"])
+        if not cached(rp, ask):
+            o = llm.call("sonnet", ask, check_read, log=base / "logs" / f"read-{item['id']}.log")
+            write(rp, {"prompt": item["prompt"], "model": llm.model_id("sonnet"), "input": digest(ask), **o})
         read = json.loads(rp.read_text())
+        ask = proposal_judge_prompt(item, read)
+        if cached(jp, ask):
+            return
 
         def check(o) -> None:
-            if any(r.get("verdict") not in ("fair", "scope-out", "unclear") for r in o.get("rejected", [])):
+            # Everything the report and build.draft_scope read, checked here where a bad reply can still be retried.
+            rej = o.get("rejected")
+            if not isinstance(rej, list) or any(not isinstance(r, dict) or not isinstance(r.get("guess"), str) or not r["guess"].strip()
+                                                or not isinstance(r.get("why"), str) for r in rej):
+                raise ValueError("rejected must be a list of {guess, verdict, why}")
+            if any(r.get("verdict") not in ("fair", "scope-out", "unclear") for r in rej):
                 raise ValueError("verdict must be fair, scope-out or unclear")
+            if not isinstance(o.get("issue"), str):
+                raise ValueError("issue must be a string (\"\" when there is none)")
+            if o.get("reword") is not None and not isinstance(o["reword"], str):
+                raise ValueError("reword must be a string or null")
             rs = o.get("readings")
             if not isinstance(rs, list) or len(rs) != len(PERSONAS) or any(r.get("relation") not in ("matches", "narrower", "wider", "different") for r in rs):
                 raise ValueError(f"readings: one per player ({len(PERSONAS)}), relation matches|narrower|wider|different")
-            if not isinstance(o.get("rulings"), list):
-                raise ValueError("rulings must be a list")
-        o = llm.call("sonnet", proposal_judge_prompt(item, read), check, log=base / "logs" / f"judge-{item['id']}.log")
-        write(jp, {"model": llm.model_id("sonnet"), **o})
+            if not isinstance(o.get("rulings"), list) or not all(isinstance(r, str) for r in o["rulings"]):
+                raise ValueError("rulings must be a list of strings")
+        o = llm.call("sonnet", ask, check, log=base / "logs" / f"judge-{item['id']}.log")
+        write(jp, {"model": llm.model_id("sonnet"), "input": digest(ask), **o})
 
     by_id = {i["id"]: i for i in items}
     fan(lambda cid: one(by_id[cid]), list(by_id), jobs, "proposals")
@@ -757,8 +790,11 @@ def proposal_judgement(cid: str, root: pathlib.Path | None = None) -> dict | Non
     """The newest proposal-vet judgement for a category (design/vet/<run>/proposals-<sheet>/judge/<cid>.json), or None
     when it was never on a vetted sheet (expected: older categories, `build.py new`)."""
     root = root or REPO / "design" / "vet"
-    found = sorted(root.glob(f"*/proposals-*/judge/{cid}.json"), key=lambda f: f.stat().st_mtime)
-    return json.loads(found[-1].read_text()) if found else None
+    found = sorted(root.glob(f"*/proposals-*/judge/{cid}.json"))
+    if len(found) > 1:  # "the newest" by mtime is whatever a checkout wrote last: never guess between vets
+        raise SystemExit(f"{cid}: vetted in several runs ({', '.join(str(f.relative_to(root)) for f in found)}); "
+                         "delete the stale judgement so the scope draft reads one")
+    return json.loads(found[0].read_text()) if found else None
 
 
 def scope_brief(cid: str, root: pathlib.Path | None = None) -> str:
@@ -772,11 +808,13 @@ def scope_brief(cid: str, root: pathlib.Path | None = None) -> str:
     lines = ["", "PLAYERS' READINGS (a prompt vet: simulated players read the bare prompt and typed what came to mind):"]
     if j.get("issue"):
         lines.append(f"- finding: {j['issue']}")
+    # Rule, never widen: a staged proposal's stub already has an Accepts line, and draft_scope tells the model never
+    # to widen past it (review, 2026-12-05: an "accept them" here contradicted that). Widening is the owner's call.
     if out:
-        lines.append(f"- guesses a sensible reading includes: {', '.join(out)}. Accept them unless the kind is truly "
-                     "different; when you exclude one, put it under ## Out by name with the reason.")
+        lines.append(f"- guesses players type that the proposal turns away: {', '.join(out)}. Name each under ## In or "
+                     "## Out with the reason; never widen past the Accepts line for them (that is the owner's call).")
     if unclear:
-        lines.append(f"- guesses the spec must rule on (In or Out, by name): {', '.join(unclear)}")
+        lines.append(f"- guesses the spec must rule on (In or Out, by name, within the Accepts line): {', '.join(unclear)}")
     for r in j.get("rulings") or []:
         lines.append(f"- ruling the spec must state: {r}")
     return "\n".join(lines) + "\n"
