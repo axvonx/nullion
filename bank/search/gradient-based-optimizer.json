@@ -19,8 +19,6 @@
  "Prodigy": "Prodigy optimizer learning rate free",
  "D-Adaptation": "D-Adaptation learning rate free optimizer",
  "QHAdam": "QHAdam quasi-hyperbolic Adam optimizer",
- "Madgrad": "MADGRAD optimizer momentumized adaptive dual averaging",
- "Novograd": "NovoGrad optimizer layer-wise normalized gradient",
  "Adam-mini": "Adam-mini optimizer memory efficient",
  "Fromage": "Fromage optimizer neural network training",
  "AdaGrad-Norm": "AdaGrad-Norm adaptive gradient norm optimizer",
@@ -67,5 +65,7 @@
  "Lookahead": "Lookahead optimizer k steps slow weights",
  "Apollo": "Apollo adaptive quasi-Newton optimizer",
  "LARS": "LARS layer-wise adaptive rate scaling optimizer",
- "Shampoo": "Shampoo preconditioned stochastic tensor optimization"
+ "Shampoo": "Shampoo preconditioned stochastic tensor optimization",
+ "MADGRAD": "MADGRAD optimizer momentumized adaptive dual averaging",
+ "NovoGrad": "NovoGrad optimizer layer-wise normalized gradient"
 }

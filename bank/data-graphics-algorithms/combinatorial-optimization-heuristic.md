@@ -55,7 +55,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Fiduccia-Mattheyses | FM algorithm | FM heuristic (auto)
 - great deluge algorithm | GDA (auto)
 - noising method (auto)
-- MAX-MIN ant system | MMAS (auto)
+- MAX-MIN Ant System | MMAS (auto)
 - variable depth search (auto)
 - ejection chain (auto)
 - path relinking (auto)

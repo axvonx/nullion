@@ -43,7 +43,6 @@
  "Fiduccia-Mattheyses": "Fiduccia-Mattheyses graph partitioning heuristic",
  "great deluge algorithm": "great deluge algorithm optimization",
  "noising method": "noising method optimization heuristic",
- "MAX-MIN ant system": "MAX-MIN ant system ant colony optimization",
  "variable depth search": "variable depth search heuristic",
  "ejection chain": "ejection chain heuristic search",
  "path relinking": "path relinking metaheuristic",
@@ -82,5 +81,6 @@
  "WalkSAT": "WalkSAT local search satisfiability heuristic",
  "Lin-Kernighan heuristic": "Lin-Kernighan heuristic TSP",
  "rider optimization algorithm": "rider optimization algorithm metaheuristic",
- "min-conflicts heuristic": "min-conflicts heuristic constraint satisfaction"
+ "min-conflicts heuristic": "min-conflicts heuristic constraint satisfaction",
+ "MAX-MIN Ant System": "MAX-MIN ant system ant colony optimization"
 }
