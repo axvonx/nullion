@@ -1677,7 +1677,7 @@ class HnArchive(unittest.TestCase):
         n = self.HN.add(db, [
             {**post, "id": 1, "time": 10, "by": "ann", "title": "Ghostty 1.0", "url": "https://ghostty.org/", "text": ""},
             {**post, "id": 2, "time": 11, "by": "bob", "parent": 1,
-             "text": 'From foot to <i>Ghostty</i>: both terminals do. HTTP&#x2F;402, <a href="https:&#x2F;&#x2F;x402.org" rel="nofollow">x4...</a>, C++'},
+             "text": 'From foot to <i>Ghostty</i>: both terminals do. HTTP&#x2F;402, <a href="https:&#x2F;&#x2F;x402.org" rel="nofollow">x4...</a>, C++, nimble'},
             {**post, "id": 3, "time": 12, "by": "cat", "parent": 1, "text": "ghostty", "dead": 1},
             {**post, "id": 4, "time": 13, "by": "dee", "parent": 1, "text": "ghostty", "deleted": 1}])
         self.assertEqual(n, 2)  # dead and deleted posts are not indexed
@@ -1688,42 +1688,60 @@ class HnArchive(unittest.TestCase):
         self.assertEqual(ids("c++"), [2])
         self.assertEqual(ids("c"), [])                 # + and # are part of a word: "c" is not "c++"
         self.assertEqual(ids("ghost"), [])             # a phrase is whole words
-        self.assertEqual(ids("foot", "terminal"), [2])  # the context word may be the start of a word
-        self.assertEqual(ids("foot", "kernel"), [])
+        self.assertEqual(ids("foot", "termin"), [2])    # the context word may be the start of a word
+        self.assertEqual(ids("ghostty", "terminals"), [2])
+        self.assertEqual(ids("c++", "terminals"), [2])
+        self.assertEqual(ids("nimble", "nim"), [])      # but not the start of the phrase's own word: the service
+        self.assertEqual(ids("foot", "kernel"), [])     # counted "nimble" + nim 56, where 637 posts say "nimble"
+        self.assertEqual(self.HN.match(("foot", "terminals")), '"foot" AND "terminal" *')  # a plural as its singular
+        self.assertEqual(self.HN.match(("mars", "aes")), '"mars" AND "aes" *')            # "aes" is no plural
         self.assertEqual(ids("ghostty 1"), [1])
         self.assertEqual(ids("1 0 https"), [])         # a phrase never runs from the title into the link
         self.assertEqual(self.HN.mentions(db, ("bob", None)), [(11, "bob", 2, 1)])  # the author is searched too
 
-    def test_possessives_and_names_held_by_a_dot_or_underscore(self):
-        """The first comparison with the search service: it counted "amdahl law" 266 times where a plain split found
-        2, "pure.css" once where the split found 153 posts saying "pure css", and ".comment" 27 against 3,173."""
+    def test_possessives_dots_and_underscores_as_the_search_service_takes_them(self):
+        """Asked of the service itself (2026-12-05): "google.com" 14,886 mentions and "google com" 4; "vm.swappiness"
+        21 and "vm swappiness" 0; ".sucks" 428 and "sucks" 16,765; "async_io" and "async io" 169 each; "amdahl law"
+        266 where a plain split of "Amdahl's" found 2; "i²c" and "i2c" 449 each."""
         import sqlite3
         db = sqlite3.connect(":memory:")
         self.HN.schema(db)
         post = {"parent": 0, "title": "", "url": "", "text": "", "by": "ann", "time": 1, "deleted": 0, "dead": 0}
         self.HN.add(db, [
-            {**post, "id": 1, "text": "Amdahl&#x27;s law, again. Humanity’s Last Exam is out."},
-            {**post, "id": 2, "text": "a pure css solution, no email. message me"},
+            {**post, "id": 1, "text": "Amdahl&#x27;s law, again. Humanity’s Last Exam is out. Cap'n Proto: don't flex"},
+            {**post, "id": 2, "text": "a pure css solution, no email. message me about the I²C bus"},
             {**post, "id": 3, "text": "I use pure.css and email.message with Node.js; see the .comment section."},
-            {**post, "id": 4, "text": "No comment. Section 3 sets vm_swappiness and __init__ then"},
-            {**post, "id": 5, "title": "Next.js 16", "url": "https://nextjs.org/blog/next-16"}])
+            {**post, "id": 4, "text": "No comment. Section 3 sets vm_swappiness with async_io, state of the art .NET"},
+            {**post, "id": 5, "title": "Next.js 16", "url": "https://docs.google.com/blog/next-16"}])
         ids = lambda phrase, context=None: [m[2] for m in self.HN.mentions(db, (phrase, context))]  # noqa: E731
         self.assertEqual(ids("amdahl law"), [1])
         self.assertEqual(ids("amdahl's law"), [1])
+        self.assertEqual(ids("amdahls law"), [1])        # the service counts all three alike
         self.assertEqual(ids("humanity's last exam"), [1])
-        self.assertEqual(ids("pure css"), [2, 3])        # the words, wherever they stand together
-        self.assertEqual(ids("pure.css"), [3])           # the name
+        self.assertEqual(ids("capn proto"), [1])         # an apostrophe inside a word joins it
+        self.assertEqual(ids("t flex"), [])              # so "don't flex" is not "t flex"
+        self.assertEqual(ids("exam is"), [1])
+        self.assertEqual(ids("law again"), [1])
+        self.assertEqual(ids("pure css"), [2])           # the words are not the name
+        self.assertEqual(ids("pure.css"), [3])           # and the name is not the words
         self.assertEqual(ids("email.message"), [3])      # not "email. message me"
         self.assertEqual(ids(".comment", "section"), [3])  # not "No comment. Section 3"
         self.assertEqual(ids("comment", "section"), [3, 4])
         self.assertEqual(ids("node.js"), [3])
-        self.assertEqual(ids("node"), [3])               # the split columns still see the parts
+        self.assertEqual(ids("node js"), [])
+        self.assertEqual(ids("node"), [3])               # the parts of a dotted name are still words
+        self.assertEqual(ids("art net"), [])             # "art .NET" is not "art net"
+        self.assertEqual(ids(".net"), [4])
+        self.assertEqual(ids("vm swappiness"), [4])      # an underscore is a break like a space
         self.assertEqual(ids("vm_swappiness"), [4])
-        self.assertEqual(ids("init"), [4])               # underscores around a word are not part of it
-        self.assertEqual(ids("next.js 16"), [5])         # a phrase with a held name, inside the title
-        self.assertEqual(ids("16 https"), [])            # ... and never from the title into the link
-        self.assertEqual(ids("nextjs.org"), [5])
-
+        self.assertEqual(ids("async-io"), [4])           # and so is a hyphen
+        self.assertEqual(ids("i2c", "bus"), [2])         # compatibility forms fold: ² is 2
+        self.assertEqual(ids("i²c"), [2])
+        self.assertEqual(ids("next.js 16"), [5])
+        self.assertEqual(ids("google.com"), [5])         # found inside docs.google.com
+        self.assertEqual(ids("docs.google.com"), [5])
+        self.assertEqual(ids("google com"), [])
+        self.assertEqual(ids("16 https"), [])            # a phrase never runs from the title into the link
 
 if __name__ == "__main__":
     unittest.main()

@@ -24,12 +24,27 @@ index  builds the full-text index (SQLite FTS5) over the posts since SINCE, on t
        rebuilt from the files in a quarter of an hour or so, so it is not worth a backup; without the volume this stops).
        Dead and deleted posts are left out (the mirror has no text for them). Title, link, text and author are separate
        columns: a phrase never runs from one into the next.
-compare  asks the index every count recency.py has cached from the search service (hn-counts.json) and says how
-       far the two agree, so the switch is decided on numbers. Writes nothing.
+compare  asks the index every count recency.py has cached from the search service (hn-counts.json) for a phrase it
+       still asks (runs/<id>/evidence-queries.json), and says how far the two agree. Writes nothing.
 
 Matching (`mentions`): the search service takes a quoted phrase as whole words in order, and a context word as the
-start of a word anywhere in the same post ("foot" + terminal finds "terminals"). Words are runs of letters, digits,
-+ and #, as recency.py's queries assume; case and accents are ignored.
+start of some OTHER word of the same post, a plural taken as its singular ("foot" + termin 129, + terminal 105,
++ terminals 103; "multiply" + blog 56, + blogs 55; but "mars" + aes 9 and + ae 83: "aes" is no plural). The phrase's
+own words do not count as the context: "nimble" + nim is 56, + nimble 38 (the posts that say it twice), where
+every post saying "nimble" would be 637. An index of words cannot ask for "another word", so when the context starts
+one of the phrase's words it is matched as a whole word only (an undercount; a context query never confirms a rise
+alone). Words are runs of letters, digits,
++ and #; case and accents are ignored, and so are compatibility forms ("i²c" is "i2c"). What the service does with
+the rest was learnt by asking it (2026-12-05, counts since 2024-12):
+  - a hyphen or an underscore is a break like a space: "arc-agi" and "arc agi" 1,059 each, "async_io" and "async io"
+    169 each;
+  - a dot before a letter or digit is part of the name and must be there: "google.com" 14,886 and "google com" 4,
+    "vm.swappiness" 21 and "vm swappiness" 0, ".sucks" 428 and "sucks" 16,765; and it finds the name inside a longer
+    one ("google.com" in "docs.google.com"). So such a dot is indexed as a word of its own (DOT) between its
+    neighbours, and a phrase with a dot asks for it there;
+  - an apostrophe inside a word joins it ("cap'n proto" is "capn proto", "don't flex" is not "t flex"), and a
+    possessive is also the word without it: "amdahl's law" and "amdahls law" 279 each, "amdahl law" 266. A post with a
+    possessive is therefore indexed a second time with the possessives dropped (the `poss` column).
 """
 import argparse
 import datetime
@@ -42,6 +57,7 @@ import sqlite3
 import statistics
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 
@@ -57,6 +73,9 @@ HN_CACHE = pathlib.Path("~/nullion-corpora/derived/hn-counts.json").expanduser()
 WINDOWS = {"prev": ("2022-12-01", "2024-12-01"), "now": ("2024-12-01", "2026-12-01"),  # recency.py's HN_WINDOWS
            "y1": ("2024-12-01", "2025-12-01"), "y2": ("2025-12-01", "2026-12-01")}
 TOKENIZE = "unicode61 remove_diacritics 2 tokenchars '+#'"
+DOT = " xxdotxx "  # the word a name's dot is indexed as (see Matching)
+BREAK = " xxbreakxx "  # between title and text in `poss`: no phrase runs across it
+POSSESSIVE = re.compile(r"(?<=\w)['’]s\b")
 
 
 def ask(sql: str, timeout: int = 180) -> bytes:
@@ -140,24 +159,46 @@ def plain(text: str) -> str:
     return html.unescape(re.sub(r"<[^>]+>", " ", text))
 
 
+def words(text: str) -> str:
+    """Text as it is indexed and asked for: compatibility forms folded, an apostrophe inside a word dropped, and a
+    dot that a letter or digit follows made a word of its own. The tokenizer breaks at everything else."""
+    text = re.sub(r"(?<=\w)['’](?=\w)", "", unicodedata.normalize("NFKC", text))
+    return re.sub(r"\.(?=[^\W_])", DOT, text)
+
+
+def without_possessives(title: str, text: str) -> str:
+    """Title and text with every possessive dropped ("Amdahl's law" as "Amdahl law"), or "" when they have none."""
+    both = unicodedata.normalize("NFKC", title + BREAK + text)
+    return words(POSSESSIVE.sub("", both)) if POSSESSIVE.search(both) else ""
+
+
 def schema(db: sqlite3.Connection) -> None:
     db.execute("CREATE TABLE items (id INTEGER PRIMARY KEY, time INTEGER NOT NULL, by TEXT NOT NULL, parent INTEGER NOT NULL)")
-    db.execute(f"CREATE VIRTUAL TABLE posts USING fts5(title, url, text, by, content='', columnsize=0, tokenize=\"{TOKENIZE}\")")
+    db.execute(f"CREATE VIRTUAL TABLE posts USING fts5(title, url, text, by, poss, content='', columnsize=0, tokenize=\"{TOKENIZE}\")")
 
 
 def add(db: sqlite3.Connection, items: list[dict]) -> int:
     """Index the live posts among these; returns how many."""
     live = [it for it in items if not it["deleted"] and not it["dead"]]
     db.executemany("INSERT INTO items VALUES (?, ?, ?, ?)", [(it["id"], it["time"], it["by"], it["parent"]) for it in live])
-    db.executemany("INSERT INTO posts (rowid, title, url, text, by) VALUES (?, ?, ?, ?, ?)",
-                   [(it["id"], it["title"], it["url"], plain(it["text"]), it["by"]) for it in live])
+    rows = []
+    for it in live:
+        text = plain(it["text"])
+        rows.append((it["id"], words(it["title"]), words(it["url"]), words(text), words(it["by"]), without_possessives(it["title"], text)))
+    db.executemany("INSERT INTO posts (rowid, title, url, text, by, poss) VALUES (?, ?, ?, ?, ?, ?)", rows)
     return len(live)
 
 
 def match(q: tuple[str, str | None]) -> str:
     """recency.py's query (an exact phrase, and perhaps a context word) as an FTS5 expression."""
-    quote = lambda s: '"' + s.replace('"', '""') + '"'  # noqa: E731
-    return quote(q[0]) + (f" AND {quote(q[1])} *" if q[1] else "")
+    quote = lambda s: '"' + words(s).replace('"', '""') + '"'  # noqa: E731
+    if not q[1]:
+        return quote(q[0])
+    c = q[1]
+    stem = c[:-1] if len(c) >= 5 and c.endswith("s") and not c.endswith(("ss", "us", "is")) else c  # blogs -> blog
+    if any(w.startswith(stem) for w in re.findall(r"[^\W_]+", q[0])):
+        return f"{quote(q[0])} AND ({quote(stem)} OR {quote(stem + 's')})"
+    return f"{quote(q[0])} AND {quote(stem)} *"
 
 
 def mentions(db: sqlite3.Connection, q: tuple[str, str | None]) -> list[tuple[int, str, int, int]]:
@@ -211,10 +252,13 @@ def open_index() -> sqlite3.Connection:
 def compare() -> int:
     db = open_index()
     cache: dict[str, int] = json.loads(HN_CACHE.read_text())
+    asked = {f"{p} + {c}" if c else p for f in (pathlib.Path(__file__).resolve().parent / "runs").glob("*/evidence-queries.json")
+             for lst in json.loads(f.read_text()).values() for p, c in lst}  # the cache also holds phrases no longer asked
     by_query: dict[str, dict[str, int]] = {}
     for key, n in cache.items():
         label, window = key.rsplit("\t", 1)
-        by_query.setdefault(label, {})[window] = n
+        if label in asked:
+            by_query.setdefault(label, {})[window] = n
     rows, t0 = [], time.time()
     for i, (label, wins) in enumerate(sorted(by_query.items())):
         phrase, _, context = label.partition(" + ")
