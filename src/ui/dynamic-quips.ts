@@ -3,7 +3,7 @@
 import { isSignificantFuzzyMatch } from '../core/match';
 import { layerAt, layerIndexAt, layersFor } from '../core/modes';
 import { storageKey } from '../keys';
-import { browserStorage } from '../game/daily-save';
+import { store } from '../storage';
 import { loadBest } from '../game/endless-save';
 import type { Game, Round } from '../game/game';
 import {
@@ -198,7 +198,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
       // If Round 0 already timed out before ensureRun ran, start from the run's initial hearts/depth so that loss is recorded.
       prevHearts = completed <= 1 ? (g.mode === 'endless' ? (g.rules.hearts?.max ?? 3) : 3) : heartsOf(g);
       prevDepth = completed <= 1 ? 0 : g.depth;
-      const best = loadBest(browserStorage());
+      const best = loadBest(store, false); // quips say nothing about a bad best: the app's notice does
       prevBestDepth = best.kind === 'best' ? best.best.depth : Infinity;
     }
     resetRoundScratch(-1, g);

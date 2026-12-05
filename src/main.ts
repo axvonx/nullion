@@ -10,7 +10,7 @@ import { enforce } from './core/enforce';
 import { formatLocalDate, parseLocalDate, puzzleNumber } from './core/day';
 import { layerAt, rulesFor } from './core/modes';
 import { BANK_QUESTIONS, loadBankTerms, scheduledQuestions } from './data/bank';
-import { browserStorage, canPersistDaily, clearDaily, loadDaily, saveDaily, type SaveStorage } from './game/daily-save';
+import { canPersistDaily, clearDaily, loadDaily, saveDaily } from './game/daily-save';
 import { Game } from './game/game';
 import { mountDynamicQuips } from './ui/dynamic-quips';
 import { finishDaily } from './game/stats';
@@ -20,7 +20,7 @@ import { Scene } from './render/scene';
 import { ENDLESS_SINGULARITY_DEPTH, prepareSingularityScore } from './render/singularity';
 import { DEFAULT_SETTINGS, settings, type Settings } from './settings';
 import { prefs } from './prefs';
-import { requestPersistentStorage, store } from './storage';
+import { requestPersistentStorage, store, type Problem } from './storage';
 import { sound } from './audio/sound';
 import { startFavicon } from './ui/favicon';
 import { rowsOf } from './ui/end-card';
@@ -100,9 +100,7 @@ async function boot() {
   const seedParam = DEBUG ? new URLSearchParams(location.search).get('seed') : null;
   const seedOverride = seedParam === null ? undefined : Number(seedParam);
   if (seedOverride !== undefined) enforce(Number.isInteger(seedOverride), `?seed must be an integer, got ${seedParam}`);
-  // The daily save: set per game by startDay(). Null whenever this game must not touch it.
-  const storage = browserStorage();
-  let persistTo: SaveStorage | null = null;
+  // The daily save: whether this game reads and writes it (set per game by startDay()).
   let persisting = false;
   let savedRev = 0;
   // The Endless run save (src/game/endless-save.ts): on for a real Endless run, which also keeps a personal best.
@@ -110,8 +108,8 @@ async function boot() {
   let newBest = false;
   const flushSave = () => {
     if (game.rev === savedRev) return;
-    if (persisting) saveDaily(persistTo, game);
-    if (persistingRun && saveRun(storage, game, clock())) newBest = true;
+    if (persisting) saveDaily(store, game);
+    if (persistingRun && saveRun(store, game, clock())) newBest = true;
     savedRev = game.rev;
   };
   // Entering Endless from the end card teleports into the run (no title screen); set until that game is up.
@@ -149,40 +147,39 @@ async function boot() {
     const depthDeepLink = DEBUG && new URLSearchParams(location.search).has('depth');
     persistingRun = canPersistRun({ mode, unlimited: s.unlimited, timer: s.timer, scroll: s.mode === 'scroll' || depthDeepLink, outside: s.outsideTier !== 'off' });
     newBest = false;
-    if (persistingRun && fresh) clearRun(storage);
+    if (persistingRun && fresh) clearRun(store);
     game = new Game(set, daySeed, {
       timer: s.timer,
       unlimited: s.unlimited,
       autocorrect: prefs.get().autocorrect,
       mode,
       // Each Endless run draws its own prompt order; a saved run brings its seed back.
-      ...(rules.promptSource === 'pool' ? { seed: (persistingRun ? savedRunSeed(storage) : null) ?? newRunSeed() } : {}),
+      ...(rules.promptSource === 'pool' ? { seed: (persistingRun ? savedRunSeed(store) : null) ?? newRunSeed() } : {}),
     });
     persisting = canPersistDaily({ mode, unlimited: s.unlimited, timer: s.timer, date: s.date, scroll: s.mode === 'scroll' || depthDeepLink, outside: s.outsideTier !== 'off' });
     hud.outsideTier = s.outsideTier === 'off' ? null : s.outsideTier;
-    persistTo = persisting ? storage : null;
-    if (fresh) clearDaily(storage, daySeed);
+    if (fresh) clearDaily(store, daySeed);
     let notice: { text: string; kind: 'info' | 'error' } | undefined;
     if (persisting && !fresh) {
-      const res = loadDaily(persistTo, game);
+      const res = loadDaily(store, game);
       if (res.kind === 'invalid') notice = { text: text('notices.daily.invalid', { reason: res.reason }), kind: 'error' };
       else if (res.kind === 'resumed' && game.phase.kind !== 'done')
         notice = { text: text('notices.daily.resumed'), kind: 'info' };
     }
     if (persistingRun) {
-      const res = loadRun(storage, game);
+      const res = loadRun(store, game);
       if (res.kind === 'invalid') notice = { text: text('notices.endless.invalid', { reason: res.reason }), kind: 'error' };
       else if (res.kind === 'resumed') notice = { text: text('notices.endless.resumed'), kind: 'info' };
-      const best = loadBest(storage);
+      const best = loadBest(store);
       if (best.kind === 'invalid') notice = { text: text('notices.endless.invalid', { reason: best.reason }), kind: 'error' };
-      const runs = loadRuns(storage);
+      const runs = loadRuns(store);
       if (runs.kind === 'invalid') notice = { text: text('notices.endless.invalid', { reason: runs.reason }), kind: 'error' };
     }
     // Endless is offered on the end card once the day is done (released 2026-11-27).
     hud.endless = () => {
-      const best = loadBest(storage);
+      const best = loadBest(store);
       return {
-        resume: hasRun(storage),
+        resume: hasRun(store),
         best: best.kind === 'best' ? { depth: best.best.depth, isNew: newBest } : null,
         enter: () => {
           endlessDebugMode = 'endless';
@@ -206,7 +203,7 @@ async function boot() {
     hud.setGame(game, formatLocalDate(date), persisting
       ? () => {
           requestPersistentStorage();
-          return finishDaily(storage, counted);
+          return finishDaily(store, counted);
         }
       : undefined);
     hud.setScrollMode(s.mode === 'scroll' || rules.forcesScrollMode);
@@ -242,10 +239,14 @@ async function boot() {
   window.addEventListener('focus', syncBackground);
   syncBackground();
   await startDay();
-  // A saved setting that couldn't be read was reset to its default (its text kept in a quarantine slot): say so once,
-  // after the day's own notices.
-  const liveProblems = store.problems().filter((p) => p.live);
-  if (liveProblems.length) hud.notify(text('notices.settings.reset', { reason: liveProblems.map((p) => p.reason).join('; ') }), 'error');
+  // Saved data that couldn't be read was reset (its text kept in a quarantine slot): say so, after the day's own
+  // notices, for every record whose reader doesn't say it in its own words; later ones as they happen.
+  const tellStorage = (ps: readonly Problem[]) => {
+    const mine = ps.filter((p) => !p.callerReports);
+    if (mine.length) hud.notify(text('notices.storage.reset', { reason: mine.map((p) => p.reason).join('; ') }), 'error');
+  };
+  tellStorage(store.problems());
+  store.onProblem((p) => tellStorage([p]));
   // Only now is there a game: these read it, and the first startDay() awaits the bank load (hiding the tab during it
   // used to throw). A pref change made while it loaded is already in the game, which reads prefs when it starts.
   document.addEventListener('visibilitychange', () => {

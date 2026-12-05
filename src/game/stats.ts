@@ -1,9 +1,8 @@
 import { enforce } from '../core/enforce';
 import { MAX_DEPTH, PROMPTS_PER_DAY } from '../core/layers';
 import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
-import { storageKey } from '../keys';
+import { InvalidRecord, type Codec, type Store } from '../storage';
 import type { Game } from './game';
-import type { SaveStorage } from './daily-save';
 
 /**
  * Lifetime stats. One compact record per finished daily game, kept apart from the daily save (which prunes old days).
@@ -38,44 +37,34 @@ export type StatsOutcome =
   /** `reset` is set when an unreadable record was discarded; the caller must tell the player. */
   | { kind: 'ok'; stats: Stats; reset?: string };
 
-export const statsKey = (debug?: boolean) => storageKey('stats', debug);
-
-export class InvalidStatsError extends Error {
-  constructor(reason: string) {
-    super(reason);
-    this.name = 'InvalidStatsError';
-  }
-}
-
-function parse(raw: string): StatsFile {
-  let j: unknown;
-  try {
-    j = JSON.parse(raw);
-  } catch (e) {
-    throw new InvalidStatsError(`not valid JSON (${(e as Error).message})`);
-  }
-  const bad = (why: string): never => {
-    throw new InvalidStatsError(why);
-  };
-  if (typeof j !== 'object' || j === null) return bad('not an object');
-  const f = j as { v?: unknown; days?: unknown };
-  if (f.v !== 1) return bad(`unknown version ${String(f.v)}`);
-  if (typeof f.days !== 'object' || f.days === null || Array.isArray(f.days)) return bad('days missing');
-  for (const [k, v] of Object.entries(f.days)) {
-    if (!/^\d+$/.test(k)) return bad(`bad puzzle number ${k}`);
-    const r = v as Partial<DayResult> | null;
-    if (!r || typeof r.d !== 'number' || !Number.isInteger(r.d) || r.d < 0 || r.d > MAX_DEPTH) return bad(`#${k}: bad depth`);
-    if (!Array.isArray(r.t) || r.t.length !== PROMPTS_PER_DAY) return bad(`#${k}: wrong number of rounds`);
-    let sum = 0;
-    for (const t of r.t) {
-      if (t === null) continue;
-      if (typeof t !== 'string' || !(TIER_IDS as readonly string[]).includes(t)) return bad(`#${k}: unknown tier`);
-      sum += TIERS[t as TierId].frames;
+/** The stats file. Anything else is unreadable (InvalidRecord: quarantined by the store, reported by the caller). */
+export const STATS_CODEC: Codec<StatsFile> = {
+  decode(j) {
+    const bad = (why: string): never => {
+      throw new InvalidRecord(why);
+    };
+    if (typeof j !== 'object' || j === null) return bad('not an object');
+    const f = j as { v?: unknown; days?: unknown };
+    if (f.v !== 1) return bad(`unknown version ${String(f.v)}`);
+    if (typeof f.days !== 'object' || f.days === null || Array.isArray(f.days)) return bad('days missing');
+    for (const [k, v] of Object.entries(f.days)) {
+      if (!/^\d+$/.test(k)) return bad(`bad puzzle number ${k}`);
+      const r = v as Partial<DayResult> | null;
+      if (!r || typeof r.d !== 'number' || !Number.isInteger(r.d) || r.d < 0 || r.d > MAX_DEPTH) return bad(`#${k}: bad depth`);
+      if (!Array.isArray(r.t) || r.t.length !== PROMPTS_PER_DAY) return bad(`#${k}: wrong number of rounds`);
+      let sum = 0;
+      for (const t of r.t) {
+        if (t === null) continue;
+        if (typeof t !== 'string' || !(TIER_IDS as readonly string[]).includes(t)) return bad(`#${k}: unknown tier`);
+        sum += TIERS[t as TierId].frames;
+      }
+      if (sum !== r.d) return bad(`#${k}: depth does not match tiers`);
     }
-    if (sum !== r.d) return bad(`#${k}: depth does not match tiers`);
-  }
-  return j as StatsFile;
-}
+    return j as StatsFile;
+  },
+};
+
+const statsRecord = (store: Store) => store.record('stats', STATS_CODEC, { callerReports: true });
 
 /** Pure: aggregates from the per-day records. `today` is the puzzle number the streak is measured against. */
 export function computeStats(days: Record<string, DayResult>, today: number): Stats {
@@ -113,63 +102,32 @@ export function computeStats(days: Record<string, DayResult>, today: number): St
 
 /**
  * Called when a real daily game is done: write its record once (keyed by puzzle number, so a reload or replay is a
- * no-op), then return the lifetime stats. A corrupt record is removed and reported via `reset`, like the daily save.
+ * no-op), then return the lifetime stats. An unreadable file is quarantined and reported via `reset`.
  */
-export function finishDaily(storage: SaveStorage | null, game: Game, key: string = statsKey()): StatsOutcome {
-  if (!storage) return { kind: 'none' };
+export function finishDaily(store: Store, game: Game): StatsOutcome {
   enforce(game.rules.persistsDaily, 'finishDaily on a non-daily game');
   enforce(game.phase.kind === 'done', `finishDaily while ${game.phase.kind}`);
-  let file: StatsFile = { v: 1, days: {} };
-  let reset: string | undefined;
-  try {
-    const raw = storage.getItem(key);
-    if (raw !== null) file = parse(raw);
-  } catch (e) {
-    if (e instanceof InvalidStatsError) {
-      reset = e.message;
-      try {
-        storage.removeItem(key);
-      } catch {
-        /* unavailable storage: nothing more to clean */
-      }
-    } else {
-      return { kind: 'none' }; // a throwing getItem: storage trouble, an expected condition
-    }
-  }
+  const rec = statsRecord(store);
+  const got = rec.read();
+  const file: StatsFile = got.kind === 'ok' ? got.value : { v: 1, days: {} };
   const id = String(game.puzzle);
   if (!file.days[id]) {
     file.days[id] = { d: game.depth, t: game.rounds.map((r) => r.locked?.entry.tier ?? null) };
-    try {
-      storage.setItem(key, JSON.stringify(file));
-    } catch {
-      /* quota or blocked storage is an expected condition; this session still shows what it has */
-    }
+    // Unavailable storage: no stats section (an expected condition). Full: this session still shows what it has.
+    if (rec.write(file) === 'unavailable') return { kind: 'none' };
   }
-  return { kind: 'ok', stats: computeStats(file.days, game.puzzle), ...(reset !== undefined ? { reset } : {}) };
+  return { kind: 'ok', stats: computeStats(file.days, game.puzzle), ...(got.kind === 'invalid' ? { reset: got.reason } : {}) };
 }
 
 export type StatsRead =
   /** Storage is unavailable or holds no record yet (expected conditions). */
   | { kind: 'none' }
   | { kind: 'ok'; days: Record<string, DayResult>; stats: Stats }
-  /** The stored record is unreadable. Read-only callers report it and leave cleanup to `finishDaily`. */
+  /** The stored record was unreadable (now quarantined); the caller reports it. */
   | { kind: 'invalid'; reason: string };
 
 /** Read the per-day records and their aggregates without writing anything (the player menu's view). */
-export function readStats(storage: SaveStorage | null, today: number, key: string = statsKey()): StatsRead {
-  if (!storage) return { kind: 'none' };
-  let raw: string | null;
-  try {
-    raw = storage.getItem(key);
-  } catch {
-    return { kind: 'none' }; // a throwing getItem: storage trouble, an expected condition
-  }
-  if (raw === null) return { kind: 'none' };
-  try {
-    const file = parse(raw);
-    return { kind: 'ok', days: file.days, stats: computeStats(file.days, today) };
-  } catch (e) {
-    if (e instanceof InvalidStatsError) return { kind: 'invalid', reason: e.message };
-    throw e;
-  }
+export function readStats(store: Store, today: number): StatsRead {
+  const r = statsRecord(store).read();
+  return r.kind === 'ok' ? { kind: 'ok', days: r.value.days, stats: computeStats(r.value.days, today) } : r;
 }

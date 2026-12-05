@@ -3,32 +3,20 @@ import { PROMPTS_PER_DAY } from '../core/layers';
 import { TIER_IDS } from '../core/tiers';
 import { bankTestSet } from '../test-support/bank-set';
 import { DEBUG_KEY_PREFIX, storageKey } from '../keys';
-import { canPersistDaily, dailyKey, type SaveStorage } from './daily-save';
+import { canPersistDaily } from './daily-save';
+import { openStore, type SaveStorage } from '../storage';
+import { MemStorage } from '../test-support/mem-storage';
 import { READ_MS, Game } from './game';
 import { buildShareText, deliverShare, glyphLine, siteUrl } from './share';
-import { InvalidStatsError, computeStats, finishDaily, readStats, statsKey, type DayResult } from './stats';
+import { computeStats, finishDaily, readStats, type DayResult } from './stats';
 import { TIERS } from '../core/tiers';
 
 const set = await bankTestSet();
 
-class MemStorage implements SaveStorage {
-  m = new Map<string, string>();
-  get length() {
-    return this.m.size;
-  }
-  key(i: number) {
-    return [...this.m.keys()][i] ?? null;
-  }
-  getItem(k: string) {
-    return this.m.get(k) ?? null;
-  }
-  setItem(k: string, v: string) {
-    this.m.set(k, v);
-  }
-  removeItem(k: string) {
-    this.m.delete(k);
-  }
-}
+/** The functions take a Store; tests keep a plain MemStorage to look inside (debug keys: vitest is a debug build). */
+const S = (m: SaveStorage | null) => openStore(m, true);
+const statsKey = (debug = true) => storageKey('stats', debug);
+const dailyKey = (puzzle: number) => storageKey(`daily.${puzzle}`);
 
 /** A finished daily game where every round is answered with an entry of `tier` (or missed when no such entry). */
 function finished(puzzle: number, tier: 'bitflip' | 'off-by-one' | 'miss' = 'bitflip'): Game {
@@ -57,9 +45,9 @@ describe('stats', () => {
   it('records a day once: finishing, reloading and replaying never double-count', () => {
     const store = new MemStorage();
     const g = finished(10);
-    const a = finishDaily(store, g);
-    const b = finishDaily(store, g);
-    const c = finishDaily(store, finished(10, 'off-by-one')); // a replay of the same puzzle with other answers
+    const a = finishDaily(S(store), g);
+    const b = finishDaily(S(store), g);
+    const c = finishDaily(S(store), finished(10, 'off-by-one')); // a replay of the same puzzle with other answers
     for (const o of [a, b, c]) {
       expect(o.kind).toBe('ok');
       if (o.kind === 'ok') {
@@ -72,8 +60,8 @@ describe('stats', () => {
 
   it('computes average, best and the tier distribution across days', () => {
     const store = new MemStorage();
-    finishDaily(store, finished(1, 'bitflip')); // 91
-    const o = finishDaily(store, finished(2, 'off-by-one')); // 7
+    finishDaily(S(store), finished(1, 'bitflip')); // 91
+    const o = finishDaily(S(store), finished(2, 'off-by-one')); // 7
     expect(o.kind === 'ok' && o.stats).toMatchObject({ played: 2, avgDepth: 49, bestDepth: 91 });
     if (o.kind === 'ok') {
       expect(o.stats.tiers.bitflip).toBe(7);
@@ -83,7 +71,7 @@ describe('stats', () => {
   });
 
   it('a fully missed day counts as played with depth 0 and no tiers', () => {
-    const o = finishDaily(new MemStorage(), finished(3, 'miss'));
+    const o = finishDaily(S(new MemStorage()), finished(3, 'miss'));
     expect(o.kind === 'ok' && o.stats).toMatchObject({ played: 1, avgDepth: 0, bestDepth: 0 });
   });
 
@@ -106,15 +94,15 @@ describe('stats', () => {
   });
 
   it('unavailable storage means no stats, without crashing', () => {
-    expect(finishDaily(null, finished(1))).toEqual({ kind: 'none' });
+    expect(finishDaily(S(null), finished(1))).toEqual({ kind: 'none' });
     const throwing = { ...new MemStorage(), getItem: () => { throw new Error('blocked'); } } as unknown as SaveStorage;
-    expect(finishDaily(throwing, finished(1))).toEqual({ kind: 'none' });
+    expect(finishDaily(S(throwing), finished(1))).toEqual({ kind: 'none' });
   });
 
   it('a full store still reports this session without crashing', () => {
     const s = new MemStorage();
-    s.setItem = () => { throw new Error('quota'); };
-    const o = finishDaily(s, finished(1));
+    s.full = true;
+    const o = finishDaily(S(s), finished(1));
     expect(o.kind === 'ok' && o.stats.played).toBe(1);
   });
 
@@ -129,27 +117,24 @@ describe('stats', () => {
       it(name, () => {
         const store = new MemStorage();
         store.setItem(statsKey(), raw);
-        const o = finishDaily(store, finished(5));
+        const o = finishDaily(S(store), finished(5));
         expect(o.kind).toBe('ok');
         if (o.kind === 'ok') {
           expect(o.reset).toBeTruthy();
           expect(o.stats.played).toBe(1); // starts fresh with today's game
         }
         // A second call finds a healthy record and reports nothing.
-        const again = finishDaily(store, finished(5));
+        const again = finishDaily(S(store), finished(5));
         expect(again.kind === 'ok' && again.reset).toBeUndefined();
       });
     }
-    it('InvalidStatsError is the reported kind', () => {
-      expect(new InvalidStatsError('x').name).toBe('InvalidStatsError');
-    });
   });
 
   it('refuses non-daily or unfinished games (invariants)', () => {
     const g = new Game(set, 1, { timer: true, unlimited: false, autocorrect: 'confirm' });
-    expect(() => finishDaily(new MemStorage(), g)).toThrow();
+    expect(() => finishDaily(S(new MemStorage()), g)).toThrow();
     const e = new Game(set, 1, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless' });
-    expect(() => finishDaily(new MemStorage(), e)).toThrow();
+    expect(() => finishDaily(S(new MemStorage()), e)).toThrow();
   });
 
   it('Endless and debug modes do not count (the same gate as the save)', () => {
@@ -222,7 +207,7 @@ describe('readStats', () => {
     const days = { '10': day(['womm', 'npe', null, 'leak', 'race', 'off-by-one', 'bitflip']), '11': day(Array(PROMPTS_PER_DAY).fill('npe')) };
     s.setItem(statsKey(), JSON.stringify({ v: 1, days }));
     const before = s.getItem(statsKey());
-    const r = readStats(s, 11);
+    const r = readStats(S(s), 11);
     expect(r.kind).toBe('ok');
     if (r.kind !== 'ok') return;
     expect(Object.keys(r.days)).toEqual(['10', '11']);
@@ -230,13 +215,14 @@ describe('readStats', () => {
     expect(r.stats.streak).toBe(2);
     expect(s.getItem(statsKey())).toBe(before);
   });
-  it('reports a corrupt record without removing it, and treats absence as none', () => {
+  it('reports a corrupt record (quarantined, per the storage policy), and treats absence as none', () => {
     const s = new MemStorage();
-    expect(readStats(s, 1).kind).toBe('none');
-    expect(readStats(null, 1).kind).toBe('none');
+    expect(readStats(S(s), 1).kind).toBe('none');
+    expect(readStats(S(null), 1).kind).toBe('none');
     s.setItem(statsKey(), '{nope');
-    const r = readStats(s, 1);
+    const r = readStats(S(s), 1);
     expect(r.kind).toBe('invalid');
-    expect(s.getItem(statsKey())).toBe('{nope');
+    expect(s.getItem(statsKey())).toBeNull();
+    expect(s.getItem(storageKey('quarantine.stats'))).toBe('{nope');
   });
 });

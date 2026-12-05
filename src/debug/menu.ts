@@ -7,6 +7,7 @@ import type { Hud } from '../ui/hud';
 import { settings } from '../settings';
 import { puzzleNumber } from '../core/day';
 import { browserStorage } from '../game/daily-save';
+import { store } from '../storage';
 import { loadBest, loadRuns } from '../game/endless-save';
 import { loadOpened, saveOpened } from '../game/achievements';
 import { manualStore } from '../game/manual';
@@ -100,9 +101,9 @@ function mountPlayerMenu(h: DebugHooks) {
   let cosmetics: Cosmetics = { bracket: DEFAULT_BRACKET };
   const realProfile = (today: number): PlayerProfile => {
     const storage = browserStorage();
-    const best = loadBest(storage);
-    const daily = readStats(storage, today);
-    const runs = loadRuns(storage);
+    const best = loadBest(store);
+    const daily = readStats(store, today);
+    const runs = loadRuns(store);
     const opened = loadOpened(storage);
     // An unreadable record was removed by its loader: the tab says so.
     const unreadable = [runs, opened].flatMap((x) => (x.kind === 'invalid' ? [x.reason] : []));

@@ -28,14 +28,14 @@ status: draft
 
 Your saved stats could not be read ({reason}) and were reset.
 
-## notices.settings.reset
+## notices.storage.reset
 where: the dismissible notice bar at the top of the page (an error)
-when: the page loads and the saved settings (sound, motion, autocorrect...) were unreadable and are back to their defaults
+when: saved data without a notice of its own (settings, the Endless run log or best, the binder's page) was unreadable and is reset
 max: 160
 vars: {reason}
 status: draft
 
-Your saved settings could not be read ({reason}) and were reset.
+Some saved data could not be read ({reason}) and was reset.
 
 ## notices.tutorial.unavailable
 where: the dismissible notice bar at the top of the page (an error)

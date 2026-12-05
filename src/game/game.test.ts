@@ -2,7 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { bankTestSet } from '../test-support/bank-set';
 import { ANSWER_MS, ENDLESS_HEARTS, ENDLESS_HEART_REFILL_FRAMES, endlessAnswerMs, rulesFor } from '../core/modes';
 import { Game, InvalidSaveError, READ_MS } from './game';
-import { browserStorage, canPersistDaily, dailyKey, loadDaily, saveDaily, type SaveStorage } from './daily-save';
+import { canPersistDaily, loadDaily, saveDaily } from './daily-save';
+import { browserBackend, openStore, type SaveStorage } from '../storage';
+import { MemStorage } from '../test-support/mem-storage';
 
 const set = await bankTestSet();
 
@@ -391,24 +393,9 @@ describe('game loop', () => {
 });
 
 
-class MemStorage implements SaveStorage {
-  private m = new Map<string, string>();
-  get length() {
-    return this.m.size;
-  }
-  key(i: number) {
-    return [...this.m.keys()][i] ?? null;
-  }
-  getItem(k: string) {
-    return this.m.get(k) ?? null;
-  }
-  setItem(k: string, v: string) {
-    this.m.set(k, v);
-  }
-  removeItem(k: string) {
-    this.m.delete(k);
-  }
-}
+/** The save functions take a Store; tests keep a plain MemStorage to look inside (debug keys: vitest is a debug build). */
+const S = (m: SaveStorage | null) => openStore(m, true);
+const dailyKey = (puzzle: number) => `nullion.debug.daily.${puzzle}`;
 
 const OPTS = { timer: true, unlimited: false, autocorrect: 'confirm' } as const;
 const fresh = (puzzle = 1) => new Game(set, puzzle, { ...OPTS });
@@ -416,7 +403,7 @@ const fresh = (puzzle = 1) => new Game(set, puzzle, { ...OPTS });
 /** Simulate closing the page: only what is in storage survives into a brand new Game. */
 function reload(store: SaveStorage, puzzle = 1) {
   const g = fresh(puzzle);
-  const res = loadDaily(store, g);
+  const res = loadDaily(S(store), g);
   return { g, res };
 }
 
@@ -431,7 +418,7 @@ describe('daily save and resume', () => {
     g.advance(1000 + READ_MS + 200);
     g.tick(1000 + 2 * READ_MS + 200);
     g.advance(1000 + 2 * READ_MS + 300); // round 1 skipped
-    saveDaily(store, g);
+    saveDaily(S(store), g);
     const { g: g2, res } = reload(store);
     expect(res.kind).toBe('resumed');
     expect(g2.snapshot()).toEqual(g.snapshot());
@@ -447,7 +434,7 @@ describe('daily save and resume', () => {
     const g = fresh();
     g.start(0);
     g.tick(READ_MS);
-    saveDaily(store, g);
+    saveDaily(S(store), g);
     const { g: g2 } = reload(store);
     expect(g2.phase).toMatchObject({ kind: 'answering', until: READ_MS + ANSWER_MS });
     expect(g2.tick(READ_MS + ANSWER_MS + 60_000)).toBe(true);
@@ -457,7 +444,7 @@ describe('daily save and resume', () => {
     const store2 = new MemStorage();
     const h = fresh();
     h.start(0);
-    saveDaily(store2, h);
+    saveDaily(S(store2), h);
     const { g: h2 } = reload(store2);
     h2.tick(READ_MS + ANSWER_MS + 1);
     expect(h2.rounds[0]!.timedOut).toBe(true);
@@ -468,7 +455,7 @@ describe('daily save and resume', () => {
     const store = new MemStorage();
     const g = fresh();
     g.start(5000);
-    saveDaily(store, g);
+    saveDaily(S(store), g);
     const { g: g2 } = reload(store);
     expect(g2.phase).toEqual({ kind: 'reading', round: 0, until: 5000 + READ_MS });
     g2.tick(5000 + 2000); // reopened 2s later: still reading, same deadline
@@ -500,7 +487,7 @@ describe('daily save and resume', () => {
       g.submit(bitflipFor(g, i), now);
       g.advance(now);
     }
-    saveDaily(store, g);
+    saveDaily(S(store), g);
     const { g: g2, res } = reload(store);
     expect(res.kind).toBe('resumed');
     expect(g2.phase.kind).toBe('done');
@@ -511,11 +498,11 @@ describe('daily save and resume', () => {
     const store = new MemStorage();
     const g = fresh(1);
     g.start(0);
-    saveDaily(store, g);
+    saveDaily(S(store), g);
     const { g: next, res } = reload(store, 2);
     expect(res.kind).toBe('none');
     expect(next.phase.kind).toBe('ready');
-    saveDaily(store, (() => { const n = fresh(2); n.start(0); return n; })());
+    saveDaily(S(store), (() => { const n = fresh(2); n.start(0); return n; })());
     expect(store.getItem(dailyKey(1))).toBeNull();
     expect(store.getItem(dailyKey(2))).not.toBeNull();
   });
@@ -524,16 +511,16 @@ describe('daily save and resume', () => {
     const store = new MemStorage();
     const today = fresh(2);
     today.start(0);
-    saveDaily(store, today); // another tab, after midnight
+    saveDaily(S(store), today); // another tab, after midnight
     const yesterday = fresh(1);
     yesterday.start(0);
-    saveDaily(store, yesterday); // the old tab answers
+    saveDaily(S(store), yesterday); // the old tab answers
     expect(store.getItem(dailyKey(2))).not.toBeNull();
   });
 
   it('nothing is saved before Start', () => {
     const store = new MemStorage();
-    saveDaily(store, fresh());
+    saveDaily(S(store), fresh());
     expect(store.length).toBe(0);
   });
 
@@ -562,16 +549,17 @@ describe('daily save and resume', () => {
         const store = new MemStorage();
         store.setItem(dailyKey(1), JSON.stringify(mut(good())));
         const g = fresh();
-        const res = loadDaily(store, g);
+        const res = loadDaily(S(store), g);
         expect(res.kind).toBe('invalid');
         expect(g.phase.kind).toBe('ready'); // untouched, fresh
-        expect(store.getItem(dailyKey(1))).toBeNull(); // the bad save is removed so it reports once
+        expect(store.getItem(dailyKey(1))).toBeNull(); // the bad save is quarantined so it reports once
+        expect(store.getItem('nullion.debug.quarantine.daily.1')).not.toBeNull();
       });
     }
     it('unparseable JSON', () => {
       const store = new MemStorage();
       store.setItem(dailyKey(1), '{not json');
-      const res = loadDaily(store, fresh());
+      const res = loadDaily(S(store), fresh());
       expect(res).toMatchObject({ kind: 'invalid' });
     });
     it('restore throws InvalidSaveError directly', () => {
@@ -582,8 +570,8 @@ describe('daily save and resume', () => {
   it('unavailable storage means no persistence, not a crash', () => {
     const g = fresh();
     g.start(0);
-    expect(loadDaily(null, fresh())).toEqual({ kind: 'none' });
-    expect(() => saveDaily(null, g)).not.toThrow();
+    expect(loadDaily(S(null), fresh())).toEqual({ kind: 'none' });
+    expect(() => saveDaily(S(null), g)).not.toThrow();
     const throwing: SaveStorage = {
       length: 0,
       key: () => null,
@@ -591,9 +579,9 @@ describe('daily save and resume', () => {
       setItem: () => { throw new Error('quota'); },
       removeItem: () => { throw new Error('blocked'); },
     };
-    expect(loadDaily(throwing, fresh())).toEqual({ kind: 'none' });
-    expect(() => saveDaily(throwing, g)).not.toThrow();
-    expect(browserStorage() === null || typeof browserStorage() === 'object').toBe(true);
+    expect(loadDaily(S(throwing), fresh())).toEqual({ kind: 'none' });
+    expect(() => saveDaily(S(throwing), g)).not.toThrow();
+    expect(browserBackend() === null || typeof browserBackend() === 'object').toBe(true);
   });
 
   it('Endless and debug modes do not touch the save', () => {
@@ -609,7 +597,7 @@ describe('daily save and resume', () => {
     const e = new Game(set, 1, { ...OPTS, mode: 'endless' });
     e.start(0);
     const store = new MemStorage();
-    expect(() => saveDaily(store, e)).toThrow();
+    expect(() => saveDaily(S(store), e)).toThrow();
     expect(store.length).toBe(0);
   });
 

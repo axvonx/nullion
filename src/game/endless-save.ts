@@ -2,9 +2,8 @@ import { enforce } from '../core/enforce';
 import type { StackMode } from '../core/layers';
 import { rulesFor } from '../core/modes';
 import { TIER_IDS, type TierId } from '../core/tiers';
-import { storageKey } from '../keys';
+import { ANY, InvalidRecord, type Codec, type Store } from '../storage';
 import { InvalidSaveError, type Game } from './game';
-import type { SaveStorage } from './daily-save';
 
 /**
  * The Endless run save and personal best. One run at a time: `nullion.endless.run` holds the run in progress (its
@@ -12,12 +11,9 @@ import type { SaveStorage } from './daily-save';
  * the same wall-clock deadlines as the daily game. A finished run is removed and its depth kept as the best when it
  * beats it (`nullion.endless.best`), and every finished run adds one compact record to the run log
  * (`nullion.endless.runs`), which is what achievements and a profile can count later: history cannot be rebuilt
- * from a best. Storage trouble means no persistence, never an error; a save that is present but unusable is removed
- * and reported, like the daily save.
+ * from a best. Storage trouble means no persistence, never an error; a save that is present but unusable is
+ * quarantined and reported (src/storage.ts), like the daily save.
  */
-const RUN_KEY = storageKey('endless.run');
-const BEST_KEY = storageKey('endless.best');
-const RUNS_KEY = storageKey('endless.runs');
 
 /** One finished Endless run, as played (frames per answer change with depth, so depth is stored, never recomputed). */
 export interface RunResult {
@@ -42,24 +38,23 @@ interface RunsFile {
 
 const count = (x: unknown): x is number => typeof x === 'number' && Number.isInteger(x) && x >= 0;
 
-/** Null when `raw` is not a run log. */
-function parseRuns(raw: string): RunsFile | null {
-  let j: unknown;
-  try {
-    j = JSON.parse(raw);
-  } catch {
-    return null;
-  }
-  if (typeof j !== 'object' || j === null) return null;
-  const f = j as { v?: unknown; runs?: unknown };
-  if (f.v !== 1 || !Array.isArray(f.runs)) return null;
-  for (const r of f.runs as (Partial<RunResult> | null)[]) {
-    if (!r || typeof r.at !== 'number' || !Number.isInteger(r.s) || !count(r.d) || !count(r.m) || !count(r.h)) return null;
-    if (typeof r.t !== 'object' || r.t === null || Array.isArray(r.t)) return null;
-    for (const [k, n] of Object.entries(r.t)) if (!(TIER_IDS as readonly string[]).includes(k) || !count(n) || n === 0) return null;
-  }
-  return j as RunsFile;
-}
+/** The run log. Anything else is unreadable. */
+const RUNS_CODEC: Codec<RunsFile> = {
+  decode(j) {
+    const bad = (why: string): never => {
+      throw new InvalidRecord(`the stored Endless run log was not readable: ${why}`);
+    };
+    if (typeof j !== 'object' || j === null) return bad('not an object');
+    const f = j as { v?: unknown; runs?: unknown };
+    if (f.v !== 1 || !Array.isArray(f.runs)) return bad('not a version-1 log');
+    for (const r of f.runs as (Partial<RunResult> | null)[]) {
+      if (!r || typeof r.at !== 'number' || !Number.isInteger(r.s) || !count(r.d) || !count(r.m) || !count(r.h)) return bad('a bad run');
+      if (typeof r.t !== 'object' || r.t === null || Array.isArray(r.t)) return bad('a bad run');
+      for (const [k, n] of Object.entries(r.t)) if (!(TIER_IDS as readonly string[]).includes(k) || !count(n) || n === 0) return bad('a bad run');
+    }
+    return j as RunsFile;
+  },
+};
 
 function resultOf(game: Game, now: number): RunResult {
   const t: Partial<Record<TierId, number>> = {};
@@ -73,39 +68,26 @@ function resultOf(game: Game, now: number): RunResult {
 
 /**
  * Add a finished run to the log, once: a second call for the same run (same seed, depth and rounds as the newest
- * record) adds nothing. An unreadable log is left alone here; `loadRuns` removes and reports it at the next start.
+ * record) adds nothing. An unreadable log is quarantined by the read and reported by the app's notice; this run
+ * starts a fresh log.
  */
-function logRun(storage: SaveStorage, game: Game, now: number): void {
-  const raw = storage.getItem(RUNS_KEY);
-  const file = raw === null ? { v: 1 as const, runs: [] } : parseRuns(raw);
-  if (!file) return;
+function logRun(store: Store, game: Game, now: number): void {
+  const rec = store.record('endless.runs', RUNS_CODEC);
+  const got = rec.read();
+  const file: RunsFile = got.kind === 'ok' ? got.value : { v: 1, runs: [] };
   const r = resultOf(game, now);
   const last = file.runs[file.runs.length - 1];
   if (last && last.s === r.s && last.d === r.d && last.m === r.m && JSON.stringify(last.t) === JSON.stringify(r.t)) return;
   file.runs.push(r);
-  storage.setItem(RUNS_KEY, JSON.stringify(file));
+  rec.write(file);
 }
 
 export type RunsLoad = { kind: 'none' } | { kind: 'runs'; runs: RunResult[] } | { kind: 'invalid'; reason: string };
 
-/** The log of finished runs, oldest first. One that is stored but malformed is removed and reported, like a bad save. */
-export function loadRuns(storage: SaveStorage | null): RunsLoad {
-  if (!storage) return { kind: 'none' };
-  let raw: string | null;
-  try {
-    raw = storage.getItem(RUNS_KEY);
-  } catch {
-    return { kind: 'none' };
-  }
-  if (raw === null) return { kind: 'none' };
-  const file = parseRuns(raw);
-  if (file) return { kind: 'runs', runs: file.runs };
-  try {
-    storage.removeItem(RUNS_KEY);
-  } catch {
-    /* unavailable storage */
-  }
-  return { kind: 'invalid', reason: `the stored Endless run log was not readable: ${raw.slice(0, 80)}` };
+/** The log of finished runs, oldest first. One that is stored but malformed is quarantined and reported. */
+export function loadRuns(store: Store): RunsLoad {
+  const r = store.record('endless.runs', RUNS_CODEC, { callerReports: true }).read();
+  return r.kind === 'ok' ? { kind: 'runs', runs: r.value.runs } : r;
 }
 
 export interface EndlessBest {
@@ -121,112 +103,91 @@ export function canPersistRun(o: { mode: StackMode; unlimited: boolean; timer: b
   return rulesFor(o.mode).persistsRun && !o.unlimited && o.timer && !o.scroll && !o.outside;
 }
 
-/** The seed of the saved run, so the caller can build its `Game` with it before `loadRun`; null when there is none. */
-export function savedRunSeed(storage: SaveStorage | null): number | null {
-  if (!storage) return null;
-  try {
-    const raw = storage.getItem(RUN_KEY);
-    if (raw === null) return null;
-    const seed = (JSON.parse(raw) as { seed?: unknown }).seed;
+/** The saved run is read by restoring it into the game: Game.restore is its validator. */
+function restoring(game: Game): Codec<true> {
+  return {
+    decode(json) {
+      try {
+        game.restore(json);
+      } catch (e) {
+        if (e instanceof InvalidSaveError) throw new InvalidRecord(e.message);
+        throw e; // a real bug in restore(), not a bad save
+      }
+      return true;
+    },
+    encode: () => game.snapshot(),
+  };
+}
+
+/** Just the seed, to build the run's Game before loadRun; a save without a usable one reads as no seed (loadRun
+ *  then reports the save). */
+const SEED: Codec<number | null> = {
+  decode: (j) => {
+    const seed = (j as { seed?: unknown } | null)?.seed;
     return typeof seed === 'number' && Number.isInteger(seed) ? seed : null;
-  } catch {
-    return null; // unreadable here; loadRun reports it
-  }
+  },
+};
+
+/** The seed of the saved run, so the caller can build its `Game` with it before `loadRun`; null when there is none. */
+export function savedRunSeed(store: Store): number | null {
+  const r = store.record('endless.run', SEED).read();
+  return r.kind === 'ok' ? r.value : null;
 }
 
 export type RunLoad = { kind: 'none' } | { kind: 'resumed' } | { kind: 'invalid'; reason: string };
 
 /** Restore the saved run into `game` (not started, built with `savedRunSeed`). */
-export function loadRun(storage: SaveStorage | null, game: Game): RunLoad {
-  if (!storage) return { kind: 'none' };
-  let raw: string | null;
-  try {
-    raw = storage.getItem(RUN_KEY);
-  } catch {
-    return { kind: 'none' };
-  }
-  if (raw === null) return { kind: 'none' };
-  try {
-    game.restore(JSON.parse(raw));
-    return { kind: 'resumed' };
-  } catch (e) {
-    const reason = e instanceof InvalidSaveError ? e.message : e instanceof SyntaxError ? `not valid JSON (${e.message})` : null;
-    if (reason === null) throw e; // a real bug in restore(), not a bad save
-    clearRun(storage);
-    return { kind: 'invalid', reason };
-  }
+export function loadRun(store: Store, game: Game): RunLoad {
+  const r = store.record('endless.run', restoring(game), { callerReports: true }).read();
+  return r.kind === 'ok' ? { kind: 'resumed' } : r;
 }
 
 /**
  * Write the run in progress. When it has ended, drop it, add it to the run log and keep its depth if it is the best;
- * returns the new best then (so the end card can say so), otherwise null.
+ * returns the new best then (so the end card can say so), otherwise null. A full or blocked store means no
+ * persistence: the run still plays.
  */
-export function saveRun(storage: SaveStorage | null, game: Game, now: number): EndlessBest | null {
-  if (!storage) return null;
+export function saveRun(store: Store, game: Game, now: number): EndlessBest | null {
   enforce(game.rules.persistsRun, `saveRun on a ${game.mode} game`);
   if (game.phase.kind === 'ready') return null;
-  try {
-    if (game.phase.kind !== 'done') {
-      storage.setItem(RUN_KEY, JSON.stringify(game.snapshot()));
-      return null;
-    }
-    storage.removeItem(RUN_KEY);
-    logRun(storage, game, now);
-    const prev = loadBest(storage);
-    if (prev.kind === 'best' && prev.best.depth >= game.depth) return null;
-    const best: EndlessBest = { depth: game.depth, rounds: game.rounds.filter((r) => r.locked).length, at: now };
-    storage.setItem(BEST_KEY, JSON.stringify(best));
-    return best;
-  } catch {
-    return null; // quota or blocked storage is an expected condition
+  const run = store.record('endless.run', restoring(game));
+  if (game.phase.kind !== 'done') {
+    run.write(true);
+    return null;
   }
+  run.remove();
+  logRun(store, game, now);
+  const prev = store.record('endless.best', BEST_CODEC).read(); // unreadable: the app's notice says so
+  if (prev.kind === 'ok' && prev.value.depth >= game.depth) return null;
+  const best: EndlessBest = { depth: game.depth, rounds: game.rounds.filter((r) => r.locked).length, at: now };
+  return store.record('endless.best', BEST_CODEC).write(best) === 'ok' ? best : null;
 }
 
 /** Is there a run to resume? */
-export function hasRun(storage: SaveStorage | null): boolean {
-  if (!storage) return false;
-  try {
-    return storage.getItem(RUN_KEY) !== null;
-  } catch {
-    return false;
-  }
+export function hasRun(store: Store): boolean {
+  return store.record('endless.run', ANY).read().kind === 'ok';
 }
 
-export function clearRun(storage: SaveStorage | null): void {
-  if (!storage) return;
-  try {
-    storage.removeItem(RUN_KEY);
-  } catch {
-    /* unavailable storage */
-  }
+export function clearRun(store: Store): void {
+  store.record('endless.run', ANY).remove();
 }
 
 export type BestLoad = { kind: 'none' } | { kind: 'best'; best: EndlessBest } | { kind: 'invalid'; reason: string };
 
-/** The personal best. One that is stored but malformed is removed and reported, like a bad save. */
-export function loadBest(storage: SaveStorage | null): BestLoad {
-  if (!storage) return { kind: 'none' };
-  let raw: string | null;
-  try {
-    raw = storage.getItem(BEST_KEY);
-  } catch {
-    return { kind: 'none' };
-  }
-  if (raw === null) return { kind: 'none' };
-  let b: Partial<EndlessBest> | null = null;
-  try {
-    b = JSON.parse(raw) as Partial<EndlessBest>;
-  } catch {
-    /* reported below */
-  }
-  if (b && typeof b.depth === 'number' && typeof b.rounds === 'number' && typeof b.at === 'number')
-    return { kind: 'best', best: { depth: b.depth, rounds: b.rounds, at: b.at } };
-  try {
-    storage.removeItem(BEST_KEY);
-  } catch {
-    /* unavailable storage */
-  }
-  return { kind: 'invalid', reason: `the stored Endless best was not a record: ${raw.slice(0, 80)}` };
+const BEST_CODEC: Codec<EndlessBest> = {
+  decode(j) {
+    const b = j as Partial<EndlessBest> | null;
+    if (b && typeof b.depth === 'number' && typeof b.rounds === 'number' && typeof b.at === 'number')
+      return { depth: b.depth, rounds: b.rounds, at: b.at };
+    throw new InvalidRecord(`the stored Endless best was not a record: ${JSON.stringify(j).slice(0, 80)}`);
+  },
+};
+
+/** The personal best. One that is stored but malformed is quarantined and reported: by the caller, or (when
+ *  `callerReports` is false) by the app's notice. */
+export function loadBest(store: Store, callerReports = true): BestLoad {
+  const r = store.record('endless.best', BEST_CODEC, { callerReports }).read();
+  return r.kind === 'ok' ? { kind: 'best', best: r.value } : r;
 }
 
 /** A fresh run's prompt seed. */

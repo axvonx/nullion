@@ -71,20 +71,25 @@ export interface Live<T> {
   subscribe(fn: (value: T) => void): () => void;
 }
 
+export interface ReadOpts {
+  /** The reader tells the player about an `invalid` read itself (see Problem.callerReports). */
+  callerReports?: boolean;
+}
+
 export interface Problem {
   key: string;
   reason: string;
   /** Where the raw text went, or null when it could not be kept (storage refused the write). */
   quarantine: string | null;
-  /** From a live record (prefs, settings): nobody else saw the read, so the app tells the player. A record's or a
-   *  family's reader gets `invalid` back and says it in its own words. */
-  live: boolean;
+  /** The reader says it in its own words (today's save: "restarting the unwind"); otherwise the app's generic notice
+   *  does (main.ts), so no unreadable record goes unmentioned. */
+  callerReports: boolean;
 }
 
 export interface Store {
   readonly debug: boolean;
-  record<T>(name: KeyName, codec: Codec<T>): Rec<T>;
-  family<T>(name: FamilyName, codec: Codec<T>): Family<T>;
+  record<T>(name: KeyName, codec: Codec<T>, opts?: ReadOpts): Rec<T>;
+  family<T>(name: FamilyName, codec: Codec<T>, opts?: ReadOpts): Family<T>;
   /** `defaults` fill fields a saved object lacks (a setting added since); the codec sees the merged object. */
   live<T extends object>(name: KeyName, codec: Codec<T>, defaults: T): Live<T>;
   /** Every unreadable record found so far, for the player-facing notice. */
@@ -153,17 +158,17 @@ export function openStore(backend: SaveStorage | null, debug: boolean): Store {
     }
   };
 
-  const quarantine = (name: string, raw: string, reason: string, live: boolean): Problem => {
+  const quarantine = (name: string, raw: string, reason: string, callerReports: boolean): Problem => {
     const slot = keyOf(`quarantine.${name}`);
     const kept = rawSet(slot, raw) === 'ok';
     rawRemove(keyOf(name));
-    const p: Problem = { key: keyOf(name), reason, quarantine: kept ? slot : null, live };
+    const p: Problem = { key: keyOf(name), reason, quarantine: kept ? slot : null, callerReports };
     problems.push(p);
     for (const fn of listeners) fn(p);
     return p;
   };
 
-  const makeRecord = <T>(name: string, codec: Codec<T>, live = false): Rec<T> => {
+  const makeRecord = <T>(name: string, codec: Codec<T>, callerReports = false): Rec<T> => {
     const key = keyOf(name);
     return {
       key,
@@ -178,7 +183,7 @@ export function openStore(backend: SaveStorage | null, debug: boolean): Store {
           else if (e instanceof InvalidRecord) reason = e.message;
           else throw e; // a bug in the codec, not bad data
         }
-        quarantine(name, raw, reason, live);
+        quarantine(name, raw, reason, callerReports);
         return { kind: 'invalid', reason };
       },
       write: (value) => rawSet(key, JSON.stringify(codec.encode ? codec.encode(value) : value)),
@@ -190,12 +195,12 @@ export function openStore(backend: SaveStorage | null, debug: boolean): Store {
 
   return {
     debug,
-    record: (name, codec) => makeRecord(name, codec),
-    family<T>(name: FamilyName, codec: Codec<T>): Family<T> {
+    record: (name, codec, opts) => makeRecord(name, codec, opts?.callerReports ?? false),
+    family<T>(name: FamilyName, codec: Codec<T>, opts?: ReadOpts): Family<T> {
       const prefix = familyPrefix(name);
       const full = keyOf(prefix);
       return {
-        at: (id) => makeRecord(prefix + id, codec),
+        at: (id) => makeRecord(prefix + id, codec, opts?.callerReports ?? false),
         ids() {
           if (!backend) return [];
           const out: string[] = [];
@@ -219,7 +224,7 @@ export function openStore(backend: SaveStorage | null, debug: boolean): Store {
         },
         ...(codec.encode ? { encode: codec.encode } : {}),
       };
-      const rec = makeRecord(name, merged, true);
+      const rec = makeRecord(name, merged);
       const r = rec.read();
       let value: T = r.kind === 'ok' ? r.value : { ...defaults };
       const subs = new Set<(v: T) => void>();

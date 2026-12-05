@@ -1,27 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { bankTestSet } from '../test-support/bank-set';
 import { Game, READ_MS } from './game';
-import type { SaveStorage } from './daily-save';
+import { openStore } from '../storage';
+import { MemStorage } from '../test-support/mem-storage';
 import { canPersistRun, hasRun, loadBest, loadRun, loadRuns, saveRun, savedRunSeed } from './endless-save';
-
-class MemStorage implements SaveStorage {
-  private m = new Map<string, string>();
-  get length() {
-    return this.m.size;
-  }
-  key(i: number) {
-    return [...this.m.keys()][i] ?? null;
-  }
-  getItem(k: string) {
-    return this.m.get(k) ?? null;
-  }
-  setItem(k: string, v: string) {
-    this.m.set(k, v);
-  }
-  removeItem(k: string) {
-    this.m.delete(k);
-  }
-}
 
 const set = await bankTestSet();
 const OPTS = { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless' } as const;
@@ -59,7 +41,8 @@ describe('endless run save', () => {
   });
 
   it('a run in progress resumes with its seed; a finished run is dropped and its depth becomes the best', () => {
-    const store = new MemStorage();
+    const mem = new MemStorage();
+    const store = openStore(mem, true);
     const p = play(1234);
     p.answer();
     p.answer();
@@ -88,21 +71,23 @@ describe('endless run save', () => {
     expect(loadBest(store)).toEqual({ kind: 'best', best });
   });
 
-  it('an unusable run or best is removed and reported, never silently reset', () => {
-    const store = new MemStorage();
-    store.setItem('nullion.debug.endless.run', '{"v":1,"puzzle":3,"mode":"endless","seed":7,"rounds":"x","phase":{"kind":"done"}}');
-    store.setItem('nullion.endless.run', '{"v":1,"puzzle":3,"mode":"endless","seed":7,"rounds":"x","phase":{"kind":"done"}}');
+  it('an unusable run or best is quarantined and reported, never silently reset', () => {
+    const mem = new MemStorage();
+    const store = openStore(mem, true);
+    mem.setItem('nullion.debug.endless.run', '{"v":1,"puzzle":3,"mode":"endless","seed":7,"rounds":"x","phase":{"kind":"done"}}');
+    mem.setItem('nullion.endless.run', '{"v":1,"puzzle":3,"mode":"endless","seed":7,"rounds":"x","phase":{"kind":"done"}}');
     const g = new Game(set, 3, { ...OPTS, seed: 7 });
     expect(loadRun(store, g).kind).toBe('invalid');
     expect(hasRun(store)).toBe(false);
-    store.setItem('nullion.debug.endless.best', 'nope');
-    store.setItem('nullion.endless.best', 'nope');
+    mem.setItem('nullion.debug.endless.best', 'nope');
+    mem.setItem('nullion.endless.best', 'nope');
     expect(loadBest(store).kind).toBe('invalid');
     expect(loadBest(store).kind).toBe('none');
   });
 
   it('every finished run is logged once, as played, whether or not it is the best', () => {
-    const store = new MemStorage();
+    const mem = new MemStorage();
+    const store = openStore(mem, true);
     expect(loadRuns(store)).toEqual({ kind: 'none' });
     const p = play(1234);
     p.answer();
@@ -136,19 +121,20 @@ describe('endless run save', () => {
     ]);
   });
 
-  it('an unreadable run log is left alone by a finishing run, then removed and reported', () => {
+  it('an unreadable run log is quarantined by a finishing run, which starts a fresh one; the app reports it', () => {
     for (const bad of ['nope', '{"v":2,"runs":[]}', '{"v":1,"runs":[{"at":1,"s":1,"d":-4,"t":{},"m":0,"h":0}]}', '{"v":1,"runs":[{"at":1,"s":1,"d":4,"t":{"nonsense":1},"m":0,"h":0}]}']) {
-      const store = new MemStorage();
-      store.setItem('nullion.debug.endless.runs', bad);
-      store.setItem('nullion.endless.runs', bad);
+      const mem = new MemStorage();
+      const store = openStore(mem, true);
+      mem.setItem('nullion.debug.endless.runs', bad);
       const q = play(5);
       q.timeout();
       q.timeout();
       q.timeout();
       saveRun(store, q.g, 200);
-      expect(store.getItem('nullion.endless.runs') ?? store.getItem('nullion.debug.endless.runs')).toBe(bad);
-      expect(loadRuns(store).kind).toBe('invalid');
-      expect(loadRuns(store).kind).toBe('none');
+      expect(mem.getItem('nullion.debug.quarantine.endless.runs')).toBe(bad);
+      expect(store.problems().map((x) => x.callerReports)).toEqual([false]); // main.ts's notice tells the player
+      const runs = loadRuns(store);
+      expect(runs.kind === 'runs' && runs.runs.map((r) => r.s)).toEqual([5]);
     }
   });
 });
