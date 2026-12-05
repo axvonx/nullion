@@ -63,7 +63,7 @@
 | string-similarity-measure | Name a string similarity measure | data-graphics-algorithms | approved | 60 | 59 | 1 |
 | texture-compression-format | Name a texture compression format | data-graphics-algorithms | approved | 37 | 36 | 4 |
 | time-series-database | Name a time-series database | data-graphics-algorithms | approved | 58 | 56 | 1 |
-| typeface | Name a font or typeface | data-graphics-algorithms | approved | 2739 | 2737 | 3 |
+| typeface | Name a font or typeface | data-graphics-algorithms | approved | 2730 | 2728 | 3 |
 | video-codec | Name a video codec | data-graphics-algorithms | approved | 110 | 109 | 0 |
 | assistive-technology | Name an assistive or accessibility technology | everyday-computing | approved | 102 | 101 | 1 |
 | character-encoding | Name a character encoding | everyday-computing | approved | 423 | 422 | 17 |
