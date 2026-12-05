@@ -357,9 +357,28 @@ def empty_drafts() -> list[str]:
     return out
 
 
+HELD = REPO / "scripts" / "bank" / "held.json"
+
+
+def held() -> dict[str, str]:
+    """Drafts the owner has held (scripts/bank/held.json): skipped by a plain `drafts`, refused by name. Unticking a
+    sheet item cannot hold a draft whose stub already exists, because `drafts` builds every empty one."""
+    d = json.loads(HELD.read_text())
+    if not isinstance(d.get("held"), dict):
+        raise SystemExit(f"{HELD}: expected {{\"held\": {{\"<id>\": \"<reason>\"}}}}")
+    return d["held"]
+
+
 def do_drafts(ids: list[str], jobs: int, limit: int | None) -> None:
+    hold = held()
+    named = [i for i in ids if i in hold]
+    if named:
+        raise SystemExit("held by the owner (scripts/bank/held.json): " + "; ".join(f"{i}: {hold[i]}" for i in named)
+                         + ". Remove the line to release it.")
     if not ids:
-        empty = set(empty_drafts())
+        empty = set(empty_drafts()) - set(hold)
+        if hold:
+            print(f"held, not built: {', '.join(sorted(hold))}")
         order = [(cid, verdict) for _, cid, verdict in pipeline.ranked()]
         ranked_ids = {cid for cid, _ in order}
         skipped = [f"{cid} ({v})" for cid, v in order if cid in empty and v in ("cut", "merge")]

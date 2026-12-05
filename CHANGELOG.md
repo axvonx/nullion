@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.10.0-alpha — 2026-12-05
+
 - **Dailies spread topics out:** two prompts from one topic (Linux kernel internals, cryptographic primitives…) on
   the same day or back to back are now rare (about one day in nine, was about two a day); `bank/clusters.md` holds
   the topics.

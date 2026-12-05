@@ -891,6 +891,38 @@ class ScopeDraftTakesTheProposalVet(unittest.TestCase):
         fake_vet.scope_brief.assert_called_once_with("zz-vet-test")
 
 
+class HeldDrafts(unittest.TestCase):
+    """2026-12-05: the owner held 25 vet-flagged round-4 prompts until their reword is decided. Unticking the sheet
+    could not hold them: their stubs exist, and `build.py drafts` builds every empty draft."""
+
+    def run_drafts(self, ids, hold, empty):
+        BD = load("bank_build", "scripts/bank/build.py")
+        started = []
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d) / "held.json"
+            f.write_text(json.dumps({"held": hold}))
+            with mock.patch.object(BD, "HELD", f), mock.patch.object(BD, "empty_drafts", return_value=empty), \
+                    mock.patch.object(BD.pipeline, "ranked", return_value=[]), \
+                    mock.patch.object(BD, "start_batch", side_effect=lambda kind, ids: (started.extend(ids), (_ for _ in ()).throw(StopIteration))[1]):
+                try:
+                    with contextlib.redirect_stdout(io.StringIO()):
+                        BD.do_drafts(ids, 1, None)
+                except StopIteration:
+                    pass
+        return started
+
+    def test_plain_drafts_skips_held(self):
+        self.assertEqual(self.run_drafts([], {"b": "why"}, ["a", "b", "c"]), ["a", "c"])
+
+    def test_naming_a_held_draft_fails_loudly(self):
+        with self.assertRaises(SystemExit):
+            self.run_drafts(["a", "b"], {"b": "why"}, [])
+
+    def test_the_real_list_parses(self):
+        BD = load("bank_build", "scripts/bank/build.py")
+        self.assertIn("system-sound", BD.held())
+
+
 class CrossCategoryOverlap(unittest.TestCase):
     """2026-12-02: 105 proposed categories reached the owner with no cross-bank check (named-vulnerability had 29/49
     answers already in software-failure and the attack banks). overlap.py checks sheets (blocking on ticked

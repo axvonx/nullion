@@ -1,19 +1,20 @@
 # Owner review queue
 
-Updated 2026-12-05 (0.8.2-alpha). Things only the owner can decide, most important first. Tick or delete items as
+Updated 2026-12-05 (0.10.0-alpha). Things only the owner can decide, most important first. Tick or delete items as
 they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
 
 ## Review sheets, most important first
 
-1. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 100 ticked.** Aimed at the repeat
+1. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 75 ticked, 25 held.** Aimed at the repeat
    target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
    Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Its section D lists round 2's 45,
    building now (drafts until approved). **Prompt vet (2026-12-05):** 25 of the 100 ticked prompts read differently
-   from their proposal (each has a `vet:` line under its risks, with a reword); `system-sound`, `tech-law` and
-   `software-company` are the worst. Decide those rewords before they build; the scope draft takes the vet's
-   rulings either way.
+   from their proposal and are **held (unticked)** until you decide their reword: each has a `vet:` line under its
+   risks with the suggested prompt, and a `held` line; re-tick to build (Claude releases it from
+   `scripts/bank/held.json`, which `build.py drafts` respects). `system-sound`, `tech-law` and
+   `software-company` are the worst. The scope draft takes the vet's rulings either way.
 2. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
    (`scripts/bank/vet.py`): simulated players read each prompt cold, the game's matcher scored their guesses, each
    player saw the reveal, and Sonnet judged everything against the scope. Section 1 is the 40 highest-risk prompts,
