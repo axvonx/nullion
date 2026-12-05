@@ -1,0 +1,74 @@
+{
+ "DebConf\tdebconf": {
+  "title": "debconf",
+  "verdict": "namesake",
+  "about": "Debian configuration management utility",
+  "answer": "DebConf, Debian's annual developer conference"
+ },
+ "International Symposium on Graph Drawing\tgraph-drawing": {
+  "title": "graph-drawing",
+  "verdict": "parent",
+  "about": "Embedding graphs in a plane or space",
+  "answer": "International Symposium on Graph Drawing conference"
+ },
+ "CRYPTO\tcryptography": {
+  "title": "cryptography",
+  "verdict": "parent",
+  "about": "Encryption, hashing, signatures, cryptographic techniques generally",
+  "answer": "CRYPTO, annual cryptology conference"
+ },
+ "SIGINT\tsigint": {
+  "title": "sigint",
+  "verdict": "namesake",
+  "about": "POSIX interrupt signal from terminal",
+  "answer": "SIGINT, German hacker conference"
+ },
+ "Algorithmic Number Theory Symposium\tants": {
+  "title": "ants",
+  "verdict": "namesake",
+  "about": "ANTS .NET memory profiler",
+  "answer": "Algorithmic Number Theory Symposium"
+ },
+ "Over the Air\tover-the-air": {
+  "title": "over-the-air",
+  "verdict": "namesake",
+  "about": "Wireless over-the-air updates and transmission",
+  "answer": "Over the Air, Dutch/UK hacker conference"
+ },
+ "DEMO conference\tdemo": {
+  "title": "demo",
+  "verdict": "namesake",
+  "about": "Demo applications showing a program's appearance",
+  "answer": "DEMO conference, tech startup launch event"
+ },
+ "FPGA\tfpga": {
+  "title": "fpga",
+  "verdict": "parent",
+  "about": "Field-programmable gate array chips",
+  "answer": "ACM FPGA symposium on field-programmable gate arrays"
+ },
+ "MoDELS\tmodel": {
+  "title": "model",
+  "verdict": "namesake",
+  "about": "Model component of MVC pattern",
+  "answer": "MoDELS, model-driven engineering conference"
+ },
+ "TOOLS conference series\tutilities": {
+  "title": "utilities",
+  "verdict": "namesake",
+  "about": "Small command-line utility programs",
+  "answer": "TOOLS, object-oriented tools conference series"
+ },
+ "International Conference on Web Services\ticws": {
+  "title": "icws",
+  "verdict": "namesake",
+  "about": "Genesys PureConnect Interaction Center Web Services API",
+  "answer": "International Conference on Web Services"
+ },
+ "Middleware\tmiddleware": {
+  "title": "middleware",
+  "verdict": "parent",
+  "about": "Software gluing applications beyond the OS",
+  "answer": "ACM Middleware conference"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "Zynq UltraScale+ MPSoC\tzynq-ultrascale+": {
+  "title": "zynq-ultrascale+",
+  "verdict": "own",
+  "about": "Zynq UltraScale+ MPSoC family",
+  "answer": "Xilinx Zynq UltraScale+ MPSoC"
+ },
+ "Zynq UltraScale+ MPSoC\tzynqmp": {
+  "title": "zynqmp",
+  "verdict": "own",
+  "about": "Zynq UltraScale+ MPSoC (ZynqMP)",
+  "answer": "Xilinx Zynq UltraScale+ MPSoC"
+ },
+ "OMAP\tomap": {
+  "title": "omap",
+  "verdict": "own",
+  "about": "Texas Instruments OMAP SoC product line",
+  "answer": "TI OMAP system-on-chip line"
+ },
+ "nRF52840\tnrf52": {
+  "title": "nrf52",
+  "verdict": "parent",
+  "about": "Nordic nRF52 SoC series",
+  "answer": "Nordic nRF52840 SoC"
+ },
+ "nRF52840\tnrf52840": {
+  "title": "nrf52840",
+  "verdict": "own",
+  "about": "Nordic nRF52840 SoC",
+  "answer": "Nordic nRF52840 SoC"
+ },
+ "Zynq-7000\tzynq": {
+  "title": "zynq",
+  "verdict": "own",
+  "about": "Zynq-7000 family of ARM-based SoCs",
+  "answer": "Xilinx Zynq-7000 SoC"
+ },
+ "Rocket Chip\trocket-chip": {
+  "title": "rocket-chip",
+  "verdict": "own",
+  "about": "Rocket Chip RISC-V SoC generator",
+  "answer": "Rocket Chip RISC-V SoC generator"
+ },
+ "Tegra Thor\tthor": {
+  "title": "thor",
+  "verdict": "namesake",
+  "about": "Thor Ruby scripting framework",
+  "answer": "Nvidia Tegra Thor (Drive Thor) SoC"
+ },
+ "Cypress PSoC\tcypress-psoc": {
+  "title": "cypress-psoc",
+  "verdict": "own",
+  "about": "Cypress PSoC microcontroller family",
+  "answer": "Cypress PSoC programmable system-on-chip"
+ },
+ "Cypress PSoC\tpsoc": {
+  "title": "psoc",
+  "verdict": "own",
+  "about": "PSoC programmable system-on-chip",
+  "answer": "Cypress PSoC programmable system-on-chip"
+ },
+ "AMD Picasso\tpicasso": {
+  "title": "picasso",
+  "verdict": "namesake",
+  "about": "Square's Android image loading library",
+  "answer": "AMD Picasso APU"
+ },
+ "Google Edge TPU\tedge-tpu": {
+  "title": "edge-tpu",
+  "verdict": "own",
+  "about": "Google Coral Edge TPU accelerator",
+  "answer": "Google Edge TPU"
+ },
+ "VEGA Microprocessors\tvega": {
+  "title": "vega",
+  "verdict": "namesake",
+  "about": "Vega visualization grammar",
+  "answer": "VEGA Microprocessors RISC-V SoCs"
+ },
+ "AMD Dalí\tdali": {
+  "title": "dali",
+  "verdict": "namesake",
+  "about": "Eclipse Dali JPA design-time tools",
+  "answer": "AMD Dalí APU"
+ }
+}

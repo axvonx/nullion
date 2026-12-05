@@ -3,19 +3,19 @@
   "score": 2.41,
   "confidence": 0.64
  },
- "Sepia": {
+ "sepia": {
   "score": 5.33,
   "confidence": 0.58
  },
- "Bilinear": {
+ "bilinear": {
   "score": 2.41,
   "confidence": 0.5
  },
- "Bicubic": {
+ "bicubic": {
   "score": 2.43,
   "confidence": 0.53
  },
- "Nearest-neighbour": {
+ "nearest-neighbour": {
   "score": 2.65,
   "confidence": 0.52
  },
@@ -23,11 +23,11 @@
   "score": 4.35,
   "confidence": 0.53
  },
- "Median filter": {
+ "median filter": {
   "score": 2.92,
   "confidence": 0.48
  },
- "Histogram equalization": {
+ "histogram equalization": {
   "score": 2.26,
   "confidence": 0.66
  },
@@ -35,31 +35,31 @@
   "score": 1.46,
   "confidence": 0.66
  },
- "Emboss": {
+ "emboss": {
   "score": 3.6,
   "confidence": 0.16
  },
- "Motion blur": {
+ "motion blur": {
   "score": 3.78,
   "confidence": 0.3
  },
- "Pixelate": {
+ "pixelate": {
   "score": 4.87,
   "confidence": 0.5
  },
- "Vignette": {
+ "vignette": {
   "score": 3.46,
   "confidence": 0.24
  },
- "Mosaic": {
+ "mosaic": {
   "score": 3.64,
   "confidence": 0.13
  },
- "Posterise": {
+ "posterise": {
   "score": 2.69,
   "confidence": 0.49
  },
- "Gamma correction": {
+ "gamma correction": {
   "score": 2.17,
   "confidence": 0.6
  },
@@ -75,7 +75,7 @@
   "score": 1.6,
   "confidence": 0.62
  },
- "Morphological closing": {
+ "morphological closing": {
   "score": 1.13,
   "confidence": 0.74
  },
@@ -83,11 +83,11 @@
   "score": 3.11,
   "confidence": 0.41
  },
- "Unsharp mask": {
+ "unsharp mask": {
   "score": 2.06,
   "confidence": 0.64
  },
- "Box blur": {
+ "box blur": {
   "score": 3.18,
   "confidence": 0.37
  },
@@ -103,23 +103,23 @@
   "score": 1.19,
   "confidence": 0.67
  },
- "Erosion": {
+ "erosion": {
   "score": 1.72,
   "confidence": 0.58
  },
- "Dilation": {
+ "dilation": {
   "score": 1.82,
   "confidence": 0.53
  },
- "Solarise": {
+ "solarise": {
   "score": 2.14,
   "confidence": 0.58
  },
- "Mean filter": {
+ "mean filter": {
   "score": 2.61,
   "confidence": 0.54
  },
- "Oil paint": {
+ "oil paint": {
   "score": 2.98,
   "confidence": 0.42
  },
@@ -147,15 +147,15 @@
   "score": 1.2,
   "confidence": 0.74
  },
- "Top-hat transform": {
+ "top-hat transform": {
   "score": 0.77,
   "confidence": 0.74
  },
- "Morphological gradient": {
+ "morphological gradient": {
   "score": 0.99,
   "confidence": 0.74
  },
- "Morphological opening": {
+ "morphological opening": {
   "score": 1.21,
   "confidence": 0.72
  },
@@ -163,7 +163,7 @@
   "score": 1.35,
   "confidence": 0.64
  },
- "Difference of Gaussians": {
+ "difference of Gaussians": {
   "score": 1.44,
   "confidence": 0.68
  },
@@ -235,7 +235,7 @@
   "score": 0.46,
   "confidence": 0.78
  },
- "Multi-scale Retinex": {
+ "multi-scale Retinex": {
   "score": 0.69,
   "confidence": 0.72
  },
@@ -243,7 +243,7 @@
   "score": 1.23,
   "confidence": 0.73
  },
- "Guided filter": {
+ "guided filter": {
   "score": 1.01,
   "confidence": 0.71
  },
@@ -251,15 +251,15 @@
   "score": 1.64,
   "confidence": 0.6
  },
- "Bilateral filter": {
+ "bilateral filter": {
   "score": 1.28,
   "confidence": 0.72
  },
- "Low-pass filter": {
+ "low-pass filter": {
   "score": 3.17,
   "confidence": 0.49
  },
- "Blue noise dithering": {
+ "blue noise dithering": {
   "score": 0.91,
   "confidence": 0.75
  },
@@ -271,7 +271,7 @@
   "score": 0.81,
   "confidence": 0.59
  },
- "Black hat transform": {
+ "black hat transform": {
   "score": 0.87,
   "confidence": 0.76
  },
@@ -279,11 +279,11 @@
   "score": 0.63,
   "confidence": 0.7
  },
- "Wavelet denoising": {
+ "wavelet denoising": {
   "score": 1.39,
   "confidence": 0.7
  },
- "Despeckle": {
+ "despeckle": {
   "score": 2.36,
   "confidence": 0.56
  },
@@ -295,12 +295,20 @@
   "score": 1.42,
   "confidence": 0.64
  },
- "Gray world": {
+ "gray world": {
   "score": 1.27,
   "confidence": 0.64
  },
  "Richardson-Lucy deconvolution": {
   "score": 0.68,
   "confidence": 0.73
+ },
+ "Chromatic aberration": {
+  "score": 1.75,
+  "confidence": 0.55
+ },
+ "CRT scanlines": {
+  "score": 2.31,
+  "confidence": 0.61
  }
 }

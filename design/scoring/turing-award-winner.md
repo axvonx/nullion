@@ -7,8 +7,8 @@
 | off-by-one | 4 (5%) | 4 | 0 |
 | npe | 44 (55%) | 44 | 0 |
 | leak | 1 (1%) | 1 | 0 |
-| race | 8 (10%) | 8 | 0 |
-| heisenbug | 23 (29%) | 23 | 0 |
+| race | 7 (9%) | 7 | 0 |
+| heisenbug | 24 (30%) | 24 | 0 |
 
 Same tier as today: 80/80 (100%).
 
@@ -24,13 +24,13 @@ Edsger Dijkstra 4.2 [14183c 1921q 0f 0s], Yann LeCun 4.0* [32126c 0q 0f 0s], Joh
 
 Yoshua Bengio 2.0 [19856c 0q 0f 0s]
 
-## Race condition (8)
+## Race condition (7)
 
-Raj Reddy 1.9 [2629c 0q 0f 0s], Stephen Cook 1.9 [1886c 0q 4f 0s], Allen Newell 1.8 [1943c 0q 0f 0s], Shafi Goldwasser 1.8 [2366c 0q 0f 0s], Andrew Yao 1.6 [1733c 0q 0f 0s], Manuel Blum 1.5 [2374c 0q 0f 0s], Avi Wigderson 1.4 [1977c 0q 0f 0s], Gilles Brassard 1.1 [1643c 0q 0f 0s]
+Raj Reddy 1.9 [2629c 0q 0f 0s], Stephen Cook 1.9 [1886c 0q 4f 0s], Allen Newell 1.8 [1943c 0q 0f 0s], Shafi Goldwasser 1.8 [2366c 0q 0f 0s], Andrew Yao 1.6 [1733c 0q 0f 0s], Manuel Blum 1.5 [2374c 0q 0f 0s], Avi Wigderson 1.4 [1977c 0q 0f 0s]
 
-## Heisenbug (23)
+## Heisenbug (24)
 
-Jack Dongarra 1.9 [890c 0q 0f 0s], Robin Milner 1.9 [499c 0q 0f 0s], Dana Scott 1.9 [1331c 0q 0f 0s], Pat Hanrahan 1.8 [879c 0q 0f 0s], Ole-Johan Dahl 1.8 [453c 0q 0f 0s], William Kahan 1.7 [836c 0q 0f 0s], Michael Rabin 1.7 [1029c 9q 0f 0s], Silvio Micali 1.7 [858c 0q 0f 0s], Edward Feigenbaum 1.6 [622c 0q 0f 0s], Maurice Wilkes 1.6 [682c 0q 0f 0s], Edmund Clarke 1.6 [229c 0q 0f 0s], John Cocke 1.6 [273c 0q 0f 0s], Leslie Valiant 1.5 [1108c 0q 0f 0s], Kenneth Iverson 1.5 [842c 0q 0f 0s], Peter Naur 1.4 [874c 0q 0f 0s], Kristen Nygaard 1.3 [741c 0q 0f 0s], Andrew Barto 1.3 [1462c 0q 0f 0s], Juris Hartmanis 1.2 [210c 0q 0f 0s], E. Allen Emerson 1.2 [160c 0q 0f 0s], Amir Pnueli 1.1 [315c 0q 0f 0s], Charles Bennett 1.1 [0c 0q 0f 0s], James Wilkinson 1.1 [287c 0q 0f 0s], Richard Stearns 1.1 [248c 0q 0f 0s]
+Jack Dongarra 1.9 [890c 0q 0f 0s], Robin Milner 1.9 [499c 0q 0f 0s], Dana Scott 1.9 [1331c 0q 0f 0s], Pat Hanrahan 1.8 [879c 0q 0f 0s], Ole-Johan Dahl 1.8 [453c 0q 0f 0s], William Kahan 1.7 [836c 0q 0f 0s], Michael Rabin 1.7 [1029c 9q 0f 0s], Silvio Micali 1.7 [858c 0q 0f 0s], Edward Feigenbaum 1.6 [622c 0q 0f 0s], Maurice Wilkes 1.6 [682c 0q 0f 0s], Edmund Clarke 1.6 [229c 0q 0f 0s], John Cocke 1.6 [273c 0q 0f 0s], Leslie Valiant 1.5 [1108c 0q 0f 0s], Kenneth Iverson 1.5 [842c 0q 0f 0s], Peter Naur 1.4 [874c 0q 0f 0s], Kristen Nygaard 1.3 [741c 0q 0f 0s], Andrew Barto 1.3 [1462c 0q 0f 0s], Juris Hartmanis 1.2 [210c 0q 0f 0s], E. Allen Emerson 1.2 [160c 0q 0f 0s], Amir Pnueli 1.1 [315c 0q 0f 0s], Joseph Sifakis 1.1 [362c 0q 0f 0s], Charles Bennett 1.1 [0c 0q 0f 0s], James Wilkinson 1.1 [287c 0q 0f 0s], Richard Stearns 1.1 [248c 0q 0f 0s]
 
 ## Recency: lifted one tier by a rise in the last two years
 

@@ -1,0 +1,322 @@
+{
+ "JVM": {
+  "score": 5.71,
+  "confidence": 0.78
+ },
+ "Lua": {
+  "score": 3.07,
+  "confidence": 0.57
+ },
+ "BEAM": {
+  "score": 2.26,
+  "confidence": 0.64
+ },
+ "CLR": {
+  "score": 3.01,
+  "confidence": 0.42
+ },
+ "WebAssembly": {
+  "score": 3.5,
+  "confidence": 0.5
+ },
+ "EVM": {
+  "score": 2.81,
+  "confidence": 0.51
+ },
+ "CPython": {
+  "score": 4.03,
+  "confidence": 0.4
+ },
+ "V8": {
+  "score": 3.0,
+  "confidence": 0.32
+ },
+ "HotSpot": {
+  "score": 4.02,
+  "confidence": 0.42
+ },
+ "Dalvik": {
+  "score": 3.11,
+  "confidence": 0.4
+ },
+ "Android Runtime": {
+  "score": 2.78,
+  "confidence": 0.52
+ },
+ "CoreCLR": {
+  "score": 2.03,
+  "confidence": 0.45
+ },
+ "YARV": {
+  "score": 1.76,
+  "confidence": 0.66
+ },
+ "JavaScriptCore": {
+  "score": 2.09,
+  "confidence": 0.64
+ },
+ "wasmtime": {
+  "score": 1.85,
+  "confidence": 0.54
+ },
+ "GraalVM": {
+  "score": 1.96,
+  "confidence": 0.49
+ },
+ "HHVM": {
+  "score": 2.12,
+  "confidence": 0.66
+ },
+ "LuaJIT": {
+  "score": 1.87,
+  "confidence": 0.55
+ },
+ "PyPy": {
+  "score": 2.41,
+  "confidence": 0.52
+ },
+ "eBPF": {
+  "score": 1.67,
+  "confidence": 0.59
+ },
+ "SpiderMonkey": {
+  "score": 1.99,
+  "confidence": 0.66
+ },
+ "Rhino": {
+  "score": 1.92,
+  "confidence": 0.7
+ },
+ "MicroPython": {
+  "score": 1.87,
+  "confidence": 0.53
+ },
+ "CHIP-8": {
+  "score": 1.87,
+  "confidence": 0.67
+ },
+ "JRockit": {
+  "score": 1.2,
+  "confidence": 0.71
+ },
+ "Zend Engine": {
+  "score": 2.17,
+  "confidence": 0.65
+ },
+ "Mono": {
+  "score": 2.07,
+  "confidence": 0.62
+ },
+ "CircuitPython": {
+  "score": 0.95,
+  "confidence": 0.75
+ },
+ "CLISP": {
+  "score": 1.25,
+  "confidence": 0.68
+ },
+ "Rubinius": {
+  "score": 1.41,
+  "confidence": 0.72
+ },
+ "Stackless Python": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ "OpenJ9": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "Z-machine": {
+  "score": 1.39,
+  "confidence": 0.73
+ },
+ "Kaffe": {
+  "score": 1.28,
+  "confidence": 0.67
+ },
+ "JamVM": {
+  "score": 0.67,
+  "confidence": 0.72
+ },
+ "IKVM": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "Chakra": {
+  "score": 1.39,
+  "confidence": 0.67
+ },
+ "Espruino": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "JerryScript": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "MoarVM": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "NekoVM": {
+  "score": 0.72,
+  "confidence": 0.77
+ },
+ "p-code machine": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "Wren": {
+  "score": 1.18,
+  "confidence": 0.75
+ },
+ "Squirrel": {
+  "score": 1.13,
+  "confidence": 0.8
+ },
+ "Move VM": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "classic BPF": {
+  "score": 1.21,
+  "confidence": 0.62
+ },
+ "Tcl": {
+  "score": 1.63,
+  "confidence": 0.57
+ },
+ "GNU Guile": {
+  "score": 1.34,
+  "confidence": 0.72
+ },
+ "Glulx": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Tamarin": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "Dalvik Turbo": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "JamaicaVM": {
+  "score": 0.7,
+  "confidence": 0.68
+ },
+ "Jikes RVM": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "LeJOS": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Warren Abstract Machine": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "SECD machine": {
+  "score": 0.97,
+  "confidence": 0.75
+ },
+ "Apache Harmony": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "Jupiter JVM": {
+  "score": 1.85,
+  "confidence": 0.09
+ },
+ "K virtual machine": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Mac OS Runtime for Java": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Maxine Virtual Machine": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Microsoft Java Virtual Machine": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "Mika VM": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "NanoVM": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "SableVM": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "Squawk virtual machine": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "SuperWaba": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "TakaTuka": {
+  "score": 0.44,
+  "confidence": 0.77
+ },
+ "TinyVM": {
+  "score": 0.78,
+  "confidence": 0.64
+ },
+ "Wonka VM": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "Unladen Swallow": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "ocamlrun": {
+  "score": 1.02,
+  "confidence": 0.83
+ },
+ "SCUMM": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "Dis": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "SWEET16": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Da Vinci Machine": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Jinitiator": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "AML interpreter": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "GHCi bytecode interpreter": {
+  "score": 0.97,
+  "confidence": 0.8
+ },
+ "Transterpreter": {
+  "score": 0.72,
+  "confidence": 0.66
+ }
+}

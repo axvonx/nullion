@@ -1,6 +1,6 @@
 # Recency: game-engine (Name a game engine)
 
-168 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+169 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -8,13 +8,14 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (5)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (6)
 
 - **Infinity Engine** (Race condition today) — wiki Infinity_Engine: no recorded readers in 2024-11 under this or a former title, 3,143 a month now (Hacker News does not agree)
 - **Katana Engine** (Race condition today) — wiki Katana_Engine: 163 readers a month in 2024-11, 1,553 now (Hacker News does not agree)
 - **Luanti** (Memory leak today) — hn "luanti": 15 in the two years to 2024-12, 127 since (65 of them in the last 12 months) (a new name for a known thing: "minetest" had 138 before and 75 since)
 - **Messiah Engine** (Heisenbug today) — wiki Messiah_Engine: no recorded readers in 2024-11 under this or a former title, 799 a month now (Hacker News does not agree)
 - **SAGE** (Heisenbug today) — wiki EA_Pacific: 584 readers a month in 2024-11, 1,241 now (Hacker News does not agree)
+- **Z-machine** (Heisenbug today) — hn "zmachine": 27 in the two years to 2024-12, 66 since (37 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (5)
 

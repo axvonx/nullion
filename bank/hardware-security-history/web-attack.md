@@ -38,15 +38,14 @@ id: web-attack · domain: hardware-security-history · status: approved
 - Login CSRF (auto)
 - POODLE (auto)
 - SSL stripping (auto)
-
-## Memory leak
-- mass assignment | autobinding (auto)
 - Code injection (auto)
 - Drive-by download (auto)
 
+## Memory leak
+- mass assignment | autobinding (auto)
+
 ## Race condition
 - DNS rebinding (auto)
-- XML bomb (auto)
 
 ## Heisenbug
 - XSLT injection (auto)
@@ -98,6 +97,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 - cursorjacking (auto)
 - Null byte injection (auto)
 - ORM leak (auto)
+- XML bomb (auto)
 
 ## Bit Flip
 - JSON hijacking

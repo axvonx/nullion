@@ -23,7 +23,7 @@
   "score": 4.05,
   "confidence": 0.46
  },
- "Scytale": {
+ "scytale": {
   "score": 1.59,
   "confidence": 0.68
  },
@@ -35,7 +35,7 @@
   "score": 1.18,
   "confidence": 0.74
  },
- "Pigpen cipher": {
+ "pigpen cipher": {
   "score": 1.93,
   "confidence": 0.7
  },
@@ -115,7 +115,7 @@
   "score": 1.25,
   "confidence": 0.75
  },
- "Fractionated Morse": {
+ "fractionated Morse": {
   "score": 0.67,
   "confidence": 0.72
  },
@@ -342,5 +342,13 @@
  "Copiale cipher": {
   "score": 0.27,
   "confidence": 0.88
+ },
+ "Abwehr Enigma": {
+  "score": 0.94,
+  "confidence": 0.51
+ },
+ "M-209": {
+  "score": 1.0,
+  "confidence": 0.76
  }
 }

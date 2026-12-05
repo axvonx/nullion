@@ -4,22 +4,22 @@
   "verdict": "own",
   "about": "Gaussian blur image filter"
  },
- "Histogram equalization": {
+ "histogram equalization": {
   "title": "Histogram_equalization",
   "verdict": "own",
   "about": "Histogram equalization image contrast technique"
  },
- "Vignette": {
+ "vignette": {
   "title": "Vignetting",
   "verdict": "own",
   "about": "Vignetting, darkening of image edges"
  },
- "Posterise": {
+ "posterise": {
   "title": "Posterization",
   "verdict": "own",
   "about": "Posterization image effect"
  },
- "Gamma correction": {
+ "gamma correction": {
   "title": "Gamma_correction",
   "verdict": "own",
   "about": "Gamma correction of luminance encoding"
@@ -29,12 +29,12 @@
   "verdict": "own",
   "about": "Sobel edge-detection operator"
  },
- "Bilinear": {
+ "bilinear": {
   "title": "Bilinear_interpolation",
   "verdict": "own",
   "about": "Bilinear interpolation method"
  },
- "Bicubic": {
+ "bicubic": {
   "title": "Bicubic_interpolation",
   "verdict": "own",
   "about": "Bicubic interpolation method"
@@ -44,7 +44,7 @@
   "verdict": "own",
   "about": "Canny edge detection algorithm"
  },
- "Low-pass filter": {
+ "low-pass filter": {
   "title": "Low-pass_filter",
   "verdict": "own",
   "about": "Low-pass filter, signal processing"

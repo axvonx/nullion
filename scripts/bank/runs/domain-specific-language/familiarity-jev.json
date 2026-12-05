@@ -1239,7 +1239,7 @@
   "score": 1.27,
   "confidence": 0.59
  },
- "IMacros": {
+ "iMacros": {
   "score": 1.22,
   "confidence": 0.63
  },
@@ -1271,7 +1271,7 @@
   "score": 0.37,
   "confidence": 0.82
  },
- "XBase": {
+ "xBase": {
   "score": 1.69,
   "confidence": 0.56
  },
@@ -1406,5 +1406,13 @@
  "Glade XML": {
   "score": 0.88,
   "confidence": 0.76
+ },
+ "Vimscript": {
+  "score": 1.71,
+  "confidence": 0.7
+ },
+ "GNU poke": {
+  "score": 0.32,
+  "confidence": 0.86
  }
 }

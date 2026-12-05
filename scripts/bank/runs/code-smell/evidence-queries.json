@@ -1,5 +1,5 @@
 {
- "Magic Number": [
+ "magic number": [
   [
    "magic number",
    null
@@ -13,19 +13,19 @@
    null
   ]
  ],
- "Combinatorial Explosion": [
+ "combinatorial explosion": [
   [
    "combinatorial explosion",
    "code"
   ]
  ],
- "Required Setup or Teardown Code": [
+ "required setup or teardown code": [
   [
    "required setup or teardown code",
    null
   ]
  ],
- "Reinvent the Wheel": [
+ "reinvent the wheel": [
   [
    "reinventing the wheel",
    null
@@ -35,7 +35,7 @@
    null
   ]
  ],
- "Magic String": [
+ "magic string": [
   [
    "magic string",
    null
@@ -45,31 +45,31 @@
    null
   ]
  ],
- "Refused Bequest": [
+ "refused bequest": [
   [
    "refused bequest",
    null
   ]
  ],
- "Binary Operator in Name": [
+ "binary operator in name": [
   [
    "binary operator in name",
    null
   ]
  ],
- "Eager Test": [
+ "eager test": [
   [
    "eager test",
    null
   ]
  ],
- "Conditional Test Logic": [
+ "conditional test logic": [
   [
    "conditional test logic",
    null
   ]
  ],
- "Erratic Test": [
+ "erratic test": [
   [
    "flaky test",
    null
@@ -83,25 +83,25 @@
    null
   ]
  ],
- "Fragile Fixture": [
+ "fragile fixture": [
   [
    "fragile fixture",
    null
   ]
  ],
- "Shotgun Surgery": [
+ "shotgun surgery": [
   [
    "shotgun surgery",
    null
   ]
  ],
- "Mock Trainwreck": [
+ "mock trainwreck": [
   [
    "mock trainwreck",
    null
   ]
  ],
- "Stovepipe System": [
+ "stovepipe system": [
   [
    "stovepipe system",
    null
@@ -111,7 +111,7 @@
    "antipattern"
   ]
  ],
- "Comments as Deodorant": [
+ "comments as deodorant": [
   [
    "comments as deodorant",
    null
@@ -121,7 +121,7 @@
    null
   ]
  ],
- "Inconsistent Names": [
+ "inconsistent names": [
   [
    "inconsistent names",
    null
@@ -131,7 +131,7 @@
    "code"
   ]
  ],
- "Hard Code": [
+ "hard code": [
   [
    "hardcoding",
    null
@@ -145,13 +145,13 @@
    null
   ]
  ],
- "Conditional Complexity": [
+ "conditional complexity": [
   [
    "conditional complexity",
    null
   ]
  ],
- "Uncommunicative Name": [
+ "uncommunicative name": [
   [
    "uncommunicative name",
    null
@@ -161,37 +161,37 @@
    null
   ]
  ],
- "Mystery Guest": [
+ "mystery guest": [
   [
    "mystery guest",
    "test"
   ]
  ],
- "Implicit Columns": [
+ "implicit columns": [
   [
    "implicit columns",
    "sql"
   ]
  ],
- "Slow Tests": [
+ "slow tests": [
   [
    "slow tests",
    null
   ]
  ],
- "Complicated Regex Expression": [
+ "complicated regex expression": [
   [
    "complicated regex expression",
    null
   ]
  ],
- "Boat Anchor": [
+ "boat anchor": [
   [
    "boat anchor",
    "code"
   ]
  ],
- "Inner-platform Effect": [
+ "inner-platform effect": [
   [
    "inner-platform effect",
    null
@@ -201,13 +201,13 @@
    null
   ]
  ],
- "High Test Maintenance Cost": [
+ "high test maintenance cost": [
   [
    "high test maintenance cost",
    null
   ]
  ],
- "Callback Hell": [
+ "callback hell": [
   [
    "callback hell",
    null
@@ -223,31 +223,31 @@
    null
   ]
  ],
- "Vertical Separation": [
+ "vertical separation": [
   [
    "vertical separation",
    "code"
   ]
  ],
- "Inappropriate Static": [
+ "inappropriate static": [
   [
    "inappropriate static",
    null
   ]
  ],
- "Test Code Duplication": [
+ "test code duplication": [
   [
    "test code duplication",
    null
   ]
  ],
- "Obscure Test": [
+ "obscure test": [
   [
    "obscure test",
    null
   ]
  ],
- "Yo-yo Problem": [
+ "yo-yo problem": [
   [
    "yo-yo problem",
    null
@@ -257,7 +257,7 @@
    "inheritance"
   ]
  ],
- "Flag Argument": [
+ "flag argument": [
   [
    "flag argument",
    null
@@ -267,13 +267,13 @@
    null
   ]
  ],
- "Fallacious Comment": [
+ "fallacious comment": [
   [
    "fallacious comment",
    null
   ]
  ],
- "Interface Bloat": [
+ "interface bloat": [
   [
    "interface bloat",
    null
@@ -283,13 +283,13 @@
    null
   ]
  ],
- "Middle Man": [
+ "middle man": [
   [
    "middle man",
    "smell"
   ]
  ],
- "Dead Code": [
+ "dead code": [
   [
    "dead code",
    null
@@ -303,31 +303,31 @@
    null
   ]
  ],
- "Lasagna Code": [
+ "lasagna code": [
   [
    "lasagna code",
    null
   ]
  ],
- "Constant Interface": [
+ "constant interface": [
   [
    "constant interface",
    null
   ]
  ],
- "Sensitive Equality": [
+ "sensitive equality": [
   [
    "sensitive equality",
    null
   ]
  ],
- "Status Variable": [
+ "status variable": [
   [
    "status variable",
    "smell"
   ]
  ],
- "Hard-to-Test Code": [
+ "hard-to-test code": [
   [
    "hard-to-test code",
    null
@@ -341,25 +341,25 @@
    null
   ]
  ],
- "Divergent Change": [
+ "divergent change": [
   [
    "divergent change",
    null
   ]
  ],
- "Object Orgy": [
+ "object orgy": [
   [
    "object orgy",
    null
   ]
  ],
- "Dubious Abstraction": [
+ "dubious abstraction": [
   [
    "dubious abstraction",
    null
   ]
  ],
- "Sequential Coupling": [
+ "sequential coupling": [
   [
    "sequential coupling",
    null
@@ -369,7 +369,7 @@
    null
   ]
  ],
- "What Comment": [
+ "what comment": [
   [
    "what comment",
    "smell"
@@ -379,19 +379,19 @@
    "smell"
   ]
  ],
- "Speculative Generality": [
+ "speculative generality": [
   [
    "speculative generality",
    null
   ]
  ],
- "Spaghetti Code": [
+ "spaghetti code": [
   [
    "spaghetti code",
    null
   ]
  ],
- "Analysis Paralysis": [
+ "analysis paralysis": [
   [
    "analysis paralysis",
    null
@@ -401,13 +401,13 @@
    null
   ]
  ],
- "Boolean Blindness": [
+ "Boolean blindness": [
   [
    "boolean blindness",
    null
   ]
  ],
- "Action at a Distance": [
+ "action at a distance": [
   [
    "action at a distance",
    "antipattern"
@@ -417,13 +417,13 @@
    "code"
   ]
  ],
- "Complicated Boolean Expression": [
+ "complicated Boolean expression": [
   [
    "complicated boolean expression",
    null
   ]
  ],
- "Data Clumps": [
+ "data clumps": [
   [
    "data clumps",
    null
@@ -433,25 +433,25 @@
    null
   ]
  ],
- "Magic Pushbutton": [
+ "magic pushbutton": [
   [
    "magic pushbutton",
    null
   ]
  ],
- "Jaywalking": [
+ "jaywalking": [
   [
    "jaywalking",
    "sql"
   ]
  ],
- "Fate over Action": [
+ "fate over action": [
   [
    "fate over action",
    null
   ]
  ],
- "Anemic Domain Model": [
+ "anemic domain model": [
   [
    "anemic domain model",
    null
@@ -461,31 +461,31 @@
    null
   ]
  ],
- "Indecent Exposure": [
+ "indecent exposure": [
   [
    "indecent exposure",
    "code"
   ]
  ],
- "Feature Envy": [
+ "feature envy": [
   [
    "feature envy",
    null
   ]
  ],
- "Global Data": [
+ "global data": [
   [
    "global data",
    "smell"
   ]
  ],
- "General Fixture": [
+ "general fixture": [
   [
    "general fixture",
    null
   ]
  ],
- "Golden Hammer": [
+ "golden hammer": [
   [
    "golden hammer",
    null
@@ -495,13 +495,13 @@
    null
   ]
  ],
- "Temporary Field": [
+ "temporary field": [
   [
    "temporary field",
    "smell"
   ]
  ],
- "Copy-Paste Programming": [
+ "copy-paste programming": [
   [
    "copy-paste programming",
    null
@@ -515,43 +515,43 @@
    "code"
   ]
  ],
- "Mutable Data": [
+ "mutable data": [
   [
    "mutable data",
    "smell"
   ]
  ],
- "Test Logic in Production": [
+ "test logic in production": [
   [
    "test logic in production",
    null
   ]
  ],
- "Inappropriate Intimacy": [
+ "inappropriate intimacy": [
   [
    "inappropriate intimacy",
    null
   ]
  ],
- "Naive Trees": [
+ "naive trees": [
   [
    "naive trees",
    "sql"
   ]
  ],
- "Incomplete Library Class": [
+ "incomplete library class": [
   [
    "incomplete library class",
    null
   ]
  ],
- "Tramp Data": [
+ "tramp data": [
   [
    "tramp data",
    null
   ]
  ],
- "Switch Statements": [
+ "switch statements": [
   [
    "switch statements",
    "smell"
@@ -561,19 +561,19 @@
    "smell"
   ]
  ],
- "Lava Flow": [
+ "lava flow": [
   [
    "lava flow",
    "code"
   ]
  ],
- "Abstraction Inversion": [
+ "abstraction inversion": [
   [
    "abstraction inversion",
    null
   ]
  ],
- "Lazy Class": [
+ "lazy class": [
   [
    "lazy class",
    null
@@ -583,7 +583,7 @@
    "smell"
   ]
  ],
- "Large Class": [
+ "large class": [
   [
    "god class",
    null
@@ -601,31 +601,31 @@
    "smell"
   ]
  ],
- "Developers Not Writing Tests": [
+ "developers not writing tests": [
   [
    "developers not writing tests",
    null
   ]
  ],
- "Swiss Army Knife": [
+ "Swiss Army knife": [
   [
    "swiss army knife",
    "antipattern"
   ]
  ],
- "Ravioli Code": [
+ "ravioli code": [
   [
    "ravioli code",
    null
   ]
  ],
- "Error Hiding": [
+ "error hiding": [
   [
    "error hiding",
    null
   ]
  ],
- "Cargo Cult Programming": [
+ "cargo cult programming": [
   [
    "cargo cult programming",
    null
@@ -639,55 +639,55 @@
    "code"
   ]
  ],
- "Fallacious Method Name": [
+ "fallacious method name": [
   [
    "fallacious method name",
    null
   ]
  ],
- "Manual Intervention": [
+ "manual intervention": [
   [
    "manual intervention",
    "test"
   ]
  ],
- "Data Class": [
+ "data class": [
   [
    "data class",
    "smell"
   ]
  ],
- "Long Parameter List": [
+ "long parameter list": [
   [
    "long parameter list",
    null
   ]
  ],
- "Imperative Loops": [
+ "imperative loops": [
   [
    "imperative loops",
    null
   ]
  ],
- "Continuous Obsolescence": [
+ "continuous obsolescence": [
   [
    "continuous obsolescence",
    null
   ]
  ],
- "Type Embedded in Name": [
+ "type embedded in name": [
   [
    "type embedded in name",
    null
   ]
  ],
- "Insider Trading": [
+ "insider trading": [
   [
    "insider trading",
    "class"
   ]
  ],
- "Duplicated Code": [
+ "duplicated code": [
   [
    "duplicated code",
    null
@@ -701,19 +701,19 @@
    null
   ]
  ],
- "Call Super": [
+ "call super": [
   [
    "call super",
    "antipattern"
   ]
  ],
- "Frequent Debugging": [
+ "frequent debugging": [
   [
    "frequent debugging",
    null
   ]
  ],
- "Long Method": [
+ "long method": [
   [
    "long method",
    null
@@ -727,19 +727,19 @@
    null
   ]
  ],
- "Primitive Obsession": [
+ "primitive obsession": [
   [
    "primitive obsession",
    null
   ]
  ],
- "Index Shotgun": [
+ "index shotgun": [
   [
    "index shotgun",
    null
   ]
  ],
- "Poltergeist": [
+ "poltergeist": [
   [
    "poltergeist",
    "antipattern"
@@ -749,7 +749,7 @@
    "class"
   ]
  ],
- "Fragile Test": [
+ "fragile test": [
   [
    "fragile test",
    null
@@ -763,31 +763,31 @@
    null
   ]
  ],
- "Base Class Depends on Subclass": [
+ "base class depends on subclass": [
   [
    "base class depends on subclass",
    null
   ]
  ],
- "Big Ball of Mud": [
+ "big ball of mud": [
   [
    "big ball of mud",
    null
   ]
  ],
- "Buggy Tests": [
+ "buggy tests": [
   [
    "buggy tests",
    null
   ]
  ],
- "Assertion Roulette": [
+ "assertion roulette": [
   [
    "assertion roulette",
    null
   ]
  ],
- "Parallel Inheritance Hierarchies": [
+ "parallel inheritance hierarchies": [
   [
    "parallel inheritance hierarchies",
    null
@@ -797,43 +797,43 @@
    null
   ]
  ],
- "Ambiguous Groups": [
+ "ambiguous groups": [
   [
    "ambiguous groups",
    "sql"
   ]
  ],
- "Hidden Dependencies": [
+ "hidden dependencies": [
   [
    "hidden dependencies",
    "code"
   ]
  ],
- "Oddball Solution": [
+ "oddball solution": [
   [
    "oddball solution",
    null
   ]
  ],
- "Spaghetti Query": [
+ "spaghetti query": [
   [
    "spaghetti query",
    null
   ]
  ],
- "Alternative Classes with Different Interfaces": [
+ "alternative classes with different interfaces": [
   [
    "alternative classes with different interfaces",
    null
   ]
  ],
- "Obscured Intent": [
+ "obscured intent": [
   [
    "obscured intent",
    null
   ]
  ],
- "Message Chains": [
+ "message chains": [
   [
    "message chains",
    null
@@ -843,13 +843,27 @@
    "smell"
   ]
  ],
- "Input Kludge": [
+ "input kludge": [
   [
    "input kludge",
    null
   ],
   [
    "input kludge",
+   "antipattern"
+  ]
+ ],
+ "database-as-IPC": [
+  [
+   "database as ipc",
+   null
+  ],
+  [
+   "database-as-ipc",
+   null
+  ],
+  [
+   "database as an ipc",
    "antipattern"
   ]
  ]

@@ -35,7 +35,7 @@
   "score": 2.21,
   "confidence": 0.64
  },
- "Midpoint method": {
+ "midpoint method": {
   "score": 2.24,
   "confidence": 0.68
  },
@@ -83,7 +83,7 @@
   "score": 1.47,
   "confidence": 0.7
  },
- "Shooting method": {
+ "shooting method": {
   "score": 1.23,
   "confidence": 0.7
  },
@@ -103,11 +103,11 @@
   "score": 1.46,
   "confidence": 0.68
  },
- "Implicit Euler": {
+ "implicit Euler": {
   "score": 2.09,
   "confidence": 0.66
  },
- "Symplectic Euler": {
+ "symplectic Euler": {
   "score": 1.32,
   "confidence": 0.72
  },
@@ -211,11 +211,11 @@
   "score": 1.35,
   "confidence": 0.54
  },
- "Modified midpoint method": {
+ "modified midpoint method": {
   "score": 1.1,
   "confidence": 0.74
  },
- "Symplectic RKN SB3A": {
+ "symplectic RKN SB3A": {
   "score": 0.12,
   "confidence": 0.96
  },
@@ -227,7 +227,7 @@
   "score": 1.04,
   "confidence": 0.7
  },
- "Symplectic Runge-Kutta-Nyström": {
+ "symplectic Runge-Kutta-Nyström": {
   "score": 0.38,
   "confidence": 0.81
  },
@@ -286,5 +286,9 @@
  "Störmer-Verlet": {
   "score": 1.88,
   "confidence": 0.52
+ },
+ "EIMEX": {
+  "score": 0.98,
+  "confidence": 0.7
  }
 }

@@ -47,6 +47,7 @@ id: debugger · domain: languages-tools · status: approved
 - EDB | edb-debugger (auto)
 - VOGL (auto)
 - gdlv (auto)
+- BugStalker (auto)
 
 ## Heisenbug
 - ugdb (auto)
@@ -96,7 +97,6 @@ id: debugger · domain: languages-tools · status: approved
 - dbx | Dbx (debugger) (auto)
 - Venkman (auto)
 - Omniscient Debugger (auto)
-- BugStalker (auto)
 
 ## Bit Flip
 - acid

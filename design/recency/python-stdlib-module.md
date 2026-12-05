@@ -26,5 +26,5 @@
 
 ## 6. Answers no query can find (10)
 
-__future__, __main__, _thread, compression, code, test, test.support.import_helper, test.support.os_helper, test.support.script_helper, test.support.socket_helper
+__future__, _thread, compression, code, test, test.support.import_helper, test.support.os_helper, test.support.script_helper, test.support.socket_helper, __main__
 

@@ -1,6 +1,6 @@
 # Recency: typeface (Name a font or typeface)
 
-2736 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+2737 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -26,11 +26,11 @@
 - **Maple Mono** (Null pointer exception today) — hn "maple mono": 3 in the two years to 2024-12, 21 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Michelangelus** (Heisenbug today) — wiki Michelangelus: no recorded readers in 2024-11 under this or a former title, 1,083 a month now (Hacker News does not agree)
 - **Public Sans** (Heisenbug today) — hn "public sans": 6 in the two years to 2024-12, 24 since (21 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Solus** (Memory leak today) — wiki Solus_(typeface): 189 readers a month in 2024-11, 508 now (Hacker News does not agree)
+- **Solus** (Heisenbug today) — wiki Solus_(typeface): 189 readers a month in 2024-11, 508 now (Hacker News does not agree)
 - **Source Sans 3** (Null pointer exception today) — hn "source sans": 9 in the two years to 2024-12, 38 since (20 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Terminus** (Null pointer exception today) — hn "terminus + font": 13 in the two years to 2024-12, 33 since (20 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Ubuntu Mono** (Null pointer exception today) — hn "ubuntu mono": 11 in the two years to 2024-12, 35 since (26 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Unscii** (Heisenbug today) — hn "unscii": 1 in the two years to 2024-12, 25 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **Unscii** (Null pointer exception today) — hn "unscii": 1 in the two years to 2024-12, 25 since (16 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (5)
 

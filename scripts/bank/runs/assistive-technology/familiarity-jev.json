@@ -3,7 +3,7 @@
   "score": 4.18,
   "confidence": 0.49
  },
- "Screen reader": {
+ "screen reader": {
   "score": 5.75,
   "confidence": 0.75
  },
@@ -27,7 +27,7 @@
   "score": 3.14,
   "confidence": 0.53
  },
- "Screen magnifier": {
+ "screen magnifier": {
   "score": 3.66,
   "confidence": 0.27
  },
@@ -79,7 +79,7 @@
   "score": 1.73,
   "confidence": 0.58
  },
- "Refreshable braille display": {
+ "refreshable braille display": {
   "score": 2.13,
   "confidence": 0.66
  },
@@ -87,7 +87,7 @@
   "score": 1.1,
   "confidence": 0.79
  },
- "Speech-generating device": {
+ "speech-generating device": {
   "score": 2.05,
   "confidence": 0.7
  },
@@ -103,7 +103,7 @@
   "score": 1.71,
   "confidence": 0.59
  },
- "Braille embosser": {
+ "braille embosser": {
   "score": 2.25,
   "confidence": 0.66
  },
@@ -195,7 +195,7 @@
   "score": 1.56,
   "confidence": 0.58
  },
- "Sip-and-puff": {
+ "sip-and-puff": {
   "score": 1.14,
   "confidence": 0.77
  },
@@ -343,7 +343,7 @@
   "score": 1.09,
   "confidence": 0.7
  },
- "Remote infrared audible signage": {
+ "remote infrared audible signage": {
   "score": 0.23,
   "confidence": 0.9
  },
@@ -402,5 +402,9 @@
  "LAMP Words for Life": {
   "score": 0.5,
   "confidence": 0.75
+ },
+ "Gnopernicus": {
+  "score": 0.51,
+  "confidence": 0.76
  }
 }

@@ -15,9 +15,10 @@
 - **systemd-homed** (Heisenbug today) — hn "homed + systemd": 15 in the two years to 2024-12, 31 since (11 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **telnetd** (Null pointer exception today) — hn "telnetd": 10 in the two years to 2024-12, 61 since (59 of them in the last 12 months), by 9 people before and 45 since in 18 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (3)
+## 4. Fallen (report only, by the owner's rule) (4)
 
 - **nginx** (Off-by-one today) — wiki Nginx: 189,472 -> 11,004 readers a month
+- **lpd** (Null pointer exception today) — wiki Line_Printer_Daemon_protocol: 1,764 -> 513 readers a month
 - **snapd** (Null pointer exception today) — hn "snapd": 146 -> 48
 - **cups-browsed** (Race condition today) — hn "cups-browsed": 56 -> 1
 

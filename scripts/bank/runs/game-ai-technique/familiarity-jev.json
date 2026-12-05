@@ -231,11 +231,11 @@
   "score": 1.07,
   "confidence": 0.74
  },
- "Hierarchical Pathfinding A*": {
+ "hierarchical pathfinding A*": {
   "score": 2.15,
   "confidence": 0.62
  },
- "Upper Confidence Bounds for Trees": {
+ "upper confidence bounds for trees": {
   "score": 1.65,
   "confidence": 0.64
  },
@@ -354,5 +354,25 @@
  "wander behaviour": {
   "score": 2.7,
   "confidence": 0.54
+ },
+ "genetic algorithm": {
+  "score": 3.43,
+  "confidence": 0.51
+ },
+ "neural network": {
+  "score": 4.49,
+  "confidence": 0.53
+ },
+ "fuzzy logic": {
+  "score": 2.74,
+  "confidence": 0.53
+ },
+ "temporal difference learning": {
+  "score": 1.81,
+  "confidence": 0.68
+ },
+ "pushdown automaton": {
+  "score": 0.96,
+  "confidence": 0.71
  }
 }

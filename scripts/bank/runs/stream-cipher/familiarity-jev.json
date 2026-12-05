@@ -1,5 +1,5 @@
 {
- "One-time pad": {
+ "one-time pad": {
   "score": 2.9,
   "confidence": 0.38
  },
@@ -23,11 +23,11 @@
   "score": 0.6,
   "confidence": 0.72
  },
- "Shrinking generator": {
+ "shrinking generator": {
   "score": 0.72,
   "confidence": 0.66
  },
- "Alternating step generator": {
+ "alternating step generator": {
   "score": 0.64,
   "confidence": 0.69
  },
@@ -338,5 +338,9 @@
  "DECT Standard Cipher": {
   "score": 0.5,
   "confidence": 0.77
+ },
+ "Lorenz cipher": {
+  "score": 0.61,
+  "confidence": 0.7
  }
 }

@@ -1,0 +1,182 @@
+{
+ "Worldpay\tworldpay": {
+  "title": "worldpay",
+  "verdict": "own",
+  "about": "Worldpay payment processing (formerly RBS Worldpay)",
+  "answer": "Worldpay payment processor"
+ },
+ "First Data\tfirstdata": {
+  "title": "firstdata",
+  "verdict": "own",
+  "about": "First Data payment gateway integration (e4)",
+  "answer": "First Data payment processor"
+ },
+ "Razorpay\trazorpay": {
+  "title": "razorpay",
+  "verdict": "own",
+  "about": "Razorpay payment APIs",
+  "answer": "Razorpay payment gateway"
+ },
+ "M-Pesa\tmpesa": {
+  "title": "mpesa",
+  "verdict": "own",
+  "about": "M-Pesa mobile money integration",
+  "answer": "M-Pesa mobile money system"
+ },
+ "TWINT\ttwint": {
+  "title": "twint",
+  "verdict": "namesake",
+  "about": "Twint, Twitter scraping library",
+  "answer": "TWINT Swiss mobile payment app"
+ },
+ "CyberSource\tcybersource": {
+  "title": "cybersource",
+  "verdict": "own",
+  "about": "CyberSource payments platform APIs",
+  "answer": "CyberSource payment platform"
+ },
+ "GoCardless\tgocardless": {
+  "title": "gocardless",
+  "verdict": "own",
+  "about": "GoCardless recurring payment API",
+  "answer": "GoCardless bank payment service"
+ },
+ "Flutterwave\tflutterwave": {
+  "title": "flutterwave",
+  "verdict": "own",
+  "about": "Flutterwave payment API integration",
+  "answer": "Flutterwave payment platform"
+ },
+ "PayU\tpayu": {
+  "title": "payu",
+  "verdict": "own",
+  "about": "PayU online payments provider",
+  "answer": "PayU payment provider"
+ },
+ "BlueSnap\tbluesnap": {
+  "title": "bluesnap",
+  "verdict": "own",
+  "about": "BlueSnap payment APIs and services",
+  "answer": "BlueSnap payment platform"
+ },
+ "Dwolla\tdwolla": {
+  "title": "dwolla",
+  "verdict": "own",
+  "about": "Dwolla payments API",
+  "answer": "Dwolla payment platform"
+ },
+ "Sage Pay\topayo": {
+  "title": "opayo",
+  "verdict": "own",
+  "about": "Opayo, formerly Sage Pay, payment provider",
+  "answer": "Sage Pay payment service provider"
+ },
+ "Google Checkout\tgoogle-checkout": {
+  "title": "google-checkout",
+  "verdict": "own",
+  "about": "Google Checkout payment processing service",
+  "answer": "Google Checkout payment service"
+ },
+ "Paymill\tpaymill": {
+  "title": "paymill",
+  "verdict": "own",
+  "about": "Paymill credit card processor",
+  "answer": "Paymill payment processor"
+ },
+ "SHAZAM\tshazam": {
+  "title": "shazam",
+  "verdict": "namesake",
+  "about": "Shazam song recognition app",
+  "answer": "Shazam payment network (US ATM/debit)"
+ },
+ "Flattr\tflattr": {
+  "title": "flattr",
+  "verdict": "own",
+  "about": "Flattr micropayment service applications",
+  "answer": "Flattr micropayment service"
+ },
+ "Payeezy\tpayeezy": {
+  "title": "payeezy",
+  "verdict": "own",
+  "about": "Payeezy payment acceptance API",
+  "answer": "Payeezy payment gateway"
+ },
+ "Bambora\tbambora": {
+  "title": "bambora",
+  "verdict": "own",
+  "about": "Bambora payment platform (formerly Beanstream)",
+  "answer": "Bambora payment provider"
+ },
+ "Bambora\tbeanstream": {
+  "title": "beanstream",
+  "verdict": "own",
+  "about": "Beanstream, older name of Bambora",
+  "answer": "Bambora payment provider"
+ },
+ "Paystack\tpaystack": {
+  "title": "paystack",
+  "verdict": "own",
+  "about": "Paystack payment gateway integration",
+  "answer": "Paystack payment gateway"
+ },
+ "Fortumo\tfortumo": {
+  "title": "fortumo",
+  "verdict": "own",
+  "about": "Fortumo mobile carrier billing provider",
+  "answer": "Fortumo carrier billing service"
+ },
+ "PSD2\tpsd2": {
+  "title": "psd2",
+  "verdict": "own",
+  "about": "EU Payment Services Directive 2",
+  "answer": "PSD2 EU payment services directive"
+ },
+ "Payone\tpayone": {
+  "title": "payone",
+  "verdict": "own",
+  "about": "Payone payment provider integration",
+  "answer": "Payone payment service provider"
+ },
+ "WePay\twepay": {
+  "title": "wepay",
+  "verdict": "own",
+  "about": "WePay payment APIs",
+  "answer": "WePay payment service"
+ },
+ "eWAY\teway": {
+  "title": "eway",
+  "verdict": "own",
+  "about": "eWAY payment gateway integration",
+  "answer": "eWAY payment gateway"
+ },
+ "USA ePay\tusaepay": {
+  "title": "usaepay",
+  "verdict": "own",
+  "about": "USA ePay payment gateway integration",
+  "answer": "USA ePay payment gateway"
+ },
+ "PE-ACH\tpeach": {
+  "title": "peach",
+  "verdict": "namesake",
+  "about": "Peach fuzzing framework",
+  "answer": "PE-ACH European clearing house"
+ },
+ "Citrus Pay\tcitrus-pay": {
+  "title": "citrus-pay",
+  "verdict": "own",
+  "about": "Citrus Pay checkout integration",
+  "answer": "Citrus Pay payment service"
+ },
+ "Mangopay\tmangopay": {
+  "title": "mangopay",
+  "verdict": "own",
+  "about": "Mangopay marketplace payment platform",
+  "answer": "Mangopay payment platform"
+ },
+ "Mercado Pago\tmercadopago": {
+  "title": "mercadopago",
+  "verdict": "own",
+  "about": "Mercado Pago payment platform and its APIs/SDK",
+  "answer": "Mercado Pago, Latin American online payment service"
+ }
+}

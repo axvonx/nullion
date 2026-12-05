@@ -24,9 +24,6 @@ id: simd-extension · domain: hardware-security-history · status: approved
 ## Memory leak
 - AltiVec | VMX | Velocity Engine (auto)
 
-## Race condition
-- FMA3 (auto)
-
 ## Heisenbug
 - SSE5 (auto)
 - AVX-VNNI-INT8 (auto)
@@ -89,6 +86,7 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - Extended MMX (auto)
 - FMA4 (auto)
 - MIPS-3D (auto)
+- FMA3 (auto)
 
 ## Bit Flip
 - XTheadVector

@@ -1,5 +1,5 @@
 {
- "Bilateral filter": [
+ "bilateral filter": [
   [
    "bilateral filter",
    null
@@ -21,13 +21,13 @@
    null
   ]
  ],
- "Gamma correction": [
+ "gamma correction": [
   [
    "gamma correction",
    null
   ]
  ],
- "Dilation": [
+ "dilation": [
   [
    "morphological dilation",
    null
@@ -47,7 +47,7 @@
    null
   ]
  ],
- "Multi-scale Retinex": [
+ "multi-scale Retinex": [
   [
    "multi-scale retinex",
    null
@@ -61,7 +61,7 @@
    "retinex"
   ]
  ],
- "Mean filter": [
+ "mean filter": [
   [
    "mean filter",
    null
@@ -71,7 +71,7 @@
    "image"
   ]
  ],
- "Emboss": [
+ "emboss": [
   [
    "emboss filter",
    null
@@ -105,7 +105,7 @@
    "edge"
   ]
  ],
- "Posterise": [
+ "posterise": [
   [
    "posterize",
    "image"
@@ -129,7 +129,7 @@
    "edge"
   ]
  ],
- "Erosion": [
+ "erosion": [
   [
    "morphological erosion",
    null
@@ -153,7 +153,7 @@
    null
   ]
  ],
- "Bicubic": [
+ "bicubic": [
   [
    "bicubic interpolation",
    null
@@ -205,7 +205,7 @@
    null
   ]
  ],
- "Difference of Gaussians": [
+ "difference of Gaussians": [
   [
    "difference of gaussians",
    null
@@ -225,7 +225,7 @@
    null
   ]
  ],
- "Pixelate": [
+ "pixelate": [
   [
    "pixelate filter",
    null
@@ -259,7 +259,7 @@
    null
   ]
  ],
- "Oil paint": [
+ "oil paint": [
   [
    "oil paint filter",
    null
@@ -303,7 +303,7 @@
    "edge"
   ]
  ],
- "Nearest-neighbour": [
+ "nearest-neighbour": [
   [
    "nearest neighbor interpolation",
    null
@@ -333,13 +333,13 @@
    "upscaling"
   ]
  ],
- "Morphological opening": [
+ "morphological opening": [
   [
    "morphological opening",
    null
   ]
  ],
- "Box blur": [
+ "box blur": [
   [
    "box blur",
    null
@@ -393,7 +393,7 @@
    null
   ]
  ],
- "Morphological closing": [
+ "morphological closing": [
   [
    "morphological closing",
    null
@@ -403,7 +403,7 @@
    null
   ]
  ],
- "Histogram equalization": [
+ "histogram equalization": [
   [
    "histogram equalization",
    null
@@ -417,13 +417,13 @@
    null
   ]
  ],
- "Motion blur": [
+ "motion blur": [
   [
    "motion blur",
    null
   ]
  ],
- "Top-hat transform": [
+ "top-hat transform": [
   [
    "top-hat transform",
    null
@@ -437,7 +437,7 @@
    null
   ]
  ],
- "Vignette": [
+ "vignette": [
   [
    "vignette effect",
    null
@@ -491,7 +491,7 @@
    null
   ]
  ],
- "Median filter": [
+ "median filter": [
   [
    "median filter",
    null
@@ -505,7 +505,7 @@
    null
   ]
  ],
- "Sepia": [
+ "sepia": [
   [
    "sepia filter",
    null
@@ -519,7 +519,7 @@
    "image"
   ]
  ],
- "Solarise": [
+ "solarise": [
   [
    "solarize",
    "image"
@@ -577,7 +577,7 @@
    "image"
   ]
  ],
- "Morphological gradient": [
+ "morphological gradient": [
   [
    "morphological gradient",
    null
@@ -597,7 +597,7 @@
    "opencv"
   ]
  ],
- "Unsharp mask": [
+ "unsharp mask": [
   [
    "unsharp mask",
    null
@@ -669,7 +669,7 @@
    null
   ]
  ],
- "Bilinear": [
+ "bilinear": [
   [
    "bilinear interpolation",
    null
@@ -683,7 +683,7 @@
    null
   ]
  ],
- "Guided filter": [
+ "guided filter": [
   [
    "guided filter",
    null
@@ -693,7 +693,7 @@
    null
   ]
  ],
- "Mosaic": [
+ "mosaic": [
   [
    "mosaic filter",
    null
@@ -717,7 +717,7 @@
    "image"
   ]
  ],
- "Wavelet denoising": [
+ "wavelet denoising": [
   [
    "wavelet denoising",
    null
@@ -731,7 +731,7 @@
    null
   ]
  ],
- "Black hat transform": [
+ "black hat transform": [
   [
    "black hat transform",
    null
@@ -745,7 +745,7 @@
    "morphology"
   ]
  ],
- "Despeckle": [
+ "despeckle": [
   [
    "despeckle",
    null
@@ -759,7 +759,7 @@
    "filter"
   ]
  ],
- "Low-pass filter": [
+ "low-pass filter": [
   [
    "low-pass filter",
    "image"
@@ -787,7 +787,7 @@
    "2xsai"
   ]
  ],
- "Blue noise dithering": [
+ "blue noise dithering": [
   [
    "blue noise dithering",
    null
@@ -829,7 +829,7 @@
    "tonemap"
   ]
  ],
- "Gray world": [
+ "gray world": [
   [
    "gray world",
    "white"
@@ -869,6 +869,26 @@
   [
    "eagle2x",
    "scale"
+  ]
+ ],
+ "Chromatic aberration": [
+  [
+   "chromatic aberration",
+   null
+  ]
+ ],
+ "CRT scanlines": [
+  [
+   "crt scanlines",
+   null
+  ],
+  [
+   "crt scanline",
+   null
+  ],
+  [
+   "scanlines",
+   "shader"
   ]
  ]
 }

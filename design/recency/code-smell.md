@@ -10,11 +10,11 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **Insider Trading** (Heisenbug today) — hn "insider trading + class": 27 in the two years to 2024-12, 54 since (37 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **insider trading** (Heisenbug today) — hn "insider trading + class": 27 in the two years to 2024-12, 54 since (37 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **Inner-platform Effect** (Heisenbug today) — wiki Inner-platform_effect: 3,967 -> 748 readers a month
+- **inner-platform effect** (Heisenbug today) — wiki Inner-platform_effect: 3,967 -> 748 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

@@ -12,11 +12,12 @@
 
 - **DolphinDB** (Memory leak today) — hn "dolphindb": 10 in the two years to 2024-12, 64 since (61 of them in the last 12 months), by 2 people before and 7 since in 63 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (3)
+## 4. Fallen (report only, by the owner's rule) (4)
 
 - **InfluxDB** (Off-by-one today) — hn "influxdb": 390 -> 163
 - **Druid** (Null pointer exception today) — wiki Apache_Druid: 1,089 -> 233 readers a month
 - **QuestDB** (Memory leak today) — hn "questdb": 145 -> 59
+- **Riak TS** (Race condition today) — wiki Riak: 1,586 -> 465 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

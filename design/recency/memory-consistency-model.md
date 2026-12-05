@@ -13,7 +13,7 @@
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **Causal memory** (Null pointer exception today) — wiki Causal_consistency: 527 -> 115 readers a month
+- **causal memory** (Null pointer exception today) — wiki Causal_consistency: 527 -> 115 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

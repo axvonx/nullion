@@ -35,31 +35,31 @@
   "score": 2.05,
   "confidence": 0.64
  },
- "Rim lighting": {
+ "rim lighting": {
   "score": 1.88,
   "confidence": 0.61
  },
- "Forward shading": {
+ "forward shading": {
   "score": 2.31,
   "confidence": 0.54
  },
- "Bump mapping": {
+ "bump mapping": {
   "score": 2.1,
   "confidence": 0.64
  },
- "Displacement mapping": {
+ "displacement mapping": {
   "score": 1.54,
   "confidence": 0.62
  },
- "Environment mapping": {
+ "environment mapping": {
   "score": 1.64,
   "confidence": 0.6
  },
- "Lightmapping": {
+ "lightmapping": {
   "score": 2.07,
   "confidence": 0.61
  },
- "Path tracing": {
+ "path tracing": {
   "score": 1.99,
   "confidence": 0.62
  },
@@ -91,11 +91,11 @@
   "score": 0.78,
   "confidence": 0.7
  },
- "Hatching": {
+ "hatching": {
   "score": 1.79,
   "confidence": 0.48
  },
- "Halftone shading": {
+ "halftone shading": {
   "score": 1.87,
   "confidence": 0.55
  },
@@ -107,35 +107,35 @@
   "score": 1.26,
   "confidence": 0.68
  },
- "Variable rate shading": {
+ "variable rate shading": {
   "score": 0.88,
   "confidence": 0.72
  },
- "Parallax occlusion mapping": {
+ "parallax occlusion mapping": {
   "score": 0.83,
   "confidence": 0.7
  },
- "Image-based lighting": {
+ "image-based lighting": {
   "score": 1.41,
   "confidence": 0.65
  },
- "Radiosity": {
+ "radiosity": {
   "score": 1.44,
   "confidence": 0.66
  },
- "Photon mapping": {
+ "photon mapping": {
   "score": 0.98,
   "confidence": 0.73
  },
- "Screen-space reflections": {
+ "screen-space reflections": {
   "score": 1.13,
   "confidence": 0.7
  },
- "Procedural shading": {
+ "procedural shading": {
   "score": 1.96,
   "confidence": 0.44
  },
- "Hemisphere lighting": {
+ "hemisphere lighting": {
   "score": 1.87,
   "confidence": 0.56
  },
@@ -179,39 +179,39 @@
   "score": 0.95,
   "confidence": 0.68
  },
- "Stipple shading": {
+ "stipple shading": {
   "score": 1.4,
   "confidence": 0.66
  },
- "Wrap lighting": {
+ "wrap lighting": {
   "score": 1.19,
   "confidence": 0.72
  },
- "Tiled deferred shading": {
+ "tiled deferred shading": {
   "score": 1.45,
   "confidence": 0.6
  },
- "Deferred lighting": {
+ "deferred lighting": {
   "score": 1.79,
   "confidence": 0.52
  },
- "Texture-space shading": {
+ "texture-space shading": {
   "score": 0.68,
   "confidence": 0.66
  },
- "Relief mapping": {
+ "relief mapping": {
   "score": 1.34,
   "confidence": 0.66
  },
- "Voxel cone tracing": {
+ "voxel cone tracing": {
   "score": 0.71,
   "confidence": 0.72
  },
- "Screen-space global illumination": {
+ "screen-space global illumination": {
   "score": 0.88,
   "confidence": 0.68
  },
- "Virtual point lights": {
+ "virtual point lights": {
   "score": 0.72,
   "confidence": 0.71
  },
@@ -219,15 +219,15 @@
   "score": 0.45,
   "confidence": 0.79
  },
- "Neural shading": {
+ "neural shading": {
   "score": 0.33,
   "confidence": 0.84
  },
- "Relief shading": {
+ "relief shading": {
   "score": 1.32,
   "confidence": 0.7
  },
- "Thin-film interference": {
+ "thin-film interference": {
   "score": 0.74,
   "confidence": 0.61
  },
@@ -279,11 +279,11 @@
   "score": 0.55,
   "confidence": 0.76
  },
- "Object-space shading": {
+ "object-space shading": {
   "score": 0.97,
   "confidence": 0.7
  },
- "Decoupled deferred shading": {
+ "decoupled deferred shading": {
   "score": 0.71,
   "confidence": 0.64
  },
@@ -291,19 +291,19 @@
   "score": 0.84,
   "confidence": 0.7
  },
- "Precomputed radiance transfer": {
+ "precomputed radiance transfer": {
   "score": 0.35,
   "confidence": 0.84
  },
- "Reflective shadow maps": {
+ "reflective shadow maps": {
   "score": 0.6,
   "confidence": 0.7
  },
- "Light propagation volumes": {
+ "light propagation volumes": {
   "score": 0.44,
   "confidence": 0.78
  },
- "Linearly transformed cosines": {
+ "linearly transformed cosines": {
   "score": 0.44,
   "confidence": 0.8
  },
@@ -311,7 +311,7 @@
   "score": 0.37,
   "confidence": 0.84
  },
- "Ambient cube": {
+ "ambient cube": {
   "score": 0.86,
   "confidence": 0.68
  },
@@ -319,43 +319,43 @@
   "score": 1.61,
   "confidence": 0.61
  },
- "Per-pixel lighting": {
+ "per-pixel lighting": {
   "score": 1.95,
   "confidence": 0.57
  },
- "Shadow volume": {
+ "shadow volume": {
   "score": 1.62,
   "confidence": 0.57
  },
- "Global illumination": {
+ "global illumination": {
   "score": 1.5,
   "confidence": 0.63
  },
- "Ray-traced ambient occlusion": {
+ "ray-traced ambient occlusion": {
   "score": 1.25,
   "confidence": 0.72
  },
- "Polynomial texture mapping": {
+ "polynomial texture mapping": {
   "score": 0.27,
   "confidence": 0.88
  },
- "Horizon mapping": {
+ "horizon mapping": {
   "score": 0.68,
   "confidence": 0.68
  },
- "Screen space directional occlusion": {
+ "screen space directional occlusion": {
   "score": 0.46,
   "confidence": 0.78
  },
- "Beam tracing": {
+ "beam tracing": {
   "score": 0.96,
   "confidence": 0.71
  },
- "Cone tracing": {
+ "cone tracing": {
   "score": 0.64,
   "confidence": 0.69
  },
- "Distributed ray tracing": {
+ "distributed ray tracing": {
   "score": 1.02,
   "confidence": 0.72
  },
@@ -363,15 +363,15 @@
   "score": 0.29,
   "confidence": 0.88
  },
- "Volumetric path tracing": {
+ "volumetric path tracing": {
   "score": 1.05,
   "confidence": 0.71
  },
- "Volumetric lighting": {
+ "volumetric lighting": {
   "score": 2.03,
   "confidence": 0.58
  },
- "Color bleeding": {
+ "color bleeding": {
   "score": 1.25,
   "confidence": 0.38
  },
@@ -383,11 +383,11 @@
   "score": 3.36,
   "confidence": 0.49
  },
- "Bidirectional path tracing": {
+ "bidirectional path tracing": {
   "score": 0.52,
   "confidence": 0.74
  },
- "Horizon-based ambient occlusion": {
+ "horizon-based ambient occlusion": {
   "score": 0.96,
   "confidence": 0.7
  }

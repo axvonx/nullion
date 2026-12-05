@@ -10,13 +10,14 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **Model–view–viewmodel** (Null pointer exception today) — hn "model-view-viewmodel": 4 in the two years to 2024-12, 23 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **model–view–viewmodel** (Null pointer exception today) — hn "model-view-viewmodel": 4 in the two years to 2024-12, 23 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (4)
+## 4. Fallen (report only, by the owner's rule) (5)
 
-- **Micro frontend** (Null pointer exception today) — wiki Micro_frontend: 1,783 -> 487 readers a month
-- **Serverless computing** (Null pointer exception today) — wiki Serverless_computing: 7,984 -> 2,072 readers a month
-- **Shared-nothing architecture** (Null pointer exception today) — wiki Shared-nothing_architecture: 2,639 -> 620 readers a month
+- **microservices** (Off-by-one today) — wiki Microservices: 13,028 -> 3,798 readers a month
+- **micro frontend** (Null pointer exception today) — wiki Micro_frontend: 1,783 -> 487 readers a month
+- **serverless computing** (Null pointer exception today) — wiki Serverless_computing: 7,984 -> 2,072 readers a month
+- **shared-nothing architecture** (Null pointer exception today) — wiki Shared-nothing_architecture: 2,639 -> 620 readers a month
 - **Hierarchical model-view-controller** (Memory leak today) — wiki Hierarchical_model–view–controller: 511 -> 135 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?

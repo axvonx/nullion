@@ -47,7 +47,7 @@
   "score": 1.67,
   "confidence": 0.6
  },
- "Percent-encoding": {
+ "percent-encoding": {
   "score": 2.71,
   "confidence": 0.39
  },
@@ -55,7 +55,7 @@
   "score": 3.17,
   "confidence": 0.34
  },
- "Extended ASCII": {
+ "extended ASCII": {
   "score": 3.69,
   "confidence": 0.24
  },
@@ -131,7 +131,7 @@
   "score": 1.73,
   "confidence": 0.56
  },
- "Quoted-Printable": {
+ "quoted-printable": {
   "score": 1.8,
   "confidence": 0.55
  },
@@ -351,7 +351,7 @@
   "score": 1.0,
   "confidence": 0.74
  },
- "YEnc": {
+ "yEnc": {
   "score": 0.89,
   "confidence": 0.75
  },
@@ -1183,23 +1183,23 @@
   "score": 0.47,
   "confidence": 0.76
  },
- "Code page 1107": {
+ "code page 1107": {
   "score": 0.36,
   "confidence": 0.84
  },
- "Code page 1115": {
+ "code page 1115": {
   "score": 0.33,
   "confidence": 0.83
  },
- "Code page 1127": {
+ "code page 1127": {
   "score": 0.36,
   "confidence": 0.84
  },
- "Code page 1287": {
+ "code page 1287": {
   "score": 0.41,
   "confidence": 0.8
  },
- "Code page 1288": {
+ "code page 1288": {
   "score": 0.37,
   "confidence": 0.84
  },
@@ -1675,7 +1675,7 @@
   "score": 0.49,
   "confidence": 0.78
  },
- "Code page 936 (IBM)": {
+ "code page 936 (IBM)": {
   "score": 1.27,
   "confidence": 0.68
  },
@@ -1686,5 +1686,9 @@
  "ALCOR": {
   "score": 0.7,
   "confidence": 0.66
+ },
+ "Stanford/ITS character set": {
+  "score": 0.29,
+  "confidence": 0.86
  }
 }

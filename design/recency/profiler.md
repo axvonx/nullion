@@ -11,7 +11,7 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
 - **AddressSanitizer** (Null pointer exception today) — hn "addresssanitizer": 17 in the two years to 2024-12, 42 since (25 of them in the last 12 months) (a new name for a known thing: "asan + sanitizer" had 48 before and 36 since)
-- **Flame graph** (Null pointer exception today) — wiki Flame_graph: no recorded readers in 2024-11 under this or a former title, 847 a month now (Hacker News does not agree)
+- **flame graph** (Null pointer exception today) — wiki Flame_graph: no recorded readers in 2024-11 under this or a former title, 847 a month now (Hacker News does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (2)
 

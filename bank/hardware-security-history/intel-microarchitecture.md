@@ -32,8 +32,6 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 - Northwood (auto)
 - Conroe (auto)
 - Penryn (auto)
-
-## Memory leak
 - i486 (auto)
 
 ## Race condition

@@ -286,5 +286,21 @@
  "iWMMXt": {
   "score": 0.45,
   "confidence": 0.78
+ },
+ "FMA3": {
+  "score": 1.82,
+  "confidence": 0.54
+ },
+ "Extended MMX": {
+  "score": 0.99,
+  "confidence": 0.64
+ },
+ "FMA4": {
+  "score": 0.93,
+  "confidence": 0.73
+ },
+ "MIPS-3D": {
+  "score": 0.63,
+  "confidence": 0.7
  }
 }

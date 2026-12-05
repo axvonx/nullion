@@ -167,7 +167,7 @@
    "cipher"
   ]
  ],
- "Shrinking generator": [
+ "shrinking generator": [
   [
    "shrinking generator",
    null
@@ -515,7 +515,7 @@
    "cipher"
   ]
  ],
- "One-time pad": [
+ "one-time pad": [
   [
    "one-time pad",
    null
@@ -529,7 +529,7 @@
    null
   ]
  ],
- "Alternating step generator": [
+ "alternating step generator": [
   [
    "alternating step generator",
    null
@@ -669,6 +669,24 @@
   [
    "gea1",
    null
+  ]
+ ],
+ "Lorenz cipher": [
+  [
+   "lorenz cipher",
+   null
+  ],
+  [
+   "lorenz sz40",
+   null
+  ],
+  [
+   "sz42",
+   null
+  ],
+  [
+   "lorenz",
+   "cipher"
   ]
  ]
 }

@@ -1,0 +1,62 @@
+{
+ "JVM": {
+  "title": "Java_virtual_machine",
+  "verdict": "own",
+  "about": "Java virtual machine itself"
+ },
+ "Lua": {
+  "title": "Lua",
+  "verdict": "parent",
+  "about": "Lua programming language, which the VM implements"
+ },
+ "BEAM": {
+  "title": "BEAM_(Erlang_virtual_machine)",
+  "verdict": "own",
+  "about": "Erlang's BEAM virtual machine"
+ },
+ "CPython": {
+  "title": "CPython",
+  "verdict": "own",
+  "about": "Reference Python implementation and interpreter"
+ },
+ "V8": {
+  "title": "V8_(JavaScript_engine)",
+  "verdict": "own",
+  "about": "Google's V8 JavaScript engine"
+ },
+ "GraalVM": {
+  "title": "GraalVM",
+  "verdict": "own",
+  "about": "Oracle's GraalVM polyglot virtual machine"
+ },
+ "HHVM": {
+  "title": "HHVM",
+  "verdict": "own",
+  "about": "Facebook's HipHop Virtual Machine for PHP"
+ },
+ "PyPy": {
+  "title": "PyPy",
+  "verdict": "own",
+  "about": "PyPy Python implementation with JIT"
+ },
+ "SpiderMonkey": {
+  "title": "SpiderMonkey",
+  "verdict": "own",
+  "about": "Mozilla's SpiderMonkey JavaScript engine"
+ },
+ "CHIP-8": {
+  "title": "CHIP-8",
+  "verdict": "own",
+  "about": "CHIP-8 interpreted virtual machine language"
+ },
+ "Mono": {
+  "title": "Mono_(software)",
+  "verdict": "own",
+  "about": "Mono open-source .NET implementation and runtime"
+ },
+ "Tcl": {
+  "title": "Tcl_(programming_language)",
+  "verdict": "parent",
+  "about": "Tcl programming language, which the interpreter runs"
+ }
+}

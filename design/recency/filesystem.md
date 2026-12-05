@@ -12,7 +12,7 @@
 
 - **CephFS** (Memory leak today) — hn "cephfs": 27 in the two years to 2024-12, 72 since (24 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Log-structured File System (BSD)** (Heisenbug today) — hn "lfs + bsd": 6 in the two years to 2024-12, 22 since (11 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **LTFS** (Memory leak today) — hn "ltfs": 11 in the two years to 2024-12, 22 since (17 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **LTFS** (Heisenbug today) — hn "ltfs": 11 in the two years to 2024-12, 22 since (17 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Lustre** (Memory leak today) — hn "lustre + filesystem": 14 in the two years to 2024-12, 31 since (10 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **OverlayFS** (Null pointer exception today) — hn "overlay + mount": 31 in the two years to 2024-12, 80 since (45 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 

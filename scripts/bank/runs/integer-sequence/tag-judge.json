@@ -1,0 +1,14 @@
+{
+ "regular numbers\thamming-numbers": {
+  "title": "hamming-numbers",
+  "verdict": "own",
+  "about": "Numbers with only prime factors 2, 3, 5",
+  "answer": "Regular numbers (Hamming numbers)"
+ },
+ "smooth numbers\tsmooth-numbers": {
+  "title": "smooth-numbers",
+  "verdict": "parent",
+  "about": "Integers factoring completely into small primes",
+  "answer": "Smooth numbers (Hamming numbers)"
+ }
+}

@@ -89,7 +89,7 @@
   "verdict": "own",
   "about": "SquashFS compressed read-only file system"
  },
- "Seccomp": {
+ "seccomp": {
   "title": "Seccomp",
   "verdict": "own",
   "about": "Seccomp Linux sandboxing syscall filter"
@@ -169,7 +169,7 @@
   "verdict": "own",
   "about": "Near-field communication wireless standard"
  },
- "Bcachefs": {
+ "bcachefs": {
   "title": "Bcachefs",
   "verdict": "own",
   "about": "Bcachefs file system"
@@ -219,7 +219,7 @@
   "verdict": "parent",
   "about": "Linux kernel, which contains livepatch feature"
  },
- "Journaling block device": {
+ "journaling block device": {
   "title": "Journaling_file_system",
   "verdict": "parent",
   "about": "Journaling file systems in general, JBD2 used by them"

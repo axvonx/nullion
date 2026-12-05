@@ -1,100 +1,100 @@
 {
- "Command": {
+ "command": {
   "title": "Command_pattern",
   "verdict": "own",
   "about": "Command design pattern"
  },
- "Dependency Injection": {
+ "dependency injection": {
   "title": "Dependency_injection",
   "verdict": "own",
   "about": "Dependency injection technique/design pattern"
  },
- "Factory Method": {
+ "factory method": {
   "title": "Factory_method_pattern",
   "verdict": "own",
   "about": "Factory method design pattern"
  },
- "Model-View-Controller": {
+ "model-view-controller": {
   "title": "Model–view–controller",
   "verdict": "own",
   "about": "MVC software architectural pattern"
  },
- "Singleton": {
+ "singleton": {
   "title": "Singleton_pattern",
   "verdict": "own",
   "about": "Singleton design pattern"
  },
- "Adapter": {
+ "adapter": {
   "title": "Adapter_pattern",
   "verdict": "own",
   "about": "Adapter design pattern"
  },
- "Observer": {
+ "observer": {
   "title": "Observer_pattern",
   "verdict": "own",
   "about": "Observer design pattern"
  },
- "Circuit Breaker": {
+ "circuit breaker": {
   "title": "Circuit_breaker_design_pattern",
   "verdict": "own",
   "about": "Circuit breaker software design pattern"
  },
- "Data Transfer Object": {
+ "data transfer object": {
   "title": "Data_transfer_object",
   "verdict": "own",
   "about": "Data transfer object pattern"
  },
- "Model-View-ViewModel": {
+ "model-view-viewmodel": {
   "title": "Model–view–viewmodel",
   "verdict": "own",
   "about": "MVVM architectural pattern"
  },
- "Resource Acquisition Is Initialization": {
+ "resource acquisition is initialization": {
   "title": "Resource_acquisition_is_initialization",
   "verdict": "own",
   "about": "RAII resource management idiom"
  },
- "Strategy": {
+ "strategy": {
   "title": "Strategy_pattern",
   "verdict": "own",
   "about": "Strategy design pattern"
  },
- "Visitor": {
+ "visitor": {
   "title": "Visitor_pattern",
   "verdict": "own",
   "about": "Visitor design pattern"
  },
- "Builder": {
+ "builder": {
   "title": "Builder_pattern",
   "verdict": "own",
   "about": "Builder design pattern"
  },
- "Decorator": {
+ "decorator": {
   "title": "Decorator_pattern",
   "verdict": "own",
   "about": "Decorator design pattern"
  },
- "Facade": {
+ "facade": {
   "title": "Facade_pattern",
   "verdict": "own",
   "about": "Facade design pattern"
  },
- "Publish-Subscribe": {
+ "publish-subscribe": {
   "title": "Publish–subscribe_pattern",
   "verdict": "own",
   "about": "Publish-subscribe messaging pattern"
  },
- "Domain Model": {
+ "domain model": {
   "title": "Domain_model",
   "verdict": "own",
   "about": "Domain model in software and analysis"
  },
- "Hexagonal Architecture": {
+ "hexagonal architecture": {
   "title": "Hexagonal_architecture_(software)",
   "verdict": "own",
   "about": "Hexagonal (ports and adapters) architecture"
  },
- "Write-Ahead Log": {
+ "write-ahead log": {
   "title": "Write-ahead_logging",
   "verdict": "own",
   "about": "Write-ahead logging in databases"

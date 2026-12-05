@@ -83,7 +83,7 @@
   "score": 1.44,
   "confidence": 0.61
  },
- "Alpha-skip search": {
+ "alpha-skip search": {
   "score": 0.42,
   "confidence": 0.8
  },
@@ -131,7 +131,7 @@
   "score": 0.53,
   "confidence": 0.74
  },
- "Failure function": {
+ "failure function": {
   "score": 1.23,
   "confidence": 0.7
  },
@@ -223,12 +223,16 @@
   "score": 2.57,
   "confidence": 0.6
  },
- "Two-way string-matching": {
+ "two-way string-matching": {
   "score": 0.66,
   "confidence": 0.73
  },
  "Bitap": {
   "score": 0.82,
   "confidence": 0.79
+ },
+ "Zhu-Takaoka": {
+  "score": 0.32,
+  "confidence": 0.86
  }
 }

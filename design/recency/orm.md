@@ -19,7 +19,7 @@
 - **Hibernate** (Null pointer exception today) — wiki Hibernate_(framework): 3,770 -> 761 readers a month
 - **SQLAlchemy** (Null pointer exception today) — wiki SQLAlchemy: 2,153 -> 512 readers a month
 - **Entity Framework** (Null pointer exception today) — wiki Entity_Framework: 3,210 -> 880 readers a month
-- **DataMapper** (Memory leak today) — wiki Data_mapper_pattern: 1,162 -> 232 readers a month
+- **DataMapper** (Heisenbug today) — wiki Data_mapper_pattern: 1,162 -> 232 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

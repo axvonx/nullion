@@ -63,7 +63,7 @@
   "score": 0.98,
   "confidence": 0.72
  },
- "Grayscale": {
+ "grayscale": {
   "score": 3.75,
   "confidence": 0.25
  },
@@ -99,7 +99,7 @@
   "score": 0.81,
   "confidence": 0.72
  },
- "Linear RGB": {
+ "linear RGB": {
   "score": 1.98,
   "confidence": 0.62
  },
@@ -290,5 +290,9 @@
  "ICtCp": {
   "score": 0.35,
   "confidence": 0.83
+ },
+ "IgPgTg": {
+  "score": 0.83,
+  "confidence": 0.59
  }
 }

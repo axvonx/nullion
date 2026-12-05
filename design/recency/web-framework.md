@@ -11,7 +11,7 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (2)
 
 - **Fastify** (Memory leak today) — wiki Fastify: 59 readers a month in 2024-11, 368 now (Hacker News does not agree)
-- **Gemini** (Memory leak today) — hn "gemini + java": 73 in the two years to 2024-12, 406 since (235 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Gemini** (Heisenbug today) — hn "gemini + java": 73 in the two years to 2024-12, 406 since (235 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (10)
 

@@ -13,7 +13,7 @@
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **Data augmentation** (Memory leak today) — wiki Data_augmentation: 2,433 -> 512 readers a month
+- **data augmentation** (Heisenbug today) — wiki Data_augmentation: 2,433 -> 512 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

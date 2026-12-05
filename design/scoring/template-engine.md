@@ -18,7 +18,7 @@ Mustache 5.0* [919c 1955q 1f 0s]
 
 ## Null pointer exception (19)
 
-Django templates 4.0* [0c 19632q 0f 327s], Jinja 3.6 [2695c 9660q 0f 0s], Handlebars 3.5 [0c 7690q 1f 0s], ERuby 3.2 [165c 73q 2f 0s], EJS 3.0 [132c 55q 0f 0s], Go templates 2.8 [0c 827q 1f 79s], Thymeleaf 2.7 [254c 9288q 2f 0s], Razor 2.7 [0c 0q 0f 0s], Blade 2.7 [0c 0q 0f 0s], Pug 2.7 [0c 0q 0f 0s], Smarty 2.6 [195c 0q 0f 0s], Liquid 2.5 [0c 54q 0f 0s], Lustache 2.5 [0c 0q 1f 0s], eco 2.4 [0c 0q 0f 0s], Velocity 2.4 [201c 74q 11f 415s], Twig 2.4 [267c 0q 0f 0s], Dust 2.3 [0c 441q 0f 0s], Haml 2.0 [178c 3536q 0f 0s], Inja 2.0 [0c 0q 13f 2003s]
+Django templates 4.0* [0c 19632q 0f 327s], Jinja 3.6 [2695c 9660q 0f 0s], Handlebars 3.5 [0c 7690q 1f 0s], eRuby 3.2 [165c 73q 2f 0s], EJS 3.0 [132c 55q 0f 0s], Go templates 2.8 [0c 827q 1f 79s], Thymeleaf 2.7 [254c 9288q 2f 0s], Razor 2.7 [0c 0q 0f 0s], Blade 2.7 [0c 0q 0f 0s], Pug 2.7 [0c 0q 0f 0s], Smarty 2.6 [195c 0q 0f 0s], Liquid 2.5 [0c 54q 0f 0s], Lustache 2.5 [0c 0q 1f 0s], eco 2.4 [0c 0q 0f 0s], Velocity 2.4 [201c 74q 11f 415s], Twig 2.4 [267c 0q 0f 0s], Dust 2.3 [0c 441q 0f 0s], Haml 2.0 [178c 3536q 0f 0s], Inja 2.0 [0c 0q 13f 2003s]
 
 ## Memory leak (10)
 

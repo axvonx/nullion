@@ -47,6 +47,7 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 - Gophish (auto)
 - Impacket (auto)
 - Netcat (auto)
+- SearchSploit (auto)
 
 ## Memory leak
 - American Fuzzy Lop | AFL (auto)
@@ -58,7 +59,6 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 
 ## Race condition
 - Reaver (auto)
-- SearchSploit (auto)
 
 ## Heisenbug
 - Canvas | Immunity CANVAS (auto)

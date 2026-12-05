@@ -2,9 +2,9 @@
 
 1866 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (1; 1 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (1; 0 would move in the bank)
 
-- **Luau**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "luau": 95 in the two years to 2024-12, 198 since (57 of them in the last 12 months), by 75 people before and 115 since in 68 threads; wiki Luau_(programming_language): no recorded readers in 2024-11 under this or a former title, 3,951 a month now
+- **Luau**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "luau": 95 in the two years to 2024-12, 198 since (57 of them in the last 12 months), by 75 people before and 115 since in 68 threads; wiki Luau_(programming_language): no recorded readers in 2024-11 under this or a former title, 3,951 a month now
 
 ## 2. Risen, but already in the head: no lift (1)
 
@@ -35,7 +35,7 @@
 - **MIMIC** (Heisenbug today) — hn "mimic + continuous": 12 in the two years to 2024-12, 24 since (15 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Modelica** (Memory leak today) — hn "modelica": 12 in the two years to 2024-12, 73 since (8 of them in the last 12 months), by 10 people before and 48 since in 17 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **MUMPS** (Race condition today) — hn "mumps + epic": 11 in the two years to 2024-12, 23 since (5 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **Odin** (Null pointer exception today) — hn "odin + programming": 83 in the two years to 2024-12, 245 since (153 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Odin** (Heisenbug today) — hn "odin + programming": 83 in the two years to 2024-12, 245 since (153 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **OMeta** (Heisenbug today) — hn "ometa": 10 in the two years to 2024-12, 22 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Opa** (Heisenbug today) — hn "opa + web": 19 in the two years to 2024-12, 49 since (28 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **ParaSail** (Heisenbug today) — hn "parasail": 7 in the two years to 2024-12, 20 since (9 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
@@ -59,15 +59,12 @@
 - **Wren** (Memory leak today) — hn "wren + language": 13 in the two years to 2024-12, 33 since (11 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **XSLT** (Null pointer exception today) — hn "xslt": 588 in the two years to 2024-12, 1,827 since (274 of them in the last 12 months), by 377 people before and 850 since in 247 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 
-## 4. Fallen (report only, by the owner's rule) (32)
+## 4. Fallen (report only, by the owner's rule) (31)
 
-- **AWK** (Null pointer exception today) — hn "awk + programming": 243 -> 103
 - **Solidity** (Null pointer exception today) — wiki Solidity: 5,623 -> 1,102 readers a month
 - **QBasic** (Memory leak today) — hn "qbasic": 1,159 -> 374
 - **Elixir** (Memory leak today) — wiki Elixir_(programming_language): 24,077 -> 5,224 readers a month
 - **Haml** (Memory leak today) — hn "haml": 102 -> 33
-- **Pro*C** (Memory leak today) — wiki Pro*C: 959 -> 192 readers a month
-- **TRAC** (Memory leak today) — wiki TRAC_(programming_language): 450 -> 80 readers a month
 - **PyScript** (Memory leak today) — hn "pyscript": 122 -> 24
 - **LispWorks** (Memory leak today) — hn "lispworks": 251 -> 98
 - **Dhall** (Memory leak today) — hn "dhall": 184 -> 72
@@ -93,11 +90,13 @@
 - **Hy** (Heisenbug today) — hn "hylang": 51 -> 19
 - **C/AL** (Heisenbug today) — wiki C/AL: 1,199 -> 325 readers a month
 - **Automatically Programmed Tool** (Heisenbug today) — wiki APT_(programming_language): 1,004 -> 200 readers a month
+- **Pro*C** (Heisenbug today) — wiki Pro*C: 959 -> 192 readers a month
+- **TRAC** (Heisenbug today) — wiki TRAC_(programming_language): 450 -> 80 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
 
 ## 6. Answers no query can find (59)
 
-Py, LEGO, Storyboard, UNICODE, F, Artemis, Dragon, Mama, Pythagoras, SuperNova, Torino, Q#, Action!, B, Qi, @Formula, J, S2, SR, P#, algebraic semantics, Visual Basic types, X#, Mobile BASIC, Plus, XC, Entry, Family of programming languages, .QL, Ana, Bon, Cel, FOIL, MARK IV, Online Javascript IDE, Qu, Bla, Ox, Von Neumann and Goldstine graphing system, Boehm unnamed coding system, C2, Lean 3 file format, Lean 4 file format, Lean file format family, Cluster, PATH, Source, PRINT, Tink, Bogus, Spectator, Oz, S3, C3, Ch, T, E, K, Q
+Py, Unicode, F, Q#, B, J, SR, P#, algebraic semantics, Visual Basic types, X#, Mobile BASIC, Plus, XC, Entry, family of programming languages, .QL, Ana, Bon, Cel, FOIL, MARK IV, Online Javascript IDE, Qu, Bla, Ox, Von Neumann and Goldstine graphing system, Boehm unnamed coding system, C2, Lean 3 file format, Lean 4 file format, Lean file format family, Cluster, PATH, Source, PRINT, Tink, Bogus, Spectator, Oz, S3, C3, Ch, T, E, K, Q, Dragon, Mama, Pythagoras, SuperNova, Torino, Qi, S2, Action!, @Formula, LEGO, Storyboard, Artemis
 

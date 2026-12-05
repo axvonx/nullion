@@ -442,5 +442,15 @@
    "siglibrt",
    null
   ]
+ ],
+ "SIGLWP": [
+  [
+   "siglwp",
+   null
+  ],
+  [
+   "sigwaiting",
+   "siglwp"
+  ]
  ]
 }

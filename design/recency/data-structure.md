@@ -19,15 +19,15 @@
 
 ## 4. Fallen (report only, by the owner's rule) (9)
 
-- **Edge list** (Null pointer exception today) — wiki Edge_list: 516 -> 82 readers a month
+- **edge list** (Null pointer exception today) — wiki Edge_list: 516 -> 82 readers a month
 - **adjacency list** (Memory leak today) — wiki Adjacency_list: 5,562 -> 1,415 readers a month
-- **Range tree** (Race condition today) — wiki Range_tree: 1,117 -> 232 readers a month
+- **range tree** (Race condition today) — wiki Range_tree: 1,117 -> 232 readers a month
 - **min-max heap** (Heisenbug today) — wiki Min-max_heap: 3,981 -> 1,024 readers a month
-- **Hash trie** (Heisenbug today) — wiki Hash_trie: 391 -> 107 readers a month
-- **K-ary tree** (Heisenbug today) — wiki M-ary_tree: 2,325 -> 576 readers a month
-- **Double-ended priority queue** (Heisenbug today) — wiki Double-ended_priority_queue: 574 -> 103 readers a month
-- **Incidence matrix** (Heisenbug today) — wiki Incidence_matrix: 6,078 -> 1,314 readers a month
-- **Priority search tree** (Heisenbug today) — wiki Priority_search_tree: 367 -> 40 readers a month
+- **hash trie** (Heisenbug today) — wiki Hash_trie: 391 -> 107 readers a month
+- **k-ary tree** (Heisenbug today) — wiki M-ary_tree: 2,325 -> 576 readers a month
+- **double-ended priority queue** (Heisenbug today) — wiki Double-ended_priority_queue: 574 -> 103 readers a month
+- **incidence matrix** (Heisenbug today) — wiki Incidence_matrix: 6,078 -> 1,314 readers a month
+- **priority search tree** (Heisenbug today) — wiki Priority_search_tree: 367 -> 40 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

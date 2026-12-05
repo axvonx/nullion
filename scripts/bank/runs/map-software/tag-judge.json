@@ -1,0 +1,482 @@
+{
+ "GDAL\tgdal": {
+  "title": "gdal",
+  "verdict": "own",
+  "about": "GDAL raster geospatial data library",
+  "answer": "GDAL geospatial data library"
+ },
+ "GeoServer\tgeoserver": {
+  "title": "geoserver",
+  "verdict": "own",
+  "about": "GeoServer OGC-standards map server",
+  "answer": "GeoServer GIS server"
+ },
+ "PostGIS\tpostgis": {
+  "title": "postgis",
+  "verdict": "own",
+  "about": "PostGIS spatial extension for PostgreSQL",
+  "answer": "PostGIS spatial database extension"
+ },
+ "GEOS\tgeos": {
+  "title": "geos",
+  "verdict": "own",
+  "about": "GEOS topology processing library",
+  "answer": "GEOS geometry library"
+ },
+ "OSRM\tosrm": {
+  "title": "osrm",
+  "verdict": "own",
+  "about": "Open Source Routing Machine on OpenStreetMap",
+  "answer": "OSRM routing engine"
+ },
+ "Mapnik\tmapnik": {
+  "title": "mapnik",
+  "verdict": "own",
+  "about": "Mapnik C++ map rendering toolkit",
+  "answer": "Mapnik map rendering toolkit"
+ },
+ "NASA WorldWind\twebworldwind": {
+  "title": "webworldwind",
+  "verdict": "own",
+  "about": "NASA Web WorldWind virtual globe library",
+  "answer": "NASA WorldWind geospatial library"
+ },
+ "NASA WorldWind\tworldwind": {
+  "title": "worldwind",
+  "verdict": "own",
+  "about": "NASA WorldWind geospatial graphics library",
+  "answer": "NASA WorldWind geospatial library"
+ },
+ "GeoTools\tgeotools": {
+  "title": "geotools",
+  "verdict": "own",
+  "about": "GeoTools open source Java geospatial library",
+  "answer": "GeoTools Java geospatial library"
+ },
+ "MapServer\tmapserver": {
+  "title": "mapserver",
+  "verdict": "own",
+  "about": "MapServer open source map rendering engine",
+  "answer": "MapServer map rendering engine"
+ },
+ "MapServer\tumn-mapserver": {
+  "title": "umn-mapserver",
+  "verdict": "own",
+  "about": "UMN MapServer map rendering engine",
+  "answer": "MapServer map rendering engine"
+ },
+ "MapInfo Pro\tmapinfo": {
+  "title": "mapinfo",
+  "verdict": "own",
+  "about": "MapInfo Professional desktop GIS",
+  "answer": "MapInfo Pro desktop GIS"
+ },
+ "PROJ\tproj": {
+  "title": "proj",
+  "verdict": "own",
+  "about": "PROJ cartographic projections library",
+  "answer": "PROJ coordinate transformation library"
+ },
+ "PROJ\tproj4js": {
+  "title": "proj4js",
+  "verdict": "parent",
+  "about": "Proj4JS, JavaScript port of PROJ",
+  "answer": "PROJ coordinate transformation library"
+ },
+ "PROJ\tpyproj": {
+  "title": "pyproj",
+  "verdict": "parent",
+  "about": "pyproj, Python interface to PROJ",
+  "answer": "PROJ coordinate transformation library"
+ },
+ "Google Earth Engine\tgoogle-earth-engine": {
+  "title": "google-earth-engine",
+  "verdict": "own",
+  "about": "Google's geospatial cloud analysis platform",
+  "answer": "Google Earth Engine"
+ },
+ "Oracle Spatial\toracle-spatial": {
+  "title": "oracle-spatial",
+  "verdict": "own",
+  "about": "Oracle DB spatial extension",
+  "answer": "Oracle Spatial"
+ },
+ "Turf.js\tturfjs": {
+  "title": "turfjs",
+  "verdict": "own",
+  "about": "Turf geospatial JavaScript modules",
+  "answer": "Turf.js geospatial JavaScript library"
+ },
+ "terra\tterra": {
+  "title": "terra",
+  "verdict": "own",
+  "about": "terra R spatial analysis package",
+  "answer": "terra R spatial package"
+ },
+ "osm2pgsql\tosm2pgsql": {
+  "title": "osm2pgsql",
+  "verdict": "own",
+  "about": "osm2pgsql OpenStreetMap-to-PostgreSQL import tool",
+  "answer": "osm2pgsql OpenStreetMap importer"
+ },
+ "GraphHopper\tgraphhopper": {
+  "title": "graphhopper",
+  "verdict": "own",
+  "about": "GraphHopper Java route planner",
+  "answer": "GraphHopper routing engine"
+ },
+ "Navit\tnavit": {
+  "title": "navit",
+  "verdict": "own",
+  "about": "Navit car navigation system",
+  "answer": "Navit car navigation system"
+ },
+ "Azure Maps\tazure-maps": {
+  "title": "azure-maps",
+  "verdict": "own",
+  "about": "Microsoft Azure geospatial services",
+  "answer": "Azure Maps"
+ },
+ "MapTiler\tmaptiler": {
+  "title": "maptiler",
+  "verdict": "own",
+  "about": "MapTiler map tile creation software",
+  "answer": "MapTiler map tile software"
+ },
+ "Mapzen\tmapzen": {
+  "title": "mapzen",
+  "verdict": "own",
+  "about": "Mapzen discontinued map services",
+  "answer": "Mapzen map services"
+ },
+ "Multimap\tmultimap": {
+  "title": "multimap",
+  "verdict": "namesake",
+  "about": "Multimap container allowing duplicate keys",
+  "answer": "Multimap.com mapping website"
+ },
+ "OpenSeaMap\topenseamap": {
+  "title": "openseamap",
+  "verdict": "own",
+  "about": "OpenSeaMap nautical chart project",
+  "answer": "OpenSeaMap nautical chart project"
+ },
+ "OSMnx\tosmnx": {
+  "title": "osmnx",
+  "verdict": "own",
+  "about": "OSMnx OpenStreetMap network Python package",
+  "answer": "OSMnx Python street network package"
+ },
+ "GeoNetwork opensource\tgeonetwork": {
+  "title": "geonetwork",
+  "verdict": "own",
+  "about": "GeoNetwork spatial resource catalog application",
+  "answer": "GeoNetwork opensource catalog application"
+ },
+ "Whitebox Geospatial Analysis Tools\twhite-box": {
+  "title": "white-box",
+  "verdict": "namesake",
+  "about": "White-box software testing method",
+  "answer": "Whitebox Geospatial Analysis Tools GIS"
+ },
+ "ArcGIS Server\tarcgis-server": {
+  "title": "arcgis-server",
+  "verdict": "own",
+  "about": "Esri ArcGIS Server GIS server",
+  "answer": "ArcGIS Server"
+ },
+ "Garmin BaseCamp\tbasecamp": {
+  "title": "basecamp",
+  "verdict": "namesake",
+  "about": "Basecamp project-management web tool",
+  "answer": "Garmin BaseCamp trip planning software"
+ },
+ "Microsoft MapPoint\tmappoint": {
+  "title": "mappoint",
+  "verdict": "own",
+  "about": "Microsoft MapPoint software and web service",
+  "answer": "Microsoft MapPoint mapping software"
+ },
+ "gpsd\tgpsd": {
+  "title": "gpsd",
+  "verdict": "own",
+  "about": "gpsd GPS service daemon",
+  "answer": "gpsd GPS service daemon"
+ },
+ "Apache Sedona\tapache-sedona": {
+  "title": "apache-sedona",
+  "verdict": "own",
+  "about": "Apache Sedona distributed geospatial processing",
+  "answer": "Apache Sedona geospatial engine"
+ },
+ "ArcGIS Maps SDK for JavaScript\tarcgis-js-api": {
+  "title": "arcgis-js-api",
+  "verdict": "own",
+  "about": "ArcGIS API for JavaScript",
+  "answer": "ArcGIS Maps SDK for JavaScript"
+ },
+ "Cartopy\tcartopy": {
+  "title": "cartopy",
+  "verdict": "own",
+  "about": "Cartopy Python mapping package",
+  "answer": "Cartopy Python mapping package"
+ },
+ "Cesium\tcesiumjs": {
+  "title": "cesiumjs",
+  "verdict": "parent",
+  "about": "CesiumJS 3D geospatial JavaScript library",
+  "answer": "Cesium 3D geospatial platform"
+ },
+ "ENVI\tenvi": {
+  "title": "envi",
+  "verdict": "own",
+  "about": "ENVI GIS app and API",
+  "answer": "ENVI geospatial image analysis software"
+ },
+ "Fiona\tfiona": {
+  "title": "fiona",
+  "verdict": "namesake",
+  "about": "Fiona tool analyzing open workflow nets",
+  "answer": "Fiona Python GIS file library"
+ },
+ "GeoDjango\tgeodjango": {
+  "title": "geodjango",
+  "verdict": "own",
+  "about": "GeoDjango geographic web framework",
+  "answer": "GeoDjango GIS web framework"
+ },
+ "GeoMesa\tgeomesa": {
+  "title": "geomesa",
+  "verdict": "own",
+  "about": "GeoMesa distributed spatio-temporal database",
+  "answer": "GeoMesa spatio-temporal database"
+ },
+ "GeographicLib\tgeographic-lib": {
+  "title": "geographic-lib",
+  "verdict": "own",
+  "about": "GeographicLib geodesic computation library",
+  "answer": "GeographicLib geodesy library"
+ },
+ "kepler.gl\tkepler.gl": {
+  "title": "kepler.gl",
+  "verdict": "own",
+  "about": "kepler.gl geospatial visualization tool",
+  "answer": "kepler.gl geospatial visualization tool"
+ },
+ "MapLibre GL\tmaplibre-gl": {
+  "title": "maplibre-gl",
+  "verdict": "own",
+  "about": "MapLibre GL open source mapping libraries",
+  "answer": "MapLibre GL mapping libraries"
+ },
+ "Mapshaper\tmapshaper": {
+  "title": "mapshaper",
+  "verdict": "own",
+  "about": "Mapshaper map simplification tool",
+  "answer": "Mapshaper map simplification tool"
+ },
+ "NTS Net Topology Suite\tnettopologysuite": {
+  "title": "nettopologysuite",
+  "verdict": "own",
+  "about": "NetTopologySuite .NET port of JTS",
+  "answer": "NetTopologySuite .NET geometry library"
+ },
+ "OpenMapTiles\topenmaptiles": {
+  "title": "openmaptiles",
+  "verdict": "own",
+  "about": "OpenMapTiles vector tiles from OpenStreetMap",
+  "answer": "OpenMapTiles vector tile project"
+ },
+ "PDAL\tpdal": {
+  "title": "pdal",
+  "verdict": "own",
+  "about": "PDAL point cloud data library",
+  "answer": "PDAL point cloud library"
+ },
+ "pgRouting\tpgrouting": {
+  "title": "pgrouting",
+  "verdict": "own",
+  "about": "pgRouting routing extension for PostGIS",
+  "answer": "pgRouting routing extension"
+ },
+ "Rasterio\trasterio": {
+  "title": "rasterio",
+  "verdict": "own",
+  "about": "Rasterio, Python geospatial raster I/O library",
+  "answer": "Rasterio, Python geospatial raster library"
+ },
+ "SpatiaLite\tspatialite": {
+  "title": "spatialite",
+  "verdict": "own",
+  "about": "SpatiaLite spatial SQLite extension library",
+  "answer": "SpatiaLite, spatial extension for SQLite"
+ },
+ "TileMill\ttilemill": {
+  "title": "tilemill",
+  "verdict": "own",
+  "about": "TileMill map design tool",
+  "answer": "TileMill, map design tool"
+ },
+ "deck.gl\tdeck.gl": {
+  "title": "deck.gl",
+  "verdict": "own",
+  "about": "deck.gl WebGL visualization framework",
+  "answer": "deck.gl, WebGL geospatial visualization framework"
+ },
+ "geemap\tgeemap": {
+  "title": "geemap",
+  "verdict": "own",
+  "about": "geemap Python package for Earth Engine",
+  "answer": "geemap, Python Google Earth Engine mapping package"
+ },
+ "tippecanoe\ttippecanoe": {
+  "title": "tippecanoe",
+  "verdict": "own",
+  "about": "tippecanoe vector tileset command-line tool",
+  "answer": "tippecanoe, vector tileset building tool"
+ },
+ "geojson.io\tgeojsonio": {
+  "title": "geojsonio",
+  "verdict": "own",
+  "about": "geojsonio-cli, opening GeoJSON in geojson.io",
+  "answer": "geojson.io, web GeoJSON map editor"
+ },
+ "Boost Geometry\tboost-geometry": {
+  "title": "boost-geometry",
+  "verdict": "own",
+  "about": "Boost.Geometry C++ library",
+  "answer": "Boost.Geometry, C++ geometry library"
+ },
+ "geopy\tgeopy": {
+  "title": "geopy",
+  "verdict": "own",
+  "about": "geopy Python geocoding library",
+  "answer": "geopy, Python geocoding library"
+ },
+ "react-map-gl\treact-map-gl": {
+  "title": "react-map-gl",
+  "verdict": "own",
+  "about": "react-map-gl React Mapbox GL wrapper",
+  "answer": "react-map-gl, React wrapper for Mapbox GL"
+ },
+ "Wayfinder\twayfinder": {
+  "title": "wayfinder",
+  "verdict": "namesake",
+  "about": "Wayfinder menu snippet for ModX",
+  "answer": "Wayfinder, Android/Linux navigation app"
+ },
+ "LibLAS\tliblas": {
+  "title": "liblas",
+  "verdict": "own",
+  "about": "libLAS LiDAR LAS format library",
+  "answer": "libLAS, LiDAR LAS reading/writing library"
+ },
+ "MapGuide Open Source\tmapguide": {
+  "title": "mapguide",
+  "verdict": "own",
+  "about": "MapGuide Open Source web mapping platform",
+  "answer": "MapGuide Open Source, web mapping platform"
+ },
+ "PySAL\tpysal": {
+  "title": "pysal",
+  "verdict": "own",
+  "about": "PySAL Python spatial analysis library",
+  "answer": "PySAL, Python spatial analysis library"
+ },
+ "DotSpatial\tdotspatial": {
+  "title": "dotspatial",
+  "verdict": "own",
+  "about": "DotSpatial .NET GIS library",
+  "answer": "DotSpatial, .NET GIS library"
+ },
+ "GeoTrellis\tgeotrellis": {
+  "title": "geotrellis",
+  "verdict": "own",
+  "about": "GeoTrellis Scala geospatial data library",
+  "answer": "GeoTrellis, Scala geospatial processing library"
+ },
+ "OSSIM\tossim": {
+  "title": "ossim",
+  "verdict": "namesake",
+  "about": "AlienVault OSSIM SIEM",
+  "answer": "OSSIM, open source geospatial image processing library"
+ },
+ "SharpMap\tsharpmap": {
+  "title": "sharpmap",
+  "verdict": "own",
+  "about": "SharpMap .NET mapping library",
+  "answer": "SharpMap, .NET mapping library"
+ },
+ "osgEarth\tosgearth": {
+  "title": "osgearth",
+  "verdict": "own",
+  "about": "osgEarth geospatial SDK and terrain engine",
+  "answer": "osgEarth, geospatial SDK for OpenSceneGraph"
+ },
+ "spatstat\tspatstat": {
+  "title": "spatstat",
+  "verdict": "own",
+  "about": "spatstat R spatial statistics package",
+  "answer": "spatstat, R spatial point pattern package"
+ },
+ "tmap\ttmap": {
+  "title": "tmap",
+  "verdict": "own",
+  "about": "tmap R thematic maps library",
+  "answer": "tmap, R thematic map package"
+ },
+ "ArcObjects\tarcobjects": {
+  "title": "arcobjects",
+  "verdict": "own",
+  "about": "ArcObjects, ESRI ArcGIS development environment",
+  "answer": "ArcObjects, ArcGIS developer component library"
+ },
+ "WorldMap\tworld-map": {
+  "title": "world-map",
+  "verdict": "namesake",
+  "about": "ARKit/ARCore world-tracking session map",
+  "answer": "WorldMap, GeoNode-based web mapping platform"
+ },
+ "RemoteView\tremoteview": {
+  "title": "remoteview",
+  "verdict": "namesake",
+  "about": "Android RemoteViews cross-process view hierarchy",
+  "answer": "RemoteView, remote GIS map viewer"
+ },
+ "GeoExt\tgeoext": {
+  "title": "geoext",
+  "verdict": "own",
+  "about": "GeoExt OpenLayers plus Ext JS library",
+  "answer": "GeoExt, OpenLayers and Ext JS library"
+ },
+ "GeoViews\tgeoviews": {
+  "title": "geoviews",
+  "verdict": "own",
+  "about": "GeoViews Python geographic visualization library",
+  "answer": "GeoViews, Python geographic visualization library"
+ },
+ "Terracotta\tterracotta": {
+  "title": "terracotta",
+  "verdict": "namesake",
+  "about": "Terracotta JVM clustering software",
+  "answer": "Terracotta, raster tile server"
+ },
+ "flutter_map\tfluttermap": {
+  "title": "fluttermap",
+  "verdict": "own",
+  "about": "flutter_map Flutter mapping package",
+  "answer": "flutter_map, Flutter map widget package"
+ },
+ "openrouteservice\topenrouteservice": {
+  "title": "openrouteservice",
+  "verdict": "own",
+  "about": "openrouteservice routing API and clients",
+  "answer": "openrouteservice, routing and geospatial API"
+ },
+ "rayshader\trayshader": {
+  "title": "rayshader",
+  "verdict": "own",
+  "about": "rayshader R hillshaded map package",
+  "answer": "rayshader, R hillshade map package"
+ }
+}

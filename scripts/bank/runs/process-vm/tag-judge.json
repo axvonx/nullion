@@ -1,0 +1,122 @@
+{
+ "YARV\tyarv": {
+  "title": "yarv",
+  "verdict": "own",
+  "about": "YARV, Ruby's bytecode interpreter",
+  "answer": "YARV, the Ruby bytecode VM"
+ },
+ "wasmtime\twasmtime": {
+  "title": "wasmtime",
+  "verdict": "own",
+  "about": "Wasmtime WebAssembly runtime",
+  "answer": "Wasmtime, a WebAssembly runtime"
+ },
+ "GraalVM\tgraalvm": {
+  "title": "graalvm",
+  "verdict": "own",
+  "about": "Graal JIT compiler and GraalVM platform",
+  "answer": "GraalVM, a JVM with Graal compiler"
+ },
+ "LuaJIT\tluajit": {
+  "title": "luajit",
+  "verdict": "own",
+  "about": "LuaJIT, Lua just-in-time compiler",
+  "answer": "LuaJIT, a Lua JIT interpreter/VM"
+ },
+ "SpiderMonkey\tspidermonkey": {
+  "title": "spidermonkey",
+  "verdict": "own",
+  "about": "Mozilla's JavaScript and WebAssembly engine",
+  "answer": "SpiderMonkey, Mozilla's JavaScript engine with bytecode interpreter"
+ },
+ "MicroPython\tmicropython": {
+  "title": "micropython",
+  "verdict": "own",
+  "about": "MicroPython, Python for embedded systems",
+  "answer": "MicroPython, bytecode VM for Python"
+ },
+ "CHIP-8\tchip-8": {
+  "title": "chip-8",
+  "verdict": "own",
+  "about": "CHIP-8 interpreted language/virtual machine",
+  "answer": "CHIP-8 virtual machine"
+ },
+ "JRockit\tjrockit": {
+  "title": "jrockit",
+  "verdict": "own",
+  "about": "JRockit high-performance JVM",
+  "answer": "JRockit, Oracle's JVM"
+ },
+ "CLISP\tclisp": {
+  "title": "clisp",
+  "verdict": "own",
+  "about": "GNU CLISP, Common Lisp implementation",
+  "answer": "CLISP, Common Lisp bytecode VM"
+ },
+ "Rubinius\trubinius": {
+  "title": "rubinius",
+  "verdict": "own",
+  "about": "Rubinius, Ruby implementation using LLVM",
+  "answer": "Rubinius, Ruby bytecode VM"
+ },
+ "OpenJ9\topenj9": {
+  "title": "openj9",
+  "verdict": "own",
+  "about": "Eclipse OpenJ9 JVM implementation",
+  "answer": "OpenJ9, Eclipse's JVM"
+ },
+ "JamVM\tjamvm": {
+  "title": "jamvm",
+  "verdict": "own",
+  "about": "JamVM, interpreter-only Java virtual machine",
+  "answer": "JamVM, a small Java VM"
+ },
+ "IKVM\tikvm": {
+  "title": "ikvm",
+  "verdict": "own",
+  "about": "IKVM.NET, Java running on .NET",
+  "answer": "IKVM, a JVM on the CLR"
+ },
+ "Chakra\tchakracore": {
+  "title": "chakracore",
+  "verdict": "own",
+  "about": "ChakraCore, Microsoft's JavaScript engine",
+  "answer": "Chakra JavaScript engine"
+ },
+ "Espruino\tespruino": {
+  "title": "espruino",
+  "verdict": "own",
+  "about": "Espruino JavaScript for microcontrollers",
+  "answer": "Espruino, JavaScript interpreter for microcontrollers"
+ },
+ "MoarVM\tmoarvm": {
+  "title": "moarvm",
+  "verdict": "own",
+  "about": "MoarVM, the Rakudo/NQP virtual machine",
+  "answer": "MoarVM, Raku's virtual machine"
+ },
+ "NekoVM\tneko": {
+  "title": "neko",
+  "verdict": "own",
+  "about": "Neko virtual machine for Haxe",
+  "answer": "NekoVM, Haxe's virtual machine"
+ },
+ "Warren Abstract Machine\twarren-abstract-machine": {
+  "title": "warren-abstract-machine",
+  "verdict": "own",
+  "about": "Warren Abstract Machine, Prolog execution model",
+  "answer": "Warren Abstract Machine for Prolog"
+ },
+ "Jinitiator\tjinitiator": {
+  "title": "jinitiator",
+  "verdict": "own",
+  "about": "Oracle Jinitiator Java browser plug-in",
+  "answer": "Jinitiator, Oracle's Java plug-in/JVM"
+ },
+ "GHCi bytecode interpreter\tghci": {
+  "title": "ghci",
+  "verdict": "parent",
+  "about": "GHCi, Haskell's interactive REPL",
+  "answer": "GHCi's bytecode interpreter"
+ }
+}

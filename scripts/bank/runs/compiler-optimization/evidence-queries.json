@@ -163,7 +163,7 @@
    null
   ]
  ],
- "If-conversion": [
+ "if-conversion": [
   [
    "if-conversion",
    null
@@ -177,7 +177,7 @@
    "compiler"
   ]
  ],
- "Tree shaking": [
+ "tree shaking": [
   [
    "tree shaking",
    null
@@ -283,7 +283,7 @@
    "haskell"
   ]
  ],
- "Loop tiling": [
+ "loop tiling": [
   [
    "loop tiling",
    null
@@ -335,7 +335,7 @@
    null
   ]
  ],
- "Constant folding": [
+ "constant folding": [
   [
    "constant folding",
    null
@@ -391,7 +391,7 @@
    null
   ]
  ],
- "Local value numbering": [
+ "local value numbering": [
   [
    "local value numbering",
    null
@@ -421,7 +421,7 @@
    null
   ]
  ],
- "Superoptimization": [
+ "superoptimization": [
   [
    "superoptimization",
    null
@@ -517,7 +517,7 @@
    null
   ]
  ],
- "Partial evaluation": [
+ "partial evaluation": [
   [
    "partial evaluation",
    null
@@ -537,7 +537,7 @@
    null
   ]
  ],
- "Tail duplication": [
+ "tail duplication": [
   [
    "tail duplication",
    null
@@ -583,7 +583,7 @@
    null
   ]
  ],
- "Instruction scheduling": [
+ "instruction scheduling": [
   [
    "instruction scheduling",
    null
@@ -613,7 +613,7 @@
    null
   ]
  ],
- "Register allocation": [
+ "register allocation": [
   [
    "register allocation",
    null
@@ -673,7 +673,7 @@
    null
   ]
  ],
- "Automatic parallelization": [
+ "automatic parallelization": [
   [
    "automatic parallelization",
    null
@@ -797,7 +797,7 @@
    null
   ]
  ],
- "Induction variable elimination": [
+ "induction variable elimination": [
   [
    "induction variable elimination",
    null
@@ -807,7 +807,7 @@
    "loop"
   ]
  ],
- "Escape analysis": [
+ "escape analysis": [
   [
    "escape analysis",
    null
@@ -823,7 +823,7 @@
    null
   ]
  ],
- "Partial redundancy elimination": [
+ "partial redundancy elimination": [
   [
    "partial redundancy elimination",
    null
@@ -845,7 +845,7 @@
    null
   ]
  ],
- "Bounds check elimination": [
+ "bounds check elimination": [
   [
    "bounds check elimination",
    null
@@ -859,7 +859,7 @@
    null
   ]
  ],
- "Software pipelining": [
+ "software pipelining": [
   [
    "software pipelining",
    null
@@ -919,7 +919,7 @@
    null
   ]
  ],
- "Loop nest optimization": [
+ "loop nest optimization": [
   [
    "loop nest optimization",
    null
@@ -981,7 +981,7 @@
    "llvm"
   ]
  ],
- "Compile-time function execution": [
+ "compile-time function execution": [
   [
    "compile-time function execution",
    null

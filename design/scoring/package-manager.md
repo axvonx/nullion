@@ -30,6 +30,6 @@ Portage 1.7 [1536c 0q 7f 686s], PackageKit 1.6 [579c 24q 21f 362s], Julia Pkg 1.
 
 ## Heisenbug (22)
 
-Scoop 1.9 [0c 0q 1f 0s], Synaptic 1.7 [651c 0q 6f 255s], pkg_add 1.7 [0c 0q 0f 0s], Entropy 1.6 [0c 0q 4f 0s], Cabal 1.5 [104c 0q 0f 0s], DUB 1.3 [0c 0q 0f 744s], FreeBSD pkg 1.2 [0c 0q 0f 0s], OpenBSD ports 1.1 [0c 0q 0f 0s], IPS 1.1 [100c 0q 0f 0s], slackpkg 1.1 [0c 0q 1f 0s], AppGet 1.0 [0c 0q 0f 0s], urpmi 1.0 [90c 0q 2f 0s], installp 1.0 [0c 0q 0f 0s], lix 1.0 [0c 0q 0f 0s], eopkg 0.9 [0c 0q 1f 17s], swupd 0.8 [0c 0q 0f 0s], pkgin 0.8 [0c 0q 1f 0s], Fink 0.7 [133c 0q 0f 0s], Npackd 0.5 [0c 0q 3f 175s], Emdebian Grip 0.2 [26c 0q 1f 0s], eepm 0.0* [0c 0q 3f 76s], stplr 0.0* [0c 0q 2f 0s]
+Scoop 1.9 [0c 0q 1f 0s], Synaptic 1.7 [651c 0q 6f 255s], pkg_add 1.7 [0c 0q 0f 0s], akku 1.6 [0c 0q 6f 0s], Entropy 1.6 [0c 0q 4f 0s], DUB 1.3 [0c 0q 0f 744s], FreeBSD pkg 1.2 [0c 0q 0f 0s], OpenBSD ports 1.1 [0c 0q 0f 0s], IPS 1.1 [100c 0q 0f 0s], slackpkg 1.1 [0c 0q 1f 0s], AppGet 1.0 [0c 0q 0f 0s], urpmi 1.0 [90c 0q 2f 0s], installp 1.0 [0c 0q 0f 0s], lix 1.0 [0c 0q 0f 0s], eopkg 0.9 [0c 0q 1f 17s], swupd 0.8 [0c 0q 0f 0s], pkgin 0.8 [0c 0q 1f 0s], Fink 0.7 [133c 0q 0f 0s], Npackd 0.5 [0c 0q 3f 175s], Emdebian Grip 0.2 [26c 0q 1f 0s], eepm 0.0* [0c 0q 3f 76s], stplr 0.0* [0c 0q 2f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

@@ -1,0 +1,694 @@
+{
+ "ELIZA": {
+  "score": 4.47,
+  "confidence": 0.5
+ },
+ "MYCIN": {
+  "score": 2.24,
+  "confidence": 0.58
+ },
+ "Deep Blue": {
+  "score": 4.71,
+  "confidence": 0.52
+ },
+ "Watson": {
+  "score": 4.45,
+  "confidence": 0.49
+ },
+ "Chinook": {
+  "score": 1.68,
+  "confidence": 0.58
+ },
+ "Stockfish": {
+  "score": 2.3,
+  "confidence": 0.54
+ },
+ "TD-Gammon": {
+  "score": 1.47,
+  "confidence": 0.62
+ },
+ "PARRY": {
+  "score": 1.62,
+  "confidence": 0.6
+ },
+ "Cleverbot": {
+  "score": 2.38,
+  "confidence": 0.56
+ },
+ "Planner": {
+  "score": 1.56,
+  "confidence": 0.21
+ },
+ "SHRDLU": {
+  "score": 1.85,
+  "confidence": 0.62
+ },
+ "STRIPS": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "CLIPS": {
+  "score": 1.41,
+  "confidence": 0.66
+ },
+ "Dragon NaturallySpeaking": {
+  "score": 2.7,
+  "confidence": 0.45
+ },
+ "Prolog": {
+  "score": 2.08,
+  "confidence": 0.61
+ },
+ "perceptron": {
+  "score": 2.09,
+  "confidence": 0.38
+ },
+ "Samuel's checkers program": {
+  "score": 2.33,
+  "confidence": 0.52
+ },
+ "Deep Thought": {
+  "score": 2.02,
+  "confidence": 0.37
+ },
+ "Fritz": {
+  "score": 2.4,
+  "confidence": 0.53
+ },
+ "Siri": {
+  "score": 3.35,
+  "confidence": 0.0
+ },
+ "OpenCV": {
+  "score": 2.64,
+  "confidence": 0.48
+ },
+ "Google Translate": {
+  "score": 4.03,
+  "confidence": 0.23
+ },
+ "LISP": {
+  "score": 2.84,
+  "confidence": 0.31
+ },
+ "Polaris": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "Komodo": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "Akinator": {
+  "score": 2.67,
+  "confidence": 0.48
+ },
+ "ALICE": {
+  "score": 2.41,
+  "confidence": 0.55
+ },
+ "Dr. Sbaitso": {
+  "score": 1.13,
+  "confidence": 0.63
+ },
+ "Racter": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "SmarterChild": {
+  "score": 1.22,
+  "confidence": 0.72
+ },
+ "Eugene Goostman": {
+  "score": 1.91,
+  "confidence": 0.52
+ },
+ "DENDRAL": {
+  "score": 1.03,
+  "confidence": 0.71
+ },
+ "General Problem Solver": {
+  "score": 1.7,
+  "confidence": 0.56
+ },
+ "Logic Theorist": {
+  "score": 1.68,
+  "confidence": 0.56
+ },
+ "Shakey": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "XCON": {
+  "score": 1.12,
+  "confidence": 0.68
+ },
+ "ACL2": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Isabelle": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Coq": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "Agda": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "LCF": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Mizar": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "ACT-R": {
+  "score": 1.46,
+  "confidence": 0.65
+ },
+ "Cyc": {
+  "score": 1.29,
+  "confidence": 0.7
+ },
+ "Soar": {
+  "score": 1.07,
+  "confidence": 0.72
+ },
+ "Weka": {
+  "score": 1.91,
+  "confidence": 0.64
+ },
+ "LIBSVM": {
+  "score": 1.66,
+  "confidence": 0.55
+ },
+ "Torch": {
+  "score": 0.99,
+  "confidence": 0.48
+ },
+ "SNNS": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Orange": {
+  "score": 1.01,
+  "confidence": 0.73
+ },
+ "scikit-learn": {
+  "score": 1.4,
+  "confidence": 0.53
+ },
+ "LeNet": {
+  "score": 1.42,
+  "confidence": 0.64
+ },
+ "CMU Sphinx": {
+  "score": 1.62,
+  "confidence": 0.6
+ },
+ "IBM ViaVoice": {
+  "score": 1.97,
+  "confidence": 0.51
+ },
+ "Logistello": {
+  "score": 1.1,
+  "confidence": 0.7
+ },
+ "Blondie24": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Los Alamos chess": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "MegaHAL": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "Pandorabots": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "SimSimi": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "Kuki": {
+  "score": 1.91,
+  "confidence": 0.52
+ },
+ "DXplain": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "HYPO": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Jess": {
+  "score": 1.54,
+  "confidence": 0.2
+ },
+ "E": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "HOL Light": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Metamath": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "Otter": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "PVS": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "ALF": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Copycat": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "LIDA": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "Theano": {
+  "score": 1.14,
+  "confidence": 0.66
+ },
+ "KNIME": {
+  "score": 1.31,
+  "confidence": 0.7
+ },
+ "Dlib": {
+  "score": 1.33,
+  "confidence": 0.62
+ },
+ "Vowpal Wabbit": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "GATE": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "UIMA": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "Neocognitron": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "NETtalk": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "DragonDictate": {
+  "score": 1.73,
+  "confidence": 0.55
+ },
+ "Julius": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ "Kaldi": {
+  "score": 1.0,
+  "confidence": 0.53
+ },
+ "SWI-Prolog": {
+  "score": 1.25,
+  "confidence": 0.69
+ },
+ "Quintus Prolog": {
+  "score": 0.89,
+  "confidence": 0.71
+ },
+ "Rog-O-Matic": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "ADALINE": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "Hearsay-II": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Radiant AI": {
+  "score": 1.02,
+  "confidence": 0.68
+ },
+ "Never-Ending Language Learning": {
+  "score": 1.2,
+  "confidence": 0.72
+ },
+ "ProbLog": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "Waffles": {
+  "score": 0.67,
+  "confidence": 0.65
+ },
+ "XSB": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "YAP": {
+  "score": 1.49,
+  "confidence": 0.27
+ },
+ "KingsRow": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "Mephisto": {
+  "score": 1.22,
+  "confidence": 0.71
+ },
+ "CHAOS": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "FreeHAL": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "Ultra Hal": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "Albert One": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Verbot": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "Fred": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "GUS": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Agent Ruby": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "SGT STAR": {
+  "score": 0.76,
+  "confidence": 0.61
+ },
+ "Information Processing Language": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "STUDENT": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "LIFER/LADDER": {
+  "score": 1.28,
+  "confidence": 0.32
+ },
+ "CADUCEUS": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "FuzzyCLIPS": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "INTERNIST-1": {
+  "score": 0.81,
+  "confidence": 0.73
+ },
+ "VP-Expert": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "SHINE": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Shyster": {
+  "score": 0.78,
+  "confidence": 0.64
+ },
+ "Split Up": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Jape": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "KeY": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "Matita": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Paradox": {
+  "score": 0.48,
+  "confidence": 0.79
+ },
+ "PhoX": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "Prover9": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "SNARK": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "SPASS": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Automath": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "LEGO": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "MINLOG": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Nuprl": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Twelf": {
+  "score": 1.12,
+  "confidence": 0.42
+ },
+ "4CAPS": {
+  "score": 0.83,
+  "confidence": 0.56
+ },
+ "CHREST": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "CLARION": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "EPAM": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "FORR": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Procedural reasoning system": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "SNePS": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "MALLET": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "Encog": {
+  "score": 0.69,
+  "confidence": 0.7
+ },
+ "JOONE": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Apache Mahout": {
+  "score": 1.64,
+  "confidence": 0.6
+ },
+ "ELKI": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "RapidMiner": {
+  "score": 1.53,
+  "confidence": 0.62
+ },
+ "Shogun": {
+  "score": 1.03,
+  "confidence": 0.65
+ },
+ "Neuroph": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "NeuroSolutions": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ "Tanagra": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "Emergent": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "Peltarion Synapse": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "OpenNN": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "HTK": {
+  "score": 1.48,
+  "confidence": 0.63
+ },
+ "IBM Shoebox": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "Janus Recognition Toolkit": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "RWTH ASR": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Regulus": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "SICStus Prolog": {
+  "score": 0.78,
+  "confidence": 0.73
+ },
+ "ECLiPSe": {
+  "score": 0.9,
+  "confidence": 0.71
+ },
+ "CycL": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "OCRopus": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "Jabberwacky": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "MACE": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Infer.NET": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "DUAL": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "Virtual Woman": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Lenny": {
+  "score": 1.21,
+  "confidence": 0.42
+ },
+ "mlpack": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "PSIPRED": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Jpred": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Flora-2": {
+  "score": 0.6,
+  "confidence": 0.74
+ },
+ "mlpy": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Lernmatrix": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Advice taker": {
+  "score": 1.1,
+  "confidence": 0.69
+ },
+ "Parlog": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "KL1": {
+  "score": 0.81,
+  "confidence": 0.61
+ },
+ "Fril": {
+  "score": 0.72,
+  "confidence": 0.61
+ }
+}

@@ -47,7 +47,7 @@
    null
   ]
  ],
- "Flame graph": [
+ "flame graph": [
   [
    "flame graph",
    null
@@ -115,7 +115,7 @@
    null
   ]
  ],
- "Gprof": [
+ "gprof": [
   [
    "gprof",
    null
@@ -667,6 +667,20 @@
   [
    "dotmemory",
    null
+  ]
+ ],
+ "AMD CodeAnalyst": [
+  [
+   "amd codeanalyst",
+   null
+  ],
+  [
+   "codeanalyst",
+   "amd"
+  ],
+  [
+   "codeanalyst",
+   "profiler"
   ]
  ]
 }

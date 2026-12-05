@@ -7,7 +7,7 @@
   "score": 3.03,
   "confidence": 0.64
  },
- "Free list allocator": {
+ "free list allocator": {
   "score": 2.88,
   "confidence": 0.61
  },
@@ -43,11 +43,11 @@
   "score": 1.15,
   "confidence": 0.64
  },
- "Arena allocator": {
+ "arena allocator": {
   "score": 2.8,
   "confidence": 0.73
  },
- "Pool allocator": {
+ "pool allocator": {
   "score": 3.39,
   "confidence": 0.65
  },
@@ -210,5 +210,9 @@
  "jemalloc": {
   "score": 2.75,
   "confidence": 0.76
+ },
+ "Scudo": {
+  "score": 1.67,
+  "confidence": 0.62
  }
 }

@@ -13,7 +13,7 @@
 
 ## 4. Fallen (report only, by the owner's rule) (2)
 
-- **Even–odd rule** (Null pointer exception today) — wiki Even–odd_rule: 2,065 -> 449 readers a month
+- **even–odd rule** (Null pointer exception today) — wiki Even–odd_rule: 2,065 -> 449 readers a month
 - **Cyrus–Beck** (Heisenbug today) — wiki Cyrus–Beck_algorithm: 415 -> 116 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (1): the right article?

@@ -171,11 +171,11 @@
   "score": 0.08,
   "confidence": 0.98
  },
- "Unum type I": {
+ "unum type I": {
   "score": 0.22,
   "confidence": 0.9
  },
- "Unum type II": {
+ "unum type II": {
   "score": 0.22,
   "confidence": 0.9
  },
@@ -238,5 +238,9 @@
  "FP8": {
   "score": 1.35,
   "confidence": 0.62
+ },
+ "DLFloat": {
+  "score": 1.04,
+  "confidence": 0.48
  }
 }

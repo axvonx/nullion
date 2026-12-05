@@ -19,7 +19,7 @@
   "score": 1.33,
   "confidence": 0.73
  },
- "Gift wrapping algorithm": {
+ "gift wrapping algorithm": {
   "score": 2.26,
   "confidence": 0.7
  },
@@ -27,7 +27,7 @@
   "score": 0.95,
   "confidence": 0.8
  },
- "Sweep line algorithm": {
+ "sweep line algorithm": {
   "score": 3.34,
   "confidence": 0.32
  },
@@ -39,15 +39,15 @@
   "score": 1.0,
   "confidence": 0.8
  },
- "Even–odd rule": {
+ "even–odd rule": {
   "score": 2.35,
   "confidence": 0.55
  },
- "Fan triangulation": {
+ "fan triangulation": {
   "score": 1.37,
   "confidence": 0.72
  },
- "Ear clipping": {
+ "ear clipping": {
   "score": 1.59,
   "confidence": 0.68
  },
@@ -91,11 +91,11 @@
   "score": 0.59,
   "confidence": 0.72
  },
- "Slab method": {
+ "slab method": {
   "score": 1.33,
   "confidence": 0.69
  },
- "Nonzero-rule": {
+ "nonzero-rule": {
   "score": 1.64,
   "confidence": 0.58
  },
@@ -111,7 +111,7 @@
   "score": 1.31,
   "confidence": 0.74
  },
- "Expanding polytope algorithm": {
+ "expanding polytope algorithm": {
   "score": 0.75,
   "confidence": 0.76
  },
@@ -147,7 +147,7 @@
   "score": 0.61,
   "confidence": 0.7
  },
- "Winding number test": {
+ "winding number test": {
   "score": 2.02,
   "confidence": 0.68
  },
@@ -155,11 +155,11 @@
   "score": 0.63,
   "confidence": 0.7
  },
- "Crossing number test": {
+ "crossing number test": {
   "score": 2.63,
   "confidence": 0.55
  },
- "Incremental Delaunay insertion": {
+ "incremental Delaunay insertion": {
   "score": 1.38,
   "confidence": 0.72
  },
@@ -191,15 +191,15 @@
   "score": 0.34,
   "confidence": 0.84
  },
- "Greedy geometric spanner": {
+ "greedy geometric spanner": {
   "score": 0.65,
   "confidence": 0.68
  },
- "Marching triangles": {
+ "marching triangles": {
   "score": 1.15,
   "confidence": 0.66
  },
- "Farthest-first traversal": {
+ "farthest-first traversal": {
   "score": 1.2,
   "confidence": 0.77
  },
@@ -207,15 +207,15 @@
   "score": 0.56,
   "confidence": 0.74
  },
- "Prune and search": {
+ "prune and search": {
   "score": 1.17,
   "confidence": 0.69
  },
- "Geometric hashing": {
+ "geometric hashing": {
   "score": 1.06,
   "confidence": 0.8
  },
- "Progressive-iterative approximation method": {
+ "progressive-iterative approximation method": {
   "score": 0.23,
   "confidence": 0.9
  },
@@ -227,7 +227,7 @@
   "score": 0.53,
   "confidence": 0.74
  },
- "Cone algorithm": {
+ "cone algorithm": {
   "score": 0.81,
   "confidence": 0.6
  },
@@ -303,8 +303,12 @@
   "score": 0.55,
   "confidence": 0.74
  },
- "Rotating calipers": {
+ "rotating calipers": {
   "score": 1.53,
+  "confidence": 0.7
+ },
+ "Bykat's algorithm": {
+  "score": 0.78,
   "confidence": 0.7
  }
 }

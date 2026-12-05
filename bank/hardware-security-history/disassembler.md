@@ -44,6 +44,7 @@ id: disassembler · domain: hardware-security-history · status: approved
 - bddisasm (auto)
 - Vineflower (auto)
 - Cutter | Cutter RE (auto)
+- Zydis (auto)
 
 ## Heisenbug
 - Boomerang (auto)
@@ -72,7 +73,6 @@ id: disassembler · domain: hardware-security-history · status: approved
 - rellic (auto)
 - decompyle6 (auto)
 - LLVM MC | llvm disassembler (auto)
-- Zydis (auto)
 
 ## Bit Flip
 - WDasm | Windows Disassembler

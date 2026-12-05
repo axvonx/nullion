@@ -11,8 +11,9 @@
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (0)
 
 
-## 4. Fallen (report only, by the owner's rule) (4)
+## 4. Fallen (report only, by the owner's rule) (5)
 
+- **Shortest remaining time first** (Null pointer exception today) — wiki Shortest_remaining_time: 713 -> 208 readers a month
 - **Multilevel feedback queue** (Null pointer exception today) — wiki Multilevel_feedback_queue: 1,831 -> 437 readers a month
 - **CoDel** (Heisenbug today) — hn "codel": 95 -> 30
 - **Fair queuing** (Heisenbug today) — wiki Fair_queuing: 940 -> 231 readers a month

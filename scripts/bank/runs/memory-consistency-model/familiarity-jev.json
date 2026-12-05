@@ -1,13 +1,13 @@
 {
- "Release consistency": {
+ "release consistency": {
   "score": 1.97,
   "confidence": 0.47
  },
- "Linearizability": {
+ "linearizability": {
   "score": 3.21,
   "confidence": 0.74
  },
- "Sequential consistency": {
+ "sequential consistency": {
   "score": 3.79,
   "confidence": 0.67
  },
@@ -47,7 +47,7 @@
   "score": 1.8,
   "confidence": 0.53
  },
- "Processor consistency": {
+ "processor consistency": {
   "score": 2.29,
   "confidence": 0.59
  },
@@ -55,7 +55,7 @@
   "score": 1.47,
   "confidence": 0.65
  },
- "Causal memory": {
+ "causal memory": {
   "score": 2.66,
   "confidence": 0.72
  },
@@ -123,7 +123,7 @@
   "score": 0.68,
   "confidence": 0.66
  },
- "Original Java memory model": {
+ "original Java memory model": {
   "score": 1.7,
   "confidence": 0.52
  },
@@ -147,15 +147,15 @@
   "score": 0.68,
   "confidence": 0.66
  },
- "Weak ordering": {
+ "weak ordering": {
   "score": 2.53,
   "confidence": 0.65
  },
- "Scope consistency": {
+ "scope consistency": {
   "score": 0.88,
   "confidence": 0.56
  },
- "Lazy release consistency": {
+ "lazy release consistency": {
   "score": 1.1,
   "confidence": 0.68
  },
@@ -171,23 +171,23 @@
   "score": 1.29,
   "confidence": 0.66
  },
- "Lazy caching": {
+ "lazy caching": {
   "score": 0.8,
   "confidence": 0.62
  },
- "Eager release consistency": {
+ "eager release consistency": {
   "score": 0.63,
   "confidence": 0.68
  },
- "Home-based lazy release consistency": {
+ "home-based lazy release consistency": {
   "score": 0.4,
   "confidence": 0.82
  },
- "Automatic update release consistency": {
+ "automatic update release consistency": {
   "score": 0.37,
   "confidence": 0.81
  },
- "Hybrid consistency": {
+ "hybrid consistency": {
   "score": 1.52,
   "confidence": 0.6
  },
@@ -195,15 +195,15 @@
   "score": 1.79,
   "confidence": 0.45
  },
- "Mixed consistency": {
+ "mixed consistency": {
   "score": 1.35,
   "confidence": 0.63
  },
- "Release-acquire model": {
+ "release-acquire model": {
   "score": 2.57,
   "confidence": 0.68
  },
- "Strict consistency": {
+ "strict consistency": {
   "score": 3.42,
   "confidence": 0.6
  },
@@ -231,11 +231,11 @@
   "score": 1.01,
   "confidence": 0.65
  },
- "Location consistency": {
+ "location consistency": {
   "score": 1.0,
   "confidence": 0.53
  },
- "Slow memory": {
+ "slow memory": {
   "score": 0.7,
   "confidence": 0.66
  },

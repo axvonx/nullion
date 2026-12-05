@@ -1,0 +1,18 @@
+{
+ "measured": "2026-12-01",
+ "since": "2024-12-01",
+ "tide": {
+  "wiki": 0.586,
+  "hn": 0.846
+ },
+ "rises": {
+  "USENIX Annual Technical Conference": {
+   "how": "both",
+   "signals": "hn \"atc + usenix\": 5 in the two years to 2024-12, 27 since (4 of them in the last 12 months), by 5 people before and 22 since in 13 threads; wiki ACM_SIGOPS_Annual_Technical_Conference: 111 readers a month in 2024-11, 441 now"
+  },
+  "International Conference on Learning Representations": {
+   "how": "both",
+   "signals": "hn \"iclr\": 70 in the two years to 2024-12, 228 since (135 of them in the last 12 months), by 61 people before and 148 since in 173 threads; wiki International_Conference_on_Learning_Representations: 2,348 readers a month in 2024-11, 7,399 now"
+  }
+ }
+}

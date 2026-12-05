@@ -27,7 +27,7 @@
   "score": 1.11,
   "confidence": 0.72
  },
- "Binary space partitioning": {
+ "binary space partitioning": {
   "score": 2.55,
   "confidence": 0.62
  },
@@ -59,11 +59,11 @@
   "score": 2.09,
   "confidence": 0.68
  },
- "Sphere tree": {
+ "sphere tree": {
   "score": 1.75,
   "confidence": 0.59
  },
- "Bounding interval hierarchy": {
+ "bounding interval hierarchy": {
   "score": 1.19,
   "confidence": 0.75
  },
@@ -71,7 +71,7 @@
   "score": 1.0,
   "confidence": 0.77
  },
- "Cell list": {
+ "cell list": {
   "score": 1.58,
   "confidence": 0.66
  },
@@ -79,7 +79,7 @@
   "score": 0.62,
   "confidence": 0.7
  },
- "Linear BVH": {
+ "linear BVH": {
   "score": 1.5,
   "confidence": 0.66
  },
@@ -91,7 +91,7 @@
   "score": 0.53,
   "confidence": 0.74
  },
- "Loose quadtree": {
+ "loose quadtree": {
   "score": 1.73,
   "confidence": 0.64
  },
@@ -111,7 +111,7 @@
   "score": 1.62,
   "confidence": 0.62
  },
- "Loose octree": {
+ "loose octree": {
   "score": 1.45,
   "confidence": 0.7
  },
@@ -119,7 +119,7 @@
   "score": 0.91,
   "confidence": 0.56
  },
- "Linear quadtree": {
+ "linear quadtree": {
   "score": 1.24,
   "confidence": 0.74
  },
@@ -135,7 +135,7 @@
   "score": 0.75,
   "confidence": 0.62
  },
- "Kinetic AABB tree": {
+ "kinetic AABB tree": {
   "score": 1.09,
   "confidence": 0.72
  },
@@ -159,7 +159,7 @@
   "score": 1.14,
   "confidence": 0.42
  },
- "Linear octree": {
+ "linear octree": {
   "score": 1.1,
   "confidence": 0.77
  },
@@ -182,5 +182,13 @@
  "Verlet list": {
   "score": 1.73,
   "confidence": 0.6
+ },
+ "Dobkin–Kirkpatrick hierarchy": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "PQP": {
+  "score": 0.73,
+  "confidence": 0.7
  }
 }

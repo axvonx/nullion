@@ -35,7 +35,6 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Book cipher | book code (auto)
 - Tap code (auto)
 - Copiale cipher (auto)
-- Abwehr Enigma | Enigma G | Enigma Abwehr (auto)
 
 ## Heisenbug
 - fractionated Morse | fracmorse | Fractionated Morse cipher (auto)
@@ -99,6 +98,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Autokey cipher | autokey (auto)
 - M-209 | Hagelin M-209 | Hagelin cipher machine (auto)
   note: Hagelin's pin-and-lug cipher machine, a lunchbox-sized field unit of the US Army in WWII and Korea.
+- Abwehr Enigma | Enigma G | Enigma Abwehr (auto)
 
 ## Bit Flip
 - VIC cipher | VIC

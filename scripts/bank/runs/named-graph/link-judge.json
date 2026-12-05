@@ -1,0 +1,57 @@
+{
+ "tree": {
+  "title": "Tree_(graph_theory)",
+  "verdict": "own",
+  "about": "Tree graph: connected acyclic undirected graph"
+ },
+ "cycle graph": {
+  "title": "Cycle_graph",
+  "verdict": "own",
+  "about": "Cycle graph: single cycle of n vertices"
+ },
+ "complete graph": {
+  "title": "Complete_graph",
+  "verdict": "own",
+  "about": "Complete graph: every pair of vertices adjacent"
+ },
+ "bipartite graph": {
+  "title": "Bipartite_graph",
+  "verdict": "own",
+  "about": "Bipartite graph: vertices split into two independent sets"
+ },
+ "directed acyclic graph": {
+  "title": "Directed_acyclic_graph",
+  "verdict": "own",
+  "about": "Directed graph with no directed cycles"
+ },
+ "directed graph": {
+  "title": "Directed_graph",
+  "verdict": "own",
+  "about": "Directed graph: edges with orientation"
+ },
+ "planar graph": {
+  "title": "Planar_graph",
+  "verdict": "own",
+  "about": "Graphs embeddable in the plane without crossings"
+ },
+ "line graph": {
+  "title": "Line_graph",
+  "verdict": "own",
+  "about": "Line graph: edge-adjacency graph of a graph"
+ },
+ "Watts–Strogatz graph": {
+  "title": "Small-world_network",
+  "verdict": "parent",
+  "about": "Small-world networks, of which Watts–Strogatz is a model"
+ },
+ "Cayley graph": {
+  "title": "Cayley_graph",
+  "verdict": "own",
+  "about": "Cayley graph: graph encoding a group's structure"
+ },
+ "cograph": {
+  "title": "Cograph",
+  "verdict": "own",
+  "about": "Cograph: P4-free, complement-reducible graphs"
+ }
+}

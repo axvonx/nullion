@@ -49,12 +49,12 @@ id: design-principle · domain: languages-tools · status: approved
 - Progressive enhancement (auto)
 - Composition over inheritance (auto)
 - Unix philosophy (auto)
+- Inversion of control (auto)
 
 ## Memory leak
 - Amdahl's law (auto)
 - Kerckhoffs's principle | Kerckhoffs's law (auto)
 - Brooks's law (auto)
-- Inversion of control (auto)
 
 ## Heisenbug
 - Hollywood principle | Don't call us, we'll call you (auto)

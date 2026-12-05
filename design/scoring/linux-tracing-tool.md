@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
 | npe | 22 (11%) | 22 | 0 |
-| leak | 1 (0%) | 5 | 0 |
-| race | 8 (4%) | 14 | 0 |
-| heisenbug | 172 (84%) | 162 | 7 |
+| leak | 1 (0%) | 3 | 0 |
+| race | 8 (4%) | 12 | 0 |
+| heisenbug | 172 (84%) | 166 | 6 |
 
-Same tier as today: 195/205 (95%).
+Same tier as today: 199/205 (97%).
 
 ## Off-by-one (2)
 
@@ -36,7 +36,6 @@ funccount 2.0 [0c 0q 0f 0s], tcptop 2.0 [0c 0q 0f 0s], rr 1.9 [0c 0q 0f 0s], pro
 
 - function: leak in the bank, scores say heisenbug (function 0.0* [0c 0q 0f 0s])
 - function_graph: leak in the bank, scores say heisenbug (function_graph 1.5 [0c 0q 0f 0s])
-- mmiotrace: race in the bank, scores say heisenbug (mmiotrace 0.5 [0c 0q 0f 0s])
 - osnoise: race in the bank, scores say heisenbug (osnoise 0.9 [0c 0q 0f 0s])
 - timerlat: race in the bank, scores say heisenbug (timerlat 0.8 [0c 0q 0f 0s])
 - hwlat: race in the bank, scores say heisenbug (hwlat 0.6 [0c 0q 0f 0s])

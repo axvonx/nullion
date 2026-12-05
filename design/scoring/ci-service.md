@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
 | npe | 18 (30%) | 18 | 0 |
-| leak | 10 (17%) | 11 | 0 |
+| leak | 10 (17%) | 10 | 0 |
 | race | 4 (7%) | 4 | 0 |
-| heisenbug | 26 (43%) | 25 | 0 |
+| heisenbug | 26 (43%) | 26 | 0 |
 
-Same tier as today: 59/60 (98%).
+Same tier as today: 60/60 (100%).
 
 ## Off-by-one (2)
 
@@ -30,7 +30,7 @@ Zuul 2.0 [0c 16q 0f 0s], QuickBuild 1.2 [0c 15q 0f 0s], buddybuild 1.2 [0c 13q 0
 
 ## Heisenbug (26)
 
-Gitea Actions 1.8 [0c 0q 0f 0s], Shippable 1.8 [0c 0q 0f 0s], Concourse 1.8 [0c 0q 3f 0s], CloudBees CI 1.6 [517c 0q 0f 0s], Buddy 1.5 [0c 0q 12f 0s], Prow 1.3 [0c 0q 1f 0s], Harness CI 1.3 [0c 0q 0f 0s], Taskcluster 1.1 [0c 0q 0f 0s], Pulse 1.1 [0c 0q 3f 0s], Probo 1.0 [0c 0q 0f 0s], builds.sr.ht 1.0 [0c 0q 0f 0s], Appcircle 1.0 [0c 0q 0f 0s], Woodpecker CI 1.0 [0c 2q 0f 0s], Dagger 0.9 [0c 0q 0f 0s], Vexor 0.9 [0c 0q 0f 0s], Bitten 0.9 [0c 0q 1f 0s], Hydra 0.8 [616c 0q 0f 0s], Apache Continuum 0.7 [0c 0q 0f 0s], Agola 0.7 [0c 0q 2f 0s], Strider CI 0.6 [0c 0q 0f 0s], Brigade 0.5 [0c 0q 0f 0s], Apache Gump 0.5 [0c 0q 0f 0s], Tinderbox 0.5 [0c 0q 1f 0s], Solano CI 0.4 [0c 0q 0f 0s], Nevercode 0.3 [0c 0q 0f 0s], Laminar 0.3 [0c 0q 7f 363s]
+Gitea Actions 1.8 [0c 0q 0f 0s], Shippable 1.8 [0c 0q 0f 0s], Concourse 1.8 [0c 0q 3f 0s], CloudBees CI 1.6 [517c 0q 0f 0s], Buddy 1.5 [0c 0q 12f 0s], Prow 1.3 [0c 0q 1f 0s], Harness CI 1.3 [0c 0q 0f 0s], Taskcluster 1.1 [0c 0q 0f 0s], Pulse 1.1 [0c 0q 3f 0s], Probo 1.0 [0c 0q 0f 0s], builds.sr.ht 1.0 [0c 0q 0f 0s], Appcircle 1.0 [0c 0q 0f 0s], Woodpecker CI 1.0 [0c 2q 0f 0s], Dagger 0.9 [0c 0q 0f 0s], Vexor 0.9 [0c 0q 0f 0s], Bitten 0.9 [0c 0q 1f 0s], Hydra 0.8 [616c 0q 0f 0s], Apache Continuum 0.7 [0c 0q 0f 0s], Agola 0.7 [0c 0q 2f 0s], Strider CI 0.6 [0c 0q 0f 0s], Brigade 0.5 [0c 0q 0f 0s], AnthillPro 0.5 [0c 0q 0f 0s], Apache Gump 0.5 [0c 0q 0f 0s], Solano CI 0.4 [0c 0q 0f 0s], Nevercode 0.3 [0c 0q 0f 0s], Laminar 0.3 [0c 0q 7f 363s]
 
 ## Recency: lifted one tier by a rise in the last two years
 

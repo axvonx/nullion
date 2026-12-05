@@ -1,0 +1,62 @@
+{
+ "Inventor\tautodesk-inventor": {
+  "title": "autodesk-inventor",
+  "verdict": "own",
+  "about": "Autodesk Inventor mechanical CAD software",
+  "answer": "Autodesk Inventor mechanical CAD software"
+ },
+ "Revit\trevit": {
+  "title": "revit",
+  "verdict": "own",
+  "about": "Revit BIM software",
+  "answer": "Autodesk Revit BIM software"
+ },
+ "Revit\trevit-api": {
+  "title": "revit-api",
+  "verdict": "parent",
+  "about": "Revit's API for customizing Revit",
+  "answer": "Autodesk Revit BIM software"
+ },
+ "CATIA\tcatia": {
+  "title": "catia",
+  "verdict": "own",
+  "about": "CATIA CAD/CAM/CAE software by Dassault",
+  "answer": "CATIA CAD/CAM/CAE software by Dassault"
+ },
+ "Altium Designer\taltium-designer": {
+  "title": "altium-designer",
+  "verdict": "own",
+  "about": "Altium Designer PCB software, DelphiScript questions",
+  "answer": "Altium Designer PCB design software"
+ },
+ "BricsCAD\tbricscad": {
+  "title": "bricscad",
+  "verdict": "own",
+  "about": "BricsCAD CAD software",
+  "answer": "BricsCAD CAD software by Bricsys"
+ },
+ "MicroStation\tmicrostation": {
+  "title": "microstation",
+  "verdict": "own",
+  "about": "Bentley MicroStation CAD/GIS software",
+  "answer": "Bentley MicroStation CAD software"
+ },
+ "OpenCASCADE\topencascade": {
+  "title": "opencascade",
+  "verdict": "own",
+  "about": "Open CASCADE Technology 3D modeling platform",
+  "answer": "Open Cascade Technology 3D modeling kernel"
+ },
+ "Proteus Design Suite\tproteus": {
+  "title": "proteus",
+  "verdict": "namesake",
+  "about": "Android JSON layout inflater library",
+  "answer": "Proteus Design Suite electronics CAD"
+ },
+ "Medusa\tmedusa": {
+  "title": "medusa",
+  "verdict": "namesake",
+  "about": "JavaFX gauge controls library Medusa",
+  "answer": "MEDUSA4 CAD software"
+ }
+}

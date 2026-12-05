@@ -7,8 +7,8 @@
 | off-by-one | 2 (3%) | 2 | 0 |
 | npe | 24 (31%) | 24 | 0 |
 | leak | 14 (18%) | 14 | 0 |
-| race | 11 (14%) | 11 | 0 |
-| heisenbug | 26 (34%) | 26 | 0 |
+| race | 10 (13%) | 10 | 0 |
+| heisenbug | 27 (35%) | 27 | 0 |
 
 Same tier as today: 77/77 (100%).
 
@@ -24,12 +24,12 @@ pytest 4.3 [956c 10275q 43f 14787s], unittest 4.0* [0c 85406q 1f 0s], Mocha 3.9 
 
 ScalaTest 1.9 [0c 1605q 1f 0s], SpecFlow 1.9 [0c 2289q 1f 0s], Nightwatch.js 1.8 [0c 1490q 0f 0s], Hypothesis 1.7 [0c 199q 31f 9272s], Boost.Test 1.6 [0c 269q 0f 0s], Autotest 1.6 [0c 275q 0f 0s], ExUnit 1.6 [0c 118q 0f 0s], Bats 1.6 [0c 0q 25f 6376s], cmocka 1.5 [0c 66q 45f 0s], CppUTest 1.4 [0c 99q 22f 1486s], CUnit 1.4 [0c 80q 0f 0s], CxxTest 1.3 [0c 39q 15f 173s], Hspec 1.1 [0c 77q 0f 0s], HUnit 0.9 [0c 58q 12f 132s]
 
-## Race condition (11)
+## Race condition (10)
 
-Behave 1.9 [0c 0q 3f 3552s], Pester 1.7 [0c 0q 2f 3388s], shunit2 1.5 [0c 9q 17f 1740s], Criterion 1.3 [0c 0q 11f 2318s], DejaGnu 1.2 [0c 3q 42f 0s], Linux Test Project 1.1 [0c 0q 1f 2623s], ShellSpec 1.1 [0c 0q 8f 1408s], Check 1.0* [0c 0q 49f 1174s], Greatest 1.0* [0c 0q 5f 1543s], SmallCheck 0.8 [0c 20q 0f 0s], Kyua 0.8 [0c 0q 22f 176s]
+Behave 1.9 [0c 0q 3f 3552s], shunit2 1.5 [0c 9q 17f 1740s], Criterion 1.3 [0c 0q 11f 2318s], DejaGnu 1.2 [0c 3q 42f 0s], Linux Test Project 1.1 [0c 0q 1f 2623s], ShellSpec 1.1 [0c 0q 8f 1408s], Check 1.0* [0c 0q 49f 1174s], Greatest 1.0* [0c 0q 5f 1543s], SmallCheck 0.8 [0c 20q 0f 0s], Kyua 0.8 [0c 0q 22f 176s]
 
-## Heisenbug (26)
+## Heisenbug (27)
 
-Protractor 1.8 [0c 0q 0f 0s], Unity 1.7 [0c 0q 0f 0s], ATF 1.7 [0c 0q 0f 147s], Busted 1.7 [0c 0q 0f 0s], ERT 1.6 [0c 0q 0f 0s], Sharness 1.6 [0c 0q 6f 395s], fast-check 1.3 [0c 0q 0f 0s], Chell 1.2 [0c 0q 1f 0s], Tasty 1.1 [0c 0q 0f 0s], nanospec 1.1 [0c 0q 0f 0s], KUnit 1.0 [0c 0q 0f 0s], sydtest 1.0 [0c 0q 0f 0s], tasty-bdd 1.0 [0c 0q 0f 0s], tcltest 0.8 [0c 1q 0f 0s], kselftest 0.8 [0c 0q 0f 0s], falsify 0.8 [0c 0q 0f 0s], shelltestrunner 0.8 [0c 0q 6f 158s], Sandwich 0.7 [0c 0q 1f 0s], GCC testsuite 0.7 [0c 0q 0f 0s], easytest 0.7 [0c 0q 0f 0s], Hedgehog 0.7 [0c 0q 0f 0s], LeanCheck 0.6 [0c 0q 0f 0s], illumos ctests 0.2 [0c 0q 0f 0s], polysemy-test 0.2 [0c 0q 0f 0s], AC-MiniTest 0.0* [0c 0q 0f 0s], skeletest 0.0* [0c 0q 0f 0s]
+Protractor 1.8 [0c 0q 0f 0s], Unity 1.7 [0c 0q 0f 0s], ATF 1.7 [0c 0q 0f 147s], Busted 1.7 [0c 0q 0f 0s], ERT 1.6 [0c 0q 0f 0s], Sharness 1.6 [0c 0q 6f 395s], HTF 1.6 [0c 0q 0f 0s], fast-check 1.3 [0c 0q 0f 0s], Chell 1.2 [0c 0q 1f 0s], Tasty 1.1 [0c 0q 0f 0s], nanospec 1.1 [0c 0q 0f 0s], KUnit 1.0 [0c 0q 0f 0s], sydtest 1.0 [0c 0q 0f 0s], tasty-bdd 1.0 [0c 0q 0f 0s], tcltest 0.8 [0c 1q 0f 0s], kselftest 0.8 [0c 0q 0f 0s], falsify 0.8 [0c 0q 0f 0s], shelltestrunner 0.8 [0c 0q 6f 158s], Sandwich 0.7 [0c 0q 1f 0s], GCC testsuite 0.7 [0c 0q 0f 0s], easytest 0.7 [0c 0q 0f 0s], Hedgehog 0.7 [0c 0q 0f 0s], LeanCheck 0.6 [0c 0q 0f 0s], illumos ctests 0.2 [0c 0q 0f 0s], polysemy-test 0.2 [0c 0q 0f 0s], AC-MiniTest 0.0* [0c 0q 0f 0s], skeletest 0.0* [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

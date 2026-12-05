@@ -11,11 +11,11 @@
   "score": 2.35,
   "confidence": 0.45
  },
- "Timing attack": {
+ "timing attack": {
   "score": 3.81,
   "confidence": 0.58
  },
- "Power analysis": {
+ "power analysis": {
   "score": 2.05,
   "confidence": 0.57
  },
@@ -35,15 +35,15 @@
   "score": 1.62,
   "confidence": 0.61
  },
- "Bounds check bypass": {
+ "bounds check bypass": {
   "score": 1.61,
   "confidence": 0.55
  },
- "Acoustic cryptanalysis": {
+ "acoustic cryptanalysis": {
   "score": 1.32,
   "confidence": 0.7
  },
- "Electromagnetic attack": {
+ "electromagnetic attack": {
   "score": 1.44,
   "confidence": 0.66
  },
@@ -270,5 +270,9 @@
  "Indirector": {
   "score": 0.95,
   "confidence": 0.54
+ },
+ "Collide+Power": {
+  "score": 0.8,
+  "confidence": 0.6
  }
 }

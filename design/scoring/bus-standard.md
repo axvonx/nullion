@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 4 (5%) | 4 | 0 |
 | npe | 21 (26%) | 21 | 0 |
-| leak | 7 (9%) | 12 | 0 |
-| race | 11 (13%) | 9 | 0 |
-| heisenbug | 39 (48%) | 36 | 0 |
+| leak | 7 (9%) | 7 | 0 |
+| race | 11 (13%) | 11 | 0 |
+| heisenbug | 39 (48%) | 39 | 0 |
 
-Same tier as today: 77/82 (94%).
+Same tier as today: 82/82 (100%).
 
 ## Off-by-one (4)
 
@@ -30,6 +30,6 @@ Memory Stick 1.7 [3127c 28q 0f 0s], MMC 1.6 [3618c 0q 0f 0s], CXL 1.4 [2634c 0q 
 
 ## Heisenbug (39)
 
-Centronics 2.0 [0c 0q 0f 0s], HyperTransport 1.7 [1118c 0q 0f 0s], CardBus 1.5 [0c 0q 0f 0s], SDIO 1.5 [0c 7q 1f 0s], MIPI 1.5 [688c 0q 0f 0s], VESA Local Bus 1.4 [1006c 0q 0f 0s], LPC 1.4 [677c 0q 0f 0s], QuickPath Interconnect 1.2 [514c 0q 0f 0s], VMEbus 1.1 [1075c 0q 0f 0s], CompactPCI 1.1 [274c 0q 0f 0s], ADB 1.1 [1089c 0q 0f 0s], EISA 1.1 [806c 0q 0f 0s], DIO 1.1 [0c 0q 0f 0s], APB 1.0 [0c 0q 0f 0s], AMBA 1.0 [0c 0q 0f 0s], NuBus 1.0 [341c 0q 0f 0s], AHB 0.9 [0c 0q 0f 0s], RapidIO 0.9 [200c 1q 0f 0s], PMBus 0.8 [460c 0q 0f 0s], MCB 0.8 [0c 0q 0f 0s], Multibus 0.8 [208c 0q 0f 0s], VMBus 0.7 [0c 0q 0f 0s], SSB 0.7 [0c 0q 0f 0s], MDIO 0.6 [1117c 0q 0f 0s], Unibus 0.6 [190c 0q 0f 0s], HSI 0.6 [0c 0q 0f 0s], SBus 0.6 [273c 0q 0f 0s], SoundWire 0.6 [0c 0q 2f 0s], Zorro 0.5 [0c 0q 2f 0s], CDX 0.5 [0c 0q 0f 0s], SLIMbus 0.5 [43c 0q 0f 0s], Greybus 0.4 [0c 0q 0f 0s], SPMI 0.4 [136c 0q 0f 0s], STBus 0.4 [0c 0q 0f 0s], AVSBus 0.3 [0c 0q 0f 0s], PECI 0.3 [141c 0q 1f 0s], BCMA 0.3 [0c 0q 0f 0s], IndustryPack 0.3 [0c 0q 0f 0s], SIOX 0.0* [0c 0q 0f 0s]
+Centronics 2.0 [0c 0q 0f 0s], HyperTransport 1.7 [1118c 0q 0f 0s], CardBus 1.5 [0c 0q 0f 0s], SDIO 1.5 [0c 7q 1f 0s], MIPI 1.5 [688c 0q 0f 0s], VESA Local Bus 1.4 [1006c 0q 0f 0s], LPC 1.4 [677c 0q 0f 0s], QuickPath Interconnect 1.2 [514c 0q 0f 0s], VMEbus 1.1 [1075c 0q 0f 0s], CompactPCI 1.1 [274c 0q 0f 0s], ADB 1.1 [1089c 0q 0f 0s], EISA 1.1 [806c 0q 0f 0s], DIO 1.1 [0c 0q 0f 0s], APB 1.0 [0c 0q 0f 0s], AMBA 1.0 [0c 0q 0f 0s], NuBus 1.0 [341c 0q 0f 0s], AHB 0.9 [0c 0q 0f 0s], RapidIO 0.9 [200c 1q 0f 0s], PMBus 0.8 [460c 0q 0f 0s], MCB 0.8 [0c 0q 0f 0s], Multibus 0.8 [208c 0q 0f 0s], VMBus 0.7 [0c 0q 0f 0s], SSB 0.7 [0c 0q 0f 0s], MDIO 0.6 [1117c 0q 0f 0s], Unibus 0.6 [190c 0q 0f 0s], HSI 0.6 [0c 0q 0f 0s], SBus 0.6 [273c 0q 0f 0s], SoundWire 0.6 [0c 0q 2f 0s], Zorro 0.5 [0c 0q 2f 0s], CDX 0.5 [0c 0q 0f 0s], SLIMbus 0.5 [43c 0q 0f 0s], IPMB 0.4 [0c 0q 0f 0s], SPMI 0.4 [136c 0q 0f 0s], STBus 0.4 [0c 0q 0f 0s], AVSBus 0.3 [0c 0q 0f 0s], PECI 0.3 [141c 0q 1f 0s], BCMA 0.3 [0c 0q 0f 0s], IndustryPack 0.3 [0c 0q 0f 0s], SIOX 0.0* [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

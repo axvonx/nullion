@@ -30,6 +30,6 @@ static polymorphism 1.7 [0c 97q 0f 0s], multiple dispatch 1.6 [943c 107q 0f 0s],
 
 ## Heisenbug (5)
 
-derive macro 1.6 [0c 0q 0f 0s], attribute macro 1.6 [0c 0q 0f 0s], macro hygiene 1.1 [0c 0q 0f 0s], algebraic effects 0.8 [0c 0q 0f 0s], concept-based polymorphism 0.8 [1145c 0q 0f 0s]
+derive macro 1.6 [0c 0q 0f 0s], attribute macro 1.6 [0c 0q 0f 0s], generator-based coroutine 1.4 [0c 0q 0f 0s], algebraic effects 0.8 [0c 0q 0f 0s], concept-based polymorphism 0.8 [1145c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

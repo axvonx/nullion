@@ -107,7 +107,7 @@
    "transactions"
   ]
  ],
- "Basic timestamp ordering": [
+ "basic timestamp ordering": [
   [
    "basic timestamp ordering",
    null
@@ -131,7 +131,7 @@
    "in-memory"
   ]
  ],
- "Next-key locking": [
+ "next-key locking": [
   [
    "next-key locking",
    null
@@ -175,7 +175,7 @@
    "snapshot"
   ]
  ],
- "Conservative two-phase locking": [
+ "conservative two-phase locking": [
   [
    "conservative two-phase locking",
    null
@@ -239,7 +239,7 @@
    "snapshot"
   ]
  ],
- "Multiversion timestamp ordering": [
+ "multiversion timestamp ordering": [
   [
    "multiversion timestamp ordering",
    null
@@ -293,7 +293,7 @@
    "silberschatz"
   ]
  ],
- "Write snapshot isolation": [
+ "write snapshot isolation": [
   [
    "write snapshot isolation",
    null
@@ -333,7 +333,7 @@
    null
   ]
  ],
- "Lock coupling": [
+ "lock coupling": [
   [
    "lock coupling",
    null
@@ -347,7 +347,7 @@
    null
   ]
  ],
- "Rigorous two-phase locking": [
+ "rigorous two-phase locking": [
   [
    "rigorous two-phase locking",
    null
@@ -401,7 +401,7 @@
    null
   ]
  ],
- "Mostly-optimistic concurrency control": [
+ "mostly-optimistic concurrency control": [
   [
    "mostly-optimistic concurrency control",
    null
@@ -415,7 +415,7 @@
    "concurrency"
   ]
  ],
- "Multiversion two-phase locking": [
+ "multiversion two-phase locking": [
   [
    "multiversion two-phase locking",
    null
@@ -475,7 +475,7 @@
    null
   ]
  ],
- "Two-version two-phase locking": [
+ "two-version two-phase locking": [
   [
    "two-version two-phase locking",
    null
@@ -499,7 +499,7 @@
    "transactional"
   ]
  ],
- "Strong strict two-phase locking": [
+ "strong strict two-phase locking": [
   [
    "strong strict two-phase locking",
    null
@@ -563,7 +563,7 @@
    "latching"
   ]
  ],
- "Wound-wait": [
+ "wound-wait": [
   [
    "wound-wait",
    null
@@ -589,7 +589,7 @@
    "transactions"
   ]
  ],
- "Wait-die": [
+ "wait-die": [
   [
    "wait-die",
    "deadlock"
@@ -609,7 +609,7 @@
    null
   ]
  ],
- "Optimistic lock coupling": [
+ "optimistic lock coupling": [
   [
    "optimistic lock coupling",
    null
@@ -623,6 +623,16 @@
   [
    "snapshot isolation",
    null
+  ]
+ ],
+ "commitment ordering": [
+  [
+   "commitment ordering",
+   null
+  ],
+  [
+   "commit ordering",
+   "serializability"
   ]
  ]
 }

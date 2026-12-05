@@ -1,9 +1,10 @@
 # Recency: ide (Name an IDE)
 
-69 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+70 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (1; 1 would move in the bank)
 
+- **Cursor**: scored Heisenbug -> Race condition; `--apply` moves it from Memory leak (the bank is already off the scorer's Heisenbug) — hn "cursor ai": 47 in the two years to 2024-12, 206 since (68 of them in the last 12 months), by 40 people before and 179 since in 189 threads
 
 ## 2. Risen, but already in the head: no lift (0)
 

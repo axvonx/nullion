@@ -1,0 +1,22 @@
+{
+ "High-bandwidth Digital Content Protection": {
+  "title": "High-bandwidth_Digital_Content_Protection",
+  "verdict": "own",
+  "about": "HDCP, the digital content copy protection standard"
+ },
+ "FairPlay": {
+  "title": "FairPlay",
+  "verdict": "own",
+  "about": "Apple's FairPlay DRM system"
+ },
+ "Widevine": {
+  "title": "Widevine",
+  "verdict": "own",
+  "about": "Google's Widevine DRM technology"
+ },
+ "region lock": {
+  "title": "Region_lock",
+  "verdict": "own",
+  "about": "Region lock, region-based content playback restriction"
+ }
+}

@@ -1,6 +1,6 @@
 # Recency: image-filter (Name an image filter)
 
-76 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+78 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -10,12 +10,12 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (1)
 
-- **Sepia** (Off-by-one today) — hn "sepia + image": 10 in the two years to 2024-12, 22 since (11 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **sepia** (Off-by-one today) — hn "sepia + image": 10 in the two years to 2024-12, 22 since (11 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (2)
 
-- **Pixelate** (Off-by-one today) — wiki Pixelation: 9,740 -> 885 readers a month
-- **Box blur** (Null pointer exception today) — wiki Box_blur: 2,206 -> 611 readers a month
+- **pixelate** (Off-by-one today) — wiki Pixelation: 9,740 -> 885 readers a month
+- **box blur** (Null pointer exception today) — wiki Box_blur: 2,206 -> 611 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

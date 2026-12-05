@@ -1,0 +1,514 @@
+{
+ "AutoCAD": {
+  "score": 3.95,
+  "confidence": 0.24
+ },
+ "FreeCAD": {
+  "score": 1.79,
+  "confidence": 0.7
+ },
+ "KiCad": {
+  "score": 1.36,
+  "confidence": 0.73
+ },
+ "SketchUp": {
+  "score": 2.29,
+  "confidence": 0.65
+ },
+ "SolidWorks": {
+  "score": 2.3,
+  "confidence": 0.64
+ },
+ "Fusion 360": {
+  "score": 2.11,
+  "confidence": 0.68
+ },
+ "Inventor": {
+  "score": 1.86,
+  "confidence": 0.67
+ },
+ "Revit": {
+  "score": 1.61,
+  "confidence": 0.66
+ },
+ "Creo": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "OpenSCAD": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "NX": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "Tinkercad": {
+  "score": 2.31,
+  "confidence": 0.66
+ },
+ "CATIA": {
+  "score": 1.55,
+  "confidence": 0.66
+ },
+ "Altium Designer": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "ArchiCAD": {
+  "score": 1.23,
+  "confidence": 0.8
+ },
+ "BricsCAD": {
+  "score": 1.04,
+  "confidence": 0.8
+ },
+ "Eagle": {
+  "score": 1.6,
+  "confidence": 0.64
+ },
+ "EasyEDA": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "Fritzing": {
+  "score": 1.62,
+  "confidence": 0.64
+ },
+ "Grasshopper 3D": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "LibreCAD": {
+  "score": 1.36,
+  "confidence": 0.76
+ },
+ "OrCAD": {
+  "score": 1.17,
+  "confidence": 0.69
+ },
+ "Onshape": {
+  "score": 1.39,
+  "confidence": 0.75
+ },
+ "QCAD": {
+  "score": 1.22,
+  "confidence": 0.78
+ },
+ "Rhino": {
+  "score": 1.62,
+  "confidence": 0.66
+ },
+ "Shapr3D": {
+  "score": 1.18,
+  "confidence": 0.84
+ },
+ "Solid Edge": {
+  "score": 1.25,
+  "confidence": 0.77
+ },
+ "TurboCAD": {
+  "score": 1.29,
+  "confidence": 0.78
+ },
+ "Vectorworks": {
+  "score": 0.93,
+  "confidence": 0.8
+ },
+ "LTspice": {
+  "score": 1.02,
+  "confidence": 0.7
+ },
+ "ACIS": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Alibre Design": {
+  "score": 0.87,
+  "confidence": 0.82
+ },
+ "AutoCAD Architecture": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "Alias": {
+  "score": 1.06,
+  "confidence": 0.79
+ },
+ "PDMS": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "BRL-CAD": {
+  "score": 0.72,
+  "confidence": 0.71
+ },
+ "LeoCAD": {
+  "score": 0.92,
+  "confidence": 0.82
+ },
+ "C3D Toolkit": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "CADKEY": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "CADSTAR": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Cadwork": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Chief Architect": {
+  "score": 0.91,
+  "confidence": 0.82
+ },
+ "Cimatron": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "CorelCAD": {
+  "score": 0.9,
+  "confidence": 0.8
+ },
+ "DataCAD": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "DesignSpark Mechanical": {
+  "score": 0.74,
+  "confidence": 0.79
+ },
+ "DesignSpark PCB": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "Digital Project": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "DipTrace": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "Form-Z": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "gEDA": {
+  "score": 0.71,
+  "confidence": 0.71
+ },
+ "GstarCAD": {
+  "score": 0.85,
+  "confidence": 0.8
+ },
+ "IntelliCAD": {
+  "score": 0.86,
+  "confidence": 0.82
+ },
+ "IRONCAD": {
+  "score": 0.71,
+  "confidence": 0.78
+ },
+ "Magic": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "MicroStation": {
+  "score": 1.19,
+  "confidence": 0.78
+ },
+ "Mastercam": {
+  "score": 1.0,
+  "confidence": 0.77
+ },
+ "OpenCASCADE": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "Proteus Design Suite": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "Pulsonix": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "SolidThinking": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "SolveSpace": {
+  "score": 0.89,
+  "confidence": 0.77
+ },
+ "SpaceClaim": {
+  "score": 0.93,
+  "confidence": 0.79
+ },
+ "Sweet Home 3D": {
+  "score": 0.88,
+  "confidence": 0.82
+ },
+ "Tekla Structures": {
+  "score": 0.62,
+  "confidence": 0.76
+ },
+ "VariCAD": {
+  "score": 0.68,
+  "confidence": 0.76
+ },
+ "VisualARQ": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "ZWCAD": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "CircuitMaker": {
+  "score": 1.01,
+  "confidence": 0.8
+ },
+ "Allplan": {
+  "score": 0.77,
+  "confidence": 0.77
+ },
+ "FastCAD": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "NI Multisim": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ "Parasolid": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "Archimedes": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "ArtiosCAD": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "AutoSketch": {
+  "score": 0.94,
+  "confidence": 0.78
+ },
+ "Autotrax": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "CADAM": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Caddie": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Claris CAD": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "DAC-1": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "Electric": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Euclid": {
+  "score": 0.89,
+  "confidence": 0.57
+ },
+ "FreePCB": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "GenerativeComponents": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "HiCAD": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "I-DEAS": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "ICEM Surf": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "KeyCreator": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "MacDraft": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "Medusa": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "NI Ultiboard": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "MPDS4": {
+  "score": 0.27,
+  "confidence": 0.84
+ },
+ "OpenVSP": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "P-CAD": {
+  "score": 0.71,
+  "confidence": 0.71
+ },
+ "pcb-rnd": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "PowerCADD": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Pro/DESKTOP": {
+  "score": 0.66,
+  "confidence": 0.72
+ },
+ "Romulus": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Russian Geometric Kernel": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "ShapeManager": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "T-FLEX CAD": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "TARGET 3001": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Tebis": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "TopoR": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Upverter": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "XCircuit": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "Cobalt": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "ICAD": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "FORAN": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "Gable CAD": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Reflex": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Sonata": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "RUCAPS": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "WorkNC": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Digital Geometric Kernel": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "FINE MEP": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "OrthoGraph": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "Autodesk 123D": {
+  "score": 1.15,
+  "confidence": 0.8
+ },
+ "RattleCAD": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "ASD OptiPlant": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Sketchpad": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "SCALD": {
+  "score": 0.28,
+  "confidence": 0.9
+ },
+ "Specctra": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Digigraphics": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "CR-8000": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "CR-5000": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Advanced Design System": {
+  "score": 0.76,
+  "confidence": 0.64
+ }
+}

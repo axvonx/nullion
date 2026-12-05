@@ -1,0 +1,3080 @@
+{
+ "TrustPay": [
+  [
+   "trustpay",
+   null
+  ],
+  [
+   "trust payments",
+   null
+  ]
+ ],
+ "Sage Pay": [
+  [
+   "sage pay",
+   null
+  ],
+  [
+   "opayo",
+   null
+  ],
+  [
+   "sagepay",
+   null
+  ]
+ ],
+ "American Express": [
+  [
+   "american express",
+   null
+  ],
+  [
+   "amex",
+   null
+  ]
+ ],
+ "SHAZAM": [
+  [
+   "shazam",
+   "debit"
+  ],
+  [
+   "shazam",
+   "atm"
+  ]
+ ],
+ "HiPay": [
+  [
+   "hipay",
+   null
+  ]
+ ],
+ "UPI": [
+  [
+   "upi",
+   "payment"
+  ],
+  [
+   "unified payments interface",
+   null
+  ],
+  [
+   "bhim",
+   "upi"
+  ]
+ ],
+ "TWINT": [
+  [
+   "twint",
+   null
+  ]
+ ],
+ "EMV": [
+  [
+   "emv",
+   "payment"
+  ],
+  [
+   "europay mastercard visa",
+   null
+  ]
+ ],
+ "WeChat Pay": [
+  [
+   "wechat pay",
+   null
+  ],
+  [
+   "weixin pay",
+   null
+  ]
+ ],
+ "Western Union": [
+  [
+   "western union",
+   null
+  ]
+ ],
+ "Paysafe": [
+  [
+   "paysafe",
+   null
+  ],
+  [
+   "netbanx",
+   null
+  ]
+ ],
+ "BRICS Pay": [
+  [
+   "brics pay",
+   null
+  ]
+ ],
+ "iyzico": [
+  [
+   "iyzico",
+   null
+  ],
+  [
+   "iyzipay",
+   null
+  ]
+ ],
+ "Mir": [
+  [
+   "mir pay",
+   null
+  ],
+  [
+   "mir",
+   "card"
+  ]
+ ],
+ "Mangopay": [
+  [
+   "mangopay",
+   null
+  ]
+ ],
+ "MobiKwik": [
+  [
+   "mobikwik",
+   null
+  ]
+ ],
+ "Samsung Pay": [
+  [
+   "samsung pay",
+   null
+  ],
+  [
+   "samsung wallet",
+   null
+  ]
+ ],
+ "Peach Payments": [
+  [
+   "peach payments",
+   null
+  ]
+ ],
+ "Cirrus": [
+  [
+   "cirrus",
+   "atm"
+  ],
+  [
+   "cirrus",
+   "maestro"
+  ]
+ ],
+ "Adyen": [
+  [
+   "adyen",
+   null
+  ]
+ ],
+ "PSD2": [
+  [
+   "psd2",
+   null
+  ],
+  [
+   "payment services directive",
+   null
+  ]
+ ],
+ "ISO 20022": [
+  [
+   "iso 20022",
+   null
+  ],
+  [
+   "iso20022",
+   null
+  ]
+ ],
+ "PayPay": [
+  [
+   "paypay",
+   null
+  ]
+ ],
+ "CyberSource": [
+  [
+   "cybersource",
+   null
+  ]
+ ],
+ "Zelle": [
+  [
+   "zelle",
+   null
+  ],
+  [
+   "clearxchange",
+   null
+  ]
+ ],
+ "Affirm": [
+  [
+   "affirm",
+   "klarna"
+  ],
+  [
+   "affirm",
+   "bnpl"
+  ]
+ ],
+ "Flutterwave": [
+  [
+   "flutterwave",
+   null
+  ]
+ ],
+ "M-Pesa": [
+  [
+   "m-pesa",
+   null
+  ],
+  [
+   "mpesa",
+   null
+  ]
+ ],
+ "Paze": [
+  [
+   "paze",
+   "wallet"
+  ],
+  [
+   "paze",
+   "banks"
+  ]
+ ],
+ "Vipps": [
+  [
+   "vipps",
+   null
+  ]
+ ],
+ "Paymill": [
+  [
+   "paymill",
+   null
+  ]
+ ],
+ "RuPay": [
+  [
+   "rupay",
+   null
+  ]
+ ],
+ "Alipay": [
+  [
+   "alipay",
+   null
+  ],
+  [
+   "zhifubao",
+   null
+  ]
+ ],
+ "Conekta": [
+  [
+   "conekta",
+   null
+  ]
+ ],
+ "DPO Group": [
+  [
+   "dpo group",
+   null
+  ],
+  [
+   "dpo",
+   "payment"
+  ]
+ ],
+ "ISO 8583": [
+  [
+   "iso 8583",
+   null
+  ],
+  [
+   "iso8583",
+   null
+  ]
+ ],
+ "BharatPe": [
+  [
+   "bharatpe",
+   null
+  ]
+ ],
+ "EFTPOS": [
+  [
+   "eftpos",
+   null
+  ]
+ ],
+ "TrueLayer": [
+  [
+   "truelayer",
+   null
+  ]
+ ],
+ "USA ePay": [
+  [
+   "usaepay",
+   null
+  ],
+  [
+   "usa epay",
+   null
+  ]
+ ],
+ "BlueSnap": [
+  [
+   "bluesnap",
+   null
+  ]
+ ],
+ "Braintree": [
+  [
+   "braintree",
+   "payment"
+  ],
+  [
+   "braintree",
+   "paypal"
+  ]
+ ],
+ "eWAY": [
+  [
+   "eway",
+   "payment"
+  ],
+  [
+   "eway rapid",
+   null
+  ]
+ ],
+ "PaysafeCard": [
+  [
+   "paysafecard",
+   null
+  ]
+ ],
+ "Finix": [
+  [
+   "finix",
+   "payments"
+  ]
+ ],
+ "Square": [
+  [
+   "square",
+   "payments"
+  ],
+  [
+   "square",
+   "merchant"
+  ]
+ ],
+ "PE-ACH": [
+  [
+   "pe-ach",
+   null
+  ],
+  [
+   "pan-european automated clearing house",
+   null
+  ]
+ ],
+ "Skrill": [
+  [
+   "skrill",
+   null
+  ],
+  [
+   "moneybookers",
+   null
+  ]
+ ],
+ "Apple Pay": [
+  [
+   "apple pay",
+   null
+  ],
+  [
+   "apple wallet",
+   null
+  ]
+ ],
+ "Helcim": [
+  [
+   "helcim",
+   null
+  ]
+ ],
+ "Novalnet": [
+  [
+   "novalnet",
+   null
+  ]
+ ],
+ "Swish": [
+  [
+   "swish",
+   "payment"
+  ],
+  [
+   "swish",
+   "sweden"
+  ]
+ ],
+ "Payone": [
+  [
+   "payone",
+   null
+  ]
+ ],
+ "Checkout.com": [
+  [
+   "checkout.com",
+   null
+  ]
+ ],
+ "Venmo": [
+  [
+   "venmo",
+   null
+  ]
+ ],
+ "Worldpay": [
+  [
+   "worldpay",
+   null
+  ],
+  [
+   "worldpayvantiv",
+   null
+  ]
+ ],
+ "Datatrans": [
+  [
+   "datatrans",
+   null
+  ]
+ ],
+ "QFPay": [
+  [
+   "qfpay",
+   null
+  ]
+ ],
+ "MoneyGram": [
+  [
+   "moneygram",
+   null
+  ]
+ ],
+ "JazzCash": [
+  [
+   "jazzcash",
+   null
+  ]
+ ],
+ "Wero": [
+  [
+   "wero",
+   "wallet"
+  ],
+  [
+   "european payments initiative",
+   null
+  ]
+ ],
+ "ACH": [
+  [
+   "automated clearing house",
+   null
+  ],
+  [
+   "ach",
+   "bank"
+  ],
+  [
+   "ach",
+   "payments"
+  ]
+ ],
+ "Flattr": [
+  [
+   "flattr",
+   null
+  ]
+ ],
+ "Paystack": [
+  [
+   "paystack",
+   null
+  ]
+ ],
+ "SEPA": [
+  [
+   "sepa",
+   null
+  ],
+  [
+   "single euro payments area",
+   null
+  ],
+  [
+   "sepa direct debit",
+   null
+  ]
+ ],
+ "Discover": [
+  [
+   "discover",
+   "visa"
+  ],
+  [
+   "discover card",
+   null
+  ]
+ ],
+ "Pix": [
+  [
+   "pix",
+   "brazil"
+  ],
+  [
+   "pix",
+   "payment"
+  ]
+ ],
+ "MultiSafepay": [
+  [
+   "multisafepay",
+   null
+  ]
+ ],
+ "bKash": [
+  [
+   "bkash",
+   null
+  ]
+ ],
+ "Payeezy": [
+  [
+   "payeezy",
+   null
+  ]
+ ],
+ "Paymob": [
+  [
+   "paymob",
+   null
+  ]
+ ],
+ "Wise": [
+  [
+   "transferwise",
+   null
+  ],
+  [
+   "wise",
+   "transfer"
+  ]
+ ],
+ "Shop Pay": [
+  [
+   "shop pay",
+   null
+  ]
+ ],
+ "Fortumo": [
+  [
+   "fortumo",
+   null
+  ]
+ ],
+ "UnionPay": [
+  [
+   "unionpay",
+   null
+  ],
+  [
+   "china unionpay",
+   null
+  ],
+  [
+   "union pay",
+   null
+  ]
+ ],
+ "Interac": [
+  [
+   "interac",
+   null
+  ],
+  [
+   "interac e-transfer",
+   null
+  ]
+ ],
+ "Razorpay": [
+  [
+   "razorpay",
+   null
+  ]
+ ],
+ "Cash App": [
+  [
+   "cash app",
+   "payment"
+  ],
+  [
+   "square cash",
+   null
+  ]
+ ],
+ "Bambora": [
+  [
+   "bambora",
+   null
+  ],
+  [
+   "beanstream",
+   null
+  ]
+ ],
+ "MobilePay": [
+  [
+   "mobilepay",
+   null
+  ]
+ ],
+ "Airwallex": [
+  [
+   "airwallex",
+   null
+  ]
+ ],
+ "Buckaroo": [
+  [
+   "buckaroo",
+   "payment"
+  ]
+ ],
+ "Google Pay": [
+  [
+   "google pay",
+   null
+  ],
+  [
+   "google wallet",
+   null
+  ],
+  [
+   "android pay",
+   null
+  ]
+ ],
+ "Stripe": [
+  [
+   "stripe",
+   "payments"
+  ],
+  [
+   "stripe",
+   "api"
+  ]
+ ],
+ "Blik": [
+  [
+   "blik",
+   "payment"
+  ],
+  [
+   "blik",
+   "poland"
+  ]
+ ],
+ "Accel": [
+  [
+   "accel",
+   "debit"
+  ],
+  [
+   "accel",
+   "network"
+  ]
+ ],
+ "Payoneer": [
+  [
+   "payoneer",
+   null
+  ]
+ ],
+ "Paytm": [
+  [
+   "paytm",
+   null
+  ]
+ ],
+ "Mercado Pago": [
+  [
+   "mercado pago",
+   null
+  ],
+  [
+   "mercadopago",
+   null
+  ]
+ ],
+ "PayNearMe": [
+  [
+   "paynearme",
+   null
+  ]
+ ],
+ "Toss Payments": [
+  [
+   "toss payments",
+   null
+  ],
+  [
+   "tosspayments",
+   null
+  ]
+ ],
+ "WePay": [
+  [
+   "wepay",
+   null
+  ]
+ ],
+ "BTCPay Server": [
+  [
+   "btcpay server",
+   null
+  ],
+  [
+   "btcpay",
+   null
+  ]
+ ],
+ "Dwolla": [
+  [
+   "dwolla",
+   null
+  ]
+ ],
+ "Mastercard Payment Gateway Services": [
+  [
+   "mpgs",
+   null
+  ],
+  [
+   "mastercard payment gateway services",
+   null
+  ],
+  [
+   "migs",
+   "payment"
+  ]
+ ],
+ "Hyperwallet": [
+  [
+   "hyperwallet",
+   null
+  ]
+ ],
+ "GoCardless": [
+  [
+   "gocardless",
+   null
+  ]
+ ],
+ "Diners Club International": [
+  [
+   "diners club",
+   null
+  ]
+ ],
+ "Visa": [
+  [
+   "visanet",
+   null
+  ],
+  [
+   "visa",
+   "mastercard"
+  ],
+  [
+   "visa inc",
+   null
+  ]
+ ],
+ "PhonePe": [
+  [
+   "phonepe",
+   null
+  ]
+ ],
+ "GCash": [
+  [
+   "gcash",
+   null
+  ]
+ ],
+ "Mastercard": [
+  [
+   "mastercard",
+   null
+  ],
+  [
+   "banknet",
+   "mastercard"
+  ]
+ ],
+ "Authorize.Net": [
+  [
+   "authorize.net",
+   null
+  ],
+  [
+   "authorizedotnet",
+   null
+  ]
+ ],
+ "PayPal": [
+  [
+   "paypal",
+   null
+  ],
+  [
+   "payflow",
+   null
+  ]
+ ],
+ "Getnet": [
+  [
+   "getnet",
+   null
+  ]
+ ],
+ "First Data": [
+  [
+   "first data",
+   "payment"
+  ],
+  [
+   "firstdata",
+   "payment"
+  ]
+ ],
+ "Kushki": [
+  [
+   "kushki",
+   null
+  ]
+ ],
+ "Citrus Pay": [
+  [
+   "citrus pay",
+   null
+  ],
+  [
+   "citruspay",
+   null
+  ]
+ ],
+ "PayU": [
+  [
+   "payu",
+   null
+  ]
+ ],
+ "Thunes": [
+  [
+   "thunes",
+   null
+  ]
+ ],
+ "SWIFT": [
+  [
+   "swift",
+   "bank"
+  ],
+  [
+   "swift",
+   "payments"
+  ],
+  [
+   "society for worldwide interbank financial telecommunication",
+   null
+  ]
+ ],
+ "Komoju": [
+  [
+   "komoju",
+   null
+  ]
+ ],
+ "Amazon Pay": [
+  [
+   "amazon pay",
+   null
+  ]
+ ],
+ "AsiaPay": [
+  [
+   "asiapay",
+   null
+  ]
+ ],
+ "Easypaisa": [
+  [
+   "easypaisa",
+   null
+  ]
+ ],
+ "hawala": [
+  [
+   "hawala",
+   null
+  ]
+ ],
+ "Google Checkout": [
+  [
+   "google checkout",
+   null
+  ]
+ ],
+ "Saferpay": [
+  [
+   "saferpay",
+   null
+  ]
+ ],
+ "Klarna": [
+  [
+   "klarna",
+   null
+  ]
+ ],
+ "ECPay": [
+  [
+   "ecpay",
+   null
+  ]
+ ],
+ "Ogone": [
+  [
+   "ogone",
+   null
+  ],
+  [
+   "ingenico epayments",
+   null
+  ]
+ ],
+ "MintChip": [
+  [
+   "mintchip",
+   null
+  ]
+ ],
+ "Paystation": [
+  [
+   "paystation",
+   "payment"
+  ]
+ ],
+ "NYCE": [
+  [
+   "nyce",
+   "network"
+  ]
+ ],
+ "Banred": [
+  [
+   "banred",
+   "uruguay"
+  ]
+ ],
+ "GlobalCollect": [
+  [
+   "globalcollect",
+   null
+  ]
+ ],
+ "Decidir": [
+  [
+   "decidir",
+   "payment"
+  ]
+ ],
+ "DIBS": [
+  [
+   "dibs",
+   "payment"
+  ]
+ ],
+ "BidPay": [
+  [
+   "bidpay",
+   null
+  ]
+ ],
+ "DataCash": [
+  [
+   "datacash",
+   null
+  ]
+ ],
+ "ATM Bersama": [
+  [
+   "atm bersama",
+   null
+  ]
+ ],
+ "Chip Authentication Program": [
+  [
+   "chip authentication program",
+   null
+  ],
+  [
+   "cap",
+   "emv"
+  ]
+ ],
+ "JetPay": [
+  [
+   "jetpay",
+   null
+  ]
+ ],
+ "TIPS": [
+  [
+   "target instant payment settlement",
+   null
+  ],
+  [
+   "tips",
+   "instant"
+  ]
+ ],
+ "BEFTN": [
+  [
+   "beftn",
+   null
+  ]
+ ],
+ "Altyn Asyr": [
+  [
+   "altyn asyr",
+   null
+  ]
+ ],
+ "iVeri": [
+  [
+   "iveri",
+   null
+  ]
+ ],
+ "Ukash": [
+  [
+   "ukash",
+   null
+  ]
+ ],
+ "CyberCash": [
+  [
+   "cybercash",
+   null
+  ]
+ ],
+ "Borgun": [
+  [
+   "borgun",
+   null
+  ]
+ ],
+ "PayEx": [
+  [
+   "payex",
+   null
+  ]
+ ],
+ "NACH": [
+  [
+   "nach",
+   "npci"
+  ],
+  [
+   "national automated clearing house",
+   null
+  ]
+ ],
+ "AfriGO": [
+  [
+   "afrigo",
+   null
+  ]
+ ],
+ "SecurionPay": [
+  [
+   "securionpay",
+   null
+  ]
+ ],
+ "LinkPoint": [
+  [
+   "linkpoint",
+   null
+  ]
+ ],
+ "IXOPAY": [
+  [
+   "ixopay",
+   null
+  ]
+ ],
+ "MegaLink": [
+  [
+   "megalink",
+   "payment"
+  ]
+ ],
+ "iTransact": [
+  [
+   "itransact",
+   null
+  ]
+ ],
+ "CardStream": [
+  [
+   "cardstream",
+   null
+  ]
+ ],
+ "Flooz.com": [
+  [
+   "flooz",
+   null
+  ]
+ ],
+ "Pagar.me": [
+  [
+   "pagar.me",
+   null
+  ],
+  [
+   "pagarme",
+   null
+  ]
+ ],
+ "Vanco": [
+  [
+   "vanco",
+   "payments"
+  ]
+ ],
+ "STAR": [
+  [
+   "star network",
+   "atm"
+  ]
+ ],
+ "SFMS": [
+  [
+   "sfms",
+   null
+  ]
+ ],
+ "Billpoint": [
+  [
+   "billpoint",
+   "ebay"
+  ]
+ ],
+ "Telpay": [
+  [
+   "telpay",
+   null
+  ]
+ ],
+ "QRIS": [
+  [
+   "qris",
+   null
+  ]
+ ],
+ "Revolution Money": [
+  [
+   "revolution money",
+   null
+  ]
+ ],
+ "BitPass": [
+  [
+   "bitpass",
+   null
+  ]
+ ],
+ "Quick Wertkarte": [
+  [
+   "quick wertkarte",
+   null
+  ]
+ ],
+ "Wave Money": [
+  [
+   "wave money",
+   null
+  ]
+ ],
+ "1Link": [
+  [
+   "1link",
+   null
+  ]
+ ],
+ "Omise": [
+  [
+   "omise",
+   null
+  ]
+ ],
+ "Wompi": [
+  [
+   "wompi",
+   null
+  ]
+ ],
+ "FinTS": [
+  [
+   "fints",
+   null
+  ],
+  [
+   "hbci",
+   null
+  ]
+ ],
+ "K-CASH": [
+  [
+   "k-cash",
+   null
+  ]
+ ],
+ "BharatQR": [
+  [
+   "bharatqr",
+   null
+  ]
+ ],
+ "SecurePay": [
+  [
+   "securepay",
+   null
+  ]
+ ],
+ "Mondex": [
+  [
+   "mondex",
+   null
+  ]
+ ],
+ "POLi Payments": [
+  [
+   "poli payments",
+   null
+  ],
+  [
+   "poli",
+   "payment"
+  ]
+ ],
+ "Orbital": [
+  [
+   "orbital",
+   "paymentech"
+  ],
+  [
+   "orbital gateway",
+   "chase"
+  ]
+ ],
+ "Culqi": [
+  [
+   "culqi",
+   null
+  ]
+ ],
+ "Multicaixa": [
+  [
+   "multicaixa",
+   null
+  ]
+ ],
+ "E-gold": [
+  [
+   "e-gold",
+   null
+  ]
+ ],
+ "Masterpass": [
+  [
+   "masterpass",
+   null
+  ]
+ ],
+ "Visa Cash": [
+  [
+   "visa cash",
+   null
+  ]
+ ],
+ "Telr": [
+  [
+   "telr",
+   null
+  ]
+ ],
+ "PSiGate": [
+  [
+   "psigate",
+   null
+  ]
+ ],
+ "Popmoney": [
+  [
+   "popmoney",
+   null
+  ]
+ ],
+ "PayPak": [
+  [
+   "paypak",
+   null
+  ]
+ ],
+ "Telebirr": [
+  [
+   "telebirr",
+   null
+  ]
+ ],
+ "Moneo": [
+  [
+   "moneo",
+   "payment"
+  ]
+ ],
+ "E-Bullion": [
+  [
+   "e-bullion",
+   null
+  ]
+ ],
+ "Jaywan": [
+  [
+   "jaywan",
+   null
+  ]
+ ],
+ "Openpay": [
+  [
+   "openpay",
+   "payment"
+  ]
+ ],
+ "SADAD": [
+  [
+   "sadad",
+   "payment"
+  ]
+ ],
+ "Meeza": [
+  [
+   "meeza",
+   null
+  ]
+ ],
+ "Redbanc": [
+  [
+   "redbanc",
+   null
+  ]
+ ],
+ "Plus": [
+  [
+   "plus network",
+   "atm"
+  ]
+ ],
+ "Shetab": [
+  [
+   "shetab",
+   null
+  ]
+ ],
+ "STET-CORE": [
+  [
+   "stet-core",
+   null
+  ],
+  [
+   "stet",
+   "sepa"
+  ]
+ ],
+ "Merchant Warrior": [
+  [
+   "merchant warrior",
+   "payment"
+  ]
+ ],
+ "Flo2Cash": [
+  [
+   "flo2cash",
+   null
+  ]
+ ],
+ "iATS Payments": [
+  [
+   "iats payments",
+   null
+  ]
+ ],
+ "YooMoney": [
+  [
+   "yoomoney",
+   null
+  ],
+  [
+   "yandex money",
+   null
+  ]
+ ],
+ "FreedomPay": [
+  [
+   "freedompay",
+   null
+  ]
+ ],
+ "Cheque Truncation System": [
+  [
+   "cheque truncation system",
+   null
+  ],
+  [
+   "cts",
+   "cheque"
+  ]
+ ],
+ "Mojaloop": [
+  [
+   "mojaloop",
+   null
+  ]
+ ],
+ "Netaxept": [
+  [
+   "netaxept",
+   null
+  ]
+ ],
+ "PayTrace": [
+  [
+   "paytrace",
+   null
+  ]
+ ],
+ "Trust Commerce": [
+  [
+   "trustcommerce",
+   null
+  ],
+  [
+   "trust commerce",
+   null
+  ]
+ ],
+ "Mundipagg": [
+  [
+   "mundipagg",
+   null
+  ]
+ ],
+ "Softcard": [
+  [
+   "softcard",
+   null
+  ]
+ ],
+ "Large Value Transfer System": [
+  [
+   "large value transfer system",
+   null
+  ],
+  [
+   "lvts",
+   null
+  ]
+ ],
+ "ATH": [
+  [
+   "ath",
+   "puerto"
+  ]
+ ],
+ "MEPS+": [
+  [
+   "meps+",
+   null
+  ],
+  [
+   "meps",
+   "singapore"
+  ]
+ ],
+ "PRIMA": [
+  [
+   "prima",
+   "atm"
+  ]
+ ],
+ "GNU Taler": [
+  [
+   "gnu taler",
+   null
+  ],
+  [
+   "taler",
+   "payment"
+  ]
+ ],
+ "Cardknox": [
+  [
+   "cardknox",
+   null
+  ]
+ ],
+ "Bharat Connect": [
+  [
+   "bharat connect",
+   null
+  ],
+  [
+   "bbps",
+   null
+  ]
+ ],
+ "Pingit": [
+  [
+   "pingit",
+   null
+  ]
+ ],
+ "BPoint": [
+  [
+   "bpoint",
+   null
+  ]
+ ],
+ "PayWay": [
+  [
+   "payway",
+   "payment"
+  ]
+ ],
+ "Fat Zebra": [
+  [
+   "fat zebra",
+   null
+  ]
+ ],
+ "NAB Transact": [
+  [
+   "nab transact",
+   null
+  ]
+ ],
+ "Clearhaus": [
+  [
+   "clearhaus",
+   null
+  ]
+ ],
+ "Qvalent": [
+  [
+   "qvalent",
+   null
+  ]
+ ],
+ "Credorax": [
+  [
+   "credorax",
+   null
+  ],
+  [
+   "finaro",
+   null
+  ]
+ ],
+ "SPFS": [
+  [
+   "spfs",
+   "bank"
+  ]
+ ],
+ "Banelco": [
+  [
+   "banelco",
+   null
+  ]
+ ],
+ "National Financial Switch": [
+  [
+   "national financial switch",
+   null
+  ],
+  [
+   "nfs",
+   "npci"
+  ]
+ ],
+ "Peppercoin": [
+  [
+   "peppercoin",
+   null
+  ]
+ ],
+ "C2it": [
+  [
+   "c2it",
+   "citibank"
+  ]
+ ],
+ "Beenz.com": [
+  [
+   "beenz",
+   null
+  ]
+ ],
+ "BridgePay": [
+  [
+   "bridgepay",
+   null
+  ]
+ ],
+ "Waon": [
+  [
+   "waon",
+   "emoney"
+  ]
+ ],
+ "PayJunction": [
+  [
+   "payjunction",
+   null
+  ]
+ ],
+ "Skipjack": [
+  [
+   "skipjack",
+   "payment"
+  ]
+ ],
+ "Plug'n Pay": [
+  [
+   "plugnpay",
+   null
+  ],
+  [
+   "plug'n pay",
+   null
+  ]
+ ],
+ "JETCO": [
+  [
+   "jetco",
+   null
+  ]
+ ],
+ "TransFirst": [
+  [
+   "transfirst",
+   null
+  ]
+ ],
+ "Paybox": [
+  [
+   "paybox",
+   "payment"
+  ]
+ ],
+ "Verve": [
+  [
+   "verve",
+   "card"
+  ]
+ ],
+ "Merchant e-Solutions": [
+  [
+   "merchant e-solutions",
+   null
+  ]
+ ],
+ "Eurocheque": [
+  [
+   "eurocheque",
+   null
+  ]
+ ],
+ "LankaPay": [
+  [
+   "lankapay",
+   null
+  ]
+ ],
+ "Edy": [
+  [
+   "rakuten edy",
+   null
+  ],
+  [
+   "edy",
+   "emoney"
+  ]
+ ],
+ "Realex Payments": [
+  [
+   "realex",
+   null
+  ],
+  [
+   "realex payments",
+   null
+  ]
+ ],
+ "ProPay": [
+  [
+   "propay",
+   null
+  ]
+ ],
+ "QuickPay": [
+  [
+   "quickpay",
+   "payment"
+  ]
+ ],
+ "Click to Pay": [
+  [
+   "click to pay",
+   null
+  ]
+ ],
+ "Hubtel": [
+  [
+   "hubtel",
+   null
+  ]
+ ],
+ "Merchant Customer Exchange": [
+  [
+   "currentc",
+   null
+  ],
+  [
+   "merchant customer exchange",
+   null
+  ],
+  [
+   "mcx",
+   "payment"
+  ]
+ ],
+ "QR Ph": [
+  [
+   "qr ph",
+   "payments"
+  ],
+  [
+   "qrph",
+   null
+  ]
+ ],
+ "Bankgiro": [
+  [
+   "bankgiro",
+   null
+  ],
+  [
+   "bankgirot",
+   null
+  ]
+ ],
+ "Authipay": [
+  [
+   "authipay",
+   null
+  ]
+ ],
+ "PayConex": [
+  [
+   "payconex",
+   null
+  ]
+ ],
+ "Spice Money": [
+  [
+   "spice money",
+   null
+  ]
+ ],
+ "FedNow": [
+  [
+   "fednow",
+   null
+  ]
+ ],
+ "BluePay": [
+  [
+   "bluepay",
+   null
+  ]
+ ],
+ "Bangla QR": [
+  [
+   "bangla qr",
+   null
+  ]
+ ],
+ "Axcess MS": [
+  [
+   "axcess ms",
+   null
+  ]
+ ],
+ "Bacs": [
+  [
+   "bacs",
+   "payment"
+  ],
+  [
+   "bacs payment schemes",
+   null
+  ]
+ ],
+ "Viaklix": [
+  [
+   "viaklix",
+   null
+  ]
+ ],
+ "Elavon": [
+  [
+   "elavon",
+   null
+  ]
+ ],
+ "Barclays ePDQ": [
+  [
+   "epdq",
+   null
+  ],
+  [
+   "barclays epdq",
+   null
+  ]
+ ],
+ "Be2bill": [
+  [
+   "be2bill",
+   null
+  ]
+ ],
+ "FedACH": [
+  [
+   "fedach",
+   null
+  ]
+ ],
+ "Mi-Pay": [
+  [
+   "mi-pay",
+   "mobile"
+  ],
+  [
+   "mipay",
+   "payment"
+  ]
+ ],
+ "PayMate": [
+  [
+   "paymate",
+   "payment"
+  ]
+ ],
+ "LevelUp": [
+  [
+   "levelup",
+   "payment"
+  ]
+ ],
+ "BPAY": [
+  [
+   "bpay",
+   null
+  ]
+ ],
+ "Universal Air Travel Plan": [
+  [
+   "uatp",
+   null
+  ],
+  [
+   "universal air travel plan",
+   null
+  ]
+ ],
+ "Billing and Settlement Plan": [
+  [
+   "billing and settlement plan",
+   null
+  ],
+  [
+   "bsp",
+   "iata"
+  ]
+ ],
+ "Webpay": [
+  [
+   "webpay",
+   "transbank"
+  ],
+  [
+   "webpay",
+   "payment"
+  ]
+ ],
+ "E-Dirham": [
+  [
+   "e-dirham",
+   null
+  ],
+  [
+   "edirham",
+   "uae"
+  ]
+ ],
+ "Zong": [
+  [
+   "zong",
+   "billing"
+  ]
+ ],
+ "PlacetoPay": [
+  [
+   "placetopay",
+   null
+  ]
+ ],
+ "Allpoint": [
+  [
+   "allpoint",
+   "atm"
+  ]
+ ],
+ "Remita": [
+  [
+   "remita",
+   "payment"
+  ]
+ ],
+ "hundi": [
+  [
+   "hundi",
+   "hawala"
+  ],
+  [
+   "hundi",
+   "money"
+  ]
+ ],
+ "Thai QR Payment": [
+  [
+   "thai qr payment",
+   null
+  ],
+  [
+   "thai qr",
+   null
+  ]
+ ],
+ "PayNow": [
+  [
+   "paynow",
+   "singapore"
+  ]
+ ],
+ "Vcash": [
+  [
+   "vcash",
+   "payment"
+  ]
+ ],
+ "Pulse": [
+  [
+   "pulse eft",
+   null
+  ],
+  [
+   "pulse",
+   "atm"
+  ]
+ ],
+ "Unified Settlement Information Space": [
+  [
+   "unified settlement information space",
+   null
+  ],
+  [
+   "erip",
+   "payment"
+  ]
+ ],
+ "TSYS": [
+  [
+   "tsys",
+   null
+  ]
+ ],
+ "Worldline": [
+  [
+   "worldline",
+   null
+  ],
+  [
+   "ingenico",
+   null
+  ]
+ ],
+ "Zolotaya Korona": [
+  [
+   "zolotaya korona",
+   null
+  ],
+  [
+   "golden crown",
+   "money"
+  ]
+ ],
+ "SoEasyPay": [
+  [
+   "soeasypay",
+   null
+  ]
+ ],
+ "Allied Wallet": [
+  [
+   "allied wallet",
+   null
+  ]
+ ],
+ "SumUp": [
+  [
+   "sumup",
+   null
+  ]
+ ],
+ "PayJustNow": [
+  [
+   "payjustnow",
+   null
+  ]
+ ],
+ "Banwire": [
+  [
+   "banwire",
+   null
+  ]
+ ],
+ "Token.io": [
+  [
+   "token.io",
+   null
+  ],
+  [
+   "tokenio",
+   "payments"
+  ]
+ ],
+ "Bizum": [
+  [
+   "bizum",
+   null
+  ]
+ ],
+ "EBANX": [
+  [
+   "ebanx",
+   null
+  ]
+ ],
+ "Optimal Payments": [
+  [
+   "optimal payments",
+   null
+  ]
+ ],
+ "NMI": [
+  [
+   "nmi",
+   "gateway"
+  ],
+  [
+   "network merchants",
+   null
+  ]
+ ],
+ "Balanced": [
+  [
+   "balanced payments",
+   null
+  ]
+ ],
+ "Nexi": [
+  [
+   "nexi",
+   "payments"
+  ],
+  [
+   "nexixpay",
+   null
+  ],
+  [
+   "xpay",
+   "nexi"
+  ]
+ ],
+ "MONEI": [
+  [
+   "monei",
+   "payments"
+  ]
+ ],
+ "Trustly": [
+  [
+   "trustly",
+   null
+  ]
+ ],
+ "Mollie": [
+  [
+   "mollie",
+   "payment"
+  ]
+ ],
+ "Paydiant": [
+  [
+   "paydiant",
+   null
+  ]
+ ],
+ "Sistema de Pagamentos em Moeda Local": [
+  [
+   "sistema de pagamentos em moeda local",
+   null
+  ],
+  [
+   "sml",
+   "brazil"
+  ]
+ ],
+ "dLocal": [
+  [
+   "dlocal",
+   null
+  ]
+ ],
+ "Pago Fácil": [
+  [
+   "pago fácil",
+   "payment"
+  ],
+  [
+   "pago facil",
+   "payment"
+  ]
+ ],
+ "Fiuu": [
+  [
+   "molpay",
+   null
+  ],
+  [
+   "razer merchant services",
+   null
+  ],
+  [
+   "fiuu",
+   "payment"
+  ]
+ ],
+ "EcoCash": [
+  [
+   "ecocash",
+   null
+  ]
+ ],
+ "Wizzit": [
+  [
+   "wizzit",
+   null
+  ]
+ ],
+ "Paysbuy": [
+  [
+   "paysbuy",
+   null
+  ]
+ ],
+ "National Unified USSD Platform": [
+  [
+   "national unified ussd platform",
+   null
+  ],
+  [
+   "nuup",
+   "ussd"
+  ]
+ ],
+ "CardConnect": [
+  [
+   "cardconnect",
+   null
+  ]
+ ],
+ "BancNet": [
+  [
+   "bancnet",
+   null
+  ]
+ ],
+ "PayGate": [
+  [
+   "paygate",
+   "payment"
+  ],
+  [
+   "pay gate xml",
+   null
+  ]
+ ],
+ "SUCRE": [
+  [
+   "sistema unitario de compensación regional",
+   null
+  ],
+  [
+   "sistema unitario de compensacion regional",
+   null
+  ],
+  [
+   "sucre",
+   "regional"
+  ]
+ ],
+ "InternetCash.com": [
+  [
+   "internetcash.com",
+   null
+  ],
+  [
+   "internetcash",
+   null
+  ]
+ ],
+ "Paym": [
+  [
+   "paym",
+   "payments"
+  ]
+ ],
+ "Vantiv": [
+  [
+   "vantiv",
+   null
+  ],
+  [
+   "litle",
+   "payments"
+  ]
+ ],
+ "Boku": [
+  [
+   "boku",
+   "billing"
+  ]
+ ],
+ "Payment Express": [
+  [
+   "windcave",
+   null
+  ],
+  [
+   "payment express",
+   "gateway"
+  ]
+ ],
+ "Nationlink": [
+  [
+   "nationlink",
+   null
+  ]
+ ],
+ "Heartland Payment Systems": [
+  [
+   "heartland payment systems",
+   null
+  ],
+  [
+   "global payments",
+   null
+  ],
+  [
+   "globalpay",
+   null
+  ]
+ ],
+ "Cenpos": [
+  [
+   "cenpos",
+   null
+  ]
+ ],
+ "Merchantware": [
+  [
+   "merchantware",
+   null
+  ]
+ ],
+ "GreenZap": [
+  [
+   "greenzap",
+   null
+  ]
+ ],
+ "Xendit": [
+  [
+   "xendit",
+   null
+  ]
+ ],
+ "SUM": [
+  [
+   "sum",
+   "atm"
+  ]
+ ],
+ "Carta Worldwide": [
+  [
+   "carta worldwide",
+   null
+  ]
+ ],
+ "Moneris": [
+  [
+   "moneris",
+   null
+  ]
+ ],
+ "Creditcall": [
+  [
+   "creditcall",
+   null
+  ]
+ ],
+ "Amazon Payment Services": [
+  [
+   "amazon payment services",
+   null
+  ],
+  [
+   "payment_aps",
+   null
+  ]
+ ],
+ "Payanywhere": [
+  [
+   "payanywhere",
+   null
+  ]
+ ],
+ "CashToCode": [
+  [
+   "cashtocode",
+   null
+  ]
+ ],
+ "BASE24": [
+  [
+   "base24",
+   null
+  ]
+ ],
+ "Upay": [
+  [
+   "upay",
+   "bangladesh"
+  ],
+  [
+   "upay",
+   "payment"
+  ]
+ ],
+ "IATA Pay": [
+  [
+   "iata pay",
+   null
+  ]
+ ],
+ "Fiserv": [
+  [
+   "fiserv",
+   null
+  ],
+  [
+   "fiservcommercehub",
+   null
+  ]
+ ],
+ "Redsys": [
+  [
+   "redsys",
+   null
+  ]
+ ],
+ "CHIPS": [
+  [
+   "clearing house interbank payments system",
+   null
+  ],
+  [
+   "chips",
+   "fedwire"
+  ]
+ ],
+ "Clover Network": [
+  [
+   "clover network",
+   null
+  ],
+  [
+   "clover",
+   "pos"
+  ]
+ ],
+ "MaxiPago": [
+  [
+   "maxipago",
+   null
+  ]
+ ],
+ "PayCash": [
+  [
+   "paycash",
+   "payment"
+  ]
+ ],
+ "Forte": [
+  [
+   "forte",
+   "payments"
+  ]
+ ],
+ "Mozido": [
+  [
+   "mozido",
+   null
+  ]
+ ],
+ "GoPay": [
+  [
+   "gopay",
+   "payment"
+  ]
+ ],
+ "CHAPS": [
+  [
+   "chaps",
+   "payment"
+  ],
+  [
+   "clearing house automated transfer system",
+   null
+  ]
+ ],
+ "Paymentez": [
+  [
+   "paymentez",
+   null
+  ]
+ ],
+ "Nuvei": [
+  [
+   "nuvei",
+   null
+  ],
+  [
+   "safecharge",
+   null
+  ]
+ ],
+ "MoneyPass": [
+  [
+   "moneypass",
+   null
+  ]
+ ],
+ "Wirecard": [
+  [
+   "wirecard",
+   null
+  ]
+ ],
+ "Belkart": [
+  [
+   "belkart",
+   null
+  ]
+ ],
+ "CIPS": [
+  [
+   "cross-border interbank payment system",
+   null
+  ],
+  [
+   "cips",
+   "renminbi"
+  ]
+ ],
+ "WebMoney": [
+  [
+   "webmoney",
+   null
+  ],
+  [
+   "wmz",
+   "webmoney"
+  ]
+ ],
+ "Lingnan Pass": [
+  [
+   "lingnan pass",
+   null
+  ]
+ ],
+ "Shift4": [
+  [
+   "shift4",
+   null
+  ]
+ ],
+ "Orange Money": [
+  [
+   "orange money",
+   null
+  ]
+ ],
+ "Simpay": [
+  [
+   "simpay",
+   "payment"
+  ]
+ ],
+ "Banco24Horas": [
+  [
+   "banco24horas",
+   null
+  ],
+  [
+   "banco 24 horas",
+   null
+  ]
+ ],
+ "CashU": [
+  [
+   "cashu",
+   null
+  ]
+ ],
+ "Fedwire": [
+  [
+   "fedwire",
+   null
+  ]
+ ],
+ "Boleto": [
+  [
+   "boleto bancario",
+   null
+  ],
+  [
+   "boleto bancário",
+   null
+  ],
+  [
+   "boleto",
+   "payment"
+  ]
+ ],
+ "Payconiq": [
+  [
+   "payconiq",
+   null
+  ]
+ ],
+ "ASEAN Integrated QR Code Payment System": [
+  [
+   "asean integrated qr code payment system",
+   null
+  ],
+  [
+   "asean qr code",
+   null
+  ]
+ ],
+ "LankaQR": [
+  [
+   "lankaqr",
+   null
+  ],
+  [
+   "lanka qr",
+   null
+  ]
+ ],
+ "FacilitaPay": [
+  [
+   "facilitapay",
+   null
+  ]
+ ],
+ "ECOMMPAY": [
+  [
+   "ecommpay",
+   null
+  ]
+ ],
+ "Sham Cash": [
+  [
+   "sham cash",
+   null
+  ]
+ ],
+ "Rapyd": [
+  [
+   "rapyd",
+   null
+  ]
+ ],
+ "NEFT": [
+  [
+   "neft",
+   null
+  ],
+  [
+   "national electronic funds transfer",
+   null
+  ]
+ ],
+ "Neteller": [
+  [
+   "neteller",
+   null
+  ]
+ ],
+ "Multibanco": [
+  [
+   "multibanco",
+   null
+  ]
+ ],
+ "Paymentwall": [
+  [
+   "paymentwall",
+   null
+  ]
+ ],
+ "Nagad": [
+  [
+   "nagad",
+   "bangladesh"
+  ],
+  [
+   "nagad",
+   "payment"
+  ]
+ ],
+ "EZ-Link": [
+  [
+   "ez-link",
+   "card"
+  ],
+  [
+   "ezlink",
+   "card"
+  ]
+ ],
+ "Naver Pay": [
+  [
+   "naver pay",
+   null
+  ],
+  [
+   "naverpay",
+   null
+  ]
+ ],
+ "LG Pay": [
+  [
+   "lg pay",
+   null
+  ]
+ ],
+ "Unistream": [
+  [
+   "unistream",
+   null
+  ]
+ ],
+ "Bancontact": [
+  [
+   "bancontact",
+   null
+  ]
+ ],
+ "Hyperswitch": [
+  [
+   "hyperswitch",
+   null
+  ]
+ ],
+ "PayPoint": [
+  [
+   "paypoint",
+   null
+  ]
+ ],
+ "SET": [
+  [
+   "secure electronic transaction",
+   null
+  ],
+  [
+   "set",
+   "visa"
+  ],
+  [
+   "set",
+   "mastercard"
+  ]
+ ],
+ "Microsoft Pay": [
+  [
+   "microsoft pay",
+   null
+  ],
+  [
+   "windows pay",
+   null
+  ]
+ ],
+ "Kakao Pay": [
+  [
+   "kakao pay",
+   null
+  ],
+  [
+   "kakaopay",
+   null
+  ]
+ ],
+ "New Payments Platform": [
+  [
+   "new payments platform",
+   null
+  ],
+  [
+   "npp",
+   "payment"
+  ]
+ ],
+ "PayMe": [
+  [
+   "payme",
+   "hsbc"
+  ],
+  [
+   "payme",
+   "payment"
+  ]
+ ],
+ "Qiwi": [
+  [
+   "qiwi",
+   null
+  ]
+ ],
+ "BillDesk": [
+  [
+   "billdesk",
+   null
+  ]
+ ],
+ "PagSeguro": [
+  [
+   "pagseguro",
+   null
+  ]
+ ],
+ "Girocard": [
+  [
+   "girocard",
+   null
+  ],
+  [
+   "ec-karte",
+   null
+  ],
+  [
+   "ec card",
+   "payment"
+  ]
+ ],
+ "TARGET2": [
+  [
+   "target2",
+   null
+  ],
+  [
+   "target services",
+   "ecb"
+  ]
+ ],
+ "Freecharge": [
+  [
+   "freecharge",
+   null
+  ]
+ ],
+ "Liberty Reserve": [
+  [
+   "liberty reserve",
+   null
+  ]
+ ],
+ "Link": [
+  [
+   "link",
+   "atm"
+  ],
+  [
+   "link",
+   "interbank"
+  ]
+ ],
+ "IMPS": [
+  [
+   "imps",
+   "payment"
+  ],
+  [
+   "immediate payment service",
+   null
+  ]
+ ],
+ "iDEAL": [
+  [
+   "ideal",
+   "payment"
+  ],
+  [
+   "ideal",
+   "ing"
+  ],
+  [
+   "ideal",
+   "dutch"
+  ]
+ ],
+ "GrabPay": [
+  [
+   "grabpay",
+   null
+  ]
+ ],
+ "Interledger": [
+  [
+   "interledger",
+   null
+  ],
+  [
+   "ilp",
+   "interledger"
+  ]
+ ],
+ "Bancomat": [
+  [
+   "bancomat",
+   null
+  ]
+ ],
+ "Yape": [
+  [
+   "yape",
+   "payment"
+  ],
+  [
+   "yape",
+   "peru"
+  ],
+  [
+   "yape",
+   "bcp"
+  ]
+ ],
+ "PAPSS": [
+  [
+   "papss",
+   null
+  ],
+  [
+   "pan-african payment and settlement system",
+   null
+  ]
+ ],
+ "Giropay": [
+  [
+   "giropay",
+   null
+  ]
+ ],
+ "Osaifu-Keitai": [
+  [
+   "osaifu-keitai",
+   null
+  ],
+  [
+   "osaifu keitai",
+   null
+  ],
+  [
+   "felica",
+   "wallet"
+  ]
+ ],
+ "WorldRemit": [
+  [
+   "worldremit",
+   null
+  ]
+ ],
+ "SberPay": [
+  [
+   "sberpay",
+   null
+  ]
+ ],
+ "Speedpass": [
+  [
+   "speedpass",
+   "exxonmobil"
+  ],
+  [
+   "speedpass",
+   "payment"
+  ]
+ ],
+ "Raast": [
+  [
+   "raast",
+   "payment"
+  ],
+  [
+   "raast",
+   "pakistan"
+  ]
+ ],
+ "Paidy": [
+  [
+   "paidy",
+   null
+  ]
+ ],
+ "Touch 'n Go eWallet": [
+  [
+   "touch n go",
+   "ewallet"
+  ],
+  [
+   "tng ewallet",
+   null
+  ],
+  [
+   "touch 'n go",
+   null
+  ]
+ ],
+ "2C2P": [
+  [
+   "2c2p",
+   null
+  ]
+ ],
+ "Zettle": [
+  [
+   "zettle",
+   null
+  ],
+  [
+   "izettle",
+   null
+  ]
+ ],
+ "Remitly": [
+  [
+   "remitly",
+   null
+  ]
+ ],
+ "Faster Payments": [
+  [
+   "faster payments",
+   null
+  ],
+  [
+   "faster payment system",
+   null
+  ]
+ ],
+ "Zimswitch": [
+  [
+   "zimswitch",
+   null
+  ]
+ ]
+}

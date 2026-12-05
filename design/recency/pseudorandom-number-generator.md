@@ -10,7 +10,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (3)
 
-- **RC4** (Memory leak today) — hn "arcfour": 20 in the two years to 2024-12, 533 since (359 of them in the last 12 months), by 2 people before and 6 since in 310 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
+- **RC4** (Null pointer exception today) — hn "arcfour": 20 in the two years to 2024-12, 533 since (359 of them in the last 12 months), by 2 people before and 6 since in 310 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **xorshift** (Null pointer exception today) — hn "xorshift": 13 in the two years to 2024-12, 44 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Xorshift*** (Heisenbug today) — hn "xorshift*": 13 in the two years to 2024-12, 44 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 

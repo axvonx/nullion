@@ -1,5 +1,5 @@
 {
- "Compact disc": {
+ "compact disc": {
   "score": 5.98,
   "confidence": 0.74
  },
@@ -39,7 +39,7 @@
   "score": 1.53,
   "confidence": 0.68
  },
- "Floppy disk": {
+ "floppy disk": {
   "score": 4.81,
   "confidence": 0.34
  },
@@ -352,6 +352,14 @@
   "confidence": 0.74
  },
  "Quick Disk": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Stacked Volumetric Optical Disc": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "CD-ROM XA": {
   "score": 0.62,
   "confidence": 0.7
  }

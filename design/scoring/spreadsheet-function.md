@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 17 (10%) | 17 | 0 |
 | npe | 55 (33%) | 55 | 0 |
-| leak | 8 (5%) | 12 | 0 |
+| leak | 8 (5%) | 8 | 0 |
 | race | 1 (1%) | 1 | 0 |
-| heisenbug | 87 (52%) | 83 | 0 |
+| heisenbug | 87 (52%) | 87 | 0 |
 
-Same tier as today: 164/168 (98%).
+Same tier as today: 168/168 (100%).
 
 ## Off-by-one (17)
 
@@ -30,6 +30,6 @@ UNICHAR 1.5 [0c 29q 0f 0s]
 
 ## Heisenbug (87)
 
-ADDRESS 2.0 [0c 0q 0f 0s], FREQUENCY 2.0 [0c 0q 0f 0s], FLOOR.MATH 1.9 [0c 0q 0f 0s], IFNA 1.9 [0c 0q 0f 0s], RATE 1.9 [0c 0q 1f 0s], CEILING.MATH 1.9 [0c 0q 0f 0s], IMPORTRANGE 1.9 [0c 0q 0f 0s], DEC2BIN 1.9 [0c 0q 1f 0s], IRR 1.9 [0c 0q 0f 0s], SEQUENCE 1.9 [0c 0q 0f 0s], DEC2HEX 1.8 [0c 0q 1f 0s], NORMDIST 1.8 [0c 0q 0f 0s], EXACT 1.8 [0c 0q 0f 0s], QUOTIENT 1.8 [0c 0q 0f 0s], ISFORMULA 1.8 [0c 0q 0f 0s], TREND 1.8 [0c 0q 2f 0s], XMATCH 1.8 [0c 0q 0f 0s], GROUPBY 1.7 [0c 0q 0f 0s], BIN2DEC 1.7 [0c 0q 1f 0s], SHEET 1.7 [0c 0q 1f 0s], TIMEVALUE 1.7 [0c 0q 0f 0s], INTERCEPT 1.7 [0c 0q 2f 0s], PERCENTILE.INC 1.6 [0c 0q 0f 0s], HEX2DEC 1.6 [0c 0q 2f 0s], LAMBDA 1.6 [0c 0q 2f 0s], ROMAN 1.6 [0c 0q 0f 0s], COVAR 1.6 [0c 0q 0f 0s], T.DIST 1.5 [0c 0q 0f 0s], LINEST 1.5 [0c 0q 0f 0s], IMAGINARY 1.5 [0c 0q 4f 0s], PERCENTRANK 1.5 [0c 0q 0f 0s], IPMT 1.4 [0c 0q 1f 0s], RANDARRAY 1.4 [0c 0q 0f 0s], MMULT 1.4 [0c 0q 0f 0s], MINIFS 1.4 [0c 0q 0f 0s], REPT 1.4 [0c 0q 2f 0s], NORMSDIST 1.4 [0c 0q 0f 0s], XNPV 1.4 [0c 0q 0f 0s], NORMINV 1.4 [0c 0q 0f 0s], DSUM 1.4 [0c 0q 0f 0s], SCAN 1.4 [0c 0q 0f 0s], WORKDAY.INTL 1.3 [0c 0q 0f 0s], YEARFRAC 1.3 [0c 0q 0f 0s], CEILING.PRECISE 1.3 [0c 0q 0f 0s], OCT2DEC 1.3 [0c 0q 0f 0s], DMIN 1.3 [0c 0q 0f 0s], DMAX 1.2 [0c 0q 0f 0s], PPMT 1.2 [0c 0q 0f 0s], IMPRODUCT 1.2 [0c 0q 0f 0s], NORMSINV 1.2 [0c 0q 0f 0s], ISREF 1.1 [0c 0q 0f 0s], DAYS360 1.1 [0c 0q 0f 0s], NUMBERVALUE 1.1 [0c 0q 0f 0s], FLOOR.PRECISE 1.1 [0c 0q 0f 0s], CHOOSECOLS 1.1 [0c 0q 0f 0s], DAVERAGE 1.1 [0c 0q 0f 0s], STANDARDIZE 1.1 [0c 0q 0f 0s], MDETERM 1.1 [0c 0q 0f 0s], COMPLEX 1.1 [0c 0q 0f 0s], MIRR 1.1 [0c 0q 0f 0s] ...
+ADDRESS 2.0 [0c 0q 0f 0s], FREQUENCY 2.0 [0c 0q 0f 0s], FLOOR.MATH 1.9 [0c 0q 0f 0s], IFNA 1.9 [0c 0q 0f 0s], RATE 1.9 [0c 0q 1f 0s], CEILING.MATH 1.9 [0c 0q 0f 0s], DEC2BIN 1.9 [0c 0q 1f 0s], IRR 1.9 [0c 0q 0f 0s], IMPORTRANGE 1.9 [0c 0q 0f 0s], SEQUENCE 1.9 [0c 0q 0f 0s], DEC2HEX 1.8 [0c 0q 1f 0s], NORMDIST 1.8 [0c 0q 0f 0s], EXACT 1.8 [0c 0q 0f 0s], QUOTIENT 1.8 [0c 0q 0f 0s], ISFORMULA 1.8 [0c 0q 0f 0s], TREND 1.8 [0c 0q 2f 0s], XMATCH 1.8 [0c 0q 0f 0s], BIN2DEC 1.7 [0c 0q 1f 0s], SHEET 1.7 [0c 0q 1f 0s], GROUPBY 1.7 [0c 0q 0f 0s], TIMEVALUE 1.7 [0c 0q 0f 0s], INTERCEPT 1.7 [0c 0q 2f 0s], PERCENTILE.INC 1.6 [0c 0q 0f 0s], HEX2DEC 1.6 [0c 0q 2f 0s], LAMBDA 1.6 [0c 0q 2f 0s], ROMAN 1.6 [0c 0q 0f 0s], COVAR 1.6 [0c 0q 0f 0s], T.DIST 1.5 [0c 0q 0f 0s], LINEST 1.5 [0c 0q 0f 0s], IMAGINARY 1.5 [0c 0q 4f 0s], PERCENTRANK 1.5 [0c 0q 0f 0s], IPMT 1.4 [0c 0q 1f 0s], RANDARRAY 1.4 [0c 0q 0f 0s], MMULT 1.4 [0c 0q 0f 0s], MINIFS 1.4 [0c 0q 0f 0s], REPT 1.4 [0c 0q 2f 0s], NORMSDIST 1.4 [0c 0q 0f 0s], XNPV 1.4 [0c 0q 0f 0s], NORMINV 1.4 [0c 0q 0f 0s], DSUM 1.4 [0c 0q 0f 0s], SCAN 1.4 [0c 0q 0f 0s], WORKDAY.INTL 1.3 [0c 0q 0f 0s], YEARFRAC 1.3 [0c 0q 0f 0s], CEILING.PRECISE 1.3 [0c 0q 0f 0s], OCT2DEC 1.3 [0c 0q 0f 0s], DMIN 1.3 [0c 0q 0f 0s], DMAX 1.2 [0c 0q 0f 0s], PPMT 1.2 [0c 0q 0f 0s], IMPRODUCT 1.2 [0c 0q 0f 0s], NORMSINV 1.2 [0c 0q 0f 0s], ISREF 1.1 [0c 0q 0f 0s], DAYS360 1.1 [0c 0q 0f 0s], NUMBERVALUE 1.1 [0c 0q 0f 0s], FLOOR.PRECISE 1.1 [0c 0q 0f 0s], CHOOSECOLS 1.1 [0c 0q 0f 0s], DAVERAGE 1.1 [0c 0q 0f 0s], STANDARDIZE 1.1 [0c 0q 0f 0s], MDETERM 1.1 [0c 0q 0f 0s], COMPLEX 1.1 [0c 0q 0f 0s], MIRR 1.1 [0c 0q 0f 0s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

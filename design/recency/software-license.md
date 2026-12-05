@@ -16,11 +16,11 @@
 - **JSON** (Memory leak today) — hn "json + license": 147 in the two years to 2024-12, 416 since (280 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **LOOP** (Heisenbug today) — hn "loop + license": 111 in the two years to 2024-12, 278 since (192 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **MIT** (Off-by-one today) — hn "mit licensed": 662 in the two years to 2024-12, 1,959 since (1,363 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Zed** (Race condition today) — hn "zed + license": 22 in the two years to 2024-12, 74 since (36 of them in the last 12 months), by 21 people before and 66 since in 40 threads (a context query, and Wikipedia does not agree)
+- **Zed** (Heisenbug today) — hn "zed + license": 22 in the two years to 2024-12, 74 since (36 of them in the last 12 months), by 21 people before and 66 since in 40 threads (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (3)
 
-- **Nunit** (Memory leak today) — wiki NUnit: 378 -> 93 readers a month
+- **NUnit** (Memory leak today) — wiki NUnit: 378 -> 93 readers a month
 - **Python Software Foundation License** (Heisenbug today) — wiki Python_Software_Foundation_License: 1,601 -> 425 readers a month
 - **Business Source License** (Heisenbug today) — hn "busl + license": 122 -> 47
 

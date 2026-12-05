@@ -1,5 +1,5 @@
 {
- "Epoll\tepoll": {
+ "epoll\tepoll": {
   "title": "epoll",
   "verdict": "own",
   "about": "Linux epoll I/O readiness notification API",
@@ -35,19 +35,19 @@
   "about": "JFFS2 flash file system",
   "answer": "JFFS2 (CONFIG_JFFS2_FS)"
  },
- "Futex\tfutex": {
+ "futex\tfutex": {
   "title": "futex",
   "verdict": "own",
   "about": "Fast userspace mutex kernel locking primitive",
   "answer": "Futex (CONFIG_FUTEX)"
  },
- "Bcache\tbcache": {
+ "bcache\tbcache": {
   "title": "bcache",
   "verdict": "own",
   "about": "Linux kernel block layer cache",
   "answer": "Bcache (CONFIG_BCACHE)"
  },
- "Lockdown\tlockdown": {
+ "lockdown\tlockdown": {
   "title": "lockdown",
   "verdict": "namesake",
   "about": "Generic lockdown: restricting access or locking down systems",

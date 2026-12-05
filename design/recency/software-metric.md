@@ -1,6 +1,6 @@
 # Recency: software-metric (Name a software metric)
 
-77 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+78 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -8,12 +8,13 @@
 ## 2. Risen, but already in the head: no lift (0)
 
 
-## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (4)
+## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (5)
 
 - **code churn** (Null pointer exception today) — hn "code churn": 41 in the two years to 2024-12, 100 since (60 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **COSMIC functional size measurement** (Heisenbug today) — hn "cosmic + function": 70 in the two years to 2024-12, 181 since (85 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **lines of code** (Off-by-one today) — hn "loc + code": 887 in the two years to 2024-12, 1,948 since (1,318 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **p99 latency** (Null pointer exception today) — hn "p99 latency": 35 in the two years to 2024-12, 74 since (49 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
+- **requests per second** (Memory leak today) — hn "rps + throughput": 14 in the two years to 2024-12, 31 since (12 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (0)
 

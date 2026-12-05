@@ -12,6 +12,10 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - ChaCha20 | ChaCha | chacha20poly1305 | ChaCha6 | ChaCha7 | ChaCha10 (auto)
 - one-time pad | OTP | Vernam cipher (auto)
 
+## Memory leak
+- Lorenz cipher | SZ40 | SZ42 (auto)
+  note: The WWII German teleprinter Vernam cipher broken at Bletchley Park by Colossus.
+
 ## Race condition
 - FISH (auto)
 
@@ -96,8 +100,6 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Turing | Turing (cipher) (auto)
 - Pypy (auto)
 - ORYX (auto)
-- Lorenz cipher | SZ40 | SZ42 (auto)
-  note: The WWII German teleprinter Vernam cipher broken at Bletchley Park by Colossus.
 
 ## Bit Flip
 - Content Scramble System | CSS cipher

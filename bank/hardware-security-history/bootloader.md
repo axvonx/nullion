@@ -26,7 +26,6 @@ id: bootloader · domain: hardware-security-history · status: approved
 - GRUB4DOS (auto)
 - m1n1 (auto)
 - barebox (auto)
-- shim (auto)
 
 ## Heisenbug
 - rEFInd (auto)
@@ -74,6 +73,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 - Smart Boot Manager (auto)
 - OpenCore (auto)
 - PALO (auto)
+- shim (auto)
 
 ## Bit Flip
 - iBoot

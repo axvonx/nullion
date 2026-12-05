@@ -17,8 +17,8 @@
 ## 4. Fallen (report only, by the owner's rule) (3)
 
 - **Composer** (Null pointer exception today) — wiki Composer_(software): 1,851 -> 421 readers a month
-- **Zypper** (Memory leak today) — hn "zypper": 80 -> 34
-- **Quicklisp** (Race condition today) — hn "quicklisp": 149 -> 62
+- **Yarn** (Null pointer exception today) — wiki Yarn_(package_manager): 1,991 -> 581 readers a month
+- **Quicklisp** (Memory leak today) — hn "quicklisp": 149 -> 62
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

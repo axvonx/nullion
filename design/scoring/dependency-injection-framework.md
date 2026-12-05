@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 1 (1%) | 1 | 0 |
 | npe | 10 (7%) | 10 | 0 |
-| leak | 21 (14%) | 25 | 0 |
+| leak | 21 (14%) | 21 | 0 |
 | race | 6 (4%) | 6 | 0 |
-| heisenbug | 112 (75%) | 108 | 0 |
+| heisenbug | 112 (75%) | 112 | 0 |
 
-Same tier as today: 146/150 (97%).
+Same tier as today: 150/150 (100%).
 
 ## Off-by-one (1)
 
@@ -30,6 +30,6 @@ Grace 1.7 [0c 0q 20f 0s], TypeDI 1.2 [0c 16q 0f 0s], Awilix 0.9 [0c 13q 0f 0s], 
 
 ## Heisenbug (112)
 
-Uber fx 1.8 [0c 0q 0f 0s], Factory 1.8 [0c 0q 2f 0s], dependency-injector 1.7 [0c 0q 0f 0s], Ray.Di 1.6 [0c 0q 0f 0s], didi 1.6 [0c 0q 0f 0s], NestJS injector 1.5 [0c 0q 0f 0s], iti 1.5 [0c 0q 0f 0s], VS MEF 1.5 [0c 0q 0f 0s], Castle MicroKernel 1.5 [0c 0q 0f 0s], Pinject 1.4 [0c 0q 0f 0s], kotlin-inject 1.4 [0c 0q 0f 0s], facebookgo/inject 1.3 [0c 0q 0f 0s], dry-container 1.3 [0c 0q 0f 0s], Quarkus ArC 1.2 [0c 0q 0f 0s], injector 1.2 [0c 0q 2f 0s], Pimple 1.2 [0c 0q 0f 0s], rewire 1.2 [0c 0q 0f 0s], godi 1.2 [0c 9q 0f 0s], punq 1.2 [0c 0q 0f 0s], metro 1.2 [0c 0q 0f 0s], HK2 1.2 [0c 0q 0f 0s], syrinj 1.1 [0c 0q 0f 0s], samber/do 1.1 [0c 0q 0f 0s], Disco 1.1 [0c 0q 1f 0s], wireup 1.1 [0c 0q 0f 0s], container-ioc 1.1 [0c 0q 0f 0s], jab 1.1 [0c 0q 0f 0s], magnet 1.1 [0c 0q 1f 0s], dingo 1.1 [0c 0q 0f 0s], ditox 1.1 [0c 0q 0f 0s], swift-dependencies 1.1 [0c 0q 0f 0s], kiwi 1.0 [0c 0q 0f 0s], Reflex 1.0 [0c 0q 8f 0s], injectable 1.0 [0c 0q 0f 0s], Governator 1.0 [0c 6q 0f 0s], Uber dig 1.0* [0c 0q 0f 0s], gontainer 1.0 [0c 0q 0f 0s], Bottle.js 1.0 [0c 0q 0f 0s], dry-auto_inject 1.0 [0c 0q 0f 0s], redi 1.0 [0c 0q 2f 0s], rodi 1.0 [0c 0q 0f 0s], toothpick 0.9 [0c 0q 0f 0s], FastDepends 0.9 [0c 0q 0f 0s], diod 0.9 [0c 0q 6f 0s], VContainer 0.9 [0c 0q 0f 0s], Go-Spring 0.9 [0c 0q 0f 0s], Aurelia DI 0.9 [0c 8q 0f 0s], gocontainer 0.9 [0c 0q 0f 0s], injekt 0.9 [0c 0q 0f 0s], autumn 0.9 [0c 0q 2f 0s], typescript-ioc 0.9 [0c 0q 0f 0s], diwire 0.8 [0c 0q 0f 0s], node-dependency-injection 0.8 [0c 0q 0f 0s], Typhoon 0.8 [0c 0q 2f 0s], componego 0.8 [0c 0q 0f 0s], GoLobby Container 0.8 [0c 0q 0f 0s], Apache OpenWebBeans 0.8 [0c 0q 0f 0s], laminas-di 0.8 [0c 0q 0f 0s], dishka 0.8 [0c 0q 0f 0s], DIKit 0.8 [0c 0q 0f 0s] ...
+Uber fx 1.8 [0c 0q 0f 0s], Factory 1.8 [0c 0q 2f 0s], dependency-injector 1.7 [0c 0q 0f 0s], Ray.Di 1.6 [0c 0q 0f 0s], didi 1.6 [0c 0q 0f 0s], NestJS injector 1.5 [0c 0q 0f 0s], iti 1.5 [0c 0q 0f 0s], VS MEF 1.5 [0c 0q 0f 0s], Castle MicroKernel 1.5 [0c 0q 0f 0s], Pinject 1.4 [0c 0q 0f 0s], kotlin-inject 1.4 [0c 0q 0f 0s], facebookgo/inject 1.3 [0c 0q 0f 0s], dry-container 1.3 [0c 0q 0f 0s], Quarkus ArC 1.2 [0c 0q 0f 0s], injector 1.2 [0c 0q 2f 0s], Pimple 1.2 [0c 0q 0f 0s], rewire 1.2 [0c 0q 0f 0s], godi 1.2 [0c 9q 0f 0s], punq 1.2 [0c 0q 0f 0s], HK2 1.2 [0c 0q 0f 0s], metro 1.2 [0c 0q 0f 0s], syrinj 1.1 [0c 0q 0f 0s], samber/do 1.1 [0c 0q 0f 0s], wireup 1.1 [0c 0q 0f 0s], Disco 1.1 [0c 0q 1f 0s], container-ioc 1.1 [0c 0q 0f 0s], jab 1.1 [0c 0q 0f 0s], magnet 1.1 [0c 0q 1f 0s], dingo 1.1 [0c 0q 0f 0s], ditox 1.1 [0c 0q 0f 0s], swift-dependencies 1.1 [0c 0q 0f 0s], kiwi 1.0 [0c 0q 0f 0s], Reflex 1.0 [0c 0q 8f 0s], injectable 1.0 [0c 0q 0f 0s], Governator 1.0 [0c 6q 0f 0s], Uber dig 1.0* [0c 0q 0f 0s], gontainer 1.0 [0c 0q 0f 0s], Bottle.js 1.0 [0c 0q 0f 0s], dry-auto_inject 1.0 [0c 0q 0f 0s], redi 1.0 [0c 0q 2f 0s], rodi 1.0 [0c 0q 0f 0s], toothpick 0.9 [0c 0q 0f 0s], FastDepends 0.9 [0c 0q 0f 0s], diod 0.9 [0c 0q 6f 0s], VContainer 0.9 [0c 0q 0f 0s], Go-Spring 0.9 [0c 0q 0f 0s], Aurelia DI 0.9 [0c 8q 0f 0s], gocontainer 0.9 [0c 0q 0f 0s], injekt 0.9 [0c 0q 0f 0s], autumn 0.9 [0c 0q 2f 0s], typescript-ioc 0.9 [0c 0q 0f 0s], diwire 0.8 [0c 0q 0f 0s], node-dependency-injection 0.8 [0c 0q 0f 0s], Typhoon 0.8 [0c 0q 2f 0s], componego 0.8 [0c 0q 0f 0s], GoLobby Container 0.8 [0c 0q 0f 0s], Apache OpenWebBeans 0.8 [0c 0q 0f 0s], laminas-di 0.8 [0c 0q 0f 0s], dishka 0.8 [0c 0q 0f 0s], DIKit 0.8 [0c 0q 0f 0s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

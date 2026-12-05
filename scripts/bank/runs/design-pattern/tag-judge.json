@@ -1,71 +1,71 @@
 {
- "Double-Checked Locking\tdouble-checked-locking": {
+ "double-checked locking\tdouble-checked-locking": {
   "title": "double-checked-locking",
   "verdict": "own",
   "about": "Double-checked locking concurrency pattern",
   "answer": "Double-Checked Locking pattern"
  },
- "Front Controller\tfront-controller": {
+ "front controller\tfront-controller": {
   "title": "front-controller",
   "verdict": "own",
   "about": "Front Controller web request-handling pattern",
   "answer": "Front Controller pattern"
  },
- "View Helper\tview-helpers": {
+ "view helper\tview-helpers": {
   "title": "view-helpers",
   "verdict": "namesake",
   "about": "Fluid templating engine ViewHelpers (TYPO3)",
   "answer": "View Helper pattern"
  },
- "Double Dispatch\tdouble-dispatch": {
+ "double dispatch\tdouble-dispatch": {
   "title": "double-dispatch",
   "verdict": "own",
   "about": "Double dispatch mechanism, form of multiple dispatch",
   "answer": "Double Dispatch pattern"
  },
- "Presentation Model\tpresentation-model": {
+ "presentation model\tpresentation-model": {
   "title": "presentation-model",
   "verdict": "own",
   "about": "Presentation Model UI architectural pattern",
   "answer": "Presentation Model pattern"
  },
- "Multiton\tmultiton": {
+ "multiton\tmultiton": {
   "title": "multiton",
   "verdict": "own",
   "about": "Multiton creational design pattern",
   "answer": "Multiton pattern"
  },
- "Thread-Specific Storage\tthread-local-storage": {
+ "thread-specific storage\tthread-local-storage": {
   "title": "thread-local-storage",
   "verdict": "own",
   "about": "Thread-local storage programming method",
   "answer": "Thread-Specific Storage pattern"
  },
- "Thread-Specific Storage\tthread-specific-storage": {
+ "thread-specific storage\tthread-specific-storage": {
   "title": "thread-specific-storage",
   "verdict": "own",
   "about": "Thread-specific storage, thread-local data",
   "answer": "Thread-Specific Storage pattern"
  },
- "Identity Map\tidentity-map": {
+ "identity map\tidentity-map": {
   "title": "identity-map",
   "verdict": "own",
   "about": "Identity Map object lookup design pattern",
   "answer": "Identity Map pattern"
  },
- "Extension Object\textension-objects": {
+ "extension object\textension-objects": {
   "title": "extension-objects",
   "verdict": "own",
   "about": "Extension Objects design pattern",
   "answer": "Extension Object pattern"
  },
- "Parameter Object\tparameter-object": {
+ "parameter object\tparameter-object": {
   "title": "parameter-object",
   "verdict": "own",
   "about": "Parameter object design pattern",
   "answer": "Parameter Object pattern"
  },
- "Model-View-Intent\tmodel-view-intent": {
+ "model-view-intent\tmodel-view-intent": {
   "title": "model-view-intent",
   "verdict": "own",
   "about": "Model-View-Intent architecture pattern",
@@ -77,7 +77,7 @@
   "about": "Naked Objects architectural pattern",
   "answer": "Naked Objects pattern"
  },
- "Monostate\tmonostate": {
+ "monostate\tmonostate": {
   "title": "monostate",
   "verdict": "own",
   "about": "Monostate pattern, shared-state singleton alternative",

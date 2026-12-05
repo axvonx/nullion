@@ -582,5 +582,19 @@
    "mcfg",
    "acpi"
   ]
+ ],
+ "PMTT": [
+  [
+   "pmtt",
+   "acpi"
+  ],
+  [
+   "platform memory topology table",
+   null
+  ],
+  [
+   "memory topology table",
+   "acpi"
+  ]
  ]
 }

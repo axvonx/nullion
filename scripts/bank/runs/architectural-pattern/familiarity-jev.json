@@ -3,47 +3,47 @@
   "score": 5.51,
   "confidence": 0.7
  },
- "Client-server": {
+ "client-server": {
   "score": 5.81,
   "confidence": 0.78
  },
- "Peer-to-peer": {
+ "peer-to-peer": {
   "score": 4.37,
   "confidence": 0.52
  },
- "Layered architecture": {
+ "layered architecture": {
   "score": 5.04,
   "confidence": 0.67
  },
- "Microservices": {
+ "microservices": {
   "score": 5.19,
   "confidence": 0.74
  },
- "Model–view–presenter": {
+ "model–view–presenter": {
   "score": 3.27,
   "confidence": 0.31
  },
- "Model–view–viewmodel": {
+ "model–view–viewmodel": {
   "score": 3.97,
   "confidence": 0.44
  },
- "Publish–subscribe": {
+ "publish–subscribe": {
   "score": 4.38,
   "confidence": 0.63
  },
- "Service-oriented architecture": {
+ "service-oriented architecture": {
   "score": 4.41,
   "confidence": 0.58
  },
- "Pipe and filter": {
+ "pipe and filter": {
   "score": 3.0,
   "confidence": 0.62
  },
- "Event-driven architecture": {
+ "event-driven architecture": {
   "score": 4.47,
   "confidence": 0.63
  },
- "Monolith": {
+ "monolith": {
   "score": 4.84,
   "confidence": 0.63
  },
@@ -55,7 +55,7 @@
   "score": 3.61,
   "confidence": 0.5
  },
- "Event sourcing": {
+ "event sourcing": {
   "score": 2.77,
   "confidence": 0.72
  },
@@ -63,31 +63,31 @@
   "score": 4.94,
   "confidence": 0.68
  },
- "Microkernel architecture": {
+ "microkernel architecture": {
   "score": 2.57,
   "confidence": 0.62
  },
- "Micro frontend": {
+ "micro frontend": {
   "score": 2.46,
   "confidence": 0.62
  },
- "Serverless computing": {
+ "serverless computing": {
   "score": 3.93,
   "confidence": 0.42
  },
- "Onion architecture": {
+ "onion architecture": {
   "score": 2.79,
   "confidence": 0.68
  },
- "Lambda architecture": {
+ "lambda architecture": {
   "score": 2.6,
   "confidence": 0.68
  },
- "Modular monolith": {
+ "modular monolith": {
   "score": 2.71,
   "confidence": 0.62
  },
- "Message bus": {
+ "message bus": {
   "score": 3.63,
   "confidence": 0.53
  },
@@ -95,63 +95,63 @@
   "score": 2.56,
   "confidence": 0.62
  },
- "Anti-corruption layer": {
+ "anti-corruption layer": {
   "score": 1.92,
   "confidence": 0.63
  },
- "Data mesh": {
+ "data mesh": {
   "score": 2.13,
   "confidence": 0.66
  },
- "Service-based architecture": {
+ "service-based architecture": {
   "score": 3.6,
   "confidence": 0.47
  },
- "Strangler fig pattern": {
+ "strangler fig pattern": {
   "score": 1.94,
   "confidence": 0.68
  },
- "Model–view–adapter": {
+ "model–view–adapter": {
   "score": 1.56,
   "confidence": 0.62
  },
- "Self-contained system": {
+ "self-contained system": {
   "score": 1.82,
   "confidence": 0.44
  },
- "Entity component system": {
+ "entity component system": {
   "score": 2.55,
   "confidence": 0.62
  },
- "Staged event-driven architecture": {
+ "staged event-driven architecture": {
   "score": 0.97,
   "confidence": 0.65
  },
- "Broker topology": {
+ "broker topology": {
   "score": 1.72,
   "confidence": 0.53
  },
- "Kappa architecture": {
+ "kappa architecture": {
   "score": 1.28,
   "confidence": 0.69
  },
- "Actor model": {
+ "actor model": {
   "score": 3.16,
   "confidence": 0.67
  },
- "Reactor pattern": {
+ "reactor pattern": {
   "score": 2.31,
   "confidence": 0.58
  },
- "Leader-follower": {
+ "leader-follower": {
   "score": 2.17,
   "confidence": 0.53
  },
- "Master-worker": {
+ "master-worker": {
   "score": 2.86,
   "confidence": 0.66
  },
- "Model-view-update": {
+ "model-view-update": {
   "score": 2.53,
   "confidence": 0.4
  },
@@ -159,31 +159,31 @@
   "score": 3.23,
   "confidence": 0.0
  },
- "Document-view architecture": {
+ "document-view architecture": {
   "score": 1.91,
   "confidence": 0.62
  },
- "Model-View-Intent": {
+ "model-view-intent": {
   "score": 1.11,
   "confidence": 0.6
  },
- "Vertical slice architecture": {
+ "vertical slice architecture": {
   "score": 1.77,
   "confidence": 0.69
  },
- "Event-carried state transfer": {
+ "event-carried state transfer": {
   "score": 1.82,
   "confidence": 0.54
  },
- "Scatter-gather": {
+ "scatter-gather": {
   "score": 2.26,
   "confidence": 0.58
  },
- "Half-Sync/Half-Async": {
+ "half-sync/half-async": {
   "score": 1.44,
   "confidence": 0.6
  },
- "Proactor": {
+ "proactor": {
   "score": 1.7,
   "confidence": 0.54
  },
@@ -191,19 +191,19 @@
   "score": 1.79,
   "confidence": 0.54
  },
- "Sidecar pattern": {
+ "sidecar pattern": {
   "score": 2.31,
   "confidence": 0.59
  },
- "Shared-disk architecture": {
+ "shared-disk architecture": {
   "score": 2.38,
   "confidence": 0.58
  },
- "Entity–control–boundary": {
+ "entity–control–boundary": {
   "score": 2.3,
   "confidence": 0.63
  },
- "Space-based architecture": {
+ "space-based architecture": {
   "score": 1.18,
   "confidence": 0.72
  },
@@ -211,68 +211,72 @@
   "score": 0.96,
   "confidence": 0.52
  },
- "Cell-based architecture": {
+ "cell-based architecture": {
   "score": 1.44,
   "confidence": 0.64
  },
- "Shared-nothing architecture": {
+ "shared-nothing architecture": {
   "score": 2.56,
   "confidence": 0.64
  },
- "Tuple space": {
+ "tuple space": {
   "score": 1.24,
   "confidence": 0.7
  },
- "Presentation-abstraction-control": {
+ "presentation-abstraction-control": {
   "score": 1.91,
   "confidence": 0.62
  },
- "Passive view": {
+ "passive view": {
   "score": 1.73,
   "confidence": 0.58
  },
- "Reflection architecture": {
+ "reflection architecture": {
   "score": 1.35,
   "confidence": 0.63
  },
- "Presentation-Domain-Data Layering": {
+ "presentation-domain-data layering": {
   "score": 2.61,
   "confidence": 0.46
  },
- "Batch sequential": {
+ "batch sequential": {
   "score": 1.2,
   "confidence": 0.66
  },
- "Forwarder-receiver": {
+ "forwarder-receiver": {
   "score": 1.51,
   "confidence": 0.6
  },
- "Implicit invocation": {
+ "implicit invocation": {
   "score": 1.74,
   "confidence": 0.56
  },
- "Supervisor tree": {
+ "supervisor tree": {
   "score": 1.52,
   "confidence": 0.66
  },
- "Client-dispatcher-server": {
+ "client-dispatcher-server": {
   "score": 2.15,
   "confidence": 0.32
  },
- "Hexagonal architecture": {
+ "hexagonal architecture": {
   "score": 2.44,
   "confidence": 0.65
  },
- "Blackboard": {
+ "blackboard": {
   "score": 1.48,
   "confidence": 0.64
  },
- "Two-tier architecture": {
+ "two-tier architecture": {
   "score": 3.62,
   "confidence": 0.45
  },
- "Enterprise service bus": {
+ "enterprise service bus": {
   "score": 2.89,
   "confidence": 0.69
+ },
+ "action–domain–responder": {
+  "score": 1.28,
+  "confidence": 0.71
  }
 }

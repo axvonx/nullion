@@ -1,5 +1,5 @@
 {
- "Gprof": {
+ "gprof": {
   "score": 3.12,
   "confidence": 0.6
  },
@@ -23,7 +23,7 @@
   "score": 3.32,
   "confidence": 0.72
  },
- "Flame graph": {
+ "flame graph": {
   "score": 2.06,
   "confidence": 0.4
  },
@@ -314,5 +314,9 @@
  "dotTrace": {
   "score": 2.1,
   "confidence": 0.68
+ },
+ "AMD CodeAnalyst": {
+  "score": 0.83,
+  "confidence": 0.76
  }
 }

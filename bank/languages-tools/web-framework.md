@@ -82,6 +82,7 @@ id: web-framework · domain: languages-tools · status: approved
 - Mojolicious (auto)
 - Yesod (auto)
 - Kemal (auto)
+- Binding.scala | binding-scala (auto)
 
 ## Race condition
 - Knockback.js | knockback (auto)
@@ -141,7 +142,6 @@ id: web-framework · domain: languages-tools · status: approved
 - Emmett | emmett55 (auto)
 - Proteus (auto)
 - Gemini (auto)
-- Binding.scala | binding-scala (auto)
 
 ## Bit Flip
 - Seaside

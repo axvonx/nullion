@@ -7,7 +7,7 @@
   "score": 2.89,
   "confidence": 0.64
  },
- "Linear congruential generator": {
+ "linear congruential generator": {
   "score": 3.7,
   "confidence": 0.3
  },
@@ -31,7 +31,7 @@
   "score": 1.52,
   "confidence": 0.64
  },
- "Lagged Fibonacci generator": {
+ "lagged Fibonacci generator": {
   "score": 1.46,
   "confidence": 0.7
  },
@@ -39,7 +39,7 @@
   "score": 1.43,
   "confidence": 0.7
  },
- "Linear-feedback shift register": {
+ "linear-feedback shift register": {
   "score": 3.0,
   "confidence": 0.64
  },
@@ -115,11 +115,11 @@
   "score": 1.34,
   "confidence": 0.68
  },
- "Subtract with carry": {
+ "subtract with carry": {
   "score": 1.27,
   "confidence": 0.7
  },
- "Multiply-with-carry": {
+ "multiply-with-carry": {
   "score": 1.24,
   "confidence": 0.72
  },
@@ -127,7 +127,7 @@
   "score": 2.06,
   "confidence": 0.67
  },
- "Multiple recursive generator": {
+ "multiple recursive generator": {
   "score": 0.66,
   "confidence": 0.72
  },
@@ -171,7 +171,7 @@
   "score": 1.1,
   "confidence": 0.74
  },
- "Combined multiple recursive generator": {
+ "combined multiple recursive generator": {
   "score": 0.52,
   "confidence": 0.76
  },
@@ -199,7 +199,7 @@
   "score": 1.19,
   "confidence": 0.55
  },
- "Inversive congruential generator": {
+ "inversive congruential generator": {
   "score": 0.58,
   "confidence": 0.73
  },
@@ -215,7 +215,7 @@
   "score": 0.45,
   "confidence": 0.79
  },
- "Shrinking generator": {
+ "shrinking generator": {
   "score": 0.5,
   "confidence": 0.74
  },
@@ -227,11 +227,11 @@
   "score": 0.57,
   "confidence": 0.74
  },
- "Middle-square Weyl sequence": {
+ "middle-square Weyl sequence": {
   "score": 0.86,
   "confidence": 0.74
  },
- "Combined linear congruential generator": {
+ "combined linear congruential generator": {
   "score": 1.32,
   "confidence": 0.66
  },
@@ -295,12 +295,16 @@
   "score": 1.32,
   "confidence": 0.72
  },
- "Middle-square method": {
+ "middle-square method": {
   "score": 1.95,
   "confidence": 0.63
  },
  "RC4": {
   "score": 2.41,
   "confidence": 0.53
+ },
+ "self-shrinking generator": {
+  "score": 0.49,
+  "confidence": 0.76
  }
 }

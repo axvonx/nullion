@@ -343,7 +343,7 @@
    "congestion"
   ]
  ],
- "Binomial congestion control": [
+ "binomial congestion control": [
   [
    "binomial congestion control",
    null
@@ -409,7 +409,7 @@
    null
   ]
  ],
- "Additive increase/multiplicative decrease": [
+ "additive increase/multiplicative decrease": [
   [
    "aimd",
    null
@@ -498,6 +498,24 @@
   ],
   [
    "agile sd",
+   "tcp"
+  ]
+ ],
+ "CDG": [
+  [
+   "tcp_cdg",
+   null
+  ],
+  [
+   "cc_cdg",
+   null
+  ],
+  [
+   "caia delay-gradient",
+   null
+  ],
+  [
+   "cdg",
    "tcp"
   ]
  ]

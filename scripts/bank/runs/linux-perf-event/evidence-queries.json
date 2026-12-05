@@ -460,5 +460,19 @@
    "task-clock",
    null
   ]
+ ],
+ "uncore_imc/cas_count_read/": [
+  [
+   "uncore_imc/cas_count_read/",
+   null
+  ],
+  [
+   "uncore_imc cas_count_read",
+   null
+  ],
+  [
+   "cas_count_read",
+   "perf"
+  ]
  ]
 }

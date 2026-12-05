@@ -17,7 +17,7 @@
 - **Johnson's algorithm** (Heisenbug today) — wiki Johnson's_algorithm: 2,720 -> 681 readers a month
 - **Stoer-Wagner algorithm** (Heisenbug today) — wiki Stoer–Wagner_algorithm: 1,074 -> 170 readers a month
 - **Girvan-Newman algorithm** (Heisenbug today) — wiki Girvan–Newman_algorithm: 1,348 -> 312 readers a month
-- **Clique percolation method** (Heisenbug today) — wiki Clique_percolation_method: 349 -> 81 readers a month
+- **clique percolation method** (Heisenbug today) — wiki Clique_percolation_method: 349 -> 81 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

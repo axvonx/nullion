@@ -169,7 +169,7 @@
    "caching"
   ]
  ],
- "Tree-PLRU": [
+ "tree-PLRU": [
   [
    "tree-plru",
    null
@@ -457,7 +457,7 @@
    null
   ]
  ],
- "Second chance": [
+ "second chance": [
   [
    "second chance",
    "page"
@@ -471,7 +471,7 @@
    null
   ]
  ],
- "Bit-PLRU": [
+ "bit-PLRU": [
   [
    "bit-plru",
    null
@@ -571,7 +571,7 @@
    null
   ]
  ],
- "Random replacement": [
+ "random replacement": [
   [
    "random replacement",
    null
@@ -673,7 +673,7 @@
    null
   ]
  ],
- "Segmented FIFO": [
+ "segmented FIFO": [
   [
    "segmented fifo",
    null
@@ -694,6 +694,20 @@
   ],
   [
    "wtinylfu",
+   null
+  ]
+ ],
+ "LeCaR": [
+  [
+   "lecar",
+   null
+  ],
+  [
+   "lecar",
+   "cache"
+  ],
+  [
+   "learning cache replacement",
    null
   ]
  ]

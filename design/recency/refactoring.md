@@ -13,7 +13,7 @@
 
 ## 4. Fallen (report only, by the owner's rule) (1)
 
-- **Introduce Null Object** (Null pointer exception today) — wiki Null_object_pattern: 3,322 -> 791 readers a month
+- **introduce null object** (Null pointer exception today) — wiki Null_object_pattern: 3,322 -> 791 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

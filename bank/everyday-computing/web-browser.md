@@ -41,7 +41,6 @@ id: web-browser · domain: everyday-computing · status: approved
 - Nyxt (auto)
 - Comet (auto)
 - Iceweasel (auto)
-- Opera GX (auto)
 
 ## Race condition
 - NetSurf (auto)
@@ -64,8 +63,6 @@ id: web-browser · domain: everyday-computing · status: approved
 - Amazon Silk (auto)
 - WorldWideWeb (auto)
 - Mullvad Browser (auto)
-- Spyglass Mosaic (auto)
-- Vanadium (auto)
 
 ## Heisenbug
 - ViolaWWW (auto)
@@ -143,6 +140,9 @@ id: web-browser · domain: everyday-computing · status: approved
 - DuckDuckGo Browser (auto)
 - Skyfire (auto)
 - Kylo | Kylo (web browser) | Origyn Web Browser (auto)
+- Opera GX (auto)
+- Spyglass Mosaic (auto)
+- Vanadium (auto)
 
 ## Bit Flip
 - Erwise

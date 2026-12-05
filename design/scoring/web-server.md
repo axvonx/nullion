@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
 | npe | 9 (10%) | 9 | 0 |
-| leak | 16 (18%) | 19 | 0 |
+| leak | 16 (18%) | 16 | 0 |
 | race | 9 (10%) | 9 | 0 |
-| heisenbug | 53 (60%) | 50 | 0 |
+| heisenbug | 53 (60%) | 53 | 0 |
 
-Same tier as today: 86/89 (97%).
+Same tier as today: 89/89 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ thttpd 1.3 [134c 22q 14f 0s], Thin 1.1 [0c 0q 2f 2274s], CivetWeb 1.0 [0c 0q 20f
 
 ## Heisenbug (53)
 
-Tornado 1.8 [292c 0q 0f 0s], Warp 1.8 [0c 0q 0f 0s], Kestrel 1.6 [0c 0q 2f 0s], Resin 1.4 [311c 0q 2f 0s], Undertow 1.4 [0c 0q 3f 0s], Mongrel 1.3 [71c 0q 2f 0s], Netscape Enterprise Server 1.1 [0c 0q 0f 0s], Microsoft Personal Web Server 1.1 [123c 0q 0f 0s], mini_httpd 1.1 [0c 4q 0f 0s], NCSA HTTPd 1.1 [299c 0q 0f 0s], XSP 1.1 [0c 0q 0f 196s], Xitami 1.0 [57c 0q 0f 0s], Cowboy 1.0* [0c 0q 0f 0s], Unicorn 1.0 [224c 0q 0f 0s], O'Reilly WebSite 1.0 [0c 0q 1f 0s], Stronghold 1.0 [0c 0q 0f 0s], Lwan 1.0 [0c 0q 4f 0s], TUX web server 0.9 [180c 0q 0f 0s], Google Web Server 0.9 [400c 0q 0f 0s], NaviServer 0.9 [139c 0q 1f 62s], khttpd 0.9 [0c 0q 0f 0s], Angie 0.9 [0c 0q 9f 0s], CERN httpd 0.9 [873c 0q 1f 0s], Abyss 0.9 [0c 0q 8f 0s], Waitress 0.8 [0c 0q 0f 0s], Zeus Web Server 0.8 [133c 0q 1f 0s], Oracle iPlanet Web Server 0.8 [407c 0q 0f 0s], Boa 0.8 [105c 0q 5f 0s], micro_httpd 0.8 [0c 0q 6f 0s], Jigsaw 0.7 [0c 0q 0f 0s], Appweb 0.7 [0c 0q 0f 0s], Meinheld 0.7 [0c 0q 0f 0s], Monkey HTTP Server 0.7 [0c 0q 0f 0s], WebSTAR 0.7 [84c 0q 0f 0s], Mathopd 0.6 [0c 0q 7f 60s], AOLserver 0.6 [209c 8q 3f 318s], Sambar Server 0.6 [0c 0q 0f 0s], NetPresenz 0.6 [0c 0q 0f 0s], ZServer 0.6 [0c 0q 0f 0s], GoAhead WebServer 0.6 [0c 0q 1f 0s], Feersum 0.6 [0c 0q 1f 0s], Oracle Web Listener 0.6 [0c 0q 0f 0s], nostromo 0.5 [0c 0q 0f 0s], ShimmerCat 0.5 [0c 7q 0f 0s], Roxen 0.5 [74c 0q 0f 0s], Twiggy 0.5 [0c 0q 0f 0s], MacHTTP 0.5 [0c 0q 0f 0s], Starlet 0.4 [0c 0q 1f 0s], Cheroot 0.4 [0c 0q 0f 0s], WebFS 0.4 [0c 0q 7f 0s], CL-HTTP 0.4 [0c 0q 0f 0s], Savant 0.3 [0c 0q 0f 0s], freenginx 0.0* [0c 0q 4f 0s]
+Tornado 1.8 [292c 0q 0f 0s], Warp 1.8 [0c 0q 0f 0s], Kestrel 1.6 [0c 0q 2f 0s], Resin 1.4 [311c 0q 2f 0s], Undertow 1.4 [0c 0q 3f 0s], Mongrel 1.3 [71c 0q 2f 0s], Netscape Enterprise Server 1.1 [0c 0q 0f 0s], Microsoft Personal Web Server 1.1 [123c 0q 0f 0s], mini_httpd 1.1 [0c 4q 0f 0s], NCSA HTTPd 1.1 [299c 0q 0f 0s], XSP 1.1 [0c 0q 0f 196s], Xitami 1.0 [57c 0q 0f 0s], Cowboy 1.0* [0c 0q 0f 0s], Unicorn 1.0 [224c 0q 0f 0s], Stronghold 1.0 [0c 0q 0f 0s], O'Reilly WebSite 1.0 [0c 0q 1f 0s], Lwan 1.0 [0c 0q 4f 0s], TUX web server 0.9 [180c 0q 0f 0s], Google Web Server 0.9 [400c 0q 0f 0s], NaviServer 0.9 [139c 0q 1f 62s], Angie 0.9 [0c 0q 9f 0s], CERN httpd 0.9 [873c 0q 1f 0s], Abyss 0.9 [0c 0q 8f 0s], Waitress 0.8 [0c 0q 0f 0s], Zeus Web Server 0.8 [133c 0q 1f 0s], Oracle iPlanet Web Server 0.8 [407c 0q 0f 0s], Boa 0.8 [105c 0q 5f 0s], micro_httpd 0.8 [0c 0q 6f 0s], bozohttpd 0.7 [0c 0q 9f 0s], Jigsaw 0.7 [0c 0q 0f 0s], Appweb 0.7 [0c 0q 0f 0s], Meinheld 0.7 [0c 0q 0f 0s], Monkey HTTP Server 0.7 [0c 0q 0f 0s], WebSTAR 0.7 [84c 0q 0f 0s], Mathopd 0.6 [0c 0q 7f 60s], AOLserver 0.6 [209c 8q 3f 318s], Sambar Server 0.6 [0c 0q 0f 0s], NetPresenz 0.6 [0c 0q 0f 0s], ZServer 0.6 [0c 0q 0f 0s], GoAhead WebServer 0.6 [0c 0q 1f 0s], Feersum 0.6 [0c 0q 1f 0s], Oracle Web Listener 0.6 [0c 0q 0f 0s], nostromo 0.5 [0c 0q 0f 0s], ShimmerCat 0.5 [0c 7q 0f 0s], Roxen 0.5 [74c 0q 0f 0s], Twiggy 0.5 [0c 0q 0f 0s], MacHTTP 0.5 [0c 0q 0f 0s], Starlet 0.4 [0c 0q 1f 0s], Cheroot 0.4 [0c 0q 0f 0s], WebFS 0.4 [0c 0q 7f 0s], CL-HTTP 0.4 [0c 0q 0f 0s], Savant 0.3 [0c 0q 0f 0s], freenginx 0.0* [0c 0q 4f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 1 (2%) | 1 | 0 |
 | npe | 17 (27%) | 17 | 0 |
-| leak | 25 (40%) | 26 | 0 |
+| leak | 25 (40%) | 25 | 0 |
 | race | 2 (3%) | 2 | 0 |
-| heisenbug | 17 (27%) | 16 | 0 |
+| heisenbug | 17 (27%) | 17 | 0 |
 
-Same tier as today: 61/62 (98%).
+Same tier as today: 62/62 (100%).
 
 ## Off-by-one (1)
 
@@ -30,6 +30,6 @@ Ormar 1.2 [0c 11q 1f 0s], Storm 0.7 [0c 22q 0f 0s]
 
 ## Heisenbug (17)
 
-Yii ActiveRecord 1.9 [0c 0q 0f 0s], Peewee 1.7 [0c 0q 1f 0s], Ent 1.6 [0c 0q 1f 0s], Squeal 1.6 [0c 0q 0f 0s], Waterline 1.5 [0c 0q 1f 0s], Objectify 1.5 [0c 0q 0f 0s], Odoo ORM 1.4 [0c 1q 0f 0s], DataMapper 1.4 [232c 0q 0f 0s], Persistent 1.3 [0c 0q 0f 0s], Beego ORM 1.2 [0c 0q 0f 0s], Java Data Objects 1.2 [109c 0q 0f 0s], Lucid 1.2 [0c 0q 1f 0s], XORM 1.0* [0c 0q 0f 0s], Morphia 1.0 [0c 0q 1f 0s], Bun 0.9 [0c 0q 0f 0s], rbatis 0.8 [0c 0q 0f 0s], Ming 0.0* [0c 0q 11f 0s]
+Yii ActiveRecord 1.9 [0c 0q 0f 0s], Peewee 1.7 [0c 0q 1f 0s], Ent 1.6 [0c 0q 1f 0s], Squeal 1.6 [0c 0q 0f 0s], Waterline 1.5 [0c 0q 1f 0s], Objectify 1.5 [0c 0q 0f 0s], Odoo ORM 1.4 [0c 1q 0f 0s], DataMapper 1.4 [232c 0q 0f 0s], Persistent 1.3 [0c 0q 0f 0s], Beego ORM 1.2 [0c 0q 0f 0s], Lucid 1.2 [0c 0q 1f 0s], XORM 1.0* [0c 0q 0f 0s], Morphia 1.0 [0c 0q 1f 0s], Bun 0.9 [0c 0q 0f 0s], rbatis 0.8 [0c 0q 0f 0s], minidb 0.5 [0c 0q 2f 0s], Ming 0.0* [0c 0q 11f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

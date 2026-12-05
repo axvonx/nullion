@@ -6,6 +6,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - A* | A* search | A* search algorithm | A star | A* pathfinding (auto)
 - finite state machine | FSM | finite state automaton (auto)
 - decision tree | decision trees (auto)
+- neural network (auto)
 
 ## Works on my machine
 - goal-oriented action planning | GOAP
@@ -37,15 +38,14 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - AlphaZero (auto)
 - wander behaviour (auto)
 - genetic algorithm (auto)
-- neural network (auto)
+- fuzzy logic (auto)
 
 ## Memory leak
 - negamax (auto)
 - bitboard (auto)
 - Rete | Rete algorithm (auto)
 - Recast/Detour | Recast Navigation (auto)
-- fuzzy logic (auto)
-- temporal difference learning (auto)
+- pushdown automaton (auto)
 
 ## Race condition
 - PettingZoo (auto)
@@ -53,7 +53,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - Proximal Policy Optimization | proximal policy optimisation | PPO (auto)
 - CMA-ES | Covariance Matrix Adaptation Evolution Strategy (auto)
 - Deep Deterministic Policy Gradient | DDPG (auto)
-- pushdown automaton (auto)
+- temporal difference learning (auto)
 
 ## Heisenbug
 - B* (auto)

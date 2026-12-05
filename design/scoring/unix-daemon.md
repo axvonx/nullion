@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 4 (0%) | 4 | 0 |
 | npe | 78 (7%) | 78 | 0 |
-| leak | 60 (5%) | 63 | 0 |
+| leak | 60 (5%) | 60 | 0 |
 | race | 79 (7%) | 79 | 0 |
-| heisenbug | 952 (81%) | 949 | 0 |
+| heisenbug | 952 (81%) | 952 | 0 |
 
-Same tier as today: 1170/1173 (100%).
+Same tier as today: 1173/1173 (100%).
 
 ## Off-by-one (4)
 
@@ -30,6 +30,6 @@ avahi-daemon 1.9 [1376c 0q 49f 0s], syncthing 1.9 [0c 25q 38f 0s], bird 1.9 [0c 
 
 ## Heisenbug (952)
 
-Upstart 2.0 [521c 0q 4f 0s], bluetoothd 1.9 [0c 0q 0f 0s], varnishd 1.9 [0c 0q 0f 0s], courieresmtpd 1.9 [0c 0q 0f 0s], clamd 1.9 [0c 0q 0f 0s], cups-lpd 1.9 [0c 0q 0f 0s], kauditd 1.9 [0c 0q 0f 0s], libvirtd 1.8 [0c 0q 0f 0s], klogd 1.8 [0c 0q 0f 0s], nfsuserd 1.8 [0c 0q 0f 0s], mountd 1.8 [0c 0q 0f 0s], lxdm 1.8 [0c 7q 18f 0s], clamav-daemon 1.8 [0c 0q 0f 0s], automountd 1.8 [0c 0q 0f 0s], nmbd 1.8 [0c 0q 0f 0s], lxd 1.8 [0c 0q 0f 0s], systemd-timedated 1.7 [0c 0q 1f 0s], apt-cacher-ng 1.7 [0c 0q 9f 0s], zabbix_agent2 1.7 [0c 0q 0f 0s], cfingerd 1.6 [0c 0q 1f 0s], srcpd 1.6 [0c 0q 3f 0s], unscd 1.6 [0c 0q 5f 0s], cf-execd 1.6 [0c 0q 0f 0s], crowdsec 1.6 [0c 3q 11f 0s], oidentd 1.6 [0c 0q 18f 39s], backupd 1.6 [0c 0q 1f 0s], softwareupdated 1.6 [0c 0q 0f 0s], nscd 1.6 [0c 0q 0f 0s], polkitd 1.6 [0c 0q 0f 0s], rdnssd 1.6 [0c 0q 0f 0s], smartd 1.5 [0c 5q 0f 0s], atftpd 1.5 [0c 0q 1f 0s], kdc 1.5 [0c 0q 0f 0s], mDNSResponder 1.5 [0c 0q 11f 0s], bootpd 1.5 [0c 0q 0f 0s], valkey-server 1.5 [0c 0q 0f 0s], mailutils-pop3d 1.5 [0c 0q 0f 0s], tcpsvd 1.5 [0c 0q 0f 0s], prometheus-process-exporter 1.5 [0c 5q 5f 0s], system_installd 1.5 [0c 0q 0f 0s], prometheus-snmp-exporter 1.5 [0c 0q 4f 0s], systemd-hostnamed 1.5 [0c 0q 0f 0s], udisksd 1.5 [0c 0q 0f 0s], sogod 1.4 [0c 0q 0f 0s], logd 1.4 [0c 0q 0f 0s], shairport-sync 1.4 [0c 0q 12f 0s], usernoted 1.4 [0c 0q 0f 0s], goiardi 1.4 [0c 0q 2f 0s], powerd 1.4 [0c 0q 2f 0s], nsd 1.4 [0c 0q 0f 576s], dnsproxy 1.4 [0c 0q 0f 0s], spamass-milter 1.4 [0c 0q 7f 0s], popa3d 1.4 [0c 0q 12f 0s], route6d 1.4 [0c 0q 0f 0s], uptimed 1.4 [0c 0q 19f 124s], v2ray 1.4 [0c 3q 18f 0s], distnoted 1.4 [0c 0q 0f 0s], efingerd 1.4 [0c 0q 2f 0s], devd 1.4 [0c 0q 5f 0s], afpd 1.4 [0c 0q 0f 0s] ...
+Upstart 2.0 [521c 0q 4f 0s], bluetoothd 1.9 [0c 0q 0f 0s], varnishd 1.9 [0c 0q 0f 0s], courieresmtpd 1.9 [0c 0q 0f 0s], clamd 1.9 [0c 0q 0f 0s], cups-lpd 1.9 [0c 0q 0f 0s], kauditd 1.9 [0c 0q 0f 0s], klogd 1.8 [0c 0q 0f 0s], libvirtd 1.8 [0c 0q 0f 0s], nfsuserd 1.8 [0c 0q 0f 0s], mountd 1.8 [0c 0q 0f 0s], lxdm 1.8 [0c 7q 18f 0s], clamav-daemon 1.8 [0c 0q 0f 0s], automountd 1.8 [0c 0q 0f 0s], nmbd 1.8 [0c 0q 0f 0s], lxd 1.8 [0c 0q 0f 0s], systemd-timedated 1.7 [0c 0q 1f 0s], apt-cacher-ng 1.7 [0c 0q 9f 0s], zabbix_agent2 1.7 [0c 0q 0f 0s], cfingerd 1.6 [0c 0q 1f 0s], srcpd 1.6 [0c 0q 3f 0s], unscd 1.6 [0c 0q 5f 0s], cf-execd 1.6 [0c 0q 0f 0s], crowdsec 1.6 [0c 3q 11f 0s], oidentd 1.6 [0c 0q 18f 39s], backupd 1.6 [0c 0q 1f 0s], softwareupdated 1.6 [0c 0q 0f 0s], nscd 1.6 [0c 0q 0f 0s], polkitd 1.6 [0c 0q 0f 0s], rdnssd 1.6 [0c 0q 0f 0s], smartd 1.5 [0c 5q 0f 0s], atftpd 1.5 [0c 0q 1f 0s], kdc 1.5 [0c 0q 0f 0s], mDNSResponder 1.5 [0c 0q 11f 0s], bootpd 1.5 [0c 0q 0f 0s], valkey-server 1.5 [0c 0q 0f 0s], mailutils-pop3d 1.5 [0c 0q 0f 0s], tcpsvd 1.5 [0c 0q 0f 0s], prometheus-process-exporter 1.5 [0c 5q 5f 0s], system_installd 1.5 [0c 0q 0f 0s], prometheus-snmp-exporter 1.5 [0c 0q 4f 0s], systemd-hostnamed 1.5 [0c 0q 0f 0s], udisksd 1.5 [0c 0q 0f 0s], sogod 1.4 [0c 0q 0f 0s], logd 1.4 [0c 0q 0f 0s], shairport-sync 1.4 [0c 0q 12f 0s], usernoted 1.4 [0c 0q 0f 0s], goiardi 1.4 [0c 0q 2f 0s], powerd 1.4 [0c 0q 2f 0s], nsd 1.4 [0c 0q 0f 576s], dnsproxy 1.4 [0c 0q 0f 0s], spamass-milter 1.4 [0c 0q 7f 0s], popa3d 1.4 [0c 0q 12f 0s], route6d 1.4 [0c 0q 0f 0s], uptimed 1.4 [0c 0q 19f 124s], v2ray 1.4 [0c 3q 18f 0s], distnoted 1.4 [0c 0q 0f 0s], efingerd 1.4 [0c 0q 2f 0s], devd 1.4 [0c 0q 5f 0s], afpd 1.4 [0c 0q 0f 0s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

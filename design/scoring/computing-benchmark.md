@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (1%) | 2 | 0 |
 | npe | 65 (28%) | 65 | 0 |
-| leak | 8 (3%) | 10 | 0 |
+| leak | 8 (3%) | 8 | 0 |
 | race | 16 (7%) | 16 | 0 |
-| heisenbug | 142 (61%) | 140 | 0 |
+| heisenbug | 142 (61%) | 142 | 0 |
 
-Same tier as today: 231/233 (99%).
+Same tier as today: 233/233 (100%).
 
 ## Off-by-one (2)
 
@@ -26,7 +26,7 @@ Gatling 1.9 [0c 1717q 0f 0s], YCSB 1.8 [0c 125q 1f 5238s], httperf 1.7 [0c 44q 1
 
 ## Race condition (16)
 
-Phoronix Test Suite 1.9 [507c 0q 22f 3166s], DaCapo 1.9 [0c 12q 0f 0s], Bonnie++ 1.9 [131c 0q 30f 0s], CoreMark 1.8 [0c 0q 2f 1283s], pgbench 1.6 [0c 12q 0f 0s], Y-cruncher 1.6 [1587c 0q 4f 0s], HammerDB 1.6 [49c 12q 1f 0s], ARC-AGI 1.4 [0c 0q 0f 0s], Webbench 1.4 [0c 0q 4f 2786s], asv 1.4 [0c 0q 0f 1023s], glmark2 1.3 [0c 0q 27f 531s], lzbench 1.2 [0c 0q 4f 1103s], memtier_benchmark 1.2 [0c 0q 3f 1054s], GPQA 1.0 [0c 0q 0f 0s], plow 1.0* [0c 0q 6f 4513s], autobench 0.9 [0c 10q 6f 0s]
+Phoronix Test Suite 1.9 [507c 0q 22f 3166s], DaCapo 1.9 [0c 12q 0f 0s], Bonnie++ 1.9 [131c 0q 30f 0s], CoreMark 1.8 [0c 0q 2f 1283s], pgbench 1.6 [0c 12q 0f 0s], y-cruncher 1.6 [1587c 0q 4f 0s], HammerDB 1.6 [49c 12q 1f 0s], ARC-AGI 1.4 [0c 0q 0f 0s], Webbench 1.4 [0c 0q 4f 2786s], asv 1.4 [0c 0q 0f 1023s], glmark2 1.3 [0c 0q 27f 531s], lzbench 1.2 [0c 0q 4f 1103s], memtier_benchmark 1.2 [0c 0q 3f 1054s], GPQA 1.0 [0c 0q 0f 0s], plow 1.0* [0c 0q 6f 4513s], autobench 0.9 [0c 10q 6f 0s]
 
 ## Heisenbug (142)
 

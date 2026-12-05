@@ -37,7 +37,7 @@
    null
   ]
  ],
- "Recursive ascent parser": [
+ "recursive ascent parser": [
   [
    "recursive ascent",
    null
@@ -51,7 +51,7 @@
    null
   ]
  ],
- "Parsing with derivatives": [
+ "parsing with derivatives": [
   [
    "parsing with derivatives",
    null
@@ -65,7 +65,7 @@
    "parsing"
   ]
  ],
- "Simple LR parser": [
+ "simple LR parser": [
   [
    "slr(1)",
    null
@@ -79,7 +79,7 @@
    "parsing"
   ]
  ],
- "Shunting yard algorithm": [
+ "shunting yard algorithm": [
   [
    "shunting yard",
    null
@@ -89,13 +89,13 @@
    null
   ]
  ],
- "Tail recursive parser": [
+ "tail recursive parser": [
   [
    "tail recursive parser",
    null
   ]
  ],
- "Canonical LR(1) parsing": [
+ "canonical LR(1) parsing": [
   [
    "canonical lr(1)",
    null
@@ -105,7 +105,7 @@
    null
   ]
  ],
- "Packrat parser": [
+ "packrat parser": [
   [
    "packrat parser",
    null
@@ -149,7 +149,7 @@
    null
   ]
  ],
- "Bounded-context parsing": [
+ "bounded-context parsing": [
   [
    "bounded context parsing",
    null
@@ -173,7 +173,7 @@
    null
   ]
  ],
- "Recursive descent parser": [
+ "recursive descent parser": [
   [
    "recursive descent",
    null
@@ -187,7 +187,7 @@
    null
   ]
  ],
- "Operator-precedence parser": [
+ "operator-precedence parser": [
   [
    "operator precedence parsing",
    null
@@ -221,7 +221,7 @@
    null
   ]
  ],
- "Canonical LR parser": [
+ "canonical LR parser": [
   [
    "canonical lr",
    null
@@ -239,7 +239,7 @@
    null
   ]
  ],
- "Left corner parser": [
+ "left corner parser": [
   [
    "left corner parser",
    null
@@ -293,7 +293,7 @@
    "parsing"
   ]
  ],
- "Augmented transition network parsing": [
+ "augmented transition network parsing": [
   [
    "augmented transition network",
    null
@@ -331,7 +331,7 @@
    null
   ]
  ],
- "Chart parser": [
+ "chart parser": [
   [
    "chart parser",
    null
@@ -341,7 +341,7 @@
    null
   ]
  ],
- "Precedence climbing": [
+ "precedence climbing": [
   [
    "precedence climbing",
    null
@@ -371,7 +371,7 @@
    "parsing"
   ]
  ],
- "Simple precedence parsing": [
+ "simple precedence parsing": [
   [
    "simple precedence parsing",
    null
@@ -430,6 +430,34 @@
   ],
   [
    "lrr",
+   "parsing"
+  ]
+ ],
+ "predictive parsing": [
+  [
+   "predictive parsing",
+   null
+  ],
+  [
+   "predictive parser",
+   null
+  ],
+  [
+   "ll(1)",
+   "parser"
+  ]
+ ],
+ "GLL parser": [
+  [
+   "gll parser",
+   null
+  ],
+  [
+   "gll parsing",
+   null
+  ],
+  [
+   "gll",
    "parsing"
   ]
  ]

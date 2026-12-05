@@ -1,11 +1,11 @@
 {
- "Spot noise": [
+ "spot noise": [
   [
    "spot noise",
    null
   ]
  ],
- "Wavelet noise": [
+ "wavelet noise": [
   [
    "wavelet noise",
    null
@@ -23,7 +23,7 @@
    "noise"
   ]
  ],
- "Multifractal": [
+ "multifractal": [
   [
    "multifractal",
    "noise"
@@ -33,7 +33,7 @@
    "terrain"
   ]
  ],
- "Flow noise": [
+ "flow noise": [
   [
    "flow noise",
    null
@@ -65,7 +65,7 @@
    "noise"
   ]
  ],
- "Hybrid multifractal": [
+ "hybrid multifractal": [
   [
    "hybrid multifractal",
    null
@@ -81,7 +81,7 @@
    "noise"
   ]
  ],
- "Simplex noise": [
+ "simplex noise": [
   [
    "simplex noise",
    null
@@ -157,7 +157,7 @@
    null
   ]
  ],
- "Diamond-square algorithm": [
+ "diamond-square algorithm": [
   [
    "diamond-square",
    null
@@ -177,7 +177,7 @@
    null
   ]
  ],
- "Spectral noise synthesis": [
+ "spectral noise synthesis": [
   [
    "spectral synthesis",
    "noise"
@@ -263,7 +263,7 @@
    null
   ]
  ],
- "Phasor noise": [
+ "phasor noise": [
   [
    "phasor noise",
    null
@@ -275,13 +275,13 @@
    null
   ]
  ],
- "Sparse convolution noise": [
+ "sparse convolution noise": [
   [
    "sparse convolution noise",
    null
   ]
  ],
- "Value noise": [
+ "value noise": [
   [
    "value noise",
    null
@@ -291,7 +291,7 @@
    null
   ]
  ],
- "Heterogeneous multifractal": [
+ "heterogeneous multifractal": [
   [
    "heterogeneous multifractal",
    null
@@ -321,9 +321,23 @@
    "noise"
   ]
  ],
- "Gradient noise": [
+ "gradient noise": [
   [
    "gradient noise",
+   null
+  ]
+ ],
+ "psrdnoise": [
+  [
+   "psrdnoise",
+   null
+  ],
+  [
+   "psrdnoise2d",
+   null
+  ],
+  [
+   "psrdnoise3d",
    null
   ]
  ]

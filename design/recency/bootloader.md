@@ -1,10 +1,10 @@
 # Recency: bootloader (Name a bootloader)
 
-62 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+63 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (1; 1 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (1; 0 would move in the bank)
 
-- **Limine**: scored Race condition -> Memory leak; `--apply` moves it from Race condition — hn "limine + boot": 7 in the two years to 2024-12, 26 since (18 of them in the last 12 months), by 6 people before and 20 since in 22 threads; wiki Limine_(bootloader): no recorded readers in 2024-11 under this or a former title, 1,094 a month now
+- **Limine**: scored Race condition -> Memory leak; already there in the bank: no move — hn "limine + boot": 7 in the two years to 2024-12, 26 since (18 of them in the last 12 months), by 6 people before and 20 since in 22 threads; wiki Limine_(bootloader): no recorded readers in 2024-11 under this or a former title, 1,094 a month now
 
 ## 2. Risen, but already in the head: no lift (0)
 

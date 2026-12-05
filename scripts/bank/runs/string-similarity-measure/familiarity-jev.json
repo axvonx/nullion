@@ -15,7 +15,7 @@
   "score": 3.93,
   "confidence": 0.42
  },
- "Cosine similarity": {
+ "cosine similarity": {
   "score": 4.01,
   "confidence": 0.44
  },
@@ -39,7 +39,7 @@
   "score": 2.58,
   "confidence": 0.59
  },
- "Indel distance": {
+ "indel distance": {
   "score": 1.56,
   "confidence": 0.63
  },
@@ -51,7 +51,7 @@
   "score": 3.26,
   "confidence": 0.32
  },
- "Overlap coefficient": {
+ "overlap coefficient": {
   "score": 1.32,
   "confidence": 0.74
  },
@@ -67,11 +67,11 @@
   "score": 1.4,
   "confidence": 0.72
  },
- "Longest common substring": {
+ "longest common substring": {
   "score": 3.13,
   "confidence": 0.39
  },
- "Optimal string alignment distance": {
+ "optimal string alignment distance": {
   "score": 1.16,
   "confidence": 0.76
  },
@@ -79,7 +79,7 @@
   "score": 0.58,
   "confidence": 0.73
  },
- "Soft TF-IDF": {
+ "soft TF-IDF": {
   "score": 1.01,
   "confidence": 0.72
  },
@@ -87,7 +87,7 @@
   "score": 0.73,
   "confidence": 0.76
  },
- "Bag distance": {
+ "bag distance": {
   "score": 1.12,
   "confidence": 0.75
  },
@@ -103,7 +103,7 @@
   "score": 1.0,
   "confidence": 0.75
  },
- "Soft cosine measure": {
+ "soft cosine measure": {
   "score": 0.76,
   "confidence": 0.74
  },
@@ -111,19 +111,19 @@
   "score": 0.62,
   "confidence": 0.72
  },
- "Spectrum kernel": {
+ "spectrum kernel": {
   "score": 0.87,
   "confidence": 0.74
  },
- "String subsequence kernel": {
+ "string subsequence kernel": {
   "score": 0.55,
   "confidence": 0.73
  },
- "Greedy string tiling": {
+ "greedy string tiling": {
   "score": 0.57,
   "confidence": 0.72
  },
- "Simple matching coefficient": {
+ "simple matching coefficient": {
   "score": 1.57,
   "confidence": 0.66
  },
@@ -131,7 +131,7 @@
   "score": 0.73,
   "confidence": 0.73
  },
- "Normalized compression distance": {
+ "normalized compression distance": {
   "score": 0.96,
   "confidence": 0.8
  },
@@ -147,7 +147,7 @@
   "score": 0.61,
   "confidence": 0.7
  },
- "Normalized information distance": {
+ "normalized information distance": {
   "score": 0.73,
   "confidence": 0.76
  },
@@ -155,11 +155,11 @@
   "score": 0.53,
   "confidence": 0.74
  },
- "Mismatch kernel": {
+ "mismatch kernel": {
   "score": 0.54,
   "confidence": 0.74
  },
- "Local alignment kernel": {
+ "local alignment kernel": {
   "score": 0.82,
   "confidence": 0.7
  },
@@ -167,7 +167,7 @@
   "score": 1.73,
   "confidence": 0.45
  },
- "Compression-based dissimilarity measure": {
+ "compression-based dissimilarity measure": {
   "score": 0.71,
   "confidence": 0.74
  },
@@ -187,7 +187,7 @@
   "score": 0.83,
   "confidence": 0.72
  },
- "Profile kernel": {
+ "profile kernel": {
   "score": 0.7,
   "confidence": 0.67
  },
@@ -203,7 +203,7 @@
   "score": 0.36,
   "confidence": 0.82
  },
- "Weighted degree kernel": {
+ "weighted degree kernel": {
   "score": 0.43,
   "confidence": 0.79
  },
@@ -230,5 +230,13 @@
  "Ratcliff/Obershelp": {
   "score": 1.14,
   "confidence": 0.78
+ },
+ "Trigram similarity": {
+  "score": 1.8,
+  "confidence": 0.71
+ },
+ "Strike a Match": {
+  "score": 1.05,
+  "confidence": 0.48
  }
 }

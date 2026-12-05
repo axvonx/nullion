@@ -65,7 +65,7 @@
    null
   ]
  ],
- "Power analysis": [
+ "power analysis": [
   [
    "power analysis",
    "side-channel"
@@ -235,7 +235,7 @@
    null
   ]
  ],
- "Bounds check bypass": [
+ "bounds check bypass": [
   [
    "bounds check bypass",
    null
@@ -499,7 +499,7 @@
    null
   ]
  ],
- "Acoustic cryptanalysis": [
+ "acoustic cryptanalysis": [
   [
    "acoustic cryptanalysis",
    null
@@ -525,7 +525,7 @@
    null
   ]
  ],
- "Timing attack": [
+ "timing attack": [
   [
    "timing attack",
    null
@@ -583,7 +583,7 @@
    null
   ]
  ],
- "Electromagnetic attack": [
+ "electromagnetic attack": [
   [
    "electromagnetic side-channel",
    null
@@ -677,6 +677,16 @@
   [
    "spectre",
    "speculative"
+  ]
+ ],
+ "Collide+Power": [
+  [
+   "collide+power",
+   null
+  ],
+  [
+   "collidepower",
+   null
   ]
  ]
 }

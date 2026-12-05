@@ -133,7 +133,7 @@
    null
   ]
  ],
- "Weighted interval scheduling": [
+ "weighted interval scheduling": [
   [
    "weighted interval scheduling",
    null
@@ -143,7 +143,7 @@
    null
   ]
  ],
- "Maximum sum increasing subsequence": [
+ "maximum sum increasing subsequence": [
   [
    "maximum sum increasing subsequence",
    null
@@ -163,7 +163,7 @@
    "coins"
   ]
  ],
- "Multiple-choice knapsack problem": [
+ "multiple-choice knapsack problem": [
   [
    "multiple-choice knapsack",
    null
@@ -191,7 +191,7 @@
    "salesman"
   ]
  ],
- "Bitonic tour": [
+ "bitonic tour": [
   [
    "bitonic tour",
    null
@@ -225,7 +225,7 @@
    null
   ]
  ],
- "Assembly-line scheduling": [
+ "assembly-line scheduling": [
   [
    "assembly-line scheduling",
    null
@@ -255,7 +255,7 @@
    null
   ]
  ],
- "Bounded knapsack problem": [
+ "bounded knapsack problem": [
   [
    "bounded knapsack",
    null
@@ -299,7 +299,7 @@
    null
   ]
  ],
- "Optimal string alignment": [
+ "optimal string alignment": [
   [
    "optimal string alignment",
    null
@@ -323,7 +323,7 @@
    "dynamic"
   ]
  ],
- "Forward algorithm": [
+ "forward algorithm": [
   [
    "forward algorithm",
    "hmm"
@@ -333,7 +333,7 @@
    "markov"
   ]
  ],
- "Dynamic time warping": [
+ "dynamic time warping": [
   [
    "dynamic time warping",
    null
@@ -363,7 +363,7 @@
    null
   ]
  ],
- "Box stacking problem": [
+ "box stacking problem": [
   [
    "box stacking problem",
    null
@@ -439,7 +439,7 @@
    "alignment"
   ]
  ],
- "Tree edit distance": [
+ "tree edit distance": [
   [
    "tree edit distance",
    null
@@ -459,7 +459,7 @@
    null
   ]
  ],
- "Longest bitonic subsequence": [
+ "longest bitonic subsequence": [
   [
    "longest bitonic subsequence",
    null
@@ -479,7 +479,7 @@
    null
   ]
  ],
- "Forward–backward algorithm": [
+ "forward–backward algorithm": [
   [
    "forward-backward algorithm",
    null
@@ -507,7 +507,7 @@
    null
   ]
  ],
- "Linear partition problem": [
+ "linear partition problem": [
   [
    "linear partition problem",
    null
@@ -565,7 +565,7 @@
    "subsequence"
   ]
  ],
- "Word wrap problem": [
+ "word wrap problem": [
   [
    "word wrap problem",
    null
@@ -575,7 +575,7 @@
    "dynamic"
   ]
  ],
- "Segmented least squares": [
+ "segmented least squares": [
   [
    "segmented least squares",
    null
@@ -647,7 +647,7 @@
    null
   ]
  ],
- "Backward algorithm": [
+ "backward algorithm": [
   [
    "backward algorithm",
    null
@@ -667,7 +667,7 @@
    null
   ]
  ],
- "Longest palindromic substring": [
+ "longest palindromic substring": [
   [
    "longest palindromic substring",
    null
@@ -679,6 +679,20 @@
   [
    "longest palindromic subsequence",
    "dynamic"
+  ]
+ ],
+ "longest repeating subsequence": [
+  [
+   "longest repeating subsequence",
+   null
+  ],
+  [
+   "longest repeated subsequence",
+   null
+  ],
+  [
+   "lrs",
+   "subsequence"
   ]
  ]
 }

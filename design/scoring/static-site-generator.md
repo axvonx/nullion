@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 1 (0%) | 1 | 0 |
 | npe | 14 (4%) | 14 | 0 |
-| leak | 17 (5%) | 23 | 0 |
-| race | 14 (4%) | 15 | 0 |
-| heisenbug | 324 (88%) | 317 | 0 |
+| leak | 17 (5%) | 17 | 0 |
+| race | 14 (4%) | 14 | 0 |
+| heisenbug | 324 (88%) | 324 | 0 |
 
-Same tier as today: 363/370 (98%).
+Same tier as today: 370/370 (100%).
 
 ## Off-by-one (1)
 
@@ -30,6 +30,6 @@ mdBook 1.8 [0c 3q 33f 0s], Nikola 1.8 [0c 15q 10f 2747s], Antora 1.5 [0c 27q 3f 
 
 ## Heisenbug (324)
 
-iles 1.8 [0c 0q 0f 0s], Hepek 1.7 [0c 0q 0f 0s], Antwar 1.6 [0c 0q 0f 0s], Drupan 1.6 [0c 0q 0f 0s], Blo 1.6 [0c 0q 0f 0s], Jus 1.6 [0c 0q 0f 0s], Quarto 1.6 [694c 0q 8f 0s], entu-ssg 1.5 [0c 0q 0f 0s], wb 1.5 [0c 0q 0f 0s], Madoko 1.5 [0c 0q 0f 0s], onessg 1.5 [0c 0q 0f 0s], Minimal 1.4 [0c 0q 0f 0s], Slate 1.4 [0c 0q 3f 0s], Gridea 1.3 [0c 0q 3f 0s], Sapper 1.3 [0c 0q 0f 0s], Docpress 1.3 [0c 0q 0f 0s], bookdown 1.3 [0c 0q 0f 0s], Qgoda 1.2 [0c 1q 0f 0s], Lume 1.2 [0c 6q 3f 0s], Bolt 1.2 [0c 0q 0f 0s], 20ful 1.2 [0c 0q 0f 0s], dssg 1.2 [0c 0q 0f 0s], Ago 1.2 [0c 0q 0f 0s], Elsa 1.2 [0c 0q 0f 0s], picossg 1.2 [0c 0q 0f 0s], Poet 1.2 [0c 0q 1f 0s], Bestatic 1.1 [0c 0q 0f 0s], gssg 1.1 [0c 0q 2f 0s], idlisite 1.1 [0c 0q 0f 0s], Cactus 1.1 [0c 0q 0f 0s], Hasclunk 1.1 [0c 0q 0f 0s], Waffel 1.1 [0c 0q 0f 0s], Bridgetown 1.1 [0c 0q 0f 0s], Statue 1.1 [0c 0q 0f 0s], Brunch 1.1 [0c 0q 0f 0s], Yass 1.1 [15c 0q 0f 0s], Mangony 1.1 [0c 0q 0f 0s], Greenwood 1.0 [0c 0q 0f 0s], Grow 1.0 [0c 0q 0f 0s], Ruhoh 1.0 [0c 3q 0f 0s], wmk 1.0 [0c 0q 0f 0s], Sitefi 1.0 [0c 0q 0f 0s], Bake 1.0 [0c 0q 3f 0s], Baker 1.0 [0c 0q 1f 0s], Docnado 1.0 [0c 0q 0f 0s], Lerret 1.0 [0c 0q 0f 0s], Rspress 1.0* [0c 0q 0f 0s], Cryogen 1.0 [0c 0q 0f 0s], Teedoc 1.0 [0c 0q 0f 0s], Sitio 1.0 [0c 0q 0f 0s], Abell 1.0 [0c 0q 0f 0s], Expose 1.0 [0c 0q 2f 0s], Stacy 1.0 [0c 0q 0f 0s], Statie 0.9 [0c 0q 0f 0s], Roots 0.9 [0c 0q 0f 0s], Jigsaw 0.9 [0c 0q 0f 0s], Webby 0.9 [0c 0q 1f 0s], Yellow 0.9 [0c 0q 0f 0s], Frog 0.9 [0c 0q 0f 0s], Styx 0.9 [0c 0q 4f 232s] ...
+iles 1.8 [0c 0q 0f 0s], Hepek 1.7 [0c 0q 0f 0s], Antwar 1.6 [0c 0q 0f 0s], Drupan 1.6 [0c 0q 0f 0s], Blo 1.6 [0c 0q 0f 0s], Jus 1.6 [0c 0q 0f 0s], Quarto 1.6 [694c 0q 8f 0s], entu-ssg 1.5 [0c 0q 0f 0s], wb 1.5 [0c 0q 0f 0s], Madoko 1.5 [0c 0q 0f 0s], onessg 1.5 [0c 0q 0f 0s], Minimal 1.4 [0c 0q 0f 0s], Slate 1.4 [0c 0q 3f 0s], Gridea 1.3 [0c 0q 3f 0s], Sapper 1.3 [0c 0q 0f 0s], Docpress 1.3 [0c 0q 0f 0s], bookdown 1.3 [0c 0q 0f 0s], Qgoda 1.2 [0c 1q 0f 0s], Lume 1.2 [0c 6q 3f 0s], Bolt 1.2 [0c 0q 0f 0s], 20ful 1.2 [0c 0q 0f 0s], dssg 1.2 [0c 0q 0f 0s], Ago 1.2 [0c 0q 0f 0s], Elsa 1.2 [0c 0q 0f 0s], picossg 1.2 [0c 0q 0f 0s], Poet 1.2 [0c 0q 1f 0s], Bestatic 1.1 [0c 0q 0f 0s], gssg 1.1 [0c 0q 2f 0s], idlisite 1.1 [0c 0q 0f 0s], Hasclunk 1.1 [0c 0q 0f 0s], Waffel 1.1 [0c 0q 0f 0s], Cactus 1.1 [0c 0q 0f 0s], Bridgetown 1.1 [0c 0q 0f 0s], Statue 1.1 [0c 0q 0f 0s], Brunch 1.1 [0c 0q 0f 0s], Yass 1.1 [15c 0q 0f 0s], Mangony 1.1 [0c 0q 0f 0s], Greenwood 1.0 [0c 0q 0f 0s], Grow 1.0 [0c 0q 0f 0s], Ruhoh 1.0 [0c 3q 0f 0s], wmk 1.0 [0c 0q 0f 0s], Sitefi 1.0 [0c 0q 0f 0s], Bake 1.0 [0c 0q 3f 0s], Baker 1.0 [0c 0q 1f 0s], Docnado 1.0 [0c 0q 0f 0s], Lerret 1.0 [0c 0q 0f 0s], Rspress 1.0* [0c 0q 0f 0s], Cryogen 1.0 [0c 0q 0f 0s], Teedoc 1.0 [0c 0q 0f 0s], Sitio 1.0 [0c 0q 0f 0s], Abell 1.0 [0c 0q 0f 0s], Expose 1.0 [0c 0q 2f 0s], Stacy 1.0 [0c 0q 0f 0s], Statie 0.9 [0c 0q 0f 0s], Roots 0.9 [0c 0q 0f 0s], Webby 0.9 [0c 0q 1f 0s], Yellow 0.9 [0c 0q 0f 0s], Jigsaw 0.9 [0c 0q 0f 0s], Frog 0.9 [0c 0q 0f 0s], Styx 0.9 [0c 0q 4f 232s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

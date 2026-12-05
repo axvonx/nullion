@@ -29,6 +29,7 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - oil paint | Oil painting (auto)
 - low-pass filter (auto)
 - despeckle (auto)
+- CRT scanlines (auto)
 
 ## Memory leak
 - Butterworth filter | Butterworth (auto)
@@ -36,14 +37,12 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - Lanczos | Lanczos resampling (auto)
 - Savitzky-Golay filter (auto)
 - Hermite (auto)
-- Chromatic aberration (auto)
 
 ## Race condition
 - Laplacian of Gaussian (auto)
 - Floyd-Steinberg | Floyd-Steinberg dithering (auto)
 - Bayer ordered dithering | Bayer dithering (auto)
 - Wiener filter (auto)
-- CRT scanlines (auto)
 
 ## Heisenbug
 - BlurPool (auto)
@@ -89,6 +88,7 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - black hat transform (auto)
 - Reinhard tone mapping (auto)
 - wavelet denoising (auto)
+- Chromatic aberration (auto)
 
 ## Bit Flip
 - StackBlur

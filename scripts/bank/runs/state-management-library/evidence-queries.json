@@ -532,5 +532,19 @@
    "@preact/signals",
    null
   ]
+ ],
+ "concent": [
+  [
+   "concent",
+   "react"
+  ],
+  [
+   "concent",
+   "state"
+  ],
+  [
+   "concent",
+   "store"
+  ]
  ]
 }

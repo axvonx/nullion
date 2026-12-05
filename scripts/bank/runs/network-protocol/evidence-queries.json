@@ -869,7 +869,7 @@
    null
   ]
  ],
- "Syslog": [
+ "syslog": [
   [
    "syslog",
    null
@@ -3163,7 +3163,7 @@
    null
   ]
  ],
- "CcTalk": [
+ "ccTalk": [
   [
    "cctalk",
    null
@@ -3331,7 +3331,7 @@
    null
   ]
  ],
- "IWARP": [
+ "iWARP": [
   [
    "iwarp",
    null
@@ -5163,7 +5163,7 @@
    null
   ]
  ],
- "Alternating bit protocol": [
+ "alternating bit protocol": [
   [
    "alternating bit protocol",
    null
@@ -5691,6 +5691,34 @@
   [
    "rtsp",
    null
+  ]
+ ],
+ "RIPng": [
+  [
+   "ripng",
+   null
+  ],
+  [
+   "rip next generation",
+   null
+  ],
+  [
+   "ripv6",
+   null
+  ]
+ ],
+ "EtherIP": [
+  [
+   "etherip",
+   null
+  ],
+  [
+   "ether-ip",
+   null
+  ],
+  [
+   "ip protocol 97",
+   "ethernet"
   ]
  ]
 }

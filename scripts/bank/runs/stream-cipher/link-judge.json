@@ -1,7 +1,12 @@
 {
- "One-time pad": {
+ "one-time pad": {
   "title": "One-time_pad",
   "verdict": "own",
   "about": "One-time pad encryption algorithm, also called Vernam cipher"
+ },
+ "Lorenz cipher": {
+  "title": "Lorenz_cipher",
+  "verdict": "own",
+  "about": "Lorenz cipher machine used by German High Command"
  }
 }

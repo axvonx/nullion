@@ -39,7 +39,7 @@
    null
   ]
  ],
- "Variable-byte encoding": [
+ "variable-byte encoding": [
   [
    "variable-byte encoding",
    null
@@ -233,7 +233,7 @@
    null
   ]
  ],
- "Group varint": [
+ "group varint": [
   [
    "group varint",
    null
@@ -243,7 +243,7 @@
    null
   ]
  ],
- "Delta binary packed": [
+ "delta binary packed": [
   [
    "delta binary packed",
    null
@@ -469,7 +469,7 @@
    null
   ]
  ],
- "Front coding": [
+ "front coding": [
   [
    "front coding",
    null
@@ -529,7 +529,7 @@
    null
   ]
  ],
- "Delta byte array": [
+ "delta byte array": [
   [
    "delta byte array",
    null
@@ -537,6 +537,20 @@
   [
    "delta_byte_array",
    null
+  ]
+ ],
+ "pseudodecimal encoding": [
+  [
+   "pseudodecimal encoding",
+   null
+  ],
+  [
+   "pseudodecimal",
+   "btrblocks"
+  ],
+  [
+   "pseudodecimal",
+   "float"
   ]
  ]
 }

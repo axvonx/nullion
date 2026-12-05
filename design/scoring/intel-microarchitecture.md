@@ -1,24 +1,24 @@
 # Scoring: intel-microarchitecture (Name an Intel microarchitecture)
 
-63 answers (Bit Flip and Works on my machine left out); 2 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+64 answers (Bit Flip and Works on my machine left out); 2 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
-| npe | 22 (35%) | 22 | 0 |
-| leak | 0 (0%) | 0 | 0 |
+| npe | 23 (36%) | 22 | 0 |
+| leak | 0 (0%) | 1 | 0 |
 | race | 3 (5%) | 3 | 0 |
-| heisenbug | 36 (57%) | 36 | 0 |
+| heisenbug | 36 (56%) | 36 | 0 |
 
-Same tier as today: 63/63 (100%).
+Same tier as today: 63/64 (98%).
 
 ## Off-by-one (2)
 
 Skylake 3.6 [8233c 14q 0f 0s], Haswell 3.5 [8683c 21q 0f 0s]
 
-## Null pointer exception (22)
+## Null pointer exception (23)
 
-Ivy Bridge 3.5 [5229c 26q 0f 0s], Sandy Bridge 3.4 [5004c 27q 0f 0s], Kaby Lake 3.4 [6026c 10q 0f 0s], Alder Lake 3.2 [11206c 0q 0f 0s], Nehalem 3.1 [2913c 20q 0f 0s], Ice Lake 3.1 [0c 0q 0f 0s], Tiger Lake 3.0 [3755c 0q 0f 0s], Pentium Pro 3.0* [2110c 0q 0f 0s], Broadwell 3.0 [4533c 0q 0f 0s], Conroe 3.0 [0c 0q 1f 0s], Coffee Lake 2.8 [9120c 0q 0f 0s], Comet Lake 2.8 [5796c 0q 0f 0s], Westmere 2.7 [1374c 0q 0f 0s], Raptor Lake 2.6 [15796c 0q 0f 21s], Golden Cove 2.5 [1554c 0q 0f 0s], Penryn 2.5 [552c 0q 0f 0s], NetBurst 2.4 [1525c 0q 1f 0s], Northwood 2.4 [0c 0q 0f 0s], Rocket Lake 2.3 [4869c 0q 0f 0s], Cascade Lake 2.3 [0c 0q 0f 0s], Whiskey Lake 2.2 [935c 0q 0f 0s], Prescott 2.2 [0c 0q 0f 0s]
+Ivy Bridge 3.5 [5229c 26q 0f 0s], Sandy Bridge 3.4 [5004c 27q 0f 0s], Kaby Lake 3.4 [6026c 10q 0f 0s], Alder Lake 3.2 [11206c 0q 0f 0s], Nehalem 3.1 [2913c 20q 0f 0s], Ice Lake 3.1 [0c 0q 0f 0s], Tiger Lake 3.0 [3755c 0q 0f 0s], Pentium Pro 3.0* [2110c 0q 0f 0s], Broadwell 3.0 [4533c 0q 0f 0s], Conroe 3.0 [0c 0q 1f 0s], Coffee Lake 2.8 [9120c 0q 0f 0s], Comet Lake 2.8 [5796c 0q 0f 0s], Westmere 2.7 [1374c 0q 0f 0s], Raptor Lake 2.6 [15796c 0q 0f 21s], i486 2.6 [7638c 0q 0f 0s], Golden Cove 2.5 [1554c 0q 0f 0s], Penryn 2.5 [552c 0q 0f 0s], NetBurst 2.4 [1525c 0q 1f 0s], Northwood 2.4 [0c 0q 0f 0s], Rocket Lake 2.3 [4869c 0q 0f 0s], Cascade Lake 2.3 [0c 0q 0f 0s], Whiskey Lake 2.2 [935c 0q 0f 0s], Prescott 2.2 [0c 0q 0f 0s]
 
 ## Memory leak (0)
 

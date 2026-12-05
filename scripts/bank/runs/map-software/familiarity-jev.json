@@ -1,0 +1,1266 @@
+{
+ "Waze": {
+  "score": 4.6,
+  "confidence": 0.5
+ },
+ "QGIS": {
+  "score": 2.63,
+  "confidence": 0.59
+ },
+ "Google Maps": {
+  "score": 6.35,
+  "confidence": 0.74
+ },
+ "Apple Maps": {
+  "score": 4.65,
+  "confidence": 0.48
+ },
+ "Organic Maps": {
+  "score": 1.65,
+  "confidence": 0.64
+ },
+ "Bing Maps": {
+  "score": 2.84,
+  "confidence": 0.48
+ },
+ "Google Earth": {
+  "score": 4.98,
+  "confidence": 0.43
+ },
+ "MapQuest": {
+  "score": 3.59,
+  "confidence": 0.15
+ },
+ "Leaflet": {
+  "score": 3.01,
+  "confidence": 0.46
+ },
+ "OpenStreetMap": {
+  "score": 4.41,
+  "confidence": 0.62
+ },
+ "GDAL": {
+  "score": 1.4,
+  "confidence": 0.65
+ },
+ "GeoServer": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "PostGIS": {
+  "score": 1.97,
+  "confidence": 0.64
+ },
+ "ArcGIS Pro": {
+  "score": 2.23,
+  "confidence": 0.67
+ },
+ "GEOS": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "TomTom": {
+  "score": 2.79,
+  "confidence": 0.43
+ },
+ "Citymapper": {
+  "score": 2.46,
+  "confidence": 0.62
+ },
+ "Maps.me": {
+  "score": 2.15,
+  "confidence": 0.68
+ },
+ "OsmAnd": {
+  "score": 2.01,
+  "confidence": 0.66
+ },
+ "Here WeGo": {
+  "score": 2.14,
+  "confidence": 0.64
+ },
+ "AllTrails": {
+  "score": 2.03,
+  "confidence": 0.7
+ },
+ "Komoot": {
+  "score": 1.73,
+  "confidence": 0.72
+ },
+ "Moovit": {
+  "score": 2.21,
+  "confidence": 0.63
+ },
+ "Yandex Maps": {
+  "score": 2.15,
+  "confidence": 0.65
+ },
+ "OSRM": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "Yahoo Maps": {
+  "score": 2.03,
+  "confidence": 0.6
+ },
+ "Baidu Maps": {
+  "score": 1.69,
+  "confidence": 0.64
+ },
+ "Mapbox": {
+  "score": 3.5,
+  "confidence": 0.53
+ },
+ "Mapnik": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "NASA WorldWind": {
+  "score": 1.42,
+  "confidence": 0.72
+ },
+ "OpenLayers": {
+  "score": 2.22,
+  "confidence": 0.67
+ },
+ "JOSM": {
+  "score": 1.0,
+  "confidence": 0.77
+ },
+ "GeoTools": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "MapServer": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "ArcGIS": {
+  "score": 2.64,
+  "confidence": 0.57
+ },
+ "ArcMap": {
+  "score": 2.08,
+  "confidence": 0.65
+ },
+ "Global Mapper": {
+  "score": 1.28,
+  "confidence": 0.76
+ },
+ "MapInfo Pro": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "PROJ": {
+  "score": 1.07,
+  "confidence": 0.69
+ },
+ "Natural Earth": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "ArcGIS Online": {
+  "score": 2.08,
+  "confidence": 0.69
+ },
+ "CARTO": {
+  "score": 1.89,
+  "confidence": 0.68
+ },
+ "Google Earth Engine": {
+  "score": 1.79,
+  "confidence": 0.56
+ },
+ "H3": {
+  "score": 0.9,
+  "confidence": 0.73
+ },
+ "JTS Topology Suite": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "Mapbox GL JS": {
+  "score": 2.45,
+  "confidence": 0.65
+ },
+ "Oracle Spatial": {
+  "score": 0.97,
+  "confidence": 0.75
+ },
+ "Turf.js": {
+  "score": 1.27,
+  "confidence": 0.71
+ },
+ "terra": {
+  "score": 1.88,
+  "confidence": 0.34
+ },
+ "what3words": {
+  "score": 2.22,
+  "confidence": 0.62
+ },
+ "umap": {
+  "score": 2.08,
+  "confidence": 0.38
+ },
+ "osm2pgsql": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Osmium": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Osmosis": {
+  "score": 1.35,
+  "confidence": 0.3
+ },
+ "CoMaps": {
+  "score": 0.83,
+  "confidence": 0.61
+ },
+ "Locus Map": {
+  "score": 1.46,
+  "confidence": 0.74
+ },
+ "KartaView": {
+  "score": 1.02,
+  "confidence": 0.79
+ },
+ "Mapy.com": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "Wikiloc": {
+  "score": 1.62,
+  "confidence": 0.71
+ },
+ "ViaMichelin": {
+  "score": 1.53,
+  "confidence": 0.7
+ },
+ "CycleStreets": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "GPSBabel": {
+  "score": 0.99,
+  "confidence": 0.77
+ },
+ "GraphHopper": {
+  "score": 1.29,
+  "confidence": 0.7
+ },
+ "Microsoft Streets & Trips": {
+  "score": 1.5,
+  "confidence": 0.69
+ },
+ "Navit": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "Azure Maps": {
+  "score": 1.97,
+  "confidence": 0.67
+ },
+ "Bhuvan": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "Géoportail": {
+  "score": 1.13,
+  "confidence": 0.78
+ },
+ "MapTiler": {
+  "score": 1.4,
+  "confidence": 0.74
+ },
+ "Mapzen": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "Multimap": {
+  "score": 1.34,
+  "confidence": 0.71
+ },
+ "OpenRailwayMap": {
+  "score": 1.21,
+  "confidence": 0.8
+ },
+ "OpenSeaMap": {
+  "score": 1.1,
+  "confidence": 0.8
+ },
+ "Overture Maps": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "Panoramax": {
+  "score": 1.16,
+  "confidence": 0.42
+ },
+ "Tencent Maps": {
+  "score": 1.32,
+  "confidence": 0.76
+ },
+ "MapmyIndia": {
+  "score": 1.5,
+  "confidence": 0.7
+ },
+ "Wikimapia": {
+  "score": 1.8,
+  "confidence": 0.59
+ },
+ "Ushahidi": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "iD editor": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "StreetComplete": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "OSMnx": {
+  "score": 1.27,
+  "confidence": 0.69
+ },
+ "OpenHistoricalMap": {
+  "score": 1.06,
+  "confidence": 0.78
+ },
+ "GRASS GIS": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "Generic Mapping Tools": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "GeoDa": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "GeoNetwork opensource": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "GeoPandas": {
+  "score": 2.02,
+  "confidence": 0.64
+ },
+ "gvSIG": {
+  "score": 0.82,
+  "confidence": 0.78
+ },
+ "SAGA GIS": {
+  "score": 0.72,
+  "confidence": 0.75
+ },
+ "Whitebox Geospatial Analysis Tools": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "ArcGIS Server": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "ArcInfo": {
+  "score": 1.12,
+  "confidence": 0.73
+ },
+ "ArcView": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "CityEngine": {
+  "score": 1.22,
+  "confidence": 0.76
+ },
+ "FME": {
+  "score": 0.77,
+  "confidence": 0.71
+ },
+ "Garmin BaseCamp": {
+  "score": 1.17,
+  "confidence": 0.8
+ },
+ "Manifold System": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "Microsoft MapPoint": {
+  "score": 1.18,
+  "confidence": 0.73
+ },
+ "SuperMap": {
+  "score": 0.99,
+  "confidence": 0.76
+ },
+ "Geohash": {
+  "score": 1.52,
+  "confidence": 0.54
+ },
+ "gpsd": {
+  "score": 1.06,
+  "confidence": 0.67
+ },
+ "2GIS": {
+  "score": 1.58,
+  "confidence": 0.68
+ },
+ "Apache Sedona": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "MapKit": {
+  "score": 2.9,
+  "confidence": 0.46
+ },
+ "ArcGIS Earth": {
+  "score": 1.31,
+  "confidence": 0.75
+ },
+ "ArcGIS Maps SDK for JavaScript": {
+  "score": 1.36,
+  "confidence": 0.74
+ },
+ "AutoCAD Map 3D": {
+  "score": 1.09,
+  "confidence": 0.79
+ },
+ "Cartopy": {
+  "score": 1.2,
+  "confidence": 0.73
+ },
+ "Cesium": {
+  "score": 1.64,
+  "confidence": 0.66
+ },
+ "ENVI": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "ERDAS": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "Fiona": {
+  "score": 1.25,
+  "confidence": 0.4
+ },
+ "Folium": {
+  "score": 1.56,
+  "confidence": 0.67
+ },
+ "GeoDjango": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "GeoMesa": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "GeoNode": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "GeoWebCache": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "GeographicLib": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "kepler.gl": {
+  "score": 1.85,
+  "confidence": 0.66
+ },
+ "LAStools": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "MapLibre GL": {
+  "score": 1.63,
+  "confidence": 0.64
+ },
+ "Mapshaper": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "Mapbox Studio": {
+  "score": 2.21,
+  "confidence": 0.68
+ },
+ "Martin": {
+  "score": 1.14,
+  "confidence": 0.42
+ },
+ "NTS Net Topology Suite": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "OpenDroneMap": {
+  "score": 0.64,
+  "confidence": 0.74
+ },
+ "OpenMapTiles": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "Orfeo ToolBox": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "PDAL": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "pgRouting": {
+  "score": 0.87,
+  "confidence": 0.76
+ },
+ "Planetiler": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Rasterio": {
+  "score": 1.18,
+  "confidence": 0.71
+ },
+ "SNAP": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Shapely": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "S2 Geometry": {
+  "score": 1.08,
+  "confidence": 0.67
+ },
+ "SpatiaLite": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "TileMill": {
+  "score": 1.33,
+  "confidence": 0.73
+ },
+ "deck.gl": {
+  "score": 1.37,
+  "confidence": 0.71
+ },
+ "geemap": {
+  "score": 1.49,
+  "confidence": 0.6
+ },
+ "Potree": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Overpass Turbo": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "libpostal": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "tippecanoe": {
+  "score": 0.83,
+  "confidence": 0.62
+ },
+ "valhalla": {
+  "score": 1.06,
+  "confidence": 0.64
+ },
+ "geojson.io": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "Transit": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "Petal Maps": {
+  "score": 1.79,
+  "confidence": 0.58
+ },
+ "Open Location Code": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "Boost Geometry": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "geopy": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "react-map-gl": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "osm2pgrouting": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "OSMCoastline": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "osmctools": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "iGO": {
+  "score": 1.07,
+  "confidence": 0.8
+ },
+ "Mapillary": {
+  "score": 1.44,
+  "confidence": 0.72
+ },
+ "Neshan": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "Wayfinder": {
+  "score": 1.17,
+  "confidence": 0.56
+ },
+ "Flitsmeister": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Karta GPS": {
+  "score": 1.28,
+  "confidence": 0.53
+ },
+ "Tactical NAV": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "TomTom AmiGO": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "Sakay.ph": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Mapopolis": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "Marble": {
+  "score": 1.09,
+  "confidence": 0.73
+ },
+ "Microsoft AutoRoute": {
+  "score": 1.28,
+  "confidence": 0.75
+ },
+ "ArcIMS": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "Mapbender": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "TopoZone": {
+  "score": 1.11,
+  "confidence": 0.81
+ },
+ "Map24": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "Terravision": {
+  "score": 1.03,
+  "confidence": 0.65
+ },
+ "Potlatch": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "DIVA-GIS": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "ILWIS": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "JUMP GIS": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Kosmo": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "LibLAS": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "MapGuide Open Source": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "MapWindow GIS": {
+  "score": 0.69,
+  "confidence": 0.75
+ },
+ "OpenEV": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "PySAL": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "RustGIS": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SaTScan": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "TerraLib": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "uDig": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "ArcEditor": {
+  "score": 0.94,
+  "confidence": 0.71
+ },
+ "ArcExplorer": {
+  "score": 0.8,
+  "confidence": 0.73
+ },
+ "ArcSDE": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "CommunityViz": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Maptitude": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "CrimeStat": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "FalconView": {
+  "score": 0.88,
+  "confidence": 0.69
+ },
+ "GeoMedia": {
+  "score": 0.7,
+  "confidence": 0.75
+ },
+ "Map Overlay and Statistical System": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "SPRING": {
+  "score": 1.77,
+  "confidence": 0.36
+ },
+ "TNTmips": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "TerrSet": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "Smallworld": {
+  "score": 0.99,
+  "confidence": 0.72
+ },
+ "Teledyne CARIS": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Visual Nature Studio": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Xplanet": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "LandSerf": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "EarthBrowser": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "OpenWebGlobe": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Terrafly": {
+  "score": 1.35,
+  "confidence": 0.48
+ },
+ "Biosphere3D": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "Earth Point": {
+  "score": 1.11,
+  "confidence": 0.6
+ },
+ "TopoFusion": {
+  "score": 0.8,
+  "confidence": 0.8
+ },
+ "MapDotNet": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Apache SIS": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Baremaps": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Deegree": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "DotSpatial": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Ferrostar": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "Fragstats": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "GeoGig": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "GeoTrellis": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "GeoWave": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "GeoDesk": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "GIS Cloud": {
+  "score": 1.18,
+  "confidence": 0.78
+ },
+ "H2GIS": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Kosmtik": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Karttapullautin": {
+  "score": 1.02,
+  "confidence": 0.49
+ },
+ "MapProxy": {
+  "score": 0.91,
+  "confidence": 0.71
+ },
+ "MapTalks.js": {
+  "score": 0.99,
+  "confidence": 0.75
+ },
+ "Mapchete": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Mapzen Tangram": {
+  "score": 0.79,
+  "confidence": 0.73
+ },
+ "Mergin Maps": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "MicroImages TNTgis": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "MobilityDB": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "NextGIS": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "Nutiteq Maps SDK": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "OSSIM": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "OpenAerialMap": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "OpenGlobus": {
+  "score": 0.97,
+  "confidence": 0.78
+ },
+ "OpenOrienteering Mapper": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "OpenSphere": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "Oskari": {
+  "score": 0.72,
+  "confidence": 0.7
+ },
+ "PCI Geomatica": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "pg_tileserv": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "pg_featureserv": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Photon": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "Rasdaman": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "SFCGAL": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "SharpMap": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Spatial4j": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Tegola": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "TerriaJS": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "Tile38": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "WhirlyGlobe/Maply": {
+  "score": 0.7,
+  "confidence": 0.68
+ },
+ "ViziCities": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "iTowns": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "leafmap": {
+  "score": 1.67,
+  "confidence": 0.51
+ },
+ "osgEarth": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "depthmapX": {
+  "score": 0.95,
+  "confidence": 0.55
+ },
+ "spatstat": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "tmap": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "titiler": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "t-rex": {
+  "score": 1.45,
+  "confidence": 0.27
+ },
+ "koop": {
+  "score": 0.97,
+  "confidence": 0.48
+ },
+ "geojson-vt": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "AXS Map": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Centamap": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Tianditu": {
+  "score": 1.05,
+  "confidence": 0.77
+ },
+ "Wheelmap.org": {
+  "score": 0.92,
+  "confidence": 0.8
+ },
+ "TopoQuest": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "HopStop": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "ArcObjects": {
+  "score": 0.77,
+  "confidence": 0.71
+ },
+ "GeoMod": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "TimeMap": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "WorldMap": {
+  "score": 1.31,
+  "confidence": 0.55
+ },
+ "Commercial Joint Mapping Toolkit": {
+  "score": 0.4,
+  "confidence": 0.79
+ },
+ "Dragon": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "RemoteView": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "3D World Atlas": {
+  "score": 0.97,
+  "confidence": 0.62
+ },
+ "MacChoro": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Google Map Maker": {
+  "score": 1.69,
+  "confidence": 0.54
+ },
+ "3D CityDB": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "3dfier": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "Bertin.js": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "BruTile": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "CMV - The Configurable Map Viewer": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "EOmaps": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Entwine": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "GEOSwift": {
+  "score": 1.04,
+  "confidence": 0.68
+ },
+ "GeoExt": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "GeoViews": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "Geo Engine": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Gisgraphy": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "JSTS": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "Kart": {
+  "score": 1.69,
+  "confidence": 0.17
+ },
+ "LuciadRIA": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "LuciadLightspeed": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "LuciadFusion": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "MovingPandas": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "OSMExpress": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "TerraView": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "Terracotta": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "flutter_map": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "lonboard": {
+  "score": 1.43,
+  "confidence": 0.55
+ },
+ "pygeoapi": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "openrouteservice": {
+  "score": 1.08,
+  "confidence": 0.75
+ },
+ "eCognition": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "DB2 Spatial Extender": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Magrit": {
+  "score": 0.61,
+  "confidence": 0.73
+ },
+ "cuSpatial": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "RoutingKit": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "TorchGeo": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "rayshader": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "SuperMap iClient for JavaScript": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "TauDEM": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "RichDEM": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "supercluster": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "Utilery": {
+  "score": 0.5,
+  "confidence": 0.72
+ },
+ "spl.js": {
+  "score": 1.85,
+  "confidence": 0.34
+ }
+}

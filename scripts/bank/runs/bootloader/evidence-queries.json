@@ -177,7 +177,7 @@
    "bootloader"
   ]
  ],
- "BOOTX": [
+ "BootX": [
   [
    "bootx",
    "openfirmware"
@@ -561,6 +561,34 @@
   [
    "smartbootmanager",
    null
+  ]
+ ],
+ "PALO": [
+  [
+   "palo",
+   "parisc"
+  ],
+  [
+   "palo",
+   "hp-ux"
+  ],
+  [
+   "palo",
+   "bootloader"
+  ]
+ ],
+ "shim": [
+  [
+   "shim",
+   "uefi"
+  ],
+  [
+   "shim",
+   "secureboot"
+  ],
+  [
+   "shim",
+   "bootloader"
   ]
  ]
 }

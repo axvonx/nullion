@@ -115,7 +115,7 @@
    null
   ]
  ],
- "Initial ramdisk": [
+ "initial ramdisk": [
   [
    "initramfs",
    null
@@ -179,7 +179,7 @@
    null
   ]
  ],
- "Loadable kernel module": [
+ "loadable kernel module": [
   [
    "loadable kernel module",
    null
@@ -233,7 +233,7 @@
    null
   ]
  ],
- "Kernel page-table isolation": [
+ "kernel page-table isolation": [
   [
    "kpti",
    null
@@ -333,7 +333,7 @@
    "linux"
   ]
  ],
- "Hibernation": [
+ "hibernation": [
   [
    "suspend to disk",
    null
@@ -385,7 +385,7 @@
    null
   ]
  ],
- "Evdev": [
+ "evdev": [
   [
    "evdev",
    null
@@ -461,7 +461,7 @@
    null
   ]
  ],
- "Dm-crypt": [
+ "dm-crypt": [
   [
    "dm-crypt",
    null
@@ -501,7 +501,7 @@
    null
   ]
  ],
- "High memory": [
+ "high memory": [
   [
    "highmem",
    null
@@ -521,7 +521,7 @@
    null
   ]
  ],
- "Ftrace": [
+ "ftrace": [
   [
    "ftrace",
    null
@@ -541,7 +541,7 @@
    "linux"
   ]
  ],
- "Lockdown": [
+ "lockdown": [
   [
    "kernel lockdown",
    null
@@ -567,7 +567,7 @@
    null
   ]
  ],
- "Seccomp": [
+ "seccomp": [
   [
    "seccomp",
    null
@@ -597,7 +597,7 @@
    null
   ]
  ],
- "Device mapper": [
+ "device mapper": [
   [
    "device mapper",
    null
@@ -607,7 +607,7 @@
    null
   ]
  ],
- "Loop device": [
+ "loop device": [
   [
    "loop device",
    null
@@ -623,7 +623,7 @@
    null
   ]
  ],
- "Bcachefs": [
+ "bcachefs": [
   [
    "bcachefs",
    null
@@ -663,7 +663,7 @@
    null
   ]
  ],
- "Kexec": [
+ "kexec": [
   [
    "kexec",
    null
@@ -691,7 +691,7 @@
    null
   ]
  ],
- "Bcache": [
+ "bcache": [
   [
    "bcache",
    null
@@ -783,7 +783,7 @@
    null
   ]
  ],
- "Transparent huge pages": [
+ "transparent huge pages": [
   [
    "transparent huge pages",
    null
@@ -863,7 +863,7 @@
    null
   ]
  ],
- "Inotify": [
+ "inotify": [
   [
    "inotify",
    null
@@ -881,7 +881,7 @@
    null
   ]
  ],
- "Epoll": [
+ "epoll": [
   [
    "epoll",
    null
@@ -1041,13 +1041,13 @@
    null
   ]
  ],
- "Futex": [
+ "futex": [
   [
    "futex",
    null
   ]
  ],
- "Kdump": [
+ "kdump": [
   [
    "kdump",
    null
@@ -1125,7 +1125,7 @@
    null
   ]
  ],
- "Lguest": [
+ "lguest": [
   [
    "lguest",
    null
@@ -1167,7 +1167,7 @@
    null
   ]
  ],
- "Raw device": [
+ "raw device": [
   [
    "raw device",
    "linux"
@@ -1215,7 +1215,7 @@
    null
   ]
  ],
- "Kernel marker": [
+ "kernel marker": [
   [
    "kernel markers",
    null
@@ -1287,7 +1287,7 @@
    "linux"
   ]
  ],
- "Network scheduler": [
+ "network scheduler": [
   [
    "network scheduler",
    "qdisc"
@@ -1339,7 +1339,7 @@
    null
   ]
  ],
- "Dnotify": [
+ "dnotify": [
   [
    "dnotify",
    null
@@ -1423,7 +1423,7 @@
    null
   ]
  ],
- "Binfmt misc": [
+ "binfmt misc": [
   [
    "binfmt_misc",
    null
@@ -1479,7 +1479,7 @@
    null
   ]
  ],
- "Journaling block device": [
+ "journaling block device": [
   [
    "jbd2",
    null
@@ -1503,7 +1503,7 @@
    null
   ]
  ],
- "Dm-cache": [
+ "dm-cache": [
   [
    "dm-cache",
    null
@@ -1607,7 +1607,7 @@
    null
   ]
  ],
- "Swsusp": [
+ "swsusp": [
   [
    "swsusp",
    null
@@ -1903,7 +1903,7 @@
    null
   ]
  ],
- "Network block device": [
+ "network block device": [
   [
    "network block device",
    null
@@ -1959,7 +1959,7 @@
    "linux"
   ]
  ],
- "Transcendent memory": [
+ "transcendent memory": [
   [
    "transcendent memory",
    null

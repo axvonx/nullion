@@ -203,7 +203,6 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Cooper Black (auto)
 - Sudo (auto)
 - Dante | Dante (typeface) (auto)
-- Wingdings 2 (auto)
 
 ## Heisenbug
 - Annotation Mono (auto)
@@ -2751,6 +2750,7 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Windsor | Windsor (typeface) (auto)
 - Alice (auto)
 - Edwin (auto)
+- Wingdings 2 (auto)
 
 ## Bit Flip
 - Adobe Blank

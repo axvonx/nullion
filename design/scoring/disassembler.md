@@ -7,10 +7,10 @@
 | off-by-one | 2 (3%) | 2 | 0 |
 | npe | 16 (27%) | 16 | 0 |
 | leak | 4 (7%) | 4 | 0 |
-| race | 10 (17%) | 10 | 0 |
-| heisenbug | 27 (46%) | 27 | 0 |
+| race | 11 (19%) | 10 | 0 |
+| heisenbug | 26 (44%) | 27 | 0 |
 
-Same tier as today: 59/59 (100%).
+Same tier as today: 58/59 (98%).
 
 ## Off-by-one (2)
 
@@ -24,12 +24,12 @@ dnSpy 3.1 [0c 34q 4f 0s], objdump 3.0 [612c 483q 0f 0s], Hex-Rays 2.9 [0c 0q 0f 
 
 ildasm 1.9 [0c 100q 0f 0s], RetDec 1.5 [0c 0q 5f 8675s], Recaf 1.5 [0c 0q 4f 7493s], Androguard 1.3 [0c 32q 4f 0s]
 
-## Race condition (10)
+## Race condition (11)
 
-diStorm 1.8 [0c 0q 16f 1345s], rizin 1.8 [0c 0q 25f 0s], Reko 1.7 [0c 0q 1f 2645s], decompyle3 1.6 [0c 0q 1f 1285s], Cutter 1.4 [0c 0q 20f 0s], Procyon 1.4 [0c 0q 7f 1229s], pycdc 1.1 [0c 0q 5f 4685s], bddisasm 1.0 [0c 0q 3f 1095s], Vineflower 0.9 [0c 0q 4f 2491s], Krakatau 0.8 [0c 0q 1f 2265s]
+diStorm 1.8 [0c 0q 16f 1345s], rizin 1.8 [0c 0q 25f 0s], Reko 1.7 [0c 0q 1f 2645s], decompyle3 1.6 [0c 0q 1f 1285s], Zydis 1.6 [0c 0q 21f 4439s], Cutter 1.4 [0c 0q 20f 0s], Procyon 1.4 [0c 0q 7f 1229s], pycdc 1.1 [0c 0q 5f 4685s], bddisasm 1.0 [0c 0q 3f 1095s], Vineflower 0.9 [0c 0q 4f 2491s], Krakatau 0.8 [0c 0q 1f 2265s]
 
-## Heisenbug (27)
+## Heisenbug (26)
 
-ndisasm 1.9 [0c 0q 0f 0s], DJ Java Decompiler 1.8 [0c 0q 0f 0s], Fernflower 1.8 [0c 0q 4f 0s], uncompyle6 1.8 [0c 7q 0f 0s], LLVM MC 1.8 [0c 0q 0f 0s], xdis 1.7 [0c 0q 0f 0s], Sourcer 1.6 [0c 0q 0f 0s], WDasm 1.6 [0c 0q 0f 0s], llvm-objdump 1.6 [0c 0q 0f 0s], uncompyle2 1.5 [0c 0q 1f 0s], Boomerang 1.5 [0c 0q 0f 0s], baksmali 1.5 [0c 0q 0f 0s], Intel XED 1.4 [0c 0q 0f 0s], JODE 1.4 [0c 0q 1f 0s], JD-Core 1.4 [0c 0q 2f 587s], r2ghidra 1.4 [0c 0q 5f 581s], iced-x86 1.4 [0c 0q 0f 0s], rellic 1.3 [0c 0q 0f 0s], dexdump 1.2 [0c 0q 0f 0s], decompyle6 1.2 [0c 0q 0f 0s], monodis 1.0 [0c 0q 0f 0s], Snowman 1.0 [0c 0q 4f 0s], JBytecodeViewer 0.9 [0c 0q 0f 0s], pycdas 0.8 [0c 0q 0f 0s], Miasm 0.8 [0c 0q 1f 0s], da65 0.7 [0c 0q 0f 0s], dissy 0.0* [0c 0q 2f 0s]
+ndisasm 1.9 [0c 0q 0f 0s], DJ Java Decompiler 1.8 [0c 0q 0f 0s], Fernflower 1.8 [0c 0q 4f 0s], uncompyle6 1.8 [0c 7q 0f 0s], LLVM MC 1.8 [0c 0q 0f 0s], xdis 1.7 [0c 0q 0f 0s], Sourcer 1.6 [0c 0q 0f 0s], llvm-objdump 1.6 [0c 0q 0f 0s], uncompyle2 1.5 [0c 0q 1f 0s], Boomerang 1.5 [0c 0q 0f 0s], baksmali 1.5 [0c 0q 0f 0s], Intel XED 1.4 [0c 0q 0f 0s], JODE 1.4 [0c 0q 1f 0s], JD-Core 1.4 [0c 0q 2f 587s], r2ghidra 1.4 [0c 0q 5f 581s], iced-x86 1.4 [0c 0q 0f 0s], rellic 1.3 [0c 0q 0f 0s], dexdump 1.2 [0c 0q 0f 0s], decompyle6 1.2 [0c 0q 0f 0s], monodis 1.0 [0c 0q 0f 0s], Snowman 1.0 [0c 0q 4f 0s], JBytecodeViewer 0.9 [0c 0q 0f 0s], pycdas 0.8 [0c 0q 0f 0s], Miasm 0.8 [0c 0q 1f 0s], da65 0.7 [0c 0q 0f 0s], dissy 0.0* [0c 0q 2f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

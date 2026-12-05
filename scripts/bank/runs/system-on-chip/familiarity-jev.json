@@ -1,0 +1,2158 @@
+{
+ "Apple M1": {
+  "score": 4.54,
+  "confidence": 0.63
+ },
+ "Snapdragon": {
+  "score": 4.39,
+  "confidence": 0.6
+ },
+ "Exynos": {
+  "score": 2.66,
+  "confidence": 0.62
+ },
+ "Apple silicon": {
+  "score": 3.82,
+  "confidence": 0.34
+ },
+ "Broadcom BCM2835": {
+  "score": 2.39,
+  "confidence": 0.53
+ },
+ "ESP32": {
+  "score": 3.21,
+  "confidence": 0.62
+ },
+ "Snapdragon X Elite": {
+  "score": 2.35,
+  "confidence": 0.38
+ },
+ "Rockchip RK3399": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "Allwinner A64": {
+  "score": 1.27,
+  "confidence": 0.69
+ },
+ "Tegra X1": {
+  "score": 2.22,
+  "confidence": 0.62
+ },
+ "Apple A7": {
+  "score": 2.35,
+  "confidence": 0.52
+ },
+ "Apple M1 Pro": {
+  "score": 3.56,
+  "confidence": 0.23
+ },
+ "Apple M1 Max": {
+  "score": 3.28,
+  "confidence": 0.46
+ },
+ "Apple M1 Ultra": {
+  "score": 2.85,
+  "confidence": 0.47
+ },
+ "Apple M2": {
+  "score": 3.62,
+  "confidence": 0.44
+ },
+ "Apple M2 Pro": {
+  "score": 2.99,
+  "confidence": 0.45
+ },
+ "Apple M2 Max": {
+  "score": 2.63,
+  "confidence": 0.41
+ },
+ "Apple M2 Ultra": {
+  "score": 2.2,
+  "confidence": 0.36
+ },
+ "Apple M3": {
+  "score": 3.48,
+  "confidence": 0.45
+ },
+ "Apple M3 Pro": {
+  "score": 3.03,
+  "confidence": 0.44
+ },
+ "Apple M3 Max": {
+  "score": 2.87,
+  "confidence": 0.43
+ },
+ "Apple M4": {
+  "score": 2.94,
+  "confidence": 0.51
+ },
+ "Zynq UltraScale+ MPSoC": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ "Tegra": {
+  "score": 2.91,
+  "confidence": 0.66
+ },
+ "OMAP": {
+  "score": 1.85,
+  "confidence": 0.54
+ },
+ "Apple A4": {
+  "score": 2.1,
+  "confidence": 0.54
+ },
+ "Apple A17 Pro": {
+  "score": 3.05,
+  "confidence": 0.54
+ },
+ "Apple M5": {
+  "score": 2.56,
+  "confidence": 0.38
+ },
+ "Google Tensor": {
+  "score": 2.17,
+  "confidence": 0.63
+ },
+ "AMD APU": {
+  "score": 2.79,
+  "confidence": 0.47
+ },
+ "MediaTek Helio": {
+  "score": 2.69,
+  "confidence": 0.6
+ },
+ "MediaTek Dimensity": {
+  "score": 2.74,
+  "confidence": 0.6
+ },
+ "Kirin": {
+  "score": 2.71,
+  "confidence": 0.64
+ },
+ "NVIDIA Jetson Orin": {
+  "score": 2.37,
+  "confidence": 0.63
+ },
+ "ESP8266": {
+  "score": 3.08,
+  "confidence": 0.68
+ },
+ "nRF52840": {
+  "score": 1.74,
+  "confidence": 0.58
+ },
+ "Cell Broadband Engine": {
+  "score": 1.99,
+  "confidence": 0.45
+ },
+ "Zynq-7000": {
+  "score": 1.7,
+  "confidence": 0.58
+ },
+ "Rocket Chip": {
+  "score": 1.23,
+  "confidence": 0.62
+ },
+ "Tesla FSD chip": {
+  "score": 2.27,
+  "confidence": 0.62
+ },
+ "Apple A-series": {
+  "score": 3.52,
+  "confidence": 0.53
+ },
+ "Snapdragon 845": {
+  "score": 3.22,
+  "confidence": 0.55
+ },
+ "Snapdragon 835": {
+  "score": 2.66,
+  "confidence": 0.56
+ },
+ "Snapdragon 820": {
+  "score": 3.33,
+  "confidence": 0.55
+ },
+ "Snapdragon 810": {
+  "score": 2.51,
+  "confidence": 0.48
+ },
+ "Snapdragon 855": {
+  "score": 3.46,
+  "confidence": 0.52
+ },
+ "Snapdragon 865": {
+  "score": 3.37,
+  "confidence": 0.54
+ },
+ "Snapdragon 888": {
+  "score": 3.54,
+  "confidence": 0.52
+ },
+ "Snapdragon 8 Gen 1": {
+  "score": 3.05,
+  "confidence": 0.55
+ },
+ "Snapdragon 8 Gen 2": {
+  "score": 3.37,
+  "confidence": 0.54
+ },
+ "Snapdragon 8 Gen 3": {
+  "score": 3.22,
+  "confidence": 0.54
+ },
+ "Snapdragon 8 Elite": {
+  "score": 2.8,
+  "confidence": 0.5
+ },
+ "Snapdragon X Plus": {
+  "score": 1.95,
+  "confidence": 0.4
+ },
+ "Rockchip RK3588": {
+  "score": 1.47,
+  "confidence": 0.67
+ },
+ "Allwinner H6": {
+  "score": 0.86,
+  "confidence": 0.75
+ },
+ "Exynos 2200": {
+  "score": 1.63,
+  "confidence": 0.61
+ },
+ "Exynos 7420": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "Exynos 9810": {
+  "score": 1.63,
+  "confidence": 0.6
+ },
+ "Exynos 990": {
+  "score": 1.66,
+  "confidence": 0.58
+ },
+ "Tegra K1 64-bit": {
+  "score": 1.32,
+  "confidence": 0.64
+ },
+ "Tegra X2": {
+  "score": 1.82,
+  "confidence": 0.55
+ },
+ "Tegra Xavier": {
+  "score": 1.98,
+  "confidence": 0.64
+ },
+ "Tegra Orin": {
+  "score": 2.11,
+  "confidence": 0.6
+ },
+ "Tegra Thor": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Apple A8": {
+  "score": 2.38,
+  "confidence": 0.55
+ },
+ "Apple A9": {
+  "score": 2.26,
+  "confidence": 0.52
+ },
+ "Apple A10 Fusion": {
+  "score": 2.5,
+  "confidence": 0.51
+ },
+ "Apple A11 Bionic": {
+  "score": 2.93,
+  "confidence": 0.53
+ },
+ "Apple T2": {
+  "score": 1.8,
+  "confidence": 0.54
+ },
+ "Apple M3 Ultra": {
+  "score": 1.76,
+  "confidence": 0.46
+ },
+ "Versal": {
+  "score": 0.96,
+  "confidence": 0.73
+ },
+ "Apple A5": {
+  "score": 2.7,
+  "confidence": 0.56
+ },
+ "Apple A6": {
+  "score": 2.47,
+  "confidence": 0.55
+ },
+ "Apple A12": {
+  "score": 3.39,
+  "confidence": 0.52
+ },
+ "Apple A13": {
+  "score": 3.26,
+  "confidence": 0.53
+ },
+ "Apple A14": {
+  "score": 3.45,
+  "confidence": 0.51
+ },
+ "Apple A15": {
+  "score": 3.37,
+  "confidence": 0.53
+ },
+ "Apple A16": {
+  "score": 2.92,
+  "confidence": 0.54
+ },
+ "Apple A18": {
+  "score": 1.98,
+  "confidence": 0.45
+ },
+ "Apple A19": {
+  "score": 1.98,
+  "confidence": 0.36
+ },
+ "AWS Graviton": {
+  "score": 2.05,
+  "confidence": 0.43
+ },
+ "Cypress PSoC": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "Rockchip RK3288": {
+  "score": 1.25,
+  "confidence": 0.68
+ },
+ "i.MX": {
+  "score": 2.04,
+  "confidence": 0.62
+ },
+ "NXP LPC": {
+  "score": 2.01,
+  "confidence": 0.44
+ },
+ "RP2040": {
+  "score": 2.3,
+  "confidence": 0.58
+ },
+ "RP2350": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "STM32": {
+  "score": 2.78,
+  "confidence": 0.66
+ },
+ "Microsoft SQ1": {
+  "score": 1.56,
+  "confidence": 0.58
+ },
+ "Snapdragon S4": {
+  "score": 2.31,
+  "confidence": 0.52
+ },
+ "MediaTek Dimensity 9300": {
+  "score": 2.02,
+  "confidence": 0.61
+ },
+ "Exynos 2400": {
+  "score": 1.56,
+  "confidence": 0.63
+ },
+ "Allwinner A13": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "Allwinner A20": {
+  "score": 1.49,
+  "confidence": 0.64
+ },
+ "Allwinner H3": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "Tegra 2": {
+  "score": 2.13,
+  "confidence": 0.6
+ },
+ "Tegra 3": {
+  "score": 2.08,
+  "confidence": 0.61
+ },
+ "Tegra 4": {
+  "score": 2.12,
+  "confidence": 0.6
+ },
+ "Nvidia Grace": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "AMD Llano": {
+  "score": 1.54,
+  "confidence": 0.62
+ },
+ "AMD Trinity": {
+  "score": 1.55,
+  "confidence": 0.63
+ },
+ "AMD Kaveri": {
+  "score": 1.18,
+  "confidence": 0.71
+ },
+ "AMD Raven Ridge": {
+  "score": 1.89,
+  "confidence": 0.62
+ },
+ "AMD Renoir": {
+  "score": 2.23,
+  "confidence": 0.57
+ },
+ "TI Keystone": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "HiSilicon": {
+  "score": 1.83,
+  "confidence": 0.53
+ },
+ "MediaTek Dimensity 9000": {
+  "score": 2.04,
+  "confidence": 0.62
+ },
+ "Intel Lunar Lake": {
+  "score": 1.54,
+  "confidence": 0.55
+ },
+ "Intel Meteor Lake": {
+  "score": 1.78,
+  "confidence": 0.5
+ },
+ "Ampere Altra": {
+  "score": 1.6,
+  "confidence": 0.58
+ },
+ "PULPino": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "NVIDIA Drive Orin": {
+  "score": 1.83,
+  "confidence": 0.53
+ },
+ "Motorola DragonBall": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "AMD Ryzen Z1": {
+  "score": 1.76,
+  "confidence": 0.53
+ },
+ "Nordic nRF5340": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "AmpereOne": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "TI Sitara AM335x": {
+  "score": 1.19,
+  "confidence": 0.72
+ },
+ "AMD Ryzen AI 300": {
+  "score": 1.5,
+  "confidence": 0.61
+ },
+ "ESP32-C6": {
+  "score": 1.95,
+  "confidence": 0.62
+ },
+ "AMD Ryzen Z1 Extreme": {
+  "score": 1.76,
+  "confidence": 0.55
+ },
+ "Snapdragon 410": {
+  "score": 2.38,
+  "confidence": 0.52
+ },
+ "Snapdragon 808": {
+  "score": 2.02,
+  "confidence": 0.41
+ },
+ "Snapdragon 625": {
+  "score": 2.26,
+  "confidence": 0.55
+ },
+ "Snapdragon 660": {
+  "score": 2.73,
+  "confidence": 0.53
+ },
+ "Snapdragon 630": {
+  "score": 2.09,
+  "confidence": 0.43
+ },
+ "Snapdragon 670": {
+  "score": 2.34,
+  "confidence": 0.56
+ },
+ "Snapdragon 7c": {
+  "score": 2.24,
+  "confidence": 0.54
+ },
+ "Snapdragon 7c+ Gen 3": {
+  "score": 1.38,
+  "confidence": 0.64
+ },
+ "Snapdragon 8cx": {
+  "score": 2.07,
+  "confidence": 0.43
+ },
+ "Snapdragon 8cx Gen 3": {
+  "score": 1.86,
+  "confidence": 0.49
+ },
+ "QCM6490": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "Rockchip PX30": {
+  "score": 0.87,
+  "confidence": 0.73
+ },
+ "Rockchip RK3308": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "Rockchip RK3328": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "Rockchip RK3368": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "Rockchip RK3399Pro": {
+  "score": 1.01,
+  "confidence": 0.71
+ },
+ "Rockchip RK3566": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "Rockchip RK3568": {
+  "score": 1.22,
+  "confidence": 0.73
+ },
+ "Rockchip RK3576": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "Amlogic S905": {
+  "score": 1.52,
+  "confidence": 0.67
+ },
+ "Amlogic S912": {
+  "score": 1.15,
+  "confidence": 0.71
+ },
+ "Amlogic S922X": {
+  "score": 0.96,
+  "confidence": 0.73
+ },
+ "Amlogic A311D": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "Allwinner H5": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "Allwinner H616": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "Allwinner A523": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "MediaTek Helio P10": {
+  "score": 1.74,
+  "confidence": 0.56
+ },
+ "MediaTek Helio P90": {
+  "score": 1.81,
+  "confidence": 0.55
+ },
+ "MediaTek Helio X10": {
+  "score": 1.86,
+  "confidence": 0.53
+ },
+ "MediaTek Helio X20": {
+  "score": 1.84,
+  "confidence": 0.52
+ },
+ "MediaTek Dimensity 1200": {
+  "score": 2.19,
+  "confidence": 0.6
+ },
+ "MediaTek MT8173": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "MediaTek MT8195": {
+  "score": 1.27,
+  "confidence": 0.7
+ },
+ "i.MX 8M Mini": {
+  "score": 1.61,
+  "confidence": 0.63
+ },
+ "i.MX 8M Nano": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "i.MX 8M Plus": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "i.MX 8M Quad": {
+  "score": 1.68,
+  "confidence": 0.58
+ },
+ "i.MX 93": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "i.MX 95": {
+  "score": 0.83,
+  "confidence": 0.73
+ },
+ "Exynos 5433": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "Exynos 7870": {
+  "score": 1.41,
+  "confidence": 0.66
+ },
+ "Exynos 7885": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "Exynos 850": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "Exynos 8895": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "Apple A8X": {
+  "score": 1.66,
+  "confidence": 0.57
+ },
+ "Apple A9X": {
+  "score": 1.85,
+  "confidence": 0.52
+ },
+ "Apple A10X Fusion": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "Versal Net": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Apple A5X": {
+  "score": 2.0,
+  "confidence": 0.6
+ },
+ "Apple A6X": {
+  "score": 1.71,
+  "confidence": 0.58
+ },
+ "Apple A12X": {
+  "score": 2.06,
+  "confidence": 0.61
+ },
+ "Apple S1": {
+  "score": 1.83,
+  "confidence": 0.53
+ },
+ "Apple S2": {
+  "score": 1.89,
+  "confidence": 0.5
+ },
+ "Freedom U540": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "Qualcomm Centriq": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Nomadik": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "NovaThor": {
+  "score": 0.91,
+  "confidence": 0.73
+ },
+ "Marvell Orion": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Sitara": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ "Geode": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "EFM32": {
+  "score": 1.25,
+  "confidence": 0.72
+ },
+ "SmartFusion": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "Microsoft SQ2": {
+  "score": 1.37,
+  "confidence": 0.59
+ },
+ "Microsoft SQ3": {
+  "score": 1.17,
+  "confidence": 0.61
+ },
+ "Snapdragon XR2": {
+  "score": 1.76,
+  "confidence": 0.56
+ },
+ "RZ/G2L": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "TI AM62x": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "TI AM64x": {
+  "score": 0.69,
+  "confidence": 0.73
+ },
+ "MediaTek Kompanio": {
+  "score": 1.77,
+  "confidence": 0.56
+ },
+ "MediaTek Genio": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "MediaTek Pentonic": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "MediaTek Filogic": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "MediaTek MT6589": {
+  "score": 1.2,
+  "confidence": 0.67
+ },
+ "MediaTek Helio P60": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "MediaTek Helio G99": {
+  "score": 1.83,
+  "confidence": 0.54
+ },
+ "MediaTek Dimensity 1000": {
+  "score": 1.7,
+  "confidence": 0.57
+ },
+ "MediaTek MT3620": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "Exynos 4210": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "Exynos 5250": {
+  "score": 1.19,
+  "confidence": 0.69
+ },
+ "Exynos 8890": {
+  "score": 1.46,
+  "confidence": 0.62
+ },
+ "Samsung Hummingbird": {
+  "score": 1.05,
+  "confidence": 0.7
+ },
+ "Apple A12Z Bionic": {
+  "score": 2.13,
+  "confidence": 0.62
+ },
+ "Apple T1": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "Apple R1": {
+  "score": 1.56,
+  "confidence": 0.57
+ },
+ "Apple H1": {
+  "score": 1.49,
+  "confidence": 0.58
+ },
+ "Rockchip RV1108": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Rockchip RK1808": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "Rockchip RV1109": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Rockchip RK3188": {
+  "score": 0.96,
+  "confidence": 0.73
+ },
+ "Rockchip RK3066": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "Allwinner A80": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "Allwinner R8": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "Allwinner T3": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "Tegra APX": {
+  "score": 1.07,
+  "confidence": 0.69
+ },
+ "Tegra 4i": {
+  "score": 1.34,
+  "confidence": 0.65
+ },
+ "Nvidia Atlan": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "AMD Richland": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "AMD Kabini": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "AMD Temash": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "AMD Carrizo": {
+  "score": 1.04,
+  "confidence": 0.71
+ },
+ "AMD Bristol Ridge": {
+  "score": 1.06,
+  "confidence": 0.66
+ },
+ "AMD Picasso": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "AMD Lucienne": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "AMD Cezanne": {
+  "score": 1.63,
+  "confidence": 0.54
+ },
+ "AMD Rembrandt": {
+  "score": 1.55,
+  "confidence": 0.6
+ },
+ "AMD Phoenix": {
+  "score": 1.54,
+  "confidence": 0.62
+ },
+ "AMD Dragon Range": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "AMD Mendocino": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "AMD Brazos": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "APM X-Gene": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "Atmel AT91": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "NXP DPAA2": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Marvell Octeon": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Snapdragon 430": {
+  "score": 2.12,
+  "confidence": 0.56
+ },
+ "Snapdragon 425": {
+  "score": 2.04,
+  "confidence": 0.44
+ },
+ "Snapdragon 615": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "Snapdragon 650": {
+  "score": 2.28,
+  "confidence": 0.57
+ },
+ "Snapdragon 652": {
+  "score": 2.43,
+  "confidence": 0.48
+ },
+ "Snapdragon 450": {
+  "score": 2.35,
+  "confidence": 0.53
+ },
+ "Snapdragon 632": {
+  "score": 2.42,
+  "confidence": 0.51
+ },
+ "Snapdragon 636": {
+  "score": 2.62,
+  "confidence": 0.54
+ },
+ "Snapdragon 662": {
+  "score": 2.24,
+  "confidence": 0.55
+ },
+ "Snapdragon 460": {
+  "score": 2.39,
+  "confidence": 0.5
+ },
+ "Snapdragon 665": {
+  "score": 2.59,
+  "confidence": 0.54
+ },
+ "Snapdragon 690": {
+  "score": 2.54,
+  "confidence": 0.54
+ },
+ "Snapdragon 695": {
+  "score": 2.5,
+  "confidence": 0.52
+ },
+ "Snapdragon 720G": {
+  "score": 2.53,
+  "confidence": 0.55
+ },
+ "Snapdragon 750G": {
+  "score": 2.16,
+  "confidence": 0.57
+ },
+ "Snapdragon 778G": {
+  "score": 2.6,
+  "confidence": 0.57
+ },
+ "Snapdragon 4 Gen 2": {
+  "score": 1.96,
+  "confidence": 0.46
+ },
+ "Snapdragon 850": {
+  "score": 2.66,
+  "confidence": 0.46
+ },
+ "Snapdragon X2 Elite": {
+  "score": 1.96,
+  "confidence": 0.4
+ },
+ "Amlogic S905W": {
+  "score": 0.83,
+  "confidence": 0.75
+ },
+ "Snapdragon XR1": {
+  "score": 1.76,
+  "confidence": 0.55
+ },
+ "MSM8974": {
+  "score": 1.72,
+  "confidence": 0.5
+ },
+ "Snapdragon Wear 3100": {
+  "score": 1.55,
+  "confidence": 0.64
+ },
+ "R-Car H3": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "R-Car M3-W": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Snapdragon Wear 4100+": {
+  "score": 1.44,
+  "confidence": 0.63
+ },
+ "MediaTek MT6595": {
+  "score": 1.22,
+  "confidence": 0.68
+ },
+ "MediaTek Helio X30": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "MediaTek MT6575": {
+  "score": 1.09,
+  "confidence": 0.69
+ },
+ "Exynos 5420": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "Exynos 2100": {
+  "score": 1.58,
+  "confidence": 0.6
+ },
+ "Exynos 2600": {
+  "score": 1.34,
+  "confidence": 0.67
+ },
+ "Exynos 1280": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ "Allwinner A31": {
+  "score": 1.01,
+  "confidence": 0.73
+ },
+ "Allwinner R40": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "MT6582": {
+  "score": 1.26,
+  "confidence": 0.68
+ },
+ "Apple S9": {
+  "score": 1.36,
+  "confidence": 0.66
+ },
+ "AMD G-Series": {
+  "score": 0.9,
+  "confidence": 0.73
+ },
+ "Unisoc Tiger": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "AMD Strix Point": {
+  "score": 1.02,
+  "confidence": 0.7
+ },
+ "Fujitsu A64FX": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "Intel Xeon D": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "Microsoft Cobalt 100": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Google Axion": {
+  "score": 0.97,
+  "confidence": 0.67
+ },
+ "Marvell ThunderX2": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "Cavium ThunderX": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "Huawei Kunpeng 920": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "STM32WB": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "Kendryte K210": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "TI CC2640": {
+  "score": 0.96,
+  "confidence": 0.73
+ },
+ "Silicon Labs EFR32": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "TI CC3200": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "TI CC1352": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "PS5 Oberon": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "Xbox Series X Scarlett": {
+  "score": 2.05,
+  "confidence": 0.4
+ },
+ "Steam Deck Aerith": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Nvidia Tegra T239": {
+  "score": 1.27,
+  "confidence": 0.7
+ },
+ "Intel Cyclone V SoC": {
+  "score": 1.48,
+  "confidence": 0.63
+ },
+ "AMD Versal": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "Microchip PolarFire SoC": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "Intel Arria 10 SoC": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "Intel Stratix 10 SoC": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "Xilinx Zynq UltraScale+ RFSoC": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "OpenTitan": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "OpenPiton": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Mobileye EyeQ5": {
+  "score": 1.36,
+  "confidence": 0.69
+ },
+ "NVIDIA BlueField-3": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "Freescale QorIQ": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "Qualcomm Snapdragon Ride": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ "Google Edge TPU": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ "Intel Quark": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "Apple A20 Pro": {
+  "score": 1.6,
+  "confidence": 0.22
+ },
+ "Intel Atom Z2460": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "Marvell PXA270": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Sun UltraSPARC T2": {
+  "score": 1.13,
+  "confidence": 0.68
+ },
+ "Scorpio Engine": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "SiFive FU540": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "SiFive FU740": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Mobileye EyeQ6": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "StrongARM SA-1100": {
+  "score": 0.89,
+  "confidence": 0.68
+ },
+ "NXP i.MX 8M": {
+  "score": 1.59,
+  "confidence": 0.62
+ },
+ "Intel Lakefield": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "Microsoft Azure Cobalt 100": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Allwinner D1": {
+  "score": 0.71,
+  "confidence": 0.71
+ },
+ "Samsung Exynos 5422": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "Zynq UltraScale+ RFSoC": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "Intel Movidius Myriad X": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "Allwinner H618": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Exynos 5422": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "AMD R-Series": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ "Intel Alder Lake-N": {
+  "score": 1.31,
+  "confidence": 0.62
+ },
+ "Microsemi SmartFusion2": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Altera Arria V SoC": {
+  "score": 0.93,
+  "confidence": 0.73
+ },
+ "PULP": {
+  "score": 1.33,
+  "confidence": 0.62
+ },
+ "QCS404": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "QRB5165": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "SA8155P": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "SA8295P": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "IPQ8074": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "IPQ6018": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "IPQ9574": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "IPQ5018": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Rockchip RK3528": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "Rockchip RK3562": {
+  "score": 1.01,
+  "confidence": 0.73
+ },
+ "Amlogic S905D3": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "Allwinner A100": {
+  "score": 0.79,
+  "confidence": 0.73
+ },
+ "Allwinner A133": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "Allwinner H700": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "MediaTek MT2712": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "MediaTek MT7622": {
+  "score": 1.37,
+  "confidence": 0.67
+ },
+ "MediaTek MT7981": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "MediaTek Filogic 830": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "MediaTek Filogic 880": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "MediaTek MT8167": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "MediaTek MT8183": {
+  "score": 1.08,
+  "confidence": 0.69
+ },
+ "MediaTek MT8186": {
+  "score": 0.93,
+  "confidence": 0.73
+ },
+ "MediaTek MT8188": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "MediaTek MT8192": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "MediaTek MT8196": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ "MediaTek MT8365": {
+  "score": 0.8,
+  "confidence": 0.71
+ },
+ "MediaTek Genio 510": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "MediaTek Genio 700": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "MediaTek Genio 1200": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "MediaTek MT8516": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "NXP LS1012A": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "NXP LS1028A": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "NXP LS1043A": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "NXP LS1046A": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "NXP LS1088A": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "NXP LS2080A": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "NXP LS2088A": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "NXP LX2160A": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "NXP LX2162A": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "i.MX 8QuadMax": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "i.MX 8QuadXPlus": {
+  "score": 1.24,
+  "confidence": 0.69
+ },
+ "i.MX 8DualX": {
+  "score": 1.03,
+  "confidence": 0.71
+ },
+ "i.MX 8DXL": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "i.MX 8ULP": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "i.MX 91": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "i.MX 94": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "i.MX 952": {
+  "score": 0.81,
+  "confidence": 0.68
+ },
+ "NXP S32G2": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "NXP S32G3": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "NXP S32N79": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "NXP S32V234": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Exynos Auto V9": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Exynos Auto V920": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "SigmaTel STMP3700": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Motorola X8 Mobile Computing System": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "AMD Élan": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Vortex86": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "VEGA Microprocessors": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "Hercules": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ "QSD8250": {
+  "score": 1.12,
+  "confidence": 0.45
+ },
+ "MSM7200": {
+  "score": 1.2,
+  "confidence": 0.64
+ },
+ "RZ/V2H": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "RZ/G2M": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "TI J721E": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "MediaTek MT6516": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "Exynos W920": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Allwinner F1C100s": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "AMD Carrizo-L": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "AMD Stoney Ridge": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "AMD Barceló": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "AMD Dalí": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "AMD Pollock": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "AMD Hondo": {
+  "score": 0.84,
+  "confidence": 0.72
+ },
+ "AMD Beema": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "AMD Mullins": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ "AMD Steppe Eagle": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "AMD Crowned Eagle": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "AMD Bald Eagle": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "AMD Merlin Falcon": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "AMD Brown Falcon": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "AMD Prairie Falcon": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "AMD Great Horned Owl": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "AMD Banded Kestrel": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "AMD Grey Hawk": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "AMD River Hawk": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "AMD Kyoto": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "AMD Toronto": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Marvell Dove": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Pistachio": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "ST SPEAr": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Lantiq XWAY": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "NXP LPC32xx": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "TI AM43xx": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Broadcom BCM63xx": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "QCS8550": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "SA8540P": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "IPQ5332": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "IPQ5424": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "QDU1000": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Rockchip RK3318": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "Rockchip RK3582": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "Amlogic S805X": {
+  "score": 0.86,
+  "confidence": 0.75
+ },
+ "Amlogic S4": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Amlogic A1": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "Amlogic AXG": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Amlogic A4": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "Amlogic A5": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "Amlogic C3": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "Amlogic S6": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "Amlogic A311D2": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "NXP i.MX 8DXP": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "MSM7000": {
+  "score": 1.12,
+  "confidence": 0.68
+ },
+ "QCS605": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "R-Car M3-N": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "R-Car V3M": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "R-Car V3H": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "R-Car E3": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "R-Car D3": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "R-Car V3U": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "R-Car S4": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "R-Car V4H": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "R-Car V4M": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "R-Car X5H": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "RZ/G2UL": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "RZ/V2L": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "RZ/G3S": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "RZ/V2M": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "RZ/G3E": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "RZ/V2N": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "RZ/T2H": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "RZ/N2H": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "RZ/G2N": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "RZ/G2H": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "RZ/G2E": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "TI AM62A": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "TI AM62P": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "TI AM65x": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "TI AM68": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "TI AM69": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "TI AM67A": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "TI J7200": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "TI J721S2": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "TI J784S4": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "TI J722S": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "Qualcomm QCC5100": {
+  "score": 0.88,
+  "confidence": 0.71
+ },
+ "MediaTek MT2503": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Exynos 9110": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Rockchip RK3530": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "Rockchip x3-C3230RK": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Allwinner F1C200s": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "MT6572": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ "MT2625": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Apple W1": {
+  "score": 1.28,
+  "confidence": 0.69
+ },
+ "Rockchip RK2918": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "Rockchip RK3036": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Tegra T239": {
+  "score": 1.29,
+  "confidence": 0.68
+ },
+ "AMD Gorgon Point": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "MediaTek MT6858": {
+  "score": 1.01,
+  "confidence": 0.64
+ },
+ "Qualcomm SA8775P": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "Axis ARTPEC-9": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "Intel Moorestown": {
+  "score": 1.15,
+  "confidence": 0.66
+ },
+ "Alibaba Yitian 710": {
+  "score": 0.81,
+  "confidence": 0.71
+ },
+ "UltraSPARC T1": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "AMD Opteron A1100": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "Annapurna Labs Alpine": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "StarFive JH7110": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "Dialog DA14531": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Realtek RTL8710": {
+  "score": 1.17,
+  "confidence": 0.71
+ },
+ "Beken BK7231": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Bouffalo BL602": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Xbox One Durango": {
+  "score": 0.98,
+  "confidence": 0.68
+ },
+ "PS4 Liverpool": {
+  "score": 0.96,
+  "confidence": 0.49
+ },
+ "Xbox 360 Vejle": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Xbox Series S Lockhart": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "Steam Deck OLED Sephiroth": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "Altera Excalibur": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Microchip SmartFusion2": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "Intel Agilex SoC FPGA": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "LiteX": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "SiFive Freedom E310": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "PULPissimo": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Occamy": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "OpenSPARC T1": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Caravel": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Hailo-8": {
+  "score": 0.86,
+  "confidence": 0.71
+ },
+ "Marvell Armada": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ "Broadcom BCM5871X": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "NXP S32G": {
+  "score": 0.95,
+  "confidence": 0.71
+ },
+ "TI TDA4VM": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "Intel Movidius Myriad 2": {
+  "score": 0.77,
+  "confidence": 0.73
+ },
+ "StrongARM SA-1110": {
+  "score": 0.84,
+  "confidence": 0.67
+ },
+ "Cirrus Logic EP7312": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Intel XScale PXA255": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ "Atmel AT91SAM9": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "Samsung S5PC100": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "SpacemiT K1": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "TI Jacinto": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "DragonBall MC68328": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SiFive FE310": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "Qualcomm MSM7200": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "Telink TLSR8258": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "MediaTek MT7621": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "Amlogic S7": {
+  "score": 1.01,
+  "confidence": 0.73
+ },
+ "Allwinner H313": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Allwinner A527": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "RZ/G2LC": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Samsung S5L8900": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "Phytium FT-2000": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Realtek RTL8720DN": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "NXP Kinetis KW41Z": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "SweRVolf": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Ambarella CV": {
+  "score": 1.17,
+  "confidence": 0.7
+ }
+}

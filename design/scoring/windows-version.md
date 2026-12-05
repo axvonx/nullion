@@ -1,16 +1,16 @@
 # Scoring: windows-version (Name a Windows version)
 
-57 answers (Bit Flip and Works on my machine left out); 5 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+60 answers (Bit Flip and Works on my machine left out); 5 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 7 (12%) | 7 | 0 |
-| npe | 17 (30%) | 17 | 0 |
-| leak | 16 (28%) | 17 | 0 |
-| race | 4 (7%) | 5 | 0 |
-| heisenbug | 13 (23%) | 11 | 0 |
+| npe | 17 (28%) | 17 | 0 |
+| leak | 16 (27%) | 16 | 0 |
+| race | 4 (7%) | 4 | 0 |
+| heisenbug | 16 (27%) | 16 | 0 |
 
-Same tier as today: 55/57 (96%).
+Same tier as today: 60/60 (100%).
 
 ## Off-by-one (7)
 
@@ -28,8 +28,8 @@ Windows Phone 7 1.9 [2963c 19619q 0f 0s], Windows Server 2025 1.9 [7452c 30q 0f 
 
 Windows NT 3.5 1.5 [2759c 0q 0f 0s], Windows NT 3.51 1.3 [3321c 0q 0f 0s], Windows 10X 1.1 [1743c 0q 0f 0s], Windows Embedded Standard 1.0 [0c 17q 0f 0s]
 
-## Heisenbug (13)
+## Heisenbug (16)
 
-Windows Mobile 2003 1.6 [984c 3q 0f 0s], Windows Mobile 6.0 1.5 [995c 0q 0f 0s], Chicago 1.4 [0c 0q 0f 0s], Memphis 1.4 [0c 0q 0f 0s], Windows Small Business Server 1.4 [0c 0q 0f 0s], Neptune 1.0 [0c 0q 0f 0s], Cairo 0.8 [0c 0q 0f 0s], Windows Embedded POSReady 0.7 [0c 2q 0f 0s], Windows Embedded Handheld 0.6 [0c 0q 0f 0s], Windows Embedded for Point of Service 0.6 [0c 0q 0f 0s], Blackcomb 0.5 [0c 0q 0f 0s], Windows Embedded Compact 2013 0.5 [0c 0q 0f 0s], Vienna 0.0* [0c 0q 1f 0s]
+Windows 3.2 1.7 [0c 0q 1f 0s], Windows Mobile 2003 1.6 [984c 3q 0f 0s], Windows Mobile 6.0 1.5 [995c 0q 0f 0s], Windows/386 1.5 [0c 0q 0f 0s], Chicago 1.4 [0c 0q 0f 0s], Memphis 1.4 [0c 0q 0f 0s], Windows Small Business Server 1.4 [0c 0q 0f 0s], Neptune 1.0 [0c 0q 0f 0s], Cairo 0.8 [0c 0q 0f 0s], Windows/286 0.8 [0c 0q 0f 0s], Windows Embedded POSReady 0.7 [0c 2q 0f 0s], Windows Embedded Handheld 0.6 [0c 0q 0f 0s], Windows Embedded for Point of Service 0.6 [0c 0q 0f 0s], Blackcomb 0.5 [0c 0q 0f 0s], Windows Embedded Compact 2013 0.5 [0c 0q 0f 0s], Vienna 0.0* [0c 0q 1f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

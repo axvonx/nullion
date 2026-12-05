@@ -9,7 +9,7 @@
    "gpu"
   ]
  ],
- "Release-acquire model": [
+ "release-acquire model": [
   [
    "release-acquire",
    null
@@ -19,7 +19,7 @@
    "memory"
   ]
  ],
- "Scope consistency": [
+ "scope consistency": [
   [
    "scope consistency",
    null
@@ -51,13 +51,13 @@
    null
   ]
  ],
- "Location consistency": [
+ "location consistency": [
   [
    "location consistency",
    "memory"
   ]
  ],
- "Lazy release consistency": [
+ "lazy release consistency": [
   [
    "lazy release consistency",
    null
@@ -67,7 +67,7 @@
    "consistency"
   ]
  ],
- "Mixed consistency": [
+ "mixed consistency": [
   [
    "mixed consistency",
    "memory"
@@ -97,7 +97,7 @@
    "memory"
   ]
  ],
- "Linearizability": [
+ "linearizability": [
   [
    "linearizability",
    null
@@ -107,7 +107,7 @@
    null
   ]
  ],
- "Automatic update release consistency": [
+ "automatic update release consistency": [
   [
    "automatic update release consistency",
    null
@@ -127,7 +127,7 @@
    "sparc"
   ]
  ],
- "Causal memory": [
+ "causal memory": [
   [
    "causal memory",
    null
@@ -147,7 +147,7 @@
    null
   ]
  ],
- "Sequential consistency": [
+ "sequential consistency": [
   [
    "sequential consistency",
    null
@@ -165,7 +165,7 @@
    null
   ]
  ],
- "Eager release consistency": [
+ "eager release consistency": [
   [
    "eager release consistency",
    null
@@ -265,7 +265,7 @@
    null
   ]
  ],
- "Release consistency": [
+ "release consistency": [
   [
    "release consistency",
    null
@@ -321,7 +321,7 @@
    null
   ]
  ],
- "Hybrid consistency": [
+ "hybrid consistency": [
   [
    "hybrid consistency",
    "memory"
@@ -337,7 +337,7 @@
    null
   ]
  ],
- "Slow memory": [
+ "slow memory": [
   [
    "slow memory",
    "consistency"
@@ -349,13 +349,13 @@
    null
   ]
  ],
- "Weak ordering": [
+ "weak ordering": [
   [
    "weak ordering",
    "memory"
   ]
  ],
- "Home-based lazy release consistency": [
+ "home-based lazy release consistency": [
   [
    "home-based lazy release consistency",
    null
@@ -403,7 +403,7 @@
    null
   ]
  ],
- "Strict consistency": [
+ "strict consistency": [
   [
    "strict consistency",
    "memory"
@@ -429,7 +429,7 @@
    "java"
   ]
  ],
- "Processor consistency": [
+ "processor consistency": [
   [
    "processor consistency",
    null
@@ -479,7 +479,7 @@
    null
   ]
  ],
- "Original Java memory model": [
+ "original Java memory model": [
   [
    "original java memory model",
    null
@@ -499,7 +499,7 @@
    null
   ]
  ],
- "Lazy caching": [
+ "lazy caching": [
   [
    "lazy caching",
    "consistency"

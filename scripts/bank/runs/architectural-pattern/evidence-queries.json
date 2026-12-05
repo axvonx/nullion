@@ -1,5 +1,5 @@
 {
- "Half-Sync/Half-Async": [
+ "half-sync/half-async": [
   [
    "half-sync/half-async",
    null
@@ -9,7 +9,7 @@
    null
   ]
  ],
- "Event-driven architecture": [
+ "event-driven architecture": [
   [
    "event-driven architecture",
    null
@@ -23,13 +23,13 @@
    "event"
   ]
  ],
- "Onion architecture": [
+ "onion architecture": [
   [
    "onion architecture",
    null
   ]
  ],
- "Model-view-update": [
+ "model-view-update": [
   [
    "model-view-update",
    null
@@ -39,13 +39,13 @@
    "elm"
   ]
  ],
- "Passive view": [
+ "passive view": [
   [
    "passive view",
    null
   ]
  ],
- "Pipe and filter": [
+ "pipe and filter": [
   [
    "pipe and filter",
    null
@@ -55,7 +55,7 @@
    null
   ]
  ],
- "Tuple space": [
+ "tuple space": [
   [
    "tuple space",
    null
@@ -65,19 +65,19 @@
    null
   ]
  ],
- "Presentation-abstraction-control": [
+ "presentation-abstraction-control": [
   [
    "presentation-abstraction-control",
    null
   ]
  ],
- "Lambda architecture": [
+ "lambda architecture": [
   [
    "lambda architecture",
    null
   ]
  ],
- "Sidecar pattern": [
+ "sidecar pattern": [
   [
    "sidecar pattern",
    null
@@ -87,7 +87,7 @@
    "container"
   ]
  ],
- "Presentation-Domain-Data Layering": [
+ "presentation-domain-data layering": [
   [
    "presentation domain data layering",
    null
@@ -103,19 +103,19 @@
    "controller"
   ]
  ],
- "Broker topology": [
+ "broker topology": [
   [
    "broker topology",
    null
   ]
  ],
- "Vertical slice architecture": [
+ "vertical slice architecture": [
   [
    "vertical slice architecture",
    null
   ]
  ],
- "Shared-nothing architecture": [
+ "shared-nothing architecture": [
   [
    "shared-nothing architecture",
    null
@@ -125,7 +125,7 @@
    "architecture"
   ]
  ],
- "Model-View-Intent": [
+ "model-view-intent": [
   [
    "model-view-intent",
    null
@@ -135,13 +135,13 @@
    "intent"
   ]
  ],
- "Cell-based architecture": [
+ "cell-based architecture": [
   [
    "cell-based architecture",
    null
   ]
  ],
- "Model–view–presenter": [
+ "model–view–presenter": [
   [
    "model-view-presenter",
    null
@@ -151,7 +151,7 @@
    "presenter"
   ]
  ],
- "Anti-corruption layer": [
+ "anti-corruption layer": [
   [
    "anti-corruption layer",
    null
@@ -161,7 +161,7 @@
    null
   ]
  ],
- "Peer-to-peer": [
+ "peer-to-peer": [
   [
    "peer-to-peer",
    null
@@ -171,7 +171,7 @@
    "network"
   ]
  ],
- "Model–view–viewmodel": [
+ "model–view–viewmodel": [
   [
    "model-view-viewmodel",
    null
@@ -181,13 +181,13 @@
    null
   ]
  ],
- "Batch sequential": [
+ "batch sequential": [
   [
    "batch sequential",
    null
   ]
  ],
- "Self-contained system": [
+ "self-contained system": [
   [
    "self-contained system",
    null
@@ -197,7 +197,7 @@
    null
   ]
  ],
- "Modular monolith": [
+ "modular monolith": [
   [
    "modular monolith",
    null
@@ -213,7 +213,7 @@
    null
   ]
  ],
- "Entity component system": [
+ "entity component system": [
   [
    "entity component system",
    null
@@ -227,13 +227,13 @@
    "entity"
   ]
  ],
- "Event sourcing": [
+ "event sourcing": [
   [
    "event sourcing",
    null
   ]
  ],
- "Master-worker": [
+ "master-worker": [
   [
    "master-worker",
    null
@@ -261,7 +261,7 @@
    "react"
   ]
  ],
- "Staged event-driven architecture": [
+ "staged event-driven architecture": [
   [
    "staged event-driven architecture",
    null
@@ -271,7 +271,7 @@
    "stage"
   ]
  ],
- "Publish–subscribe": [
+ "publish–subscribe": [
   [
    "publish-subscribe",
    null
@@ -285,7 +285,7 @@
    null
   ]
  ],
- "Microservices": [
+ "microservices": [
   [
    "microservices",
    null
@@ -305,13 +305,13 @@
    null
   ]
  ],
- "Forwarder-receiver": [
+ "forwarder-receiver": [
   [
    "forwarder-receiver",
    null
   ]
  ],
- "Proactor": [
+ "proactor": [
   [
    "proactor pattern",
    null
@@ -335,7 +335,7 @@
    "architecture"
   ]
  ],
- "Leader-follower": [
+ "leader-follower": [
   [
    "leader-follower",
    null
@@ -345,7 +345,7 @@
    "replication"
   ]
  ],
- "Micro frontend": [
+ "micro frontend": [
   [
    "micro frontend",
    null
@@ -359,7 +359,7 @@
    null
   ]
  ],
- "Monolith": [
+ "monolith": [
   [
    "monolithic architecture",
    null
@@ -373,13 +373,13 @@
    "microservices"
   ]
  ],
- "Model–view–adapter": [
+ "model–view–adapter": [
   [
    "model-view-adapter",
    null
   ]
  ],
- "Layered architecture": [
+ "layered architecture": [
   [
    "layered architecture",
    null
@@ -393,7 +393,7 @@
    null
   ]
  ],
- "Serverless computing": [
+ "serverless computing": [
   [
    "serverless computing",
    null
@@ -407,25 +407,25 @@
    "lambda"
   ]
  ],
- "Client-dispatcher-server": [
+ "client-dispatcher-server": [
   [
    "client-dispatcher-server",
    null
   ]
  ],
- "Reactor pattern": [
+ "reactor pattern": [
   [
    "reactor pattern",
    null
   ]
  ],
- "Service-based architecture": [
+ "service-based architecture": [
   [
    "service-based architecture",
    null
   ]
  ],
- "Supervisor tree": [
+ "supervisor tree": [
   [
    "supervisor tree",
    null
@@ -435,13 +435,13 @@
    null
   ]
  ],
- "Event-carried state transfer": [
+ "event-carried state transfer": [
   [
    "event-carried state transfer",
    null
   ]
  ],
- "Blackboard": [
+ "blackboard": [
   [
    "blackboard architecture",
    null
@@ -455,7 +455,7 @@
    null
   ]
  ],
- "Shared-disk architecture": [
+ "shared-disk architecture": [
   [
    "shared-disk architecture",
    null
@@ -465,7 +465,7 @@
    "database"
   ]
  ],
- "Service-oriented architecture": [
+ "service-oriented architecture": [
   [
    "service-oriented architecture",
    null
@@ -475,7 +475,7 @@
    "service"
   ]
  ],
- "Microkernel architecture": [
+ "microkernel architecture": [
   [
    "microkernel architecture",
    null
@@ -489,7 +489,7 @@
    null
   ]
  ],
- "Client-server": [
+ "client-server": [
   [
    "client-server",
    null
@@ -499,7 +499,7 @@
    null
   ]
  ],
- "Hexagonal architecture": [
+ "hexagonal architecture": [
   [
    "hexagonal architecture",
    null
@@ -523,7 +523,7 @@
    "lakehouse"
   ]
  ],
- "Entity–control–boundary": [
+ "entity–control–boundary": [
   [
    "entity-control-boundary",
    null
@@ -533,13 +533,13 @@
    "boundary"
   ]
  ],
- "Actor model": [
+ "actor model": [
   [
    "actor model",
    null
   ]
  ],
- "Message bus": [
+ "message bus": [
   [
    "message bus",
    null
@@ -549,13 +549,13 @@
    "message"
   ]
  ],
- "Space-based architecture": [
+ "space-based architecture": [
   [
    "space-based architecture",
    null
   ]
  ],
- "Kappa architecture": [
+ "kappa architecture": [
   [
    "kappa architecture",
    null
@@ -581,7 +581,7 @@
    null
   ]
  ],
- "Document-view architecture": [
+ "document-view architecture": [
   [
    "document-view architecture",
    null
@@ -591,19 +591,19 @@
    null
   ]
  ],
- "Reflection architecture": [
+ "reflection architecture": [
   [
    "reflection architecture",
    null
   ]
  ],
- "Implicit invocation": [
+ "implicit invocation": [
   [
    "implicit invocation",
    null
   ]
  ],
- "Scatter-gather": [
+ "scatter-gather": [
   [
    "scatter-gather",
    null
@@ -613,13 +613,13 @@
    "requests"
   ]
  ],
- "Data mesh": [
+ "data mesh": [
   [
    "data mesh",
    null
   ]
  ],
- "Two-tier architecture": [
+ "two-tier architecture": [
   [
    "two-tier architecture",
    null
@@ -633,7 +633,7 @@
    null
   ]
  ],
- "Enterprise service bus": [
+ "enterprise service bus": [
   [
    "enterprise service bus",
    null
@@ -641,6 +641,20 @@
   [
    "esb",
    "integration"
+  ]
+ ],
+ "action–domain–responder": [
+  [
+   "action-domain-responder",
+   null
+  ],
+  [
+   "action domain responder",
+   null
+  ],
+  [
+   "adr",
+   "pattern"
   ]
  ]
 }

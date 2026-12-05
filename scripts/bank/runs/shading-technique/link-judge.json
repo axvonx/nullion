@@ -49,17 +49,17 @@
   "verdict": "own",
   "about": "Subsurface scattering of light in rendering"
  },
- "Hatching": {
+ "hatching": {
   "title": "Hatching",
   "verdict": "own",
   "about": "Hatching and cross-hatching drawing technique for shading"
  },
- "Halftone shading": {
+ "halftone shading": {
   "title": "Halftone",
   "verdict": "own",
   "about": "Halftone dot technique for simulating tones"
  },
- "Stipple shading": {
+ "stipple shading": {
   "title": "Stippling",
   "verdict": "own",
   "about": "Stippling, shading with dots in art"
@@ -69,17 +69,17 @@
   "verdict": "own",
   "about": "Phong reflection model for surface illumination"
  },
- "Shadow volume": {
+ "shadow volume": {
   "title": "Shadow_volume",
   "verdict": "own",
   "about": "Shadow volume technique for rendering shadows"
  },
- "Thin-film interference": {
+ "thin-film interference": {
   "title": "Thin-film_interference",
   "verdict": "own",
   "about": "Optical interference in thin films; the phenomenon itself"
  },
- "Path tracing": {
+ "path tracing": {
   "title": "Path_tracing",
   "verdict": "own",
   "about": "Path tracing rendering algorithm itself"

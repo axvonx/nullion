@@ -35,7 +35,7 @@
    "conformance"
   ]
  ],
- "Model checking": [
+ "model checking": [
   [
    "model checking",
    null
@@ -69,7 +69,7 @@
    "usability"
   ]
  ],
- "Orthogonal array testing": [
+ "orthogonal array testing": [
   [
    "orthogonal array testing",
    null
@@ -93,7 +93,7 @@
    null
   ]
  ],
- "Symbolic execution": [
+ "symbolic execution": [
   [
    "symbolic execution",
    null
@@ -105,7 +105,7 @@
    null
   ]
  ],
- "Path coverage": [
+ "path coverage": [
   [
    "path coverage",
    null
@@ -139,13 +139,13 @@
    "testing"
   ]
  ],
- "Adaptive random testing": [
+ "adaptive random testing": [
   [
    "adaptive random testing",
    null
   ]
  ],
- "State transition testing": [
+ "state transition testing": [
   [
    "state transition testing",
    null
@@ -205,7 +205,7 @@
    null
   ]
  ],
- "Data-flow testing": [
+ "data-flow testing": [
   [
    "data-flow testing",
    null
@@ -343,7 +343,7 @@
    "acceptance"
   ]
  ],
- "Shadow testing": [
+ "shadow testing": [
   [
    "shadow testing",
    null
@@ -475,7 +475,7 @@
    null
   ]
  ],
- "Contract testing": [
+ "contract testing": [
   [
    "contract testing",
    null
@@ -619,7 +619,7 @@
    null
   ]
  ],
- "Approval testing": [
+ "approval testing": [
   [
    "approval testing",
    null
@@ -641,7 +641,7 @@
    "performance"
   ]
  ],
- "Spike testing": [
+ "spike testing": [
   [
    "spike testing",
    null
@@ -683,7 +683,7 @@
    null
   ]
  ],
- "Cause-effect graphing": [
+ "cause-effect graphing": [
   [
    "cause-effect graphing",
    null
@@ -837,7 +837,7 @@
    null
   ]
  ],
- "Condition coverage": [
+ "condition coverage": [
   [
    "condition coverage",
    null
@@ -859,7 +859,7 @@
    null
   ]
  ],
- "Change impact analysis": [
+ "change impact analysis": [
   [
    "change impact analysis",
    null
@@ -875,7 +875,7 @@
    "software"
   ]
  ],
- "Canary testing": [
+ "canary testing": [
   [
    "canary testing",
    null
@@ -931,7 +931,7 @@
    null
   ]
  ],
- "Fault tree analysis": [
+ "fault tree analysis": [
   [
    "fault tree analysis",
    null
@@ -1065,7 +1065,7 @@
    "testing"
   ]
  ],
- "Use case testing": [
+ "use case testing": [
   [
    "use case testing",
    null
@@ -1109,7 +1109,7 @@
    null
   ]
  ],
- "Function coverage": [
+ "function coverage": [
   [
    "function coverage",
    null
@@ -1119,7 +1119,7 @@
    "testing"
   ]
  ],
- "Alpha testing": [
+ "alpha testing": [
   [
    "alpha testing",
    null
@@ -1127,6 +1127,20 @@
   [
    "alpha test",
    "software"
+  ]
+ ],
+ "Edge coverage": [
+  [
+   "edge coverage",
+   null
+  ],
+  [
+   "branch coverage",
+   "testing"
+  ],
+  [
+   "coverage-guided",
+   "edge"
   ]
  ]
 }

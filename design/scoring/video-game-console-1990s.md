@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 3 (9%) | 3 | 0 |
 | npe | 4 (12%) | 4 | 0 |
-| leak | 4 (12%) | 4 | 0 |
+| leak | 4 (12%) | 6 | 0 |
 | race | 8 (24%) | 8 | 0 |
-| heisenbug | 14 (42%) | 14 | 0 |
+| heisenbug | 14 (42%) | 12 | 2 |
 
-Same tier as today: 33/33 (100%).
+Same tier as today: 31/33 (94%).
 
 ## Off-by-one (3)
 
@@ -30,6 +30,11 @@ Amiga CD32 1.2 [3466c 0q 0f 0s], Neo Geo Pocket 1.1 [4849c 0q 0f 0s], TurboDuo 1
 
 ## Heisenbug (14)
 
-3DO 1.4 [0c 0q 0f 0s], Neo Geo AES 1.1 [0c 0q 0f 0s], Neo Geo CD 1.1 [0c 0q 0f 0s], Sega Nomad 0.9 [0c 0q 0f 0s], Commodore 64 Games System 0.7 [1253c 0q 0f 0s], Mega Duck 0.7 [769c 0q 0f 0s], Commodore CDTV 0.5 [0c 0q 0f 0s], Amstrad GX4000 0.5 [0c 0q 0f 0s], Tiger R-Zone 0.5 [1196c 0q 0f 0s], Pioneer LaserActive 0.4 [0c 0q 0f 0s], Watara Supervision 0.4 [1201c 0q 0f 0s], Casio Loopy 0.4 [1085c 0q 1f 0s], Gamate 0.3 [569c 0q 0f 0s], Bandai Playdia 0.3 [1235c 0q 0f 0s]
+3DO 1.4 [0c 0q 0f 0s], Neo Geo AES 1.1 [0c 0q 0f 0s], Neo Geo CD 1.1 [0c 0q 0f 0s], Sega Nomad 0.9 [0c 0q 0f 0s], Commodore 64 Games System 0.7 [1253c 0q 0f 0s], Mega Duck 0.7 [769c 0q 0f 0s], Commodore CDTV 0.5 [0c 0q 0f 0s], Super A'Can 0.5 [930c 0q 0f 0s], Amstrad GX4000 0.5 [0c 0q 0f 0s], Tiger R-Zone 0.5 [1196c 0q 0f 0s], Pioneer LaserActive 0.4 [0c 0q 0f 0s], Watara Supervision 0.4 [1201c 0q 0f 0s], Gamate 0.3 [569c 0q 0f 0s], Bandai Playdia 0.3 [1235c 0q 0f 0s]
+
+## Confirmed lines the scores disagree with (never moved)
+
+- 3DO: leak in the bank, scores say heisenbug (3DO 1.4 [0c 0q 0f 0s])
+- Neo Geo AES: leak in the bank, scores say heisenbug (Neo Geo AES 1.1 [0c 0q 0f 0s])
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

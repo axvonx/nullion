@@ -51,15 +51,15 @@
   "score": 1.74,
   "confidence": 0.65
  },
- "Cross-polytope LSH": {
+ "cross-polytope LSH": {
   "score": 0.3,
   "confidence": 0.86
  },
- "Hierarchical k-means tree": {
+ "hierarchical k-means tree": {
   "score": 1.46,
   "confidence": 0.66
  },
- "Inverted multi-index": {
+ "inverted multi-index": {
   "score": 1.18,
   "confidence": 0.66
  },
@@ -87,15 +87,15 @@
   "score": 0.77,
   "confidence": 0.62
  },
- "Multi-probe LSH": {
+ "multi-probe LSH": {
   "score": 1.17,
   "confidence": 0.72
  },
- "Anisotropic quantization": {
+ "anisotropic quantization": {
   "score": 0.44,
   "confidence": 0.79
  },
- "Random projection trees": {
+ "random projection trees": {
   "score": 1.29,
   "confidence": 0.72
  },
@@ -103,7 +103,7 @@
   "score": 1.74,
   "confidence": 0.52
  },
- "Composite quantization": {
+ "composite quantization": {
   "score": 0.96,
   "confidence": 0.68
  },
@@ -115,23 +115,23 @@
   "score": 1.07,
   "confidence": 0.44
  },
- "Kernelized LSH": {
+ "kernelized LSH": {
   "score": 0.72,
   "confidence": 0.64
  },
- "Iterative quantization": {
+ "iterative quantization": {
   "score": 1.0,
   "confidence": 0.7
  },
- "Priority search k-means tree": {
+ "priority search k-means tree": {
   "score": 0.45,
   "confidence": 0.78
  },
- "Balanced box-decomposition tree": {
+ "balanced box-decomposition tree": {
   "score": 0.64,
   "confidence": 0.68
  },
- "Spill tree": {
+ "spill tree": {
   "score": 1.03,
   "confidence": 0.52
  },
@@ -191,7 +191,7 @@
   "score": 0.71,
   "confidence": 0.64
  },
- "Locally-adaptive vector quantization": {
+ "locally-adaptive vector quantization": {
   "score": 0.6,
   "confidence": 0.7
  },
@@ -238,5 +238,9 @@
  "LSH": {
   "score": 2.7,
   "confidence": 0.66
+ },
+ "additive quantization": {
+  "score": 0.96,
+  "confidence": 0.7
  }
 }

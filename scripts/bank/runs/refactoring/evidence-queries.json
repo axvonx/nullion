@@ -1,5 +1,5 @@
 {
- "Replace Constructor with Factory Function": [
+ "replace constructor with factory function": [
   [
    "replace constructor with factory function",
    null
@@ -9,7 +9,7 @@
    null
   ]
  ],
- "Decompose Conditional": [
+ "decompose conditional": [
   [
    "decompose conditional",
    null
@@ -23,19 +23,19 @@
    "refactoring"
   ]
  ],
- "Split Loop": [
+ "split loop": [
   [
    "split loop",
    "refactoring"
   ]
  ],
- "Rename Field": [
+ "rename field": [
   [
    "rename field",
    "refactoring"
   ]
  ],
- "Replace Nested Conditional with Guard Clauses": [
+ "replace nested conditional with guard clauses": [
   [
    "replace nested conditional with guard clauses",
    null
@@ -49,7 +49,7 @@
    "refactoring"
   ]
  ],
- "Replace Inheritance with Delegation": [
+ "replace inheritance with delegation": [
   [
    "replace inheritance with delegation",
    null
@@ -59,7 +59,7 @@
    null
   ]
  ],
- "Replace Exception with Precheck": [
+ "replace exception with precheck": [
   [
    "replace exception with precheck",
    null
@@ -69,13 +69,13 @@
    null
   ]
  ],
- "Replace Error Code with Exception": [
+ "replace error code with exception": [
   [
    "replace error code with exception",
    null
   ]
  ],
- "Extract Variable": [
+ "extract variable": [
   [
    "extract variable",
    null
@@ -89,7 +89,7 @@
    "refactoring"
   ]
  ],
- "Extract Class": [
+ "extract class": [
   [
    "extract class",
    null
@@ -103,7 +103,7 @@
    "refactoring"
   ]
  ],
- "Pull Up Method": [
+ "pull up method": [
   [
    "pull up method",
    null
@@ -113,7 +113,7 @@
    "refactoring"
   ]
  ],
- "Extract Method": [
+ "extract method": [
   [
    "extract method",
    null
@@ -123,7 +123,7 @@
    "refactoring"
   ]
  ],
- "Inline Variable": [
+ "inline variable": [
   [
    "inline variable",
    null
@@ -137,7 +137,7 @@
    "refactoring"
   ]
  ],
- "Replace Primitive with Object": [
+ "replace primitive with object": [
   [
    "replace primitive with object",
    null
@@ -151,25 +151,25 @@
    null
   ]
  ],
- "Hide Delegate": [
+ "hide delegate": [
   [
    "hide delegate",
    null
   ]
  ],
- "Remove Middle Man": [
+ "remove middle man": [
   [
    "remove middle man",
    null
   ]
  ],
- "Push Down Field": [
+ "push down field": [
   [
    "push down field",
    null
   ]
  ],
- "Remove Flag Argument": [
+ "remove flag argument": [
   [
    "remove flag argument",
    null
@@ -179,19 +179,19 @@
    null
   ]
  ],
- "Split Phase": [
+ "split phase": [
   [
    "split phase",
    "refactoring"
   ]
  ],
- "Introduce Surrogate Key": [
+ "introduce surrogate key": [
   [
    "introduce surrogate key",
    null
   ]
  ],
- "Push Down Method": [
+ "push down method": [
   [
    "push down method",
    null
@@ -201,31 +201,31 @@
    "refactoring"
   ]
  ],
- "Inline Class": [
+ "inline class": [
   [
    "inline class",
    "refactoring"
   ]
  ],
- "Replace Column with Table": [
+ "replace column with table": [
   [
    "replace column with table",
    null
   ]
  ],
- "Replace Query with Parameter": [
+ "replace query with parameter": [
   [
    "replace query with parameter",
    null
   ]
  ],
- "Move Statements to Callers": [
+ "move statements to callers": [
   [
    "move statements to callers",
    null
   ]
  ],
- "Slide Statements": [
+ "slide statements": [
   [
    "slide statements",
    null
@@ -235,7 +235,7 @@
    null
   ]
  ],
- "Split Table": [
+ "split table": [
   [
    "split table",
    "refactoring"
@@ -245,25 +245,25 @@
    "database"
   ]
  ],
- "Combine Functions into Transform": [
+ "combine functions into transform": [
   [
    "combine functions into transform",
    null
   ]
  ],
- "Consolidate Conditional Expression": [
+ "consolidate conditional expression": [
   [
    "consolidate conditional expression",
    null
   ]
  ],
- "Move Field": [
+ "move field": [
   [
    "move field",
    "refactoring"
   ]
  ],
- "Introduce Parameter Object": [
+ "introduce parameter object": [
   [
    "introduce parameter object",
    null
@@ -277,7 +277,7 @@
    "refactoring"
   ]
  ],
- "Rename Column": [
+ "rename column": [
   [
    "rename column",
    "refactoring"
@@ -287,7 +287,7 @@
    "database"
   ]
  ],
- "Remove Dead Code": [
+ "remove dead code": [
   [
    "remove dead code",
    null
@@ -301,7 +301,7 @@
    null
   ]
  ],
- "Remove Subclass": [
+ "remove subclass": [
   [
    "remove subclass",
    null
@@ -311,7 +311,7 @@
    null
   ]
  ],
- "Inline Method": [
+ "inline method": [
   [
    "inline method",
    null
@@ -325,13 +325,13 @@
    "refactoring"
   ]
  ],
- "Change Reference to Value": [
+ "change reference to value": [
   [
    "change reference to value",
    null
   ]
  ],
- "Parameterize Function": [
+ "parameterize function": [
   [
    "parameterize function",
    null
@@ -341,37 +341,37 @@
    null
   ]
  ],
- "Encapsulate Collection": [
+ "encapsulate collection": [
   [
    "encapsulate collection",
    null
   ]
  ],
- "Move Statements into Function": [
+ "move statements into function": [
   [
    "move statements into function",
    null
   ]
  ],
- "Replace Conditional with Polymorphism": [
+ "replace conditional with polymorphism": [
   [
    "replace conditional with polymorphism",
    null
   ]
  ],
- "Replace Loop with Pipeline": [
+ "replace loop with pipeline": [
   [
    "replace loop with pipeline",
    null
   ]
  ],
- "Return Modified Value": [
+ "return modified value": [
   [
    "return modified value",
    null
   ]
  ],
- "Replace Magic Literal": [
+ "replace magic literal": [
   [
    "replace magic number",
    null
@@ -385,7 +385,7 @@
    null
   ]
  ],
- "Branch by Abstraction": [
+ "branch by abstraction": [
   [
    "branch by abstraction",
    null
@@ -399,7 +399,7 @@
    "abstraction"
   ]
  ],
- "Split Variable": [
+ "split variable": [
   [
    "split variable",
    null
@@ -413,7 +413,7 @@
    "refactoring"
   ]
  ],
- "Encapsulate Field": [
+ "encapsulate field": [
   [
    "encapsulate field",
    null
@@ -431,7 +431,7 @@
    "field"
   ]
  ],
- "Replace Control Flag with Break": [
+ "replace control flag with break": [
   [
    "replace control flag with break",
    null
@@ -441,7 +441,7 @@
    null
   ]
  ],
- "Rename Variable": [
+ "rename variable": [
   [
    "rename variable",
    null
@@ -455,13 +455,13 @@
    "refactoring"
   ]
  ],
- "Collapse Hierarchy": [
+ "collapse hierarchy": [
   [
    "collapse hierarchy",
    null
   ]
  ],
- "Replace Type Code with Subclasses": [
+ "replace type code with subclasses": [
   [
    "replace type code with subclasses",
    null
@@ -475,13 +475,13 @@
    null
   ]
  ],
- "Replace Parameter with Query": [
+ "replace parameter with query": [
   [
    "replace parameter with query",
    null
   ]
  ],
- "Move Method": [
+ "move method": [
   [
    "move method",
    null
@@ -495,7 +495,7 @@
    "refactoring"
   ]
  ],
- "Extract Superclass": [
+ "extract superclass": [
   [
    "extract superclass",
    null
@@ -509,13 +509,13 @@
    null
   ]
  ],
- "Replace Command with Function": [
+ "replace command with function": [
   [
    "replace command with function",
    null
   ]
  ],
- "Drop Column": [
+ "drop column": [
   [
    "drop column",
    "refactoring"
@@ -525,13 +525,13 @@
    "database"
   ]
  ],
- "Pull Up Field": [
+ "pull up field": [
   [
    "pull up field",
    null
   ]
  ],
- "Strangler Fig": [
+ "strangler fig": [
   [
    "strangler fig",
    null
@@ -545,13 +545,13 @@
    null
   ]
  ],
- "Replace Derived Variable with Query": [
+ "replace derived variable with query": [
   [
    "replace derived variable with query",
    null
   ]
  ],
- "Introduce Null Object": [
+ "introduce null object": [
   [
    "introduce null object",
    null
@@ -565,13 +565,13 @@
    null
   ]
  ],
- "Substitute Algorithm": [
+ "substitute algorithm": [
   [
    "substitute algorithm",
    null
   ]
  ],
- "Replace Function with Command": [
+ "replace function with command": [
   [
    "replace function with command",
    null
@@ -581,25 +581,25 @@
    null
   ]
  ],
- "Replace Inline Code with Function Call": [
+ "replace inline code with function call": [
   [
    "replace inline code with function call",
    null
   ]
  ],
- "Replace Subclass with Delegate": [
+ "replace subclass with delegate": [
   [
    "replace subclass with delegate",
    null
   ]
  ],
- "Change Value to Reference": [
+ "change value to reference": [
   [
    "change value to reference",
    null
   ]
  ],
- "Rename Method": [
+ "rename method": [
   [
    "rename method",
    null
@@ -613,7 +613,7 @@
    null
   ]
  ],
- "Encapsulate Record": [
+ "encapsulate record": [
   [
    "encapsulate record",
    null
@@ -623,19 +623,19 @@
    null
   ]
  ],
- "Form Template Method": [
+ "form template method": [
   [
    "form template method",
    null
   ]
  ],
- "Pull Up Constructor Body": [
+ "pull up constructor body": [
   [
    "pull up constructor body",
    null
   ]
  ],
- "Extract Interface": [
+ "extract interface": [
   [
    "extract interface",
    null
@@ -649,13 +649,13 @@
    null
   ]
  ],
- "Introduce Assertion": [
+ "introduce assertion": [
   [
    "introduce assertion",
    null
   ]
  ],
- "Replace Temp with Query": [
+ "replace temp with query": [
   [
    "replace temp with query",
    null
@@ -665,13 +665,13 @@
    "refactoring"
   ]
  ],
- "Separate Query from Modifier": [
+ "separate query from modifier": [
   [
    "separate query from modifier",
    null
   ]
  ],
- "Parallel Change": [
+ "parallel change": [
   [
    "parallel change",
    "refactoring"
@@ -685,19 +685,29 @@
    "migration"
   ]
  ],
- "Combine Functions into Class": [
+ "combine functions into class": [
   [
    "combine functions into class",
    null
   ]
  ],
- "Remove Setting Method": [
+ "remove setting method": [
   [
    "remove setting method",
    null
   ],
   [
    "remove setter",
+   "refactoring"
+  ]
+ ],
+ "preserve whole object": [
+  [
+   "preserve whole object",
+   null
+  ],
+  [
+   "preserve whole object",
    "refactoring"
   ]
  ]

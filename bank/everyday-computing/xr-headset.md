@@ -4,52 +4,38 @@ id: xr-headset · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - Oculus Rift | Rift | Oculus Rift CV1 | Oculus Rift S | Rift S | Rift DK1 | Rift DK2 | drv_oculus_rift | drv_oculus_rift_s | Rift CV1 (auto)
-- HTC Vive | Vive | HTC Vive XR Elite | Vive XR Elite | drv_htc_vive | Vive Pro | HTC Vive Pro 2 | Vive Pro 2 (auto)
-- Google Cardboard | Cardboard | Google VR Cardboard (auto)
+- Meta Quest | Quest | Oculus Quest | Quest 2 | Meta Quest 3 | Meta Quest 3S | Meta Quest Pro | Quest Pro | Quest 3 | Quest 1 (auto)
+- PlayStation VR | PlayStation VR2 | PS VR | PS VR2 | drv_psvr | Project Morpheus | PlayStation VR1 (auto)
+- Apple Vision Pro | Vision Pro | AVP | Apple Vision (auto)
 
 ## Works on my machine
 - Virtual Boy | Nintendo Virtual Boy
 
 ## Null pointer exception
-- Meta Quest | Quest | Oculus Quest | Quest 2 | Meta Quest 3 | Meta Quest 3S | Meta Quest Pro | Quest Pro | Quest 3 | Quest 1 (auto)
-- PlayStation VR | PlayStation VR2 | PS VR | PS VR2 | drv_psvr | Project Morpheus | PlayStation VR1 (auto)
 - Valve Index | Index | Steam Index | Valve Index VR (auto)
 - Oculus Go | Go | Oculus Go headset (auto)
 - Pico | Pico 4 | Pico Neo (auto)
 - HoloLens | Microsoft HoloLens | HoloLens 2 | HoloLens 1 | HoloLens Development Edition (auto)
-
-## Memory leak
-- Apple Vision Pro | Vision Pro | AVP | Apple Vision (auto)
+- HTC Vive | Vive | HTC Vive XR Elite | Vive XR Elite | drv_htc_vive | Vive Pro | HTC Vive Pro 2 | Vive Pro 2 (auto)
+- Google Cardboard | Cardboard | Google VR Cardboard (auto)
 - Samsung Gear VR | Gear VR (auto)
-- Varjo | Varjo XR | Varjo XR-3 | Varjo XR-4 | Varjo VR-3 (auto)
-- Samsung Galaxy XR | Galaxy XR (auto)
 - Steam Frame | Valve Steam Frame (auto)
 - Magic Leap | Magic Leap 1 | Magic Leap 2 | Magic Leap One | ML1 (auto)
 - Google Glass | Glass | Project Glass | Google Glass Explorer Edition | Glass Enterprise Edition (auto)
 - Snap Spectacles | Spectacles | Spectacles (product) (auto)
 - Meta smart glasses | Ray-Ban Meta | Ray-Ban Meta glasses | Meta Ray-Ban (auto)
-- IVAS | Integrated Visual Augmentation System (auto)
 - HP Reverb | Reverb G2 | HP Reverb G2 (auto)
-- Pimax | Pimax 5K | Pimax Crystal | Pimax Vision 8K (auto)
-- Xreal | Nreal | Xreal Air | Nreal Light (auto)
-- Vuzix | Vuzix Blade | Vuzix M400 (auto)
 - Samsung Odyssey | Odyssey+ | HMD Odyssey (auto)
-- Lynx | Lynx R-1 (auto)
+- Google Daydream | Daydream View | Daydream (auto)
+
+## Memory leak
+- Samsung Galaxy XR | Galaxy XR (auto)
+- Vuzix | Vuzix Blade | Vuzix M400 (auto)
 
 ## Race condition
-- Google Daydream | Daydream View | Daydream (auto)
-- Bigscreen Beyond | Beyond (auto)
-- Huawei VR Glass (auto)
-- Virtuality | Virtuality (product) | Virtuality VR (auto)
-- Ivan Sutherland's head-mounted 3D display | Sword of Damocles (auto)
 - Nintendo Labo VR | Nintendo Labo | Labo VR (auto)
-- Samsung Galaxy Glasses (auto)
-- Epson Moverio | Epson Moverio BT-200 | Moverio (auto)
-- Project Iris | Google Project Iris (auto)
-- CastAR | Technical Illusions CastAR (auto)
-- Meta Company | Meta 2 | Meta (augmented reality company) (auto)
-- Vive Focus | HTC Vive Focus (auto)
-- Rokid | Rokid Max | Rokid Glass (auto)
+- IVAS | Integrated Visual Augmentation System (auto)
+- Lynx | Lynx R-1 (auto)
 
 ## Heisenbug
 - AntVR (auto)
@@ -63,6 +49,20 @@ id: xr-headset · domain: everyday-computing · status: approved
 - EyeTap (auto)
 - Lenovo Mirage | Mirage Solo | Lenovo Mirage Solo (auto)
 - Q-Warrior | BAE Q-Warrior (auto)
+- Varjo | Varjo XR | Varjo XR-3 | Varjo XR-4 | Varjo VR-3 (auto)
+- Pimax | Pimax 5K | Pimax Crystal | Pimax Vision 8K (auto)
+- Xreal | Nreal | Xreal Air | Nreal Light (auto)
+- Bigscreen Beyond | Beyond (auto)
+- Huawei VR Glass (auto)
+- Virtuality | Virtuality (product) | Virtuality VR (auto)
+- Ivan Sutherland's head-mounted 3D display | Sword of Damocles (auto)
+- Samsung Galaxy Glasses (auto)
+- Epson Moverio | Epson Moverio BT-200 | Moverio (auto)
+- Project Iris | Google Project Iris (auto)
+- CastAR | Technical Illusions CastAR (auto)
+- Meta Company | Meta 2 | Meta (augmented reality company) (auto)
+- Vive Focus | HTC Vive Focus (auto)
+- Rokid | Rokid Max | Rokid Glass (auto)
 
 ## Bit Flip
 - Sega VR

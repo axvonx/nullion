@@ -19,5 +19,5 @@
 
 ## 6. Answers no query can find (4)
 
-Strang–Fix rules, Richardson-extrapolated trapezoid rule, Richardson-extrapolated Simpson rule, Tensor-product Clenshaw–Curtis rule
+Strang–Fix rules, Richardson-extrapolated trapezoid rule, Richardson-extrapolated Simpson rule, tensor-product Clenshaw–Curtis rule
 

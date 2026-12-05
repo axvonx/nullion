@@ -67,7 +67,7 @@
   "score": 0.91,
   "confidence": 0.57
  },
- "Bucket map join": {
+ "bucket map join": {
   "score": 1.79,
   "confidence": 0.54
  },
@@ -75,11 +75,11 @@
   "score": 3.28,
   "confidence": 0.6
  },
- "Adaptive join": {
+ "adaptive join": {
   "score": 1.64,
   "confidence": 0.6
  },
- "Batched key access join": {
+ "batched key access join": {
   "score": 0.87,
   "confidence": 0.72
  },
@@ -115,23 +115,23 @@
   "score": 1.61,
   "confidence": 0.6
  },
- "Sort-merge-bucket join": {
+ "sort-merge-bucket join": {
   "score": 1.66,
   "confidence": 0.55
  },
- "Product join": {
+ "product join": {
   "score": 2.36,
   "confidence": 0.27
  },
- "No-partitioning join": {
+ "no-partitioning join": {
   "score": 0.83,
   "confidence": 0.6
  },
- "Spatial hash join": {
+ "spatial hash join": {
   "score": 1.06,
   "confidence": 0.74
  },
- "Partition-based spatial-merge join": {
+ "partition-based spatial-merge join": {
   "score": 0.71,
   "confidence": 0.65
  },
@@ -171,7 +171,7 @@
   "score": 1.28,
   "confidence": 0.67
  },
- "Massively parallel sort-merge join": {
+ "massively parallel sort-merge join": {
   "score": 1.15,
   "confidence": 0.67
  },
@@ -183,7 +183,7 @@
   "score": 0.53,
   "confidence": 0.75
  },
- "Bucket shuffle join": {
+ "bucket shuffle join": {
   "score": 0.74,
   "confidence": 0.64
  },
@@ -199,12 +199,16 @@
   "score": 0.26,
   "confidence": 0.89
  },
- "Shuffle replicate nested loop join": {
+ "shuffle replicate nested loop join": {
   "score": 1.07,
   "confidence": 0.62
  },
  "Grace hash join": {
   "score": 1.83,
   "confidence": 0.52
+ },
+ "IEJoin": {
+  "score": 0.94,
+  "confidence": 0.51
  }
 }

@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 5 (1%) | 5 | 0 |
 | npe | 203 (23%) | 203 | 0 |
-| leak | 38 (4%) | 58 | 0 |
-| race | 32 (4%) | 34 | 0 |
-| heisenbug | 600 (68%) | 578 | 0 |
+| leak | 38 (4%) | 38 | 0 |
+| race | 32 (4%) | 32 | 0 |
+| heisenbug | 600 (68%) | 600 | 0 |
 
-Same tier as today: 856/878 (97%).
+Same tier as today: 878/878 (100%).
 
 ## Off-by-one (5)
 
@@ -30,7 +30,7 @@ memmap2 2.0 [0c 20q 0f 0s], petgraph 1.9 [0c 28q 0f 0s], ratatui 1.9 [0c 0q 0f 0
 
 ## Heisenbug (600)
 
-urlencoding 2.0 [0c 0q 0f 0s], crossbeam-utils 2.0 [0c 0q 0f 0s], rand_core 2.0 [0c 0q 0f 0s], serde_urlencoded 2.0 [0c 0q 0f 0s], postcard 2.0 [0c 0q 1f 0s], zeroize 1.9 [0c 0q 0f 0s], httparse 1.9 [0c 0q 0f 0s], dialoguer 1.9 [0c 0q 0f 0s], notify 1.9 [0c 0q 4f 0s], mockall 1.9 [0c 5q 0f 0s], icu 1.9 [0c 0q 0f 0s], euclid 1.9 [0c 0q 0f 0s], k256 1.9 [0c 0q 0f 0s], webbrowser 1.9 [0c 0q 2f 0s], humantime 1.9 [0c 0q 0f 0s], flume 1.9 [0c 0q 4f 0s], yaml-rust 1.9 [0c 0q 0f 0s], serde_core 1.9 [0c 0q 0f 0s], crossbeam-queue 1.9 [0c 0q 0f 0s], human-panic 1.9 [0c 0q 0f 0s], murmur3 1.9 [0c 0q 1f 0s], cgmath 1.9 [0c 0q 0f 0s], capnp 1.8 [0c 0q 0f 0s], crossbeam-epoch 1.8 [0c 0q 0f 0s], yaml-serde 1.8 [0c 0q 0f 0s], unicode-width 1.8 [0c 0q 0f 0s], proc-macro2 1.8 [0c 0q 0f 0s], moka 1.8 [0c 0q 0f 0s], http-body 1.8 [0c 0q 0f 0s], quanta 1.8 [0c 0q 1f 0s], bit-vec 1.8 [0c 2q 0f 0s], utoipa 1.8 [0c 0q 0f 0s], roaring 1.8 [0c 0q 2f 0s], bytemuck 1.8 [0c 0q 0f 0s], egg 1.8 [0c 0q 0f 0s], cxx 1.8 [0c 0q 0f 0s], tiny-http 1.8 [0c 0q 0f 0s], x509-parser 1.8 [0c 0q 0f 0s], x25519-dalek 1.8 [0c 0q 0f 0s], bpaf 1.8 [0c 0q 0f 0s], goblin 1.8 [0c 0q 0f 0s], volatile 1.8 [0c 0q 0f 0s], strum 1.8 [0c 0q 0f 0s], rand_pcg 1.8 [0c 0q 0f 0s], x509-cert 1.8 [0c 0q 0f 0s], hyper-tls 1.8 [0c 0q 0f 0s], histogram 1.8 [0c 0q 0f 0s], textwrap 1.8 [0c 0q 0f 0s], slotmap 1.8 [0c 0q 0f 0s], pin-project-lite 1.8 [0c 0q 0f 0s], ulid 1.8 [0c 8q 1f 0s], chacha20 1.8 [0c 0q 0f 0s], chumsky 1.7 [0c 0q 0f 0s], getset 1.7 [0c 0q 0f 0s], derivative 1.7 [0c 0q 0f 0s], fastrand 1.7 [0c 0q 0f 0s], clap_complete 1.7 [0c 0q 0f 0s], rustversion 1.7 [0c 0q 2f 11s], tokio-test 1.7 [0c 0q 0f 0s], serde-value 1.7 [0c 0q 0f 0s] ...
+urlencoding 2.0 [0c 0q 0f 0s], crossbeam-utils 2.0 [0c 0q 0f 0s], rand_core 2.0 [0c 0q 0f 0s], serde_urlencoded 2.0 [0c 0q 0f 0s], postcard 2.0 [0c 0q 1f 0s], zeroize 1.9 [0c 0q 0f 0s], httparse 1.9 [0c 0q 0f 0s], dialoguer 1.9 [0c 0q 0f 0s], notify 1.9 [0c 0q 4f 0s], mockall 1.9 [0c 5q 0f 0s], icu 1.9 [0c 0q 0f 0s], euclid 1.9 [0c 0q 0f 0s], k256 1.9 [0c 0q 0f 0s], humantime 1.9 [0c 0q 0f 0s], flume 1.9 [0c 0q 4f 0s], yaml-rust 1.9 [0c 0q 0f 0s], webbrowser 1.9 [0c 0q 2f 0s], serde_core 1.9 [0c 0q 0f 0s], crossbeam-queue 1.9 [0c 0q 0f 0s], human-panic 1.9 [0c 0q 0f 0s], murmur3 1.9 [0c 0q 1f 0s], cgmath 1.9 [0c 0q 0f 0s], capnp 1.8 [0c 0q 0f 0s], crossbeam-epoch 1.8 [0c 0q 0f 0s], yaml-serde 1.8 [0c 0q 0f 0s], unicode-width 1.8 [0c 0q 0f 0s], proc-macro2 1.8 [0c 0q 0f 0s], moka 1.8 [0c 0q 0f 0s], http-body 1.8 [0c 0q 0f 0s], quanta 1.8 [0c 0q 1f 0s], bit-vec 1.8 [0c 2q 0f 0s], utoipa 1.8 [0c 0q 0f 0s], roaring 1.8 [0c 0q 2f 0s], bytemuck 1.8 [0c 0q 0f 0s], egg 1.8 [0c 0q 0f 0s], cxx 1.8 [0c 0q 0f 0s], tiny-http 1.8 [0c 0q 0f 0s], x509-parser 1.8 [0c 0q 0f 0s], x25519-dalek 1.8 [0c 0q 0f 0s], bpaf 1.8 [0c 0q 0f 0s], goblin 1.8 [0c 0q 0f 0s], volatile 1.8 [0c 0q 0f 0s], strum 1.8 [0c 0q 0f 0s], rand_pcg 1.8 [0c 0q 0f 0s], x509-cert 1.8 [0c 0q 0f 0s], hyper-tls 1.8 [0c 0q 0f 0s], histogram 1.8 [0c 0q 0f 0s], textwrap 1.8 [0c 0q 0f 0s], slotmap 1.8 [0c 0q 0f 0s], pin-project-lite 1.8 [0c 0q 0f 0s], ulid 1.8 [0c 8q 1f 0s], chacha20 1.8 [0c 0q 0f 0s], chumsky 1.7 [0c 0q 0f 0s], getset 1.7 [0c 0q 0f 0s], derivative 1.7 [0c 0q 0f 0s], fastrand 1.7 [0c 0q 0f 0s], clap_complete 1.7 [0c 0q 0f 0s], rustversion 1.7 [0c 0q 2f 11s], tokio-test 1.7 [0c 0q 0f 0s], serde-value 1.7 [0c 0q 0f 0s] ...
 
 ## Recency: lifted one tier by a rise in the last two years
 

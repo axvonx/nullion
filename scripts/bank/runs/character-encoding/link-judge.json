@@ -1,0 +1,37 @@
+{
+ "ASCII": {
+  "title": "ASCII",
+  "verdict": "own",
+  "about": "ASCII character encoding standard"
+ },
+ "Unicode": {
+  "title": "Unicode",
+  "verdict": "parent",
+  "about": "Unicode standard, the character set UTF-8 encodes"
+ },
+ "UTF-8": {
+  "title": "UTF-8",
+  "verdict": "own",
+  "about": "UTF-8 variable-width Unicode encoding"
+ },
+ "percent-encoding": {
+  "title": "Percent-encoding",
+  "verdict": "own",
+  "about": "URI percent-encoding of reserved characters"
+ },
+ "Base64": {
+  "title": "Base64",
+  "verdict": "own",
+  "about": "Base64 binary-to-text encoding scheme"
+ },
+ "Base32": {
+  "title": "Base32",
+  "verdict": "own",
+  "about": "Base32 binary-to-text encoding scheme"
+ },
+ "Baudot code": {
+  "title": "Baudot_code",
+  "verdict": "own",
+  "about": "Baudot telegraph character code"
+ }
+}

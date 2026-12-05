@@ -7,7 +7,7 @@
   "score": 3.28,
   "confidence": 0.64
  },
- "Loadable kernel module": {
+ "loadable kernel module": {
   "score": 3.3,
   "confidence": 0.48
  },
@@ -67,11 +67,11 @@
   "score": 2.63,
   "confidence": 0.5
  },
- "Kexec": {
+ "kexec": {
   "score": 2.14,
   "confidence": 0.52
  },
- "Initial ramdisk": {
+ "initial ramdisk": {
   "score": 3.07,
   "confidence": 0.64
  },
@@ -115,7 +115,7 @@
   "score": 3.21,
   "confidence": 0.71
  },
- "Hibernation": {
+ "hibernation": {
   "score": 2.35,
   "confidence": 0.5
  },
@@ -131,7 +131,7 @@
   "score": 2.15,
   "confidence": 0.38
  },
- "Transcendent memory": {
+ "transcendent memory": {
   "score": 0.99,
   "confidence": 0.52
  },
@@ -143,7 +143,7 @@
   "score": 2.63,
   "confidence": 0.68
  },
- "Kernel page-table isolation": {
+ "kernel page-table isolation": {
   "score": 2.48,
   "confidence": 0.59
  },
@@ -187,11 +187,11 @@
   "score": 2.94,
   "confidence": 0.5
  },
- "Inotify": {
+ "inotify": {
   "score": 2.65,
   "confidence": 0.55
  },
- "Epoll": {
+ "epoll": {
   "score": 2.27,
   "confidence": 0.27
  },
@@ -199,7 +199,7 @@
   "score": 2.81,
   "confidence": 0.61
  },
- "Seccomp": {
+ "seccomp": {
   "score": 3.05,
   "confidence": 0.71
  },
@@ -207,7 +207,7 @@
   "score": 2.95,
   "confidence": 0.72
  },
- "Ftrace": {
+ "ftrace": {
   "score": 2.27,
   "confidence": 0.53
  },
@@ -215,11 +215,11 @@
   "score": 2.47,
   "confidence": 0.56
  },
- "Device mapper": {
+ "device mapper": {
   "score": 2.38,
   "confidence": 0.56
  },
- "Dm-crypt": {
+ "dm-crypt": {
   "score": 2.78,
   "confidence": 0.58
  },
@@ -251,7 +251,7 @@
   "score": 1.8,
   "confidence": 0.52
  },
- "High memory": {
+ "high memory": {
   "score": 2.21,
   "confidence": 0.5
  },
@@ -279,7 +279,7 @@
   "score": 1.8,
   "confidence": 0.53
  },
- "Loop device": {
+ "loop device": {
   "score": 2.83,
   "confidence": 0.64
  },
@@ -303,7 +303,7 @@
   "score": 2.43,
   "confidence": 0.54
  },
- "Transparent huge pages": {
+ "transparent huge pages": {
   "score": 2.57,
   "confidence": 0.66
  },
@@ -363,11 +363,11 @@
   "score": 2.5,
   "confidence": 0.55
  },
- "Bcachefs": {
+ "bcachefs": {
   "score": 1.54,
   "confidence": 0.61
  },
- "Futex": {
+ "futex": {
   "score": 1.93,
   "confidence": 0.41
  },
@@ -375,7 +375,7 @@
   "score": 2.4,
   "confidence": 0.59
  },
- "Bcache": {
+ "bcache": {
   "score": 1.74,
   "confidence": 0.57
  },
@@ -387,7 +387,7 @@
   "score": 2.49,
   "confidence": 0.61
  },
- "Lockdown": {
+ "lockdown": {
   "score": 1.74,
   "confidence": 0.58
  },
@@ -515,15 +515,15 @@
   "score": 0.58,
   "confidence": 0.72
  },
- "Journaling block device": {
+ "journaling block device": {
   "score": 1.96,
   "confidence": 0.46
  },
- "Binfmt misc": {
+ "binfmt misc": {
   "score": 1.76,
   "confidence": 0.5
  },
- "Kdump": {
+ "kdump": {
   "score": 2.5,
   "confidence": 0.64
  },
@@ -543,7 +543,7 @@
   "score": 1.08,
   "confidence": 0.73
  },
- "Lguest": {
+ "lguest": {
   "score": 1.21,
   "confidence": 0.68
  },
@@ -551,7 +551,7 @@
   "score": 2.07,
   "confidence": 0.44
  },
- "Network scheduler": {
+ "network scheduler": {
   "score": 1.91,
   "confidence": 0.43
  },
@@ -651,7 +651,7 @@
   "score": 0.78,
   "confidence": 0.59
  },
- "Dnotify": {
+ "dnotify": {
   "score": 0.96,
   "confidence": 0.69
  },
@@ -691,7 +691,7 @@
   "score": 1.72,
   "confidence": 0.52
  },
- "Kernel marker": {
+ "kernel marker": {
   "score": 0.88,
   "confidence": 0.53
  },
@@ -699,7 +699,7 @@
   "score": 0.37,
   "confidence": 0.84
  },
- "Evdev": {
+ "evdev": {
   "score": 2.91,
   "confidence": 0.56
  },
@@ -711,11 +711,11 @@
   "score": 1.86,
   "confidence": 0.51
  },
- "Network block device": {
+ "network block device": {
   "score": 1.74,
   "confidence": 0.59
  },
- "Dm-cache": {
+ "dm-cache": {
   "score": 1.54,
   "confidence": 0.6
  },
@@ -723,7 +723,7 @@
   "score": 1.88,
   "confidence": 0.5
  },
- "Raw device": {
+ "raw device": {
   "score": 1.5,
   "confidence": 0.51
  },
@@ -867,7 +867,7 @@
   "score": 2.1,
   "confidence": 0.5
  },
- "Swsusp": {
+ "swsusp": {
   "score": 1.77,
   "confidence": 0.54
  },

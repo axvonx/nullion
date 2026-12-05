@@ -776,5 +776,19 @@
    "/proc/sys/kernel/ctrl-alt-del",
    null
   ]
+ ],
+ "net.ipv4.vs.sync_qlen_max": [
+  [
+   "sync_qlen_max",
+   null
+  ],
+  [
+   "net.ipv4.vs.sync_qlen_max",
+   null
+  ],
+  [
+   "ipv4/vs/sync_qlen_max",
+   null
+  ]
  ]
 }

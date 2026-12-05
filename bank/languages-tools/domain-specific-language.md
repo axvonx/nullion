@@ -134,6 +134,7 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - SCons (auto)
 - Jsonnet (auto)
 - Wolfram Language | Mathematica | mma (auto)
+- Vimscript (auto)
 
 ## Race condition
 - Kconfig (auto)
@@ -167,7 +168,6 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - Attempto Controlled English (auto)
 - DataFlex (auto)
 - Bluespec (auto)
-- Vimscript (auto)
 
 ## Heisenbug
 - CUPL | Compiler for Universal Programmable Logic (auto)

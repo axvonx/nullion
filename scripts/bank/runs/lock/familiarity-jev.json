@@ -63,7 +63,7 @@
   "score": 2.77,
   "confidence": 0.4
  },
- "Fair lock": {
+ "fair lock": {
   "score": 1.64,
   "confidence": 0.58
  },
@@ -423,11 +423,11 @@
   "score": 0.61,
   "confidence": 0.69
  },
- "Priority ceiling protocol": {
+ "priority ceiling protocol": {
   "score": 0.71,
   "confidence": 0.66
  },
- "Priority inheritance": {
+ "priority inheritance": {
   "score": 1.4,
   "confidence": 0.5
  },
@@ -435,7 +435,7 @@
   "score": 1.37,
   "confidence": 0.32
  },
- "Multiple granularity locking": {
+ "multiple granularity locking": {
   "score": 1.77,
   "confidence": 0.43
  },
@@ -443,7 +443,7 @@
   "score": 0.72,
   "confidence": 0.66
  },
- "Locks with ordered sharing": {
+ "locks with ordered sharing": {
   "score": 1.42,
   "confidence": 0.32
  },
@@ -466,5 +466,9 @@
  "room synchronization": {
   "score": 2.54,
   "confidence": 0.1
+ },
+ "fissile lock": {
+  "score": 0.83,
+  "confidence": 0.57
  }
 }

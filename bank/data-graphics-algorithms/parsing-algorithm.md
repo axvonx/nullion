@@ -21,8 +21,6 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - LL(k) parsing | LL(k) parser | LL(k) (auto)
 - LR(k) parsing | LR(k) parser | LR(k) (auto)
 - shunting yard algorithm | shunting-yard (auto)
-
-## Memory leak
 - predictive parsing (auto)
 
 ## Race condition

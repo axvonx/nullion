@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (4%) | 2 | 0 |
 | npe | 8 (14%) | 8 | 0 |
-| leak | 21 (37%) | 22 | 0 |
+| leak | 21 (37%) | 21 | 0 |
 | race | 3 (5%) | 3 | 0 |
-| heisenbug | 23 (40%) | 22 | 0 |
+| heisenbug | 23 (40%) | 23 | 0 |
 
-Same tier as today: 56/57 (98%).
+Same tier as today: 57/57 (100%).
 
 ## Off-by-one (2)
 
@@ -30,7 +30,7 @@ GitBucket 1.1 [0c 29q 2f 0s], ProjectLocker 0.5 [0c 12q 0f 0s], Kallithea 0.5 [9
 
 ## Heisenbug (23)
 
-Gitee 1.7 [757c 0q 0f 0s], Coding.net 1.3 [0c 0q 0f 0s], Beanstalk 1.3 [0c 0q 0f 0s], Savannah 1.3 [0c 0q 0f 0s], SourceHut 1.2 [0c 0q 1f 0s], Google Cloud Source Repositories 1.2 [0c 0q 0f 0s], JetBrains Space 1.2 [0c 8q 1f 0s], Pagure 0.9 [0c 0q 5f 0s], repo.or.cz 0.9 [0c 0q 0f 0s], Codebase 0.8 [0c 0q 0f 0s], GitHub AE 0.8 [0c 0q 0f 0s], CollabNet TeamForge 0.8 [178c 9q 0f 0s], Perforce Helix TeamHub 0.8 [0c 0q 0f 0s], Girocco 0.8 [0c 0q 0f 0s], Phorge 0.8 [0c 1q 0f 0s], OneDev 0.7 [0c 0q 2f 0s], Radicle 0.7 [0c 0q 6f 0s], Alioth 0.7 [0c 0q 2f 0s], Perforce Git Fusion 0.6 [0c 0q 0f 0s], FusionForge 0.5 [0c 0q 2f 0s], Apache Allura 0.4 [285c 0q 0f 0s], Soft Serve 0.4 [0c 0q 7f 0s], Kiln 0.4 [0c 0q 6f 0s]
+Gitee 1.7 [757c 0q 0f 0s], Coding.net 1.3 [0c 0q 0f 0s], Beanstalk 1.3 [0c 0q 0f 0s], Savannah 1.3 [0c 0q 0f 0s], SourceHut 1.2 [0c 0q 1f 0s], Google Cloud Source Repositories 1.2 [0c 0q 0f 0s], JetBrains Space 1.2 [0c 8q 1f 0s], Pagure 0.9 [0c 0q 5f 0s], repo.or.cz 0.9 [0c 0q 0f 0s], GitHub AE 0.8 [0c 0q 0f 0s], Codebase 0.8 [0c 0q 0f 0s], CollabNet TeamForge 0.8 [178c 9q 0f 0s], Perforce Helix TeamHub 0.8 [0c 0q 0f 0s], Girocco 0.8 [0c 0q 0f 0s], Phorge 0.8 [0c 1q 0f 0s], OneDev 0.7 [0c 0q 2f 0s], Radicle 0.7 [0c 0q 6f 0s], Alioth 0.7 [0c 0q 2f 0s], Perforce Git Fusion 0.6 [0c 0q 0f 0s], FusionForge 0.5 [0c 0q 2f 0s], Apache Allura 0.4 [285c 0q 0f 0s], Soft Serve 0.4 [0c 0q 7f 0s], Kiln 0.4 [0c 0q 6f 0s]
 
 ## Recency: lifted one tier by a rise in the last two years
 

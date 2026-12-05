@@ -19,5 +19,5 @@
 
 ## 6. Answers no query can find (3)
 
-__param, .stack_sizes, .eh_frame
+.stack_sizes, .eh_frame, __param
 

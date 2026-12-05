@@ -45,6 +45,7 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - D-Bus | D-Bus Message Protocol (auto)
 - NetCDF (auto)
 - EDIFACT (auto)
+- HOCON (auto)
 
 ## Race condition
 - Fast Infoset (auto)
@@ -53,8 +54,9 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - Hjson (auto)
 - JSON5 (auto)
 - Simple Binary Encoding (auto)
-- HOCON (auto)
 - JSONC (auto)
+- Ion | Amazon Ion (auto)
+  note: Amazon's typed superset of JSON, with interchangeable text and binary forms.
 
 ## Heisenbug
 - Bencode | BitTorrent bencode (auto)
@@ -83,8 +85,6 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - XER (auto)
 - JER (auto)
 - CER (auto)
-- Ion | Amazon Ion (auto)
-  note: Amazon's typed superset of JSON, with interchangeable text and binary forms.
 
 ## Bit Flip
 - Data Interchange Format | DIF

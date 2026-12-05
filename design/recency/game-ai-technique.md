@@ -1,6 +1,6 @@
 # Recency: game-ai-technique (Name a game AI technique)
 
-88 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
+93 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
 ## 1. Lifted one tier by a confirmed rise (0; 0 would move in the bank)
 
@@ -27,5 +27,5 @@
 
 ## 6. Answers no query can find (6)
 
-IDA*, Hierarchical Pathfinding A*, B*, SMA*, Lazy Theta*, Theta*
+IDA*, hierarchical pathfinding A*, B*, SMA*, Lazy Theta*, Theta*
 

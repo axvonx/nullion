@@ -23,7 +23,7 @@
 - **Lapce** (Null pointer exception today) — hn "lapce": 132 -> 20
 - **SciTE** (Memory leak today) — hn "scite": 55 -> 21
 - **Geany** (Memory leak today) — hn "geany": 126 -> 36
-- **Pulsar** (Memory leak today) — hn "pulsar + atom": 65 -> 20
+- **Pulsar** (Heisenbug today) — hn "pulsar + atom": 65 -> 20
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

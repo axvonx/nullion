@@ -1,5 +1,5 @@
 {
- "Transition-matrix Monte Carlo": [
+ "transition-matrix Monte Carlo": [
   [
    "transition-matrix monte carlo",
    null
@@ -9,7 +9,7 @@
    null
   ]
  ],
- "Birth-death MCMC": [
+ "birth-death MCMC": [
   [
    "birth-death mcmc",
    null
@@ -19,7 +19,7 @@
    null
   ]
  ],
- "Jump-diffusion MCMC": [
+ "jump-diffusion MCMC": [
   [
    "jump-diffusion mcmc",
    null
@@ -29,7 +29,7 @@
    "mcmc"
   ]
  ],
- "Overrelaxation": [
+ "overrelaxation": [
   [
    "overrelaxation",
    "monte"
@@ -39,13 +39,13 @@
    "gibbs"
   ]
  ],
- "Worm algorithm": [
+ "worm algorithm": [
   [
    "worm algorithm",
    "monte"
   ]
  ],
- "Stochastic gradient Langevin dynamics": [
+ "stochastic gradient Langevin dynamics": [
   [
    "stochastic gradient langevin dynamics",
    null
@@ -55,7 +55,7 @@
    null
   ]
  ],
- "Multicanonical sampling": [
+ "multicanonical sampling": [
   [
    "multicanonical sampling",
    null
@@ -79,7 +79,7 @@
    null
   ]
  ],
- "Stepping-out slice sampling": [
+ "stepping-out slice sampling": [
   [
    "stepping-out slice sampling",
    null
@@ -113,7 +113,7 @@
    null
   ]
  ],
- "Differential evolution MCMC": [
+ "differential evolution MCMC": [
   [
    "differential evolution mcmc",
    null
@@ -123,7 +123,7 @@
    null
   ]
  ],
- "Random-scan Gibbs": [
+ "random-scan Gibbs": [
   [
    "random-scan gibbs",
    null
@@ -133,13 +133,13 @@
    null
   ]
  ],
- "Collapsed Gibbs": [
+ "collapsed Gibbs": [
   [
    "collapsed gibbs",
    null
   ]
  ],
- "Stochastic gradient Nose-Hoover thermostat": [
+ "stochastic gradient Nose-Hoover thermostat": [
   [
    "stochastic gradient nose-hoover thermostat",
    null
@@ -159,13 +159,13 @@
    "mcmc"
   ]
  ],
- "Simulated tempering": [
+ "simulated tempering": [
   [
    "simulated tempering",
    null
   ]
  ],
- "Stochastic gradient Hamiltonian Monte Carlo": [
+ "stochastic gradient Hamiltonian Monte Carlo": [
   [
    "stochastic gradient hamiltonian monte carlo",
    null
@@ -175,7 +175,7 @@
    null
   ]
  ],
- "Heat-bath": [
+ "heat-bath": [
   [
    "heat-bath algorithm",
    null
@@ -215,7 +215,7 @@
    null
   ]
  ],
- "Zig-zag sampler": [
+ "zig-zag sampler": [
   [
    "zig-zag sampler",
    null
@@ -225,7 +225,7 @@
    null
   ]
  ],
- "Stochastic approximation Monte Carlo": [
+ "stochastic approximation Monte Carlo": [
   [
    "stochastic approximation monte carlo",
    null
@@ -235,7 +235,7 @@
    null
   ]
  ],
- "Blocked Gibbs sampler": [
+ "blocked Gibbs sampler": [
   [
    "blocked gibbs sampler",
    null
@@ -271,7 +271,7 @@
    "mcmc"
   ]
  ],
- "Pseudo-marginal Metropolis-Hastings": [
+ "pseudo-marginal Metropolis-Hastings": [
   [
    "pseudo-marginal metropolis-hastings",
    null
@@ -281,19 +281,19 @@
    null
   ]
  ],
- "Particle Gibbs": [
+ "particle Gibbs": [
   [
    "particle gibbs",
    null
   ]
  ],
- "Adaptive direction sampling": [
+ "adaptive direction sampling": [
   [
    "adaptive direction sampling",
    null
   ]
  ],
- "Adaptive Hamiltonian Monte Carlo": [
+ "adaptive Hamiltonian Monte Carlo": [
   [
    "adaptive hamiltonian monte carlo",
    null
@@ -329,13 +329,13 @@
    null
   ]
  ],
- "Robust adaptive Metropolis": [
+ "robust adaptive Metropolis": [
   [
    "robust adaptive metropolis",
    null
   ]
  ],
- "Independence sampler": [
+ "independence sampler": [
   [
    "independence sampler",
    null
@@ -345,7 +345,7 @@
    null
   ]
  ],
- "Chromatic Gibbs sampler": [
+ "chromatic Gibbs sampler": [
   [
    "chromatic gibbs",
    null
@@ -385,7 +385,7 @@
    null
   ]
  ],
- "Stretch move": [
+ "stretch move": [
   [
    "affine-invariant ensemble sampler",
    null
@@ -405,7 +405,7 @@
    null
   ]
  ],
- "Demon algorithm": [
+ "demon algorithm": [
   [
    "demon algorithm",
    null
@@ -457,7 +457,7 @@
    null
   ]
  ],
- "Coupling from the past": [
+ "coupling from the past": [
   [
    "coupling from the past",
    null
@@ -501,7 +501,7 @@
    null
   ]
  ],
- "Delayed-rejection Metropolis-Hastings": [
+ "delayed-rejection Metropolis-Hastings": [
   [
    "delayed-rejection metropolis-hastings",
    null
@@ -525,25 +525,25 @@
    "mcmc"
   ]
  ],
- "Tempered transitions": [
+ "tempered transitions": [
   [
    "tempered transitions",
    null
   ]
  ],
- "Exchange algorithm": [
+ "exchange algorithm": [
   [
    "exchange algorithm",
    "intractable"
   ]
  ],
- "Adaptive Metropolis": [
+ "adaptive Metropolis": [
   [
    "adaptive metropolis",
    null
   ]
  ],
- "Equi-energy sampler": [
+ "equi-energy sampler": [
   [
    "equi-energy sampler",
    null
@@ -563,7 +563,7 @@
    null
   ]
  ],
- "Unadjusted Langevin algorithm": [
+ "unadjusted Langevin algorithm": [
   [
    "unadjusted langevin algorithm",
    null
@@ -579,7 +579,7 @@
    null
   ]
  ],
- "Bouncy particle sampler": [
+ "bouncy particle sampler": [
   [
    "bouncy particle sampler",
    null
@@ -595,13 +595,13 @@
    null
   ]
  ],
- "Ensemble slice sampling": [
+ "ensemble slice sampling": [
   [
    "ensemble slice sampling",
    null
   ]
  ],
- "Data augmentation": [
+ "data augmentation": [
   [
    "data augmentation",
    "gibbs"
@@ -621,7 +621,7 @@
    null
   ]
  ],
- "Blocked Gibbs sampling": [
+ "blocked Gibbs sampling": [
   [
    "blocked gibbs",
    null
@@ -633,6 +633,20 @@
   [
    "blocked gibbs sampler",
    null
+  ]
+ ],
+ "preconditioned Crank–Nicolson algorithm": [
+  [
+   "preconditioned crank-nicolson",
+   null
+  ],
+  [
+   "preconditioned crank nicolson",
+   null
+  ],
+  [
+   "pcn",
+   "mcmc"
   ]
  ]
 }

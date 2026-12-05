@@ -26,7 +26,6 @@ id: character-encoding · domain: everyday-computing · status: approved
 ## Memory leak
 - ISO 8859-2 | Latin-2 | 8859-2 | nls_iso8859-2 (auto)
 - Windows-1251 | cp1251 | MS1251 | nls_cp1251 | ibm-1251_P100-1995 | ibm-5347 (auto)
-- Mac OS Roman | mac_roman | macintosh | macROMnn | Macintosh Latin encoding | Macintosh Roman (auto)
 - EUC-CN | GB 2312 (auto)
 - quoted-printable | quopri_codec | quopri | quoted-printable encoding (auto)
 - UUencode | uu_codec | Uuencoding (auto)
@@ -45,6 +44,7 @@ id: character-encoding · domain: everyday-computing · status: approved
 - UTF-7 | RFC 2152 (auto)
 - Windows-1250 | cp1250 | MS1250 | nls_cp1250 | ibm-1250_P100-1995 | ibm-5346 (auto)
 - CP437 | ibm437 | nls_cp437 | ibm-437_P100-1995 | Code page 437 | DOS Latin US (auto)
+- Mac OS Roman | mac_roman | macintosh | macROMnn | Macintosh Latin encoding | Macintosh Roman (auto)
 
 ## Heisenbug
 - UTF-7-IMAP | modified UTF-7 (auto)

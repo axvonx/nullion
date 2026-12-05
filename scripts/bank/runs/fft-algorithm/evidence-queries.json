@@ -263,7 +263,7 @@
    null
   ]
  ],
- "Irrational base discrete weighted transform": [
+ "irrational base discrete weighted transform": [
   [
    "irrational base discrete weighted transform",
    null
@@ -401,7 +401,7 @@
    null
   ]
  ],
- "Sliding DFT": [
+ "sliding DFT": [
   [
    "sliding dft",
    null
@@ -610,6 +610,20 @@
   [
    "schoenhage-strassen",
    null
+  ]
+ ],
+ "cyclotomic fast Fourier transform": [
+  [
+   "cyclotomic fast fourier transform",
+   null
+  ],
+  [
+   "cyclotomic fft",
+   null
+  ],
+  [
+   "cyclotomic fourier transform",
+   "finite"
   ]
  ]
 }

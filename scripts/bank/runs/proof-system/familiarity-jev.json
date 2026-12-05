@@ -3,7 +3,7 @@
   "score": 1.36,
   "confidence": 0.66
  },
- "Resolution": {
+ "resolution": {
   "score": 2.43,
   "confidence": 0.61
  },
@@ -91,7 +91,7 @@
   "score": 0.6,
   "confidence": 0.7
  },
- "Hyperresolution": {
+ "hyperresolution": {
   "score": 0.93,
   "confidence": 0.7
  },
@@ -119,7 +119,7 @@
   "score": 0.89,
   "confidence": 0.54
  },
- "Epsilon calculus": {
+ "epsilon calculus": {
   "score": 0.41,
   "confidence": 0.8
  },
@@ -163,7 +163,7 @@
   "score": 0.44,
   "confidence": 0.78
  },
- "Calculus of structures": {
+ "calculus of structures": {
   "score": 0.53,
   "confidence": 0.74
  },
@@ -191,7 +191,7 @@
   "score": 1.2,
   "confidence": 0.67
  },
- "Extended Frege system": {
+ "extended Frege system": {
   "score": 0.31,
   "confidence": 0.85
  },
@@ -199,11 +199,11 @@
   "score": 0.72,
   "confidence": 0.64
  },
- "Lambda-mu calculus": {
+ "lambda-mu calculus": {
   "score": 0.91,
   "confidence": 0.68
  },
- "Hypersequent": {
+ "hypersequent": {
   "score": 0.53,
   "confidence": 0.75
  },
@@ -299,7 +299,7 @@
   "score": 0.82,
   "confidence": 0.68
  },
- "Lambda-Pi calculus modulo": {
+ "lambda-Pi calculus modulo": {
   "score": 0.37,
   "confidence": 0.82
  },
@@ -326,5 +326,9 @@
  "Principia Mathematica": {
   "score": 1.62,
   "confidence": 0.6
+ },
+ "Cirquent calculus": {
+  "score": 0.15,
+  "confidence": 0.93
  }
 }

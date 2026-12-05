@@ -23,7 +23,7 @@
 - **chown** (Null pointer exception today) — wiki Chown: 1,569 -> 443 readers a month
 - **su** (Null pointer exception today) — wiki Su_(Unix): 1,460 -> 414 readers a month
 - **xargs** (Null pointer exception today) — wiki Xargs: 3,463 -> 991 readers a month
-- **batch** (Memory leak today) — wiki Recovery_Console: 388 -> 111 readers a month
+- **batch** (Heisenbug today) — wiki Recovery_Console: 388 -> 111 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 

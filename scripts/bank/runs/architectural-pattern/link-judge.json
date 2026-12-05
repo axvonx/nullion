@@ -4,27 +4,27 @@
   "verdict": "own",
   "about": "Model–view–controller software architectural pattern"
  },
- "Client-server": {
+ "client-server": {
   "title": "Client–server_model",
   "verdict": "own",
   "about": "Client–server distributed application architecture model"
  },
- "Layered architecture": {
+ "layered architecture": {
   "title": "Multitier_architecture",
   "verdict": "own",
   "about": "Multitier (n-tier) software architecture"
  },
- "Microservices": {
+ "microservices": {
   "title": "Microservices",
   "verdict": "own",
   "about": "Microservices architectural style"
  },
- "Service-oriented architecture": {
+ "service-oriented architecture": {
   "title": "Service-oriented_architecture",
   "verdict": "own",
   "about": "Service-oriented architecture software design style"
  },
- "Event-driven architecture": {
+ "event-driven architecture": {
   "title": "Event-driven_architecture",
   "verdict": "own",
   "about": "Event-driven software architecture pattern"
@@ -34,12 +34,12 @@
   "verdict": "own",
   "about": "REST web architectural style"
  },
- "Model–view–viewmodel": {
+ "model–view–viewmodel": {
   "title": "Model–view–viewmodel",
   "verdict": "own",
   "about": "Model–view–viewmodel software architectural pattern"
  },
- "Publish–subscribe": {
+ "publish–subscribe": {
   "title": "Publish–subscribe_pattern",
   "verdict": "own",
   "about": "Publish–subscribe messaging pattern"
@@ -49,32 +49,32 @@
   "verdict": "own",
   "about": "CQRS pattern separating reads and writes"
  },
- "Peer-to-peer": {
+ "peer-to-peer": {
   "title": "Peer-to-peer",
   "verdict": "own",
   "about": "Peer-to-peer distributed network architecture"
  },
- "Serverless computing": {
+ "serverless computing": {
   "title": "Serverless_computing",
   "verdict": "own",
   "about": "Serverless cloud execution model"
  },
- "Entity component system": {
+ "entity component system": {
   "title": "Entity_component_system",
   "verdict": "own",
   "about": "Entity component system architectural pattern"
  },
- "Actor model": {
+ "actor model": {
   "title": "Actor_model",
   "verdict": "own",
   "about": "Actor model of concurrent computation"
  },
- "Hexagonal architecture": {
+ "hexagonal architecture": {
   "title": "Hexagonal_architecture_(software)",
   "verdict": "own",
   "about": "Hexagonal (ports and adapters) software architecture"
  },
- "Microkernel architecture": {
+ "microkernel architecture": {
   "title": "Microkernel",
   "verdict": "parent",
   "about": "operating system microkernel design, origin of the pattern"

@@ -437,7 +437,7 @@
    "freebsd"
   ]
  ],
- "Priority ceiling protocol": [
+ "priority ceiling protocol": [
   [
    "priority ceiling protocol",
    null
@@ -501,7 +501,7 @@
    null
   ]
  ],
- "Fair lock": [
+ "fair lock": [
   [
    "fair lock",
    "thread"
@@ -535,7 +535,7 @@
    null
   ]
  ],
- "Multiple granularity locking": [
+ "multiple granularity locking": [
   [
    "multiple granularity locking",
    null
@@ -1029,7 +1029,7 @@
    null
   ]
  ],
- "Priority inheritance": [
+ "priority inheritance": [
   [
    "priority inheritance",
    null
@@ -1133,7 +1133,7 @@
    null
   ]
  ],
- "Locks with ordered sharing": [
+ "locks with ordered sharing": [
   [
    "locks with ordered sharing",
    null
@@ -1143,6 +1143,20 @@
   [
    "interrupt spin lock",
    null
+  ]
+ ],
+ "fissile lock": [
+  [
+   "fissile lock",
+   null
+  ],
+  [
+   "fissile locks",
+   null
+  ],
+  [
+   "fissile",
+   "lock"
   ]
  ]
 }

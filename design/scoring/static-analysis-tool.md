@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (2%) | 2 | 0 |
 | npe | 36 (31%) | 36 | 0 |
-| leak | 14 (12%) | 15 | 0 |
+| leak | 14 (12%) | 14 | 0 |
 | race | 13 (11%) | 13 | 0 |
-| heisenbug | 50 (43%) | 49 | 0 |
+| heisenbug | 50 (43%) | 50 | 0 |
 
-Same tier as today: 114/115 (99%).
+Same tier as today: 115/115 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ PREfast 1.7 [0c 15q 0f 0s], NullAway 1.6 [0c 5q 1f 4138s], flawfinder 1.6 [0c 12
 
 ## Heisenbug (50)
 
-Qodana 1.9 [61c 6q 1f 242s], Polyspace 1.7 [213c 0q 0f 0s], Soot 1.6 [37c 0q 1f 0s], SofCheck Inspector 1.6 [0c 0q 0f 0s], coala 1.6 [21c 6q 1f 0s], RATS 1.6 [104c 0q 12f 91s], Yasca 1.5 [11c 0q 1f 0s], Clang Thread Safety Analysis 1.5 [0c 0q 0f 0s], CodeSonar 1.5 [110c 0q 0f 0s], govulncheck 1.4 [0c 0q 12f 537s], RacerD 1.4 [0c 0q 0f 0s], Dialyzer 1.4 [0c 0q 0f 0s], RIPS 1.4 [37c 0q 3f 0s], Joern 1.4 [0c 8q 2f 0s], GCC -fanalyzer 1.3 [0c 0q 0f 0s], SPARK 1.3 [0c 0q 0f 0s], CodeScene 1.3 [158c 0q 0f 0s], deptry 1.3 [0c 0q 5f 0s], Helix QAC 1.3 [155c 0q 0f 0s], Parasoft C/C++test 1.2 [79c 0q 0f 0s], JArchitect 1.2 [0c 0q 0f 0s], Cflow 1.2 [0c 8q 0f 0s], BLAST 1.2 [22c 0q 0f 0s], Pixy 1.1 [0c 0q 1f 0s], ThreadSafe 1.1 [0c 0q 0f 0s], guarddog 1.1 [0c 0q 1f 0s], Chord 1.0 [0c 0q 2f 0s], Kani 1.0 [0c 0q 1f 0s], Sparse 1.0* [319c 0q 0f 0s], EmmyLua Analyzer 1.0 [0c 0q 0f 0s], Clousot 1.0 [0c 0q 0f 0s], Pysa 1.0 [0c 4q 0f 0s], ConQAT 0.9 [11c 2q 0f 0s], KeY 0.9 [35c 0q 0f 0s], ESC/Java 0.9 [30c 0q 0f 0s], CodePeer 0.9 [26c 3q 0f 0s], Clippy 0.9 [0c 0q 0f 0s], CPAchecker 0.8 [45c 0q 1f 0s], ECLAIR 0.8 [29c 0q 0f 0s], Saturn 0.8 [38c 0q 2f 0s], Astrée 0.7 [0c 0q 4f 0s], Locksmith 0.7 [0c 0q 1f 0s], arduino-lint 0.7 [0c 0q 3f 134s], Prusti 0.6 [0c 0q 0f 0s], Zoncolan 0.4 [0c 0q 0f 0s], MALPAS 0.4 [27c 0q 0f 0s], vala-lint 0.4 [0c 0q 8f 0s], VeriFlux 0.2 [0c 0q 0f 0s], Bauhaus Project 0.2 [0c 0q 0f 0s], ryl 0.0* [0c 0q 0f 0s]
+Qodana 1.9 [61c 6q 1f 242s], Polyspace 1.7 [213c 0q 0f 0s], Soot 1.6 [37c 0q 1f 0s], SofCheck Inspector 1.6 [0c 0q 0f 0s], coala 1.6 [21c 6q 1f 0s], RATS 1.6 [104c 0q 12f 91s], Yasca 1.5 [11c 0q 1f 0s], Clang Thread Safety Analysis 1.5 [0c 0q 0f 0s], CodeSonar 1.5 [110c 0q 0f 0s], govulncheck 1.4 [0c 0q 12f 537s], RacerD 1.4 [0c 0q 0f 0s], Dialyzer 1.4 [0c 0q 0f 0s], RIPS 1.4 [37c 0q 3f 0s], Joern 1.4 [0c 8q 2f 0s], GCC -fanalyzer 1.3 [0c 0q 0f 0s], SPARK 1.3 [0c 0q 0f 0s], CodeScene 1.3 [158c 0q 0f 0s], deptry 1.3 [0c 0q 5f 0s], Helix QAC 1.3 [155c 0q 0f 0s], Parasoft C/C++test 1.2 [79c 0q 0f 0s], JArchitect 1.2 [0c 0q 0f 0s], Cflow 1.2 [0c 8q 0f 0s], BLAST 1.2 [22c 0q 0f 0s], Pixy 1.1 [0c 0q 1f 0s], guarddog 1.1 [0c 0q 1f 0s], ThreadSafe 1.1 [0c 0q 0f 0s], Chord 1.0 [0c 0q 2f 0s], Kani 1.0 [0c 0q 1f 0s], Sparse 1.0* [319c 0q 0f 0s], EmmyLua Analyzer 1.0 [0c 0q 0f 0s], Clousot 1.0 [0c 0q 0f 0s], Pysa 1.0 [0c 4q 0f 0s], ConQAT 0.9 [11c 2q 0f 0s], KeY 0.9 [35c 0q 0f 0s], ESC/Java 0.9 [30c 0q 0f 0s], CodePeer 0.9 [26c 3q 0f 0s], Clippy 0.9 [0c 0q 0f 0s], CPAchecker 0.8 [45c 0q 1f 0s], ECLAIR 0.8 [29c 0q 0f 0s], Saturn 0.8 [38c 0q 2f 0s], Locksmith 0.7 [0c 0q 1f 0s], arduino-lint 0.7 [0c 0q 3f 134s], Prusti 0.6 [0c 0q 0f 0s], Zoncolan 0.4 [0c 0q 0f 0s], Fluctuat 0.4 [10c 0q 0f 0s], MALPAS 0.4 [27c 0q 0f 0s], vala-lint 0.4 [0c 0q 8f 0s], VeriFlux 0.2 [0c 0q 0f 0s], Bauhaus Project 0.2 [0c 0q 0f 0s], ryl 0.0* [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

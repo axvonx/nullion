@@ -119,7 +119,7 @@
   "score": 1.47,
   "confidence": 0.68
  },
- "Additive increase/multiplicative decrease": {
+ "additive increase/multiplicative decrease": {
   "score": 3.24,
   "confidence": 0.57
  },
@@ -131,7 +131,7 @@
   "score": 1.79,
   "confidence": 0.58
  },
- "Binomial congestion control": {
+ "binomial congestion control": {
   "score": 0.58,
   "confidence": 0.72
  },
@@ -162,5 +162,9 @@
  "Agile-SD": {
   "score": 0.39,
   "confidence": 0.8
+ },
+ "CDG": {
+  "score": 0.66,
+  "confidence": 0.68
  }
 }

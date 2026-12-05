@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
 | npe | 27 (36%) | 27 | 0 |
-| leak | 1 (1%) | 2 | 0 |
+| leak | 1 (1%) | 1 | 0 |
 | race | 14 (19%) | 14 | 0 |
-| heisenbug | 31 (41%) | 30 | 0 |
+| heisenbug | 31 (41%) | 31 | 0 |
 
-Same tier as today: 74/75 (99%).
+Same tier as today: 75/75 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ Terminator 2.0 [157c 0q 27f 2703s], GNOME Console 2.0 [0c 0q 24f 0s], MATE Termi
 
 ## Heisenbug (31)
 
-Fluent Terminal 1.9 [0c 0q 1f 0s], aterm 1.9 [0c 0q 0f 0s], hterm 1.8 [0c 0q 3f 0s], kterm 1.7 [0c 0q 6f 0s], Wterm 1.6 [0c 0q 6f 169s], mrxvt 1.6 [0c 0q 17f 0s], Termit 1.5 [0c 0q 11f 144s], ZOC 1.5 [166c 0q 0f 0s], Pantheon Terminal 1.4 [0c 0q 10f 427s], Rio 1.4 [0c 0q 0f 0s], ROXTerm 1.4 [0c 0q 18f 117s], xvt 1.4 [0c 0q 0f 0s], Eterm 1.4 [0c 0q 14f 0s], mlterm 1.3 [0c 0q 17f 0s], GTKTerm 1.3 [0c 0q 11f 141s], xst 1.3 [0c 0q 0f 0s], yaft 1.2 [0c 0q 3f 690s], HyperACCESS 1.2 [265c 0q 0f 0s], pw3270 1.2 [0c 0q 3f 87s], suite3270 1.2 [0c 0q 5f 0s], Deepin Terminal 1.1 [0c 0q 7f 179s], VTE 1.0 [0c 0q 0f 0s], Zutty 1.0 [0c 0q 13f 0s], yeahconsole 0.9 [0c 0q 13f 0s], fbterm 0.9 [0c 5q 14f 91s], ZTerm 0.8 [75c 0q 0f 0s], Blackbox Terminal 0.8 [0c 0q 8f 0s], COSMIC Terminal 0.8 [0c 0q 13f 604s], pyte 0.8 [0c 0q 2f 758s], RUMBA 0.6 [121c 0q 0f 0s], Tym 0.0* [0c 0q 0f 198s]
+Fluent Terminal 1.9 [0c 0q 1f 0s], aterm 1.9 [0c 0q 0f 0s], hterm 1.8 [0c 0q 3f 0s], kterm 1.7 [0c 0q 6f 0s], Wterm 1.6 [0c 0q 6f 169s], mrxvt 1.6 [0c 0q 17f 0s], Termit 1.5 [0c 0q 11f 144s], ZOC 1.5 [166c 0q 0f 0s], Pantheon Terminal 1.4 [0c 0q 10f 427s], Rio 1.4 [0c 0q 0f 0s], ROXTerm 1.4 [0c 0q 18f 117s], xvt 1.4 [0c 0q 0f 0s], Eterm 1.4 [0c 0q 14f 0s], mlterm 1.3 [0c 0q 17f 0s], GTKTerm 1.3 [0c 0q 11f 141s], xst 1.3 [0c 0q 0f 0s], yaft 1.2 [0c 0q 3f 690s], HyperACCESS 1.2 [265c 0q 0f 0s], pw3270 1.2 [0c 0q 3f 87s], suite3270 1.2 [0c 0q 5f 0s], Deepin Terminal 1.1 [0c 0q 7f 179s], VTE 1.0 [0c 0q 0f 0s], Zutty 1.0 [0c 0q 13f 0s], yeahconsole 0.9 [0c 0q 13f 0s], fbterm 0.9 [0c 5q 14f 91s], ZTerm 0.8 [75c 0q 0f 0s], COSMIC Terminal 0.8 [0c 0q 13f 604s], Blackbox Terminal 0.8 [0c 0q 8f 0s], pyte 0.8 [0c 0q 2f 758s], RUMBA 0.6 [121c 0q 0f 0s], Tym 0.0* [0c 0q 0f 198s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

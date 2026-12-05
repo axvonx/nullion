@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
 | npe | 15 (25%) | 15 | 0 |
-| leak | 11 (18%) | 13 | 0 |
+| leak | 11 (18%) | 11 | 0 |
 | race | 2 (3%) | 2 | 0 |
-| heisenbug | 30 (50%) | 28 | 0 |
+| heisenbug | 30 (50%) | 30 | 0 |
 
-Same tier as today: 58/60 (97%).
+Same tier as today: 60/60 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ ChiliProject 1.7 [0c 16q 0f 0s], Phabricator Maniphest 1.6 [0c 13q 0f 0s]
 
 ## Heisenbug (30)
 
-Debbugs 2.0 [0c 0q 1f 0s], Google Code Issues 1.7 [0c 0q 0f 0s], BugNet 1.6 [0c 0q 0f 0s], Gitee issues 1.6 [0c 0q 0f 0s], Flyspray 1.6 [0c 0q 6f 385s], Zoho BugTracker 1.6 [0c 0q 0f 0s], Rally 1.6 [0c 0q 1f 0s], Google Issue Tracker 1.5 [0c 0q 0f 0s], codebeamer 1.4 [0c 0q 0f 0s], GNATS 1.4 [74c 0q 5f 0s], Savannah 1.4 [0c 0q 0f 0s], BugHerd 1.3 [0c 0q 0f 0s], Roundup 1.3 [0c 0q 9f 0s], Phorge 1.3 [0c 1q 0f 0s], todo.sr.ht 1.1 [0c 0q 1f 0s], Linear 1.1 [0c 0q 3f 0s], Codebase 1.1 [0c 0q 0f 0s], Hansoft 1.1 [0c 0q 0f 0s], ditz 1.0 [0c 0q 1f 0s], Sun Bug Database 0.9 [0c 0q 0f 0s], Pagure 0.9 [0c 0q 5f 0s], Apache Allura 0.9 [285c 0q 0f 0s], Bugs Everywhere 0.8 [0c 0q 1f 0s], Scarab 0.8 [0c 0q 0f 0s], Forgejo issues 0.8 [0c 0q 0f 0s], Shortcut 0.8 [0c 0q 2f 0s], Eventum 0.8 [0c 0q 0f 0s], Fossil ticket system 0.6 [0c 0q 0f 0s], Monorail 0.6 [0c 0q 0f 0s], Lighthouse 0.5 [0c 0q 6f 0s]
+Debbugs 2.0 [0c 0q 1f 0s], Google Code Issues 1.7 [0c 0q 0f 0s], BugNet 1.6 [0c 0q 0f 0s], Gitee issues 1.6 [0c 0q 0f 0s], Flyspray 1.6 [0c 0q 6f 385s], Zoho BugTracker 1.6 [0c 0q 0f 0s], Rally 1.6 [0c 0q 1f 0s], Google Issue Tracker 1.5 [0c 0q 0f 0s], codebeamer 1.4 [0c 0q 0f 0s], GNATS 1.4 [74c 0q 5f 0s], Savannah 1.4 [0c 0q 0f 0s], BugHerd 1.3 [0c 0q 0f 0s], Roundup 1.3 [0c 0q 9f 0s], Phorge 1.3 [0c 1q 0f 0s], todo.sr.ht 1.1 [0c 0q 1f 0s], Linear 1.1 [0c 0q 3f 0s], Hansoft 1.1 [0c 0q 0f 0s], Codebase 1.1 [0c 0q 0f 0s], ditz 1.0 [0c 0q 1f 0s], Sun Bug Database 0.9 [0c 0q 0f 0s], Pagure 0.9 [0c 0q 5f 0s], Apache Allura 0.9 [285c 0q 0f 0s], Bugs Everywhere 0.8 [0c 0q 1f 0s], Scarab 0.8 [0c 0q 0f 0s], Forgejo issues 0.8 [0c 0q 0f 0s], Shortcut 0.8 [0c 0q 2f 0s], Eventum 0.8 [0c 0q 0f 0s], Fossil ticket system 0.6 [0c 0q 0f 0s], Monorail 0.6 [0c 0q 0f 0s], Lighthouse 0.5 [0c 0q 6f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

@@ -2,9 +2,9 @@
 
 71 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (1; 1 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (1; 0 would move in the bank)
 
-- **Rubin**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "rubin + nvidia": 9 in the two years to 2024-12, 157 since (126 of them in the last 12 months), by 9 people before and 109 since in 133 threads; wiki Rubin_(microarchitecture): 3,700 readers a month in 2024-11, 12,377 now
+- **Rubin**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "rubin + nvidia": 9 in the two years to 2024-12, 157 since (126 of them in the last 12 months), by 9 people before and 109 since in 133 threads; wiki Rubin_(microarchitecture): 3,700 readers a month in 2024-11, 12,377 now
 
 ## 2. Risen, but already in the head: no lift (0)
 

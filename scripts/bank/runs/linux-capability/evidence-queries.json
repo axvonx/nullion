@@ -190,5 +190,15 @@
    "cap_sys_resource",
    null
   ]
+ ],
+ "CAP_AUDIT_READ": [
+  [
+   "cap audit read",
+   "capability"
+  ],
+  [
+   "cap audit read",
+   "linux"
+  ]
  ]
 }

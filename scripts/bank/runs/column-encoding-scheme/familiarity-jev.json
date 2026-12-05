@@ -19,7 +19,7 @@
   "score": 0.98,
   "confidence": 0.53
  },
- "Front coding": {
+ "front coding": {
   "score": 1.33,
   "confidence": 0.7
  },
@@ -47,7 +47,7 @@
   "score": 1.05,
   "confidence": 0.74
  },
- "Variable-byte encoding": {
+ "variable-byte encoding": {
   "score": 2.36,
   "confidence": 0.61
  },
@@ -91,11 +91,11 @@
   "score": 0.96,
   "confidence": 0.68
  },
- "Delta binary packed": {
+ "delta binary packed": {
   "score": 1.43,
   "confidence": 0.62
  },
- "Delta byte array": {
+ "delta byte array": {
   "score": 1.93,
   "confidence": 0.46
  },
@@ -159,7 +159,7 @@
   "score": 1.22,
   "confidence": 0.66
  },
- "Group varint": {
+ "group varint": {
   "score": 1.77,
   "confidence": 0.51
  },
@@ -198,5 +198,9 @@
  "Gorilla": {
   "score": 2.16,
   "confidence": 0.44
+ },
+ "pseudodecimal encoding": {
+  "score": 0.65,
+  "confidence": 0.7
  }
 }

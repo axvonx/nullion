@@ -3,7 +3,7 @@
   "score": 2.83,
   "confidence": 0.48
  },
- "Parity bit": {
+ "parity bit": {
   "score": 4.99,
   "confidence": 0.6
  },
@@ -31,11 +31,11 @@
   "score": 0.9,
   "confidence": 0.76
  },
- "Binary Golay code": {
+ "binary Golay code": {
   "score": 1.1,
   "confidence": 0.76
  },
- "Cyclic redundancy check": {
+ "cyclic redundancy check": {
   "score": 4.29,
   "confidence": 0.54
  },
@@ -63,7 +63,7 @@
   "score": 0.8,
   "confidence": 0.76
  },
- "Two-dimensional parity": {
+ "two-dimensional parity": {
   "score": 1.71,
   "confidence": 0.6
  },
@@ -71,15 +71,15 @@
   "score": 2.45,
   "confidence": 0.6
  },
- "Convolutional code": {
+ "convolutional code": {
   "score": 1.41,
   "confidence": 0.7
  },
- "Constant-weight code": {
+ "constant-weight code": {
   "score": 0.79,
   "confidence": 0.75
  },
- "Folded Reed–Solomon code": {
+ "folded Reed–Solomon code": {
   "score": 0.26,
   "confidence": 0.88
  },
@@ -91,23 +91,23 @@
   "score": 3.14,
   "confidence": 0.55
  },
- "Locally decodable code": {
+ "locally decodable code": {
   "score": 0.43,
   "confidence": 0.79
  },
- "Locally recoverable code": {
+ "locally recoverable code": {
   "score": 0.48,
   "confidence": 0.78
  },
- "Longitudinal redundancy check": {
+ "longitudinal redundancy check": {
   "score": 1.41,
   "confidence": 0.7
  },
- "Low-density parity-check code": {
+ "low-density parity-check code": {
   "score": 1.64,
   "confidence": 0.62
  },
- "Modulus 11": {
+ "modulus 11": {
   "score": 2.0,
   "confidence": 0.43
  },
@@ -143,11 +143,11 @@
   "score": 0.65,
   "confidence": 0.7
  },
- "Alternant code": {
+ "alternant code": {
   "score": 0.31,
   "confidence": 0.84
  },
- "Coset code": {
+ "coset code": {
   "score": 0.46,
   "confidence": 0.76
  },
@@ -155,7 +155,7 @@
   "score": 0.17,
   "confidence": 0.92
  },
- "Expander code": {
+ "expander code": {
   "score": 0.59,
   "confidence": 0.71
  },
@@ -163,11 +163,11 @@
   "score": 0.27,
   "confidence": 0.87
  },
- "Lexicographic code": {
+ "lexicographic code": {
   "score": 0.46,
   "confidence": 0.78
  },
- "Long code": {
+ "long code": {
   "score": 0.76,
   "confidence": 0.63
  },
@@ -175,7 +175,7 @@
   "score": 1.51,
   "confidence": 0.68
  },
- "Multidimensional parity-check code": {
+ "multidimensional parity-check code": {
   "score": 0.85,
   "confidence": 0.72
  },
@@ -183,7 +183,7 @@
   "score": 0.11,
   "confidence": 0.96
  },
- "Polar code": {
+ "polar code": {
   "score": 1.32,
   "confidence": 0.7
  },
@@ -191,11 +191,11 @@
   "score": 0.28,
   "confidence": 0.86
  },
- "Rank error-correcting code": {
+ "rank error-correcting code": {
   "score": 0.75,
   "confidence": 0.64
  },
- "Repeat-accumulate code": {
+ "repeat-accumulate code": {
   "score": 0.4,
   "confidence": 0.8
  },
@@ -207,19 +207,19 @@
   "score": 0.32,
   "confidence": 0.84
  },
- "Transverse redundancy check": {
+ "transverse redundancy check": {
   "score": 1.78,
   "confidence": 0.52
  },
- "Turbo code": {
+ "turbo code": {
   "score": 1.43,
   "confidence": 0.67
  },
- "Turbo product code": {
+ "turbo product code": {
   "score": 0.8,
   "confidence": 0.7
  },
- "Zigzag code": {
+ "zigzag code": {
   "score": 0.6,
   "confidence": 0.72
  },
@@ -231,11 +231,11 @@
   "score": 0.63,
   "confidence": 0.68
  },
- "Locally testable code": {
+ "locally testable code": {
   "score": 0.57,
   "confidence": 0.72
  },
- "Permutation code": {
+ "permutation code": {
   "score": 0.46,
   "confidence": 0.77
  },
@@ -243,11 +243,11 @@
   "score": 0.59,
   "confidence": 0.7
  },
- "Serial concatenated convolutional code": {
+ "serial concatenated convolutional code": {
   "score": 0.33,
   "confidence": 0.84
  },
- "Sparse graph code": {
+ "sparse graph code": {
   "score": 1.11,
   "confidence": 0.72
  },
@@ -255,7 +255,7 @@
   "score": 1.42,
   "confidence": 0.57
  },
- "Cross-interleaved Reed–Solomon coding": {
+ "cross-interleaved Reed–Solomon coding": {
   "score": 0.62,
   "confidence": 0.68
  },
@@ -263,7 +263,7 @@
   "score": 1.17,
   "confidence": 0.67
  },
- "Cksum": {
+ "cksum": {
   "score": 4.17,
   "confidence": 0.43
  },
@@ -271,7 +271,7 @@
   "score": 1.78,
   "confidence": 0.5
  },
- "Trellis-coded modulation": {
+ "trellis-coded modulation": {
   "score": 0.84,
   "confidence": 0.72
  },
@@ -295,19 +295,19 @@
   "score": 0.59,
   "confidence": 0.72
  },
- "Quadratic residue code": {
+ "quadratic residue code": {
   "score": 0.36,
   "confidence": 0.83
  },
- "Low-density generator-matrix code": {
+ "low-density generator-matrix code": {
   "score": 0.86,
   "confidence": 0.72
  },
- "Ternary Golay code": {
+ "ternary Golay code": {
   "score": 0.42,
   "confidence": 0.8
  },
- "Interleaved Reed-Solomon code": {
+ "interleaved Reed-Solomon code": {
   "score": 0.84,
   "confidence": 0.72
  },
@@ -315,11 +315,11 @@
   "score": 0.35,
   "confidence": 0.84
  },
- "Staircase code": {
+ "staircase code": {
   "score": 0.34,
   "confidence": 0.83
  },
- "Simplex code": {
+ "simplex code": {
   "score": 0.65,
   "confidence": 0.68
  },
@@ -327,7 +327,7 @@
   "score": 0.62,
   "confidence": 0.7
  },
- "Quasi-cyclic LDPC code": {
+ "quasi-cyclic LDPC code": {
   "score": 0.37,
   "confidence": 0.83
  },
@@ -335,7 +335,7 @@
   "score": 0.6,
   "confidence": 0.72
  },
- "Fountain code": {
+ "fountain code": {
   "score": 0.9,
   "confidence": 0.74
  },
@@ -350,5 +350,13 @@
  "CRC-12": {
   "score": 1.51,
   "confidence": 0.65
+ },
+ "Hagelbarger code": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "CRC-32K": {
+  "score": 0.57,
+  "confidence": 0.72
  }
 }

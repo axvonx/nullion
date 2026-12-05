@@ -50,6 +50,23 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   Jsonnet ([json.net]), Wolfram Language ([wolfram-mathematica]), FreeDOS ([dos]) and SunOS ([solaris]) to Memory
   leak. A parent's tag with the answer's own name still counts (owner; 280 tags, listed at the foot of the report:
   the Rust crate `numpy` on [numpy]'s Python questions is the weakest kind).
+- **The 20 categories approved 2026-12-05 are scored like the rest (2026-12-05): pin anything you disagree with.**
+  `score.py --recency --apply` over all 222 approved categories moved 1,553 `(auto)` lines: 1,519 in the 20 new
+  categories (16 had only the candidate scorer's first tiers) and 34 among the answers the settled sheets promoted or
+  un-pinned. 1,125 went toward rarer, 728 of them Race condition to Heisenbug. 12 are recency lifts (Cursor, CoMaps,
+  Komoot, Sonic Pi, Mixxx, Wero, Vipps, Bizum, Yoto, Steam Frame, Apple M5, Apple M3 Ultra); 402 Payment Required
+  is no longer one, being http-status-code's Bit Flip now. 19 more borrowed articles and 47 more tags are on the
+  block lists (`design/links/not-own-2026-12-05.md`, `not-own-tags-2026-12-05.md`; later the engine Hugo and JSONC).
+  - **Falls from Off-by-one:** Voodoo (graphics-card) and Reason (music-software) to Heisenbug; KiCad, Discman and
+    IOI to Race condition; FreeCAD and DokuWiki to Memory leak. 44 more went to Null pointer exception.
+  - **41 fell from Null pointer exception to Heisenbug**, among them Reaper, Sibelius, Finale, SHRDLU, Deep Thought,
+    GeForce 3, Arc A770, Apple M1 Pro and Apple M2 Ultra. Two causes: readers just under the 1,500 bar (Reason
+    1,407, Sibelius 1,384, SHRDLU 1,374), and no article found at all (Reaper, Voodoo, GeForce 3, Deep Thought).
+  - **Where the scorer has little to go on:** no article is found for 94% of system-on-chip's answers (505 of 539:
+    chips share a family article, and a shared article counts for none), 72% of character-encoding's and half of
+    graphics-card's, tech-conference's, payment-system's and map-software's. Their tails are the decision model's
+    familiarity and little else. The same-name rule also keeps the conferences FPGA and Middleware on the
+    questions of [fpga] and [middleware], the weakest kind.
 - **Notes to vet:** every Bit Flip and Works on my machine pick has a `note:` whisper, written from model memory; a
   skim for anything wrong is worth it (the Bit Flip review rewrites the ones you change).
 - Keep copying Settings → Missed guesses into `design/misses/<date>.md` as you play; `scripts/bank/misses.py` triages it.

@@ -1,5 +1,5 @@
 {
- "Consistent hashing": {
+ "consistent hashing": {
   "title": "Consistent_hashing",
   "verdict": "own",
   "about": "Hashing technique minimizing remapping when nodes change"
@@ -9,7 +9,7 @@
   "verdict": "own",
   "about": "BitTorrent's Kademlia-based distributed hash table"
  },
- "Rendezvous hashing": {
+ "rendezvous hashing": {
   "title": "Rendezvous_hashing",
   "verdict": "own",
   "about": "Hashing algorithm for distributed agreement on node selection"

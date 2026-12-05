@@ -2,9 +2,9 @@
 
 59 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (1; 1 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (1; 0 would move in the bank)
 
-- **Kimi**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "kimi + moonshot": 2 in the two years to 2024-12, 402 since (316 of them in the last 12 months), by 2 people before and 303 since in 235 threads; wiki Kimi_(AI): no recorded readers in 2024-11 under this or a former title, 26,098 a month now
+- **Kimi**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "kimi + moonshot": 2 in the two years to 2024-12, 402 since (316 of them in the last 12 months), by 2 people before and 303 since in 235 threads; wiki Kimi_(AI): no recorded readers in 2024-11 under this or a former title, 26,098 a month now
 
 ## 2. Risen, but already in the head: no lift (4)
 

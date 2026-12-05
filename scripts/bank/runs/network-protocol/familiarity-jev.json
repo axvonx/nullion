@@ -1079,7 +1079,7 @@
   "score": 0.36,
   "confidence": 0.82
  },
- "Alternating bit protocol": {
+ "alternating bit protocol": {
   "score": 1.04,
   "confidence": 0.72
  },
@@ -1103,7 +1103,7 @@
   "score": 0.79,
   "confidence": 0.72
  },
- "Syslog": {
+ "syslog": {
   "score": 2.61,
   "confidence": 0.68
  },
@@ -1271,7 +1271,7 @@
   "score": 0.53,
   "confidence": 0.74
  },
- "CcTalk": {
+ "ccTalk": {
   "score": 0.37,
   "confidence": 0.84
  },
@@ -1403,7 +1403,7 @@
   "score": 0.61,
   "confidence": 0.72
  },
- "IWARP": {
+ "iWARP": {
   "score": 0.54,
   "confidence": 0.74
  },
@@ -2298,5 +2298,13 @@
  "Token Ring": {
   "score": 1.87,
   "confidence": 0.55
+ },
+ "RIPng": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "EtherIP": {
+  "score": 0.54,
+  "confidence": 0.73
  }
 }

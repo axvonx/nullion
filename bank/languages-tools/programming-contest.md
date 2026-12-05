@@ -5,7 +5,9 @@ id: programming-contest · domain: languages-tools · status: approved
 ## Off-by-one
 - HackerRank (auto)
 - LeetCode (auto)
-- IOI | International Olympiad in Informatics (auto)
+- Codeforces | CF (auto)
+- Google Code Jam | GCJ | Code Jam (auto)
+- ICPC | International Collegiate Programming Contest | ACM ICPC | ACM International Collegiate Programming Contest (auto)
 
 ## Works on my machine
 - IOCCC | International Obfuscated C Code Contest
@@ -13,38 +15,34 @@ id: programming-contest · domain: languages-tools · status: approved
 ## Null pointer exception
 - Advent of Code | AoC (auto)
 - CodeChef (auto)
-- Codeforces | CF (auto)
 - SPOJ | Sphere Online Judge (auto)
 - Topcoder | Topcoder SRM | Single Round Match (auto)
-- Google Code Jam | GCJ | Code Jam (auto)
-- ICPC | International Collegiate Programming Contest | ACM ICPC | ACM International Collegiate Programming Contest (auto)
 - Kaggle | Kaggle competitions (auto)
 - AtCoder (auto)
-
-## Memory leak
 - CodinGame (auto)
 - HackerEarth (auto)
 - Project Euler | ProjectEuler.net (auto)
 - Topcoder Open | TCO (auto)
 - UVa Online Judge | UVa | Valladolid Online Judge (auto)
-- Meta Hacker Cup | Facebook Hacker Cup | Hacker Cup (auto)
+- Codewars (auto)
+- Hash Code | Google Hash Code (auto)
 
 ## Race condition
-- Codewars (auto)
-- Halite AI Programming Competition | Halite (auto)
-- Russian AI Cup (auto)
-- ICFP Programming Contest | ICFP Contest (auto)
-- IEEEXtreme (auto)
-- Hash Code | Google Hash Code (auto)
-- PC² | PC^2 | PC2 (auto)
-- AI Challenge | Google AI Challenge (auto)
-- TechGig | TechGig.com (auto)
+- IOI | International Olympiad in Informatics (auto)
 
 ## Heisenbug
 - Underhanded C Contest | UCC (auto)
 - Obfuscated Perl Contest | OPC (auto)
 - IEEEmadC | IEEE Madness Programming Contest (auto)
 - Multi-Agent Programming Contest | MAPC (auto)
+- Meta Hacker Cup | Facebook Hacker Cup | Hacker Cup (auto)
+- Halite AI Programming Competition | Halite (auto)
+- Russian AI Cup (auto)
+- ICFP Programming Contest | ICFP Contest (auto)
+- IEEEXtreme (auto)
+- PC² | PC^2 | PC2 (auto)
+- AI Challenge | Google AI Challenge (auto)
+- TechGig | TechGig.com (auto)
 
 ## Bit Flip
 - Zero Robotics

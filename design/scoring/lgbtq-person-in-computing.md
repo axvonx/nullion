@@ -30,6 +30,6 @@ Tim Cook 4.0* [0c 0q 0f 0s], Audrey Tang 2.1 [0c 0q 0f 0s], Lynn Conway 2.1 [0c 
 
 ## Heisenbug (13)
 
-Liz Fong-Jones 1.9 [0c 0q 0f 0s], Meredith L. Patterson 1.7 [0c 0q 0f 0s], Tom Jennings 1.5 [0c 0q 0f 0s], Ian Coldwater 1.3 [0c 0q 0f 0s], Sage Sharp 1.3 [0c 0q 0f 0s], Rebecca Heineman 1.0 [0c 0q 0f 0s], Sophie Wilson 1.0 [0c 0q 0f 0s], Tim Gill 0.9 [0c 0q 0f 0s], Danielle Bunten Berry 0.9 [0c 0q 0f 0s], Luca Trevisan 0.8 [0c 0q 0f 0s], Peter Thiel 0.8 [0c 0q 0f 0s], Sam Altman 0.6 [0c 0q 0f 0s], Mary Ann Horton 0.4 [0c 0q 0f 0s]
+Liz Fong-Jones 1.9 [0c 0q 0f 0s], Meredith L. Patterson 1.7 [0c 0q 0f 0s], Tom Jennings 1.5 [0c 0q 0f 0s], Ian Coldwater 1.3 [0c 0q 0f 0s], Sage Sharp 1.3 [0c 0q 0f 0s], Sophie Wilson 1.0 [0c 0q 0f 0s], Emma Haruka Iwao 1.0 [0c 0q 0f 0s], Tim Gill 0.9 [0c 0q 0f 0s], Danielle Bunten Berry 0.9 [0c 0q 0f 0s], Luca Trevisan 0.8 [0c 0q 0f 0s], Peter Thiel 0.8 [0c 0q 0f 0s], Sam Altman 0.6 [0c 0q 0f 0s], Mary Ann Horton 0.4 [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

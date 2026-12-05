@@ -44,18 +44,17 @@ id: payment-system · domain: everyday-computing · status: approved
 - PayPay (auto)
 - Payoneer (auto)
 - Skrill | Moneybookers (auto)
+- Wero | European Payments Initiative | EPI (auto)
 
 ## Memory leak
 - Worldpay | worldpay us | worldpay online payments | worldpayvantiv | worldpayxml | Worldpay Group | Worldpay, Inc. (auto)
 - First Data | firstdata e4 | firstdata_e4_v27 (auto)
 - Razorpay (auto)
 - Diners Club International | Diners Club (auto)
-- Wero | European Payments Initiative | EPI (auto)
 - GCash (auto)
 - hawala (auto)
 - M-Pesa (auto)
 - Pix | Pix (payment system) | Pix Brazil (auto)
-- TWINT (auto)
 - SEPA | Single Euro Payments Area | SEPA Credit Transfer | SEPA Direct Debit (auto)
 - UnionPay | China UnionPay | CUP (auto)
 - CyberSource (auto)
@@ -70,8 +69,8 @@ id: payment-system · domain: everyday-computing · status: approved
 - Google Checkout (auto)
 - ISO 8583 (auto)
 - Paymill (auto)
-- SHAZAM (auto)
 - Flattr (auto)
+- Vipps (auto)
 
 ## Race condition
 - Payeezy (auto)
@@ -94,18 +93,16 @@ id: payment-system · domain: everyday-computing · status: approved
 - Mir | Mir (payment system) | Mir Pay | Russian National Card Payment System (auto)
 - PaysafeCard (auto)
 - Swish | Swish (payment) (auto)
-- Vipps (auto)
 - PSD2 | Payment Services Directive (auto)
 - Paze | Paze Wallet (auto)
 - Payone (auto)
 - WePay | Chase WePay (auto)
 - eWAY | eway rapid | eway managed (auto)
 - USA ePay | usa_epay_advanced (auto)
-- Accel (auto)
-- PE-ACH | Pan-European Automated Clearing House (auto)
 - BRICS Pay (auto)
 - Citrus Pay (auto)
 - Mangopay (auto)
+- Bizum (auto)
 
 ## Heisenbug
 - Hyperwallet (auto)
@@ -331,7 +328,6 @@ id: payment-system · domain: everyday-computing · status: approved
 - Hubtel (auto)
 - Elavon | elavon pg (auto)
 - Bacs | Bankers' Automated Clearing Services | Bacs Payment Schemes (auto)
-- Bizum (auto)
 - Boleto | Boleto Bancario (auto)
 - CHAPS | Clearing House Automated Transfer System (auto)
 - EcoCash (auto)
@@ -418,6 +414,10 @@ id: payment-system · domain: everyday-computing · status: approved
 - EZ-Link (auto)
 - Bancontact (auto)
 - Zimswitch (auto)
+- TWINT (auto)
+- SHAZAM (auto)
+- Accel (auto)
+- PE-ACH | Pan-European Automated Clearing House (auto)
 
 ## Bit Flip
 - Mondex

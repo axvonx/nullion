@@ -1,9 +1,9 @@
 {
- "Copying garbage collection": {
+ "copying garbage collection": {
   "score": 3.31,
   "confidence": 0.63
  },
- "Concurrent garbage collection": {
+ "concurrent garbage collection": {
   "score": 3.17,
   "confidence": 0.56
  },
@@ -39,7 +39,7 @@
   "score": 3.11,
   "confidence": 0.68
  },
- "Trial deletion": {
+ "trial deletion": {
   "score": 1.1,
   "confidence": 0.74
  },
@@ -99,7 +99,7 @@
   "score": 0.75,
   "confidence": 0.64
  },
- "Generational ZGC": {
+ "generational ZGC": {
   "score": 1.14,
   "confidence": 0.7
  },
@@ -163,7 +163,7 @@
   "score": 1.18,
   "confidence": 0.63
  },
- "Mostly Parallel GC": {
+ "mostly parallel GC": {
   "score": 1.35,
   "confidence": 0.68
  },

@@ -139,11 +139,11 @@
   "score": 0.49,
   "confidence": 0.76
  },
- "Irrational base discrete weighted transform": {
+ "irrational base discrete weighted transform": {
   "score": 0.1,
   "confidence": 0.96
  },
- "Sliding DFT": {
+ "sliding DFT": {
   "score": 0.89,
   "confidence": 0.75
  },
@@ -226,5 +226,9 @@
  "Schönhage-Strassen": {
   "score": 1.02,
   "confidence": 0.71
+ },
+ "cyclotomic fast Fourier transform": {
+  "score": 0.28,
+  "confidence": 0.87
  }
 }

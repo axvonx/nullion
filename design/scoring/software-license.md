@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 3 (1%) | 3 | 0 |
 | npe | 23 (5%) | 23 | 0 |
-| leak | 32 (6%) | 37 | 0 |
+| leak | 32 (6%) | 32 | 0 |
 | race | 19 (4%) | 19 | 0 |
-| heisenbug | 423 (85%) | 418 | 0 |
+| heisenbug | 423 (85%) | 423 | 0 |
 
-Same tier as today: 495/500 (99%).
+Same tier as today: 500/500 (100%).
 
 ## Off-by-one (3)
 
@@ -18,11 +18,11 @@ GPL 5.6 [16392c 0q 0f 0s], MIT 5.5 [0c 0q 0f 0s], Apache License 4.6 [6515c 0q 4
 
 ## Null pointer exception (23)
 
-BSD 4.0 [0c 0q 0f 0s], LGPL 4.0* [3975c 62q 0f 0s], BSD 3-Clause 3.0 [0c 0q 0f 0s], CC BY 3.0* [0c 0q 0f 0s], CC BY-SA 3.0* [0c 0q 0f 0s], AGPL 2.9 [4808c 0q 0f 0s], CC0 2.7 [0c 0q 0f 0s], CC BY-NC 2.6 [0c 0q 0f 0s], GFDL 2.5 [4001c 0q 0f 0s], BSD 2-Clause 2.5 [0c 0q 0f 0s], CC BY-NC-ND 2.5 [0c 0q 0f 0s], Beerware 2.5 [0c 0q 0f 0s], CC BY-NC-SA 2.4 [0c 0q 0f 0s], Creative Commons Attribution 4.0 International 2.4 [0c 0q 0f 0s], OpenSSL License 2.2 [0c 19787q 63f 0s], Vim License 2.2 [0c 0q 0f 0s], PostgreSQL License 2.2 [0c 178880q 54f 0s], MPL 2.1 [2038c 0q 0f 0s], BSD 3-Clause Clear License 2.1 [0c 0q 0f 0s], Zlib 2.1 [959c 2394q 56f 0s], Eclipse Public License 2.1 [562c 0q 0f 0s], ImageMagick 1.2 [0c 10227q 58f 17961s]^, InnoSetup 1.1 [888c 4859q 5f 5788s]^
+BSD 4.0 [0c 0q 0f 0s], LGPL 4.0* [3975c 62q 0f 0s], BSD 3-Clause 3.0 [0c 0q 0f 0s], CC BY 3.0* [0c 0q 0f 0s], CC BY-SA 3.0* [0c 0q 0f 0s], AGPL 2.9 [4808c 0q 0f 0s], CC0 2.7 [0c 0q 0f 0s], CC BY-NC 2.6 [0c 0q 0f 0s], GFDL 2.5 [4001c 0q 0f 0s], BSD 2-Clause 2.5 [0c 0q 0f 0s], CC BY-NC-ND 2.5 [0c 0q 0f 0s], Beerware 2.5 [0c 0q 0f 0s], CC BY-NC-SA 2.4 [0c 0q 0f 0s], Creative Commons Attribution 4.0 International 2.4 [0c 0q 0f 0s], OpenSSL License 2.2 [0c 19787q 63f 0s], Vim License 2.2 [0c 0q 0f 0s], PostgreSQL License 2.2 [0c 178880q 54f 0s], MPL 2.1 [2038c 0q 0f 0s], BSD 3-Clause Clear License 2.1 [0c 0q 0f 0s], zlib 2.1 [959c 2394q 56f 0s], Eclipse Public License 2.1 [562c 0q 0f 0s], ImageMagick 1.2 [0c 10227q 58f 17961s]^, InnoSetup 1.1 [888c 4859q 5f 5788s]^
 
 ## Memory leak (32)
 
-UnRAR 1.5 [0c 118q 45f 0s], JSON 1.2 [0c 361184q 5f 0s], gnuplot 1.2 [0c 6991q 51f 0s], WordNet 1.1 [1420c 935q 27f 0s], Nunit 1.1 [93c 7488q 9f 0s], Intel 1.1 [0c 4385q 0f 0s], Libpng 1.0 [0c 617q 63f 0s], BitTorrent Open Source License 0.9 [20c 1719q 4f 0s], Net-SNMP 0.8 [131c 753q 41f 0s], libtiff 0.7 [228c 318q 0f 0s], Sendmail 0.7 [0c 4826q 32f 0s], NetCDF 0.7 [0c 2339q 42f 0s], checkmk 0.7 [906c 145q 4f 0s], FreeImage 0.7 [0c 174q 38f 0s], HTMLTIDY 0.7 [0c 167q 0f 0s], lsof 0.6 [0c 624q 44f 0s], Zimbra 0.6 [0c 209q 0f 0s], Noweb 0.6 [0c 35q 11f 0s], HDF5 0.5 [0c 2620q 47f 0s], Informatica 0.5 [0c 1818q 0f 0s], Boehm-Demers-Weiser GC License 0.5 [0c 50q 55f 0s], HIDAPI 0.5 [0c 98q 42f 0s], Nokia 0.4 [45290c 726q 0f 0s], Leptonica 0.4 [0c 153q 48f 2109s], SML/NJ License 0.4 [0c 872q 13f 0s], Qhull 0.4 [0c 77q 44f 0s], hdparm 0.3 [355c 214q 36f 0s], python-ldap 0.3 [0c 241q 0f 0s], xinetd 0.3 [0c 130q 27f 0s], CryptoSwift 0.2 [0c 81q 0f 0s], Soundex 0.2 [0c 159q 0f 0s], radvd 0.2 [0c 57q 25f 0s]
+UnRAR 1.5 [0c 118q 45f 0s], JSON 1.2 [0c 361184q 5f 0s], gnuplot 1.2 [0c 6991q 51f 0s], WordNet 1.1 [1420c 935q 27f 0s], NUnit 1.1 [93c 7488q 9f 0s], Intel 1.1 [0c 4385q 0f 0s], libpng 1.0 [0c 617q 63f 0s], BitTorrent Open Source License 0.9 [20c 1719q 4f 0s], Net-SNMP 0.8 [131c 753q 41f 0s], libtiff 0.7 [228c 318q 0f 0s], Sendmail 0.7 [0c 4826q 32f 0s], NetCDF 0.7 [0c 2339q 42f 0s], checkmk 0.7 [906c 145q 4f 0s], FreeImage 0.7 [0c 174q 38f 0s], HTMLTIDY 0.7 [0c 167q 0f 0s], lsof 0.6 [0c 624q 44f 0s], Zimbra 0.6 [0c 209q 0f 0s], Noweb 0.6 [0c 35q 11f 0s], HDF5 0.5 [0c 2620q 47f 0s], Informatica 0.5 [0c 1818q 0f 0s], Boehm-Demers-Weiser GC License 0.5 [0c 50q 55f 0s], HIDAPI 0.5 [0c 98q 42f 0s], Nokia 0.4 [45290c 726q 0f 0s], Leptonica 0.4 [0c 153q 48f 2109s], SML/NJ License 0.4 [0c 872q 13f 0s], Qhull 0.4 [0c 77q 44f 0s], hdparm 0.3 [355c 214q 36f 0s], python-ldap 0.3 [0c 241q 0f 0s], xinetd 0.3 [0c 130q 27f 0s], CryptoSwift 0.2 [0c 81q 0f 0s], Soundex 0.2 [0c 159q 0f 0s], radvd 0.2 [0c 57q 25f 0s]
 
 ## Race condition (19)
 

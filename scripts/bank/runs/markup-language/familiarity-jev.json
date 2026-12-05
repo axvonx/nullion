@@ -99,7 +99,7 @@
   "score": 0.99,
   "confidence": 0.82
  },
- "Roff": {
+ "roff": {
   "score": 1.14,
   "confidence": 0.66
  },
@@ -375,7 +375,7 @@
   "score": 0.83,
   "confidence": 0.55
  },
- "Enriched text": {
+ "enriched text": {
   "score": 1.51,
   "confidence": 0.48
  },
@@ -603,7 +603,7 @@
   "score": 0.1,
   "confidence": 0.96
  },
- "RailML": {
+ "railML": {
   "score": 0.13,
   "confidence": 0.95
  },
@@ -627,7 +627,7 @@
   "score": 0.22,
   "confidence": 0.9
  },
- "SrcML": {
+ "srcML": {
   "score": 0.37,
   "confidence": 0.82
  },
@@ -762,5 +762,9 @@
  "GPX": {
   "score": 0.89,
   "confidence": 0.8
+ },
+ "Information Presentation Facility": {
+  "score": 0.93,
+  "confidence": 0.52
  }
 }

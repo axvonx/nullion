@@ -1,0 +1,35 @@
+# Scoring: programming-contest (Name a programming contest or online judge (not a national or regional olympiad))
+
+31 answers (Bit Flip and Works on my machine left out); 6 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+
+| tier | new | bank today | of the new, confirmed lines that disagree |
+|---|---|---|---|
+| off-by-one | 5 (16%) | 3 | 0 |
+| npe | 13 (42%) | 9 | 0 |
+| leak | 0 (0%) | 6 | 0 |
+| race | 1 (3%) | 9 | 0 |
+| heisenbug | 12 (39%) | 4 | 0 |
+
+Same tier as today: 12/31 (39%).
+
+## Off-by-one (5)
+
+LeetCode 5.3 [10161c 0q 0f 0s], HackerRank 5.1 [3110c 0q 0f 0s], ICPC 5.0* [5846c 751q 0f 0s], Google Code Jam 4.6 [1530c 0q 0f 0s], Codeforces 4.5 [3241c 0q 0f 0s]
+
+## Null pointer exception (13)
+
+Advent of Code 4.3 [1383c 0q 0f 0s], CodeChef 4.2 [1253c 0q 0f 0s], Codewars 4.1 [463c 0q 1f 0s], Topcoder 4.0 [636c 0q 0f 0s], Kaggle 4.0* [6977c 1152q 1f 0s], Project Euler 4.0* [595c 0q 0f 0s], UVa Online Judge 3.9 [173c 0q 0f 0s], AtCoder 3.9 [0c 0q 0f 0s], CodinGame 3.4 [164c 0q 0f 0s], HackerEarth 3.2 [218c 0q 0f 0s], Hash Code 2.6 [178c 2034q 0f 0s], Topcoder Open 2.0* [185c 0q 0f 0s], SPOJ 2.0* [92c 0q 0f 0s]
+
+## Memory leak (0)
+
+
+
+## Race condition (1)
+
+IOI 1.5 [3091c 0q 0f 0s]
+
+## Heisenbug (12)
+
+ICFP Programming Contest 1.9 [124c 0q 0f 0s], IEEEXtreme 1.8 [241c 0q 0f 0s], AI Challenge 1.7 [0c 0q 0f 0s], PC² 1.6 [103c 0q 0f 0s], TechGig 1.5 [38c 0q 0f 0s], Halite AI Programming Competition 1.3 [313c 0q 2f 0s], Underhanded C Contest 1.2 [566c 0q 0f 0s], IEEEmadC 1.0 [0c 0q 0f 0s], Meta Hacker Cup 1.0* [599c 0q 0f 0s], Russian AI Cup 1.0 [0c 0q 0f 0s], Obfuscated Perl Contest 1.0 [323c 0q 0f 0s], Multi-Agent Programming Contest 0.7 [19c 0q 0f 0s]
+
+`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

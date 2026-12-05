@@ -319,7 +319,7 @@
    "desync"
   ]
  ],
- "Likejacking": [
+ "likejacking": [
   [
    "likejacking",
    null
@@ -843,7 +843,7 @@
    null
   ]
  ],
- "Cursorjacking": [
+ "cursorjacking": [
   [
    "cursorjacking",
    null
@@ -866,6 +866,54 @@
  "Sweet32": [
   [
    "sweet32",
+   null
+  ]
+ ],
+ "Code injection": [
+  [
+   "code injection",
+   null
+  ],
+  [
+   "remote code injection",
+   "vulnerability"
+  ]
+ ],
+ "ORM leak": [
+  [
+   "orm leak",
+   null
+  ],
+  [
+   "orm leaks",
+   null
+  ],
+  [
+   "orm leaking",
+   "injection"
+  ]
+ ],
+ "Drive-by download": [
+  [
+   "drive-by download",
+   null
+  ],
+  [
+   "drive-by downloads",
+   null
+  ],
+  [
+   "drive by download",
+   null
+  ]
+ ],
+ "XML bomb": [
+  [
+   "xml bomb",
+   null
+  ],
+  [
+   "billion laughs",
    null
   ]
  ]

@@ -53,6 +53,7 @@ id: social-network · domain: everyday-computing · status: approved
 - Diaspora | Diaspora (social network) (auto)
 - Xiaohongshu | Little Red Book (auto)
 - Google Buzz (auto)
+- SoundCloud (auto)
 
 ## Memory leak
 - Loopt (auto)
@@ -62,7 +63,6 @@ id: social-network · domain: everyday-computing · status: approved
 - Triller (auto)
 - Amino | Amino (app) (auto)
 - Habbo | Habbo Hotel (auto)
-- SoundCloud (auto)
 
 ## Race condition
 - Plaxo (auto)

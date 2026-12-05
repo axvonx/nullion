@@ -271,7 +271,7 @@
    null
   ]
  ],
- "Pigpen cipher": [
+ "pigpen cipher": [
   [
    "pigpen cipher",
    null
@@ -361,7 +361,7 @@
    null
   ]
  ],
- "Fractionated Morse": [
+ "fractionated Morse": [
   [
    "fractionated morse",
    null
@@ -401,7 +401,7 @@
    null
   ]
  ],
- "Scytale": [
+ "scytale": [
   [
    "scytale",
    "cipher"
@@ -739,6 +739,34 @@
   [
    "enigma 1",
    "rotor"
+  ]
+ ],
+ "M-209": [
+  [
+   "m-209",
+   null
+  ],
+  [
+   "m209",
+   "cipher"
+  ],
+  [
+   "hagelin m-209",
+   null
+  ]
+ ],
+ "Abwehr Enigma": [
+  [
+   "abwehr enigma",
+   null
+  ],
+  [
+   "enigma g",
+   "abwehr"
+  ],
+  [
+   "enigma g",
+   "cipher"
   ]
  ]
 }

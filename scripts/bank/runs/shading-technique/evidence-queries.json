@@ -1,5 +1,5 @@
 {
- "Procedural shading": [
+ "procedural shading": [
   [
    "procedural shading",
    null
@@ -9,7 +9,7 @@
    null
   ]
  ],
- "Volumetric lighting": [
+ "volumetric lighting": [
   [
    "volumetric lighting",
    null
@@ -19,7 +19,7 @@
    null
   ]
  ],
- "Image-based lighting": [
+ "image-based lighting": [
   [
    "image-based lighting",
    null
@@ -47,7 +47,7 @@
    null
   ]
  ],
- "Decoupled deferred shading": [
+ "decoupled deferred shading": [
   [
    "decoupled deferred shading",
    null
@@ -57,13 +57,13 @@
    "shading"
   ]
  ],
- "Volumetric path tracing": [
+ "volumetric path tracing": [
   [
    "volumetric path tracing",
    null
   ]
  ],
- "Color bleeding": [
+ "color bleeding": [
   [
    "color bleeding",
    null
@@ -73,7 +73,7 @@
    null
   ]
  ],
- "Halftone shading": [
+ "halftone shading": [
   [
    "halftone shading",
    null
@@ -87,7 +87,7 @@
    "shading"
   ]
  ],
- "Screen space directional occlusion": [
+ "screen space directional occlusion": [
   [
    "screen space directional occlusion",
    null
@@ -101,7 +101,7 @@
    null
   ]
  ],
- "Beam tracing": [
+ "beam tracing": [
   [
    "beam tracing",
    null
@@ -167,7 +167,7 @@
    null
   ]
  ],
- "Photon mapping": [
+ "photon mapping": [
   [
    "photon mapping",
    null
@@ -187,7 +187,7 @@
    "shading"
   ]
  ],
- "Screen-space reflections": [
+ "screen-space reflections": [
   [
    "screen-space reflections",
    null
@@ -231,7 +231,7 @@
    null
   ]
  ],
- "Screen-space global illumination": [
+ "screen-space global illumination": [
   [
    "screen-space global illumination",
    null
@@ -245,7 +245,7 @@
    null
   ]
  ],
- "Light propagation volumes": [
+ "light propagation volumes": [
   [
    "light propagation volumes",
    null
@@ -265,7 +265,7 @@
    null
   ]
  ],
- "Displacement mapping": [
+ "displacement mapping": [
   [
    "displacement mapping",
    null
@@ -275,7 +275,7 @@
    null
   ]
  ],
- "Hemisphere lighting": [
+ "hemisphere lighting": [
   [
    "hemisphere lighting",
    null
@@ -295,7 +295,7 @@
    null
   ]
  ],
- "Object-space shading": [
+ "object-space shading": [
   [
    "object-space shading",
    null
@@ -305,7 +305,7 @@
    null
   ]
  ],
- "Path tracing": [
+ "path tracing": [
   [
    "path tracing",
    null
@@ -315,7 +315,7 @@
    null
   ]
  ],
- "Voxel cone tracing": [
+ "voxel cone tracing": [
   [
    "voxel cone tracing",
    null
@@ -339,7 +339,7 @@
    null
   ]
  ],
- "Shadow volume": [
+ "shadow volume": [
   [
    "shadow volume",
    null
@@ -379,7 +379,7 @@
    "reflectance"
   ]
  ],
- "Per-pixel lighting": [
+ "per-pixel lighting": [
   [
    "per-pixel lighting",
    null
@@ -437,7 +437,7 @@
    "anisotropic"
   ]
  ],
- "Wrap lighting": [
+ "wrap lighting": [
   [
    "wrap lighting",
    null
@@ -467,7 +467,7 @@
    null
   ]
  ],
- "Thin-film interference": [
+ "thin-film interference": [
   [
    "thin-film interference",
    null
@@ -481,7 +481,7 @@
    "rendering"
   ]
  ],
- "Horizon mapping": [
+ "horizon mapping": [
   [
    "horizon mapping",
    null
@@ -491,7 +491,7 @@
    null
   ]
  ],
- "Hatching": [
+ "hatching": [
   [
    "cross-hatching",
    "shading"
@@ -545,7 +545,7 @@
    null
   ]
  ],
- "Lightmapping": [
+ "lightmapping": [
   [
    "lightmap",
    null
@@ -559,7 +559,7 @@
    null
   ]
  ],
- "Precomputed radiance transfer": [
+ "precomputed radiance transfer": [
   [
    "precomputed radiance transfer",
    null
@@ -579,7 +579,7 @@
    "shading"
   ]
  ],
- "Stipple shading": [
+ "stipple shading": [
   [
    "stipple shading",
    null
@@ -599,7 +599,7 @@
    "rendering"
   ]
  ],
- "Variable rate shading": [
+ "variable rate shading": [
   [
    "variable rate shading",
    null
@@ -613,7 +613,7 @@
    "shading"
   ]
  ],
- "Forward shading": [
+ "forward shading": [
   [
    "forward rendering",
    null
@@ -623,7 +623,7 @@
    null
   ]
  ],
- "Texture-space shading": [
+ "texture-space shading": [
   [
    "texture-space shading",
    null
@@ -643,7 +643,7 @@
    null
   ]
  ],
- "Parallax occlusion mapping": [
+ "parallax occlusion mapping": [
   [
    "parallax occlusion mapping",
    null
@@ -659,7 +659,7 @@
    "anisotropic"
   ]
  ],
- "Rim lighting": [
+ "rim lighting": [
   [
    "rim lighting",
    null
@@ -673,7 +673,7 @@
    null
   ]
  ],
- "Relief shading": [
+ "relief shading": [
   [
    "hillshading",
    null
@@ -697,7 +697,7 @@
    "shading"
   ]
  ],
- "Global illumination": [
+ "global illumination": [
   [
    "global illumination",
    null
@@ -733,7 +733,7 @@
    null
   ]
  ],
- "Polynomial texture mapping": [
+ "polynomial texture mapping": [
   [
    "polynomial texture mapping",
    null
@@ -743,7 +743,7 @@
    null
   ]
  ],
- "Neural shading": [
+ "neural shading": [
   [
    "neural shading",
    null
@@ -783,7 +783,7 @@
    "lighting"
   ]
  ],
- "Environment mapping": [
+ "environment mapping": [
   [
    "environment mapping",
    null
@@ -797,7 +797,7 @@
    null
   ]
  ],
- "Reflective shadow maps": [
+ "reflective shadow maps": [
   [
    "reflective shadow maps",
    null
@@ -807,7 +807,7 @@
    null
   ]
  ],
- "Ambient cube": [
+ "ambient cube": [
   [
    "ambient cube",
    null
@@ -817,7 +817,7 @@
    null
   ]
  ],
- "Tiled deferred shading": [
+ "tiled deferred shading": [
   [
    "tiled deferred shading",
    null
@@ -831,19 +831,19 @@
    null
   ]
  ],
- "Radiosity": [
+ "radiosity": [
   [
    "radiosity",
    null
   ]
  ],
- "Cone tracing": [
+ "cone tracing": [
   [
    "cone tracing",
    null
   ]
  ],
- "Linearly transformed cosines": [
+ "linearly transformed cosines": [
   [
    "linearly transformed cosines",
    null
@@ -883,7 +883,7 @@
    null
   ]
  ],
- "Virtual point lights": [
+ "virtual point lights": [
   [
    "virtual point lights",
    null
@@ -907,7 +907,7 @@
    null
   ]
  ],
- "Distributed ray tracing": [
+ "distributed ray tracing": [
   [
    "distributed ray tracing",
    null
@@ -917,7 +917,7 @@
    null
   ]
  ],
- "Ray-traced ambient occlusion": [
+ "ray-traced ambient occlusion": [
   [
    "ray-traced ambient occlusion",
    null
@@ -931,7 +931,7 @@
    null
   ]
  ],
- "Deferred lighting": [
+ "deferred lighting": [
   [
    "deferred lighting",
    null
@@ -941,7 +941,7 @@
    null
   ]
  ],
- "Relief mapping": [
+ "relief mapping": [
   [
    "relief mapping",
    null
@@ -981,7 +981,7 @@
    null
   ]
  ],
- "Bump mapping": [
+ "bump mapping": [
   [
    "bump mapping",
    null
@@ -1011,7 +1011,7 @@
    "brdf"
   ]
  ],
- "Horizon-based ambient occlusion": [
+ "horizon-based ambient occlusion": [
   [
    "horizon-based ambient occlusion",
    null
@@ -1025,7 +1025,7 @@
    "occlusion"
   ]
  ],
- "Bidirectional path tracing": [
+ "bidirectional path tracing": [
   [
    "bidirectional path tracing",
    null

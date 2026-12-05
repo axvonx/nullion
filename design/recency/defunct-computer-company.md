@@ -15,7 +15,7 @@
 - **Excelan** (Heisenbug today) — wiki Excelan: 46 readers a month in 2024-11, 559 now (Hacker News does not agree)
 - **Exidy** (Heisenbug today) — hn "exidy": 7 in the two years to 2024-12, 91 since (52 of them in the last 12 months), by 3 people before and 7 since in 69 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **Foundry Networks** (Heisenbug today) — wiki Foundry_Networks: 350 readers a month in 2024-11, 787 now (Hacker News does not agree)
-- **Oric** (Race condition today) — hn "oric + atmos": 10 in the two years to 2024-12, 40 since (23 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Oric** (Heisenbug today) — hn "oric + atmos": 10 in the two years to 2024-12, 40 since (23 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **PortalPlayer** (Heisenbug today) — wiki PortalPlayer: 342 readers a month in 2024-11, 1,255 now (Hacker News does not agree)
 - **RCA Corporation** (Memory leak today) — wiki RCA_Corporation: no recorded readers in 2024-11 under this or a former title, 13,695 a month now (Hacker News does not agree)
 - **Redback Networks** (Heisenbug today) — wiki Redback_Networks: 218 readers a month in 2024-11, 827 now (Hacker News does not agree)

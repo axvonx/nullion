@@ -51,7 +51,7 @@
   "score": 3.99,
   "confidence": 0.42
  },
- "Branch coverage": {
+ "branch coverage": {
   "score": 3.31,
   "confidence": 0.32
  },
@@ -59,19 +59,19 @@
   "score": 3.32,
   "confidence": 0.58
  },
- "Deployment frequency": {
+ "deployment frequency": {
   "score": 2.83,
   "confidence": 0.56
  },
- "Lead time": {
+ "lead time": {
   "score": 2.82,
   "confidence": 0.48
  },
- "Mutation score": {
+ "mutation score": {
   "score": 1.37,
   "confidence": 0.7
  },
- "Mean time to failure": {
+ "mean time to failure": {
   "score": 2.91,
   "confidence": 0.6
  },
@@ -95,7 +95,7 @@
   "score": 1.11,
   "confidence": 0.76
  },
- "Fan-in": {
+ "fan-in": {
   "score": 2.45,
   "confidence": 0.65
  },
@@ -123,15 +123,15 @@
   "score": 1.18,
   "confidence": 0.74
  },
- "Path coverage": {
+ "path coverage": {
   "score": 2.22,
   "confidence": 0.59
  },
- "Condition coverage": {
+ "condition coverage": {
   "score": 2.13,
   "confidence": 0.58
  },
- "Mean time to detect": {
+ "mean time to detect": {
   "score": 2.22,
   "confidence": 0.51
  },
@@ -159,23 +159,23 @@
   "score": 3.79,
   "confidence": 0.58
  },
- "Escaped defects": {
+ "escaped defects": {
   "score": 2.83,
   "confidence": 0.46
  },
- "Defect removal efficiency": {
+ "defect removal efficiency": {
   "score": 2.25,
   "confidence": 0.66
  },
- "Technical debt ratio": {
+ "technical debt ratio": {
   "score": 2.43,
   "confidence": 0.62
  },
- "Duplication percentage": {
+ "duplication percentage": {
   "score": 2.55,
   "confidence": 0.6
  },
- "Relational cohesion": {
+ "relational cohesion": {
   "score": 0.99,
   "confidence": 0.68
  },
@@ -187,7 +187,7 @@
   "score": 1.34,
   "confidence": 0.71
  },
- "Failure intensity": {
+ "failure intensity": {
   "score": 1.47,
   "confidence": 0.63
  },
@@ -243,19 +243,19 @@
   "score": 1.31,
   "confidence": 0.68
  },
- "Design complexity": {
+ "design complexity": {
   "score": 2.67,
   "confidence": 0.46
  },
- "Information flow complexity": {
+ "information flow complexity": {
   "score": 0.83,
   "confidence": 0.71
  },
- "Data abstraction coupling": {
+ "data abstraction coupling": {
   "score": 1.84,
   "confidence": 0.5
  },
- "Message passing coupling": {
+ "message passing coupling": {
   "score": 1.8,
   "confidence": 0.52
  },
@@ -310,5 +310,13 @@
  "burndown": {
   "score": 2.56,
   "confidence": 0.42
+ },
+ "requests per second": {
+  "score": 3.62,
+  "confidence": 0.42
+ },
+ "DSQI": {
+  "score": 0.62,
+  "confidence": 0.71
  }
 }

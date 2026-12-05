@@ -201,7 +201,7 @@
    "encoding"
   ]
  ],
- "Delimiter-separated values": [
+ "delimiter-separated values": [
   [
    "delimiter-separated values",
    null
@@ -653,7 +653,7 @@
    "visicalc"
   ]
  ],
- "Plist": [
+ "plist": [
   [
    "plist",
    null
@@ -799,6 +799,40 @@
   [
    "canonical encoding rules",
    "asn.1"
+  ]
+ ],
+ "Ion": [
+  [
+   "amazon ion",
+   null
+  ],
+  [
+   "ion",
+   "amazon"
+  ],
+  [
+   "ion",
+   "serialization"
+  ]
+ ],
+ "HOCON": [
+  [
+   "hocon",
+   null
+  ],
+  [
+   "typesafe config",
+   "hocon"
+  ]
+ ],
+ "JSONC": [
+  [
+   "jsonc",
+   null
+  ],
+  [
+   "json with comments",
+   "jsonc"
   ]
  ]
 }

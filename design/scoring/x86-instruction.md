@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 6 (1%) | 6 | 0 |
 | npe | 34 (3%) | 34 | 0 |
-| leak | 4 (0%) | 9 | 0 |
-| race | 2 (0%) | 3 | 0 |
-| heisenbug | 997 (96%) | 991 | 0 |
+| leak | 4 (0%) | 4 | 0 |
+| race | 2 (0%) | 2 | 0 |
+| heisenbug | 997 (96%) | 997 | 0 |
 
-Same tier as today: 1037/1043 (99%).
+Same tier as today: 1043/1043 (100%).
 
 ## Off-by-one (6)
 
@@ -30,6 +30,6 @@ SYSENTER 1.7 [0c 10q 0f 0s], CLFLUSH 0.8 [0c 11q 0f 0s]
 
 ## Heisenbug (997)
 
-STI 2.0 [0c 0q 0f 0s], BSWAP 2.0 [0c 0q 0f 0s], IDIV 1.9 [0c 0q 0f 0s], MOVSX 1.9 [0c 0q 0f 0s], LEAVE 1.9 [0c 0q 3f 0s], POPF 1.9 [0c 0q 1f 0s], STD 1.9 [0c 0q 0f 0s], CMOVcc 1.9 [0c 0q 0f 0s], PAUSE 1.9 [0c 0q 2f 0s], POPCNT 1.9 [996c 0q 0f 0s], HLT 1.9 [426c 0q 0f 0s], OUT 1.8 [0c 0q 0f 0s], RCL 1.8 [0c 0q 0f 0s], MOVSD 1.8 [0c 0q 0f 0s], LOCK 1.8 [0c 0q 4f 0s], SBB 1.8 [0c 0q 0f 0s], CLD 1.8 [0c 0q 0f 0s], PAND 1.7 [0c 0q 0f 0s], MOVSS 1.7 [0c 0q 0f 0s], CLC 1.6 [0c 0q 0f 0s], CMPS 1.6 [0c 0q 0f 0s], STC 1.6 [0c 0q 0f 0s], CWD 1.6 [0c 0q 0f 0s], POPA 1.5 [0c 0q 0f 0s], BTC 1.5 [0c 0q 0f 0s], IN 1.5 [0c 0q 0f 0s], BT 1.5 [0c 0q 0f 0s], TESTUI 1.5 [0c 0q 0f 0s], ADDSD 1.4 [0c 0q 0f 0s], PXOR 1.4 [0c 0q 0f 0s], FADD 1.4 [0c 0q 0f 0s], STOS 1.4 [0c 0q 0f 0s], MOVAPS 1.3 [0c 0q 0f 0s], MOVDQA 1.3 [0c 0q 0f 0s], MOVDQU 1.3 [0c 0q 0f 0s], SYSRET 1.3 [0c 0q 0f 0s], SETcc 1.3 [0c 0q 2f 0s], BSF 1.3 [0c 0q 0f 0s], SHRD 1.3 [0c 0q 0f 0s], SYSEXIT 1.3 [0c 0q 0f 0s], CBW 1.3 [0c 0q 0f 0s], LSL 1.3 [0c 0q 0f 0s], ADDPS 1.3 [0c 0q 0f 0s], ENTER 1.3 [0c 0q 1f 0s], MOVUPS 1.2 [0c 0q 0f 0s], MULSS 1.2 [0c 0q 0f 0s], BTR 1.2 [0c 0q 0f 0s], FLD 1.2 [0c 0q 0f 0s], MULSD 1.2 [0c 0q 0f 0s], POR 1.2 [0c 0q 0f 0s], RDMSR 1.2 [0c 0q 0f 0s], OUTS 1.2 [0c 0q 0f 0s], BTS 1.2 [0c 0q 0f 0s], SQRTPS 1.2 [0c 0q 0f 0s], BSR 1.2 [0c 0q 0f 0s], XORPD 1.2 [0c 0q 0f 0s], LFENCE 1.2 [0c 0q 0f 0s], XORPS 1.2 [0c 0q 0f 0s], ADDPD 1.1 [0c 0q 0f 0s], LODS 1.1 [0c 0q 0f 0s] ...
+STI 2.0 [0c 0q 0f 0s], BSWAP 2.0 [0c 0q 0f 0s], IDIV 1.9 [0c 0q 0f 0s], MOVSX 1.9 [0c 0q 0f 0s], LEAVE 1.9 [0c 0q 3f 0s], POPF 1.9 [0c 0q 1f 0s], STD 1.9 [0c 0q 0f 0s], CMOVcc 1.9 [0c 0q 0f 0s], PAUSE 1.9 [0c 0q 2f 0s], POPCNT 1.9 [996c 0q 0f 0s], HLT 1.9 [426c 0q 0f 0s], OUT 1.8 [0c 0q 0f 0s], RCL 1.8 [0c 0q 0f 0s], MOVSD 1.8 [0c 0q 0f 0s], LOCK 1.8 [0c 0q 4f 0s], SBB 1.8 [0c 0q 0f 0s], CLD 1.8 [0c 0q 0f 0s], PAND 1.7 [0c 0q 0f 0s], MOVSS 1.7 [0c 0q 0f 0s], CLC 1.6 [0c 0q 0f 0s], CMPS 1.6 [0c 0q 0f 0s], STC 1.6 [0c 0q 0f 0s], CWD 1.6 [0c 0q 0f 0s], POPA 1.5 [0c 0q 0f 0s], BTC 1.5 [0c 0q 0f 0s], IN 1.5 [0c 0q 0f 0s], BT 1.5 [0c 0q 0f 0s], TESTUI 1.5 [0c 0q 0f 0s], ADDSD 1.4 [0c 0q 0f 0s], PXOR 1.4 [0c 0q 0f 0s], FADD 1.4 [0c 0q 0f 0s], STOS 1.4 [0c 0q 0f 0s], MOVAPS 1.3 [0c 0q 0f 0s], MOVDQA 1.3 [0c 0q 0f 0s], MOVDQU 1.3 [0c 0q 0f 0s], SYSRET 1.3 [0c 0q 0f 0s], BSF 1.3 [0c 0q 0f 0s], SHRD 1.3 [0c 0q 0f 0s], SETcc 1.3 [0c 0q 2f 0s], SYSEXIT 1.3 [0c 0q 0f 0s], CBW 1.3 [0c 0q 0f 0s], LSL 1.3 [0c 0q 0f 0s], ADDPS 1.3 [0c 0q 0f 0s], ENTER 1.3 [0c 0q 1f 0s], MOVUPS 1.2 [0c 0q 0f 0s], MULSS 1.2 [0c 0q 0f 0s], BTR 1.2 [0c 0q 0f 0s], FLD 1.2 [0c 0q 0f 0s], MULSD 1.2 [0c 0q 0f 0s], POR 1.2 [0c 0q 0f 0s], RDMSR 1.2 [0c 0q 0f 0s], OUTS 1.2 [0c 0q 0f 0s], BTS 1.2 [0c 0q 0f 0s], SQRTPS 1.2 [0c 0q 0f 0s], BSR 1.2 [0c 0q 0f 0s], XORPD 1.2 [0c 0q 0f 0s], LFENCE 1.2 [0c 0q 0f 0s], XORPS 1.2 [0c 0q 0f 0s], ADDPD 1.1 [0c 0q 0f 0s], LODS 1.1 [0c 0q 0f 0s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

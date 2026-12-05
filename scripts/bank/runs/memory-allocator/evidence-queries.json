@@ -93,7 +93,7 @@
    null
   ]
  ],
- "Pool allocator": [
+ "pool allocator": [
   [
    "pool allocator",
    null
@@ -513,7 +513,7 @@
    null
   ]
  ],
- "Free list allocator": [
+ "free list allocator": [
   [
    "free list allocator",
    null
@@ -539,7 +539,7 @@
    null
   ]
  ],
- "Arena allocator": [
+ "arena allocator": [
   [
    "arena allocator",
    null
@@ -551,6 +551,16 @@
   [
    "zone allocator",
    "memory"
+  ]
+ ],
+ "Scudo": [
+  [
+   "scudo",
+   "allocator"
+  ],
+  [
+   "scudo hardened allocator",
+   null
   ]
  ]
 }

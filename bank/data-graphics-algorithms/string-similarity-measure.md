@@ -18,9 +18,6 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - Sorensen-Dice coefficient | Dice-Sørensen coefficient | Dice coefficient | Sorensen-Dice | Sørensen-Dice | Dice's coefficient (auto)
 - Editex (auto)
 
-## Memory leak
-- Trigram similarity (auto)
-
 ## Race condition
 - Needleman-Wunsch (auto)
 - Smith-Waterman (auto)
@@ -72,6 +69,7 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - simple matching coefficient | SMC (auto)
 - Ratcliff/Obershelp | Gestalt pattern matching (auto)
 - Strike a Match (auto)
+- Trigram similarity (auto)
 
 ## Bit Flip
 - normalized compression distance | NCD

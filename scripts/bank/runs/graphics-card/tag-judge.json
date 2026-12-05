@@ -1,0 +1,32 @@
+{
+ "Intel GMA\tintel-gma": {
+  "title": "intel-gma",
+  "verdict": "own",
+  "about": "Intel GMA integrated graphics",
+  "answer": "Intel GMA integrated graphics line"
+ },
+ "VideoCore\tvideocore": {
+  "title": "videocore",
+  "verdict": "namesake",
+  "about": "iOS audio/video streaming library",
+  "answer": "Broadcom VideoCore GPU (Raspberry Pi)"
+ },
+ "virtio-gpu\tvirtio": {
+  "title": "virtio",
+  "verdict": "parent",
+  "about": "VirtIO virtual device standard for VMs",
+  "answer": "virtio-gpu, QEMU/KVM paravirtual GPU"
+ },
+ "SGI VPro\tvpro": {
+  "title": "vpro",
+  "verdict": "namesake",
+  "about": "Intel vPro management/hardware technologies",
+  "answer": "SGI VPro graphics boards"
+ },
+ "Bochs VBE adapter\tbochs": {
+  "title": "bochs",
+  "verdict": "parent",
+  "about": "Bochs x86 PC emulator",
+  "answer": "Bochs VBE emulated display adapter"
+ }
+}

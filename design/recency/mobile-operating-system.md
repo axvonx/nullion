@@ -2,9 +2,9 @@
 
 75 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (1; 1 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (1; 0 would move in the bank)
 
-- **/e/**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "/e/os": 230 in the two years to 2024-12, 526 since (352 of them in the last 12 months), by 117 people before and 234 since in 184 threads; wiki /e/_(operating_system): 300 readers a month in 2024-11, 924 now
+- **/e/**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "/e/os": 230 in the two years to 2024-12, 526 since (352 of them in the last 12 months), by 117 people before and 234 since in 184 threads; wiki /e/_(operating_system): 300 readers a month in 2024-11, 924 now
 
 ## 2. Risen, but already in the head: no lift (0)
 

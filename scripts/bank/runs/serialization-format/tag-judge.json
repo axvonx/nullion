@@ -82,5 +82,23 @@
   "verdict": "own",
   "about": "JSON5 superset of JSON standard",
   "answer": "JSON5, flexible JSON superset"
+ },
+ "HOCON\thocon": {
+  "title": "hocon",
+  "verdict": "own",
+  "about": "HOCON, human-optimized JSON-like config format",
+  "answer": "HOCON configuration format"
+ },
+ "JSONC\tjson-c": {
+  "title": "json-c",
+  "verdict": "namesake",
+  "about": "json-c, C library for parsing JSON",
+  "answer": "JSONC (JSON with Comments)"
+ },
+ "Ion\tamazon-ion": {
+  "title": "amazon-ion",
+  "verdict": "own",
+  "about": "Amazon Ion data serialization format",
+  "answer": "Amazon Ion"
  }
 }

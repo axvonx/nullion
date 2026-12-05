@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 24 (5%) | 24 | 0 |
 | npe | 135 (29%) | 135 | 0 |
-| leak | 34 (7%) | 42 | 0 |
+| leak | 34 (7%) | 34 | 0 |
 | race | 23 (5%) | 23 | 0 |
-| heisenbug | 243 (53%) | 235 | 0 |
+| heisenbug | 243 (53%) | 243 | 0 |
 
-Same tier as today: 450/459 (98%).
+Same tier as today: 459/459 (100%).
 
 ## Off-by-one (24)
 
@@ -26,10 +26,10 @@ zstd 2.0 [5429c 100q 60f 0s], tftp 1.9 [0c 509q 0f 0s], setfacl 1.9 [0c 83q 0f 0
 
 ## Race condition (23)
 
-shuf 2.0 [114c 15q 1f 17s], blkid 1.9 [0c 17q 0f 0s], indent 1.8 [67c 0q 37f 0s], hwclock 1.6 [0c 22q 0f 0s], fallocate 1.5 [0c 18q 0f 0s], units 1.5 [0c 13q 0f 0s], setsid 1.5 [0c 21q 1f 0s], uudecode 1.4 [0c 12q 0f 0s], ipcs 1.4 [0c 28q 0f 0s], sdiff 1.4 [0c 29q 0f 0s], mandoc 1.2 [325c 0q 41f 0s], procstat 1.2 [0c 11q 0f 0s], bmake 1.2 [0c 12q 26f 0s], pkgconf 1.1 [0c 0q 52f 0s], uucp 1.0 [0c 0q 25f 0s], gcore 1.0 [0c 21q 0f 0s], c++filt 0.9 [0c 20q 0f 0s], nsenter 0.8 [0c 20q 0f 0s], unifdef 0.8 [0c 0q 41f 0s], msgfmt 0.7 [0c 21q 0f 0s], cpuset 0.5 [0c 25q 8f 0s], bsdiff 0.5 [0c 3q 26f 0s], kyua 0.3 [0c 0q 22f 0s]
+shuf 2.0 [114c 15q 1f 17s], blkid 1.9 [0c 17q 0f 0s], indent 1.8 [67c 0q 37f 0s], hwclock 1.6 [0c 22q 0f 0s], fallocate 1.5 [0c 18q 0f 0s], setsid 1.5 [0c 21q 1f 0s], units 1.5 [0c 13q 0f 0s], uudecode 1.4 [0c 12q 0f 0s], ipcs 1.4 [0c 28q 0f 0s], sdiff 1.4 [0c 29q 0f 0s], mandoc 1.2 [325c 0q 41f 0s], procstat 1.2 [0c 11q 0f 0s], bmake 1.2 [0c 12q 26f 0s], pkgconf 1.1 [0c 0q 52f 0s], uucp 1.0 [0c 0q 25f 0s], gcore 1.0 [0c 21q 0f 0s], c++filt 0.9 [0c 20q 0f 0s], nsenter 0.8 [0c 20q 0f 0s], unifdef 0.8 [0c 0q 41f 0s], msgfmt 0.7 [0c 21q 0f 0s], cpuset 0.5 [0c 25q 8f 0s], bsdiff 0.5 [0c 3q 26f 0s], kyua 0.3 [0c 0q 22f 0s]
 
 ## Heisenbug (243)
 
-truncate 2.0 [0c 0q 2f 0s], paste 2.0 [162c 0q 2f 0s], strip 1.9 [244c 0q 0f 0s], perror 1.9 [0c 0q 0f 0s], lp 1.9 [0c 0q 0f 0s], fetch 1.9 [0c 0q 0f 0s], join 1.8 [155c 0q 0f 0s], getfacl 1.8 [0c 0q 0f 0s], nm 1.8 [369c 0q 0f 0s], ncal 1.8 [0c 0q 1f 0s], cksum 1.8 [0c 0q 0f 0s], chattr 1.8 [0c 8q 0f 0s], logname 1.8 [0c 0q 0f 0s], cmp 1.8 [122c 0q 0f 0s], flock 1.8 [0c 0q 0f 0s], pg 1.7 [71c 0q 0f 0s], fold 1.7 [41c 0q 0f 0s], arch 1.7 [0c 0q 1f 0s], vdir 1.7 [0c 0q 0f 0s], hesinfo 1.7 [0c 0q 1f 0s], talk 1.7 [252c 0q 6f 0s], ed 1.7 [0c 0q 0f 0s], m4 1.7 [1285c 0q 0f 0s], install 1.7 [127c 0q 0f 0s], rs 1.7 [0c 0q 0f 0s], size 1.6 [0c 0q 0f 0s], chat 1.6 [0c 0q 0f 0s], prlimit 1.6 [0c 0q 0f 0s], pax 1.6 [951c 0q 0f 0s], expand 1.6 [0c 0q 0f 0s], vis 1.6 [0c 0q 0f 0s], swapon 1.6 [0c 0q 0f 0s], ruptime 1.6 [0c 0q 1f 0s], sha224sum 1.6 [0c 0q 0f 0s], look 1.6 [0c 0q 3f 0s], systat 1.6 [46c 0q 0f 0s], biff 1.6 [46c 0q 2f 768s], newgrp 1.6 [0c 0q 0f 0s], banner 1.5 [69c 0q 0f 0s], dir 1.5 [757c 0q 0f 0s], factor 1.5 [603c 0q 8f 0s], sha384sum 1.5 [0c 0q 0f 0s], write 1.5 [42c 0q 2f 0s], numfmt 1.5 [0c 0q 0f 0s], leave 1.5 [0c 0q 3f 0s], uuidgen 1.5 [0c 0q 0f 0s], uuidd 1.5 [0c 0q 0f 0s], ts 1.5 [0c 0q 0f 0s], mkswap 1.5 [0c 0q 0f 0s], swapoff 1.5 [0c 0q 0f 0s], nl 1.5 [132c 0q 0f 0s], truss 1.5 [0c 0q 1f 0s], rwall 1.4 [0c 0q 5f 0s], ar 1.4 [687c 0q 0f 0s], batch 1.4 [111c 0q 0f 0s], losetup 1.4 [0c 0q 0f 0s], rev 1.4 [0c 0q 0f 0s], irqtop 1.4 [0c 0q 0f 0s], showmount 1.4 [0c 0q 0f 0s], rpcinfo 1.4 [0c 0q 0f 0s] ...
+truncate 2.0 [0c 0q 2f 0s], paste 2.0 [162c 0q 2f 0s], strip 1.9 [244c 0q 0f 0s], perror 1.9 [0c 0q 0f 0s], lp 1.9 [0c 0q 0f 0s], fetch 1.9 [0c 0q 0f 0s], join 1.8 [155c 0q 0f 0s], getfacl 1.8 [0c 0q 0f 0s], nm 1.8 [369c 0q 0f 0s], ncal 1.8 [0c 0q 1f 0s], cksum 1.8 [0c 0q 0f 0s], logname 1.8 [0c 0q 0f 0s], chattr 1.8 [0c 8q 0f 0s], cmp 1.8 [122c 0q 0f 0s], flock 1.8 [0c 0q 0f 0s], pg 1.7 [71c 0q 0f 0s], fold 1.7 [41c 0q 0f 0s], arch 1.7 [0c 0q 1f 0s], vdir 1.7 [0c 0q 0f 0s], hesinfo 1.7 [0c 0q 1f 0s], talk 1.7 [252c 0q 6f 0s], ed 1.7 [0c 0q 0f 0s], m4 1.7 [1285c 0q 0f 0s], install 1.7 [127c 0q 0f 0s], rs 1.7 [0c 0q 0f 0s], size 1.6 [0c 0q 0f 0s], chat 1.6 [0c 0q 0f 0s], prlimit 1.6 [0c 0q 0f 0s], pax 1.6 [951c 0q 0f 0s], expand 1.6 [0c 0q 0f 0s], vis 1.6 [0c 0q 0f 0s], swapon 1.6 [0c 0q 0f 0s], ruptime 1.6 [0c 0q 1f 0s], sha224sum 1.6 [0c 0q 0f 0s], look 1.6 [0c 0q 3f 0s], systat 1.6 [46c 0q 0f 0s], biff 1.6 [46c 0q 2f 768s], newgrp 1.6 [0c 0q 0f 0s], banner 1.5 [69c 0q 0f 0s], dir 1.5 [757c 0q 0f 0s], factor 1.5 [603c 0q 8f 0s], sha384sum 1.5 [0c 0q 0f 0s], write 1.5 [42c 0q 2f 0s], numfmt 1.5 [0c 0q 0f 0s], leave 1.5 [0c 0q 3f 0s], uuidgen 1.5 [0c 0q 0f 0s], uuidd 1.5 [0c 0q 0f 0s], ts 1.5 [0c 0q 0f 0s], mkswap 1.5 [0c 0q 0f 0s], swapoff 1.5 [0c 0q 0f 0s], nl 1.5 [132c 0q 0f 0s], truss 1.5 [0c 0q 1f 0s], rwall 1.4 [0c 0q 5f 0s], ar 1.4 [687c 0q 0f 0s], batch 1.4 [111c 0q 0f 0s], losetup 1.4 [0c 0q 0f 0s], rev 1.4 [0c 0q 0f 0s], irqtop 1.4 [0c 0q 0f 0s], showmount 1.4 [0c 0q 0f 0s], rpcinfo 1.4 [0c 0q 0f 0s] ...
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

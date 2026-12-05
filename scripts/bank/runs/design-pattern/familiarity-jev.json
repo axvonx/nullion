@@ -1,189 +1,189 @@
 {
- "Abstract Factory": {
+ "abstract factory": {
   "score": 3.59,
   "confidence": 0.27
  },
- "Builder": {
+ "builder": {
   "score": 4.06,
   "confidence": 0.44
  },
- "Command": {
+ "command": {
   "score": 3.89,
   "confidence": 0.38
  },
- "Decorator": {
+ "decorator": {
   "score": 4.25,
   "confidence": 0.54
  },
- "Dependency Injection": {
+ "dependency injection": {
   "score": 4.5,
   "confidence": 0.63
  },
- "Facade": {
+ "facade": {
   "score": 3.99,
   "confidence": 0.44
  },
- "Factory Method": {
+ "factory method": {
   "score": 4.42,
   "confidence": 0.56
  },
- "Iterator": {
+ "iterator": {
   "score": 4.81,
   "confidence": 0.64
  },
- "Model-View-Controller": {
+ "model-view-controller": {
   "score": 5.4,
   "confidence": 0.66
  },
- "Singleton": {
+ "singleton": {
   "score": 5.71,
   "confidence": 0.76
  },
- "State": {
+ "state": {
   "score": 3.56,
   "confidence": 0.26
  },
- "Factory": {
+ "factory": {
   "score": 5.43,
   "confidence": 0.66
  },
- "Producer-Consumer": {
+ "producer-consumer": {
   "score": 3.36,
   "confidence": 0.56
  },
- "Publish-Subscribe": {
+ "publish-subscribe": {
   "score": 4.35,
   "confidence": 0.6
  },
- "Repository": {
+ "repository": {
   "score": 3.89,
   "confidence": 0.6
  },
- "Bridge": {
+ "bridge": {
   "score": 3.06,
   "confidence": 0.42
  },
- "Adapter": {
+ "adapter": {
   "score": 4.56,
   "confidence": 0.61
  },
- "Chain of Responsibility": {
+ "chain of responsibility": {
   "score": 2.78,
   "confidence": 0.51
  },
- "Circuit Breaker": {
+ "circuit breaker": {
   "score": 3.23,
   "confidence": 0.62
  },
- "Composite": {
+ "composite": {
   "score": 3.47,
   "confidence": 0.26
  },
- "Data Access Object": {
+ "data access object": {
   "score": 3.51,
   "confidence": 0.54
  },
- "Data Transfer Object": {
+ "data transfer object": {
   "score": 3.59,
   "confidence": 0.51
  },
- "Fluent Interface": {
+ "fluent interface": {
   "score": 2.24,
   "confidence": 0.6
  },
- "Flyweight": {
+ "flyweight": {
   "score": 2.14,
   "confidence": 0.69
  },
- "Game Loop": {
+ "game loop": {
   "score": 2.37,
   "confidence": 0.5
  },
- "Lazy Loading": {
+ "lazy loading": {
   "score": 3.65,
   "confidence": 0.29
  },
- "Marker Interface": {
+ "marker interface": {
   "score": 2.05,
   "confidence": 0.58
  },
- "Mediator": {
+ "mediator": {
   "score": 3.51,
   "confidence": 0.47
  },
- "Memento": {
+ "memento": {
   "score": 2.95,
   "confidence": 0.46
  },
- "Model-View-Presenter": {
+ "model-view-presenter": {
   "score": 3.21,
   "confidence": 0.36
  },
- "Model-View-ViewModel": {
+ "model-view-viewmodel": {
   "score": 3.67,
   "confidence": 0.31
  },
- "Object Pool": {
+ "object pool": {
   "score": 2.62,
   "confidence": 0.61
  },
- "Observer": {
+ "observer": {
   "score": 4.91,
   "confidence": 0.67
  },
- "Proxy": {
+ "proxy": {
   "score": 3.59,
   "confidence": 0.48
  },
- "Resource Acquisition Is Initialization": {
+ "resource acquisition is initialization": {
   "score": 2.04,
   "confidence": 0.62
  },
- "Service Layer": {
+ "service layer": {
   "score": 3.25,
   "confidence": 0.58
  },
- "Service Locator": {
+ "service locator": {
   "score": 2.46,
   "confidence": 0.64
  },
- "Strategy": {
+ "strategy": {
   "score": 4.19,
   "confidence": 0.5
  },
- "Template Method": {
+ "template method": {
   "score": 3.79,
   "confidence": 0.37
  },
- "Unit of Work": {
+ "unit of work": {
   "score": 2.61,
   "confidence": 0.68
  },
- "Value Object": {
+ "value object": {
   "score": 2.56,
   "confidence": 0.56
  },
- "Visitor": {
+ "visitor": {
   "score": 3.63,
   "confidence": 0.3
  },
- "Monitor": {
+ "monitor": {
   "score": 2.39,
   "confidence": 0.52
  },
- "Null Object": {
+ "null object": {
   "score": 2.14,
   "confidence": 0.68
  },
- "Page Object": {
+ "page object": {
   "score": 2.01,
   "confidence": 0.66
  },
- "Parameter Object": {
+ "parameter object": {
   "score": 1.54,
   "confidence": 0.66
  },
- "Registry": {
+ "registry": {
   "score": 2.4,
   "confidence": 0.45
  },
@@ -191,11 +191,11 @@
   "score": 3.48,
   "confidence": 0.53
  },
- "Pipes and Filters": {
+ "pipes and filters": {
   "score": 2.74,
   "confidence": 0.64
  },
- "Active Object": {
+ "active object": {
   "score": 1.48,
   "confidence": 0.68
  },
@@ -203,87 +203,87 @@
   "score": 2.17,
   "confidence": 0.64
  },
- "Domain Model": {
+ "domain model": {
   "score": 2.77,
   "confidence": 0.49
  },
- "Double-Checked Locking": {
+ "double-checked locking": {
   "score": 1.84,
   "confidence": 0.52
  },
- "Event Sourcing": {
+ "event sourcing": {
   "score": 2.36,
   "confidence": 0.6
  },
- "Interpreter": {
+ "interpreter": {
   "score": 2.84,
   "confidence": 0.47
  },
- "Leader Election": {
+ "leader election": {
   "score": 2.02,
   "confidence": 0.46
  },
- "Master-Worker": {
+ "master-worker": {
   "score": 2.67,
   "confidence": 0.64
  },
- "Model-View-Intent": {
+ "model-view-intent": {
   "score": 1.44,
   "confidence": 0.72
  },
- "Prototype": {
+ "prototype": {
   "score": 3.66,
   "confidence": 0.28
  },
- "Reactor": {
+ "reactor": {
   "score": 2.47,
   "confidence": 0.66
  },
- "Saga": {
+ "saga": {
   "score": 2.11,
   "confidence": 0.53
  },
- "Transaction Script": {
+ "transaction script": {
   "score": 1.75,
   "confidence": 0.58
  },
- "Ambassador": {
+ "ambassador": {
   "score": 0.96,
   "confidence": 0.71
  },
- "Anti-Corruption Layer": {
+ "anti-corruption layer": {
   "score": 1.58,
   "confidence": 0.63
  },
- "Data Mapper": {
+ "data mapper": {
   "score": 2.54,
   "confidence": 0.6
  },
- "Double Buffer": {
+ "double buffer": {
   "score": 2.55,
   "confidence": 0.49
  },
- "Double Dispatch": {
+ "double dispatch": {
   "score": 1.6,
   "confidence": 0.64
  },
- "Event Queue": {
+ "event queue": {
   "score": 2.6,
   "confidence": 0.42
  },
- "Front Controller": {
+ "front controller": {
   "score": 1.94,
   "confidence": 0.66
  },
- "Gateway": {
+ "gateway": {
   "score": 2.27,
   "confidence": 0.34
  },
- "Pipeline": {
+ "pipeline": {
   "score": 2.84,
   "confidence": 0.52
  },
- "Poison Pill": {
+ "poison pill": {
   "score": 2.06,
   "confidence": 0.4
  },
@@ -291,43 +291,43 @@
   "score": 2.22,
   "confidence": 0.5
  },
- "Spatial Partition": {
+ "spatial partition": {
   "score": 1.74,
   "confidence": 0.58
  },
- "Specification": {
+ "specification": {
   "score": 2.01,
   "confidence": 0.44
  },
- "Strangler Fig": {
+ "strangler fig": {
   "score": 1.85,
   "confidence": 0.64
  },
- "Trampoline": {
+ "trampoline": {
   "score": 1.38,
   "confidence": 0.64
  },
- "Transactional Outbox": {
+ "transactional outbox": {
   "score": 1.77,
   "confidence": 0.55
  },
- "Virtual Proxy": {
+ "virtual proxy": {
   "score": 1.75,
   "confidence": 0.65
  },
- "Write-Ahead Log": {
+ "write-ahead log": {
   "score": 1.85,
   "confidence": 0.46
  },
- "Bulkhead": {
+ "bulkhead": {
   "score": 2.12,
   "confidence": 0.5
  },
- "API Gateway": {
+ "API gateway": {
   "score": 2.89,
   "confidence": 0.58
  },
- "Fork-Join": {
+ "fork-join": {
   "score": 2.55,
   "confidence": 0.63
  },
@@ -335,19 +335,19 @@
   "score": 1.91,
   "confidence": 0.48
  },
- "Thread Pool": {
+ "thread pool": {
   "score": 2.88,
   "confidence": 0.41
  },
- "Backends for Frontends": {
+ "backends for frontends": {
   "score": 2.02,
   "confidence": 0.46
  },
- "Load Shedding": {
+ "load shedding": {
   "score": 1.57,
   "confidence": 0.52
  },
- "Hexagonal Architecture": {
+ "hexagonal architecture": {
   "score": 1.95,
   "confidence": 0.5
  },
@@ -355,171 +355,171 @@
   "score": 0.73,
   "confidence": 0.72
  },
- "Acyclic Visitor": {
+ "acyclic visitor": {
   "score": 0.79,
   "confidence": 0.74
  },
- "Balking": {
+ "balking": {
   "score": 0.98,
   "confidence": 0.76
  },
- "Business Delegate": {
+ "business delegate": {
   "score": 1.66,
   "confidence": 0.62
  },
- "Collecting Parameter": {
+ "collecting parameter": {
   "score": 0.86,
   "confidence": 0.68
  },
- "Composite Entity": {
+ "composite entity": {
   "score": 1.25,
   "confidence": 0.68
  },
- "Composite View": {
+ "composite view": {
   "score": 1.38,
   "confidence": 0.6
  },
- "Dirty Flag": {
+ "dirty flag": {
   "score": 1.58,
   "confidence": 0.6
  },
- "Event Aggregator": {
+ "event aggregator": {
   "score": 2.15,
   "confidence": 0.64
  },
- "Execute Around": {
+ "execute around": {
   "score": 1.35,
   "confidence": 0.64
  },
- "Guarded Suspension": {
+ "guarded suspension": {
   "score": 1.19,
   "confidence": 0.68
  },
- "Half-Sync/Half-Async": {
+ "half-sync/half-async": {
   "score": 1.13,
   "confidence": 0.66
  },
- "Identity Map": {
+ "identity map": {
   "score": 1.69,
   "confidence": 0.6
  },
- "Intercepting Filter": {
+ "intercepting filter": {
   "score": 1.96,
   "confidence": 0.48
  },
- "Leader/Followers": {
+ "leader/followers": {
   "score": 1.62,
   "confidence": 0.58
  },
- "Metadata Mapping": {
+ "metadata mapping": {
   "score": 0.79,
   "confidence": 0.62
  },
- "Object Mother": {
+ "object mother": {
   "score": 0.97,
   "confidence": 0.74
  },
- "Optimistic Offline Lock": {
+ "optimistic offline lock": {
   "score": 1.22,
   "confidence": 0.66
  },
- "Presentation Model": {
+ "presentation model": {
   "score": 1.94,
   "confidence": 0.68
  },
- "Separated Interface": {
+ "separated interface": {
   "score": 1.24,
   "confidence": 0.71
  },
- "Session Facade": {
+ "session facade": {
   "score": 2.05,
   "confidence": 0.62
  },
- "Step Builder": {
+ "step builder": {
   "score": 2.42,
   "confidence": 0.16
  },
- "Subclass Sandbox": {
+ "subclass sandbox": {
   "score": 0.77,
   "confidence": 0.63
  },
- "Table Module": {
+ "table module": {
   "score": 1.4,
   "confidence": 0.66
  },
- "Template View": {
+ "template view": {
   "score": 1.71,
   "confidence": 0.5
  },
- "Thread-Specific Storage": {
+ "thread-specific storage": {
   "score": 1.24,
   "confidence": 0.7
  },
- "Tolerant Reader": {
+ "tolerant reader": {
   "score": 0.86,
   "confidence": 0.58
  },
- "Type Object": {
+ "type object": {
   "score": 1.12,
   "confidence": 0.74
  },
- "View Helper": {
+ "view helper": {
   "score": 1.61,
   "confidence": 0.6
  },
- "Abstract Document": {
+ "abstract document": {
   "score": 0.99,
   "confidence": 0.66
  },
- "Client Session": {
+ "client session": {
   "score": 1.22,
   "confidence": 0.58
  },
- "Collection Pipeline": {
+ "collection pipeline": {
   "score": 1.01,
   "confidence": 0.66
  },
- "Context Object": {
+ "context object": {
   "score": 1.5,
   "confidence": 0.53
  },
- "Data Locality": {
+ "data locality": {
   "score": 1.59,
   "confidence": 0.51
  },
- "Page Controller": {
+ "page controller": {
   "score": 1.58,
   "confidence": 0.64
  },
- "Server Session": {
+ "server session": {
   "score": 1.73,
   "confidence": 0.51
  },
- "Service Stub": {
+ "service stub": {
   "score": 1.54,
   "confidence": 0.54
  },
- "Special Case": {
+ "special case": {
   "score": 1.55,
   "confidence": 0.64
  },
- "Update Method": {
+ "update method": {
   "score": 1.81,
   "confidence": 0.36
  },
- "Async Method Invocation": {
+ "async method invocation": {
   "score": 1.71,
   "confidence": 0.52
  },
- "Idempotent Consumer": {
+ "idempotent consumer": {
   "score": 1.85,
   "confidence": 0.5
  },
- "Self Registration": {
+ "self registration": {
   "score": 1.48,
   "confidence": 0.62
  },
- "Queue-Based Load Leveling": {
+ "queue-based load leveling": {
   "score": 1.6,
   "confidence": 0.58
  },
@@ -527,31 +527,31 @@
   "score": 1.82,
   "confidence": 0.56
  },
- "Extension Object": {
+ "extension object": {
   "score": 0.94,
   "confidence": 0.7
  },
- "Factory Kit": {
+ "factory kit": {
   "score": 1.15,
   "confidence": 0.44
  },
- "Private Class Data": {
+ "private class data": {
   "score": 1.22,
   "confidence": 0.66
  },
- "Role Object": {
+ "role object": {
   "score": 1.03,
   "confidence": 0.74
  },
- "Serialized LOB": {
+ "serialized LOB": {
   "score": 0.28,
   "confidence": 0.86
  },
- "Service to Worker": {
+ "service to worker": {
   "score": 1.79,
   "confidence": 0.42
  },
- "Servant": {
+ "servant": {
   "score": 0.97,
   "confidence": 0.73
  },
@@ -559,12 +559,16 @@
   "score": 1.88,
   "confidence": 0.54
  },
- "Monostate": {
+ "monostate": {
   "score": 1.09,
   "confidence": 0.76
  },
- "Multiton": {
+ "multiton": {
   "score": 1.13,
   "confidence": 0.76
+ },
+ "twin": {
+  "score": 1.29,
+  "confidence": 0.5
  }
 }

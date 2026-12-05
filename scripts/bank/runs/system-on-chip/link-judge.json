@@ -1,0 +1,32 @@
+{
+ "Snapdragon": {
+  "title": "Qualcomm_Snapdragon",
+  "verdict": "parent",
+  "about": "Qualcomm's Snapdragon SoC family"
+ },
+ "Google Tensor": {
+  "title": "Google_Tensor",
+  "verdict": "parent",
+  "about": "Google's Tensor SoC series"
+ },
+ "Cell Broadband Engine": {
+  "title": "Cell_(processor)",
+  "verdict": "own",
+  "about": "Cell processor, IBM/Sony/Toshiba multicore microprocessor"
+ },
+ "AWS Graviton": {
+  "title": "AWS_Graviton",
+  "verdict": "parent",
+  "about": "AWS Graviton ARM processor family"
+ },
+ "RP2040": {
+  "title": "RP2040",
+  "verdict": "own",
+  "about": "Raspberry Pi RP2040 microcontroller chip"
+ },
+ "RP2350": {
+  "title": "RP2350",
+  "verdict": "own",
+  "about": "Raspberry Pi RP2350 microcontroller chip"
+ }
+}

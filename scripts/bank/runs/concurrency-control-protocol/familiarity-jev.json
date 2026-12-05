@@ -1,5 +1,5 @@
 {
- "Basic timestamp ordering": {
+ "basic timestamp ordering": {
   "score": 2.19,
   "confidence": 0.62
  },
@@ -31,11 +31,11 @@
   "score": 3.19,
   "confidence": 0.66
  },
- "Wait-die": {
+ "wait-die": {
   "score": 2.12,
   "confidence": 0.53
  },
- "Wound-wait": {
+ "wound-wait": {
   "score": 1.78,
   "confidence": 0.54
  },
@@ -51,11 +51,11 @@
   "score": 0.99,
   "confidence": 0.74
  },
- "Next-key locking": {
+ "next-key locking": {
   "score": 1.8,
   "confidence": 0.63
  },
- "Lock coupling": {
+ "lock coupling": {
   "score": 1.47,
   "confidence": 0.6
  },
@@ -71,15 +71,15 @@
   "score": 1.7,
   "confidence": 0.57
  },
- "Rigorous two-phase locking": {
+ "rigorous two-phase locking": {
   "score": 2.79,
   "confidence": 0.58
  },
- "Conservative two-phase locking": {
+ "conservative two-phase locking": {
   "score": 1.95,
   "confidence": 0.6
  },
- "Multiversion timestamp ordering": {
+ "multiversion timestamp ordering": {
   "score": 2.04,
   "confidence": 0.66
  },
@@ -87,7 +87,7 @@
   "score": 0.79,
   "confidence": 0.61
  },
- "Multiversion two-phase locking": {
+ "multiversion two-phase locking": {
   "score": 1.78,
   "confidence": 0.54
  },
@@ -131,11 +131,11 @@
   "score": 1.65,
   "confidence": 0.2
  },
- "Strong strict two-phase locking": {
+ "strong strict two-phase locking": {
   "score": 1.4,
   "confidence": 0.62
  },
- "Mostly-optimistic concurrency control": {
+ "mostly-optimistic concurrency control": {
   "score": 1.27,
   "confidence": 0.64
  },
@@ -143,7 +143,7 @@
   "score": 0.44,
   "confidence": 0.78
  },
- "Optimistic lock coupling": {
+ "optimistic lock coupling": {
   "score": 1.1,
   "confidence": 0.67
  },
@@ -151,11 +151,11 @@
   "score": 0.41,
   "confidence": 0.81
  },
- "Write snapshot isolation": {
+ "write snapshot isolation": {
   "score": 0.99,
   "confidence": 0.67
  },
- "Two-version two-phase locking": {
+ "two-version two-phase locking": {
   "score": 1.37,
   "confidence": 0.61
  },
@@ -242,5 +242,9 @@
  "Kung–Robinson optimistic concurrency control": {
   "score": 1.89,
   "confidence": 0.44
+ },
+ "commitment ordering": {
+  "score": 1.51,
+  "confidence": 0.64
  }
 }

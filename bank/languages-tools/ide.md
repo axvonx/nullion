@@ -59,11 +59,11 @@ id: ide · domain: languages-tools · status: approved
 - GNAT Programming Studio | GPS | GNAT GPS (auto)
 - Gitpod (auto)
 - Lazarus | lazarus-qt5 | lazarus-qt6 | lazarus-gtk3 | Lazarus IDE (auto)
-- Cursor (auto)
 
 ## Race condition
 - Pyzo (auto)
 - Dolphin Smalltalk (auto)
+- Cursor (auto)
 
 ## Heisenbug
 - Xwpe (auto)

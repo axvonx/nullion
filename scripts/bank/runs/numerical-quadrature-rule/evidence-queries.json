@@ -91,7 +91,7 @@
    null
   ]
  ],
- "Tensor-product Clenshaw–Curtis rule": [],
+ "tensor-product Clenshaw–Curtis rule": [],
  "Gauss–Jacobi quadrature": [
   [
    "gauss-jacobi",
@@ -148,7 +148,7 @@
    null
   ]
  ],
- "Rank-1 lattice rule": [
+ "rank-1 lattice rule": [
   [
    "rank-1 lattice",
    null
@@ -168,7 +168,7 @@
    "rule"
   ]
  ],
- "Tensor-product Gauss rule": [
+ "tensor-product Gauss rule": [
   [
    "tensor-product gauss",
    null
@@ -244,7 +244,7 @@
    null
   ]
  ],
- "Midpoint rule": [
+ "midpoint rule": [
   [
    "midpoint rule",
    null
@@ -617,7 +617,7 @@
    null
   ]
  ],
- "Sinc quadrature": [
+ "sinc quadrature": [
   [
    "sinc quadrature",
    null
@@ -705,6 +705,20 @@
   [
    "stroud",
    "cube"
+  ]
+ ],
+ "exp–sinh quadrature": [
+  [
+   "exp-sinh",
+   null
+  ],
+  [
+   "exp-sinh quadrature",
+   null
+  ],
+  [
+   "exp sinh",
+   "quadrature"
   ]
  ]
 }

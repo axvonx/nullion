@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
 | npe | 7 (11%) | 7 | 0 |
-| leak | 6 (10%) | 8 | 0 |
+| leak | 6 (10%) | 6 | 0 |
 | race | 5 (8%) | 5 | 0 |
-| heisenbug | 41 (67%) | 39 | 0 |
+| heisenbug | 41 (67%) | 41 | 0 |
 
-Same tier as today: 59/61 (97%).
+Same tier as today: 61/61 (100%).
 
 ## Off-by-one (2)
 
@@ -30,7 +30,7 @@ Chipmunk 1.9 [127c 0q 18f 2416s], NVIDIA Flex 1.9 [0c 10q 0f 0s], JBullet 1.2 [0
 
 ## Heisenbug (41)
 
-Open Dynamics Engine 1.9 [428c 0q 0f 0s], p2.js 1.9 [0c 0q 0f 0s], Box2D Lite 1.9 [0c 0q 0f 0s], NovodeX 1.8 [0c 0q 0f 0s], DART 1.8 [0c 0q 0f 0s], Rapier 1.8 [0c 0q 0f 0s], SPlisHSPlasH 1.7 [0c 0q 0f 0s], Chaos 1.6 [0c 0q 0f 0s], RealFlow 1.6 [0c 0q 0f 0s], Dojo 1.5 [0c 0q 6f 0s], Havok Cloth 1.5 [0c 0q 0f 0s], Genesis 1.4 [0c 0q 4f 0s], Nape 1.2 [0c 0q 0f 0s], Karma 1.2 [0c 0q 5f 0s], Simulation Open Framework Architecture 1.2 [0c 0q 0f 0s], Farseer Physics 1.2 [0c 0q 0f 0s], Newton Game Dynamics 1.1 [197c 0q 0f 0s], OimoPhysics 1.1 [0c 0q 0f 0s], AGX Dynamics 1.1 [69c 0q 0f 0s], Planck.js 1.1 [0c 0q 2f 0s], Vortex 1.0 [117c 0q 5f 0s], Project Chrono 1.0 [278c 0q 1f 0s], BEPUphysics 1.0 [0c 0q 0f 0s], Jitter Physics 1.0 [0c 0q 0f 0s], ode4j 1.0 [0c 0q 0f 0s], JigLib 0.9 [0c 0q 0f 0s], ReactPhysics3D 0.9 [0c 0q 4f 0s], Endorphin 0.8 [553c 0q 0f 0s], Phyz 0.8 [31c 0q 0f 0s], Mantaflow 0.8 [0c 0q 0f 0s], Physac 0.8 [0c 0q 2f 614s], Brax 0.7 [0c 0q 0f 0s], dyn4j 0.7 [0c 0q 0f 0s], RaiSim 0.7 [0c 0q 0f 0s], Chaos Cloth 0.7 [0c 0q 0f 0s], Meqon 0.7 [30c 0q 0f 0s], PhysBAM 0.7 [0c 0q 0f 0s], OE-Cake! 0.6 [0c 0q 0f 0s], MBDyn 0.4 [0c 0q 4f 0s], Tiny Differentiable Simulator 0.4 [0c 0q 0f 0s], Tokamak 0.3 [0c 0q 0f 0s]
+Open Dynamics Engine 1.9 [428c 0q 0f 0s], p2.js 1.9 [0c 0q 0f 0s], Box2D Lite 1.9 [0c 0q 0f 0s], NovodeX 1.8 [0c 0q 0f 0s], DART 1.8 [0c 0q 0f 0s], Rapier 1.8 [0c 0q 0f 0s], SPlisHSPlasH 1.7 [0c 0q 0f 0s], Chaos 1.6 [0c 0q 0f 0s], RealFlow 1.6 [0c 0q 0f 0s], Havok Cloth 1.5 [0c 0q 0f 0s], Dojo 1.5 [0c 0q 6f 0s], Genesis 1.4 [0c 0q 4f 0s], Nape 1.2 [0c 0q 0f 0s], Karma 1.2 [0c 0q 5f 0s], Simulation Open Framework Architecture 1.2 [0c 0q 0f 0s], Farseer Physics 1.2 [0c 0q 0f 0s], Newton Game Dynamics 1.1 [197c 0q 0f 0s], OimoPhysics 1.1 [0c 0q 0f 0s], AGX Dynamics 1.1 [69c 0q 0f 0s], Planck.js 1.1 [0c 0q 2f 0s], Vortex 1.0 [117c 0q 5f 0s], Project Chrono 1.0 [278c 0q 1f 0s], BEPUphysics 1.0 [0c 0q 0f 0s], Jitter Physics 1.0 [0c 0q 0f 0s], ode4j 1.0 [0c 0q 0f 0s], JigLib 0.9 [0c 0q 0f 0s], ReactPhysics3D 0.9 [0c 0q 4f 0s], Endorphin 0.8 [553c 0q 0f 0s], Phyz 0.8 [31c 0q 0f 0s], Mantaflow 0.8 [0c 0q 0f 0s], Physac 0.8 [0c 0q 2f 614s], Brax 0.7 [0c 0q 0f 0s], dyn4j 0.7 [0c 0q 0f 0s], RaiSim 0.7 [0c 0q 0f 0s], Chaos Cloth 0.7 [0c 0q 0f 0s], Meqon 0.7 [30c 0q 0f 0s], PhysBAM 0.7 [0c 0q 0f 0s], OE-Cake! 0.6 [0c 0q 0f 0s], MBDyn 0.4 [0c 0q 4f 0s], Tiny Differentiable Simulator 0.4 [0c 0q 0f 0s], Tokamak 0.3 [0c 0q 0f 0s]
 
 ## Recency: lifted one tier by a rise in the last two years
 

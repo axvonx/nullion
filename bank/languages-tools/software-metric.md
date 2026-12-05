@@ -49,8 +49,6 @@ id: software-metric · domain: languages-tools · status: approved
 - statement coverage (auto)
 - function coverage (auto)
 - burndown (auto)
-
-## Memory leak
 - requests per second (auto)
 
 ## Race condition

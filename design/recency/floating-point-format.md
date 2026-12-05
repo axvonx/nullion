@@ -2,10 +2,10 @@
 
 58 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (2; 2 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (2; 0 would move in the bank)
 
-- **MXFP4**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "mxfp4": 0 in the two years to 2024-12, 197 since (135 of them in the last 12 months), by 0 people before and 142 since in 122 threads
-- **NVFP4**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "nvfp4": 0 in the two years to 2024-12, 365 since (334 of them in the last 12 months), by 0 people before and 223 since in 223 threads
+- **MXFP4**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "mxfp4": 0 in the two years to 2024-12, 197 since (135 of them in the last 12 months), by 0 people before and 142 since in 122 threads
+- **NVFP4**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "nvfp4": 0 in the two years to 2024-12, 365 since (334 of them in the last 12 months), by 0 people before and 223 since in 223 threads
 
 ## 2. Risen, but already in the head: no lift (0)
 

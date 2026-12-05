@@ -168,7 +168,6 @@ id: network-protocol · domain: os-systems · status: approved
 - Registration Data Access Protocol | RDAP (auto)
 - Dante | Dante (networking) (auto)
 - Gemini | Gemini (protocol) (auto)
-- RIPng (auto)
 
 ## Heisenbug
 - ES-IS (auto)
@@ -592,6 +591,7 @@ id: network-protocol · domain: os-systems · status: approved
 - SDLC (auto)
 - EtherIP (auto)
   note: RFC 3378's tunnel of whole Ethernet frames inside IP packets, as IP protocol 97.
+- RIPng (auto)
 
 ## Bit Flip
 - Internet Stream Protocol

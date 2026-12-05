@@ -30,6 +30,6 @@ Observium 1.9 [0c 24q 1f 0s], Instana 1.8 [0c 21q 0f 0s], Opsview 1.8 [0c 21q 0f
 
 ## Heisenbug (14)
 
-NagVis 1.8 [0c 0q 6f 122s], Lightstep 1.8 [0c 3q 0f 0s], Scout APM 1.7 [0c 0q 0f 0s], IBM Tivoli Monitoring 1.7 [0c 0q 0f 0s], HP OpenView 1.6 [355c 0q 0f 0s], Honeycomb 1.5 [0c 0q 0f 0s], Nimsoft 1.4 [0c 0q 0f 0s], Pandora FMS 1.2 [70c 0q 0f 0s], Big Sister 1.0* [0c 0q 1f 0s], Xymon 1.0 [0c 0q 7f 23s], Cabot 1.0 [0c 0q 0f 0s], Octopussy 0.9 [68c 0q 1f 0s], Pinpoint 0.9 [0c 0q 12f 0s], Naemon 0.9 [71c 0q 1f 0s]
+NagVis 1.8 [0c 0q 6f 122s], Lightstep 1.8 [0c 3q 0f 0s], Scout APM 1.7 [0c 0q 0f 0s], IBM Tivoli Monitoring 1.7 [0c 0q 0f 0s], Performance Co-Pilot 1.6 [0c 0q 0f 0s], HP OpenView 1.6 [355c 0q 0f 0s], Honeycomb 1.5 [0c 0q 0f 0s], Nimsoft 1.4 [0c 0q 0f 0s], Pandora FMS 1.2 [70c 0q 0f 0s], Big Sister 1.0* [0c 0q 1f 0s], Cabot 1.0 [0c 0q 0f 0s], Octopussy 0.9 [68c 0q 1f 0s], Pinpoint 0.9 [0c 0q 12f 0s], Naemon 0.9 [71c 0q 1f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

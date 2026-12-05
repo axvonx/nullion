@@ -1,5 +1,5 @@
 {
- "Crossing number test": [
+ "crossing number test": [
   [
    "crossing number",
    "polygon"
@@ -63,7 +63,7 @@
    "intersection"
   ]
  ],
- "Even–odd rule": [
+ "even–odd rule": [
   [
    "even-odd rule",
    null
@@ -103,7 +103,7 @@
    "hull"
   ]
  ],
- "Rotating calipers": [
+ "rotating calipers": [
   [
    "rotating calipers",
    null
@@ -143,7 +143,7 @@
    "convex"
   ]
  ],
- "Fan triangulation": [
+ "fan triangulation": [
   [
    "fan triangulation",
    null
@@ -167,7 +167,7 @@
    "hull"
   ]
  ],
- "Greedy geometric spanner": [
+ "greedy geometric spanner": [
   [
    "greedy spanner",
    null
@@ -187,7 +187,7 @@
    "clipping"
   ]
  ],
- "Incremental Delaunay insertion": [
+ "incremental Delaunay insertion": [
   [
    "incremental delaunay",
    null
@@ -231,7 +231,7 @@
    "density"
   ]
  ],
- "Winding number test": [
+ "winding number test": [
   [
    "winding number",
    "polygon"
@@ -285,7 +285,7 @@
    null
   ]
  ],
- "Nonzero-rule": [
+ "nonzero-rule": [
   [
    "nonzero rule",
    "fill"
@@ -323,7 +323,7 @@
    null
   ]
  ],
- "Farthest-first traversal": [
+ "farthest-first traversal": [
   [
    "farthest-first traversal",
    null
@@ -357,7 +357,7 @@
    "delaunay"
   ]
  ],
- "Cone algorithm": [
+ "cone algorithm": [
   [
    "cone algorithm",
    "jet"
@@ -451,7 +451,7 @@
    "inverse"
   ]
  ],
- "Slab method": [
+ "slab method": [
   [
    "slab method",
    "ray"
@@ -553,7 +553,7 @@
    null
   ]
  ],
- "Sweep line algorithm": [
+ "sweep line algorithm": [
   [
    "sweep line",
    "intersection"
@@ -567,7 +567,7 @@
    "segments"
   ]
  ],
- "Expanding polytope algorithm": [
+ "expanding polytope algorithm": [
   [
    "expanding polytope algorithm",
    null
@@ -645,7 +645,7 @@
    "voronoi"
   ]
  ],
- "Prune and search": [
+ "prune and search": [
   [
    "prune and search",
    "algorithm"
@@ -679,7 +679,7 @@
    "clipping"
   ]
  ],
- "Marching triangles": [
+ "marching triangles": [
   [
    "marching triangles",
    null
@@ -705,7 +705,7 @@
    null
   ]
  ],
- "Ear clipping": [
+ "ear clipping": [
   [
    "ear clipping",
    null
@@ -753,7 +753,7 @@
    "triangle"
   ]
  ],
- "Gift wrapping algorithm": [
+ "gift wrapping algorithm": [
   [
    "gift wrapping",
    "hull"
@@ -783,7 +783,7 @@
    "delaunay"
   ]
  ],
- "Progressive-iterative approximation method": [
+ "progressive-iterative approximation method": [
   [
    "progressive-iterative approximation",
    null
@@ -793,7 +793,7 @@
    null
   ]
  ],
- "Geometric hashing": [
+ "geometric hashing": [
   [
    "geometric hashing",
    null
@@ -827,6 +827,20 @@
   [
    "megiddo's algorithm",
    "linear"
+  ]
+ ],
+ "Bykat's algorithm": [
+  [
+   "bykat's algorithm",
+   null
+  ],
+  [
+   "bykat convex hull",
+   null
+  ],
+  [
+   "bykat",
+   "hull"
   ]
  ]
 }

@@ -23,11 +23,11 @@
   "score": 3.7,
   "confidence": 0.51
  },
- "Constant folding": {
+ "constant folding": {
   "score": 3.35,
   "confidence": 0.62
  },
- "Register allocation": {
+ "register allocation": {
   "score": 3.06,
   "confidence": 0.7
  },
@@ -59,31 +59,31 @@
   "score": 2.25,
   "confidence": 0.66
  },
- "Escape analysis": {
+ "escape analysis": {
   "score": 1.76,
   "confidence": 0.66
  },
- "Loop tiling": {
+ "loop tiling": {
   "score": 2.02,
   "confidence": 0.69
  },
- "Bounds check elimination": {
+ "bounds check elimination": {
   "score": 2.25,
   "confidence": 0.64
  },
- "Instruction scheduling": {
+ "instruction scheduling": {
   "score": 2.11,
   "confidence": 0.68
  },
- "Tree shaking": {
+ "tree shaking": {
   "score": 3.04,
   "confidence": 0.43
  },
- "If-conversion": {
+ "if-conversion": {
   "score": 1.23,
   "confidence": 0.72
  },
- "Tail duplication": {
+ "tail duplication": {
   "score": 0.66,
   "confidence": 0.68
  },
@@ -355,15 +355,15 @@
   "score": 1.95,
   "confidence": 0.72
  },
- "Automatic parallelization": {
+ "automatic parallelization": {
   "score": 2.11,
   "confidence": 0.7
  },
- "Superoptimization": {
+ "superoptimization": {
   "score": 0.95,
   "confidence": 0.76
  },
- "Partial redundancy elimination": {
+ "partial redundancy elimination": {
   "score": 1.12,
   "confidence": 0.72
  },
@@ -375,15 +375,15 @@
   "score": 0.73,
   "confidence": 0.72
  },
- "Loop nest optimization": {
+ "loop nest optimization": {
   "score": 1.79,
   "confidence": 0.66
  },
- "Software pipelining": {
+ "software pipelining": {
   "score": 1.47,
   "confidence": 0.67
  },
- "Partial evaluation": {
+ "partial evaluation": {
   "score": 1.33,
   "confidence": 0.72
  },
@@ -411,7 +411,7 @@
   "score": 2.38,
   "confidence": 0.28
  },
- "Compile-time function execution": {
+ "compile-time function execution": {
   "score": 1.59,
   "confidence": 0.64
  },
@@ -419,11 +419,11 @@
   "score": 2.24,
   "confidence": 0.66
  },
- "Induction variable elimination": {
+ "induction variable elimination": {
   "score": 2.03,
   "confidence": 0.64
  },
- "Local value numbering": {
+ "local value numbering": {
   "score": 1.33,
   "confidence": 0.68
  }

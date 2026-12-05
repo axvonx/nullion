@@ -2,11 +2,11 @@
 
 233 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (3; 3 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (3; 0 would move in the bank)
 
-- **ARC-AGI**: scored Heisenbug -> Race condition; `--apply` moves it from Memory leak (the bank is already off the scorer's Heisenbug) — hn "arc-agi": 75 in the two years to 2024-12, 1,059 since (622 of them in the last 12 months), by 57 people before and 631 since in 427 threads
-- **GPQA**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "gpqa": 21 in the two years to 2024-12, 129 since (71 of them in the last 12 months), by 17 people before and 102 since in 103 threads
-- **Humanity's Last Exam**: scored Memory leak -> Null pointer exception; `--apply` moves it from Heisenbug (the bank is already off the scorer's Memory leak) — hn "humanity's last exam": 4 in the two years to 2024-12, 124 since (56 of them in the last 12 months), by 3 people before and 118 since in 91 threads; wiki Humanity's_Last_Exam: no recorded readers in 2024-11 under this or a former title, 7,709 a month now
+- **ARC-AGI**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "arc-agi": 75 in the two years to 2024-12, 1,059 since (622 of them in the last 12 months), by 57 people before and 631 since in 427 threads
+- **GPQA**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "gpqa": 21 in the two years to 2024-12, 129 since (71 of them in the last 12 months), by 17 people before and 102 since in 103 threads
+- **Humanity's Last Exam**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "humanity's last exam": 4 in the two years to 2024-12, 124 since (56 of them in the last 12 months), by 3 people before and 118 since in 91 threads; wiki Humanity's_Last_Exam: no recorded readers in 2024-11 under this or a former title, 7,709 a month now
 
 ## 2. Risen, but already in the head: no lift (0)
 
@@ -15,12 +15,12 @@
 
 - **EQ-Bench** (Heisenbug today) — hn "eqbench": 2 in the two years to 2024-12, 38 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **IFEval** (Heisenbug today) — hn "ifeval": 6 in the two years to 2024-12, 21 since (14 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **JMH** (Null pointer exception today) — hn "jmh + benchmark": 11 in the two years to 2024-12, 23 since (12 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **JMH** (Heisenbug today) — hn "jmh + benchmark": 11 in the two years to 2024-12, 23 since (12 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **MMLU-Pro** (Heisenbug today) — hn "mmlu-pro": 13 in the two years to 2024-12, 39 since (21 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **MMMU** (Heisenbug today) — hn "mmmu": 6 in the two years to 2024-12, 22 since (7 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **SunSpider** (Null pointer exception today) — wiki List_of_web_browser_performance_tests: 338 readers a month in 2024-11, 901 now (Hacker News does not agree)
 - **UserBenchmark** (Null pointer exception today) — wiki UserBenchmark: no recorded readers in 2024-11 under this or a former title, 628 a month now (Hacker News does not agree)
-- **Y-cruncher** (Heisenbug today) — wiki Y-cruncher: no recorded readers in 2024-11 under this or a former title, 1,587 a month now (Hacker News does not agree)
+- **y-cruncher** (Race condition today) — wiki Y-cruncher: no recorded readers in 2024-11 under this or a former title, 1,587 a month now (Hacker News does not agree)
 
 ## 4. Fallen (report only, by the owner's rule) (10)
 

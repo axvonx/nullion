@@ -39,15 +39,15 @@
   "score": 1.11,
   "confidence": 0.71
  },
- "Random-scan Gibbs": {
+ "random-scan Gibbs": {
   "score": 0.88,
   "confidence": 0.73
  },
- "Collapsed Gibbs": {
+ "collapsed Gibbs": {
   "score": 0.83,
   "confidence": 0.74
  },
- "Stretch move": {
+ "stretch move": {
   "score": 0.53,
   "confidence": 0.74
  },
@@ -63,23 +63,23 @@
   "score": 0.58,
   "confidence": 0.72
  },
- "Heat-bath": {
+ "heat-bath": {
   "score": 1.19,
   "confidence": 0.73
  },
- "Independence sampler": {
+ "independence sampler": {
   "score": 0.86,
   "confidence": 0.76
  },
- "Unadjusted Langevin algorithm": {
+ "unadjusted Langevin algorithm": {
   "score": 0.84,
   "confidence": 0.74
  },
- "Differential evolution MCMC": {
+ "differential evolution MCMC": {
   "score": 0.74,
   "confidence": 0.76
  },
- "Adaptive Metropolis": {
+ "adaptive Metropolis": {
   "score": 1.24,
   "confidence": 0.74
  },
@@ -87,19 +87,19 @@
   "score": 1.35,
   "confidence": 0.58
  },
- "Delayed-rejection Metropolis-Hastings": {
+ "delayed-rejection Metropolis-Hastings": {
   "score": 0.42,
   "confidence": 0.8
  },
- "Adaptive Hamiltonian Monte Carlo": {
+ "adaptive Hamiltonian Monte Carlo": {
   "score": 0.92,
   "confidence": 0.76
  },
- "Blocked Gibbs sampler": {
+ "blocked Gibbs sampler": {
   "score": 1.07,
   "confidence": 0.74
  },
- "Overrelaxation": {
+ "overrelaxation": {
   "score": 0.64,
   "confidence": 0.7
  },
@@ -131,31 +131,31 @@
   "score": 0.58,
   "confidence": 0.71
  },
- "Particle Gibbs": {
+ "particle Gibbs": {
   "score": 0.56,
   "confidence": 0.72
  },
- "Stochastic gradient Langevin dynamics": {
+ "stochastic gradient Langevin dynamics": {
   "score": 1.06,
   "confidence": 0.74
  },
- "Simulated tempering": {
+ "simulated tempering": {
   "score": 0.93,
   "confidence": 0.78
  },
- "Pseudo-marginal Metropolis-Hastings": {
+ "pseudo-marginal Metropolis-Hastings": {
   "score": 0.52,
   "confidence": 0.74
  },
- "Chromatic Gibbs sampler": {
+ "chromatic Gibbs sampler": {
   "score": 0.35,
   "confidence": 0.84
  },
- "Ensemble slice sampling": {
+ "ensemble slice sampling": {
   "score": 0.6,
   "confidence": 0.7
  },
- "Stepping-out slice sampling": {
+ "stepping-out slice sampling": {
   "score": 0.61,
   "confidence": 0.7
  },
@@ -163,15 +163,15 @@
   "score": 1.14,
   "confidence": 0.76
  },
- "Stochastic gradient Hamiltonian Monte Carlo": {
+ "stochastic gradient Hamiltonian Monte Carlo": {
   "score": 0.73,
   "confidence": 0.74
  },
- "Robust adaptive Metropolis": {
+ "robust adaptive Metropolis": {
   "score": 0.54,
   "confidence": 0.73
  },
- "Demon algorithm": {
+ "demon algorithm": {
   "score": 0.94,
   "confidence": 0.52
  },
@@ -183,55 +183,55 @@
   "score": 0.16,
   "confidence": 0.92
  },
- "Tempered transitions": {
+ "tempered transitions": {
   "score": 0.76,
   "confidence": 0.73
  },
- "Birth-death MCMC": {
+ "birth-death MCMC": {
   "score": 0.74,
   "confidence": 0.76
  },
- "Multicanonical sampling": {
+ "multicanonical sampling": {
   "score": 0.62,
   "confidence": 0.7
  },
- "Worm algorithm": {
+ "worm algorithm": {
   "score": 0.33,
   "confidence": 0.85
  },
- "Exchange algorithm": {
+ "exchange algorithm": {
   "score": 0.7,
   "confidence": 0.72
  },
- "Data augmentation": {
+ "data augmentation": {
   "score": 0.96,
   "confidence": 0.7
  },
- "Equi-energy sampler": {
+ "equi-energy sampler": {
   "score": 0.46,
   "confidence": 0.78
  },
- "Stochastic gradient Nose-Hoover thermostat": {
+ "stochastic gradient Nose-Hoover thermostat": {
   "score": 0.11,
   "confidence": 0.96
  },
- "Bouncy particle sampler": {
+ "bouncy particle sampler": {
   "score": 0.29,
   "confidence": 0.86
  },
- "Zig-zag sampler": {
+ "zig-zag sampler": {
   "score": 0.54,
   "confidence": 0.73
  },
- "Adaptive direction sampling": {
+ "adaptive direction sampling": {
   "score": 0.55,
   "confidence": 0.74
  },
- "Stochastic approximation Monte Carlo": {
+ "stochastic approximation Monte Carlo": {
   "score": 0.71,
   "confidence": 0.74
  },
- "Transition-matrix Monte Carlo": {
+ "transition-matrix Monte Carlo": {
   "score": 0.34,
   "confidence": 0.84
  },
@@ -243,7 +243,7 @@
   "score": 0.39,
   "confidence": 0.82
  },
- "Jump-diffusion MCMC": {
+ "jump-diffusion MCMC": {
   "score": 0.36,
   "confidence": 0.83
  },
@@ -255,12 +255,16 @@
   "score": 0.82,
   "confidence": 0.76
  },
- "Coupling from the past": {
+ "coupling from the past": {
   "score": 0.79,
   "confidence": 0.75
  },
- "Blocked Gibbs sampling": {
+ "blocked Gibbs sampling": {
   "score": 1.06,
   "confidence": 0.76
+ },
+ "preconditioned Crank–Nicolson algorithm": {
+  "score": 0.32,
+  "confidence": 0.85
  }
 }

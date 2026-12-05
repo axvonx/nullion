@@ -30,6 +30,6 @@ core memory 1.9 [7035c 0q 0f 0s], High Bandwidth Memory 1.8 [13416c 0q 0f 0s], C
 
 ## Heisenbug (7)
 
-OTP memory 1.8 [0c 0q 0f 0s], phase-change memory 1.2 [680c 0q 1f 0s], bubble memory 1.0 [1425c 0q 0f 0s], drum memory 0.9 [1289c 0q 0f 0s], core rope 0.7 [0c 0q 0f 0s], twistor 0.3 [0c 0q 0f 0s], mercury delay line 0.2 [0c 0q 0f 0s]
+OTP memory 1.8 [0c 0q 0f 0s], phase-change memory 1.2 [680c 0q 1f 0s], bubble memory 1.0 [1425c 0q 0f 0s], DataFlash 1.0 [55c 0q 0f 0s], drum memory 0.9 [1289c 0q 0f 0s], twistor 0.3 [0c 0q 0f 0s], mercury delay line 0.2 [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

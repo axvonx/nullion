@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
 | npe | 20 (29%) | 20 | 0 |
-| leak | 1 (1%) | 3 | 0 |
+| leak | 1 (1%) | 1 | 0 |
 | race | 2 (3%) | 2 | 0 |
-| heisenbug | 44 (64%) | 42 | 0 |
+| heisenbug | 44 (64%) | 44 | 0 |
 
-Same tier as today: 67/69 (97%).
+Same tier as today: 69/69 (100%).
 
 ## Off-by-one (2)
 
@@ -30,6 +30,6 @@ CertificateSigningRequest 1.1 [0c 24q 0f 0s], CSIDriver 0.9 [0c 27q 0f 0s]
 
 ## Heisenbug (44)
 
-CustomResourceDefinition 2.0 [0c 0q 0f 0s], StorageClass 2.0 [0c 5q 0f 0s], Event 1.9 [0c 0q 0f 0s], ClusterRoleBinding 1.8 [0c 0q 0f 0s], PodDisruptionBudget 1.8 [0c 0q 0f 0s], IngressClass 1.8 [0c 0q 0f 0s], ReplicationController 1.8 [0c 0q 0f 0s], Endpoints 1.7 [0c 0q 0f 0s], LimitRange 1.5 [0c 0q 0f 0s], PriorityClass 1.2 [0c 0q 0f 0s], EndpointSlice 1.1 [0c 0q 0f 0s], ValidatingWebhookConfiguration 1.0 [0c 0q 0f 0s], PodTemplate 1.0 [0c 0q 0f 0s], Binding 1.0 [0c 0q 0f 0s], ValidatingAdmissionPolicy 0.9 [0c 0q 0f 0s], MutatingWebhookConfiguration 0.8 [0c 0q 0f 0s], APIService 0.8 [0c 0q 0f 0s], VolumeAttachment 0.8 [0c 0q 0f 0s], Lease 0.7 [0c 0q 1f 1s], RuntimeClass 0.7 [0c 0q 0f 0s], CSINode 0.6 [0c 0q 0f 0s], ControllerRevision 0.6 [0c 0q 0f 0s], MutatingAdmissionPolicy 0.6 [0c 0q 0f 0s], Workload 0.6 [0c 0q 0f 0s], PriorityLevelConfiguration 0.5 [0c 0q 0f 0s], ValidatingAdmissionPolicyBinding 0.5 [0c 0q 0f 0s], ResourceClaim 0.4 [0c 0q 0f 0s], MutatingAdmissionPolicyBinding 0.4 [0c 0q 0f 0s], VolumeAttributesClass 0.4 [0c 0q 0f 0s], StorageVersion 0.4 [0c 0q 0f 0s], ServiceCIDR 0.3 [0c 0q 0f 0s], CSIStorageCapacity 0.3 [0c 0q 0f 0s], ClusterTrustBundle 0.3 [0c 0q 0f 0s], PodGroup 0.3 [0c 0q 0f 0s], DeviceClass 0.3 [0c 0q 0f 0s], PodCertificateRequest 0.3 [0c 0q 0f 0s], StorageVersionMigration 0.2 [0c 0q 0f 0s], ComponentStatus 0.2 [0c 0q 0f 0s], ResourceSlice 0.2 [0c 0q 0f 0s], ResourceClaimTemplate 0.2 [0c 0q 0f 0s], LeaseCandidate 0.2 [0c 0q 0f 0s], DeviceTaintRule 0.1 [0c 0q 0f 0s], CompositePodGroup 0.1 [0c 0q 0f 0s], ResourcePoolStatusRequest 0.1 [0c 0q 0f 0s]
+CustomResourceDefinition 2.0 [0c 0q 0f 0s], StorageClass 2.0 [0c 5q 0f 0s], Event 1.9 [0c 0q 0f 0s], ClusterRoleBinding 1.8 [0c 0q 0f 0s], PodDisruptionBudget 1.8 [0c 0q 0f 0s], IngressClass 1.8 [0c 0q 0f 0s], ReplicationController 1.8 [0c 0q 0f 0s], Endpoints 1.7 [0c 0q 0f 0s], LimitRange 1.5 [0c 0q 0f 0s], PriorityClass 1.2 [0c 0q 0f 0s], EndpointSlice 1.1 [0c 0q 0f 0s], ValidatingWebhookConfiguration 1.0 [0c 0q 0f 0s], PodTemplate 1.0 [0c 0q 0f 0s], Binding 1.0 [0c 0q 0f 0s], ValidatingAdmissionPolicy 0.9 [0c 0q 0f 0s], MutatingWebhookConfiguration 0.8 [0c 0q 0f 0s], APIService 0.8 [0c 0q 0f 0s], VolumeAttachment 0.8 [0c 0q 0f 0s], Lease 0.7 [0c 0q 1f 1s], RuntimeClass 0.7 [0c 0q 0f 0s], CSINode 0.6 [0c 0q 0f 0s], ControllerRevision 0.6 [0c 0q 0f 0s], MutatingAdmissionPolicy 0.6 [0c 0q 0f 0s], Workload 0.6 [0c 0q 0f 0s], PriorityLevelConfiguration 0.5 [0c 0q 0f 0s], ValidatingAdmissionPolicyBinding 0.5 [0c 0q 0f 0s], ResourceClaim 0.4 [0c 0q 0f 0s], MutatingAdmissionPolicyBinding 0.4 [0c 0q 0f 0s], VolumeAttributesClass 0.4 [0c 0q 0f 0s], FlowSchema 0.4 [0c 0q 0f 0s], StorageVersion 0.4 [0c 0q 0f 0s], ServiceCIDR 0.3 [0c 0q 0f 0s], CSIStorageCapacity 0.3 [0c 0q 0f 0s], ClusterTrustBundle 0.3 [0c 0q 0f 0s], PodGroup 0.3 [0c 0q 0f 0s], DeviceClass 0.3 [0c 0q 0f 0s], PodCertificateRequest 0.3 [0c 0q 0f 0s], StorageVersionMigration 0.2 [0c 0q 0f 0s], ResourceSlice 0.2 [0c 0q 0f 0s], ResourceClaimTemplate 0.2 [0c 0q 0f 0s], LeaseCandidate 0.2 [0c 0q 0f 0s], DeviceTaintRule 0.1 [0c 0q 0f 0s], CompositePodGroup 0.1 [0c 0q 0f 0s], ResourcePoolStatusRequest 0.1 [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

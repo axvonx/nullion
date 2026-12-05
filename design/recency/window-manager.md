@@ -10,7 +10,7 @@
 
 ## 3. Not a confirmed rise: one signal only, too few people, or a new name for a known thing (6)
 
-- **Cwm** (Heisenbug today) — hn "cwm + openbsd": 10 in the two years to 2024-12, 22 since (8 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **cwm** (Heisenbug today) — hn "cwm + openbsd": 10 in the two years to 2024-12, 22 since (8 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Hyprland** (Null pointer exception today) — hn "hyprland": 311 in the two years to 2024-12, 765 since (395 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **IceWM** (Race condition today) — hn "icewm": 64 in the two years to 2024-12, 105 since (81 of them in the last 12 months), by 39 people before and 67 since in 54 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **labwc** (Race condition today) — hn "labwc": 20 in the two years to 2024-12, 56 since (31 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)

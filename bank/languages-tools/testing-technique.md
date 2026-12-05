@@ -76,11 +76,11 @@ id: testing-technique · domain: languages-tools · status: approved
 - use case testing (auto)
 - fault injection | error injection | fault injection testing (auto)
 - function coverage (auto)
+- Edge coverage (auto)
 
 ## Memory leak
 - symbolic execution | symbolic execution testing (auto)
 - model checking (auto)
-- Edge coverage (auto)
 
 ## Race condition
 - modified condition/decision coverage | MC/DC (auto)

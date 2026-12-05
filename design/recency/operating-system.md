@@ -2,22 +2,22 @@
 
 2178 answers (the owner's picks left out), compared with themselves two years ago. Nothing here edits the bank: `score.py --recency --apply` does, for the lines in section 1.
 
-## 1. Lifted one tier by a confirmed rise (14; 14 would move in the bank)
+## 1. Lifted one tier by a confirmed rise (14; 0 would move in the bank)
 
-- **Android 16**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "android 16": 5 in the two years to 2024-12, 347 since (155 of them in the last 12 months), by 5 people before and 240 since in 224 threads
-- **Android XR**: scored Race condition -> Memory leak; `--apply` moves it from Race condition — hn "android xr": 7 in the two years to 2024-12, 71 since (13 of them in the last 12 months), by 7 people before and 58 since in 39 threads; wiki Android_XR: no recorded readers in 2024-11 under this or a former title, 1,942 a month now
-- **AnduinOS**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "anduinos": 0 in the two years to 2024-12, 23 since (3 of them in the last 12 months), by 0 people before and 19 since in 11 threads; wiki AnduinOS: no recorded readers in 2024-11 under this or a former title, 539 a month now
-- **Azure Linux**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "azure linux": 36 in the two years to 2024-12, 80 since (63 of them in the last 12 months), by 34 people before and 62 since in 44 threads
-- **CachyOS**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "cachyos": 61 in the two years to 2024-12, 754 since (517 of them in the last 12 months), by 33 people before and 425 since in 358 threads; wiki CachyOS: no recorded readers in 2024-11 under this or a former title, 11,004 a month now
-- **Debian Trixie**: scored Race condition -> Memory leak; `--apply` moves it from Race condition — hn "debian 13": 19 in the two years to 2024-12, 278 since (151 of them in the last 12 months), by 19 people before and 224 since in 205 threads
-- **Googlebook OS**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "googlebook": 1 in the two years to 2024-12, 157 since (156 of them in the last 12 months), by 1 people before and 136 since in 54 threads; wiki Googlebook_OS: no recorded readers in 2024-11 under this or a former title, 25,479 a month now
-- **iPadOS 26**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "ipados 26": 0 in the two years to 2024-12, 128 since (49 of them in the last 12 months), by 0 people before and 106 since in 108 threads; wiki IPadOS_26: no recorded readers in 2024-11 under this or a former title, 7,234 a month now
-- **iPadOS 27**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "ipados 27": 0 in the two years to 2024-12, 26 since (26 of them in the last 12 months), by 0 people before and 24 since in 19 threads; wiki IPadOS_27: no recorded readers in 2024-11 under this or a former title, 14,444 a month now
-- **KDE Linux**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "kde linux": 14 in the two years to 2024-12, 98 since (42 of them in the last 12 months), by 13 people before and 83 since in 53 threads; wiki KDE_Linux: no recorded readers in 2024-11 under this or a former title, 905 a month now
-- **Knoppix**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "knoppix": 37 in the two years to 2024-12, 112 since (94 of them in the last 12 months), by 29 people before and 102 since in 35 threads
-- **Nura**: scored Memory leak -> Null pointer exception; `--apply` moves it from Memory leak — hn "postmarket os": 7 in the two years to 2024-12, 21 since (11 of them in the last 12 months), by 7 people before and 18 since in 16 threads; wiki Nura_(operating_system): 3,768 readers a month in 2024-11, 8,591 now
-- **VibeOS**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "vibeos": 0 in the two years to 2024-12, 33 since (33 of them in the last 12 months), by 0 people before and 26 since in 24 threads; wiki VibeOS: no recorded readers in 2024-11 under this or a former title, 401 a month now
-- **Visopsys**: scored Heisenbug -> Race condition; `--apply` moves it from Heisenbug — hn "visopsys": 1 in the two years to 2024-12, 22 since (5 of them in the last 12 months), by 1 people before and 15 since in 7 threads; wiki Visopsys: 142 readers a month in 2024-11, 320 now
+- **Android 16**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "android 16": 5 in the two years to 2024-12, 347 since (155 of them in the last 12 months), by 5 people before and 240 since in 224 threads
+- **Android XR**: scored Race condition -> Memory leak; already there in the bank: no move — hn "android xr": 7 in the two years to 2024-12, 71 since (13 of them in the last 12 months), by 7 people before and 58 since in 39 threads; wiki Android_XR: no recorded readers in 2024-11 under this or a former title, 1,942 a month now
+- **AnduinOS**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "anduinos": 0 in the two years to 2024-12, 23 since (3 of them in the last 12 months), by 0 people before and 19 since in 11 threads; wiki AnduinOS: no recorded readers in 2024-11 under this or a former title, 539 a month now
+- **Azure Linux**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "azure linux": 36 in the two years to 2024-12, 80 since (63 of them in the last 12 months), by 34 people before and 62 since in 44 threads
+- **CachyOS**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "cachyos": 61 in the two years to 2024-12, 754 since (517 of them in the last 12 months), by 33 people before and 425 since in 358 threads; wiki CachyOS: no recorded readers in 2024-11 under this or a former title, 11,004 a month now
+- **Debian Trixie**: scored Race condition -> Memory leak; already there in the bank: no move — hn "debian 13": 19 in the two years to 2024-12, 278 since (151 of them in the last 12 months), by 19 people before and 224 since in 205 threads
+- **Googlebook OS**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "googlebook": 1 in the two years to 2024-12, 157 since (156 of them in the last 12 months), by 1 people before and 136 since in 54 threads; wiki Googlebook_OS: no recorded readers in 2024-11 under this or a former title, 25,479 a month now
+- **iPadOS 26**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "ipados 26": 0 in the two years to 2024-12, 128 since (49 of them in the last 12 months), by 0 people before and 106 since in 108 threads; wiki IPadOS_26: no recorded readers in 2024-11 under this or a former title, 7,234 a month now
+- **iPadOS 27**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "ipados 27": 0 in the two years to 2024-12, 26 since (26 of them in the last 12 months), by 0 people before and 24 since in 19 threads; wiki IPadOS_27: no recorded readers in 2024-11 under this or a former title, 14,444 a month now
+- **KDE Linux**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "kde linux": 14 in the two years to 2024-12, 98 since (42 of them in the last 12 months), by 13 people before and 83 since in 53 threads; wiki KDE_Linux: no recorded readers in 2024-11 under this or a former title, 905 a month now
+- **Knoppix**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "knoppix": 37 in the two years to 2024-12, 112 since (94 of them in the last 12 months), by 29 people before and 102 since in 35 threads
+- **Nura**: scored Memory leak -> Null pointer exception; already there in the bank: no move — hn "postmarket os": 7 in the two years to 2024-12, 21 since (11 of them in the last 12 months), by 7 people before and 18 since in 16 threads; wiki Nura_(operating_system): 3,768 readers a month in 2024-11, 8,591 now
+- **VibeOS**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "vibeos": 0 in the two years to 2024-12, 33 since (33 of them in the last 12 months), by 0 people before and 26 since in 24 threads; wiki VibeOS: no recorded readers in 2024-11 under this or a former title, 401 a month now
+- **Visopsys**: scored Heisenbug -> Race condition; already there in the bank: no move — hn "visopsys": 1 in the two years to 2024-12, 22 since (5 of them in the last 12 months), by 1 people before and 15 since in 7 threads; wiki Visopsys: 142 readers a month in 2024-11, 320 now
 
 ## 2. Risen, but already in the head: no lift (3)
 
@@ -47,7 +47,7 @@
 - **GNOME OS** (Heisenbug today) — hn "gnome os": 7 in the two years to 2024-12, 52 since (32 of them in the last 12 months), by 7 people before and 44 since in 24 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **GrapheneOS** (Memory leak today) — hn "grapheneos": 1,576 in the two years to 2024-12, 7,311 since (5,030 of them in the last 12 months), by 707 people before and 2,117 since in 1,279 threads (under 50 people or 3x the people before, and Wikipedia does not agree)
 - **Halium** (Heisenbug today) — hn "halium": 8 in the two years to 2024-12, 35 since (13 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
-- **Harmony** (Memory leak today) — hn "harmony + os": 37 in the two years to 2024-12, 75 since (38 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Harmony** (Heisenbug today) — hn "harmony + os": 37 in the two years to 2024-12, 75 since (38 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **HarmonyOS NEXT** (Memory leak today) — hn "harmonyos": 95 in the two years to 2024-12, 254 since (112 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **HomeOS** (Heisenbug today) — wiki HomeOS: 209 readers a month in 2024-11, 468 now (Hacker News does not agree)
 - **HongMeng Kernel** (Heisenbug today) — wiki HongMeng_Kernel: no recorded readers in 2024-11 under this or a former title, 1,250 a month now (Hacker News does not agree)
@@ -73,7 +73,7 @@
 - **secureblue** (Heisenbug today) — hn "secureblue": 20 in the two years to 2024-12, 49 since (20 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **seL4** (Race condition today) — wiki SeL4: no recorded readers in 2024-11 under this or a former title, 2,955 a month now (Hacker News does not agree)
 - **Singularity** (Heisenbug today) — hn "singularity + kernel": 12 in the two years to 2024-12, 36 since (24 of them in the last 12 months) (a context query, and Wikipedia does not agree)
-- **Slint** (Memory leak today) — hn "slint + linux": 7 in the two years to 2024-12, 23 since (17 of them in the last 12 months) (a context query, and Wikipedia does not agree)
+- **Slint** (Heisenbug today) — hn "slint + linux": 7 in the two years to 2024-12, 23 since (17 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **SOL** (Heisenbug today) — hn "sol + kernel": 15 in the two years to 2024-12, 37 since (34 of them in the last 12 months) (a context query, and Wikipedia does not agree)
 - **Sophos Firewall OS** (Heisenbug today) — hn "sfos": 11 in the two years to 2024-12, 37 since (19 of them in the last 12 months) (under 50 mentions or 3x, and Wikipedia does not agree)
 - **Splashtop OS** (Heisenbug today) — wiki Splashtop_OS: 144 readers a month in 2024-11, 455 now (Hacker News does not agree)
@@ -112,7 +112,6 @@
 - **ThreadX** (Memory leak today) — hn "threadx": 73 -> 21
 - **Debian Bullseye** (Memory leak today) — hn "debian 11": 145 -> 44
 - **Android 15** (Memory leak today) — wiki Android_15: 64,586 -> 8,977 readers a month
-- **Tails** (Memory leak today) — hn "tails + tor": 80 -> 34
 - **LiteOS** (Heisenbug today) — wiki LiteOS: 3,295 -> 951 readers a month
 - **YunoHost** (Heisenbug today) — hn "yunohost": 90 -> 36
 - **Vanilla OS** (Heisenbug today) — hn "vanilla os": 67 -> 15
@@ -124,6 +123,7 @@
 - **Remix OS** (Heisenbug today) — wiki Remix_OS: 1,509 -> 383 readers a month
 - **LXLE Linux** (Heisenbug today) — wiki LXLE_Linux: 1,292 -> 357 readers a month
 - **GNU Guix System** (Heisenbug today) — hn "guix system": 99 -> 39
+- **Newton OS** (Heisenbug today) — wiki Newton_OS: 2,178 -> 633 readers a month
 - **Apple SOS** (Heisenbug today) — hn "sos + apple": 106 -> 32
 - **ChorusOS** (Heisenbug today) — wiki ChorusOS: 559 -> 160 readers a month
 - **Zeroshell** (Heisenbug today) — wiki Zeroshell: 612 -> 132 readers a month
@@ -134,5 +134,5 @@
 
 ## 6. Answers no query can find (12)
 
-Unix/NS, RSS, Prologue, Regret, QP, Pixart, Operating System Projects, Armed Forces mobile system, What's Your Sign?, Mastercam, RDS, DAT
+Unix/NS, QP, Pixart, Operating System Projects, Armed Forces mobile system, What's Your Sign?, Mastercam, RDS, DAT, RSS, Prologue, Regret
 

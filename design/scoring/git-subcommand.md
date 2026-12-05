@@ -6,11 +6,11 @@
 |---|---|---|---|
 | off-by-one | 15 (10%) | 15 | 0 |
 | npe | 19 (12%) | 19 | 0 |
-| leak | 23 (15%) | 29 | 0 |
+| leak | 23 (15%) | 23 | 0 |
 | race | 9 (6%) | 9 | 0 |
-| heisenbug | 91 (58%) | 85 | 0 |
+| heisenbug | 91 (58%) | 91 | 0 |
 
-Same tier as today: 150/157 (96%).
+Same tier as today: 157/157 (100%).
 
 ## Off-by-one (15)
 
@@ -30,7 +30,7 @@ ls-remote 2.0 [0c 19q 0f 0s], rev-parse 1.8 [0c 15q 0f 0s], send-email 1.5 [0c 2
 
 ## Heisenbug (91)
 
-cat-file 1.7 [0c 0q 0f 0s], shortlog 1.5 [0c 0q 0f 0s], prune 1.4 [0c 0q 0f 0s], hook 1.4 [0c 0q 0f 0s], annotate 1.3 [0c 0q 2f 0s], merge-base 1.3 [0c 9q 0f 0s], whatchanged 1.2 [0c 0q 0f 0s], repack 1.2 [0c 0q 0f 0s], for-each-ref 1.1 [0c 0q 0f 0s], update-index 1.1 [0c 0q 0f 0s], version 1.1 [0c 0q 4f 0s], range-diff 1.0 [0c 6q 0f 0s], credential-cache 1.0 [0c 0q 0f 0s], repo 1.0 [0c 0q 14f 0s], credential 1.0 [0c 0q 0f 0s], show-branch 1.0 [0c 0q 0f 0s], hash-object 1.0 [0c 0q 0f 0s], verify-tag 1.0 [0c 0q 0f 0s], credential-store 0.9 [0c 0q 0f 0s], maintenance 0.9 [0c 6q 1f 0s], diff-index 0.9 [0c 0q 0f 0s], refs 0.9 [0c 0q 1f 0s], check-attr 0.8 [0c 0q 0f 0s], count-objects 0.8 [0c 0q 0f 0s], cvsserver 0.8 [0c 0q 0f 0s], show-ref 0.8 [0c 0q 0f 0s], update-server-info 0.8 [0c 0q 0f 0s], update-ref 0.8 [0c 4q 0f 0s], request-pull 0.8 [0c 0q 0f 0s], send-pack 0.8 [0c 0q 0f 0s], symbolic-ref 0.8 [0c 0q 0f 0s], fast-export 0.7 [0c 0q 1f 0s], for-each-repo 0.7 [0c 0q 0f 0s], check-ignore 0.7 [0c 0q 0f 0s], verify-commit 0.7 [0c 0q 0f 0s], index-pack 0.7 [0c 0q 0f 0s], diff-files 0.7 [0c 0q 0f 0s], read-tree 0.7 [0c 0q 0f 0s], http-push 0.7 [0c 0q 0f 0s], instaweb 0.7 [0c 8q 0f 0s], replace 0.7 [0c 0q 3f 0s], bugreport 0.7 [0c 0q 0f 0s], check-ref-format 0.6 [0c 0q 0f 0s], pack-objects 0.6 [0c 0q 0f 0s], name-rev 0.6 [0c 0q 0f 0s], column 0.6 [0c 0q 0f 0s], patch-id 0.6 [0c 0q 0f 0s], commit-graph 0.6 [0c 0q 0f 0s], last-modified 0.6 [0c 0q 0f 0s], get-tar-commit-id 0.6 [0c 0q 0f 0s], mktree 0.6 [0c 0q 1f 0s], pack-refs 0.5 [0c 0q 0f 0s], write-tree 0.5 [0c 0q 0f 0s], format-rev 0.5 [0c 0q 0f 0s], diff-pairs 0.5 [0c 0q 0f 0s], receive-pack 0.5 [0c 0q 0f 0s], verify-pack 0.5 [0c 4q 0f 0s], checkout-index 0.5 [0c 0q 0f 0s], citool 0.5 [0c 0q 0f 0s], upload-archive 0.5 [0c 0q 0f 0s] ...
+cat-file 1.7 [0c 0q 0f 0s], shortlog 1.5 [0c 0q 0f 0s], prune 1.4 [0c 0q 0f 0s], hook 1.4 [0c 0q 0f 0s], annotate 1.3 [0c 0q 2f 0s], merge-base 1.3 [0c 9q 0f 0s], repack 1.2 [0c 0q 0f 0s], for-each-ref 1.1 [0c 0q 0f 0s], update-index 1.1 [0c 0q 0f 0s], version 1.1 [0c 0q 4f 0s], range-diff 1.0 [0c 6q 0f 0s], credential-cache 1.0 [0c 0q 0f 0s], repo 1.0 [0c 0q 14f 0s], credential 1.0 [0c 0q 0f 0s], show-branch 1.0 [0c 0q 0f 0s], hash-object 1.0 [0c 0q 0f 0s], verify-tag 1.0 [0c 0q 0f 0s], credential-store 0.9 [0c 0q 0f 0s], maintenance 0.9 [0c 6q 1f 0s], diff-index 0.9 [0c 0q 0f 0s], refs 0.9 [0c 0q 1f 0s], check-attr 0.8 [0c 0q 0f 0s], count-objects 0.8 [0c 0q 0f 0s], cvsserver 0.8 [0c 0q 0f 0s], show-ref 0.8 [0c 0q 0f 0s], update-server-info 0.8 [0c 0q 0f 0s], update-ref 0.8 [0c 4q 0f 0s], request-pull 0.8 [0c 0q 0f 0s], send-pack 0.8 [0c 0q 0f 0s], symbolic-ref 0.8 [0c 0q 0f 0s], fast-export 0.7 [0c 0q 1f 0s], for-each-repo 0.7 [0c 0q 0f 0s], check-ignore 0.7 [0c 0q 0f 0s], verify-commit 0.7 [0c 0q 0f 0s], index-pack 0.7 [0c 0q 0f 0s], diff-files 0.7 [0c 0q 0f 0s], read-tree 0.7 [0c 0q 0f 0s], http-push 0.7 [0c 0q 0f 0s], instaweb 0.7 [0c 8q 0f 0s], replace 0.7 [0c 0q 3f 0s], bugreport 0.7 [0c 0q 0f 0s], check-ref-format 0.6 [0c 0q 0f 0s], pack-objects 0.6 [0c 0q 0f 0s], name-rev 0.6 [0c 0q 0f 0s], column 0.6 [0c 0q 0f 0s], patch-id 0.6 [0c 0q 0f 0s], commit-graph 0.6 [0c 0q 0f 0s], get-tar-commit-id 0.6 [0c 0q 0f 0s], mktree 0.6 [0c 0q 1f 0s], last-modified 0.6 [0c 0q 0f 0s], pack-refs 0.5 [0c 0q 0f 0s], write-tree 0.5 [0c 0q 0f 0s], format-rev 0.5 [0c 0q 0f 0s], diff-pairs 0.5 [0c 0q 0f 0s], receive-pack 0.5 [0c 0q 0f 0s], verify-pack 0.5 [0c 4q 0f 0s], checkout-index 0.5 [0c 0q 0f 0s], citool 0.5 [0c 0q 0f 0s], upload-archive 0.5 [0c 0q 0f 0s], merge-tree 0.5 [0c 0q 0f 0s] ...
 
 ## Recency: lifted one tier by a rise in the last two years
 

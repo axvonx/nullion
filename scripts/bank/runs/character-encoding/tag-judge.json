@@ -1,0 +1,134 @@
+{
+ "ISO 8859-2\tiso-8859-2": {
+  "title": "iso-8859-2",
+  "verdict": "own",
+  "about": "ISO 8859-2 Central/Eastern European Latin encoding",
+  "answer": "ISO 8859-2 (Latin-2) character encoding"
+ },
+ "Windows-1251\tcp1251": {
+  "title": "cp1251",
+  "verdict": "own",
+  "about": "Windows-1251 Cyrillic 8-bit encoding",
+  "answer": "Windows-1251 Cyrillic code page"
+ },
+ "Windows-1251\twindows-1251": {
+  "title": "windows-1251",
+  "verdict": "own",
+  "about": "Windows-1251 Cyrillic 8-bit encoding",
+  "answer": "Windows-1251 Cyrillic code page"
+ },
+ "Mac OS Roman\tmac": {
+  "title": "mac",
+  "verdict": "namesake",
+  "about": "Apple Mac computer hardware",
+  "answer": "Mac OS Roman character encoding"
+ },
+ "Mac OS Roman\tmac-roman": {
+  "title": "mac-roman",
+  "verdict": "own",
+  "about": "Mac OS Roman character encoding",
+  "answer": "Mac OS Roman character encoding"
+ },
+ "Mac OS Roman\tmacintosh": {
+  "title": "macintosh",
+  "verdict": "namesake",
+  "about": "Macintosh hardware made by Apple",
+  "answer": "Mac OS Roman character encoding"
+ },
+ "EUC-CN\tgb2312": {
+  "title": "gb2312",
+  "verdict": "parent",
+  "about": "GB 2312 Chinese character set",
+  "answer": "EUC-CN encoding of GB 2312"
+ },
+ "quoted-printable\tquoted-printable": {
+  "title": "quoted-printable",
+  "verdict": "own",
+  "about": "Quoted-printable email encoding",
+  "answer": "Quoted-Printable email encoding"
+ },
+ "UUencode\tuuencode": {
+  "title": "uuencode",
+  "verdict": "own",
+  "about": "Uuencode binary-to-text encoding",
+  "answer": "UUencode binary-to-text encoding"
+ },
+ "Base32\tbase32": {
+  "title": "base32",
+  "verdict": "own",
+  "about": "Base32 binary-to-text encoding",
+  "answer": "Base32 binary-to-text encoding"
+ },
+ "EBCDIC\tebcdic": {
+  "title": "ebcdic",
+  "verdict": "own",
+  "about": "EBCDIC 8-bit character encodings",
+  "answer": "EBCDIC character encoding family"
+ },
+ "Big5\tbig5": {
+  "title": "big5",
+  "verdict": "own",
+  "about": "Big5 Chinese character encoding",
+  "answer": "Big5 Traditional Chinese encoding"
+ },
+ "Punycode\tpunycode": {
+  "title": "punycode",
+  "verdict": "own",
+  "about": "Punycode Unicode-to-ASCII hostname encoding",
+  "answer": "Punycode encoding for internationalized domain names"
+ },
+ "Palm OS\tpalm-os": {
+  "title": "palm-os",
+  "verdict": "own",
+  "about": "Palm OS mobile operating system",
+  "answer": "Palm OS"
+ },
+ "ISO 8859-15\tiso-8859-15": {
+  "title": "iso-8859-15",
+  "verdict": "own",
+  "about": "ISO 8859-15 character encoding",
+  "answer": "ISO 8859-15 (Latin-9) encoding"
+ },
+ "ISO 8859-15\tlatin9": {
+  "title": "latin9",
+  "verdict": "own",
+  "about": "ISO 8859-15 (Latin-9) character encoding",
+  "answer": "ISO 8859-15 (Latin-9) encoding"
+ },
+ "Windows-1255\twindows-1255": {
+  "title": "windows-1255",
+  "verdict": "own",
+  "about": "Windows-1255 Hebrew code page",
+  "answer": "Windows-1255 Hebrew code page"
+ },
+ "Ascii85\tascii85": {
+  "title": "ascii85",
+  "verdict": "own",
+  "about": "Ascii85/Base85 binary-to-text encoding",
+  "answer": "Ascii85 binary-to-text encoding"
+ },
+ "Ascii85\tbase85": {
+  "title": "base85",
+  "verdict": "own",
+  "about": "Base85 binary-to-text encoding",
+  "answer": "Ascii85 binary-to-text encoding"
+ },
+ "UTF-7\tutf-7": {
+  "title": "utf-7",
+  "verdict": "own",
+  "about": "UTF-7 7-bit Unicode encoding",
+  "answer": "UTF-7 Unicode encoding"
+ },
+ "Windows-1250\tcp1250": {
+  "title": "cp1250",
+  "verdict": "own",
+  "about": "Windows-1250 code page",
+  "answer": "Windows-1250 Central European code page"
+ },
+ "CP437\tcodepage-437": {
+  "title": "codepage-437",
+  "verdict": "own",
+  "about": "Code page 437 character encoding",
+  "answer": "CP437 DOS code page"
+ }
+}

@@ -50,6 +50,9 @@ id: code-smell · domain: languages-tools · status: approved
 - spaghetti query (auto)
 - cargo cult programming | cargo cult | cargo cult code (auto)
 
+## Memory leak
+- analysis paralysis | Paralysis by Analysis (auto)
+
 ## Heisenbug
 - alternative classes with different interfaces (auto)
 - incomplete library class (auto)
@@ -92,7 +95,6 @@ id: code-smell · domain: languages-tools · status: approved
 - speculative generality | speculative generality smell (auto)
 - sequential coupling | Temporal Coupling (auto)
 - error hiding (auto)
-- analysis paralysis | Paralysis by Analysis (auto)
 - inner-platform effect (auto)
 - object orgy (auto)
 - mock trainwreck (auto)

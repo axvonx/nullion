@@ -461,7 +461,7 @@
   "about": "Lisp-based Nyquist sound language",
   "answer": "Nyquist sound programming language"
  },
- "IMacros\timacros": {
+ "iMacros\timacros": {
   "title": "imacros",
   "verdict": "parent",
   "about": "iMacros browser record-replay extension",
@@ -473,7 +473,7 @@
   "about": "Netdata real-time metrics monitoring tool",
   "answer": "IBM Net.Data macro language"
  },
- "XBase\txbase": {
+ "xBase\txbase": {
   "title": "xbase",
   "verdict": "own",
   "about": "Xbase data format and Xtext language",
@@ -598,5 +598,17 @@
   "verdict": "own",
   "about": "Bluespec hardware description language",
   "answer": "Bluespec"
+ },
+ "Vimscript\tvim": {
+  "title": "vim",
+  "verdict": "parent",
+  "about": "Vim text editor",
+  "answer": "Vimscript, Vim's scripting language"
+ },
+ "Vimscript\tvimscript": {
+  "title": "vimscript",
+  "verdict": "own",
+  "about": "Vim's scripting language, Vimscript",
+  "answer": "Vimscript, Vim's scripting language"
  }
 }

@@ -1,5 +1,5 @@
 {
- "Massively parallel sort-merge join": [
+ "massively parallel sort-merge join": [
   [
    "massively parallel sort-merge join",
    null
@@ -23,7 +23,7 @@
    null
   ]
  ],
- "Sort-merge-bucket join": [
+ "sort-merge-bucket join": [
   [
    "sort-merge-bucket join",
    null
@@ -119,7 +119,7 @@
    null
   ]
  ],
- "No-partitioning join": [
+ "no-partitioning join": [
   [
    "no-partitioning join",
    null
@@ -195,7 +195,7 @@
    "join"
   ]
  ],
- "Spatial hash join": [
+ "spatial hash join": [
   [
    "spatial hash join",
    null
@@ -207,7 +207,7 @@
    "join"
   ]
  ],
- "Bucket map join": [
+ "bucket map join": [
   [
    "bucket map join",
    null
@@ -271,7 +271,7 @@
    "join"
   ]
  ],
- "Product join": [
+ "product join": [
   [
    "product join",
    "teradata"
@@ -283,7 +283,7 @@
    null
   ]
  ],
- "Bucket shuffle join": [
+ "bucket shuffle join": [
   [
    "bucket shuffle join",
    null
@@ -337,7 +337,7 @@
    null
   ]
  ],
- "Adaptive join": [
+ "adaptive join": [
   [
    "adaptive join",
    "query"
@@ -475,7 +475,7 @@
    null
   ]
  ],
- "Shuffle replicate nested loop join": [
+ "shuffle replicate nested loop join": [
   [
    "shuffle replicate nested loop",
    null
@@ -485,7 +485,7 @@
    null
   ]
  ],
- "Batched key access join": [
+ "batched key access join": [
   [
    "batched key access",
    null
@@ -509,7 +509,7 @@
    null
   ]
  ],
- "Partition-based spatial-merge join": [
+ "partition-based spatial-merge join": [
   [
    "partition-based spatial-merge join",
    null
@@ -541,6 +541,20 @@
   [
    "free join",
    "worst-case"
+  ]
+ ],
+ "IEJoin": [
+  [
+   "iejoin",
+   null
+  ],
+  [
+   "ie-join",
+   null
+  ],
+  [
+   "ie join",
+   "inequality"
   ]
  ]
 }

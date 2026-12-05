@@ -16,7 +16,7 @@
 
 - **two-phase locking** (Null pointer exception today) — wiki Two-phase_locking: 2,473 -> 520 readers a month
 - **global interpreter lock** (Null pointer exception today) — hn "gil + python": 934 -> 372
-- **Priority ceiling protocol** (Heisenbug today) — wiki Priority_ceiling_protocol: 417 -> 120 readers a month
+- **priority ceiling protocol** (Heisenbug today) — wiki Priority_ceiling_protocol: 417 -> 120 readers a month
 
 ## 5. An article with tier-moving traffic and no Hacker News mention ever (0): the right article?
 
