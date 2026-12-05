@@ -19,7 +19,7 @@ const SCORE_BED_RATE = 22050;
  * - Subtle crossfading layer hardware ambience bed (dead silence in Ring −2 and during WOMM freeze)
  * - StereoPannerNode + synchronized volume swells for Race condition, Memory leak, and Heisenbug
  * - Quiet title-screen glitch micro-foley
- * - Optional custom audio override slots (`sounds/<id>.wav`) + OfflineAudioContext WAV export helper
+ * - OfflineAudioContext WAV export helper
  */
 
 export type VolumeLevel = 1 | 2 | 3 | 4;
@@ -261,7 +261,6 @@ export class SoundEngine {
   private pulse12: PeriodicWave | null = null;
   private crushCurve: Float32Array<ArrayBuffer> | null = null;
   private reactionNodes: ActiveNode[] = [];
-  private customBuffers = new Map<string, AudioBuffer>();
   private ambience: AmbienceBed | null = null;
   private currentLayer: LayerId = 'application';
   private ambienceFrozen = false;
@@ -323,9 +322,6 @@ export class SoundEngine {
   setEnabled(on: boolean) {
     this.setMode(on ? (this.mode === 'off' ? 'full' : this.mode) : 'off');
   }
-
-  /** Seed retained for future daily audio variation. */
-  setPuzzleSeed(_seed: number) {}
 
   /** Automatically duck the ambience bed by ~10 dB while an active SFX/reaction/crossing plays. */
   private duckAmbience(durSec: number) {
@@ -419,35 +415,6 @@ export class SoundEngine {
     if (this.master && this.ctx) {
       this.master.gain.setValueAtTime(this.enabled ? VOLUME_GAIN[this.volume] : 0, this.ctx.currentTime);
     }
-  }
-
-  /** Optional: load a custom audio file from `/sounds/<id>.wav` to override a procedural SFX. */
-  async registerCustomSound(id: string, url = `/sounds/${id}.wav`): Promise<boolean> {
-    const ctx = this.ensureCtx();
-    if (!ctx || typeof fetch !== 'function') return false;
-    try {
-      const res = await fetch(url);
-      if (!res.ok) return false;
-      const ab = await res.arrayBuffer();
-      const buf = await ctx.decodeAudioData(ab);
-      this.customBuffers.set(id, buf);
-      return true;
-    } catch {
-      return false;
-    }
-  }
-
-  /** Play a registered custom override buffer if present; returns true if handled. */
-  private tryPlayCustom(id: string): boolean {
-    const buf = this.customBuffers.get(id);
-    if (!buf) return false;
-    const ctx = this.ensureCtx();
-    if (!ctx) return false;
-    const src = ctx.createBufferSource();
-    src.buffer = buf;
-    src.connect(this.master!);
-    src.start(ctx.currentTime);
-    return true;
   }
 
   /** Cancel any in-flight scheduled tier reaction tones (e.g. on early unwind or restart). */
@@ -987,7 +954,6 @@ export class SoundEngine {
 
   /** Crisp chiptune keycap click for Debugger Chrome `.ui-key` & binder buttons. */
   uiClick() {
-    if (this.tryPlayCustom('uiClick')) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const t = ctx.currentTime;
@@ -997,7 +963,6 @@ export class SoundEngine {
 
   /** Pitched detent tick for Settings status switches (0..2) and 4-bar volume steps (0..3). */
   uiSwitch(stop: number) {
-    if (this.tryPlayCustom('uiSwitch')) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const t = ctx.currentTime;
@@ -1009,7 +974,6 @@ export class SoundEngine {
 
   /** Title "Unwind the stack" dive: layered descending plunge + FM shimmer + air rush. */
   diveStart() {
-    if (this.tryPlayCustom('diveStart')) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const t = ctx.currentTime;
@@ -1023,7 +987,6 @@ export class SoundEngine {
 
   /** Pre-answer 3s → 2s → 1s countdown tick: tactile mechanical key-tick + soft pitched body. */
   countdownTick(secs: number, layer: LayerId) {
-    if (this.tryPlayCustom('countdownTick')) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const tm = timbreFor(layer);
@@ -1042,7 +1005,6 @@ export class SoundEngine {
 
   /** Input unlocked for answering: bright layered two-note open chime with FM bell sparkle. */
   roundOpen(layer: LayerId) {
-    if (this.tryPlayCustom('roundOpen')) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const tm = timbreFor(layer);
@@ -1055,7 +1017,6 @@ export class SoundEngine {
 
   /** Watchdog low-time warning tick (5s..1s). */
   lowTimeTick(layer: LayerId) {
-    if (this.tryPlayCustom('lowTimeTick')) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const tm = timbreFor(layer);
@@ -1066,7 +1027,6 @@ export class SoundEngine {
 
   /** Rejected guess: bit-crushed fault buzz + mechanical bonk. */
   reject(layer: LayerId) {
-    if (this.tryPlayCustom('reject')) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const tm = timbreFor(layer);
@@ -1077,7 +1037,6 @@ export class SoundEngine {
 
   /** Typo suggestion ("Corrected to ..."): crisp polite upward double-chirp. */
   suggest(layer: LayerId) {
-    if (this.tryPlayCustom('suggest')) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const tm = timbreFor(layer);
@@ -1088,7 +1047,6 @@ export class SoundEngine {
 
   /** Watchdog timeout bark: heavy bit-crushed two-tone fault alarm + sub-drop. */
   bark() {
-    if (this.tryPlayCustom('bark')) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const t = ctx.currentTime;
@@ -1100,7 +1058,6 @@ export class SoundEngine {
 
   /** "Unwind further" button press: tactile mechanical relay switch + downward blip. */
   unwind(layer: LayerId) {
-    if (this.tryPlayCustom('unwind')) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const tm = timbreFor(layer);
@@ -1111,7 +1068,6 @@ export class SoundEngine {
 
   /** End-of-day backtrace reveal: warm resolved FM + chiptune chord. */
   endOfDay() {
-    if (this.tryPlayCustom('endOfDay')) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const t = ctx.currentTime;
@@ -1164,7 +1120,6 @@ export class SoundEngine {
 
   /** Crisp FM crystalline shimmer when the cursor mutates into a new layer's form. */
   playMorph(layer: LayerId) {
-    if (this.tryPlayCustom('morph')) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const tm = timbreFor(layer);
@@ -1178,7 +1133,6 @@ export class SoundEngine {
 
   playTier(tier: TierId, layer: LayerId) {
     this.stopReactions();
-    if (this.tryPlayCustom(`tier-${tier}`)) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     this.duckAmbience(tier === 'womm' ? 3.8 : tier === 'bitflip' ? 2.4 : 1.0);
@@ -1410,7 +1364,6 @@ export class SoundEngine {
 
   playLayerCross(layer: LayerId) {
     this.setLayer(layer);
-    if (this.tryPlayCustom(`layer-${layer}`)) return;
     const ctx = this.ensureCtx();
     if (!ctx) return;
     this.duckAmbience(0.45);

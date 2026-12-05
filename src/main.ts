@@ -93,6 +93,7 @@ async function boot() {
 
   const hud = new Hud(mount);
   const scene = new Scene(hud.canvasEl);
+  scene.collect = (entryId, layer) => manualStore.log(entryId, layer);
   // The game in play and its saves (src/game/session.ts): one per (re)start, set by startDay().
   let session!: Session;
   let game!: Game;
@@ -190,7 +191,6 @@ async function boot() {
       teleport = false;
       hud.teleportIn();
     }
-    sound.setPuzzleSeed(daySeed);
     sound.setLayer(rules.soundLayerId ?? layerAt(game.depth, mode).id);
   };
 

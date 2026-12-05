@@ -237,6 +237,9 @@ const TOAST_COOLDOWN_MS = 700;
 const ALREADY_SEEN_RED = '#ff5d73';
 
 export class Scene {
+  /** Log a clicked collectible in the Field Manual and say what was new. Set by main.ts: the scene draws the
+   *  sighting (its toast and snapshot) but never writes game state itself. */
+  collect: ((entryId: string, layer: LayerId) => { isNewEntry: boolean; isNewLayer: boolean }) | undefined;
   private ctx: CanvasRenderingContext2D;
   private prev: HTMLCanvasElement;
   private prevCtx: CanvasRenderingContext2D;
@@ -444,7 +447,8 @@ export class Scene {
       // Spam guard: a click on the same prop within the cooldown does nothing at all.
       if (last !== undefined && now - last < TOAST_COOLDOWN_MS) return;
       this.toastAckAt.set(key, now);
-      const res = manualStore.log(hit.entryId, hit.layer);
+      enforce(this.collect, 'Scene.collect is not wired (main.ts sets it to the Field Manual)');
+      const res = this.collect(hit.entryId, hit.layer);
       const meta = MANUAL_RARITIES[entry.rarity];
       const fresh = res.isNewEntry || res.isNewLayer;
       // Already logged here: a red, wobbling "Already seen" (no name: the hover pill names it), in place of any toast of

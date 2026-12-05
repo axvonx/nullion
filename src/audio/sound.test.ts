@@ -190,7 +190,6 @@ describe('sound engine', () => {
         engine.playDive(tier === 'bitflip' ? 13 : 1, tier, 'kernel', 1000);
         engine.playLand(tier === 'bitflip' ? 13 : 1, tier, 'kernel');
       }
-      engine.setPuzzleSeed(42);
       engine.playMorph('kernel');
       engine.setVolume(4);
       engine.setVolume('high');
