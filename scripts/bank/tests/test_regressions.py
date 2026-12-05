@@ -1562,3 +1562,17 @@ class Casing(unittest.TestCase):
             CS.ticks("- [x] `thing` · Nope → **nope**\n", props)
         with self.assertRaisesRegex(SystemExit, "cannot read"):
             CS.ticks("- [x] Nope → **nope**\n", props)
+
+    def test_the_owners_no_is_kept_and_never_proposed_again(self):
+        props = {"thing": {"prompt": "p", "read": 2, "rows": [{"old": "Plain", "new": "plain", "auto": True, "flags": ["x"]},
+                                                              {"old": "Swift", "new": "swift", "auto": True, "flags": ["x"]}]}}
+        on = CS.marks("- [ ] `thing` · Plain → **plain**\n- [x] `thing` · Swift → **swift**\n")
+        self.assertEqual(CS.keep_unticked(props, on), {"thing": ["Plain"]})
+        self.assertEqual([r["old"] for r in props["thing"]["rows"]], ["Swift"])  # the ticked one is still to apply
+        asked = []
+        with Sandbox() as sb, tempfile.TemporaryDirectory() as t, mock.patch.object(CS, "KEEP", pathlib.Path(t) / "keep.json"), \
+                mock.patch.object(CS, "propose", lambda cid, prompt, names: asked.extend(names) or {}):
+            CS.KEEP.write_text(json.dumps({"thing": ["Plain"]}))
+            CS.one("thing")
+        self.assertIn("Swift", asked)
+        self.assertNotIn("Plain", asked)

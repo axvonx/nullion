@@ -3,6 +3,7 @@
 Usage: python3 -I scripts/bank/casing.py [<id>... | --all]    propose and check; writes nothing to the bank
        python3 -I scripts/bank/casing.py --recheck            check the stored proposals again (no new proposals)
        python3 -I scripts/bank/casing.py --apply              rename, through bankedit
+       python3 -I scripts/bank/casing.py --keep-unticked      the owner read the sheet: every unticked line keeps its capital
 
 The rule (owner, 2026-12-03, docs/decisions.md "Answer-key casing"): an answer is written as a careful technical
 writer would write it in the middle of a sentence. It matters in play: only the name exactly as written submits at
@@ -24,6 +25,9 @@ confirmed lines and picks, which no script recases without a tick (docs/review-s
 --apply renames every unflagged (auto) line, and every flagged or confirmed line ticked on the sheet, through
 bankedit (which carries links, queries, the not-this-article and not-this-tag lists and the run's measurements to
 the new name). A proposal whose line has since changed is reported and left; the exit code says so.
+
+--keep-unticked records the owner's "no": every unticked line on the sheet goes to scripts/bank/casing-keep.json
+(category -> names) and off the sheet, and no later run proposes it again.
 """
 import argparse
 import concurrent.futures
@@ -44,6 +48,7 @@ import wikilocal  # noqa: E402
 OUT = REPO / "design" / "casing"
 PROPOSALS = OUT / "proposals.json"
 SHEET = REPO / "REVIEW-casing.md"
+KEEP = HERE / "casing-keep.json"  # category -> names the owner said keep their capitals: never proposed again
 CHUNK = 120
 TICK = re.compile(r"^- \[([ xX])\] `([^`]+)` · (.+) → \*\*(.+)\*\*(?: · .*)?$")
 
@@ -152,9 +157,28 @@ def check(cid: str, prompt: str, rows: list[dict]) -> list[dict]:
     return rows
 
 
+def kept() -> dict[str, list[str]]:
+    return json.loads(KEEP.read_text()) if KEEP.exists() else {}
+
+
+def keep_unticked(props: dict, on: dict[tuple[str, str, str], bool]) -> dict[str, list[str]]:
+    """Take every unticked box's proposal out of `props`; returns category -> the names that keep their capitals."""
+    out: dict[str, list[str]] = {}
+    for (cid, old, new), ticked in on.items():
+        if not ticked:
+            rows = props[cid]["rows"]
+            props[cid]["rows"] = [r for r in rows if (r["old"], r["new"]) != (old, new)]
+            n = len(rows) - len(props[cid]["rows"])
+            if n != 1:
+                raise SystemExit(f"REVIEW-casing.md: {cid} · {old} → {new} matched {n} open proposals")
+            out.setdefault(cid, []).append(old)
+    return out
+
+
 def one(cid: str) -> tuple[str, dict]:
     prompt, ents = tiered(cid)
-    auto = {n: a for n, a in ents if re.search(r"[A-Z]", n)}
+    keep = set(kept().get(cid, []))
+    auto = {n: a for n, a in ents if re.search(r"[A-Z]", n) and n not in keep}
     names, proposed = list(auto), {}
     for k in range(0, len(names), CHUNK):
         proposed |= propose(cid, prompt, names[k:k + CHUNK])
@@ -276,8 +300,22 @@ def main() -> int:
     ap.add_argument("--all", action="store_true", help="every category with tiered answers that is not retired")
     ap.add_argument("--recheck", action="store_true")
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--keep-unticked", action="store_true")
     a = ap.parse_args()
     props = load()
+    if a.keep_unticked:
+        if a.ids or a.all or a.recheck or a.apply:
+            ap.error("--keep-unticked goes alone")
+        text = SHEET.read_text()
+        ticks(text, props)  # every box is an open proposal, or stop
+        new = keep_unticked(props, marks(text))
+        keep = kept()
+        for cid, names in new.items():
+            keep[cid] = sorted({*keep.get(cid, []), *names})
+        KEEP.write_text(json.dumps(keep, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+        write_out({cid: c for cid, c in props.items() if c["rows"]})
+        print(f"{sum(map(len, new.values()))} names keep their capitals ({KEEP.relative_to(REPO)})")
+        return 0
     if a.apply:
         if a.ids or a.all or a.recheck:
             ap.error("--apply takes no categories: it applies design/casing/proposals.json")
@@ -302,13 +340,27 @@ def main() -> int:
         if not ids:
             ap.error("give category ids, --all, --recheck or --apply")
         work = [(cid, lambda cid=cid: one(cid)) for cid in ids]
+    failed = []
+
+    def run(w):  # a model that fails twice on one category must not lose the others' answers
+        try:
+            return w[1]()
+        except (llm.LLMError, BE.BankEditError) as e:
+            return w[0], e
     with concurrent.futures.ThreadPoolExecutor(5) as ex:
-        for cid, c in ex.map(lambda w: w[1](), work):
+        for cid, c in ex.map(run, work):
+            if isinstance(c, Exception):
+                failed.append(cid)
+                print(f"FAILED {cid}: {c}", flush=True)
+                continue
             props[cid] = c
+            P.write_json(PROPOSALS, props)  # a killed run keeps what it paid for
             print(f"{cid}: {c['read']} names with a capital, {len(c['rows'])} proposed, "
                   f"{sum(1 for r in c['rows'] if r['flags'])} flagged", flush=True)
     write_out({cid: c for cid, c in props.items() if c["rows"]})
-    return 0
+    if failed:
+        print(f"{len(failed)} categories failed and have no proposals: rerun with {' '.join(failed)}")
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
