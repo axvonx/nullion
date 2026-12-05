@@ -20,7 +20,7 @@ import { Scene } from './render/scene';
 import { ENDLESS_SINGULARITY_DEPTH, prepareSingularityScore } from './render/singularity';
 import { DEFAULT_SETTINGS, settings, type Settings } from './settings';
 import { prefs } from './prefs';
-import { requestPersistentStorage } from './store';
+import { requestPersistentStorage, store } from './storage';
 import { sound } from './audio/sound';
 import { startFavicon } from './ui/favicon';
 import { rowsOf } from './ui/end-card';
@@ -242,6 +242,10 @@ async function boot() {
   window.addEventListener('focus', syncBackground);
   syncBackground();
   await startDay();
+  // A saved setting that couldn't be read was reset to its default (its text kept in a quarantine slot): say so once,
+  // after the day's own notices.
+  const liveProblems = store.problems().filter((p) => p.live);
+  if (liveProblems.length) hud.notify(text('notices.settings.reset', { reason: liveProblems.map((p) => p.reason).join('; ') }), 'error');
   // Only now is there a game: these read it, and the first startDay() awaits the bank load (hiding the tab during it
   // used to throw). A pref change made while it loaded is already in the game, which reads prefs when it starts.
   document.addEventListener('visibilitychange', () => {

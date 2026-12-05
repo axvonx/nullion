@@ -1,5 +1,5 @@
 import { enforce } from '../core/enforce';
-import { persisted } from '../store';
+import { sameShape, store } from '../storage';
 import {
   GROUPS,
   argOptions,
@@ -47,7 +47,8 @@ function typing(t: EventTarget | null) {
 }
 
 export function mountInspector(reg: Registry, opts: InspectorOpts) {
-  const view = persisted<View>('nullion.debug.view', { open: false, tab: 'Now', snap: 'half' });
+  const VIEW: View = { open: false, tab: 'Now', snap: 'half' };
+  const view = store.live('view', sameShape(VIEW), VIEW);
   if (!TABS.includes(view.get().tab)) view.set({ tab: 'Now' }); // a tab that no longer exists: expected stale storage
 
   const toggle = el('button', 'dbg-toggle', '🐞');

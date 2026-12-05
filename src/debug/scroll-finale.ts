@@ -1,5 +1,5 @@
 import { rulesFor } from '../core/modes';
-import { persisted } from '../store';
+import { sameShape, store } from '../storage';
 
 /**
  * Debug build only: scrolling to the bottom of Endless in scroll-only mode plays the Singularity finale, the same way
@@ -8,15 +8,15 @@ import { persisted } from '../store';
  * plus the scroll cap's extra (2,560), short of the hole's centre (`ENDLESS_SINGULARITY_DEPTH`, 2,562), and it never
  * runs the answering loop that starts the finale in play.
  */
-const store = persisted<{ on: boolean }>('nullion.debug.scrollFinale', { on: true });
+const saved = store.live('scrollFinale', sameShape({ on: true }), { on: true });
 /** How close to the scroll cap counts as the end: the camera eases toward the cap and never quite lands on it. */
 const NEAR_END = 3;
 /** Scrolling back up this far arms the trigger again. */
 const REARM = 40;
 
 export const scrollFinale = {
-  isOn: () => store.get().on,
-  set: (on: boolean) => store.set({ on }),
+  isOn: () => saved.get().on,
+  set: (on: boolean) => saved.set({ on }),
   /** The depth that counts as the end of Endless's scroll. */
   endDepth: () => rulesFor('endless').maxDepth + rulesFor('endless').scroll.capExtra - NEAR_END,
   /**
@@ -29,7 +29,7 @@ export const scrollFinale = {
     const step = () => {
       const d = o.depth();
       if (d < end - REARM) armed = true;
-      else if (armed && d >= end && store.get().on && o.active()) {
+      else if (armed && d >= end && saved.get().on && o.active()) {
         armed = false;
         o.play();
       }

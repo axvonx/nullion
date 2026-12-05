@@ -36,7 +36,7 @@ describe('storage: the one owner of saved data', () => {
     expect(s.record('stats', NUM).read()).toEqual({ kind: 'invalid', reason: 'not a number: "seven"' });
     expect(mem.getItem('nullion.stats')).toBeNull();
     expect(mem.getItem('nullion.quarantine.stats')).toBe('"seven"');
-    expect(s.problems()).toEqual([{ key: 'nullion.stats', reason: 'not a number: "seven"', quarantine: 'nullion.quarantine.stats' }]);
+    expect(s.problems()).toEqual([{ key: 'nullion.stats', reason: 'not a number: "seven"', quarantine: 'nullion.quarantine.stats', live: false }]);
     expect(seen).toHaveLength(1);
     mem.setItem('nullion.stats', '{');
     expect(s.record('stats', NUM).read().kind).toBe('invalid'); // not JSON: the same path
@@ -86,5 +86,7 @@ describe('storage: the one owner of saved data', () => {
     const again = openStore(mem, false).live('prefs', codec, { a: 1, b: 'x' });
     expect(again.get()).toEqual({ a: 1, b: 'x' });
     expect(mem.getItem('nullion.quarantine.prefs')).toBe(JSON.stringify({ a: 'five' }));
+    expect(openStore(mem, false).problems()).toEqual([]); // already moved aside: read once
+
   });
 });

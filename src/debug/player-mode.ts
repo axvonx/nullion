@@ -1,19 +1,19 @@
-import { persisted } from '../store';
+import { sameShape, store } from '../storage';
 
 /**
  * Debug build only: "player mode" for set pieces like the Singularity finale. While it runs, every piece of debug UI
  * (the 🐞 toggle, the inspector, floating pins, the ?perf box) is hidden so the finale plays as a player sees it.
  * The UI comes back when the set piece says it has finished (the end card done rendering), or at once on `.
  */
-const store = persisted<{ on: boolean }>('nullion.debug.playerMode', { on: true });
+const saved = store.live('playerMode', sameShape({ on: true }), { on: true });
 const CLASS = 'dbg-player';
 
 export const playerMode = {
-  isOn: () => store.get().on,
-  set: (on: boolean) => store.set({ on }),
+  isOn: () => saved.get().on,
+  set: (on: boolean) => saved.set({ on }),
   /** Hide the debug UI (when the toggle is on). Returns the function that brings it back. */
   enter(): () => void {
-    if (!store.get().on) return () => {};
+    if (!saved.get().on) return () => {};
     document.documentElement.classList.add(CLASS);
     return exit;
   },

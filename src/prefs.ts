@@ -1,7 +1,6 @@
-import { storageKey } from './keys';
-import { persisted } from './store';
-import { DEFAULT_SEARCH_ENGINE, type SearchEngineId } from './search';
-import { normalizeVolume, type SoundMode, type VolumeLevel } from './audio/sound';
+import { InvalidRecord, store, type Codec } from './storage';
+import { DEFAULT_SEARCH_ENGINE, engineOf, type SearchEngineId } from './search';
+import type { SoundMode, VolumeLevel } from './audio/sound';
 
 export type MotionPref = 'system' | 'full' | 'reduced';
 
@@ -23,15 +22,28 @@ export interface Prefs {
 
 export const DEFAULT_PREFS: Prefs = { autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system', searchEngine: DEFAULT_SEARCH_ENGINE, sources: 'misses' };
 
-export const prefs = persisted<Prefs>(storageKey('prefs'), DEFAULT_PREFS);
-
-// Migrate legacy saved `sound: 'on'` → `'full'` and `volume: 'low' | 'medium' | 'high'` → `1..4` cleanly.
-{
-  const cur = prefs.get();
-  const patch: Partial<Prefs> = {};
-  if ((cur.sound as string) === 'on') patch.sound = 'full';
-  if (cur.sources !== 'misses' && cur.sources !== 'always') patch.sources = 'misses'; // saved before the setting existed
-  const normVol = normalizeVolume(cur.volume);
-  if (cur.volume !== normVol) patch.volume = normVol;
-  if (Object.keys(patch).length > 0) prefs.set(patch);
+/** One of `allowed`, or the record is unreadable. */
+function oneOf<T extends string>(field: string, v: unknown, allowed: readonly T[]): T {
+  if (typeof v === 'string' && (allowed as readonly string[]).includes(v)) return v as T;
+  throw new InvalidRecord(`${field} is ${JSON.stringify(v)}, not one of ${allowed.join(', ')}`);
 }
+
+/** Saved prefs, with the values older builds wrote read as their current names. */
+export const PREFS_CODEC: Codec<Prefs> = {
+  decode(json) {
+    const o = json as Record<string, unknown>;
+    const legacyVolume = { low: 1, medium: 3, high: 4 } as const;
+    const vol = typeof o.volume === 'string' && o.volume in legacyVolume ? legacyVolume[o.volume as keyof typeof legacyVolume] : o.volume;
+    if (vol !== 1 && vol !== 2 && vol !== 3 && vol !== 4) throw new InvalidRecord(`volume is ${JSON.stringify(o.volume)}`);
+    return {
+      autocorrect: oneOf('autocorrect', o.autocorrect, ['confirm', 'auto']),
+      sound: o.sound === 'on' ? 'full' : oneOf('sound', o.sound, ['full', 'sfx', 'off']),
+      volume: vol,
+      motion: oneOf('motion', o.motion, ['system', 'full', 'reduced']),
+      searchEngine: engineOf(o.searchEngine), // an engine dropped since falls back by design (search.ts)
+      sources: oneOf('sources', o.sources, ['misses', 'always']),
+    };
+  },
+};
+
+export const prefs = store.live('prefs', PREFS_CODEC, DEFAULT_PREFS);

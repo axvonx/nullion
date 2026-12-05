@@ -1,6 +1,6 @@
-import { persisted } from './store';
 import { prefs } from './prefs';
-import { DEBUG, storageKey } from './keys';
+import { DEBUG } from './keys';
+import { fixedLive, store, type Codec } from './storage';
 
 /**
  * Visual alternatives, switchable live from the debug menu.
@@ -84,21 +84,28 @@ const defaults = Object.fromEntries(Object.entries(LOOK_SLOTS).map(([k, v]) => [
  * build never reads looks at all: `look()` gives it the defaults. (Before 0.8.3 the key was the unprefixed
  * `nullion.looks.4`, so a tester's Motion "full" overrode the player's reduced-motion choice in production.)
  */
-export const looks = persisted<LookState>(storageKey('looks.4'), defaults);
+/**
+ * A saved value an older build allowed but this one doesn't (an option renamed or removed) is expected stale
+ * storage: that slot reads as its default, and the console says so. Anything else unreadable is the store's to report.
+ */
+const LOOKS_CODEC: Codec<LookState> = {
+  decode(json) {
+    const cur = json as Record<string, unknown>;
+    const out = { ...defaults } as Record<string, unknown>;
+    const stale: string[] = [];
+    for (const k of Object.keys(LOOK_SLOTS) as LookSlot[]) {
+      if (String(cur[k]) in LOOK_SLOTS[k].options) out[k] = cur[k];
+      else stale.push(k);
+    }
+    if (stale.length) console.warn(`looks: resetting stale saved values for ${stale.join(', ')}`);
+    return out as LookState;
+  },
+};
 
-// A saved value an older build allowed but this one doesn't (an option was renamed or removed) is expected
-// stale storage: replace it with the slot's default, and say so.
-if (DEBUG) {
-  const cur = looks.get() as Record<string, unknown>;
-  const stale = (Object.keys(LOOK_SLOTS) as LookSlot[]).filter((k) => !(String(cur[k]) in LOOK_SLOTS[k].options));
-  if (stale.length) {
-    console.warn(`looks: resetting stale saved values for ${stale.join(', ')}`);
-    looks.set(Object.fromEntries(stale.map((k) => [k, LOOK_SLOTS[k].default])) as Partial<LookState>);
-  }
-}
+export const looks = DEBUG ? store.live('looks.4', LOOKS_CODEC, defaults) : fixedLive('looks.4', defaults);
 
 export function look<S extends LookSlot>(slot: S): LookValue<S> {
-  return DEBUG ? looks.get()[slot] : defaults[slot];
+  return looks.get()[slot];
 }
 
 const mq = typeof matchMedia === 'function' ? matchMedia('(prefers-reduced-motion: reduce)') : undefined;

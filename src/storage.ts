@@ -28,6 +28,11 @@ export const KEY_NAMES = [
   'prefs',
   'settings',
   'looks.4',
+  // Debug builds only (the inspector's own state).
+  'view',
+  'registry',
+  'scrollFinale',
+  'playerMode',
 ] as const;
 type AnyName = (typeof KEY_NAMES)[number];
 export type KeyName = Exclude<AnyName, `${string}.*`>;
@@ -71,6 +76,9 @@ export interface Problem {
   reason: string;
   /** Where the raw text went, or null when it could not be kept (storage refused the write). */
   quarantine: string | null;
+  /** From a live record (prefs, settings): nobody else saw the read, so the app tells the player. A record's or a
+   *  family's reader gets `invalid` back and says it in its own words. */
+  live: boolean;
 }
 
 export interface Store {
@@ -86,6 +94,20 @@ export interface Store {
 
 /** A codec for any JSON value, for records whose readers validate on their own (being migrated to real codecs). */
 export const ANY: Codec<unknown> = { decode: (json) => json };
+
+/** For small debug records: every field present with the same JSON type as in `defaults` (array, object or scalar). */
+export function sameShape<T extends object>(defaults: T): Codec<T> {
+  const kind = (v: unknown) => (Array.isArray(v) ? 'array' : v === null ? 'null' : typeof v);
+  return {
+    decode(json) {
+      const o = json as Record<string, unknown>;
+      for (const [k, v] of Object.entries(defaults)) {
+        if (kind(o[k]) !== kind(v)) throw new InvalidRecord(`${k} is ${JSON.stringify(o[k])}, expected a ${kind(v)}`);
+      }
+      return o as T;
+    },
+  };
+}
 
 /** Browser storage, or null when it is unavailable (private mode, blocked site data). */
 export function browserBackend(): SaveStorage | null {
@@ -131,17 +153,17 @@ export function openStore(backend: SaveStorage | null, debug: boolean): Store {
     }
   };
 
-  const quarantine = (name: string, raw: string, reason: string): Problem => {
+  const quarantine = (name: string, raw: string, reason: string, live: boolean): Problem => {
     const slot = keyOf(`quarantine.${name}`);
     const kept = rawSet(slot, raw) === 'ok';
     rawRemove(keyOf(name));
-    const p: Problem = { key: keyOf(name), reason, quarantine: kept ? slot : null };
+    const p: Problem = { key: keyOf(name), reason, quarantine: kept ? slot : null, live };
     problems.push(p);
     for (const fn of listeners) fn(p);
     return p;
   };
 
-  const makeRecord = <T>(name: string, codec: Codec<T>): Rec<T> => {
+  const makeRecord = <T>(name: string, codec: Codec<T>, live = false): Rec<T> => {
     const key = keyOf(name);
     return {
       key,
@@ -156,7 +178,7 @@ export function openStore(backend: SaveStorage | null, debug: boolean): Store {
           else if (e instanceof InvalidRecord) reason = e.message;
           else throw e; // a bug in the codec, not bad data
         }
-        quarantine(name, raw, reason);
+        quarantine(name, raw, reason, live);
         return { kind: 'invalid', reason };
       },
       write: (value) => rawSet(key, JSON.stringify(codec.encode ? codec.encode(value) : value)),
@@ -197,7 +219,7 @@ export function openStore(backend: SaveStorage | null, debug: boolean): Store {
         },
         ...(codec.encode ? { encode: codec.encode } : {}),
       };
-      const rec = makeRecord(name, merged);
+      const rec = makeRecord(name, merged, true);
       const r = rec.read();
       let value: T = r.kind === 'ok' ? r.value : { ...defaults };
       const subs = new Set<(v: T) => void>();
@@ -220,6 +242,31 @@ export function openStore(backend: SaveStorage | null, debug: boolean): Store {
       return () => listeners.delete(fn);
     },
   };
+}
+
+/**
+ * A debug-only record in the production build: always its defaults, never read (a debug build on the same origin
+ * may have saved one) and never written (a write is a bug).
+ */
+export function fixedLive<T extends object>(name: KeyName, defaults: T): Live<T> {
+  return {
+    get: () => defaults,
+    set() {
+      throw new Error(`${name} is debug-only: the production build never writes it`);
+    },
+    subscribe: () => () => undefined,
+  };
+}
+
+/**
+ * Ask the browser to keep this site's storage (saves, stats, the Field Manual) when it clears idle sites. Called once
+ * a day is finished, not at load: Firefox asks the player, and a prompt on first paint would be noise. A browser
+ * without the API, or one that answers no, is an expected condition; the game plays the same either way.
+ */
+export function requestPersistentStorage(): void {
+  const storage = (navigator as Navigator & { storage?: StorageManager }).storage;
+  if (!storage?.persist) return;
+  void storage.persist();
 }
 
 /** The app's store: browser storage, namespaced by build (debug builds write `nullion.debug.*`). */

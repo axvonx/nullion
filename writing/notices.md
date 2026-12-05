@@ -28,6 +28,15 @@ status: draft
 
 Your saved stats could not be read ({reason}) and were reset.
 
+## notices.settings.reset
+where: the dismissible notice bar at the top of the page (an error)
+when: the page loads and the saved settings (sound, motion, autocorrect...) were unreadable and are back to their defaults
+max: 160
+vars: {reason}
+status: draft
+
+Your saved settings could not be read ({reason}) and were reset.
+
 ## notices.tutorial.unavailable
 where: the dismissible notice bar at the top of the page (an error)
 when: the player opens How to play and its answers fail to load (usually the network)

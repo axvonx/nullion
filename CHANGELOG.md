@@ -11,6 +11,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 - **How to play says when it can't load** its answers (usually the network) and tries again next time; it used to
   do nothing, and kept failing until a reload.
 - **Two tabs across midnight:** a tab still playing yesterday no longer deletes today's save from another tab.
+- **Unreadable settings are reported:** saved settings (sound, motion, autocorrect) that can't be read are reset with
+  a notice; they used to reset silently.
 - **The finale is crisp on big screens:** its foreground sprites were stretched (×1.33 at 1440p, ×2 at 4K).
 
 ## 0.8.3-alpha — 2026-12-05

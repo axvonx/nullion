@@ -1,5 +1,5 @@
 import { enforce } from '../core/enforce';
-import { persisted } from '../store';
+import { sameShape, store } from '../storage';
 
 /**
  * The debug registry: every debug control, demo and readout is declared here once, as data. The inspector
@@ -104,7 +104,7 @@ interface Persisted {
 export class Registry {
   private entries: Entry[] = [];
   private byId = new Map<string, Entry>();
-  private store = persisted<Persisted>('nullion.debug.registry', { pins: [], args: {} });
+  private store = store.live<Persisted>('registry', sameShape<Persisted>({ pins: [], args: {} }), { pins: [], args: {} });
   private subs = new Set<() => void>();
 
   add(...es: Entry[]) {
