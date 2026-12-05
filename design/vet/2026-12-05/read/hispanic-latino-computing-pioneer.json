@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a Hispanic or Latino computing pioneer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a famous Hispanic or Latino person in tech, probably a founder or engineer, with loose reading of 'pioneer' that includes modern tech figures.",
+   "answers": [
+    "Miguel de Icaza",
+    "Luis von Ahn",
+    "Guillermo Rauch",
+    "Ellen Ochoa",
+    "Wilmer Valderrama",
+    "Nat Friedman"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a Hispanic or Latino engineer or scientist who made foundational contributions to computing hardware or systems, narrowing toward engineers over entrepreneurs.",
+   "answers": [
+    "Miguel de Icaza",
+    "Luis von Ahn",
+    "Jorge Cham",
+    "Ellen Ochoa",
+    "Mario Molina",
+    "Alberto Santos-Dumont"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a historically significant Hispanic or Latino figure in computer science or early computing, like an academic or inventor, from what textbooks and Turing-award lists mention.",
+   "answers": [
+    "Leonardo Torres Quevedo",
+    "Luis von Ahn",
+    "Manuel Blum",
+    "Ramón Verea",
+    "Evelyn Berezin",
+    "Jorge Luis Borges"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a well-known Hispanic or Latino person from tech or games, widening to executives, game developers and hardware/tech figures, not strictly computing scientists.",
+   "answers": [
+    "Luis von Ahn",
+    "Miguel de Icaza",
+    "Carlos Slim",
+    "Ellen Ochoa",
+    "Javier Soltero",
+    "Reggie Fils-Aimé"
+   ]
+  }
+ ],
+ "other_readings": [
+  "'Computing pioneer' as strictly early historical figures (pre-1980), such as Torres Quevedo, Verea or Ochoa-era NASA figures",
+  "'Pioneer' as any modern tech founder or executive, such as CEOs, entrepreneurs or investors",
+  "'Hispanic' as from Spain only, or 'Latino' as from Latin America only, rather than the combined category",
+  "Includes people of Hispanic descent living in the US (e.g. Chicano or Latino Americans) versus only people born in Spanish-speaking countries",
+  "Restricted to academic computer scientists or Turing Award-level researchers",
+  "Wider tech field including space, engineering, and science figures like astronauts and inventors",
+  "Pioneer for Hispanic or Latino representation in tech (diversity advocates, nonprofit founders such as Code2040 or Latinas in Tech leaders), rather than technical firsts",
+  "Restricted to software or open-source figures",
+  "Includes fictional or pop-culture figures, or actors in tech roles"
+ ]
+}

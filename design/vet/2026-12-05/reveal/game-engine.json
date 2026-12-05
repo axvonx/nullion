@@ -1,0 +1,149 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Twine",
+     "why": "It's a tool for interactive fiction, not a game engine I'd name."
+    },
+    {
+     "answer": "Visual Pinball",
+     "why": "A pinball simulator, not a general game engine."
+    },
+    {
+     "answer": "StepMania",
+     "why": "A rhythm game, not an engine for building apps or games."
+    },
+    {
+     "answer": "Xconq",
+     "why": "A strategy game, not an engine."
+    },
+    {
+     "answer": "Thousand Parsec",
+     "why": "A space-strategy framework, not what I'd call a game engine."
+    },
+    {
+     "answer": "Hugo",
+     "why": "Sounds like the static site generator; as an IF system it's not an engine to me."
+    },
+    {
+     "answer": "M.U.G.E.N",
+     "why": "A fighting-game maker, niche and not an engine in the app/game dev sense."
+    },
+    {
+     "answer": "Roblox",
+     "why": "A platform more than an engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Twine",
+     "why": "A hypertext story tool, not a native engine."
+    },
+    {
+     "answer": "Roblox",
+     "why": "A hosted platform, not a native C/C++ engine."
+    },
+    {
+     "answer": "Ren'Py",
+     "why": "A visual novel framework in Python, not a native engine."
+    },
+    {
+     "answer": "Buildbox",
+     "why": "A no-code tool rather than an engine."
+    },
+    {
+     "answer": "GameSalad",
+     "why": "A drag-and-drop tool, not an engine."
+    },
+    {
+     "answer": "Visual Pinball",
+     "why": "A single-game simulator, not an engine."
+    },
+    {
+     "answer": "Xconq",
+     "why": "A game, not an engine."
+    },
+    {
+     "answer": "Thousand Parsec",
+     "why": "A network game framework, not an engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Twine",
+     "why": "Story authoring tool, with no rendering or physics."
+    },
+    {
+     "answer": "Visual Pinball",
+     "why": "A simulator for one game type, not a general framework."
+    },
+    {
+     "answer": "StepMania",
+     "why": "A rhythm game, not a reusable engine."
+    },
+    {
+     "answer": "Xconq",
+     "why": "A strategy game, not a framework."
+    },
+    {
+     "answer": "Thousand Parsec",
+     "why": "A game framework for one genre, not a rendering and physics engine."
+    },
+    {
+     "answer": "Hugo",
+     "why": "An IF authoring system, not an engine in the textbook sense."
+    },
+    {
+     "answer": "Z-machine",
+     "why": "A virtual machine for text adventures, not a rendering or physics engine."
+    },
+    {
+     "answer": "Roblox",
+     "why": "A platform, not an engine in the textbook sense."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Twine",
+     "why": "It's a story tool, not an engine behind games I know."
+    },
+    {
+     "answer": "Xconq",
+     "why": "Never seen it in credits; a game itself."
+    },
+    {
+     "answer": "Thousand Parsec",
+     "why": "A framework, not something in game credits."
+    },
+    {
+     "answer": "Z-machine",
+     "why": "A virtual machine, not an engine I'd name."
+    },
+    {
+     "answer": "Hugo",
+     "why": "Sounds like a tool, not a named game engine."
+    },
+    {
+     "answer": "Visual Pinball",
+     "why": "A pinball simulator, not an engine."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

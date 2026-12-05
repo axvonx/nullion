@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "YAML",
+   "verdict": "fair",
+   "why": "A data serialization format, and its name says it is not markup. The scope rules it out and most experts agree."
+  },
+  {
+   "guess": "JSON",
+   "verdict": "fair",
+   "why": "A data serialization format that no expert calls markup. Only the widest loose reading includes it."
+  },
+  {
+   "guess": "CSS",
+   "verdict": "fair",
+   "why": "A stylesheet language that styles markup but is not markup itself."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Widens to data-serialization formats like YAML and JSON, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Leans toward config and schema formats such as YAML, which the scope excludes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds an SGML-descendant, tag-based sense. Would object to Markdown, reStructuredText, Typst and Org-mode, though they typed Markdown and LaTeX themselves, so this is partly inconsistent."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds a text and page formatting sense. Would object to RSS, GPX, SBML, OpenDRIVE and KML (XML data vocabularies the scope includes by owner ruling), and XML itself."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Common Compiler Feedback Format",
+   "objection": "All four readers object: a compiler diagnostics format, not a markup language."
+  },
+  {
+   "answer": "PIC",
+   "objection": "All four readers object: a diagram-drawing language for troff, not markup."
+  },
+  {
+   "answer": "GPX",
+   "objection": "A GPS track data file, not text formatting (gamer reading) and not markup (developer reading)."
+  },
+  {
+   "answer": "SBML",
+   "objection": "A biology model data format, not text formatting (gamer reading)."
+  },
+  {
+   "answer": "ANPA-1312",
+   "objection": "A news wire text format, not a markup language (developer and systems readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bare prompt suggests text and page formatting, but the bank also holds XML data vocabularies (GPX, KML, SBML, OpenDRIVE) and fringe non-markup items (PIC, Common Compiler Feedback Format), so several reveal objections are sound.",
+ "reword": "Name a text or XML-based markup language (not JSON or YAML)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they have to be assembled from several wiki categories and tool listings, with no single authoritative registry.",
+ "structure": "fine"
+}

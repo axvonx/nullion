@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a cache replacement policy",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asks for an eviction algorithm used by caches like browser, CDN, or Redis caches, so they think of application-level cache eviction policies.",
+   "answers": [
+    "LRU",
+    "LFU",
+    "FIFO",
+    "TTL",
+    "random",
+    "MRU"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asks for a CPU or memory-hierarchy cache replacement policy that decides which line to evict from a set, so they think hardware and OS page-cache algorithms.",
+   "answers": [
+    "LRU",
+    "pseudo-LRU",
+    "random",
+    "FIFO",
+    "MRU",
+    "round robin"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asks for a named page or cache replacement algorithm from an OS or architecture course, so they list the classics and Belady's optimal.",
+   "answers": [
+    "LRU",
+    "FIFO",
+    "LFU",
+    "Belady's optimal",
+    "clock",
+    "second chance"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Is unsure what a replacement policy is, but guesses it is about how a cache decides what to throw out, so they stick to the acronyms they have heard of.",
+   "answers": [
+    "LRU",
+    "FIFO",
+    "random",
+    "LFU",
+    "oldest first",
+    "least used"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: any cache eviction or admission strategy, including TinyLFU, W-TinyLFU, and TTL expiry, not just textbook replacement policies",
+  "Narrower: a CPU hardware cache replacement policy only (PLRU, RRIP, tree-PLRU, random)",
+  "Narrower: an OS page replacement algorithm only (clock, second chance, NRU, aging, working set)",
+  "Wider: also covers write policies such as write-back or write-through, mistaking them for replacement",
+  "Specific named modern algorithms: ARC, 2Q, LIRS, CLOCK-Pro, SLRU, TinyLFU, SIEVE, S3-FIFO",
+  "Product-specific: eviction policies in Redis or Memcached, such as allkeys-lru, volatile-ttl, and noeviction"
+ ]
+}

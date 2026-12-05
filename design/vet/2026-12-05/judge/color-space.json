@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "hex",
+   "verdict": "scope-out",
+   "why": "Hex color notation is a CSS/web color format, a sensible reading of 'color space' for web devs, but it is a notation for RGB values rather than a space; the bank has no scope and omits it."
+  },
+  {
+   "guess": "RGB565",
+   "verdict": "scope-out",
+   "why": "A 16-bit pixel format/encoding of RGB; the Accepts line says 'encoding defining how color values map to color', so it fits, but the bank is built from colour-science models and omits pixel formats."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as color formats used in CSS/design tools; broadcast, cinema, camera and research spaces fall outside it."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as hardware pixel/video encodings; perceptual and appearance models fall outside it."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as formal theoretical color spaces or models; broadcast/lighting/cinema standards and image modes fall outside it."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as named gamut standards in monitor specs; color models and research spaces fall outside it."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "PLASA ANSI E1.54",
+   "objection": "Stage-lighting standard, not a color space in the web, textbook or display sense (web dev, CS student)."
+  },
+  {
+   "answer": "PAL/SECAM",
+   "objection": "Analog TV broadcast systems, not color spaces from theory or web formats (web dev, CS student)."
+  },
+  {
+   "answer": "ITU-R BT.470",
+   "objection": "Analog TV system spec, not a color space (web dev, CS student)."
+  },
+  {
+   "answer": "DCDM XYZ",
+   "objection": "Digital cinema distribution encoding, not a theoretical or web color space (web dev, CS student)."
+  },
+  {
+   "answer": "grayscale",
+   "objection": "A single-channel image mode or display filter, not a formal color space or gamut standard (CS student, gamer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Color space' is read as models, gamut standards, pixel formats or web formats, so the bank mixes kinds (models, perceptual spaces, broadcast standards, camera gamuts) that each reader excludes, and web/pixel formats like hex and RGB565 are turned away.",
+ "reword": "Name a color space or gamut (like sRGB, CIELAB, or Rec. 2020)",
+ "sourcing": "curated",
+ "sourcing_why": "Members come from the colour-science library's model and RGB colourspace datasets, so someone has to assemble them from many modules; there is no single registry defining them.",
+ "structure": "fine"
+}

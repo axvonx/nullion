@@ -1,0 +1,92 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Patriot missile failure at Dhahran",
+     "why": "It was a hardware/firmware clock drift and fixed-point truncation fault in a missile system, not a date/time/time zone software bug."
+    },
+    {
+     "answer": "Boeing 787 248-day bug",
+     "why": "It is an embedded avionics counter overflow, a hardware/firmware fault rather than a date or time zone pitfall."
+    },
+    {
+     "answer": "GPS week number rollover",
+     "why": "It is a satellite and receiver hardware/firmware counter rollover, not an app-level date bug."
+    },
+    {
+     "answer": "Windows NT 49.7-day rollover",
+     "why": "It is a tick counter overflow, not a date/time/time zone issue, so it feels like a systems uptime bug."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Cloudflare 2017 leap second",
+     "why": "It is an operational incident from a specific bug in one company's code (negative time value), not a classic textbook overflow or rollover."
+    },
+    {
+     "answer": "Zune leap-year freeze",
+     "why": "It is a consumer device firmware bug with a leap-year loop, not a classic textbook overflow or rollover."
+    },
+    {
+     "answer": "Excel 1900 leap year bug",
+     "why": "It is a deliberate compatibility quirk of calendar handling, not an overflow or rollover."
+    },
+    {
+     "answer": "2012 leap second",
+     "why": "It is a leap second event causing Linux and app crashes, not a named overflow or rollover flaw."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Year 10,000 problem",
+     "why": "It is hypothetical and never broke any consumer gadget or game."
+    },
+    {
+     "answer": "NTP era rollover 2036",
+     "why": "It is a future protocol-level issue that has not visibly broken any gadgets."
+    },
+    {
+     "answer": "NTP era rollover",
+     "why": "It is an obscure network protocol detail that has not visibly broken consumer devices."
+    },
+    {
+     "answer": "2106 problem",
+     "why": "It is a future overflow that has not yet broken anything visible."
+    },
+    {
+     "answer": "Year 2038 problem",
+     "why": "It has not happened yet, so it has not visibly broken gadgets."
+    },
+    {
+     "answer": "Patriot missile failure at Dhahran",
+     "why": "It is a military system failure, not a consumer gadget or game."
+    },
+    {
+     "answer": "Excel 1900 leap year bug",
+     "why": "It is a spreadsheet compatibility quirk, not a visible gadget or game crash."
+    },
+    {
+     "answer": "Cloudflare 2017 leap second",
+     "why": "It is a server infrastructure incident, not a consumer gadget or game."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

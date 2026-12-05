@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Blender",
+   "verdict": "scope-out",
+   "why": "Blender is a widely known 3D modeling tool that web/app devs and hobbyists sensibly read as in scope for 'design' software; the scope excludes it (except its CAD add-ons), and the Accepts line only hints at 'art tools', so players may feel cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Stretches to Blender and Figma-style design tools, which the scope excludes; also objects to kernels/libraries and simulators as 'not programs'."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads engineering CAD, mechanical and PCB; would object to Sweet Home 3D, Autodesk 123D, Sketchpad, Magic (VLSI), LTspice as outside mechanical/PCB engineering CAD."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads CAD as end-user application for engineers/architects; objects to kernels, toolkits and simulators that are not applications."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Thinks of 3D modeling for making things incl. Blender; objects to kernels, EDA simulators, autorouters, and chip layout as not 3D design."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "ACIS",
+   "objection": "A geometry kernel library, not an application or program one draws in (app dev, student, hobbyist readers)."
+  },
+  {
+   "answer": "Parasolid",
+   "objection": "A kernel component, not an end-user CAD program (all four readers)."
+  },
+  {
+   "answer": "OpenCASCADE",
+   "objection": "A developer library, not an end-user application (all four readers)."
+  },
+  {
+   "answer": "LTspice",
+   "objection": "A circuit simulator, not drafting/modeling or a design/layout tool (all four readers)."
+  },
+  {
+   "answer": "Advanced Design System",
+   "objection": "RF/microwave simulation software, not drafting or modeling (app dev, student, hobbyist)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'CAD program' as an end-user drawing or modeling application, but the bank includes geometry kernels, SDKs and simulators, and rejects Blender, which many players consider a design tool.",
+ "reword": "Name a CAD application or geometry kernel (for engineering, architecture or electronics design)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named products but must be assembled from many wiki categories and vendor lists; there is no single authoritative registry.",
+ "structure": "fine"
+}

@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Perkins Brailler",
+     "why": "A mechanical braille typewriter, not software or web accessibility tech."
+    },
+    {
+     "answer": "sip-and-puff",
+     "why": "A physical input switch, not something relevant to web content access."
+    },
+    {
+     "answer": "braille embosser",
+     "why": "A hardware printer, not a tool for accessing web content."
+    },
+    {
+     "answer": "Optophone",
+     "why": "A historic hardware reading device, not related to web accessibility."
+    },
+    {
+     "answer": "Optacon",
+     "why": "A vintage tactile hardware device, not web/app accessibility software."
+    },
+    {
+     "answer": "remote infrared audible signage",
+     "why": "Physical wayfinding infrastructure, not software or web content access."
+    },
+    {
+     "answer": "Footmouse",
+     "why": "A foot-operated hardware pointing device, not web accessibility tech."
+    },
+    {
+     "answer": "Brainport",
+     "why": "A tongue-stimulation sensory hardware device, not content-access software."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Liblouis",
+     "why": "A braille translation library, not a device or aid itself."
+    },
+    {
+     "answer": "RoboBraille",
+     "why": "A web email/document conversion service, not a device."
+    },
+    {
+     "answer": "Sitecues",
+     "why": "A web page zoom/accessibility plugin, not a device."
+    },
+    {
+     "answer": "BrowseAloud",
+     "why": "A website text-to-speech plugin, not a hardware aid."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Woomer",
+     "why": "Obscure hobbyist Linux screen reader, not a canonical textbook example."
+    },
+    {
+     "answer": "Yasr",
+     "why": "Obscure terminal screen reader, not a classic example."
+    },
+    {
+     "answer": "tdsr",
+     "why": "Niche command-line screen reader, not canonical."
+    },
+    {
+     "answer": "edbrowse",
+     "why": "A command-line browser/editor, not what a textbook calls assistive tech."
+    },
+    {
+     "answer": "Vinux",
+     "why": "A niche Linux distro, not a canonical assistive technology."
+    },
+    {
+     "answer": "Toggle Keys",
+     "why": "A minor OS feature, not a classic textbook example."
+    },
+    {
+     "answer": "Talking tactile tablet",
+     "why": "A obscure research prototype, not a canonical example."
+    },
+    {
+     "answer": "Albatross",
+     "why": "Obscure Linux console screen reader tool, not canonical."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Liblouis",
+     "why": "A braille translation code library, not a gadget or device feature."
+    },
+    {
+     "answer": "BRLTTY",
+     "why": "A background daemon for braille displays, not a gadget or feature I'd use."
+    },
+    {
+     "answer": "Optophone",
+     "why": "A century-old device, not something helping people use devices or games."
+    },
+    {
+     "answer": "Perkins Brailler",
+     "why": "A mechanical braille typewriter, not related to using devices or games."
+    },
+    {
+     "answer": "remote infrared audible signage",
+     "why": "Building signage, not for using devices or playing games."
+    },
+    {
+     "answer": "Brainport",
+     "why": "A tongue-based sensory aid, not a device-use or gaming accessibility tool."
+    },
+    {
+     "answer": "braille embosser",
+     "why": "A braille printing machine, not a device or gaming aid."
+    },
+    {
+     "answer": "Gnopernicus",
+     "why": "An obsolete GNOME screen reader project, not something I'd think of."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "prompt": "Name a disassembler or decompiler",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a tool that turns compiled code back into readable code, probably for Java, .NET or Android apps, widening to any reverse-engineering tool they have heard of.",
+   "answers": [
+    "jadx",
+    "ghidra",
+    "ida pro",
+    "dnspy",
+    "jd-gui",
+    "apktool"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a reverse-engineering tool that disassembles or decompiles native binaries or firmware, including command-line tools like objdump.",
+   "answers": [
+    "objdump",
+    "ghidra",
+    "ida",
+    "radare2",
+    "gdb",
+    "binary ninja"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known program that translates machine code back into assembly or higher-level code, from courses or textbooks, such as objdump or Ghidra.",
+   "answers": [
+    "objdump",
+    "ghidra",
+    "ida pro",
+    "gdb",
+    "javap",
+    "radare2"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a reverse-engineering or cracking/modding tool that opens up game or program files, widening to tools used for game hacking and modding.",
+   "answers": [
+    "ghidra",
+    "ida pro",
+    "cheat engine",
+    "ollydbg",
+    "x64dbg",
+    "dnspy"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only tools that are strictly decompilers (output high-level source), excluding pure disassemblers like objdump",
+  "Only tools that are strictly disassemblers (output assembly), excluding decompilers",
+  "Only free or open-source tools, e.g. Ghidra, radare2, Cutter",
+  "Only commercial or famous flagship tools like IDA Pro or Hex-Rays",
+  "Only Java/JVM decompilers such as JD-GUI, CFR, Fernflower, Procyon",
+  "Only .NET decompilers such as ILSpy, dotPeek, dnSpy",
+  "Debuggers with disassembly views (gdb, x64dbg, OllyDbg, WinDbg) counted as disassemblers",
+  "Hex editors or binary analysis frameworks (Hopper, angr, Capstone) counted as valid",
+  "Disassembler libraries or engines rather than end-user tools (Capstone, Zydis)",
+  "Android-specific tools (apktool, jadx, baksmali)",
+  "Game ROM or emulator-specific tools (e.g., Cheat Engine, ROM disassemblers)",
+  "Disassembler/decompiler as a generic concept or role (e.g., a person who reverse engineers) rather than a software tool"
+ ]
+}

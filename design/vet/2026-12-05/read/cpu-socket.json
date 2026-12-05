@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a CPU socket",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asks for a physical CPU socket type that motherboards use, probably Intel or AMD desktop ones; the developer knows only the most famous names and may also think of the mobile or Apple ones.",
+   "answers": [
+    "AM4",
+    "LGA 1151",
+    "AM5",
+    "LGA 1200",
+    "LGA 1700",
+    "LGA 775"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for any CPU socket or package interface standard across all vendors and eras, including server, legacy and non-x86 sockets, so they type exact names with the LGA, PGA or Socket prefix.",
+   "answers": [
+    "LGA 1700",
+    "LGA 2011",
+    "Socket AM4",
+    "SP3",
+    "LGA 775",
+    "Socket 7"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for the name of a processor socket as taught in computer architecture, so they lean on classic Intel and AMD names and may reach for older numbered sockets.",
+   "answers": [
+    "LGA 775",
+    "Socket 478",
+    "LGA 1151",
+    "AM4",
+    "Socket 7",
+    "LGA 1366"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for a consumer motherboard CPU socket that they would check when buying a chip, so they name current and recent Intel and AMD gaming sockets, and add HEDT or threadripper ones later.",
+   "answers": [
+    "AM5",
+    "AM4",
+    "LGA 1700",
+    "LGA 1200",
+    "LGA 1851",
+    "LGA 1151"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any socket in the broad sense, including laptop or mobile BGA and non-removable packages, or Apple and ARM SoC packages, rather than only desktop sockets",
+  "Server or workstation sockets only, such as SP3, SP5, LGA 3647, LGA 4677 or sTRX4",
+  "A socket in the sense of a network socket, as in TCP or Unix socket, with CPU read loosely as a processor-related socket, such as a NUMA socket or a physical CPU package in a multi-socket system",
+  "Only the current generation of sockets, such as AM5 or LGA 1851, or only the most recent few years",
+  "Sockets of one vendor only, either Intel or AMD, because of brand familiarity",
+  "Retro or historical sockets only, such as Socket 7, Socket A or Slot 1, since the prompt does not say that it means current sockets",
+  "Slot-style CPU interfaces, such as Slot 1 or Slot A, which are not strictly sockets but are close enough for some players to type them",
+  "Short generic names such as Socket 1151 or 1151 with no prefix, which fits both Intel LGA and the earlier Socket-style naming",
+  "Non-PC sockets such as those of retro computers and consoles, for example the 6502 or Z80 chip sockets, or the MOS 6510 in a Commodore 64, which are socketed CPUs too"
+ ]
+}

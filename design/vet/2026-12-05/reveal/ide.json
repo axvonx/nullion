@@ -1,0 +1,133 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Replit",
+     "why": "It's a hosted online coding platform, not an IDE I'd install and use."
+    },
+    {
+     "answer": "Gitpod",
+     "why": "It's a cloud dev environment service, not an IDE itself."
+    },
+    {
+     "answer": "Cloud9",
+     "why": "It's a legacy cloud IDE, not what I'd name today."
+    },
+    {
+     "answer": "Symbolics Genera",
+     "why": "It's a Lisp machine operating system, not a modern IDE."
+    },
+    {
+     "answer": "Interlisp-D",
+     "why": "It's a historic Lisp environment, not a modern IDE."
+    },
+    {
+     "answer": "Xwpe",
+     "why": "It's a obscure terminal editor, not a real IDE."
+    },
+    {
+     "answer": "QBasic",
+     "why": "It's a retro BASIC interpreter, not a modern developer tool."
+    },
+    {
+     "answer": "Lightspeed C",
+     "why": "It's a 1980s Mac tool, not a modern IDE."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Replit",
+     "why": "It's a browser coding site, not a real development toolchain IDE."
+    },
+    {
+     "answer": "Gitpod",
+     "why": "It's a hosted workspace service, not an IDE."
+    },
+    {
+     "answer": "Processing",
+     "why": "It's a sketchbook for creative coding, not a proper IDE."
+    },
+    {
+     "answer": "Cursor",
+     "why": "It's an AI editor fork, not a toolchain IDE."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Replit",
+     "why": "It's an online platform and not a textbook IDE."
+    },
+    {
+     "answer": "Gitpod",
+     "why": "It's a cloud workspace service and not an IDE in the classic sense."
+    },
+    {
+     "answer": "Cursor",
+     "why": "It's an AI-assisted editor fork, not a classic IDE."
+    },
+    {
+     "answer": "Geany",
+     "why": "It's a lightweight text editor with IDE features, not a full IDE."
+    },
+    {
+     "answer": "Xwpe",
+     "why": "It's a small editor shell, not a fully bundled IDE."
+    },
+    {
+     "answer": "CPEditor",
+     "why": "It's an editor for competitive programming, not an integrated environment."
+    },
+    {
+     "answer": "Symbolics Genera",
+     "why": "It's an operating system, not an IDE as such."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Atmel Studio",
+     "why": "I don't know it as a place where people write code."
+    },
+    {
+     "answer": "Symbolics Genera",
+     "why": "It sounds like an old operating system, not a coding program."
+    },
+    {
+     "answer": "Interlisp-D",
+     "why": "It sounds like an old operating system, not a coding program."
+    },
+    {
+     "answer": "Gitpod",
+     "why": "It sounds like a hosting service, not a coding program."
+    },
+    {
+     "answer": "Keil µVision",
+     "why": "It sounds like industrial tooling, not a code-writing program."
+    },
+    {
+     "answer": "Code Composer Studio",
+     "why": "It sounds like music software, not a code-writing program."
+    },
+    {
+     "answer": "IAR Embedded Workbench",
+     "why": "It sounds like industrial tooling, not a code-writing program."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

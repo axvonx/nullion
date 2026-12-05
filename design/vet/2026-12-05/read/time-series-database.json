@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a time-series database",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a database product purpose-built for time-stamped metrics/monitoring data, like the ones used with Grafana dashboards.",
+   "answers": [
+    "InfluxDB",
+    "Prometheus",
+    "TimescaleDB",
+    "Graphite",
+    "ClickHouse",
+    "Elasticsearch"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a database or storage engine for sensor, telemetry or IoT data indexed by time, including lightweight or embedded ones.",
+   "answers": [
+    "InfluxDB",
+    "RRDtool",
+    "Prometheus",
+    "TimescaleDB",
+    "OpenTSDB",
+    "QuestDB"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a specialized database system optimized for time-series data, as covered in a databases course, possibly including general systems with time-series extensions.",
+   "answers": [
+    "InfluxDB",
+    "TimescaleDB",
+    "Prometheus",
+    "Cassandra",
+    "kdb+",
+    "Graphite"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a database tool for logging data over time, such as the stats/home-automation setups they run at home on a Raspberry Pi or NAS.",
+   "answers": [
+    "InfluxDB",
+    "Prometheus",
+    "Grafana",
+    "Home Assistant",
+    "Telegraf",
+    "RRDtool"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any database that can store time-series data, including general-purpose ones (PostgreSQL, MongoDB, Cassandra, Redis, Elasticsearch)",
+  "Monitoring systems or tools in the time-series ecosystem (Grafana, Telegraf, Zabbix, Nagios) counted as time-series databases",
+  "Financial/tick-data databases specifically (kdb+, Kx, Arctic)",
+  "Cloud-managed time-series services (Amazon Timestream, Azure Data Explorer, Google Bigtable)",
+  "Embedded or round-robin databases (RRDtool, Whisper)",
+  "Historical, temporal or versioned databases (bitemporal/temporal databases, Datomic)",
+  "A literal dictionary-sense reading where 'database' means any dataset of time-series data (e.g., a named dataset such as M4 or UCR archive)"
+ ]
+}

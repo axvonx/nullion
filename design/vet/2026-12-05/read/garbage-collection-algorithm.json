@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a garbage collection algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a memory-management strategy used by a language runtime like the JVM, V8 or Python, so they think of the common named approaches and mostly ignore obscure academic ones.",
+   "answers": [
+    "mark and sweep",
+    "reference counting",
+    "generational",
+    "G1",
+    "stop the world",
+    "ARC"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a specific collector algorithm or technique for automatic memory reclamation, possibly thinking about real-time or low-latency collectors and contrasting with manual memory management.",
+   "answers": [
+    "mark and sweep",
+    "reference counting",
+    "copying collector",
+    "mark and compact",
+    "tri-color",
+    "ZGC"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a classic textbook GC algorithm from the literature, such as tracing or reference-counting schemes, rather than a product name.",
+   "answers": [
+    "mark and sweep",
+    "reference counting",
+    "copying",
+    "Cheney's algorithm",
+    "generational",
+    "mark-compact"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure of the term, they think of memory cleanup in software and maybe Java or Minecraft lag, and they guess at names they have heard.",
+   "answers": [
+    "mark and sweep",
+    "G1",
+    "Java garbage collector",
+    "reference counting",
+    "generational",
+    "ZGC"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a specific GC implementation or product (G1, ZGC, Shenandoah, CMS, Parallel GC, Serial GC) rather than an algorithmic technique",
+  "Name a GC strategy or category (tracing, reference counting, generational, incremental, concurrent), not a single named algorithm",
+  "Name a programming language or runtime that has garbage collection (Java, Go, C#)",
+  "Name a specific named academic algorithm (Cheney's, Baker's, Boehm, Dijkstra tri-color, Lisp2)",
+  "Name a phase or property of GC (stop-the-world, write barrier, compaction)",
+  "Name a Rust or Swift style memory-management scheme (ARC, ownership) as a GC alternative",
+  "Name a disk, flash or SSD garbage collection algorithm (as in TRIM and wear leveling)"
+ ]
+}

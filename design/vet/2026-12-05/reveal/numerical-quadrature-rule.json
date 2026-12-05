@@ -1,0 +1,105 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Sobol' sequence",
+     "why": "It sounds like a number sequence or random-number generator, not a way to compute an integral."
+    },
+    {
+     "answer": "Halton sequence",
+     "why": "It's a sequence of numbers, not an integration formula."
+    },
+    {
+     "answer": "Hammersley point set",
+     "why": "A set of points, not a rule for approximating integrals."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Sobol' sequence",
+     "why": "I know it as a low-discrepancy sequence for sampling, not a quadrature rule itself."
+    },
+    {
+     "answer": "Halton sequence",
+     "why": "It's a point generator, not an integration rule."
+    },
+    {
+     "answer": "Faure sequence",
+     "why": "It's a sequence generator, not a quadrature rule."
+    },
+    {
+     "answer": "Kronecker sequence",
+     "why": "It's a number sequence, not an integration formula."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Sobol' sequence",
+     "why": "It's a low-discrepancy sequence used in quasi-Monte Carlo, not a quadrature rule in the numerical analysis sense."
+    },
+    {
+     "answer": "Niederreiter sequence",
+     "why": "It's a low-discrepancy sequence, not a quadrature rule."
+    },
+    {
+     "answer": "Niederreiter–Xing sequence",
+     "why": "It's a sequence construction, not a quadrature rule."
+    },
+    {
+     "answer": "Halton sequence",
+     "why": "It's a point sequence, not a quadrature rule."
+    },
+    {
+     "answer": "Faure sequence",
+     "why": "It's a point sequence, not a quadrature rule."
+    },
+    {
+     "answer": "Kronecker sequence",
+     "why": "It's a sequence of points, not a quadrature rule."
+    },
+    {
+     "answer": "Hammersley point set",
+     "why": "It's a point set, not a quadrature rule."
+    },
+    {
+     "answer": "Strang–Fix rules",
+     "why": "Strang–Fix is an approximation-theory condition, not a quadrature rule."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Sobol' sequence",
+     "why": "It sounds like a number sequence, not a way to find area under a curve."
+    },
+    {
+     "answer": "Halton sequence",
+     "why": "It sounds like a number sequence, not an integration method."
+    },
+    {
+     "answer": "Faure sequence",
+     "why": "It sounds like a number sequence, not an integration method."
+    },
+    {
+     "answer": "Hammersley point set",
+     "why": "A set of points doesn't sound like an integration method."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

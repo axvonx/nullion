@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a GPU microarchitecture",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Names of GPU chip architecture families, mostly the well-known Nvidia ones, maybe AMD; wouldn't think much beyond desktop GPUs.",
+   "answers": [
+    "Ampere",
+    "Turing",
+    "Pascal",
+    "RDNA",
+    "Hopper",
+    "Ada Lovelace"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Any GPU microarchitecture across vendors, including mobile and integrated GPUs, not just Nvidia and AMD desktop parts.",
+   "answers": [
+    "Ampere",
+    "RDNA",
+    "Volta",
+    "GCN",
+    "Mali Valhalla",
+    "Xe"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Named GPU architecture generations as in computer architecture and CUDA textbooks, leaning to the classic Nvidia lineage.",
+   "answers": [
+    "Fermi",
+    "Tesla",
+    "Kepler",
+    "Volta",
+    "Maxwell",
+    "Pascal"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "The codenames of the generations of consumer graphics cards (GeForce, Radeon, Arc) that they know from reviews and launches.",
+   "answers": [
+    "Ada Lovelace",
+    "RDNA 3",
+    "Ampere",
+    "Blackwell",
+    "Turing",
+    "Pascal"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only Nvidia architectures, since CUDA/GeForce dominate the mental picture",
+  "Only architectures from current or recent generations (e.g. Blackwell, RDNA 4)",
+  "Specific chip or die names (e.g. GA102, AD102, Navi 21) instead of architecture family names",
+  "Product lines or card names (GeForce RTX 4090, Radeon RX 7900) rather than microarchitectures",
+  "Instruction set architectures for GPUs (PTX, SASS, GCN ISA) rather than microarchitectures",
+  "Graphics or compute APIs (CUDA, Vulkan, OpenCL, DirectX)",
+  "Mobile and embedded GPU architectures only (Mali, Adreno, PowerVR, Apple GPU)",
+  "Datacenter or AI accelerator architectures (Hopper, CDNA, TPU) as the intended field"
+ ]
+}

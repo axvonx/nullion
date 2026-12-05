@@ -1,0 +1,149 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "CHIP-8",
+     "why": "That's a retro game console spec, not a runtime I'd use for languages."
+    },
+    {
+     "answer": "SCUMM",
+     "why": "A game-engine script system, not a language VM I know."
+    },
+    {
+     "answer": "Warren Abstract Machine",
+     "why": "A Prolog abstract machine, not a runtime for languages I use."
+    },
+    {
+     "answer": "SECD machine",
+     "why": "A theoretical abstract machine, not a real runtime."
+    },
+    {
+     "answer": "AML interpreter",
+     "why": "ACPI firmware interpreter, nothing to do with app development."
+    },
+    {
+     "answer": "SWEET16",
+     "why": "A tiny 6502 assembly-era pseudo-machine, not a modern runtime."
+    },
+    {
+     "answer": "classic BPF",
+     "why": "A packet filter, not a language runtime."
+    },
+    {
+     "answer": "Tcl",
+     "why": "That's a language, not a VM."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Tcl",
+     "why": "It's a scripting language, not named as a VM."
+    },
+    {
+     "answer": "CLISP",
+     "why": "A Common Lisp implementation, not a VM by name."
+    },
+    {
+     "answer": "Jinitiator",
+     "why": "A browser Java plug-in, not a VM per se."
+    },
+    {
+     "answer": "LeJOS",
+     "why": "A firmware/platform for Lego robots, not a VM itself."
+    },
+    {
+     "answer": "Unladen Swallow",
+     "why": "A CPython fork project, not a VM."
+    },
+    {
+     "answer": "Da Vinci Machine",
+     "why": "A JVM extension project, not a standalone VM."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Tcl",
+     "why": "A language, not a VM."
+    },
+    {
+     "answer": "CHIP-8",
+     "why": "A game console VM spec, not a compilers-course VM."
+    },
+    {
+     "answer": "SCUMM",
+     "why": "A game scripting engine, not a classic language VM."
+    },
+    {
+     "answer": "AML interpreter",
+     "why": "A firmware interpreter, not a language-implementation VM."
+    },
+    {
+     "answer": "Jinitiator",
+     "why": "A Java plugin product, not a VM design."
+    },
+    {
+     "answer": "Unladen Swallow",
+     "why": "A project to speed up CPython, not a VM."
+    },
+    {
+     "answer": "V8",
+     "why": "A JIT engine that compiles to machine code, not a bytecode VM."
+    },
+    {
+     "answer": "eBPF",
+     "why": "A kernel-level VM, not a language VM."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "BEAM",
+     "why": "I've never seen it as a VM, and it feels too obscure to be the answer."
+    },
+    {
+     "answer": "Tcl",
+     "why": "I know it as a language, not a virtual machine."
+    },
+    {
+     "answer": "classic BPF",
+     "why": "A packet filter, not a VM to me."
+    },
+    {
+     "answer": "AML interpreter",
+     "why": "A firmware thing, not a VM I'd recognize."
+    },
+    {
+     "answer": "Warren Abstract Machine",
+     "why": "An academic Prolog concept, not something that runs my programs."
+    },
+    {
+     "answer": "SECD machine",
+     "why": "A theoretical construct, not a real VM."
+    },
+    {
+     "answer": "Unladen Swallow",
+     "why": "A Python project, not a virtual machine."
+    },
+    {
+     "answer": "Jinitiator",
+     "why": "A Java plugin, not a virtual machine."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

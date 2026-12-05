@@ -1,0 +1,72 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "dev.cdrom.lock",
+     "why": "CD-ROM driver setting, nothing to do with server performance tuning"
+    },
+    {
+     "answer": "abi.vsyscall32",
+     "why": "Legacy ABI compatibility knob, not something set for net or vm tuning"
+    },
+    {
+     "answer": "debug.exception-trace",
+     "why": "Kernel debug output toggle, not a tuning parameter"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "dev.cdrom.lock",
+     "why": "Obscure hardware-driver key, nothing like course material"
+    },
+    {
+     "answer": "net.ipv4.vs.sync_qlen_max",
+     "why": "Niche IPVS load-balancer setting, far from standard networking coursework"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "kernel.yama.ptrace_scope",
+     "why": "Security hardening, not a performance tweak"
+    },
+    {
+     "answer": "kernel.modules_disabled",
+     "why": "Security lockdown switch, not a performance setting"
+    },
+    {
+     "answer": "net.ipv4.icmp_echo_ignore_all",
+     "why": "Ping-blocking setting, not a gaming or performance tweak"
+    },
+    {
+     "answer": "kernel.ctrl-alt-del",
+     "why": "Key-combination behavior, not a performance setting"
+    },
+    {
+     "answer": "dev.cdrom.lock",
+     "why": "CD-ROM tray lock, not a performance setting"
+    },
+    {
+     "answer": "kernel.unprivileged_bpf_disabled",
+     "why": "Security restriction, not a performance tweak"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

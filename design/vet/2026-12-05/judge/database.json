@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads it as a DBMS for application data; scope agrees, though they exclude spreadsheet-like and monitoring entries."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to engines and embedded or storage libraries, excluding hosted services and app platforms the scope includes. Would object to: Microsoft Excel, Airtable, Amazon Aurora, Google BigQuery, Snowflake, FileMaker Pro."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a classic relational DBMS sense; scope is broader, including non-relational, embedded and desktop tools. Would object to: Microsoft Excel, Airtable, Prometheus, Extensible Storage Engine, Access Database Engine."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Loose reading of well-known database software; all guesses scored and the reveal barely bothers them."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Microsoft Excel",
+   "objection": "Raised by the developer, engineer and student readings: a spreadsheet, not a DBMS."
+  },
+  {
+   "answer": "Airtable",
+   "objection": "Raised by the developer, engineer and student readings: a spreadsheet-style SaaS app, not a DBMS."
+  },
+  {
+   "answer": "Prometheus",
+   "objection": "Developer and student readings: a monitoring system, not a general-purpose database."
+  },
+  {
+   "answer": "Extensible Storage Engine",
+   "objection": "Student, developer and hobbyist readings: a storage engine component, not a full DBMS. The scope's Out list excludes storage engines."
+  },
+  {
+   "answer": "Access Database Engine",
+   "objection": "Developer, student and hobbyist readings: a data-access component or driver, not a database product. The scope's Out list excludes drivers and components."
+  }
+ ],
+ "clarity": 2,
+ "issue": "No guess was rejected, but several players object at the reveal to bank entries (Excel, Airtable, Prometheus, Extensible Storage Engine, Access Database Engine) that are spreadsheets, monitoring tools or components rather than DBMSs, and some also object to hosted services. The bank is wider than the scope's own Out list in places (Excel is in scope's sub-kinds, while ESE and Access Database Engine are components the Out list excludes).",
+ "reword": "Name a database management system (e.g. a server, embedded library or cloud service)",
+ "sourcing": "curated",
+ "sourcing_why": "Real named products, but spread over many wiki categories and vendors, with no single authoritative registry.",
+ "structure": "fine"
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Moog Model 15",
+     "why": "That's a hardware-style synth app/instrument, not a music-making program in my sense."
+    },
+    {
+     "answer": "Fairlight CMI",
+     "why": "A 1980s hardware workstation, not a program."
+    },
+    {
+     "answer": "Synclavier",
+     "why": "Hardware workstation, not what I'd call a program."
+    },
+    {
+     "answer": "MUSIC-N",
+     "why": "A family of 1950s-60s research languages, not a music app."
+    },
+    {
+     "answer": "Hierarchical Music Specification Language",
+     "why": "Obscure academic spec language, not music software."
+    },
+    {
+     "answer": "MusiXTeX",
+     "why": "A TeX macro package for typesetting, not music-making software."
+    },
+    {
+     "answer": "Record",
+     "why": "Too generic; sounds like a verb, not a program."
+    },
+    {
+     "answer": "Music Macro Language",
+     "why": "A notation syntax for sequencing, not a program."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Gregorio",
+     "why": "Chant notation typesetting software for scores, not generating or sequencing audio."
+    },
+    {
+     "answer": "MusiXTeX",
+     "why": "TeX typesetting macros, produces sheet music not audio."
+    },
+    {
+     "answer": "SCORE",
+     "why": "Engraving software that outputs printed notation, not audio."
+    },
+    {
+     "answer": "Igor Engraver",
+     "why": "Notation engraving, not audio generation."
+    },
+    {
+     "answer": "Noteflight",
+     "why": "Web notation editor, not audio generation or sequencing in my sense."
+    },
+    {
+     "answer": "Songsmith",
+     "why": "Consumer toy that auto-accompanies vocals, not serious audio generation."
+    },
+    {
+     "answer": "Hyperscore",
+     "why": "Educational composition toy for graphical composing, not an audio tool."
+    },
+    {
+     "answer": "Common Music Notation",
+     "why": "A Lisp notation-printing system, not audio generation."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Moog Model 15",
+     "why": "A hardware modular synth emulation app, not a composition language or program in my sense."
+    },
+    {
+     "answer": "Fairlight CMI",
+     "why": "A hardware workstation, not a program."
+    },
+    {
+     "answer": "Synclavier",
+     "why": "Hardware instrument, not a program."
+    },
+    {
+     "answer": "Record",
+     "why": "Not a recognizable music program name."
+    },
+    {
+     "answer": "Sweep",
+     "why": "A plain audio editor, not composing or synthesizing."
+    },
+    {
+     "answer": "Ninjam",
+     "why": "Network jamming tool, not composing or synthesizing."
+    },
+    {
+     "answer": "Mixxx",
+     "why": "DJ mixing software, not composing."
+    },
+    {
+     "answer": "Traktor",
+     "why": "DJ performance software, not composing or synthesizing."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Nyquist",
+     "why": "A Lisp-based sound programming language, not a DAW or production app."
+    },
+    {
+     "answer": "Csound",
+     "why": "A programming language for sound, not a DAW."
+    },
+    {
+     "answer": "SuperCollider",
+     "why": "A code-based synthesis environment, not a DAW."
+    },
+    {
+     "answer": "MUSIC-N",
+     "why": "A historical programming language family, not a production app."
+    },
+    {
+     "answer": "Hierarchical Music Specification Language",
+     "why": "An academic spec language, not a production app."
+    },
+    {
+     "answer": "MusiXTeX",
+     "why": "A TeX typesetting package, not a DAW."
+    },
+    {
+     "answer": "Gregorio",
+     "why": "Chant typesetting software, not a production app."
+    },
+    {
+     "answer": "Music Macro Language",
+     "why": "A text syntax, not a DAW or app."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

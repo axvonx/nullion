@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of server-style services like nginx and cron, so kernel threads and macOS GUI/helper processes feel out of place."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants userspace d-suffixed daemons including udev and init, so kernel threads, ReportMemoryException and GUI apps don't fit."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the textbook sense of a userspace, terminal-detached process with a d suffix; objects to kernel threads, non-d names and supervision suites."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as a service seen in a task manager or on a home server; kernel internals threads and desktop helpers don't count."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "ktimers",
+   "objection": "Kernel thread, not a daemon process (systems engineer, CS student, hobbyist, web developer)."
+  },
+  {
+   "answer": "krfcommd",
+   "objection": "Kernel Bluetooth thread, not a userspace daemon (CS student, systems engineer)."
+  },
+  {
+   "answer": "ReportMemoryException",
+   "objection": "A macOS crash-reporting helper with no d suffix, not a service daemon (CS student, systems engineer)."
+  },
+  {
+   "answer": "WindowServer",
+   "objection": "A macOS GUI compositor with no d suffix, not a classic daemon (CS student, web developer)."
+  },
+  {
+   "answer": "runit",
+   "objection": "A supervision suite or init scheme, not a daemon itself (CS student, hobbyist, web developer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'Unix daemon' as a classic userspace d-suffixed service, but the scope and bank also include kernel threads, macOS helpers and supervisors, which the CS student objected to strongly and the others mildly.",
+ "reword": "Name a Unix daemon (a background service program, like sshd or cron)",
+ "sourcing": "curated",
+ "sourcing_why": "Daemons are real and named in man pages and service lists, but no single registry defines the set, so they must be assembled from the FreeBSD tree, Linux distros, macOS and curated lists.",
+ "structure": "fine"
+}

@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "verilog",
+   "verdict": "scope-out",
+   "why": "Verilog is a hardware description language; an embedded engineer sensibly counts it as a language, yet the scope has no HDL line. SystemVerilog is in the bank, so the omission is inconsistent and feels unfair."
+  },
+  {
+   "guess": "html",
+   "verdict": "fair",
+   "why": "HTML is markup, not a programming language; the scope excludes it and few sensible readings of 'programming language' include it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Mainstream general-purpose languages fit the scope; the objections to CSS and XPath show a slightly narrower sense that excludes style and query languages."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Counts hardware description languages like Verilog as programming languages, which the scope does not list."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Wide view including historical and paradigm-defining languages matches the scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes markup-ish languages such as HTML, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Cascading Style Sheets",
+   "objection": "Web developer, systems engineer and CS student all say CSS is a styling language, not a programming language."
+  },
+  {
+   "answer": "XPath",
+   "objection": "Web developer reading (general-purpose only): a query/selector language, not a programming language."
+  },
+  {
+   "answer": "SQL",
+   "objection": "Narrower reading (general-purpose, Turing-complete): a query language; the scope itself says SQL is out, yet the bank holds it."
+  },
+  {
+   "answer": "Svelte",
+   "objection": "Web developer and CS student: a UI framework/compiler, not a language; the scope excludes frameworks."
+  },
+  {
+   "answer": "Metaobject Protocol",
+   "objection": "All four readers: a design concept, not a named language."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split on whether markup, style, query and hardware description languages count; the bank mixes CSS, SQL and XPath in while rejecting HTML, and the scope has no HDL line, so Verilog is turned away.",
+ "reword": "Name a programming language (general-purpose, not markup or hardware design)",
+ "sourcing": "curated",
+ "sourcing_why": "Languages are real and named, but the list has to be assembled from many Wikipedia categories and lists, with no single authoritative registry.",
+ "structure": "fine"
+}

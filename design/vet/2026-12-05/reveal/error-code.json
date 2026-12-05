@@ -1,0 +1,117 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "trellis-coded modulation",
+     "why": "That's a modulation scheme, not a checksum or hash-like thing."
+    },
+    {
+     "answer": "Berger code",
+     "why": "It's an obscure coding-theory code, nowhere near a checksum I'd use."
+    },
+    {
+     "answer": "Hagelbarger code",
+     "why": "It's an old formal coding-theory code, not a checksum or hash."
+    },
+    {
+     "answer": "Nordstrom-Robinson code",
+     "why": "It's a purely theoretical code, not a checksum."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "ISBN check digit",
+     "why": "It's for catching typos in identifiers, not bit errors in memory, storage, or communications."
+    },
+    {
+     "answer": "Luhn algorithm",
+     "why": "It validates card numbers typed by humans, not bit errors in hardware."
+    },
+    {
+     "answer": "Damm algorithm",
+     "why": "It's a check-digit scheme for human-entered numbers, not for bit errors."
+    },
+    {
+     "answer": "Verhoeff algorithm",
+     "why": "It's a decimal check-digit scheme, not a hardware or communications code."
+    },
+    {
+     "answer": "modulus 11",
+     "why": "It's a check-digit scheme for identifiers, not for bit errors."
+    },
+    {
+     "answer": "locally testable code",
+     "why": "It's a theoretical complexity concept, not a practical hardware code."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Adler-32",
+     "why": "It's a checksum, not a formal code from a coding-theory course."
+    },
+    {
+     "answer": "cksum",
+     "why": "It's a Unix utility, not a formal code."
+    },
+    {
+     "answer": "SYSV checksum",
+     "why": "It's a simple checksum algorithm, not a formal code."
+    },
+    {
+     "answer": "BSD checksum",
+     "why": "It's a simple checksum algorithm, not a coding-theory code."
+    },
+    {
+     "answer": "Luhn algorithm",
+     "why": "It's a check-digit algorithm, not a coding-theory code."
+    },
+    {
+     "answer": "Damm algorithm",
+     "why": "It's a check-digit algorithm, not a formal code."
+    },
+    {
+     "answer": "Verhoeff algorithm",
+     "why": "It's a check-digit algorithm, not a formal code."
+    },
+    {
+     "answer": "ISBN check digit",
+     "why": "It's an identifier check digit, not a formal code."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Delsarte–Goethals code",
+     "why": "I don't see it as something that checks or fixes data errors in everyday things."
+    },
+    {
+     "answer": "locally testable code",
+     "why": "It sounds like abstract math, not a data-checking tool I know."
+    },
+    {
+     "answer": "trellis-coded modulation",
+     "why": "That sounds like a signal modulation method, not an error checker."
+    },
+    {
+     "answer": "permutation code",
+     "why": "It sounds like abstract math, not something that fixes data errors."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

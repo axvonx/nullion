@@ -1,0 +1,108 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "regex",
+   "verdict": "scope-out",
+   "why": "Players widely think of regex as parsing text, but the scope excludes regex matching because it builds no parse tree."
+  },
+  {
+   "guess": "DOM parsing",
+   "verdict": "fair",
+   "why": "It is an API or model for reading XML/HTML, not a parsing algorithm."
+  },
+  {
+   "guess": "SAX",
+   "verdict": "fair",
+   "why": "It is an event-driven API style for XML, not a named grammar parsing algorithm."
+  },
+  {
+   "guess": "JSON.parse",
+   "verdict": "fair",
+   "why": "It is a function, which the scope lists as an API."
+  },
+  {
+   "guess": "LR",
+   "verdict": "bank-gap",
+   "why": "The scope names LR as the algorithm and the bank holds 'LR parser', but the matcher rejected the bare 'LR'. This is an alias gap."
+  },
+  {
+   "guess": "state machine",
+   "verdict": "fair",
+   "why": "It is a generic computation model, not a named parsing algorithm."
+  },
+  {
+   "guess": "yacc",
+   "verdict": "scope-out",
+   "why": "It is a parser generator. A systems engineer sensibly names it, but the scope says tools never count."
+  },
+  {
+   "guess": "LR(1)",
+   "verdict": "bank-gap",
+   "why": "The scope lists LR(1) as an example and the bank has 'canonical LR(1) parsing' and 'LR(k) parsing', but the matcher rejected this alias."
+  },
+  {
+   "guess": "shift-reduce",
+   "verdict": "scope-out",
+   "why": "A student reasonably types it as a bottom-up parsing method, but the scope treats it as a technique family and excludes it."
+  },
+  {
+   "guess": "JSON",
+   "verdict": "fair",
+   "why": "It is a data format, not an algorithm."
+  },
+  {
+   "guess": "XML parser",
+   "verdict": "fair",
+   "why": "It is a format-specific tool, not a named algorithm."
+  },
+  {
+   "guess": "string splitting",
+   "verdict": "fair",
+   "why": "It is a basic string operation, not a parsing algorithm."
+  },
+  {
+   "guess": "lexer",
+   "verdict": "fair",
+   "why": "Lexing is a separate stage and builds no parse tree. It is not an algorithm name."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes data-format parsers, APIs and regex, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Formal-language focus matches, but they also include tools (yacc) and state machines."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Context-free parsing algorithms from a compilers course. Only the shift-reduce family name falls outside the scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats it as anything that reads text or files (regex, JSON, lexer)."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "augmented transition network parsing",
+   "objection": "Web, systems and student readers all call it a natural-language formalism, not a parser for programming languages or protocols."
+  },
+  {
+   "answer": "tail recursive parser",
+   "objection": "The student reading takes it as an implementation style, not a named parsing algorithm."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players commonly offer tools (yacc), regex and the shift-reduce family, which the scope rejects, and the prompt does not say it means grammar-based algorithms.",
+ "reword": "Name a grammar-based parsing algorithm (not a tool or library)",
+ "sourcing": "curated",
+ "sourcing_why": "Parsing algorithms are real and named, but the list has to be gathered from Wikipedia categories, textbooks and parser library sources; no single registry defines it.",
+ "structure": "fine"
+}

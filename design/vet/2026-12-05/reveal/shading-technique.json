@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Charlie sheen",
+     "why": "An actor's name, not a shading technique."
+    },
+    {
+     "answer": "Irregular z-buffer",
+     "why": "A visibility/hidden-surface data structure, not shading."
+    },
+    {
+     "answer": "visibility buffer",
+     "why": "A rendering data layout for visibility, not a shading model."
+    },
+    {
+     "answer": "ray tracing",
+     "why": "A rendering method for visibility and light transport, not a shading technique like Phong."
+    },
+    {
+     "answer": "beam tracing",
+     "why": "Obscure geometric visibility/propagation method, not shading."
+    },
+    {
+     "answer": "cone tracing",
+     "why": "A ray-casting variant, not a shading technique."
+    },
+    {
+     "answer": "Metropolis light transport",
+     "why": "A sampling algorithm for light transport, not shading."
+    },
+    {
+     "answer": "thin-film interference",
+     "why": "A physical optics phenomenon, not a shading technique."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Charlie sheen",
+     "why": "An actor, not a shading technique."
+    },
+    {
+     "answer": "Irregular z-buffer",
+     "why": "A hidden-surface/shadow algorithm structure, not an interpolation shading model."
+    },
+    {
+     "answer": "thin-film interference",
+     "why": "A physical optics effect, not a GPU shading algorithm."
+    },
+    {
+     "answer": "visibility buffer",
+     "why": "A buffer layout for visibility, not a shading model."
+    },
+    {
+     "answer": "beam tracing",
+     "why": "A geometric propagation method, not GPU rasterization shading."
+    },
+    {
+     "answer": "Metropolis light transport",
+     "why": "An offline Monte Carlo sampling method, not rasterization shading."
+    },
+    {
+     "answer": "bidirectional path tracing",
+     "why": "An offline path-tracing algorithm, not rasterization shading."
+    },
+    {
+     "answer": "neural shading",
+     "why": "A machine-learning approach rather than classic interpolation shading."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Charlie sheen",
+     "why": "An actor, not a graphics topic."
+    },
+    {
+     "answer": "Irregular z-buffer",
+     "why": "A visibility algorithm, not a local illumination shading model."
+    },
+    {
+     "answer": "visibility buffer",
+     "why": "A buffer layout for deferred rendering, not a shading model."
+    },
+    {
+     "answer": "variable rate shading",
+     "why": "A hardware performance feature, not a polygon shading model."
+    },
+    {
+     "answer": "Metropolis light transport",
+     "why": "A global illumination sampling method, not local shading."
+    },
+    {
+     "answer": "ReSTIR",
+     "why": "A resampling technique for sampling lights, not a textbook shading model."
+    },
+    {
+     "answer": "thin-film interference",
+     "why": "A physical phenomenon, not a polygon shading model."
+    },
+    {
+     "answer": "shadow volume",
+     "why": "A shadow-determination technique, not a shading model."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Charlie sheen",
+     "why": "An actor, nothing to do with graphics settings."
+    },
+    {
+     "answer": "Irregular z-buffer",
+     "why": "Never seen in a graphics menu, an internal technical structure."
+    },
+    {
+     "answer": "Kulla-Conty",
+     "why": "A BRDF energy-compensation term, not a visible setting or effect."
+    },
+    {
+     "answer": "Lommel-Seeliger",
+     "why": "A scattering law from planetary astronomy, not a game effect."
+    },
+    {
+     "answer": "Hapke",
+     "why": "A planetary surface reflectance model, not a game effect."
+    },
+    {
+     "answer": "He-Torrance-Sillion-Greenberg",
+     "why": "An academic reflectance model, not a game effect."
+    },
+    {
+     "answer": "visibility buffer",
+     "why": "An internal engine data structure, not a visual effect."
+    },
+    {
+     "answer": "Lafortune",
+     "why": "An academic BRDF model, not a visible game effect."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

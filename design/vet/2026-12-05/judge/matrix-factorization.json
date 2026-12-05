@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "LU",
+   "verdict": "bank-gap",
+   "why": "The scope names \"LU\" as an accepted abbreviation and the bank holds LU decomposition, so the matcher is missing the alias."
+  },
+  {
+   "guess": "QR",
+   "verdict": "bank-gap",
+   "why": "The scope names \"QR\" as an accepted abbreviation and the bank holds QR decomposition, so the matcher is missing the alias."
+  },
+  {
+   "guess": "PCA",
+   "verdict": "scope-out",
+   "why": "The ML/recommender reading makes PCA a natural guess, but the scope excludes it as a method that uses SVD rather than a factorization. Players will feel cheated."
+  },
+  {
+   "guess": "eigen",
+   "verdict": "fair",
+   "why": "A bare fragment that is ambiguous with the Eigen library, which is out of scope. The full term eigendecomposition scores."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Reads it as ML or recommender territory and includes PCA, which the scope excludes as a method."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to LAPACK-style numerical decompositions. Would object to Funk SVD, BiasSVD, SVD++, Bayesian probabilistic matrix factorization, probabilistic matrix factorization, alternating least squares, HALS and Birkhoff factorization."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits it to standard textbook decompositions. Would object to Funk SVD, BiasSVD, SVD++, Bayesian probabilistic matrix factorization, alternating least squares, HALS, Birkhoff factorization and Hessenberg reduction."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Takes the broad sense and types well-known names. Their reveal objections are mostly about obscurity, plus a few sound ones: reductions, canonical forms, ALS and dynamic mode decomposition are not factorizations."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "alternating least squares",
+   "objection": "All four readers call it an optimization method for fitting factors, not a factorization."
+  },
+  {
+   "answer": "hierarchical alternating least squares (HALS)",
+   "objection": "An algorithm for computing NMF, not a decomposition (web developer, systems engineer, CS student)."
+  },
+  {
+   "answer": "Funk SVD",
+   "objection": "A Netflix Prize recommender algorithm, not a numerical or textbook decomposition (systems engineer, CS student)."
+  },
+  {
+   "answer": "Birkhoff factorization",
+   "objection": "A loop-group factorization, not a numerical linear algebra decomposition (systems engineer, CS student, gamer)."
+  },
+  {
+   "answer": "Hessenberg reduction",
+   "objection": "A reduction procedure or form, not a factorization (web developer, CS student, gamer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read it as classic numerical decompositions or as ML methods like PCA, but the bank mixes in recommender models, reduction procedures and algorithms like ALS, while PCA is excluded and the LU and QR abbreviations are not matched.",
+ "reword": "Name a matrix factorization or decomposition (a named way to write a matrix as a product of simpler matrices)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named decompositions, but they must be assembled from textbooks, Wikipedia's matrix decomposition category and ML literature.",
+ "structure": "fine"
+}

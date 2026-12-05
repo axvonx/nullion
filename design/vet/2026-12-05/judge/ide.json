@@ -1,0 +1,49 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "keil",
+   "verdict": "bank-gap",
+   "why": "Keil µVision is in the bank and Keil is the common short name for it (Keil is the vendor, µVision the IDE); the matcher should alias 'keil' to Keil µVision."
+  },
+  {
+   "guess": "unity",
+   "verdict": "scope-out",
+   "why": "A hobbyist sensibly reads Unity as a place where people make games and write code; the scope excludes game engine editors, so the player feels cheated."
+  },
+  {
+   "guess": "notepad++",
+   "verdict": "scope-out",
+   "why": "Many loosely call Notepad++ an IDE-ish code editor, but the scope excludes plain text editors, so a sensible reading is turned away."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes code editors loosely called IDEs and focuses on modern popular tools; the scope excludes plain editors, but the bank itself holds only real IDEs."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Vendor toolchain IDEs and general ones are inside the scope (Keil, STM32CubeIDE, Eclipse)."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Classic editor+compiler+debugger bundle is the scope's definition."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Pulls in game engine editors and general code editors (Unity, Notepad++), which the scope excludes."
+  }
+ ],
+ "surprises": [],
+ "clarity": 2,
+ "issue": "Players sensibly widen 'IDE' to include popular code editors and game engine editors, and their guesses (Unity, Notepad++) are turned away, while 'Keil' is rejected because the matcher lacks the short alias.",
+ "reword": "Name an IDE (a full code editor/compiler/debugger suite, not a plain text editor or game engine)",
+ "sourcing": "curated",
+ "sourcing_why": "Real, named IDEs exist across many eras and vendors but have no single authoritative registry; they must be assembled from many places.",
+ "structure": "fine"
+}

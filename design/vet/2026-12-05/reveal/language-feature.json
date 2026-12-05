@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "preprocessor macro",
+     "why": "C-style preprocessing isn't something JS, Python or TypeScript have; it's not a feature of my languages."
+    },
+    {
+     "answer": "function-like macro",
+     "why": "C preprocessor concept, not something in JS/Python/TS."
+    },
+    {
+     "answer": "derive macro",
+     "why": "Rust-specific compile-time feature, outside my languages."
+    },
+    {
+     "answer": "attribute macro",
+     "why": "Rust-specific; not part of everyday web languages."
+    },
+    {
+     "answer": "destructor",
+     "why": "C++-style manual lifetime concept; JS/Python devs don't write destructors."
+    },
+    {
+     "answer": "pointers",
+     "why": "JS, Python and TS don't expose pointers; that's a low-level thing."
+    },
+    {
+     "answer": "goto",
+     "why": "Not available in JS/Python/TS, so it isn't a feature I'd think of."
+    },
+    {
+     "answer": "concept-based polymorphism",
+     "why": "C++20 concepts aren't something my languages have."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "list comprehension",
+     "why": "A Python-style high-level convenience, not a low-level language mechanism."
+    },
+    {
+     "answer": "dictionary comprehension",
+     "why": "High-level scripting sugar, not relevant to C, C++ or Rust."
+    },
+    {
+     "answer": "set comprehension",
+     "why": "High-level scripting sugar, not relevant to low-level languages."
+    },
+    {
+     "answer": "decorators",
+     "why": "A Python/TypeScript feature, not a C/C++/Rust mechanism."
+    },
+    {
+     "answer": "string interpolation",
+     "why": "Scripting-language convenience, not low-level."
+    },
+    {
+     "answer": "async await",
+     "why": "Web-dev style concurrency sugar; not what I think of as low-level mechanism."
+    },
+    {
+     "answer": "algebraic effects",
+     "why": "Research-language/functional concept, not a C/C++/Rust feature."
+    },
+    {
+     "answer": "delimited continuations",
+     "why": "Functional-language theory concept, not low-level."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "preprocessor macro",
+     "why": "A C tooling detail rather than a general theory or intro-course concept."
+    },
+    {
+     "answer": "function-like macro",
+     "why": "Implementation detail of C preprocessing, not a paradigm-level concept."
+    },
+    {
+     "answer": "derive macro",
+     "why": "Rust-specific tooling, not a general concept from theory courses."
+    },
+    {
+     "answer": "attribute macro",
+     "why": "Rust-specific syntax feature, not a general concept."
+    },
+    {
+     "answer": "concept-based polymorphism",
+     "why": "C++20-specific mechanism rather than a general theory concept."
+    },
+    {
+     "answer": "decorators",
+     "why": "Language-specific syntax sugar, not a textbook concept."
+    },
+    {
+     "answer": "async await",
+     "why": "Specific syntax from particular languages, not a paradigm-level concept."
+    },
+    {
+     "answer": "generator-based coroutine",
+     "why": "Overly specific implementation variant of coroutines."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "delimited continuations",
+     "why": "Not a basic thing code has; far too theoretical."
+    },
+    {
+     "answer": "algebraic effects",
+     "why": "Not basic; esoteric theory."
+    },
+    {
+     "answer": "macro hygiene",
+     "why": "Not a simple thing code has; an expert-level concept."
+    },
+    {
+     "answer": "concept-based polymorphism",
+     "why": "Not basic code stuff; advanced C++ jargon."
+    },
+    {
+     "answer": "derive macro",
+     "why": "Not basic; Rust-specific advanced feature."
+    },
+    {
+     "answer": "attribute macro",
+     "why": "Not basic; advanced Rust jargon."
+    },
+    {
+     "answer": "multiple dispatch",
+     "why": "Not a simple familiar term; advanced concept."
+    },
+    {
+     "answer": "set comprehension",
+     "why": "Not basic; niche beyond simple list or loop concepts."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

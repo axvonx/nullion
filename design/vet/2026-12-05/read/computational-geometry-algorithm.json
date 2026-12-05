@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a computational geometry algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it asks for any well-known algorithm dealing with points, shapes or maps, so they widen it to things like collision detection, hit testing and map distance, and name whatever geometry-ish thing they have met.",
+   "answers": [
+    "convex hull",
+    "Voronoi diagram",
+    "Delaunay triangulation",
+    "quadtree",
+    "point in polygon",
+    "haversine"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They take it as graphics and geometry algorithms used in rendering, CAD or physical layout, and narrow it to line and polygon operations and spatial indexing they have seen in practice.",
+   "answers": [
+    "Bresenham",
+    "convex hull",
+    "line intersection",
+    "bounding box",
+    "k-d tree",
+    "Graham scan"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They read it literally as the textbook field of computational geometry (CLRS and de Berg) and name the classic named algorithms.",
+   "answers": [
+    "Graham scan",
+    "Jarvis march",
+    "Delaunay triangulation",
+    "Voronoi diagram",
+    "sweep line",
+    "Bentley-Ottmann"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They are unsure what computational geometry covers, so they widen it to anything geometric in games and graphics, such as collision, pathfinding and ray tracing, and give the few terms they have heard.",
+   "answers": [
+    "ray tracing",
+    "A*",
+    "collision detection",
+    "convex hull",
+    "raycasting",
+    "Voronoi"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: any geometry-related algorithm in graphics or games, e.g. ray tracing, rasterization, Bresenham line drawing, z-buffer, A*",
+  "Wider: spatial data structures and indexes such as quadtree, k-d tree, R-tree, BSP tree, BVH",
+  "Wider: numerical or geodesic geometry such as haversine, Vincenty, Kabsch, or Gram-Schmidt",
+  "Narrower: a specific problem class such as convex hull algorithms only",
+  "Narrower: classic named algorithms from the computational geometry textbooks (CLRS, de Berg), excluding graphics rendering",
+  "Different sense of 'geometry': computer-aided design and solid modelling, mesh processing, e.g. marching cubes, Catmull-Clark subdivision",
+  "Machine learning or computer vision geometry, such as RANSAC, Hough transform, ICP, k-means"
+ ]
+}

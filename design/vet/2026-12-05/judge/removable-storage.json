@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "USB flash drive",
+   "verdict": "scope-out",
+   "why": "A USB stick is plainly removable storage and the prompt says 'removable storage format', but the scope excludes flash media and the Accepts line only says so after two misses."
+  },
+  {
+   "guess": "SD card",
+   "verdict": "scope-out",
+   "why": "An SD card is a removable storage format under a natural reading, but the scope excludes memory chip and flash media."
+  },
+  {
+   "guess": "CompactFlash",
+   "verdict": "scope-out",
+   "why": "A removable card standard that fits the prompt's wording, but flash cards are excluded by the scope."
+  },
+  {
+   "guess": "eMMC",
+   "verdict": "fair",
+   "why": "eMMC is soldered embedded flash and is not removable, so it is outside every sensible reading."
+  },
+  {
+   "guess": "magnetic tape",
+   "verdict": "scope-out",
+   "why": "Tape cartridges are removable media and the prompt says 'removable storage', but the scope excludes tape (the Accepts line does not name it)."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any pluggable media including USB drives and SD cards, which the scope excludes; the bank's discs fit them."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes flash cards (SD, CompactFlash) as removable media, which the scope excludes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "The textbook taxonomy of removable media includes USB flash drives and magnetic tape, both excluded."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes cards and cartridges (SD card), which the scope excludes; discs and UMD fit."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Flexplay",
+   "objection": "Developer, engineer and student readers all see a self-expiring disposable DVD gimmick as a distribution scheme, not a storage format."
+  },
+  {
+   "answer": "IBM Extended Density Format",
+   "objection": "All four readers see a low-level floppy track layout rather than a medium."
+  },
+  {
+   "answer": "DVD-VR",
+   "objection": "All four readers see a recording mode or logical format on DVD, not a physical medium."
+  },
+  {
+   "answer": "CD-ROM XA",
+   "objection": "All four readers see a sector or data-mode extension of CD-ROM, not a distinct medium."
+  },
+  {
+   "answer": "Distribution Media Format",
+   "objection": "Developer, engineer, student and gamer readers see a packaging or content concept rather than a plug-in medium."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt's 'removable storage' invites USB sticks, SD cards and tape, which are rejected, and the bank also includes layout and mode entries that players do not see as media.",
+ "reword": "Name a disc-based or removable disk storage medium (CD, floppy, Zip; not flash cards or tape)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from several wiki categories on optical, floppy and cartridge disks, with no single registry.",
+ "structure": "fine"
+}

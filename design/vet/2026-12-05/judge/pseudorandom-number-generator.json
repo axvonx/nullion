@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Math.random",
+   "verdict": "scope-out",
+   "why": "A function call, explicitly out; web devs and gamers sensibly read 'pseudorandom number generator' as including it, though its engine (xorshift128+) is in the bank."
+  },
+  {
+   "guess": "crypto.getRandomValues",
+   "verdict": "scope-out",
+   "why": "An API call that exposes a CSPRNG; a developer sensibly offers it, but the spec excludes calls and the underlying generator is the answer."
+  },
+  {
+   "guess": "/dev/urandom",
+   "verdict": "scope-out",
+   "why": "An OS interface; engineers and hobbyists sensibly read it as a random source, but the scope excludes OS devices. It is not itself a design."
+  },
+  {
+   "guess": "RNG",
+   "verdict": "fair",
+   "why": "A generic term for the category, not a named generator."
+  },
+  {
+   "guess": "random.org",
+   "verdict": "fair",
+   "why": "A true random service based on atmospheric noise, not pseudorandom."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes library functions like Math.random alongside algorithms, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes OS devices like /dev/urandom and kernel interfaces, which the scope excludes, though LFSR and ChaCha20 fit."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds to classic Knuth-style algorithm families; would object to Salsa20, ChaCha20, ChaCha12, RC4 (stream ciphers), Yarrow, Fortuna, CTR_DRBG (CSPRNG designs/standards), and modern Romu."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats anything called an RNG as an answer, including functions, devices and online services, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Salsa20",
+   "objection": "Stream cipher, not a PRNG, to the student, developer and gamer readings."
+  },
+  {
+   "answer": "CTR_DRBG",
+   "objection": "A NIST standard, not a classic textbook generator, to the CS student reading."
+  },
+  {
+   "answer": "Fortuna",
+   "objection": "An entropy-pool CSPRNG design, not a PRNG algorithm, to the student and developer readings."
+  },
+  {
+   "answer": "Micali-Schnorr generator",
+   "objection": "A purely theoretical construction, not a practical or implemented generator, to the developer, engineer and gamer readings."
+  },
+  {
+   "answer": "Borosh-Niederreiter generator",
+   "objection": "A multiplier choice for an LCG, not a distinct generator, to the engineer and gamer readings."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players sensibly offer Math.random, crypto.getRandomValues and /dev/urandom, which the scope rejects as calls or OS interfaces, and the reveal bothers several readers with cipher-based and theoretical entries.",
+ "reword": "Name a pseudorandom number generator algorithm (not a function or device)",
+ "sourcing": "curated",
+ "sourcing_why": "Real named generators are spread across Wikipedia categories, GSL, Boost, Random123 and Commons RNG, so someone must assemble them; there is no single registry.",
+ "structure": "fine"
+}

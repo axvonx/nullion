@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a cryptographic hash function",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any well-known hash algorithm used for security or integrity, such as what they see in passwords, checksums and git; they would happily accept broken ones like MD5 and don't worry about the strict 'cryptographic' definition.",
+   "answers": [
+    "SHA-256",
+    "MD5",
+    "bcrypt",
+    "SHA-1",
+    "SHA-512",
+    "argon2"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a hash primitive used in firmware signing, secure boot, integrity checks and crypto accelerators, so they lean toward standard SHA family and fast hashes, and widen to include HMAC and CRC-like checks only grudgingly.",
+   "answers": [
+    "SHA-256",
+    "SHA-1",
+    "MD5",
+    "SHA-512",
+    "SHA-3",
+    "BLAKE2"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a hash function that meets the formal cryptographic properties (preimage, second-preimage and collision resistance), so they pick the canonical textbook examples and may separate secure from broken ones.",
+   "answers": [
+    "SHA-256",
+    "SHA-3",
+    "MD5",
+    "SHA-1",
+    "SHA-512",
+    "RIPEMD-160"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a hash algorithm they have seen in download checksums, password leaks, or crypto mining; they widen it to anything hash-flavoured and are unsure about the formal definition.",
+   "answers": [
+    "MD5",
+    "SHA-256",
+    "SHA-1",
+    "bcrypt",
+    "SHA-512",
+    "CRC32"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a password-hashing or key-derivation function specifically (bcrypt, scrypt, Argon2, PBKDF2).",
+  "Name a hash function used in blockchain or cryptocurrency (SHA-256, Scrypt, Ethash, Keccak-256).",
+  "Name any hash function at all, including non-cryptographic ones (CRC32, MurmurHash, xxHash, FNV, CityHash).",
+  "Name a currently secure hash function, excluding broken ones like MD5 and SHA-1.",
+  "Name a hash algorithm family or standard (SHA-2, SHA-3) rather than a specific variant like SHA-256.",
+  "Name a message authentication code or keyed hash (HMAC, Poly1305, SipHash).",
+  "Name a hash function by NIST/FIPS standardization (SHA-1, SHA-2, SHA-3)."
+ ]
+}

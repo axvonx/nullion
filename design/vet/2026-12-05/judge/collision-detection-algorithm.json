@@ -1,0 +1,100 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "AABB",
+   "verdict": "fair",
+   "why": "A bare AABB is a bounding shape or single overlap test, not a named method; scope rules it out and the player named a shape rather than an algorithm."
+  },
+  {
+   "guess": "bounding box",
+   "verdict": "fair",
+   "why": "A bare shape, not a method; 'AABB tree' or 'BVH' would be the method."
+  },
+  {
+   "guess": "circle collision",
+   "verdict": "fair",
+   "why": "A single overlap test between two circles, not a named algorithm."
+  },
+  {
+   "guess": "CSMA/CD",
+   "verdict": "scope-out",
+   "why": "A sensible reading of 'collision detection' is Ethernet CSMA/CD, literally named collision detection, but the scope rules out networking."
+  },
+  {
+   "guess": "CSMA/CA",
+   "verdict": "fair",
+   "why": "It is collision avoidance, not detection, and a networking protocol outside the scope."
+  },
+  {
+   "guess": "hitbox",
+   "verdict": "fair",
+   "why": "A bounding shape, not a method."
+  },
+  {
+   "guess": "raycasting",
+   "verdict": "scope-out",
+   "why": "Gamers reasonably use raycasting for hit detection in games, but ray queries are excluded by the scope."
+  },
+  {
+   "guess": "pixel perfect collision",
+   "verdict": "bank-gap",
+   "why": "A named, widely used game technique for testing overlap via pixel masks that the scope's 'any named method' covers, but the bank lacks it."
+  },
+  {
+   "guess": "bounding sphere",
+   "verdict": "fair",
+   "why": "A bare bounding shape, not a method; a sphere tree would be the method."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Holds the game and graphics sense, so objects to computational geometry and simulation neighbor-search entries: Bentley–Ottmann, Shamos–Hoey, Verlet list, cell list, interval tree."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "different",
+   "note": "First instinct is CSMA/CD networking, then widens to the physics sense; the prompt invites the network reading."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the textbook broad/narrow phase set, so objects to Bentley–Ottmann, Shamos–Hoey, Verlet list, cell list, interval tree."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds the game hit-detection sense with shapes such as hitboxes, so objects to Bentley–Ottmann, Shamos–Hoey, Verlet list."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Bentley–Ottmann",
+   "objection": "A line-segment crossing sweep from computational geometry, not object-versus-object collision (web developer, CS student, gamer, systems engineer)."
+  },
+  {
+   "answer": "Shamos–Hoey",
+   "objection": "Tests whether any line segments intersect, which is not a collision method between objects (all four readers)."
+  },
+  {
+   "answer": "Verlet list",
+   "objection": "A molecular dynamics neighbor list, not a collision detection algorithm (web developer, CS student, gamer)."
+  },
+  {
+   "answer": "cell list",
+   "objection": "A particle-simulation neighbor-search structure, not a textbook or game collision method (web developer, CS student)."
+  },
+  {
+   "answer": "interval tree",
+   "objection": "A general range-query data structure, not specifically collision detection (web developer, systems engineer, CS student)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bare phrase invites CSMA/CD and hitbox or raycast guesses, and the bank includes computational-geometry and neighbor-list entries (Bentley–Ottmann, Shamos–Hoey, Verlet list, cell list, interval tree) that most readers do not consider collision detection.",
+ "reword": "Name a geometric collision detection algorithm (broad-phase or narrow-phase, as in physics engines)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named methods, but they must be assembled from papers, physics engine code and wikis, with no authoritative registry.",
+ "structure": "fine"
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a filesystem",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a file system type, like what a disk or OS uses, with a bias toward common ones from everyday dev work (Windows, Mac, Linux, Docker, cloud storage).",
+   "answers": [
+    "NTFS",
+    "ext4",
+    "FAT32",
+    "APFS",
+    "S3",
+    "NFS"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a filesystem implementation, including on-disk formats and kernel-level ones, and would widen to flash, network and special-purpose filesystems as well as the mainstream ones.",
+   "answers": [
+    "ext4",
+    "XFS",
+    "Btrfs",
+    "ZFS",
+    "F2FS",
+    "squashfs"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a file system covered in OS courses and textbooks, such as on-disk, Unix, or distributed filesystems, leaning toward classic and academically notable ones.",
+   "answers": [
+    "ext4",
+    "FAT32",
+    "NTFS",
+    "ZFS",
+    "UFS",
+    "HDFS"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a disk format they have met when formatting drives, USB sticks, SD cards or consoles, narrowing to consumer formats.",
+   "answers": [
+    "NTFS",
+    "FAT32",
+    "exFAT",
+    "APFS",
+    "ext4",
+    "HFS+"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a filesystem only in the sense of an OS-level disk format, excluding virtual or pseudo filesystems like procfs, tmpfs, sysfs",
+  "Name a distributed or network filesystem (NFS, HDFS, Ceph, GlusterFS, SMB)",
+  "Name a Linux filesystem specifically (ext4, Btrfs, XFS)",
+  "Name a filesystem in the wider sense including object stores, cloud storage and FUSE-based ones (S3, Google Drive, sshfs)",
+  "Name a filesystem from history or legacy systems (FAT12, HFS, ODS-5, ProDOS, Amiga FFS)",
+  "Name a filesystem by a literal reading: a directory layout or folder hierarchy (e.g. /etc, /home, FHS) rather than a disk format",
+  "Name a read-only or optical media filesystem (ISO 9660, UDF, squashfs)"
+ ]
+}

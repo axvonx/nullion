@@ -1,0 +1,100 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Unity",
+     "why": "Unity is a game engine; its DI container is a separate library, so the engine itself isn't a DI framework."
+    },
+    {
+     "answer": "Reflex",
+     "why": "Too generic a name; it isn't a recognized DI framework in mainstream ecosystems."
+    },
+    {
+     "answer": "rewire",
+     "why": "It's a module-mocking tool for tests, not a DI framework."
+    },
+    {
+     "answer": "Factory",
+     "why": "A generic pattern name, not a DI framework."
+    },
+    {
+     "answer": "injector",
+     "why": "A generic word, not a specific framework."
+    },
+    {
+     "answer": "Disco",
+     "why": "Not a recognizable DI framework."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Spring Framework",
+     "why": "A heavyweight Java enterprise framework, not native or low-level DI."
+    },
+    {
+     "answer": "Angular injector",
+     "why": "A front-end web framework feature, nothing to do with native code."
+    },
+    {
+     "answer": "Unity",
+     "why": "A game engine, not a DI tool."
+    },
+    {
+     "answer": "Factory",
+     "why": "A design pattern, not a DI framework."
+    },
+    {
+     "answer": "injector",
+     "why": "A generic word, not a framework."
+    },
+    {
+     "answer": "Pimple",
+     "why": "A PHP container, a tiny service container rather than a full DI framework."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Unity",
+     "why": "A game engine, not an IoC/DI framework."
+    },
+    {
+     "answer": "rewire",
+     "why": "A testing monkey-patching tool, not IoC."
+    },
+    {
+     "answer": "Factory",
+     "why": "A design pattern, not an IoC framework."
+    },
+    {
+     "answer": "injector",
+     "why": "Generic term, not a specific framework."
+    },
+    {
+     "answer": "Pimple",
+     "why": "A simple service container, not a full IoC framework."
+    },
+    {
+     "answer": "Reflex",
+     "why": "Not an IoC framework I know of."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

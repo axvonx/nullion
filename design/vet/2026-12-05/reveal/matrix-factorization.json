@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Hessenberg reduction",
+     "why": "That's a reduction to a form, not a factorization into factors I'd name."
+    },
+    {
+     "answer": "tridiagonal reduction",
+     "why": "A procedure for reducing a matrix, not a named factorization."
+    },
+    {
+     "answer": "bidiagonal reduction",
+     "why": "A reduction step, not a factorization I'd call by name."
+    },
+    {
+     "answer": "Hessenberg-triangular reduction",
+     "why": "A reduction algorithm, not a factorization."
+    },
+    {
+     "answer": "alternating least squares",
+     "why": "An optimization algorithm for fitting factors, not a factorization itself."
+    },
+    {
+     "answer": "dynamic mode decomposition",
+     "why": "A fluid dynamics data-analysis method, not a classic matrix factorization."
+    },
+    {
+     "answer": "Weyr canonical form",
+     "why": "A canonical form, not a factorization."
+    },
+    {
+     "answer": "hierarchical alternating least squares (HALS)",
+     "why": "An algorithm for computing NMF, not a factorization itself."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Funk SVD",
+     "why": "A recommender-system algorithm, not a numerical library decomposition."
+    },
+    {
+     "answer": "BiasSVD",
+     "why": "A recommender-system variant, not a LAPACK-style decomposition."
+    },
+    {
+     "answer": "SVD++",
+     "why": "A collaborative filtering model, not a numerical solver decomposition."
+    },
+    {
+     "answer": "Bayesian probabilistic matrix factorization",
+     "why": "A machine-learning model, not a numerical linear algebra decomposition."
+    },
+    {
+     "answer": "probabilistic matrix factorization",
+     "why": "A machine-learning recommender method, not a solver decomposition."
+    },
+    {
+     "answer": "Birkhoff factorization",
+     "why": "Loop group factorization, not a numerical linear algebra decomposition."
+    },
+    {
+     "answer": "alternating least squares",
+     "why": "An iterative optimization method, not a decomposition."
+    },
+    {
+     "answer": "hierarchical alternating least squares (HALS)",
+     "why": "An NMF optimization algorithm, not a library decomposition."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Funk SVD",
+     "why": "A Netflix Prize recommender algorithm, not a textbook decomposition."
+    },
+    {
+     "answer": "BiasSVD",
+     "why": "A recommender-system variant, not a standard decomposition."
+    },
+    {
+     "answer": "SVD++",
+     "why": "A collaborative filtering model, not a named textbook decomposition."
+    },
+    {
+     "answer": "alternating least squares",
+     "why": "An optimization method, not a decomposition."
+    },
+    {
+     "answer": "hierarchical alternating least squares (HALS)",
+     "why": "An algorithm for computing NMF, not a decomposition."
+    },
+    {
+     "answer": "Birkhoff factorization",
+     "why": "Not a numerical linear algebra course decomposition."
+    },
+    {
+     "answer": "Hessenberg reduction",
+     "why": "A reduction procedure, not a decomposition."
+    },
+    {
+     "answer": "Bayesian probabilistic matrix factorization",
+     "why": "A probabilistic ML model, not a standard linear algebra decomposition."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Birkhoff factorization",
+     "why": "Never heard of it, and it sounds like abstract math, not a well-known one."
+    },
+    {
+     "answer": "Weyr canonical form",
+     "why": "A canonical form, not a well-known factorization."
+    },
+    {
+     "answer": "Hessenberg-triangular reduction",
+     "why": "Sounds like a procedure, not a well-known factorization."
+    },
+    {
+     "answer": "Bunch–Parlett factorization",
+     "why": "Far too niche to be a well-known one."
+    },
+    {
+     "answer": "Aasen factorization",
+     "why": "Far too niche to be a well-known one."
+    },
+    {
+     "answer": "alternating least squares",
+     "why": "Sounds like a method, not a factorization."
+    },
+    {
+     "answer": "dynamic mode decomposition",
+     "why": "Sounds like a physics or data technique, not a matrix factorization."
+    },
+    {
+     "answer": "Hessenberg reduction",
+     "why": "Sounds like a procedure, not a well-known factorization."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

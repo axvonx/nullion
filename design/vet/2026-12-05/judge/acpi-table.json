@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "SSDT-EC",
+   "verdict": "fair",
+   "why": "It is the name of an OpenCore patch file, not a signature. The table it produces has the signature SSDT, which the bank already accepts."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Vaguely knows ACPI and names real tables. All their guesses scored."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Takes 'table' to mean a header-bearing table with a 4-letter signature found via RSDP/XSDT. They would object to RSDP, FACS, MAT and PBT."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Takes 'table' to mean the core textbook description tables. They would object to RSDP, MSDM, SLIC, WPBT, UEFI, VFCT and HPET as pointers or vendor/other-spec tables."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Takes 'table' to mean the SSDT/DSDT-style tables seen in OpenCore and boot logs. They would object to UEFI, BOOT, MAT and PBT as not tables."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "MAT",
+   "objection": "Engineer: it has a 3-letter name and reads as the _MAT method, not a table with a signature."
+  },
+  {
+   "answer": "PBT",
+   "objection": "Engineer and gamer: a 3-letter name that they don't recognise as an ACPI table."
+  },
+  {
+   "answer": "RSDP",
+   "objection": "Engineer and student: a root pointer structure with an 8-character signature, not a system description table."
+  },
+  {
+   "answer": "FACS",
+   "objection": "Engineer: it has no standard description header or table signature and is reached only through the FADT."
+  },
+  {
+   "answer": "UEFI",
+   "objection": "Web developer, student and gamer: it reads as the firmware itself, not an ACPI table."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The scope counts pointers and headerless structures (RSDP, FACS) plus vendor and other-spec tables as tables, but players hold a narrower 'description table with a signature' sense. Some bank entries (MAT, PBT, UEFI) also look like non-tables.",
+ "reword": "Name an ACPI table (by its 4-letter signature, e.g. DSDT)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The ACPI spec and the ACPICA signature list define the table signatures, and the kernel and vendor docs register the extras.",
+ "structure": "fine"
+}

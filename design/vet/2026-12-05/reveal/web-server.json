@@ -1,0 +1,113 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "HTTP.sys",
+     "why": "It's a Windows kernel-mode driver, not a standalone web server I'd name."
+    },
+    {
+     "answer": "Google Web Server",
+     "why": "Proprietary and internal to Google; I can't run it, so it's not something I'd name."
+    },
+    {
+     "answer": "Mongoose",
+     "why": "It's an embeddable networking library, and the name is confusable with the MongoDB ODM."
+    },
+    {
+     "answer": "miniserve",
+     "why": "It's a file-serving CLI tool, not really a web server in the app sense."
+    },
+    {
+     "answer": "XSP",
+     "why": "Mono's ASP.NET host is dated and niche, so it's a stretch to call it a web server."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Google Web Server",
+     "why": "It's an internal proprietary frontend, not a general web server product."
+    },
+    {
+     "answer": "Gunicorn",
+     "why": "It's a Python WSGI app server, not a general HTTP server daemon."
+    },
+    {
+     "answer": "Puma",
+     "why": "It's a Ruby app server, not a general HTTP server daemon."
+    },
+    {
+     "answer": "Uvicorn",
+     "why": "It's a Python ASGI app server, not a general HTTP server daemon."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "HTTP.sys",
+     "why": "It's a Windows kernel driver, not a server program from textbooks."
+    },
+    {
+     "answer": "Warp",
+     "why": "It's a Haskell library, not a server program."
+    },
+    {
+     "answer": "Mongoose",
+     "why": "It's an embedded library, not a classic server."
+    },
+    {
+     "answer": "Cowboy",
+     "why": "It's an Erlang library, not a classic textbook server."
+    },
+    {
+     "answer": "miniserve",
+     "why": "It's a small file-sharing utility, not a classic HTTP server."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "HTTP.sys",
+     "why": "It's a Windows kernel component I can't install or run as a site host."
+    },
+    {
+     "answer": "Google Web Server",
+     "why": "I can't run it at home; it's only Google's internal server."
+    },
+    {
+     "answer": "Oracle HTTP Server",
+     "why": "It's enterprise software, not something I'd set up at home."
+    },
+    {
+     "answer": "IBM HTTP Server",
+     "why": "It's an enterprise product, not a home hosting tool."
+    },
+    {
+     "answer": "Oracle Web Listener",
+     "why": "It's an obscure enterprise product, not a home hosting tool."
+    },
+    {
+     "answer": "Gunicorn",
+     "why": "It's a developer app-server component that sits behind a proxy, not something a hobbyist installs to host a site."
+    },
+    {
+     "answer": "Uvicorn",
+     "why": "It's a developer app-server component, not a home hosting tool."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

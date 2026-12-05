@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Expects consumer models or brand lines; would object to Video Graphics Array, Monochrome Display Adapter, Cromemco Dazzler, MOS Technology VIC-II, virtio-gpu, PC Weasel 2000 and Adreno as not graphics cards."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes architectures, which the scope excludes, but also workstation and datacenter lines, which the scope includes. Typed only in-scope products."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Model or product line, including older and textbook names, which fits the scope. Their reveal objections are to VGA-style standards and virtual devices that the scope includes."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as a card you can buy and put in a PC; would object to Tesla, A100, H100, B200, Adreno, Mali and Video Graphics Array."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "RDNA",
+   "objection": "A microarchitecture, not a card. The scope excludes it, so it is a bank error that both the developer and the gamer noticed."
+  },
+  {
+   "answer": "PC Weasel 2000",
+   "objection": "A serial-console redirect card, not a GPU. It is a non-graphics accelerator that the scope excludes, and three readers objected."
+  },
+  {
+   "answer": "Video Graphics Array",
+   "objection": "Read as a display standard rather than a card or GPU model, by all four readers. The scope includes VGA as a historical adapter."
+  },
+  {
+   "answer": "A100",
+   "objection": "Datacenter accelerator, not a graphics card you could put in a gaming PC (gamer reading)."
+  },
+  {
+   "answer": "virtio-gpu",
+   "objection": "A paravirtual VM device, not a real card (developer and CS student readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt reads as a buyable gaming card, but the scope and bank also include datacenter parts, mobile GPUs, 1980s text adapters, VM devices, and (wrongly) RDNA and PC Weasel 2000, which bothers the gamer strongly.",
+ "reword": "Name a GPU or graphics card product line (any era or vendor, from VGA to datacenter)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named products, but they have to be assembled from wiki categories, kernel driver trees and MAME listings. No single registry defines them.",
+ "structure": "fine"
+}

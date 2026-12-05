@@ -1,0 +1,68 @@
+{
+ "prompt": "Name an Asian American or Pacific Islander computing pioneer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a famous person of Asian or Pacific Islander descent in tech, mostly CEOs and company founders in the industry, widened to include well-known engineers and scientists.",
+   "answers": [
+    "Jensen Huang",
+    "Satya Nadella",
+    "Sundar Pichai",
+    "Jerry Yang",
+    "Steve Chen",
+    "Eric Yuan"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an Asian American person who made foundational contributions to hardware, chips or systems, so the answer should be an engineer or inventor rather than an executive, though a chip company founder is fine.",
+   "answers": [
+    "Jensen Huang",
+    "Lisa Su",
+    "An Wang",
+    "Morris Chang",
+    "Federico Faggin",
+    "Dave Cutler"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name an academic or researcher of Asian descent in the US who is a pioneer in computer science, such as a Turing Award winner or a foundational theorist, and the 'American' part is read loosely.",
+   "answers": [
+    "Andrew Yao",
+    "Fei-Fei Li",
+    "Andrew Ng",
+    "Manuel Blum",
+    "Leslie Lamport",
+    "Shafi Goldwasser"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a well-known person of Asian descent from the tech or gaming industry, such as a hardware company CEO or a founder of a product or company they know, with 'pioneer' meaning famous more than historically early.",
+   "answers": [
+    "Jensen Huang",
+    "Lisa Su",
+    "Jerry Yang",
+    "Steve Chen",
+    "Jawed Karim",
+    "Satya Nadella"
+   ]
+  }
+ ],
+ "other_readings": [
+  "'Asian American' read strictly as US citizens or residents of Asian descent, which excludes people who worked in Asia such as Satya Nadella or Morris Chang's work in Taiwan",
+  "'Asian' read as East Asian only, leaving out South Asian people such as Nadella, Pichai and Vinod Khosla",
+  "'Asian' read as including Middle Eastern or West Asian people",
+  "'Pioneer' read as an early historical figure of the 1940s to 1980s, such as An Wang, rather than a modern CEO",
+  "'Pioneer' read as an inventor or technical innovator only, excluding business executives and founders",
+  "'Computing' read as the wider tech industry, including internet companies, YouTube cofounders and AI executives",
+  "'Computing' read as the hardware and semiconductor industry only",
+  "'Computing' read as theoretical computer science and academia only",
+  "'Pacific Islander' read as Hawaiian, Samoan or Polynesian, leaving the player stuck because there are few well-known names",
+  "Prompt read as asking for a person in the Asian American Pacific Islander community of any type, including women in tech, regardless of field",
+  "Prompt read as a company-founder question, where answers are the founders of Asian-founded firms like Zoom, Yahoo, Nvidia or AMD",
+  "Prompt read as asking for the original computing pioneers who have a heritage month or awards named after them, such as Grace Hopper-style lists"
+ ]
+}

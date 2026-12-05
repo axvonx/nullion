@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a template engine",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "A software template engine that renders HTML or text from templates with placeholders, such as those used in web frameworks.",
+   "answers": [
+    "jinja",
+    "handlebars",
+    "mustache",
+    "ejs",
+    "django templates",
+    "pug"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "A text or code templating tool, possibly C++ templates or code generators, but mostly they settle on a generic string/config templating engine like Jinja.",
+   "answers": [
+    "jinja",
+    "jinja2",
+    "mako",
+    "cheetah",
+    "go templates",
+    "m4"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A template engine that fills in templates with data, as taught in web programming or compilers courses, and they would name the well-known Python and Java ones.",
+   "answers": [
+    "jinja2",
+    "django",
+    "thymeleaf",
+    "freemarker",
+    "velocity",
+    "mustache"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure, thinks it is some tool that makes templates for websites or documents, perhaps a site theme or design tool, and guesses at names they have seen.",
+   "answers": [
+    "wordpress",
+    "jinja",
+    "html",
+    "canva",
+    "hugo",
+    "liquid"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Template engine as in website builder or CMS theme system (WordPress, Wix, Squarespace)",
+  "Template engine as in C++ templates / generic programming mechanism rather than a named product",
+  "Template engine as in static site generator (Jekyll, Hugo, Eleventy)",
+  "Template engine as in document or mail-merge templating (LaTeX, Word templates)",
+  "Template engine as in code generation or scaffolding tools (Yeoman, Cookiecutter)",
+  "Template engine as in infrastructure config templating (Helm, Ansible's Jinja, Terraform templates)",
+  "Template engine as in a PHP template system (Twig, Blade, Smarty)",
+  "Template engine as in a macro processor (m4, cpp)"
+ ]
+}

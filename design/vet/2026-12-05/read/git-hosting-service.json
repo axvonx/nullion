@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a git hosting service",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a website/platform that hosts git repositories, so they list the big hosted services first, GitHub above all, then competitors.",
+   "answers": [
+    "github",
+    "gitlab",
+    "bitbucket",
+    "codeberg",
+    "azure devops",
+    "sourcehut"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a service or server that hosts git repos, widening to self-hosted options and kernel/open-source forges as well as the commercial sites.",
+   "answers": [
+    "github",
+    "gitlab",
+    "kernel.org",
+    "bitbucket",
+    "gitea",
+    "sourcehut"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a hosted version-control platform for git repositories, as taught in coursework, so mostly the well-known mainstream sites.",
+   "answers": [
+    "github",
+    "gitlab",
+    "bitbucket",
+    "sourceforge",
+    "aws codecommit",
+    "google cloud source repositories"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a site where code and mods get uploaded and downloaded, narrowing to the few they have seen when grabbing mods, emulators or open-source tools.",
+   "answers": [
+    "github",
+    "gitlab",
+    "bitbucket",
+    "sourceforge",
+    "codeberg",
+    "gitea"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Self-hosted git server software (Gitea, Forgejo, GitLab CE, Gogs, cgit) counted as a 'hosting service'",
+  "Only commercial SaaS offerings, excluding self-hosted software and community forges",
+  "Cloud-provider repo services specifically (AWS CodeCommit, Azure Repos, Google Cloud Source Repositories)",
+  "Any code or version-control hosting, including non-git ones (SourceForge, Launchpad, Mercurial/SVN hosts, Perforce)",
+  "Git hosting in the sense of a generic hosting provider or server (VPS, NAS) where you can run git",
+  "Git GUI or client tools mistaken for hosting (GitKraken, Sourcetree, GitHub Desktop)",
+  "Package or code-sharing sites such as npm, PyPI, Docker Hub, Gist, Pastebin"
+ ]
+}

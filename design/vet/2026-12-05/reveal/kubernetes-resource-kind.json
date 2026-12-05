@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Binding",
+     "why": "An internal scheduler object. Nobody writes it in an app manifest."
+    },
+    {
+     "answer": "ComponentStatus",
+     "why": "A deprecated read-only status view of control-plane parts, not something you deploy."
+    },
+    {
+     "answer": "LeaseCandidate",
+     "why": "Internal leader-election plumbing, not an app deployment kind."
+    },
+    {
+     "answer": "StorageVersionMigration",
+     "why": "A cluster-maintenance object, not an app manifest kind."
+    },
+    {
+     "answer": "Event",
+     "why": "The system generates it. You don't write it to deploy anything."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "ComponentStatus",
+     "why": "Deprecated, so it feels like it shouldn't count as a canonical kind."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Binding",
+     "why": "It looks like an internal detail, not a kind they've seen in tutorial YAML."
+    },
+    {
+     "answer": "Event",
+     "why": "It reads like a log entry, not a thing you create."
+    },
+    {
+     "answer": "ComponentStatus",
+     "why": "It reads like a status readout, not a resource kind."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

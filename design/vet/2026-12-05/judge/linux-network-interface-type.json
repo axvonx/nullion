@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "eth0",
+   "verdict": "scope-out",
+   "why": "Instance name; a sensible reading of 'interface type' by web devs and hobbyists includes eth0, but scope excludes instances. The type (Ethernet) is in the bank, so the player feels cheated."
+  },
+  {
+   "guess": "lo",
+   "verdict": "scope-out",
+   "why": "Instance name/abbreviation of loopback; the common spoken form of the type, yet rejected while 'loopback' scores. Players will feel cheated."
+  },
+  {
+   "guess": "docker0",
+   "verdict": "scope-out",
+   "why": "Instance name of a bridge; scope excludes instances, but the prompt invites it under the interface-name reading."
+  },
+  {
+   "guess": "wg0",
+   "verdict": "scope-out",
+   "why": "Instance name of a wireguard device; the type is in the bank, but the instance is excluded."
+  },
+  {
+   "guess": "tun0",
+   "verdict": "scope-out",
+   "why": "Instance name of a tun device; the type tun is in the bank, but the numbered name is excluded."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Thinks of interface names seen in ip/ifconfig output (eth0, lo, docker0), which are instances the scope excludes; also finds legacy and exotic types out of place."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as ip link kernel link types, which is exactly the scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants generic, textbook-level kinds of interface; would object to obscure kernel test/debug devices: PIMREG, netdevsim, nlmon, vsockmon, virt_wifi."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Thinks of interface names from home-lab output (eth0, wlan0, wg0, tun0, docker0), which are instances the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "PIMREG",
+   "objection": "Multicast routing pseudo-device; several readers (web dev, CS student, hobbyist, engineer) say it is not a real interface type."
+  },
+  {
+   "answer": "netdevsim",
+   "objection": "Kernel testing simulator, not a genuine interface type (CS student, hobbyist)."
+  },
+  {
+   "answer": "vsockmon",
+   "objection": "VM socket monitoring device, not a regular or generic network interface (web dev, CS student)."
+  },
+  {
+   "answer": "xfrm",
+   "objection": "IPsec framework device, not a typical interface or standard link type (web dev, engineer)."
+  },
+  {
+   "answer": "Token Ring",
+   "objection": "Ancient legacy tech never seen on a modern Linux box (web dev, hobbyist)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'interface type' as interface names like eth0, lo, wg0 and docker0, which are rejected as instances, and the bank includes obscure pseudo-devices and legacy link types they do not see as interface types.",
+ "reword": "Name a Linux network device type (as in ip link add type ..., not a name like eth0)",
+ "sourcing": "curated",
+ "sourcing_why": "Link types are real and named, but must be assembled from iproute2, kernel drivers, and docs with no single complete registry covering all variants.",
+ "structure": "fine"
+}

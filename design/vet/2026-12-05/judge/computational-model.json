@@ -1,0 +1,85 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "von neumann architecture",
+   "verdict": "scope-out",
+   "why": "Von Neumann architecture is a widely used model of computer organization and a sensible reading of 'computational model', but the scope excludes architectures (Harvard architecture, ISAs)."
+  },
+  {
+   "guess": "harvard architecture",
+   "verdict": "scope-out",
+   "why": "A sensible architecture-model reading includes it, but the scope names Harvard architecture explicitly as out."
+  },
+  {
+   "guess": "von neumann",
+   "verdict": "scope-out",
+   "why": "Same as von Neumann architecture: the player means the architecture model, which is out of scope. The bare name could also be a person, but the intent is the architecture."
+  },
+  {
+   "guess": "quantum computer",
+   "verdict": "fair",
+   "why": "A device, not a named formal model. The quantum circuit model is the in-scope answer and is in the bank."
+  },
+  {
+   "guess": "neural network",
+   "verdict": "scope-out",
+   "why": "Neural models such as the perceptron and Hopfield network are in scope and in the bank. A generic 'neural network' is a sensible reading (AI model), yet the scope only accepts specific named formal models, so the player may feel cheated."
+  },
+  {
+   "guess": "binary",
+   "verdict": "fair",
+   "why": "A number system, not a model of computation."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Widens to architectures and paradigms such as von Neumann and client-server, which the scope excludes; MapReduce is in scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes hardware and architecture models (von Neumann, Harvard), which the scope rules out; PRAM and dataflow are in scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the strict formal-theory sense of automata, machines and calculi; they object to bank entries outside that: MapReduce, Warren Abstract Machine, Boltzmann machine, Markov chain, Lenia, Abelian sandpile model."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as famous abstract machines, a way computers work, or AI models; they guess neural networks, quantum computers and binary."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Abelian sandpile model",
+   "objection": "Student and developer readers see a physics/combinatorics toy model, not a model of computation."
+  },
+  {
+   "answer": "Lenia",
+   "objection": "Developer, engineer and student readers see a continuous artificial-life simulation, not a formal model of computation."
+  },
+  {
+   "answer": "Boltzmann machine",
+   "objection": "Student, developer and engineer readers see a machine learning model, not a formal model of computation."
+  },
+  {
+   "answer": "Markov chain",
+   "objection": "Student, developer and engineer readers see a probability model, not an automaton or machine model of computation."
+  },
+  {
+   "answer": "Warren Abstract Machine",
+   "objection": "The student reader sees a Prolog implementation target rather than a theoretical model."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Computational model' is ambiguous between formal models of computation and architectures, ML models or simulation models, so von Neumann/Harvard guesses are rejected and several bank entries (Lenia, sandpile, Markov chain, Boltzmann machine) bother readers.",
+ "reword": "Name a model of computation (like an automaton, machine or calculus)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they have to be assembled from many Wikipedia categories and the literature; no single registry defines them, and the borderline entries need judgement.",
+ "structure": "fine"
+}

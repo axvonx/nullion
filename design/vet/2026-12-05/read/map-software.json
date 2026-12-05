@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a map app or GIS program",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asked for any consumer or developer mapping product, mostly navigation and web map apps, with GIS software a lesser widening; they'd think of Google Maps first and then mapping APIs and libraries.",
+   "answers": [
+    "Google Maps",
+    "Apple Maps",
+    "Waze",
+    "OpenStreetMap",
+    "Mapbox",
+    "Leaflet"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asked for professional GIS or mapping software and GPS navigation tools, narrowing toward geospatial tooling and open-source stacks rather than phone apps.",
+   "answers": [
+    "QGIS",
+    "ArcGIS",
+    "Google Maps",
+    "GRASS GIS",
+    "OpenStreetMap",
+    "GDAL"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asked for any well-known mapping application or GIS package, with the textbook sense of GIS (ArcGIS, QGIS) in mind alongside popular navigation apps.",
+   "answers": [
+    "Google Maps",
+    "ArcGIS",
+    "QGIS",
+    "OpenStreetMap",
+    "Apple Maps",
+    "Google Earth"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asked for phone and PC map or navigation apps, widening to satellite viewers and trail or hiking apps they use, with little thought for professional GIS.",
+   "answers": [
+    "Google Maps",
+    "Waze",
+    "Google Earth",
+    "Apple Maps",
+    "Maps.me",
+    "Organic Maps"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Maps for games: in-game map or level-design tools such as Tiled or D&D map makers (Dungeondraft, Inkarnate)",
+  "Navigation-only apps (turn-by-turn GPS) such as Waze, TomTom, Garmin, excluding GIS",
+  "Professional GIS desktop software only (QGIS, ArcGIS, MapInfo, GRASS), excluding consumer apps",
+  "Mapping libraries, APIs and data sources (Leaflet, Mapbox GL, OpenLayers, GDAL, OpenStreetMap) rather than end-user apps",
+  "Hiking, outdoor and topographic apps (AllTrails, Gaia GPS, Komoot, OsmAnd)",
+  "Virtual globe or satellite imagery viewers (Google Earth, NASA WorldWind, Cesium)",
+  "Web mapping services by region (Baidu Maps, Yandex Maps, Naver Map, HERE WeGo, Bing Maps)",
+  "Mind-mapping or diagram map apps (XMind, MindManager), reading 'map' as concept map",
+  "Network or memory map tools (Nmap, memory map viewers), reading 'map app' as a mapping tool in another sense",
+  "Transit and ride-sharing apps with maps (Citymapper, Transit, Uber)"
+ ]
+}

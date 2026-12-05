@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a home computer from the 1980s",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Names a famous consumer personal computer sold in the 1980s, probably the best-known brands like Apple, Commodore, or IBM, widening it to include any PC-era machine.",
+   "answers": [
+    "Commodore 64",
+    "Apple II",
+    "IBM PC",
+    "Macintosh",
+    "Atari ST",
+    "Amiga"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Names an 8-bit or 16-bit consumer microcomputer from the 1980s, thinking of the CPU and hardware, and includes British and Japanese machines as well as the US ones.",
+   "answers": [
+    "C64",
+    "ZX Spectrum",
+    "BBC Micro",
+    "Apple II",
+    "Amiga 500",
+    "TRS-80"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Names a historically significant microcomputer from the early personal computing era, leaning on the textbook examples and widening it to include the IBM PC and Macintosh.",
+   "answers": [
+    "Apple II",
+    "IBM PC",
+    "Commodore 64",
+    "Altair 8800",
+    "Macintosh",
+    "TRS-80"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Names a home computer they or others played games on in the 1980s, narrowing it to game-oriented machines and not business PCs.",
+   "answers": [
+    "Commodore 64",
+    "ZX Spectrum",
+    "Amiga",
+    "Atari 800",
+    "Amstrad CPC",
+    "MSX"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrower: only cheap 8-bit machines aimed at home use, which excludes business PCs like the IBM PC and the Macintosh",
+  "Wider: any personal computer sold in the 1980s, including business PCs, IBM clones, workstations, and the Macintosh",
+  "Narrower: machines released in the 1980s, which excludes the Apple II, Altair, and TRS-80 from the 1970s that stayed on sale into the decade",
+  "Wider: includes game consoles or computer-like devices sold for home use, such as the Atari 2600 or NES/Famicom",
+  "Narrower: only the machines the player owned or knew in their own country, such as the Sinclair, Acorn, and Amstrad machines in the UK, or the MSX and PC-88 in Japan",
+  "Wider: includes the specific models and variants of a family, such as C128, Atari 800XL, Apple IIe, or Spectrum +2",
+  "Different sense of 'home computer': a kit or DIY computer built at home, such as the Altair or Ohio Scientific",
+  "Brand or manufacturer reading: the player names a company such as Commodore, Atari, or Sinclair instead of a specific model"
+ ]
+}

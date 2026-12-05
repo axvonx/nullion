@@ -1,0 +1,149 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Transputer",
+     "why": "Obscure historical part, not a consumer brand I run code on."
+    },
+    {
+     "answer": "Cortex-M3",
+     "why": "That's a microcontroller core, not a CPU I run apps on."
+    },
+    {
+     "answer": "Xtensa",
+     "why": "Embedded configurable core/ISA, not a mainstream chip line."
+    },
+    {
+     "answer": "MicroBlaze",
+     "why": "FPGA soft core, not a CPU chip I'd run code on."
+    },
+    {
+     "answer": "NEORV32",
+     "why": "Hobbyist FPGA soft core, not a chip family from the big brands."
+    },
+    {
+     "answer": "Fairchild F8",
+     "why": "1970s part, nowhere near Intel/AMD/Apple consumer lines."
+    },
+    {
+     "answer": "PPS-4",
+     "why": "Obscure 1970s Rockwell chip, not something I'd ever run code on."
+    },
+    {
+     "answer": "Rocket",
+     "why": "A RISC-V generator core design, not a CPU chip product."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Cortex-M3",
+     "why": "It's a microcontroller core, a neighboring but distinct category."
+    },
+    {
+     "answer": "LH5801",
+     "why": "Sharp pocket-computer part, more of a microcontroller-style CPU."
+    },
+    {
+     "answer": "TLCS-900",
+     "why": "Toshiba microcontroller family rather than a microprocessor."
+    },
+    {
+     "answer": "MN10300",
+     "why": "Panasonic microcontroller line, not a general microprocessor."
+    },
+    {
+     "answer": "PACE",
+     "why": "National's hybrid-era part; borderline and unfamiliar, questionable as a microprocessor."
+    },
+    {
+     "answer": "Zen",
+     "why": "A microarchitecture family, not a specific part or core design."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Cortex-A53",
+     "why": "Modern mobile core, not a landmark taught in architecture courses."
+    },
+    {
+     "answer": "Skylake",
+     "why": "Recent consumer microarchitecture codename, not a classic landmark."
+    },
+    {
+     "answer": "Haswell",
+     "why": "Recent Intel codename, not a historical landmark."
+    },
+    {
+     "answer": "Golden Cove",
+     "why": "Current Intel core, not a classic."
+    },
+    {
+     "answer": "Bulldozer",
+     "why": "Modern, widely regarded as a flop, not a landmark."
+    },
+    {
+     "answer": "Firestorm",
+     "why": "Recent Apple core, not a textbook classic."
+    },
+    {
+     "answer": "NEORV32",
+     "why": "Hobbyist soft core, not a landmark processor."
+    },
+    {
+     "answer": "Cortex-M3",
+     "why": "Microcontroller core, not a classic landmark microprocessor."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Skylake",
+     "why": "A codename for an architecture, not a brand and model I can buy."
+    },
+    {
+     "answer": "Haswell",
+     "why": "Architecture codename, not a buyable product model."
+    },
+    {
+     "answer": "Sandy Bridge",
+     "why": "Architecture codename, not a model I can purchase."
+    },
+    {
+     "answer": "Golden Cove",
+     "why": "Core design name, not a product with a model number."
+    },
+    {
+     "answer": "Firestorm",
+     "why": "Internal core name, not a product you can buy."
+    },
+    {
+     "answer": "Rocket",
+     "why": "RISC-V design generator, not a buyable CPU."
+    },
+    {
+     "answer": "VexRiscv",
+     "why": "FPGA soft core, can't be bought or put in a PC."
+    },
+    {
+     "answer": "Stanford MIPS",
+     "why": "Academic research chip, never sold."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

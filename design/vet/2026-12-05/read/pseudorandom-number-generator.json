@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a pseudorandom number generator",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name an algorithm or library function that produces pseudorandom numbers, probably what Math.random or a language's random module uses, so I widen it to any named PRNG algorithm.",
+   "answers": [
+    "Mersenne Twister",
+    "Math.random",
+    "xorshift",
+    "PCG",
+    "Linear congruential generator",
+    "crypto.getRandomValues"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a PRNG algorithm or construction, and I widen it to include hardware ones like LFSRs and kernel or crypto-grade generators, not just software library calls.",
+   "answers": [
+    "LFSR",
+    "xorshift",
+    "Mersenne Twister",
+    "/dev/urandom",
+    "ChaCha20",
+    "LCG"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic named pseudorandom number generator algorithm, the kind covered in Knuth or an algorithms course, so I narrow to well-known algorithm families.",
+   "answers": [
+    "Linear congruential generator",
+    "Mersenne Twister",
+    "Blum Blum Shub",
+    "Xorshift",
+    "Lagged Fibonacci generator",
+    "Middle-square method"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something that generates random-seeming numbers in software, like what games use for loot and RNG seeds, so I widen it to anything known as an RNG and not just a formal algorithm.",
+   "answers": [
+    "Mersenne Twister",
+    "RNG",
+    "random.org",
+    "Math.random",
+    "/dev/urandom",
+    "LCG"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a specific function or library call (rand(), random(), Math.random, java.util.Random) rather than an algorithm",
+  "Name a cryptographically secure PRNG (CSPRNG) only, such as ChaCha20, Fortuna, or Yarrow",
+  "Name a programming language's default PRNG implementation, such as Python's Mersenne Twister or Go's PCG",
+  "Name an operating system random source or device (/dev/random, /dev/urandom, getrandom, CryptGenRandom)",
+  "Name a hardware or true random number generator such as RDRAND, lava lamps, or atmospheric noise, treating 'pseudorandom' loosely",
+  "Name a hardware-style PRNG such as an LFSR or a shift register circuit",
+  "Name a historical or classic PRNG such as RANDU, middle-square, or the Lehmer generator",
+  "Name a PRNG used in a particular game, console, or emulator context, such as Minecraft's java.util.Random or Pokémon RNG",
+  "Name a person or inventor associated with PRNGs, such as von Neumann, Lehmer, or Matsumoto"
+ ]
+}

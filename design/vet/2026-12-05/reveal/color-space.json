@@ -1,0 +1,149 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "NTSC",
+     "why": "That's a TV broadcast standard, not a color format I'd use in CSS or design tools."
+    },
+    {
+     "answer": "PAL/SECAM",
+     "why": "Analog TV broadcast systems, not a color format for screens or images."
+    },
+    {
+     "answer": "ITU-R BT.470",
+     "why": "An analog TV system spec, not a color format I'd ever use."
+    },
+    {
+     "answer": "DCDM XYZ",
+     "why": "Digital cinema distribution encoding, not something I'd use in web or design work."
+    },
+    {
+     "answer": "PLASA ANSI E1.54",
+     "why": "A stage-lighting standard, not a web color format."
+    },
+    {
+     "answer": "SMPTE 240M",
+     "why": "A legacy HDTV standard, not a color format for web or design."
+    },
+    {
+     "answer": "EBU 3213-E",
+     "why": "A broadcast phosphor spec, not a short acronym for screen colors."
+    },
+    {
+     "answer": "grayscale",
+     "why": "It's a mode or effect rather than a color space, and it isn't an acronym."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Oklab",
+     "why": "A perceptual model for color math, not a hardware pixel or video encoding."
+    },
+    {
+     "answer": "CIELAB",
+     "why": "A device-independent perceptual space, not a pixel format in hardware."
+    },
+    {
+     "answer": "CIELUV",
+     "why": "A perceptual space from colorimetry, not a pixel or hardware encoding."
+    },
+    {
+     "answer": "Jzazbz",
+     "why": "A perceptual research model, not a hardware pixel format."
+    },
+    {
+     "answer": "CAM16-UCS",
+     "why": "A color appearance model, not a hardware encoding."
+    },
+    {
+     "answer": "OSA-UCS",
+     "why": "A psychophysical color model, not a display or video pipeline format."
+    },
+    {
+     "answer": "HWB",
+     "why": "A CSS-style color picker model, not a hardware representation."
+    },
+    {
+     "answer": "HSL",
+     "why": "A designer's cylindrical remapping of RGB, not a hardware format."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "grayscale",
+     "why": "It's a single-channel image mode, not a formal color space or model."
+    },
+    {
+     "answer": "Rec. 2100",
+     "why": "A broadcast and HDR signal standard rather than a formal color space from theory."
+    },
+    {
+     "answer": "PLASA ANSI E1.54",
+     "why": "A lighting-industry specification, not a color space from imaging theory."
+    },
+    {
+     "answer": "DCDM XYZ",
+     "why": "A digital cinema packaging encoding, not a theoretical color space."
+    },
+    {
+     "answer": "ITU-R BT.470",
+     "why": "An analog TV system standard, not a color space from theory."
+    },
+    {
+     "answer": "PAL/SECAM",
+     "why": "Analog broadcast systems, not color spaces from theory."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "HSL",
+     "why": "A color model for pickers, not a named standard I'd see in monitor specs."
+    },
+    {
+     "answer": "HSV",
+     "why": "A color model, not a named standard from monitor menus."
+    },
+    {
+     "answer": "CIELAB",
+     "why": "A theoretical model, not a monitor gamut or standard I'd see."
+    },
+    {
+     "answer": "YCbCr",
+     "why": "A video encoding model, not a gamut standard from display menus."
+    },
+    {
+     "answer": "CMYK",
+     "why": "A print model, not a monitor spec or display menu setting."
+    },
+    {
+     "answer": "Oklab",
+     "why": "A research model, not a standard on monitor specs."
+    },
+    {
+     "answer": "Jzazbz",
+     "why": "A research model I'd never see in monitor specs."
+    },
+    {
+     "answer": "grayscale",
+     "why": "It's not a gamut or standard, just a display or filter mode."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a floating-point format",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asks for a numeric type or format used to store decimals, like the ones in programming languages and JSON/JS, so they think of float, double and maybe IEEE 754.",
+   "answers": [
+    "float",
+    "double",
+    "IEEE 754",
+    "float32",
+    "float64",
+    "decimal"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asks for a specific binary floating-point encoding such as those defined in IEEE 754 or used in hardware and ML accelerators, so they list precision-named formats and the reduced-precision ones.",
+   "answers": [
+    "IEEE 754",
+    "binary32",
+    "binary64",
+    "half precision",
+    "bfloat16",
+    "FP16"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asks for a named floating-point representation from the textbook, mainly the IEEE 754 precisions, and they'd widen it to include the standard itself or older/historical formats.",
+   "answers": [
+    "IEEE 754",
+    "single precision",
+    "double precision",
+    "half precision",
+    "quadruple precision",
+    "extended precision"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for the kinds of number formats they have seen in GPU specs and game settings, such as FP32 and FP16, and they are unsure whether it means a type name or a precision level.",
+   "answers": [
+    "FP32",
+    "FP16",
+    "float",
+    "double",
+    "FP64",
+    "half precision"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: any numeric or number-representation format, including fixed-point, decimal, integer types, so that 'decimal' or 'fixed point' would count",
+  "Narrower: only the formats defined in the IEEE 754 standard (binary16/32/64/128, decimal32/64/128)",
+  "Narrower: only machine-learning or GPU reduced-precision formats such as bfloat16, TF32, FP8, FP4, MXFP",
+  "Programming-language type names (float, double, long double, Float64 in Julia) rather than bit-level formats",
+  "Historical or vendor-specific formats such as IBM hexadecimal floating point, VAX F/D/G, Cray, x87 80-bit extended, minifloat, or posit",
+  "File-format sense: 'floating-point' image formats such as OpenEXR, HDR, or float32 WAV audio",
+  "Standard-name sense: the specification itself, such as IEEE 754 or IEEE 854 or ISO/IEC 60559"
+ ]
+}

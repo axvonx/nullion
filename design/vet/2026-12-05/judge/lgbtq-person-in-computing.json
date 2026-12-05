@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Chelsea Manning",
+   "verdict": "fair",
+   "why": "Known as an Army intelligence analyst, whistleblower and activist, not for work in computing. The scope excludes people not notable in computing."
+  },
+  {
+   "guess": "Christopher Strachey",
+   "verdict": "scope-out",
+   "why": "A genuine computing pioneer (CPL, early game programs) widely described as gay. He never publicly identified as such, so the scope's own-public-identification test excludes him, though a CS-history reader would feel cheated."
+  },
+  {
+   "guess": "Anita Sarkeesian",
+   "verdict": "fair",
+   "why": "A media critic and game-culture commentator, not a computing figure."
+  },
+  {
+   "guess": "Wendy Carlos",
+   "verdict": "fair",
+   "why": "A electronic-music and synthesizer pioneer, not a computing figure."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Famous publicly LGBTQ+ tech figures, including founders and execs, is the scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants pioneers and engineers only. Would object to Tim Cook, Peter Thiel, Sam Altman and Tim Gill."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants figures with a place in CS history. Would object to Tim Cook, Peter Thiel, Sam Altman, Tim Gill, Liz Fong-Jones and Ian Coldwater."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes public figures and activists loosely connected to tech, such as Manning, Sarkeesian and Carlos, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Peter Thiel",
+   "objection": "Systems engineer and CS student readings: an investor and businessman, not a technical or CS-history figure."
+  },
+  {
+   "answer": "Sam Altman",
+   "objection": "Systems engineer and CS student readings: an executive and investor, not a pioneer or engineer."
+  },
+  {
+   "answer": "Tim Cook",
+   "objection": "Systems engineer and CS student readings: a corporate CEO, not an engineer or someone with a place in CS history."
+  },
+  {
+   "answer": "Tim Gill",
+   "objection": "Systems engineer and CS student readings: a software founder turned philanthropist, more business than technical significance."
+  },
+  {
+   "answer": "Liz Fong-Jones",
+   "objection": "CS student reading: a site reliability advocate, too recent to count as CS history."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt does not say whether executives, investors and activists count, so engineer-minded and history-minded players object to several bank answers, and the Strachey guess was turned away.",
+ "reword": "Name an LGBTQ+ person notable in computing or the tech industry (any era, any role)",
+ "sourcing": "curated",
+ "sourcing_why": "Wikipedia's LGBTQ-in-technology categories and lists supply the members, but someone must assemble them and judge which count as notable in computing.",
+ "structure": "fine"
+}

@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "sudo",
+   "verdict": "fair",
+   "why": "A command-line utility, not a syscall; the prompt says system call and no sensible reading of it includes sudo."
+  },
+  {
+   "guess": "ls",
+   "verdict": "fair",
+   "why": "A shell command, not a syscall; it is a confusion of terms rather than a legitimate reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of commonly seen strace-style calls; objects to reserved stubs (afs_syscall, tuxcall, gtty), arch-specific calls (arc_usr_cmpxchg, s390_sthyi), and the 32-bit variant fchown32, though these are all in the syscall table. getdtablesize and seteuid objections are partly sound: they are libc functions, not syscalls on Linux, so these look like bank errors."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as the kernel syscall table; their objections are to unimplemented stubs and libc-only names (getdtablesize, seteuid), which are bank-quality issues rather than a reading mismatch."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the classic POSIX/Unix process and file call sense; would object to bpf, perf_event_open, landlock_create_ruleset, keyctl, kcmp, spu_create, rtas."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Unsure what a system call is and widens to shell commands (sudo, ls); still recalls real syscall names, and objects to numbered duplicates (clock_gettime64, fchown32) and cryptic arch-specific names."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "seteuid",
+   "objection": "Web developer and systems engineer: a glibc wrapper around setresuid, not a kernel entry point. It is not in the Linux syscall table, so this is a likely bank error versus the scope."
+  },
+  {
+   "answer": "getdtablesize",
+   "objection": "Web developer, systems engineer and CS student: a libc/BSD function, not a Linux syscall; scope's Out list excludes libc functions. It exists in some old arch tables (e.g. sparc/alpha), but readers will see it as a libc function."
+  },
+  {
+   "answer": "afs_syscall",
+   "objection": "Web developer, systems engineer and gamer: an unimplemented placeholder that returns ENOSYS, so it does not feel like a real syscall (the scope explicitly includes it)."
+  },
+  {
+   "answer": "bpf",
+   "objection": "CS student: a Linux-specific modern call, not a classic POSIX/Unix process or file call."
+  },
+  {
+   "answer": "arc_usr_cmpxchg",
+   "objection": "Web developer and gamer: a CPU-specific (ARC) call that does not feel like a general Linux syscall."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Readers vary in how broad they take 'system call' (classic POSIX versus the full Linux table including stubs, arch-specific calls and variants), but the guesses were all accepted and the reveal objections are mild.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "The Linux kernel syscall tables and man-pages section 2 authoritatively list the members.",
+ "structure": "fine"
+}

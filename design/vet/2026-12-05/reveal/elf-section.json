@@ -1,0 +1,100 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "__ksymtab",
+     "why": "Kernel module symbol table with underscores; not something I'd call an ELF section I've seen."
+    },
+    {
+     "answer": "__ex_table",
+     "why": "Linux kernel internal exception table, not a normal ELF section in my sense."
+    },
+    {
+     "answer": "__param",
+     "why": "Kernel module parameter section; feels kernel-specific, not a general ELF section."
+    },
+    {
+     "answer": ".gnu.linkonce.this_module",
+     "why": "Kernel module internals, not a section I'd think of as ELF."
+    },
+    {
+     "answer": ".BTF_ids",
+     "why": "Kernel BPF internals, why does this count?"
+    },
+    {
+     "answer": ".llvm_faultmaps",
+     "why": "Compiler-specific metadata, not a standard section."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": ".note.stapsdt",
+     "why": "SystemTap probe note, not in the ELF specification."
+    },
+    {
+     "answer": ".llvm.call-graph-profile",
+     "why": "LLVM-specific, not a standard spec section."
+    },
+    {
+     "answer": ".llvm_stackmaps",
+     "why": "LLVM runtime metadata, not part of the ELF spec."
+    },
+    {
+     "answer": ".BTF_ids",
+     "why": "Linux kernel BPF-specific, not standard ELF."
+    },
+    {
+     "answer": "__ksymtab",
+     "why": "Kernel-internal section, not in the spec or textbooks."
+    },
+    {
+     "answer": ".gnu.linkonce.this_module",
+     "why": "Kernel module/GNU linker detail, not a standard section."
+    },
+    {
+     "answer": ".tm_clone_table",
+     "why": "GCC transactional memory artifact, not in the spec."
+    },
+    {
+     "answer": ".stack_sizes",
+     "why": "LLVM extension, not in the standard."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "__ksymtab",
+     "why": "Looks like a kernel thing, not a file section I'd recognize."
+    },
+    {
+     "answer": "__ex_table",
+     "why": "Doesn't look like a section name; why does this count?"
+    },
+    {
+     "answer": ".gnu.linkonce.this_module",
+     "why": "Strange kernel module name, not what I'd call a section."
+    },
+    {
+     "answer": ".BTF_ids",
+     "why": "Seems like a kernel BPF identifier, not a basic ELF section."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

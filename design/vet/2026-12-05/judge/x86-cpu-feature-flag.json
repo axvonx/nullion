@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "nx",
+   "verdict": "bank-gap",
+   "why": "nx is the Linux /proc/cpuinfo flag and CPUID bit for No-Execute, squarely in scope as a kernel name; the bank holds it only as 'NX bit', and the matcher failed to alias it."
+  },
+  {
+   "guess": "virtualization",
+   "verdict": "fair",
+   "why": "A generic category word, not a named flag; the actual flags are vmx and svm."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Takes it as instruction-set extension names like SSE/AVX only; would object to non-ISA flags such as constant_tsc, invariant TSC, hypervisor, 1 GB pages, RDCL_NO, TSC-deadline timer, Hyper-threading, NX bit."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as /proc/cpuinfo or CPUID flag names, which is the scope; objections to descriptive spellings are about naming form, not membership."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds classic ISA extensions only; would object to constant_tsc, RDCL_NO, SSBD, IBRS, IBPB, STIBP, Hyper-threading, invariant TSC as non-extension items."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of CPU-Z and spec-sheet features; would object to constant_tsc, RDCL_NO, SSBD, STIBP as obscure internals that never appear on spec sheets."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "constant_tsc",
+   "objection": "Developer, student and gamer all read this as a Linux-synthesized timing property, not an instruction-set extension."
+  },
+  {
+   "answer": "RDCL_NO",
+   "objection": "Readers expecting ISA extensions see a vulnerability-immunity status bit rather than a feature."
+  },
+  {
+   "answer": "Hyper-threading",
+   "objection": "Developer and student see a marketing term for SMT, not an ISA extension; the real flag is ht."
+  },
+  {
+   "answer": "IBRS",
+   "objection": "Student sees a speculative-execution mitigation control, not a classic ISA extension."
+  },
+  {
+   "answer": "invariant TSC",
+   "objection": "Developer and student see a timestamp-counter property rather than an extension."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Most players read 'feature flag' as an instruction-set extension (SSE/AVX), so the scope's timers, mitigation bits and kernel-synthesized flags feel off, and the valid kernel flag 'nx' was rejected.",
+ "reword": "Name an x86 CPU feature (a CPUID bit or /proc/cpuinfo flag, e.g. sse2, vmx)",
+ "sourcing": "curated",
+ "sourcing_why": "CPUID bits and the Linux cpufeatures list are real and documented, but the flag set spans Intel/AMD manuals and kernel sources, so someone must assemble and alias it.",
+ "structure": "fine"
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Turingery",
+     "why": "A WWII Lorenz cipher-breaking method; a historical codebreaking technique, not a web or crypto-flavoured attack I'd name."
+    },
+    {
+     "answer": "Banburismus",
+     "why": "A WWII Enigma codebreaking procedure; historical, not an attack I'd think of as one."
+    },
+    {
+     "answer": "gardening",
+     "why": "Bletchley jargon for seeding plaintext to provoke known cribs; not an attack I'd recognise as one."
+    },
+    {
+     "answer": "Kasiski examination",
+     "why": "A classical Vigenere cipher analysis; reads as a textbook cipher technique, not an attack on systems."
+    },
+    {
+     "answer": "Fermat's factorization attack",
+     "why": "A number-theory factoring method, not a web or protocol attack."
+    },
+    {
+     "answer": "index calculus",
+     "why": "A discrete-log algorithm, not an attack I'd call one; it's pure maths."
+    },
+    {
+     "answer": "baby-step giant-step",
+     "why": "A generic discrete-log algorithm, not an attack in my sense."
+    },
+    {
+     "answer": "Pollard's kangaroo",
+     "why": "A discrete-log algorithm, pure maths rather than an attack on security."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Turingery",
+     "why": "A paper-and-pencil WWII method, not an attack on an implementation or device."
+    },
+    {
+     "answer": "Banburismus",
+     "why": "A historical Enigma procedure; has nothing to do with implementations or hardware."
+    },
+    {
+     "answer": "Kasiski examination",
+     "why": "A classical cipher analysis, not an implementation or device attack."
+    },
+    {
+     "answer": "frequency analysis",
+     "why": "Classical ciphertext statistics; no implementation or device is attacked."
+    },
+    {
+     "answer": "Håstad's broadcast attack",
+     "why": "A pure mathematical attack on textbook RSA with small exponents, not on an implementation or device."
+    },
+    {
+     "answer": "Wiener's attack",
+     "why": "A mathematical attack on RSA with small private exponents, not an implementation or device attack."
+    },
+    {
+     "answer": "dictionary attack",
+     "why": "A password guessing method, not an attack on a cryptographic implementation or device."
+    },
+    {
+     "answer": "Fermat's factorization attack",
+     "why": "A number-theory factoring method, not about devices or keys in hardware."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "rubber-hose cryptanalysis",
+     "why": "Coercion of a person, not a cryptanalytic attack on a cipher, hash or protocol."
+    },
+    {
+     "answer": "evil maid attack",
+     "why": "A physical access attack on a device, not textbook cryptanalysis."
+    },
+    {
+     "answer": "cold boot attack",
+     "why": "A hardware memory remanence attack, not classical cryptanalysis."
+    },
+    {
+     "answer": "Rowhammer",
+     "why": "A DRAM fault hardware attack, not a cryptanalytic attack on a cipher, hash or protocol."
+    },
+    {
+     "answer": "Spectre",
+     "why": "A CPU speculative execution flaw, not cryptanalysis."
+    },
+    {
+     "answer": "Meltdown",
+     "why": "A CPU vulnerability, not a cryptanalytic attack."
+    },
+    {
+     "answer": "VMSCAPE attack",
+     "why": "A CPU microarchitectural leak between VMs, not cryptanalysis."
+    },
+    {
+     "answer": "acoustic cryptanalysis",
+     "why": "A physical side channel via sound, not a textbook cipher attack."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Pollard's rho",
+     "why": "A maths factoring/discrete-log algorithm; doesn't sound like a hacking method."
+    },
+    {
+     "answer": "3-subset meet-in-the-middle attack",
+     "why": "Obscure academic cryptanalysis, not a hacking method for breaking passwords."
+    },
+    {
+     "answer": "impossible differential cryptanalysis",
+     "why": "Abstract academic cipher analysis, not hacking I'd recognise."
+    },
+    {
+     "answer": "Banburismus",
+     "why": "A WWII codebreaking procedure, not a hacking method."
+    },
+    {
+     "answer": "Turingery",
+     "why": "A historical wartime technique, not a hacking method."
+    },
+    {
+     "answer": "index calculus",
+     "why": "A pure maths algorithm, not a hacking method."
+    },
+    {
+     "answer": "baby-step giant-step",
+     "why": "A maths algorithm, not a hacking method."
+    },
+    {
+     "answer": "Kasiski examination",
+     "why": "A classical cipher analysis, not something used to hack passwords or encryption today."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

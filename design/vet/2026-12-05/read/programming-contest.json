@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a programming contest or online judge (not a national or regional olympiad)",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a competitive programming website or contest where people solve algorithm problems, mostly the LeetCode-style platforms they have heard of from interview prep.",
+   "answers": [
+    "LeetCode",
+    "HackerRank",
+    "Codeforces",
+    "CodeChef",
+    "Advent of Code",
+    "Google Code Jam"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a well-known competitive programming contest or judge, likely a classic algorithmic one, and possibly also fun contests like the obfuscated C contest.",
+   "answers": [
+    "ICPC",
+    "Codeforces",
+    "Google Code Jam",
+    "TopCoder",
+    "IOCCC",
+    "Project Euler"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name an algorithmic competitive programming contest or online judge, with ACM ICPC first in mind and the national olympiads explicitly excluded.",
+   "answers": [
+    "ICPC",
+    "Codeforces",
+    "TopCoder",
+    "UVa Online Judge",
+    "SPOJ",
+    "AtCoder"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a coding challenge site or game-like contest where people practice or compete at programming, widened to include puzzle and hacking sites.",
+   "answers": [
+    "Advent of Code",
+    "LeetCode",
+    "HackerRank",
+    "Codewars",
+    "Project Euler",
+    "CodinGame"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only live timed contests (ICPC, Code Jam, Codeforces rounds), excluding practice-only judges like LeetCode or SPOJ",
+  "Only online judge platforms that auto-grade submissions, excluding on-site contests like ICPC or IOCCC",
+  "Only competitive programming for algorithms, excluding hackathons, game-AI bots, CTFs, and obfuscation contests",
+  "Wider coding-challenge sense including hackathons (Hackathon, MLH), CTF competitions (DEF CON CTF, picoCTF), and AI/data contests (Kaggle)",
+  "Wider sense including non-algorithm contests such as IOCCC, Underhanded C Contest, and Advent of Code puzzles",
+  "Programming-games sense, such as CodinGame, Screeps, and Battlecode",
+  "University and school contests such as ICPC, Battlecode, and company-run contests such as Meta Hacker Cup or Google Code Jam, treated as sponsored events",
+  "Defunct versus current: only active contests or sites count, so Google Code Jam, TopCoder Open, and similar retired ones may be rejected or accepted",
+  "Hiring-assessment sense: coding test sites used in recruiting, such as HackerRank, CodeSignal, and Codility"
+ ]
+}

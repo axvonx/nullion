@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Jekyll",
+   "verdict": "scope-out",
+   "why": "A static site generator is a sensible reading of 'website builder' (developer and embedded engineer both reached for it), but the scope sends it to the separate static-site-generator category, so the player is turned away."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Explicitly folds in static site generators, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Sticks to mainstream names but would add a static site generator, which the scope excludes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Content management system or website builder, big open-source and commercial platforms; fits the scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Only consumer drag-and-drop builders and popular blogging platforms; would object to Contentful, Strapi, Sanity, Adobe Experience Manager, Sitecore, Liferay, Oracle WebCenter, and other enterprise or developer-oriented headless CMSes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "phpBB",
+   "objection": "Forum software is not a CMS or site builder (developer, embedded engineer, student readings)."
+  },
+  {
+   "answer": "Notion",
+   "objection": "A note-taking/workspace tool, not a CMS or site builder (developer, embedded engineer, student readings)."
+  },
+  {
+   "answer": "Substack",
+   "objection": "A newsletter service, not a CMS or site builder (developer, embedded engineer, student readings)."
+  },
+  {
+   "answer": "Contentful",
+   "objection": "A developer-oriented headless CMS, not a consumer drag-and-drop site builder (hobbyist reading)."
+  },
+  {
+   "answer": "Adobe Experience Manager",
+   "objection": "An enterprise CMS, not a tool for making a small blog or site (hobbyist reading)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Website builder' invites static site generators (rejected as out of scope), while the bank also includes forum, newsletter, enterprise and headless products that several readers do not see as CMSes or builders.",
+ "reword": "Name a CMS or website builder (e.g. WordPress, Wix; not a static site generator)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real, named products, but they must be assembled from many wiki categories and lists, with no single authoritative registry.",
+ "structure": "fine"
+}

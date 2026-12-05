@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a routing protocol",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Likely asks for a network routing protocol, but thinks loosely of anything that decides how traffic or requests get from A to B, so starts with the famous internet ones like BGP, while possibly drifting toward web/app routing such as client-side routers.",
+   "answers": [
+    "BGP",
+    "OSPF",
+    "RIP",
+    "HTTP",
+    "TCP/IP",
+    "EIGRP"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for a network-layer routing protocol (dynamic routing, IGP/EGP), and also considers mesh and low-power wireless routing used in embedded and hardware networks.",
+   "answers": [
+    "OSPF",
+    "BGP",
+    "IS-IS",
+    "RIP",
+    "EIGRP",
+    "RPL"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for a textbook routing protocol, such as distance-vector or link-state algorithms and the Internet's intra- and inter-domain protocols.",
+   "answers": [
+    "OSPF",
+    "BGP",
+    "RIP",
+    "IS-IS",
+    "EIGRP",
+    "AODV"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Believes it asks for a networking protocol that routers use, but is fuzzy on what counts as routing and may include general internet protocols they know from home networking.",
+   "answers": [
+    "BGP",
+    "OSPF",
+    "TCP/IP",
+    "RIP",
+    "DHCP",
+    "NAT"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any networking protocol (TCP, IP, UDP, HTTP, DNS), reading 'routing' loosely as network traffic",
+  "Wireless ad hoc or mesh routing protocols (AODV, OLSR, B.A.T.M.A.N., Babel)",
+  "Interior gateway protocols only (OSPF, RIP, EIGRP, IS-IS)",
+  "Exterior gateway protocol only (BGP, EGP)",
+  "Cisco or vendor-proprietary routing protocols (EIGRP, IGRP, HSRP)",
+  "Multicast routing protocols (PIM, DVMRP, MOSPF)",
+  "Web or app framework routing (React Router, Express routes, URL routing)",
+  "Routing in other domains: email routing (SMTP), telephony (SS7), message-queue routing (AMQP), or on-chip/NoC routing",
+  "Routing algorithms rather than protocols (Dijkstra, Bellman-Ford, distance-vector, link-state)",
+  "Layer 2 loop-avoidance or switching protocols (STP, RSTP, TRILL, SPB)",
+  "Low-power IoT routing protocols (RPL, Thread, Zigbee)"
+ ]
+}

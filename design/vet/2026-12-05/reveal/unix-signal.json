@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "SIGJVM1",
+     "why": "A Solaris-specific signal reserved for the JVM, not something you meet in Linux, Node or Python."
+    },
+    {
+     "answer": "SIGSOUND",
+     "why": "An AIX-only signal, not part of the Linux/POSIX set."
+    },
+    {
+     "answer": "SIGDANGER",
+     "why": "An AIX low-memory signal, not a Linux or POSIX signal."
+    },
+    {
+     "answer": "SIGKAP",
+     "why": "An AIX keyboard-attention signal, not a signal I'd ever use."
+    },
+    {
+     "answer": "SIGGRANT",
+     "why": "An AIX-only signal, not a Linux or POSIX one."
+    },
+    {
+     "answer": "SIGCANCEL",
+     "why": "A Solaris threads-internal signal, not a Linux or POSIX one."
+    },
+    {
+     "answer": "SIGMIGRATE",
+     "why": "An AIX process-migration signal, not Linux or POSIX."
+    },
+    {
+     "answer": "SIGSAK",
+     "why": "An AIX secure-attention-key signal, not Linux or POSIX."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "SIGJVM1",
+     "why": "A Solaris reserved signal, not in signal(7)."
+    },
+    {
+     "answer": "SIGSOUND",
+     "why": "An AIX-only signal, not in signal(7)."
+    },
+    {
+     "answer": "SIGDANGER",
+     "why": "An AIX-specific signal, not in signal(7)."
+    },
+    {
+     "answer": "SIGKAP",
+     "why": "An AIX-only signal, not in signal(7)."
+    },
+    {
+     "answer": "SIGGRANT",
+     "why": "An AIX-only signal, not in signal(7)."
+    },
+    {
+     "answer": "SIGMIGRATE",
+     "why": "An AIX-only signal, not in signal(7)."
+    },
+    {
+     "answer": "SIGSAK",
+     "why": "An AIX-only signal, not in signal(7)."
+    },
+    {
+     "answer": "SIGCPUFAIL",
+     "why": "An AIX-only signal, not in signal(7)."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "SIGSTKFLT",
+     "why": "A Linux-specific signal, not on the POSIX list."
+    },
+    {
+     "answer": "SIGWINCH",
+     "why": "A common BSD/Linux signal, but not in POSIX."
+    },
+    {
+     "answer": "SIGPWR",
+     "why": "A System V/Linux signal, not POSIX."
+    },
+    {
+     "answer": "SIGINFO",
+     "why": "A BSD signal, not POSIX."
+    },
+    {
+     "answer": "SIGTHR",
+     "why": "A FreeBSD thread-library signal, not POSIX."
+    },
+    {
+     "answer": "SIGJVM1",
+     "why": "A Solaris vendor-reserved signal, not POSIX."
+    },
+    {
+     "answer": "SIGDANGER",
+     "why": "An AIX-specific signal, not POSIX."
+    },
+    {
+     "answer": "SIGSOUND",
+     "why": "An AIX-specific signal, not POSIX."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "SIGSTKFLT",
+     "why": "Never seen in a kill guide; it's a stack-fault internals signal."
+    },
+    {
+     "answer": "SIGWINCH",
+     "why": "A terminal-resize notification, not a signal you send to kill or fix a frozen program."
+    },
+    {
+     "answer": "SIGCHLD",
+     "why": "A signal the system sends to a parent process, not a command-line kill signal."
+    },
+    {
+     "answer": "SIGJVM1",
+     "why": "A Java-internal signal, not a kill signal."
+    },
+    {
+     "answer": "SIGSOUND",
+     "why": "An obscure AIX internal, nothing to do with killing programs."
+    },
+    {
+     "answer": "SIGLWP",
+     "why": "A thread-internal signal, not a kill signal."
+    },
+    {
+     "answer": "SIGRTMIN",
+     "why": "A boundary marker for real-time signals, not a kill signal."
+    },
+    {
+     "answer": "SIGDANGER",
+     "why": "An AIX-internal low-memory signal, not a kill signal."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

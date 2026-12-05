@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "apt",
+   "verdict": "scope-out",
+   "why": "Players typing commands in a Linux terminal count it, but it is Debian's package manager, outside POSIX, coreutils, util-linux and BSD userland."
+  },
+  {
+   "guess": "ping",
+   "verdict": "bank-gap",
+   "why": "The scope lists ping under networking tools and it is a standard BSD/Linux program, but the bank lacks it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes everyday dev tools like git, which the scope excludes as third-party; curl and ssh are in scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds to POSIX and system-administration tools; would object to curl, sudo, clang, fortune and cd."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds to classic POSIX textbook utilities; would object to curl, sudo, clang, coreutils, fortune, kyua and wg."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Counts any terminal command, including apt, ping and sudo, whether or not it is Unix."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "clang",
+   "objection": "A compiler, which the scope excludes, and not a classic Unix utility (systems and CS readings)."
+  },
+  {
+   "answer": "cd",
+   "objection": "A shell builtin with no standalone program (systems reading); the scope explicitly lists it as out."
+  },
+  {
+   "answer": "coreutils",
+   "objection": "A package name, not a command (CS student and gamer readings)."
+  },
+  {
+   "answer": "csh",
+   "objection": "A shell and interpreter, which the scope excludes (web developer reading)."
+  },
+  {
+   "answer": "sudo",
+   "objection": "Not in POSIX and not a textbook utility (systems and CS readings), though the scope lists it."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split between a strict POSIX/classic reading and any terminal command; apt and ping were turned away, and the bank contains items the scope itself excludes (clang, cd, csh, coreutils).",
+ "reword": "Name a standard Unix command (like ls or grep)",
+ "sourcing": "curated",
+ "sourcing_why": "POSIX, coreutils, util-linux and BSD man pages define the members, but the bank is assembled across several separate sources.",
+ "structure": "fine"
+}

@@ -1,0 +1,68 @@
+{
+ "prompt": "Name an operating system",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They take it as asking for any well-known OS they use or deploy to day to day, mostly desktop and mobile, with server Linux included, and would not think of obscure or historical systems first.",
+   "answers": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android",
+    "iOS",
+    "Ubuntu"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it broadly as any OS including kernels, RTOSes and embedded systems, and would reach for the technical or low-level ones after the obvious ones.",
+   "answers": [
+    "Linux",
+    "FreeRTOS",
+    "QNX",
+    "VxWorks",
+    "Zephyr",
+    "FreeBSD"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They think of the canonical operating systems from coursework and textbooks, including historical and Unix-family systems, and treat it as a general knowledge question about OSes.",
+   "answers": [
+    "Unix",
+    "Linux",
+    "Windows",
+    "MINIX",
+    "Multics",
+    "BSD"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They think of consumer-facing systems for PCs, consoles and phones, plus distros and versions they have installed or tinkered with, and would name specific releases.",
+   "answers": [
+    "Windows 11",
+    "Windows 10",
+    "Linux",
+    "Ubuntu",
+    "SteamOS",
+    "macOS"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only currently supported or actively used operating systems, excluding historical ones like MS-DOS or Multics",
+  "Only a top-level OS family or product (Linux, Windows, Unix), where distros and versions count as the same answer",
+  "Distinct named products including distributions and versions (Ubuntu, Debian, Windows 95, Windows XP) counted as separate answers",
+  "Only desktop or personal computer operating systems",
+  "Only mobile operating systems (Android, iOS)",
+  "Only server or enterprise operating systems (RHEL, Windows Server, Solaris, AIX)",
+  "Including real-time and embedded operating systems (FreeRTOS, VxWorks, Zephyr)",
+  "Including game console operating systems or firmware (PlayStation OS, Xbox OS, Nintendo Switch OS)",
+  "Including hobby, research or toy operating systems (TempleOS, Plan 9, Redox, SerenityOS, Haiku)",
+  "Operating systems for any device, including smart TV, watch and car systems (tvOS, watchOS, Wear OS, webOS, Tizen)",
+  "Fictional operating systems from film, TV or games (Skynet OS, WOPR, Windows-like in-game OSes)",
+  "Browser-based or cloud OSes counted as operating systems (ChromeOS, Firefox OS)"
+ ]
+}

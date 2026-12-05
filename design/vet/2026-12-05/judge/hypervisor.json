@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "VMware",
+   "verdict": "bank-gap",
+   "why": "VMware is a vendor/brand name, but 'VMware' is how people commonly say the hypervisor product (Workstation/ESXi); a reasonable player naming it expects credit, and the bank has many VMware products. Accepting or prompting for the specific product would avoid feeling cheated."
+  },
+  {
+   "guess": "Docker",
+   "verdict": "fair",
+   "why": "Container runtime sharing the host kernel, not a hypervisor; scope explicitly excludes it."
+  },
+  {
+   "guess": "Proxmox",
+   "verdict": "bank-gap",
+   "why": "Proxmox VE is a KVM/QEMU-based virtualization platform that people commonly name as a hypervisor (a type 1 hypervisor distro); the scope's 'by product or project name when that is how people say it' covers it, but the bank lacks it. Borderline as a management stack, yet widely called a hypervisor."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of modern product hypervisors for dev/cloud use; historic mainframe, research and embedded partitioning systems fall outside."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes embedded and partitioning hypervisors alongside mainstream server ones, as the scope does."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants classic VMMs with a clear type 1/2 classification; accelerators, vendor features and kernel drivers fall outside."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of software to run VMs on a PC or home server; mainframe, embedded and enterprise Power systems fall outside."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "CP-67",
+   "objection": "Developer and hobbyist readings: 1960s IBM mainframe control program, not something one runs on a PC or uses as a modern product."
+  },
+  {
+   "answer": "VM/370",
+   "objection": "Developer and hobbyist readings: historic mainframe OS, not a product they would call a hypervisor or run at home."
+  },
+  {
+   "answer": "HAXM",
+   "objection": "Developer and CS student readings: an Intel acceleration driver for emulators, not a full hypervisor or VMM with a type 1/2 classification."
+  },
+  {
+   "answer": "z/VM",
+   "objection": "Hobbyist reading: IBM mainframe hypervisor, not PC or home server software."
+  },
+  {
+   "answer": "PikeOS",
+   "objection": "Hobbyist reading: embedded safety-critical RTOS hypervisor, not for PCs or homelabs."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'hypervisor' as a mainstream PC/server product, so the bank's mainframe, embedded and historical entries feel out of place, and common names like VMware and Proxmox were turned away.",
+ "reword": "Name a hypervisor (software that runs virtual machines, from any era or platform, e.g. a product name like Xen)",
+ "sourcing": "curated",
+ "sourcing_why": "Hypervisors are real named systems, but no single registry lists them; they must be assembled from vendor docs, kernel trees, papers and historical IBM sources.",
+ "structure": "fine"
+}

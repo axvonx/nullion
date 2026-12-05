@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Canvas",
+   "verdict": "bank-gap",
+   "why": "The Canvas API is a real browser 2D drawing/rendering API, typically GPU-accelerated. The bank already accepts 2D and legacy drawing APIs (GDI, Direct2D, OpenVG), so rejecting Canvas is inconsistent and a web developer would feel cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as rendering APIs, including web ones like Canvas, and objects to compute APIs (CUDA, OpenCL, SYCL, HIP, DirectCompute) plus GDI, DispmanX and SDL_Renderer."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as any GPU or display programming interface, including embedded and compute-adjacent ones, which fits the bank and the Accepts line."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as standard rendering APIs from a graphics course and objects to CUDA, OpenCL, SYCL, HIP, DirectCompute, GDI, DispmanX and RenderScript."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as game-settings and spec-sheet APIs and objects to CUDA, OpenCL, SYCL, HIP, GDI, WebGL, RenderScript and SDL_Renderer."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "CUDA",
+   "objection": "GPU compute platform, not a rendering API (web developer, CS student, gamer)."
+  },
+  {
+   "answer": "OpenCL",
+   "objection": "Compute framework, not a graphics API (all three narrower readers)."
+  },
+  {
+   "answer": "SYCL",
+   "objection": "C++ compute programming model, not a graphics API (all three narrower readers)."
+  },
+  {
+   "answer": "HIP",
+   "objection": "AMD compute portability layer, not rendering (all three narrower readers)."
+  },
+  {
+   "answer": "GDI",
+   "objection": "Legacy Windows 2D drawing interface, not a graphics API in the sense of GPU rendering (all three narrower readers)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt reads as rendering/graphics APIs, but the bank and Accepts line also include GPU compute APIs and 2D or legacy ones, which most players object to at the reveal, while a sensible web answer (Canvas) is rejected.",
+ "reword": "Name a GPU programming API (graphics or compute)",
+ "sourcing": "curated",
+ "sourcing_why": "No single registry lists them; members are real and named but must be assembled from Khronos, Microsoft, Apple, console SDKs and vendor docs.",
+ "structure": "fine"
+}

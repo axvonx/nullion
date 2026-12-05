@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as records set in a registrar or Cloudflare panel, so OPT, TSIG, TKEY, NULL, MD, MF, NBSTAT and UNSPEC fall outside that reading."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as standard, zone-used RRs, so NBSTAT, NB, WALLET, SINK, UNSPEC, UID and GID (and EID, if banked) fall outside; mostly an objection to non-standard status, which the scope does not require."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as the RFC 1035 textbook list, so OPT, TSIG, TKEY, NBSTAT, NB, WALLET, SINK and UNSPEC fall outside."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as records editable in a DNS panel, so OPT, TSIG, TKEY, NULL, NBSTAT and UNSPEC fall outside."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "OPT",
+   "objection": "Web dev, textbook and hobbyist readers: an EDNS pseudo-record with no zone data, not a record you set. The scope itself excludes pseudo-types with no zone data."
+  },
+  {
+   "answer": "TSIG",
+   "objection": "Web dev, textbook and hobbyist readers: a transaction-signing meta-RR that never appears in zone data."
+  },
+  {
+   "answer": "TKEY",
+   "objection": "Web dev, textbook and hobbyist readers: a key-exchange meta-RR, not a record you configure for a host."
+  },
+  {
+   "answer": "NBSTAT",
+   "objection": "All four readers: a NetBIOS/WINS legacy type, not a normal DNS record."
+  },
+  {
+   "answer": "UNSPEC",
+   "objection": "All four readers: a reserved placeholder, not a usable record."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'DNS record type' as records you actually set or the textbook set, while the bank includes meta and pseudo types (OPT, TSIG, TKEY) and legacy or placeholder types that the scope's own exclusion of zone-less pseudo-types arguably rules out.",
+ "reword": "Name a DNS resource record type (any registered type, even an obsolete one)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The IANA DNS parameters registry lists every registered RR TYPE with its number.",
+ "structure": "fine"
+}

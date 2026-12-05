@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Apple M1",
+   "verdict": "scope-out",
+   "why": "Plausible to read 'ARM core' as an ARM-based chip, but the scope excludes SoCs. Players who guess a famous chip feel cheated."
+  },
+  {
+   "guess": "Snapdragon",
+   "verdict": "scope-out",
+   "why": "An SoC family, which the scope excludes. A sensible wide reading of 'ARM' accepts it."
+  },
+  {
+   "guess": "Snapdragon 8 Gen 2",
+   "verdict": "scope-out",
+   "why": "A specific phone SoC, not a core. The wide chip reading is sensible but the scope rules it out."
+  },
+  {
+   "guess": "Raspberry Pi",
+   "verdict": "fair",
+   "why": "A board, not a core or even a chip. It is outside every sensible reading of 'core'."
+  },
+  {
+   "guess": "Tegra X1",
+   "verdict": "scope-out",
+   "why": "An Nvidia SoC. It is chip-level, which a wide reading includes but the scope excludes. Its cores (Cortex-A57/A53) are in the bank."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes famous ARM-based chips such as Apple M1, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as ARM-designed cores only, so licensee custom cores and third-party designs in the bank feel wrong."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as ARM-designed cores plus architecture generations. Vendor microarchitecture codenames feel out of place, and they also widen to family or architecture names such as ARM7 and ARM9."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats 'core' as any ARM-based phone or device chip, so SoC and board guesses were rejected."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Kryo",
+   "objection": "Systems engineer and CS student: Qualcomm's custom core brand, not an ARM-designed core."
+  },
+  {
+   "answer": "XScale",
+   "objection": "Systems engineer and CS student: Intel's implementation of the StrongARM lineage, not an ARM-designed core."
+  },
+  {
+   "answer": "Firestorm",
+   "objection": "Systems engineer and CS student: Apple's own microarchitecture, not an ARM core."
+  },
+  {
+   "answer": "Oryon",
+   "objection": "Systems engineer and CS student: Qualcomm's own custom core, not designed by ARM."
+  },
+  {
+   "answer": "Carmel",
+   "objection": "Systems engineer and CS student: Nvidia's custom core, not an ARM-designed core."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Engineers read 'ARM core' as ARM-designed cores only, yet the bank holds many licensee custom cores (Kryo, Firestorm, Carmel, Oryon). Casual players guess chips such as Apple M1 and Snapdragon, which are rejected.",
+ "reword": "Name a CPU core design for the ARM architecture (not a whole chip)",
+ "sourcing": "curated",
+ "sourcing_why": "Core names are real and documented, but they must be assembled from ARM's product lists, licensee documentation, and kernel and firmware sources. No single registry covers ARM and licensee cores.",
+ "structure": "fine"
+}

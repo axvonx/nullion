@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "concurrent",
+   "verdict": "bank-gap",
+   "why": "The bank has 'concurrent programming', and 'concurrent' alone is a standard short form of a paradigm the scope includes (concurrent and message-passing), so the matcher should accept it."
+  },
+  {
+   "guess": "scripting",
+   "verdict": "fair",
+   "why": "Scripting describes how a language is run or used, not a style of computation, and it appears in neither the scope nor the bank."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as day-to-day styles of writing code and would object to formal calculi and models: lambda calculus, combinatory logic, CCS, pi-calculus, membrane computing, Linda coordination model, Kahn process networks, bigraphical programming."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as practical ways of structuring programs and would object to lambda calculus, CCS, pi-calculus, membrane computing, combinatory logic, Linda coordination model, chemical programming model, bigraphical programming."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as the textbook taxonomy and would object to CCS, pi-calculus, process calculus, membrane computing, Linda coordination model, communicating sequential processes, Kahn process networks as formalisms rather than paradigms."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as familiar kinds of programming and would object to lambda calculus, combinatory logic, CCS, pi-calculus, membrane computing, Linda coordination model, quantum programming, term rewriting as sounding like math, biology or physics."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "pi-calculus",
+   "objection": "Web dev, systems, student and gamer readers all call it a formal calculus, not a style of programming."
+  },
+  {
+   "answer": "CCS",
+   "objection": "All four readers see a process algebra or an opaque acronym, not a paradigm."
+  },
+  {
+   "answer": "membrane computing",
+   "objection": "All four readers see a bio-inspired model of computation, not a programming paradigm."
+  },
+  {
+   "answer": "Linda coordination model",
+   "objection": "All four readers see a coordination model, not a paradigm."
+  },
+  {
+   "answer": "lambda calculus",
+   "objection": "Web dev, systems and gamer readers see a math formalism, not a way of programming."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The scope counts formal models of computation (calculi, coordination models, membrane computing) as paradigms, but every reader pictures practical programming styles and finds those bank answers out of place, and 'concurrent' is turned away.",
+ "reword": "Name a programming paradigm or model of computation (e.g. functional, actor model)",
+ "sourcing": "curated",
+ "sourcing_why": "Real, named paradigms exist, but no authoritative registry fixes the list. Wikipedia categories and textbooks must be combined, and the formalism boundary is a judgement call.",
+ "structure": "fine"
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "phpBB",
+     "why": "Forum software, not a CMS or site builder."
+    },
+    {
+     "answer": "vBulletin",
+     "why": "Forum software, not a CMS."
+    },
+    {
+     "answer": "Discourse",
+     "why": "Discussion forum platform, not a CMS or site builder."
+    },
+    {
+     "answer": "Notion",
+     "why": "Note/workspace tool, not really a CMS or site builder."
+    },
+    {
+     "answer": "Substack",
+     "why": "Newsletter platform, not a CMS or site builder."
+    },
+    {
+     "answer": "WooCommerce",
+     "why": "E-commerce plugin for WordPress, not a CMS itself."
+    },
+    {
+     "answer": "Radio UserLand",
+     "why": "Old blogging/aggregator tool, a stretch as a CMS."
+    },
+    {
+     "answer": "Slash",
+     "why": "Slashdot-style news/discussion engine, not really a CMS."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "WooCommerce",
+     "why": "A shop plugin, not a CMS or site builder."
+    },
+    {
+     "answer": "phpBB",
+     "why": "A forum package, not a CMS or site builder."
+    },
+    {
+     "answer": "Notion",
+     "why": "A note-taking app, not a site builder."
+    },
+    {
+     "answer": "Discourse",
+     "why": "A forum tool, not a CMS."
+    },
+    {
+     "answer": "Shopify",
+     "why": "An e-commerce platform, not what I think of as a website builder."
+    },
+    {
+     "answer": "Substack",
+     "why": "A newsletter service, not a CMS."
+    },
+    {
+     "answer": "Spree Commerce",
+     "why": "E-commerce framework, not a CMS."
+    },
+    {
+     "answer": "commercetools",
+     "why": "Commerce API platform, not a CMS or site builder."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "phpBB",
+     "why": "Forum software, not a CMS."
+    },
+    {
+     "answer": "vBulletin",
+     "why": "Forum software, not a CMS."
+    },
+    {
+     "answer": "XenForo",
+     "why": "Forum software, not a CMS."
+    },
+    {
+     "answer": "Notion",
+     "why": "Productivity workspace, not a CMS or site builder."
+    },
+    {
+     "answer": "Tumblr",
+     "why": "Social microblogging service, not a CMS or site builder."
+    },
+    {
+     "answer": "Substack",
+     "why": "Newsletter platform, not a CMS."
+    },
+    {
+     "answer": "commercetools",
+     "why": "Headless commerce API, not a CMS."
+    },
+    {
+     "answer": "Spree Commerce",
+     "why": "E-commerce framework, not a CMS."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Contentful",
+     "why": "Headless CMS for developers, not a consumer site builder."
+    },
+    {
+     "answer": "Adobe Experience Manager",
+     "why": "Enterprise CMS, not a tool for a small blog or site."
+    },
+    {
+     "answer": "Sitecore",
+     "why": "Enterprise CMS, not something for making a small site."
+    },
+    {
+     "answer": "Strapi",
+     "why": "Developer-oriented headless CMS, not drag-and-drop."
+    },
+    {
+     "answer": "Sanity",
+     "why": "Developer-oriented headless CMS, not a consumer builder."
+    },
+    {
+     "answer": "Liferay",
+     "why": "Enterprise portal platform, not a small site tool."
+    },
+    {
+     "answer": "commercetools",
+     "why": "Enterprise commerce API, not a site builder."
+    },
+    {
+     "answer": "Oracle WebCenter",
+     "why": "Enterprise content platform, not a small-site tool."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "prompt": "Name an AI program from before 2012",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any famous AI system or program created before 2012, probably a well-known chatbot or game-playing AI, though they would wonder if modern-style ML counts.",
+   "answers": [
+    "Deep Blue",
+    "ELIZA",
+    "Watson",
+    "Siri",
+    "A.L.I.C.E.",
+    "Cleverbot"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a historic AI program or expert system from before 2012, widening it to classic symbolic or game-playing software rather than just chatbots.",
+   "answers": [
+    "Deep Blue",
+    "ELIZA",
+    "SHRDLU",
+    "MYCIN",
+    "Logic Theorist",
+    "Watson"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a landmark AI program from the research history of the field, such as early symbolic, expert-system or game-playing programs, before the deep learning boom of 2012.",
+   "answers": [
+    "ELIZA",
+    "SHRDLU",
+    "Deep Blue",
+    "MYCIN",
+    "General Problem Solver",
+    "Logic Theorist"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an AI that existed before 2012, narrowing toward well-known chatbots, assistants, game opponents or famous computer-vs-human matches.",
+   "answers": [
+    "Deep Blue",
+    "Watson",
+    "Siri",
+    "Cleverbot",
+    "ELIZA",
+    "Clippy"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only programs from AI research history (symbolic AI, expert systems), excluding consumer products like Siri or Clippy",
+  "Only chatbots or conversational programs (ELIZA, A.L.I.C.E., Cleverbot, Siri)",
+  "Only game-playing AIs (Deep Blue, Chinook, TD-Gammon, Samuel's checkers program)",
+  "Video game AI, meaning in-game opponents or NPC behavior (Pac-Man ghosts, F.E.A.R. enemies, Creatures, Black & White)",
+  "Machine learning systems or algorithms (perceptron, backpropagation, neural nets, SVMs), not just named programs",
+  "Fictional AI programs from before 2012 (HAL 9000, Skynet, GLaDOS, WOPR, Clippy-like characters)",
+  "Expert systems only (MYCIN, DENDRAL, XCON, Cyc)",
+  "Robots or robotic software (Shakey, ASIMO, Roomba), treating AI as embodied systems",
+  "AI programs released or created before 2012 that still run today, including modern versions of old systems",
+  "Any AI product or service, including search, recommendation or spam filters (Google PageRank, Netflix recommender)"
+ ]
+}

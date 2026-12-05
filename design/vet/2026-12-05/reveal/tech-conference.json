@@ -1,0 +1,129 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "FPGA",
+     "why": "A chip technology, not a conference or trade show."
+    },
+    {
+     "answer": "MICCAI",
+     "why": "A medical imaging academic conference, far from web or app development."
+    },
+    {
+     "answer": "International Solid-State Circuits Conference",
+     "why": "A chip-circuit research venue, not a developer event."
+    },
+    {
+     "answer": "ICRA",
+     "why": "A robotics research conference, not software, web or cloud."
+    },
+    {
+     "answer": "Symposium on Discrete Algorithms",
+     "why": "A purely theoretical academic symposium."
+    },
+    {
+     "answer": "International Symposium on Microarchitecture",
+     "why": "A CPU-design research venue, not a developer event."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "ChinaJoy",
+     "why": "A consumer games expo, not hardware or systems."
+    },
+    {
+     "answer": "Brasil Game Show",
+     "why": "A consumer gaming show, not a systems event."
+    },
+    {
+     "answer": "BloggerCon",
+     "why": "A blogging meetup with nothing to do with hardware."
+    },
+    {
+     "answer": "Search Engine Strategies",
+     "why": "A marketing and SEO conference."
+    },
+    {
+     "answer": "Summer Game Fest",
+     "why": "A game announcement showcase, not a systems event."
+    },
+    {
+     "answer": "Re:publica",
+     "why": "A digital society and culture festival, not a systems event."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "FPGA",
+     "why": "A hardware technology, not a conference."
+    },
+    {
+     "answer": "BattleHack",
+     "why": "A sponsored hackathon competition, not a conference."
+    },
+    {
+     "answer": "Tech Field Day",
+     "why": "A vendor presentation series, not a conference."
+    },
+    {
+     "answer": "Summer Game Fest",
+     "why": "A game-trailer showcase, not an academic or major industry conference."
+    },
+    {
+     "answer": "Rewired State",
+     "why": "A hack-day organisation, not a conference."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "SIGMOD",
+     "why": "A database research conference, not a consumer expo."
+    },
+    {
+     "answer": "VLDB",
+     "why": "A database research conference, not a consumer expo."
+    },
+    {
+     "answer": "Operating Systems Design and Implementation",
+     "why": "A specialist academic venue, not a consumer expo."
+    },
+    {
+     "answer": "CRYPTO",
+     "why": "A cryptography research conference, not a gadget or games expo."
+    },
+    {
+     "answer": "KDD",
+     "why": "A data mining research conference."
+    },
+    {
+     "answer": "Conference on Neural Information Processing Systems",
+     "why": "An academic machine learning conference, not a consumer expo."
+    },
+    {
+     "answer": "International Symposium on Microarchitecture",
+     "why": "A CPU-design research symposium."
+    },
+    {
+     "answer": "FPGA",
+     "why": "A chip technology, not an event."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

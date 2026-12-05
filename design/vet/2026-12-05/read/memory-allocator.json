@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a memory allocator",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asks for the name of a memory allocator, likely a malloc implementation or the thing that manages heap memory, probably well-known ones like jemalloc, but they might also think of garbage collectors or runtime memory managers.",
+   "answers": [
+    "malloc",
+    "jemalloc",
+    "tcmalloc",
+    "garbage collector",
+    "new",
+    "mimalloc"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asks for a named dynamic memory allocator implementation (libc or third-party malloc replacement, kernel allocator, or embedded heap scheme), not just the generic function.",
+   "answers": [
+    "jemalloc",
+    "tcmalloc",
+    "glibc malloc",
+    "ptmalloc",
+    "dlmalloc",
+    "slab"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asks for an allocation algorithm or strategy such as those taught in OS courses, e.g. buddy system or first fit, as well as the malloc family.",
+   "answers": [
+    "malloc",
+    "buddy allocator",
+    "slab allocator",
+    "first fit",
+    "best fit",
+    "free list"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure, maybe thinks of RAM or memory management tools, and falls back on malloc or whatever they have heard of; may widen to anything that manages memory.",
+   "answers": [
+    "malloc",
+    "RAM",
+    "garbage collector",
+    "jemalloc",
+    "heap",
+    "virtual memory"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any function or keyword that allocates memory (malloc, calloc, realloc, new, alloca)",
+  "Allocation algorithms or strategies (first fit, best fit, buddy system, slab, TLSF) rather than named implementations",
+  "Garbage collectors or runtime memory managers (JVM GC, Go runtime, .NET GC) as memory allocators",
+  "Kernel-level physical or page allocators (Linux page allocator, SLUB, kmalloc, vmalloc)",
+  "Language-specific allocators or allocator interfaces (C++ std::allocator, Rust's global allocator, Zig allocators)",
+  "GPU or hardware memory allocators (CUDA malloc, Vulkan Memory Allocator)",
+  "Arena or region allocators, bump or pool allocators as patterns",
+  "Memory management hardware or components like the MMU, or RAM modules, read loosely as 'memory allocator'"
+ ]
+}

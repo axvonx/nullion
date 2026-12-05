@@ -1,0 +1,149 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "OPT",
+     "why": "EDNS pseudo-record, never set in a registrar or Cloudflare panel"
+    },
+    {
+     "answer": "TSIG",
+     "why": "Transaction signature meta-record, not a zone record you point a site at"
+    },
+    {
+     "answer": "TKEY",
+     "why": "Key-exchange meta-record, not a record you configure for a host"
+    },
+    {
+     "answer": "NULL",
+     "why": "Experimental placeholder type, not a real record you would set"
+    },
+    {
+     "answer": "MD",
+     "why": "Obsolete mail-destination type, superseded by MX"
+    },
+    {
+     "answer": "MF",
+     "why": "Obsolete mail-forwarder type, superseded by MX"
+    },
+    {
+     "answer": "NBSTAT",
+     "why": "NetBIOS/WINS legacy type, not a normal DNS record"
+    },
+    {
+     "answer": "UNSPEC",
+     "why": "Reserved, unspecified type, not a usable record"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "NBSTAT",
+     "why": "WINS/NetBIOS legacy type, not a standard DNS RR"
+    },
+    {
+     "answer": "NB",
+     "why": "WINS/NetBIOS legacy type, not a standard DNS RR"
+    },
+    {
+     "answer": "WALLET",
+     "why": "Informal, non-standard type, not a real zone-file record"
+    },
+    {
+     "answer": "SINK",
+     "why": "Expired experimental draft, never standardized"
+    },
+    {
+     "answer": "UNSPEC",
+     "why": "Reserved placeholder, not a real record type"
+    },
+    {
+     "answer": "EID",
+     "why": "Nimrod-era type, never standardized or used in zones"
+    },
+    {
+     "answer": "UID",
+     "why": "Reserved IANA type with no standard use"
+    },
+    {
+     "answer": "GID",
+     "why": "Reserved IANA type with no standard use"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "OPT",
+     "why": "EDNS pseudo-RR, not in the RFC 1035 textbook table"
+    },
+    {
+     "answer": "TSIG",
+     "why": "Meta-RR for transaction signing, not a textbook resource record"
+    },
+    {
+     "answer": "TKEY",
+     "why": "Meta-RR for key exchange, not a textbook resource record"
+    },
+    {
+     "answer": "NBSTAT",
+     "why": "WINS/NetBIOS type, not a DNS resource record in textbooks"
+    },
+    {
+     "answer": "NB",
+     "why": "WINS/NetBIOS type, not a DNS resource record in textbooks"
+    },
+    {
+     "answer": "WALLET",
+     "why": "Informal, non-standard type that textbooks never list"
+    },
+    {
+     "answer": "SINK",
+     "why": "Never-standardized draft type"
+    },
+    {
+     "answer": "UNSPEC",
+     "why": "Reserved placeholder, not a real resource record"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "OPT",
+     "why": "Pseudo-record that never appears in a DNS panel"
+    },
+    {
+     "answer": "TSIG",
+     "why": "Internal signing mechanism, not a record you edit"
+    },
+    {
+     "answer": "TKEY",
+     "why": "Internal key-exchange mechanism, not a record you edit"
+    },
+    {
+     "answer": "NULL",
+     "why": "Placeholder type, not a record you would add"
+    },
+    {
+     "answer": "NBSTAT",
+     "why": "Legacy Windows name-service type, not a DNS panel record"
+    },
+    {
+     "answer": "UNSPEC",
+     "why": "Reserved placeholder, not an actual record"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

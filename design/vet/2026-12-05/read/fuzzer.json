@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a fuzzer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a software fuzzing tool that feeds random or malformed input to programs to find bugs, likely a well-known security/testing tool, possibly also a JS or API fuzzer.",
+   "answers": [
+    "AFL",
+    "libFuzzer",
+    "Jazzer",
+    "Burp Suite",
+    "OWASP ZAP",
+    "ffuf"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a fuzz-testing tool for finding crashes and memory bugs in native code, kernels, firmware or protocols, narrowed to coverage-guided tools.",
+   "answers": [
+    "AFL++",
+    "libFuzzer",
+    "syzkaller",
+    "honggfuzz",
+    "AFL",
+    "Peach"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a program-testing tool that does fuzz testing, as covered in software testing and security courses, widened to include classic and research fuzzers.",
+   "answers": [
+    "AFL",
+    "libFuzzer",
+    "AFL++",
+    "KLEE",
+    "Peach",
+    "honggfuzz"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a hacking or security tool that throws random junk at software to break it; unsure of specific names, so they reach for tools known from hacking and security circles.",
+   "answers": [
+    "AFL",
+    "Burp Suite",
+    "Metasploit",
+    "Kali",
+    "ffuf",
+    "wfuzz"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Fuzzer as a web content or directory discovery tool (ffuf, wfuzz, dirb, gobuster)",
+  "Fuzzer as a network protocol fuzzer (Peach, Sulley, boofuzz, Scapy)",
+  "Fuzzer as a specific kernel or OS fuzzer (syzkaller, Trinity)",
+  "Fuzzer as a language-specific fuzzer (go-fuzz, cargo-fuzz, Atheris, Jazzer)",
+  "Fuzzer as a person or entity that fuzzes, rather than a tool",
+  "Fuzzer as a hardware or CPU fuzzer (e.g. for RTL or processor verification)",
+  "Fuzzer as a general web security scanner that includes fuzzing (Burp Intruder, ZAP)",
+  "Fuzzer as a property-based testing library (Hypothesis, QuickCheck)",
+  "Fuzzer in the sense of a guitar effects pedal (Fuzz Face, Big Muff)",
+  "Fuzzer as a symbolic or concolic execution tool (KLEE, angr)"
+ ]
+}

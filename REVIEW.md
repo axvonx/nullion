@@ -11,6 +11,13 @@ queue current").
    target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
    Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Its section D lists round 2's 45,
    building now (drafts until approved).
+2. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
+   (`scripts/bank/vet.py`): simulated players read each prompt cold, the game's matcher scored their guesses, each
+   player saw the reveal, and Sonnet judged everything against the scope. Section 1 is the 40 highest-risk prompts.
+   The worst are guesses a sensible reading includes but the scope turns away: `microprocessor` rejects Ryzen and
+   M1, `file-sharing` rejects Dropbox, `image-filter` rejects blur. Fix each by rewording the prompt or by widening
+   the scope. Section 3 lists near-repeats and topic clusters, and how close today's schedule puts them. Tick the
+   rewords you accept; nothing is applied yet.
 
 Settled 2026-12-05: all six earlier sheets, with Claude's recommendations (owner: "settle all outstanding
 reviews with the recommendations you've set, I agree on them"):

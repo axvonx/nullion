@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Selenium",
+   "verdict": "scope-out",
+   "why": "Three of four players typed it under a sensible reading (browser/E2E testing); the scope excludes browser drivers, so players will feel cheated."
+  },
+  {
+   "guess": "Ceedling",
+   "verdict": "scope-out",
+   "why": "A C unit-test build/runner wrapper around Unity and CMock; reads as a test framework to embedded engineers but is a build tool, not in the scope or bank."
+  },
+  {
+   "guess": "Postman",
+   "verdict": "scope-out",
+   "why": "An API testing tool that many would call a testing tool, but it is not a test framework in the scope's sense (no library for writing tests in a language)."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks JS/web unit, integration and E2E, though widens to any language; would object to kernel and system harnesses."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans to C/C++ unit frameworks; sees web E2E and BDD tools as outside."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds xUnit-style unit frameworks only; excludes BDD, E2E, and system suites."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Unsure; may read as game QA or benchmarking and guesses developer tools by name recognition."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Cucumber",
+   "objection": "Systems engineer and CS student: a BDD acceptance tool, not an xUnit-style unit framework."
+  },
+  {
+   "answer": "Cypress",
+   "objection": "Systems engineer and CS student: a browser E2E tool, not a unit framework."
+  },
+  {
+   "answer": "Linux Test Project",
+   "objection": "CS student and web developer: a kernel test suite collection, not a framework."
+  },
+  {
+   "answer": "GCC testsuite",
+   "objection": "CS student and web developer: a compiler's own test suite, not a reusable framework."
+  },
+  {
+   "answer": "Criterion",
+   "objection": "Several players read it as a benchmarking library or film brand, not a test framework."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'test framework' as a unit or E2E testing tool and several typed Selenium, which the scope excludes as a browser driver, while the bank includes kernel and compiler suites and E2E tools that narrower readers reject.",
+ "reword": "Name a software test framework (a library or tool that runs automated tests)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named but must be assembled from many language ecosystems, OS projects and toolchains; there is no single registry.",
+ "structure": "fine"
+}

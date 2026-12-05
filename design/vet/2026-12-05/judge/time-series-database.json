@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Elasticsearch",
+   "verdict": "fair",
+   "why": "A general-purpose search and analytics engine. It is used for logs and metrics but is not designed primarily for timestamped measurements, so it falls under the general-purpose exclusion."
+  },
+  {
+   "guess": "Cassandra",
+   "verdict": "fair",
+   "why": "A general-purpose wide-column store. It underlies KairosDB, but Cassandra itself has no time-series design, so rejecting it is defensible."
+  },
+  {
+   "guess": "Grafana",
+   "verdict": "fair",
+   "why": "A dashboard and visualizer that stores no measurements. It is a wrong category even though it sits in the ecosystem."
+  },
+  {
+   "guess": "Home Assistant",
+   "verdict": "fair",
+   "why": "A home-automation platform, not a database."
+  },
+  {
+   "guess": "Telegraf",
+   "verdict": "fair",
+   "why": "A collector or agent that ships metrics to a store; it does not store them."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Holds a metrics/monitoring (Grafana-style) sense. Would object to FAME, Wonderware Historian, and likely other industrial or finance historians (PI System, Proficy Historian, PHD Historian, Canary Historian) as not metrics databases."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds a sensor/telemetry/IoT sense. Would object to the finance and econometrics entries FAME and Arctic."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads 'database system' as a whole DBMS. Would object to the formats, components and schemes Whisper, TsFile, TSM, Gorilla and Ceres, and to FAME as a non-textbook TSDB."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds a home-logging sense (Raspberry Pi or NAS). Would object to PI System, Wonderware Historian, Proficy Historian, Canary Historian, FAME, kdb+ and Azure Data Explorer."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Whisper",
+   "objection": "Graphite's on-disk file format, not a database (student, developer)."
+  },
+  {
+   "answer": "TsFile",
+   "objection": "A file format, not a database (student, developer)."
+  },
+  {
+   "answer": "TSM",
+   "objection": "InfluxDB's internal storage engine component, not a database you would name (student, developer)."
+  },
+  {
+   "answer": "Gorilla",
+   "objection": "A paper and compression design that cannot be deployed or installed (student, developer, engineer, hobbyist)."
+  },
+  {
+   "answer": "FAME",
+   "objection": "A legacy econometrics/finance system, unrelated to metrics, sensors or home logging (all four readers)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt says 'database', but the bank also holds file formats, compression schemes, engine components (Whisper, TsFile, TSM, Gorilla) and industrial or finance historians (FAME, Wonderware, PI), which several reader types reject as not databases or not their kind of time series.",
+ "reword": "Name a database or storage engine built for timestamped measurements (metrics, sensor or tick data)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real, named products and projects, but they must be assembled from vendor lists, DB-Engines-style rankings, papers and wiki categories. No single authoritative registry defines them.",
+ "structure": "fine"
+}

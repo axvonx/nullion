@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "augmented transition network parsing",
+     "why": "That's a natural-language grammar formalism, not something I'd use on JSON, HTML or XML."
+    },
+    {
+     "answer": "Valiant's algorithm",
+     "why": "It's a theoretical matrix-multiplication result for parsing, not a parser approach I'd ever use."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "CYK algorithm",
+     "why": "It's a cubic-time textbook algorithm that nobody uses for compilers or protocol decoding."
+    },
+    {
+     "answer": "Valiant's algorithm",
+     "why": "It's a theoretical bound on general CFG recognition, not a practical firmware or compiler technique."
+    },
+    {
+     "answer": "augmented transition network parsing",
+     "why": "It's used for natural-language processing, not for languages or protocols."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "shunting yard algorithm",
+     "why": "It converts infix to postfix notation, and it isn't a CFG parsing algorithm in the textbook sense."
+    },
+    {
+     "answer": "Marpa",
+     "why": "It's a parser software project, not a named algorithm, though it's built on Earley."
+    },
+    {
+     "answer": "tail recursive parser",
+     "why": "It describes an implementation style, not a named parsing algorithm."
+    },
+    {
+     "answer": "augmented transition network parsing",
+     "why": "It's a natural-language formalism beyond plain context-free grammars."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "ELIZA",
+     "why": "1960s script, not a modern LLM product"
+    },
+    {
+     "answer": "Dr. Sbaitso",
+     "why": "1990s DOS toy, not a modern LLM"
+    },
+    {
+     "answer": "PARRY",
+     "why": "1970s simulation, not a modern LLM assistant"
+    },
+    {
+     "answer": "Racter",
+     "why": "old program, not a modern LLM"
+    },
+    {
+     "answer": "Genial Understander System",
+     "why": "obscure historical program, not modern LLM"
+    },
+    {
+     "answer": "MegaHAL",
+     "why": "old Markov chatbot, not an LLM"
+    },
+    {
+     "answer": "Eugene Goostman",
+     "why": "scripted Turing test bot, not a modern assistant"
+    },
+    {
+     "answer": "SmarterChild",
+     "why": "2000s IM bot, not a modern LLM"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Amazon Q",
+     "why": "enterprise/developer tool more than a chatbot or voice assistant"
+    },
+    {
+     "answer": "Intercom Fin",
+     "why": "customer support SaaS agent, not a general assistant"
+    },
+    {
+     "answer": "Neuro-sama",
+     "why": "a streamer AI persona, not an assistant"
+    },
+    {
+     "answer": "Woebot",
+     "why": "a therapy app, not a general assistant"
+    },
+    {
+     "answer": "Brave Leo",
+     "why": "a browser feature, not a standalone assistant"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Neuro-sama",
+     "why": "a VTuber streamer persona, not a textbook chatbot or assistant"
+    },
+    {
+     "answer": "Intercom Fin",
+     "why": "commercial support product, not a notable chatbot"
+    },
+    {
+     "answer": "Amazon Q",
+     "why": "a product feature rather than a chatbot"
+    },
+    {
+     "answer": "My AI",
+     "why": "a Snapchat feature, generic name, not a distinct chatbot"
+    },
+    {
+     "answer": "Brave Leo",
+     "why": "a browser feature, not a notable chatbot"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Genial Understander System",
+     "why": "unknown, sounds like an obscure academic program, not something used"
+    },
+    {
+     "answer": "Racter",
+     "why": "old academic program, not something I've used"
+    },
+    {
+     "answer": "PARRY",
+     "why": "1970s research program, not a usable chatbot"
+    },
+    {
+     "answer": "Eugene Goostman",
+     "why": "a Turing test stunt, not a real assistant"
+    },
+    {
+     "answer": "Amazon Q",
+     "why": "a developer or enterprise tool, not a consumer chatbot"
+    },
+    {
+     "answer": "Intercom Fin",
+     "why": "a business support agent, not something I've used"
+    },
+    {
+     "answer": "Meena",
+     "why": "a research model, not a usable product"
+    },
+    {
+     "answer": "Sparrow",
+     "why": "a research prototype, not a usable product"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

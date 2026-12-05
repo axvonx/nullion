@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "permission denied",
+   "verdict": "fair",
+   "why": "A message string, not an E-name; the prompt asks for a value by name and the scope excludes strerror text."
+  },
+  {
+   "guess": "file not found",
+   "verdict": "fair",
+   "why": "Not an errno name or even the exact strerror string; a loose paraphrase."
+  },
+  {
+   "guess": "no such file or directory",
+   "verdict": "scope-out",
+   "why": "The exact strerror text for ENOENT; a casual player reasonably reads 'errno value' as what the terminal prints, but the scope excludes message strings."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of codes seen in Node/Python/C errors; kernel-internal restart, probe and NFS codes fall outside that sense."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of errno.h userspace constants; kernel-only codes like ERESTART_RESTARTBLOCK, EIOCBQUEUED, ENOIOCTLCMD and EJUKEBOX are outside it."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of classic POSIX constants; Linux-specific and kernel-internal codes fall outside, and they object strongly."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of errors seen in a terminal and may type the message text; internal kernel codes fall outside."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "ERESTART_RESTARTBLOCK",
+   "objection": "Kernel-internal restart code that never reaches userspace; the app developer, systems engineer, textbook student and hobbyist all object."
+  },
+  {
+   "answer": "EIOCBQUEUED",
+   "objection": "Internal async-I/O kernel value, not a userspace errno; the systems engineer and the hobbyist object."
+  },
+  {
+   "answer": "ENOIOCTLCMD",
+   "objection": "Kernel-internal, never returned to apps and not in userspace errno.h; four readers object."
+  },
+  {
+   "answer": "EJUKEBOX",
+   "objection": "NFS-server-internal code, not in errno.h and not POSIX; all four readers object."
+  },
+  {
+   "answer": "EPROBE_DEFER",
+   "objection": "Driver-probe internal code, not an app-level error and not in any man page; the app developer and textbook student object."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'Linux errno value' as the userspace errno.h or POSIX set, but the bank also accepts kernel-internal codes (restart, probe, NFS) and Linux headers that never reach userspace; the exact message text is also turned away.",
+ "reword": "Name a Linux errno constant (kernel-internal ones count)",
+ "sourcing": "enumerable",
+ "sourcing_why": "Defined by the Linux errno headers and glibc errno.h, which list every member.",
+ "structure": "fine"
+}

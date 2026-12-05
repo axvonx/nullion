@@ -1,0 +1,92 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "aws-lc-sys",
+     "why": "Raw FFI bindings to a C library, not a Rust library I'd name."
+    },
+    {
+     "answer": "libgit2-sys",
+     "why": "A -sys binding stub, not a real Rust library."
+    },
+    {
+     "answer": "zstd-sys",
+     "why": "Low-level generated C bindings, not something I'd call a crate to name."
+    },
+    {
+     "answer": "wasm-bindgen-macro-support",
+     "why": "Internal helper crate of wasm-bindgen, not meant to be used directly."
+    },
+    {
+     "answer": "mdbook",
+     "why": "This is a command-line tool for building books, not a library I'd depend on."
+    },
+    {
+     "answer": "userfaultfd-sys",
+     "why": "Raw Linux syscall bindings, not a general-purpose library."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "wasm-bindgen-macro-support",
+     "why": "An internal implementation-detail crate, not a foundational library."
+    },
+    {
+     "answer": "tree-sitter-sdml",
+     "why": "A niche grammar package, not a standard or foundational crate."
+    },
+    {
+     "answer": "zoneinfo-compiled",
+     "why": "A tiny data-packaging crate, not a well-known library."
+    },
+    {
+     "answer": "versionize-derive",
+     "why": "An internal derive-macro sub-crate, not a standalone library."
+    },
+    {
+     "answer": "mdbook",
+     "why": "A documentation tool, not a library from the ecosystem."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "mdbook",
+     "why": "This is a documentation tool, not a library for games or anything I'd call a crate."
+    },
+    {
+     "answer": "aws-lc-sys",
+     "why": "Sounds like a cloud or crypto binding, not a game-related library."
+    },
+    {
+     "answer": "libgit2-sys",
+     "why": "An internal binding to Git, not a library I'd recognise."
+    },
+    {
+     "answer": "tree-sitter-vim",
+     "why": "A Vim syntax-parsing package, not a library in my sense."
+    },
+    {
+     "answer": "zstd-sys",
+     "why": "Raw compression bindings, not a game-related library."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

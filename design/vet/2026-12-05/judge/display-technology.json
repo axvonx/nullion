@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "LED",
+   "verdict": "bank-gap",
+   "why": "Players mean LED display, and the bank already has 'LED display' and 'LED video wall'; the bare 'LED' alias is missing from the matcher."
+  },
+  {
+   "guess": "TFT",
+   "verdict": "bank-gap",
+   "why": "TFT is a standard shorthand for TFT LCD, which is in the bank; the alias is missing."
+  },
+  {
+   "guess": "7-segment",
+   "verdict": "bank-gap",
+   "why": "A seven-segment display is a segment display, which is in the bank; the alias is missing."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as modern phone/monitor panel types; would object to Skiatron, flying-spot store, Eidophor, Heliodisplay, Aiken tube, magic eye tube, Dekatron and storage tube as not panel types."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as physical display devices and panel technologies, including e-paper and segment displays, which the scope covers; the interface widening did not affect their answers."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants fundamental technology categories, not brands; would object to Trinitron, QLED, Quintrix, Panaplex and Crystal LED, though the scope allows product-family names."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as monitor/TV panel types; would object to Dekatron, magic eye tube, Aiken tube, Nimo tube, scotophor, Penetron, Eidophor and flying-spot store."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "flying-spot store",
+   "objection": "Raised by all four readers. It is a memory device, not an output display, so this is a membership problem."
+  },
+  {
+   "answer": "Dekatron",
+   "objection": "Raised by three readers. It is a counting/decade tube, not a screen."
+  },
+  {
+   "answer": "magic eye tube",
+   "objection": "Raised by three readers. It is a tuning indicator, not a display for content."
+  },
+  {
+   "answer": "scotophor",
+   "objection": "It is a material rather than a display technology (gamer reading)."
+  },
+  {
+   "answer": "Heliodisplay",
+   "objection": "Raised by three readers. It is a branded air-projection product, not a distinct technology."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Three natural guesses (LED, TFT, 7-segment) were turned away because the bank lacks their aliases, and the reveal includes memory and indicator tubes (flying-spot store, Dekatron, magic eye tube) that several readers reject as not displays.",
+ "reword": "Name a display technology (how a screen forms an image, e.g. LCD)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real, named technologies, but they must be assembled from many wiki categories, and the edges (indicator tubes, brands, projection) are a judgement call.",
+ "structure": "fine"
+}

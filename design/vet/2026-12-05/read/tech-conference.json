@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a tech conference or trade show",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any well-known tech event, mostly software, web, mobile and cloud developer conferences, but trade shows like CES also count.",
+   "answers": [
+    "WWDC",
+    "Google I/O",
+    "AWS re:Invent",
+    "Microsoft Build",
+    "CES",
+    "KubeCon"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a hardware, semiconductor, or systems-oriented conference or trade show, though general big-name events are also fine.",
+   "answers": [
+    "CES",
+    "Computex",
+    "Hot Chips",
+    "Embedded World",
+    "Mobile World Congress",
+    "Supercomputing"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a conference, possibly an academic one such as ACM or IEEE venues, or a famous industry event.",
+   "answers": [
+    "SIGGRAPH",
+    "NeurIPS",
+    "ICML",
+    "CES",
+    "USENIX",
+    "SIGCOMM"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a big consumer-facing expo or convention about gadgets, games and tech, not necessarily a developer event.",
+   "answers": [
+    "CES",
+    "E3",
+    "Gamescom",
+    "Computex",
+    "DEF CON",
+    "PAX"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only consumer electronics and gadget trade shows such as CES, IFA and MWC",
+  "Only developer conferences held by vendors, such as WWDC, Google I/O and Build",
+  "Only academic or research conferences, such as ACM, IEEE, NeurIPS and SIGGRAPH",
+  "Only security conferences, such as Black Hat, DEF CON and RSA",
+  "Only gaming events, such as E3, Gamescom and PAX",
+  "Only events that currently exist, excluding defunct ones such as E3 or Macworld",
+  "Includes broader startup and business events such as Web Summit, TechCrunch Disrupt and SXSW",
+  "Includes open-source and community events such as FOSDEM, PyCon and DEF CON",
+  "Includes industry-specific tech shows such as Embedded World, Automate and NAB Show",
+  "Wider reading includes any event with technology as a theme, such as TED"
+ ]
+}

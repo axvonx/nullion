@@ -1,0 +1,133 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "GRUB stage 1",
+     "why": "That's a component of GRUB, not a separate bootloader; counting it feels like double-dipping."
+    },
+    {
+     "answer": "GRUB stage 1.5",
+     "why": "Just a piece of GRUB, not a bootloader I'd name on its own."
+    },
+    {
+     "answer": "shim",
+     "why": "It's a small UEFI Secure Boot helper that chains to GRUB, not something I'd call a bootloader."
+    },
+    {
+     "answer": "pxeboot",
+     "why": "Sounds like a network boot step, not a bootloader I'd install for dual-boot."
+    },
+    {
+     "answer": "boot0",
+     "why": "Just a boot block stage, not a named bootloader I'd recognize."
+    },
+    {
+     "answer": "winload",
+     "why": "It's a Windows component file, not a bootloader I'd pick for dual-boot."
+    },
+    {
+     "answer": "HP-UX ISL",
+     "why": "It's an obscure initial system loader step, not a normal bootloader to me."
+    },
+    {
+     "answer": "bootblk",
+     "why": "It's a generic boot block, not a named bootloader."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Windows Boot Manager",
+     "why": "It's a boot manager that hands off to winload, so it's arguably not the kernel loader itself."
+    },
+    {
+     "answer": "rEFInd",
+     "why": "It's a boot manager/menu that launches other loaders, not a loader that loads a kernel."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Windows Boot Manager",
+     "why": "It's a boot manager that selects an OS, not the program that loads the kernel."
+    },
+    {
+     "answer": "rEFInd",
+     "why": "It's a boot menu/manager, not a kernel-loading bootloader."
+    },
+    {
+     "answer": "Plop Boot Manager",
+     "why": "A boot manager for choosing devices, not the textbook kernel loader."
+    },
+    {
+     "answer": "Smart Boot Manager",
+     "why": "A boot manager/menu, not a kernel loader."
+    },
+    {
+     "answer": "BootMagic",
+     "why": "A commercial boot-selection utility, not a kernel loader."
+    },
+    {
+     "answer": "OS/2 Boot Manager",
+     "why": "It's a partition-level boot selector, not a kernel loader."
+    },
+    {
+     "answer": "BeOS Boot Manager",
+     "why": "A selector menu, not a kernel loader."
+    },
+    {
+     "answer": "GRUB stage 1",
+     "why": "Only a tiny first stage of GRUB, not a full bootloader."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Depthcharge",
+     "why": "Chromebook firmware payload I've never used; it's not a consumer dual-boot tool."
+    },
+    {
+     "answer": "RouterBOOT",
+     "why": "Router firmware bootloader, not something for dual-boot or USB booting."
+    },
+    {
+     "answer": "MCUboot",
+     "why": "Microcontroller firmware bootloader, nothing to do with PCs or phones."
+    },
+    {
+     "answer": "U-Boot SPL",
+     "why": "Embedded secondary program loader, not a consumer tool."
+    },
+    {
+     "answer": "HP-UX ISL",
+     "why": "Legacy HP-UX server loader, not anything consumer-facing."
+    },
+    {
+     "answer": "arcload",
+     "why": "SGI workstation loader, not a tool I'd use."
+    },
+    {
+     "answer": "MILO",
+     "why": "Alpha firmware loader, not a consumer tool."
+    },
+    {
+     "answer": "RedBoot",
+     "why": "Embedded system bootloader, not consumer-facing."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

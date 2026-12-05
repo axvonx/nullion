@@ -1,0 +1,85 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "float",
+   "verdict": "scope-out",
+   "why": "A sensible reading takes language type names as formats, but the scope rules out data types and keywords like float."
+  },
+  {
+   "guess": "IEEE 754",
+   "verdict": "scope-out",
+   "why": "It is the standard, not one format; the scope counts named formats only. Many players will feel cheated."
+  },
+  {
+   "guess": "float32",
+   "verdict": "scope-out",
+   "why": "It is a type name, excluded by scope, though it plainly denotes binary32. Players will feel cheated since FP32, FP16 and 'single precision' score."
+  },
+  {
+   "guess": "float64",
+   "verdict": "scope-out",
+   "why": "A type name, excluded by scope, though it plainly denotes binary64. FP64 and 'double' score, so this is inconsistent."
+  },
+  {
+   "guess": "decimal",
+   "verdict": "fair",
+   "why": "Too generic; it names a kind, not a specific format. Decimal32, decimal64 and decimal128 would score."
+  },
+  {
+   "guess": "extended precision",
+   "verdict": "bank-gap",
+   "why": "The scope names x87 80-bit extended and extended formats. 'Extended precision' is a common name and the bank has only 'x87 extended' and similar, so it should be an alias."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as the float/double types in languages. They would object to decimal, posit, historical and software-composed formats at the reveal."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Precision-named binary encodings including reduced-precision ML formats, which is what the scope covers."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Named IEEE 754 precisions plus historical formats, in line with the scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as GPU precision levels like FP32 and FP16. They would object to historical mainframe and minicomputer formats, BCD-float, RGBE and posits."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Zilog Z80 BCD-float",
+   "objection": "Obscure BCD routine, outside the developer's and gamer's modern float/GPU sense."
+  },
+  {
+   "answer": "Burroughs B5000 format",
+   "objection": "Ancient mainframe format, outside the gamer's and developer's reading."
+  },
+  {
+   "answer": "Type III unum",
+   "objection": "Posit-like number system that several readers do not count as floating point."
+  },
+  {
+   "answer": "double-double",
+   "objection": "A technique composing two doubles rather than a format, per developer, engineer and student."
+  },
+  {
+   "answer": "posit",
+   "objection": "Alternative number system, not floating point, per developer, student and gamer."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'format' as the language types and the IEEE 754 standard (float, float32, float64, IEEE 754 all rejected), while the scope bans type names and the standard itself, and the bank includes posits, composed doubles and historical formats.",
+ "reword": "Name a floating-point number format (e.g. binary64, bfloat16, an encoding rather than a type name)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from the IEEE standards, vendor and historical manuals, ML specs and papers, with no single registry.",
+ "structure": "fine"
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "GeoCities",
+     "why": "A web hosting service for personal homepages, not a social platform."
+    },
+    {
+     "answer": "SoundCloud",
+     "why": "Primarily an audio hosting/streaming service, not a social network."
+    },
+    {
+     "answer": "Doximity",
+     "why": "A professional directory and tool for doctors; a stretch as a social network."
+    },
+    {
+     "answer": "Untappd",
+     "why": "A beer check-in app; niche utility that barely counts as a social network."
+    },
+    {
+     "answer": "Lego Life",
+     "why": "A kids' app tied to a toy brand, not a general social network."
+    },
+    {
+     "answer": "Dubsmash",
+     "why": "A lip-sync video creation app, not a social network."
+    },
+    {
+     "answer": "Xfire",
+     "why": "A gamer chat/messaging client, not a social network."
+    },
+    {
+     "answer": "Rate Your Music",
+     "why": "A music database and review site, not a social network."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Moltbook",
+     "why": "A social site for AI agents, not for people; doesn't fit a social network in my sense."
+    },
+    {
+     "answer": "Whisper",
+     "why": "An anonymous confession app; I don't see it as a social network."
+    },
+    {
+     "answer": "Dubsmash",
+     "why": "A lip-sync video app, not a social network."
+    },
+    {
+     "answer": "Wanelo",
+     "why": "A shopping app, not a social network."
+    },
+    {
+     "answer": "Untappd",
+     "why": "A beer check-in app; not a social network in my sense."
+    },
+    {
+     "answer": "GeoCities",
+     "why": "A web hosting service for homepages, not a social network."
+    },
+    {
+     "answer": "Xfire",
+     "why": "A game chat client, not a social network."
+    },
+    {
+     "answer": "Doximity",
+     "why": "A professional tool for doctors; a stretch as a social network."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "GeoCities",
+     "why": "A web hosting service, not a graph-based social network."
+    },
+    {
+     "answer": "SoundCloud",
+     "why": "An audio hosting/streaming platform; the social graph is secondary."
+    },
+    {
+     "answer": "Dubsmash",
+     "why": "A video creation app, not a graph-based social network."
+    },
+    {
+     "answer": "Rate Your Music",
+     "why": "A database and review site, not a social network."
+    },
+    {
+     "answer": "Wanelo",
+     "why": "A shopping app, not a social network."
+    },
+    {
+     "answer": "Moltbook",
+     "why": "A site for AI agents, not human users; doesn't fit a social network."
+    },
+    {
+     "answer": "Whyville",
+     "why": "A virtual world for kids, not a social network graph."
+    },
+    {
+     "answer": "Xfire",
+     "why": "A gaming chat client, not a social network."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Doximity",
+     "why": "A professional network for doctors, nothing I'd think of as a social app."
+    },
+    {
+     "answer": "Sermo",
+     "why": "A physicians-only network, too specialized to count."
+    },
+    {
+     "answer": "Moltbook",
+     "why": "A site for AI agents, not for people connecting."
+    },
+    {
+     "answer": "AfterCollege",
+     "why": "A job board for students, not a social app."
+    },
+    {
+     "answer": "Plaxo",
+     "why": "An address book sync tool, not a social app."
+    },
+    {
+     "answer": "Ellevate Network",
+     "why": "A professional networking group for women, not a social app."
+    },
+    {
+     "answer": "Dodgeball",
+     "why": "An early location check-in service; not what I'd call a social app."
+    },
+    {
+     "answer": "Dubsmash",
+     "why": "A lip-sync video app, not a way to connect with people."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

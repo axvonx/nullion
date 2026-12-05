@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a non-cryptographic hash function",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any hash function that isn't a crypto hash like SHA or bcrypt, so things used for hash tables, checksums, or fast fingerprinting; they would likely think of the ones they have seen in libraries, and might fuzzily treat MD5 as acceptable because they use it for ETags.",
+   "answers": [
+    "MurmurHash",
+    "xxHash",
+    "CRC32",
+    "FNV",
+    "CityHash",
+    "djb2"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "A fast non-secure hash for hash tables, checksums, or error detection, with CRC, Fletcher and Jenkins-style hashes counting, and they may widen it to include checksums.",
+   "answers": [
+    "CRC32",
+    "xxHash",
+    "FNV-1a",
+    "MurmurHash3",
+    "Jenkins one-at-a-time",
+    "Adler-32"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A hash function used for hash tables, like the textbook division or multiplication methods, or universal hashing, and they would narrow to classic named schemes while also recalling the well-known ones from lecture.",
+   "answers": [
+    "division method",
+    "multiplication method",
+    "MurmurHash",
+    "FNV",
+    "CRC",
+    "universal hashing"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They only partly know hashing, so they would mostly think of hash names they have seen in file downloads and mods, and they may mistakenly offer MD5 or SHA-1, or even think non-cryptographic means something like unencrypted.",
+   "answers": [
+    "CRC32",
+    "MD5",
+    "SHA-1",
+    "xxHash",
+    "MurmurHash",
+    "Adler-32"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrower: only hash functions designed for hash table lookup, excluding checksums and CRCs.",
+  "Wider: any checksum or error-detecting code, including parity, Luhn, Fletcher, and Adler-32.",
+  "Broken cryptographic hashes such as MD5 or SHA-1 are still non-cryptographic in practice because they are no longer secure, so they count.",
+  "Non-cryptographic means not encryption, so any unkeyed hash, including SHA-256, counts.",
+  "Wider: includes perceptual or locality-sensitive hashes such as pHash, SimHash, and MinHash.",
+  "Wider: includes simple textbook hash schemes or algorithm families rather than named functions, such as the division method, mid-square, and folding.",
+  "Wider: includes the general class of rolling hashes such as Rabin-Karp and Buzhash.",
+  "Narrower: a named hash function that has an implementation in a specific language or standard library, such as Java's hashCode."
+ ]
+}

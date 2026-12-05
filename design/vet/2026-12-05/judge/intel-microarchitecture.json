@@ -1,0 +1,98 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Core",
+   "verdict": "fair",
+   "why": "A brand/product name (Core i7 etc.), explicitly out of scope; the Intel Core microarchitecture is covered by Merom/Conroe, and the bare word is ambiguous with the brand."
+  },
+  {
+   "guess": "Pentium",
+   "verdict": "fair",
+   "why": "A brand name, and the P5 core it first denoted is in the bank; the bare brand is out under any sensible microarchitecture reading."
+  },
+  {
+   "guess": "Arrow Lake",
+   "verdict": "bank-gap",
+   "why": "A named Intel CPU core generation (Lion Cove/Skymont), the same kind as Raptor Lake and Alder Lake, which are in the bank; the scope covers it and the bank is missing it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of recent consumer codenames and x86-style CPU families, excluding old chips, Itanium and accelerators.",
+   "objects_to": [
+    "i486",
+    "P5",
+    "Larrabee",
+    "Knights Ferry",
+    "Merced",
+    "Pentium Pro"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Accepts core designs across server, Atom, NetBurst and current lines, which is the scope's sense; the objections to bank entries are partly valid."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants distinct textbook-level microarchitectures, and treats refreshes and product codenames as non-members.",
+   "objects_to": [
+    "Cannon Lake",
+    "Coffee Lake",
+    "Comet Lake",
+    "Whiskey Lake",
+    "Cascade Lake",
+    "Rocket Lake",
+    "Cooper Lake",
+    "Knights Landing"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as consumer 'Lake' generation codenames only.",
+   "objects_to": [
+    "Pentium Pro",
+    "i486",
+    "P6",
+    "P5",
+    "Larrabee",
+    "Merced",
+    "Knights Landing",
+    "NetBurst"
+   ]
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "i486",
+   "objection": "A chip/product name rather than a codename; the gamer, web developer and systems engineer readings all object."
+  },
+  {
+   "answer": "Larrabee",
+   "objection": "A cancelled GPU/manycore project, not a CPU core microarchitecture; three readings object."
+  },
+  {
+   "answer": "Pentium Pro",
+   "objection": "A product name; the microarchitecture is P6, and the scope itself lists brand names like Pentium as out."
+  },
+  {
+   "answer": "Knights Ferry",
+   "objection": "A Xeon Phi coprocessor product/prototype chip, not a core microarchitecture."
+  },
+  {
+   "answer": "Merced",
+   "objection": "An Itanium (IA-64) design, which the web developer and gamer readings do not see as part of Intel's mainstream CPU architectures."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read this as consumer 'Lake' codenames and reject or object to product names, refreshes and accelerator chips, while the bank holds product-like entries (i486, Pentium Pro, Larrabee) and omits current-generation names like Arrow Lake.",
+ "reword": "Name an Intel CPU core microarchitecture codename (e.g. Skylake, Nehalem)",
+ "sourcing": "curated",
+ "sourcing_why": "Codenames are real and documented by Intel, but they have to be assembled from wiki categories, optimisation manuals and product launches, with fuzzy edges for refreshes and platform names.",
+ "structure": "fine"
+}

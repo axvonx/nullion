@@ -1,0 +1,149 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Argo Workflows",
+     "why": "Kubernetes workflow engine, not a hosted CI product for commit builds"
+    },
+    {
+     "answer": "Dagger",
+     "why": "Portable pipeline engine/SDK, not a CI service itself"
+    },
+    {
+     "answer": "Tekton",
+     "why": "Kubernetes pipeline framework, not a hosted CI product"
+    },
+    {
+     "answer": "Hydra",
+     "why": "Nix-specific build system, not a general CI service"
+    },
+    {
+     "answer": "Apache Gump",
+     "why": "Old dependency-integration build tool, not a hosted service"
+    },
+    {
+     "answer": "Tinderbox",
+     "why": "Mozilla build-status display, not a CI service"
+    },
+    {
+     "answer": "Brigade",
+     "why": "Kubernetes event-scripting tool, not a normal CI product"
+    },
+    {
+     "answer": "Hudson",
+     "why": "Obsolete Jenkins predecessor, not a hosted tool anyone uses"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Xcode Cloud",
+     "why": "Apple hosted app-build service, not a self-hosted build server"
+    },
+    {
+     "answer": "Codemagic",
+     "why": "Hosted mobile CI/CD SaaS, not firmware build automation"
+    },
+    {
+     "answer": "Bitrise",
+     "why": "Mobile-app SaaS, not for firmware or system builds"
+    },
+    {
+     "answer": "Appcircle",
+     "why": "Mobile-focused hosted CI/CD, not embedded"
+    },
+    {
+     "answer": "Heroku CI",
+     "why": "Web-app PaaS add-on, not a build server for firmware"
+    },
+    {
+     "answer": "Visual Studio App Center",
+     "why": "Mobile app service, not a build automation server"
+    },
+    {
+     "answer": "buddybuild",
+     "why": "Mobile app SaaS, not firmware CI"
+    },
+    {
+     "answer": "Dagger",
+     "why": "Pipeline SDK/engine, not a build server"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Dagger",
+     "why": "Pipeline-as-code engine, not a CI system by textbook definition"
+    },
+    {
+     "answer": "Argo Workflows",
+     "why": "General workflow orchestrator, not specifically CI"
+    },
+    {
+     "answer": "Brigade",
+     "why": "Event-driven scripting for Kubernetes, not clearly CI"
+    },
+    {
+     "answer": "Tinderbox",
+     "why": "Build-status dashboard rather than a CI server"
+    },
+    {
+     "answer": "Hydra",
+     "why": "Nix build farm, a niche, not textbook CI"
+    },
+    {
+     "answer": "Xcode Cloud",
+     "why": "Platform-specific product, borderline textbook example"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Argo Workflows",
+     "why": "Sounds like a generic workflow tool, not a build/test service"
+    },
+    {
+     "answer": "Dagger",
+     "why": "Sounds like a game weapon, not a CI service"
+    },
+    {
+     "answer": "Hydra",
+     "why": "Sounds like a mythical monster or other software, not CI"
+    },
+    {
+     "answer": "Drone",
+     "why": "Sounds like a flying device, not a CI service"
+    },
+    {
+     "answer": "Brigade",
+     "why": "Sounds like a military unit, not a CI service"
+    },
+    {
+     "answer": "Concourse",
+     "why": "Sounds like a generic word, not a service"
+    },
+    {
+     "answer": "Prow",
+     "why": "Sounds like a ship part, not a service"
+    },
+    {
+     "answer": "Tinderbox",
+     "why": "Sounds like a fire-starting box, not a service"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

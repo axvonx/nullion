@@ -1,0 +1,66 @@
+{
+ "prompt": "Name an optical disc or removable storage format",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any physical storage medium you can plug in or insert, mostly thinking of discs and USB-type drives; they read 'format' loosely as 'kind of media'.",
+   "answers": [
+    "CD",
+    "DVD",
+    "USB flash drive",
+    "Blu-ray",
+    "SD card",
+    "floppy disk"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a removable medium or its standard, including flash cards and legacy media, and they treat 'format' as the physical/standard media type rather than a file system.",
+   "answers": [
+    "SD card",
+    "CompactFlash",
+    "eMMC",
+    "DVD",
+    "Blu-ray",
+    "floppy"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic storage medium from the textbook taxonomy of optical discs and removable media, interpreting 'format' as the media type.",
+   "answers": [
+    "CD-ROM",
+    "DVD",
+    "Blu-ray",
+    "floppy disk",
+    "USB flash drive",
+    "magnetic tape"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any disc or cartridge/card type that games, consoles or PCs have used, and they lean toward consoles and consumer media.",
+   "answers": [
+    "Blu-ray",
+    "DVD",
+    "CD",
+    "SD card",
+    "floppy disk",
+    "UMD"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only optical discs (CD, DVD, Blu-ray, LaserDisc, MiniDisc), with 'or removable storage' as an extra",
+  "Only removable storage, with discs counted only if they are removable media",
+  "'Format' as a file system or disc file format (ISO 9660, UDF, FAT32, exFAT, NTFS)",
+  "'Format' as a specific disc standard or variant (CD-R, DVD-RW, DVD-RAM, BD-XL, Mini-CD, DVD+R DL)",
+  "Any removable media including magnetic ones (tape, Zip disk, Jaz drive, floppy, cassette, LTO cartridge)",
+  "Flash-based removable media only (SD, microSD, CompactFlash, Memory Stick, xD-Picture Card, USB stick)",
+  "Game media including cartridges (ROM cartridge, Nintendo Switch game card, UMD, GD-ROM, Wii optical disc)",
+  "External or portable drives (external HDD, portable SSD, USB drive)",
+  "Archival or enterprise media (LTO, DAT, Optical Disc Archive, M-DISC, DLT)",
+  "Historic media (punch card, paper tape, LaserDisc, Zip disk, SyQuest, Iomega)"
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Skyscanner",
+     "why": "Travel price comparison site, not a search engine in the web or dev sense."
+    },
+    {
+     "answer": "Trivago",
+     "why": "Hotel metasearch/booking comparison, not a search engine."
+    },
+    {
+     "answer": "Momondo",
+     "why": "Travel fare aggregator, not a search engine."
+    },
+    {
+     "answer": "HotelsCombined",
+     "why": "Hotel price comparison site, not a search engine."
+    },
+    {
+     "answer": "Kayak",
+     "why": "Travel booking aggregator, not a search engine."
+    },
+    {
+     "answer": "Musipedia",
+     "why": "Melody lookup tool, niche music search, not a general search engine."
+    },
+    {
+     "answer": "Technorati",
+     "why": "Blog directory/ranking service rather than a search engine."
+    },
+    {
+     "answer": "Pipl",
+     "why": "People lookup service, not a general search engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Skyscanner",
+     "why": "Travel fare comparison site, not search software."
+    },
+    {
+     "answer": "Trivago",
+     "why": "Hotel price comparison, not a search engine."
+    },
+    {
+     "answer": "Kayak",
+     "why": "Travel booking site, not a search engine."
+    },
+    {
+     "answer": "Momondo",
+     "why": "Travel fare aggregator, not a search engine."
+    },
+    {
+     "answer": "HotelsCombined",
+     "why": "Hotel price comparison, not a search engine."
+    },
+    {
+     "answer": "Technorati",
+     "why": "Blog directory and ranking site, not indexing software."
+    },
+    {
+     "answer": "Mahalo.com",
+     "why": "Human-curated Q&A/directory site, not a search engine."
+    },
+    {
+     "answer": "Musipedia",
+     "why": "Melody lookup service, not general search or indexing software."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Skyscanner",
+     "why": "Travel price comparison, not an information retrieval system in the textbook sense."
+    },
+    {
+     "answer": "Trivago",
+     "why": "Hotel price comparison site, not an IR system."
+    },
+    {
+     "answer": "Momondo",
+     "why": "Travel fare aggregator, not an IR system."
+    },
+    {
+     "answer": "HotelsCombined",
+     "why": "Hotel price comparison, not an IR system."
+    },
+    {
+     "answer": "Kayak",
+     "why": "Travel booking aggregator, not an IR system."
+    },
+    {
+     "answer": "Mahalo.com",
+     "why": "Human-curated Q&A site, not an IR system."
+    },
+    {
+     "answer": "Technorati",
+     "why": "Blog ranking/directory service, not a search engine."
+    },
+    {
+     "answer": "Pipl",
+     "why": "People lookup service, not a general-purpose search engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Shodan",
+     "why": "Searches internet-connected devices, not a browser search engine for everyday use."
+    },
+    {
+     "answer": "Sourcegraph",
+     "why": "Code search tool for developers, not a consumer web search engine."
+    },
+    {
+     "answer": "Skyscanner",
+     "why": "Travel comparison site, not a search engine."
+    },
+    {
+     "answer": "Trivago",
+     "why": "Hotel comparison site, not a search engine."
+    },
+    {
+     "answer": "PubMed",
+     "why": "Biomedical literature database, not a general web search engine."
+    },
+    {
+     "answer": "Krugle",
+     "why": "Code search engine for developers, not for everyday browsing."
+    },
+    {
+     "answer": "Koders",
+     "why": "Code search engine for developers, not a consumer browser search."
+    },
+    {
+     "answer": "CiteSeerX",
+     "why": "Academic paper repository/search, not a consumer web search engine."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

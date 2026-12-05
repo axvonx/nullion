@@ -1,0 +1,105 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Redis",
+   "verdict": "scope-out",
+   "why": "A web dev reading 'database/key-value store' sensibly includes it, but it is a whole server, which the scope excludes."
+  },
+  {
+   "guess": "MongoDB",
+   "verdict": "scope-out",
+   "why": "A whole database server, which the scope excludes. Only its engine (WiredTiger) counts, and a developer would plausibly try the product name."
+  },
+  {
+   "guess": "LSM tree",
+   "verdict": "scope-out",
+   "why": "A textbook reader sensibly offers a storage structure, but the scope excludes data-structure and design names."
+  },
+  {
+   "guess": "B-tree",
+   "verdict": "scope-out",
+   "why": "A data-structure name, which the scope excludes. A textbook reader finds it natural."
+  },
+  {
+   "guess": "SSD",
+   "verdict": "fair",
+   "why": "Physical hardware, not a software engine. This is a misreading of the term."
+  },
+  {
+   "guess": "HDD",
+   "verdict": "fair",
+   "why": "Physical hardware, not a software engine."
+  },
+  {
+   "guess": "NVMe",
+   "verdict": "fair",
+   "why": "A hardware interface protocol, not a software engine."
+  },
+  {
+   "guess": "NTFS",
+   "verdict": "scope-out",
+   "why": "A file system. The word 'storage' invites it, and the scope explicitly excludes file systems."
+  },
+  {
+   "guess": "ZFS",
+   "verdict": "scope-out",
+   "why": "A file system, which the scope excludes. The systems reader's 'filesystem-level' sense also invites it."
+  },
+  {
+   "guess": "RAID",
+   "verdict": "fair",
+   "why": "A disk-array technique, not a software storage engine."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes whole databases and key-value stores such as Redis and MongoDB, which the scope excludes."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants embedded KV or log-structured libraries, so would object to CSV, BLACKHOLE, MEMORY, Spider, Videx, OQGRAPH, Gorilla and CONNECT."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants engines with a B-tree or LSM structure (and also offers the structures themselves), so would object to BLACKHOLE, CSV, MEMORY, Videx, Spider, CONNECT, Gorilla and Jet."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as storage devices, file systems or technologies, not database software."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "BLACKHOLE",
+   "objection": "Systems and CS readers say it discards data, so it is not a real storage engine."
+  },
+  {
+   "answer": "CSV",
+   "objection": "Systems and CS readers say it is a flat text-file format with no index structure or log-structured design."
+  },
+  {
+   "answer": "Spider",
+   "objection": "Systems and CS readers say it is a sharding/federation proxy that stores nothing itself."
+  },
+  {
+   "answer": "Videx",
+   "objection": "Web, systems and CS readers say it is an optimizer test stub, not a real engine."
+  },
+  {
+   "answer": "Gorilla",
+   "objection": "Web, systems and CS readers say it is a time-series compression scheme, not a storage engine."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split between whole databases, data structures and file systems or hardware, and the term of art 'storage engine' is not signalled. Plausible guesses like Redis, MongoDB, B-tree and ZFS are turned away, and the bank includes stubs and proxies (BLACKHOLE, Spider, Videx) that readers dispute.",
+ "reword": "Name a database storage engine (the layer under a database, not a database itself)",
+ "sourcing": "curated",
+ "sourcing_why": "Engines are real and named but must be assembled from MySQL/MariaDB plugin directories, Postgres access methods, and standalone embedded libraries; no single registry exists.",
+ "structure": "fine"
+}

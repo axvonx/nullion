@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "azure devops",
+   "verdict": "bank-gap",
+   "why": "Azure DevOps (Services) is the hosted product that includes Azure Repos, and the scope covers Azure Repos and Azure DevOps Server. The bank only lacks this alias."
+  },
+  {
+   "guess": "kernel.org",
+   "verdict": "bank-gap",
+   "why": "git.kernel.org hosts git repositories and fits the Accepts line's 'any named service that hosts git repositories'. The bank has no entry for it, though it is borderline against 'main job'."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as hosted websites or platforms, so they object to tools such as git-daemon, Gitolite, Gitosis, Gerrit, Phabricator, Review Board and Perforce Git Fusion."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes self-hosted and open-source forges as the scope does. Their only objections are mild ones about Google Code and CodePlex being non-git at first."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants hosted platforms, so they object to git-daemon, Gitolite, Gitosis, Review Board, Gerrit, Phabricator, Perforce Git Fusion and self-hosted software such as Gitea."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as a public site for uploading and downloading code, so they object to git-daemon, Review Board, Gitolite, Gerrit, Perforce Git Fusion, AWS CodeCommit, Azure DevOps Server and Bitbucket Server."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "git-daemon",
+   "objection": "A protocol server program, not a hosting website or platform (web developer, CS student, gamer)."
+  },
+  {
+   "answer": "Review Board",
+   "objection": "A code review tool that does not host git repositories (all four readers)."
+  },
+  {
+   "answer": "Gitolite",
+   "objection": "An access-control layer over git and SSH, not a hosted platform (web developer, CS student, gamer)."
+  },
+  {
+   "answer": "Perforce Git Fusion",
+   "objection": "A Perforce-to-git bridge, not a hosting service (all four readers)."
+  },
+  {
+   "answer": "Gerrit",
+   "objection": "A code review system rather than a hosting service or platform (web developer, CS student, gamer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'hosting service' as a hosted website or platform, but the bank also holds server plumbing and review tools (git-daemon, Gitolite, Gerrit, Review Board, Git Fusion), and aliases such as 'azure devops' are rejected.",
+ "reword": "Name a git hosting platform (a website or forge software that stores and serves git repositories)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and nameable but have to be assembled from wiki categories and many separate forge projects, with no single registry.",
+ "structure": "fine"
+}

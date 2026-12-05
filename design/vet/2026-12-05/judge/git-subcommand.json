@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "fork",
+   "verdict": "fair",
+   "why": "Fork is a GitHub hosting concept, not a git subcommand; no documented git command has that name."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Limits it to everyday workflow commands; would object to p4, cvsexportcommit, http-backend, unpack-objects, mailsplit, remote-ext."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Practical history-fixing commands plus some plumbing; would object to cvsserver, archimport, remote-fd, remote-ext."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Classic tutorial and textbook commands; would object to history, url-parse, last-modified, repo as too new."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Only commands seen when downloading projects; would object to rerere, p4, svn, cvsimport, filter-branch, http-backend, fast-import, credential-cache."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "http-backend",
+   "objection": "A server-side CGI program, not something you type after git (web developer and gamer readings). The scope also lists it as Out, so the bank contradicts the scope."
+  },
+  {
+   "answer": "remote-ext",
+   "objection": "A transport helper git invokes itself, not a user command (web developer and systems engineer readings). The scope also lists helper programs as Out."
+  },
+  {
+   "answer": "p4",
+   "objection": "Reads as Perforce, a different tool, not git (web developer and gamer readings)."
+  },
+  {
+   "answer": "history",
+   "objection": "A very new experimental command not in textbooks (CS student reading)."
+  },
+  {
+   "answer": "credential-cache",
+   "objection": "A credential helper, not a command run when downloading projects (gamer reading). The scope lists credential helpers as Out."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt invites an everyday-commands reading, but the bank includes the full documented command list, including legacy importers, plumbing and helpers, which bothers several reader types; some bank entries (http-backend, daemon, shell, remote-ext, credential-cache) also contradict the scope's Out list.",
+ "reword": "Name a git subcommand (any command in git's official command list, from everyday to obscure)",
+ "sourcing": "enumerable",
+ "sourcing_why": "git's own command list (git help -a, command-list.txt and the git(1) reference) defines the members.",
+ "structure": "fine"
+}

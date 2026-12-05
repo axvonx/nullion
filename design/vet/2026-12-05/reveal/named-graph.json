@@ -1,0 +1,149 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Zachary's karate club",
+     "why": "A social network dataset, not a kind of graph."
+    },
+    {
+     "answer": "Bianconi–Barabási model",
+     "why": "A random-network generating model, not a named graph."
+    },
+    {
+     "answer": "configuration model",
+     "why": "A random-graph model, not a graph type I'd name."
+    },
+    {
+     "answer": "stochastic block model",
+     "why": "A statistical model for generating graphs, not a graph."
+    },
+    {
+     "answer": "bus topology",
+     "why": "A network layout, not a graph type."
+    },
+    {
+     "answer": "ring topology",
+     "why": "A network layout, not a graph type."
+    },
+    {
+     "answer": "Mycielskian",
+     "why": "A graph construction operation, not a graph kind."
+    },
+    {
+     "answer": "cage",
+     "why": "Meaningless without graph theory; it sounds like a physical object."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Zachary's karate club",
+     "why": "A social dataset, not a kind of graph."
+    },
+    {
+     "answer": "Bianconi–Barabási model",
+     "why": "A generative model, not a graph."
+    },
+    {
+     "answer": "stochastic block model",
+     "why": "A statistical model, not a graph structure."
+    },
+    {
+     "answer": "configuration model",
+     "why": "A random-graph recipe, not a named graph."
+    },
+    {
+     "answer": "Mycielskian",
+     "why": "An operation on graphs, not a graph."
+    },
+    {
+     "answer": "Cartesian product of graphs",
+     "why": "An operation on graphs, not a graph."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "bus topology",
+     "why": "A network layout, not a named graph or family."
+    },
+    {
+     "answer": "ring topology",
+     "why": "A network layout; the textbook name is cycle graph."
+    },
+    {
+     "answer": "star topology",
+     "why": "A network layout; the textbook name is star graph."
+    },
+    {
+     "answer": "Zachary's karate club",
+     "why": "A real-world dataset, not a graph family."
+    },
+    {
+     "answer": "Bianconi–Barabási model",
+     "why": "A random-graph model, not a named graph."
+    },
+    {
+     "answer": "configuration model",
+     "why": "A random-graph model, not a named graph."
+    },
+    {
+     "answer": "stochastic block model",
+     "why": "A statistical model, not a named graph."
+    },
+    {
+     "answer": "Cartesian product of graphs",
+     "why": "An operation, not a graph or family."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Cartesian product of graphs",
+     "why": "An abstract operation, not a graph I know."
+    },
+    {
+     "answer": "Mycielskian",
+     "why": "Sounds like a procedure, not a graph."
+    },
+    {
+     "answer": "subgraph",
+     "why": "A part of a graph, not a named kind."
+    },
+    {
+     "answer": "stochastic block model",
+     "why": "A statistics model, not a graph."
+    },
+    {
+     "answer": "configuration model",
+     "why": "A statistics model, not a graph."
+    },
+    {
+     "answer": "Bianconi–Barabási model",
+     "why": "A model, not a graph I've seen."
+    },
+    {
+     "answer": "Zachary's karate club",
+     "why": "Sounds like a real club, not a graph."
+    },
+    {
+     "answer": "snark",
+     "why": "Sounds like a joke word, not a graph."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Riemann sum",
+   "verdict": "bank-gap",
+   "why": "A Riemann sum (left/right/midpoint) is a named weighted sum of function samples at chosen nodes, so the scope covers it. The bank has the midpoint rule but not Riemann sum or its left/right variants."
+  },
+  {
+   "guess": "rectangle rule",
+   "verdict": "bank-gap",
+   "why": "The rectangle rule (left/right endpoint) is the simplest Newton–Cotes-style rule and is in scope, but the bank lacks it."
+  },
+  {
+   "guess": "Monte Carlo integration",
+   "verdict": "scope-out",
+   "why": "The Accepts line says 'any named method for approximating a definite integral from function samples', and the broad reading includes Monte Carlo. The scope explicitly excludes it, so players will feel cheated."
+  },
+  {
+   "guess": "Monte Carlo",
+   "verdict": "scope-out",
+   "why": "Same as Monte Carlo integration: it fits the Accepts wording, but the scope rules it out."
+  },
+  {
+   "guess": "Euler method",
+   "verdict": "fair",
+   "why": "Euler's method is an ODE time-stepper, not a quadrature rule, and most players would not read it as one."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any integral-approximation method, including Monte Carlo and Riemann sums, which the scope partly excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Briefly thinks of encoders and QAM, then settles on numerical integration rules."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as the numerical analysis families: Newton–Cotes, Gaussian and Romberg."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats it as any way to approximate area under a curve, including Monte Carlo and Euler."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Sobol' sequence",
+   "objection": "Seen as a low-discrepancy number or point generator, not an integration rule (all four readers)."
+  },
+  {
+   "answer": "Halton sequence",
+   "objection": "A point sequence, not a quadrature formula (all four readers)."
+  },
+  {
+   "answer": "Faure sequence",
+   "objection": "A sequence generator, not a rule (three readers)."
+  },
+  {
+   "answer": "Kronecker sequence",
+   "objection": "Just a number or point sequence, not an integration formula (systems engineer and CS student)."
+  },
+  {
+   "answer": "Hammersley point set",
+   "objection": "A set of points, not a rule for approximating integrals (web developer, gamer and CS student)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank includes bare quasi-Monte Carlo point sequences that most readers do not see as quadrature rules, while Monte Carlo integration is turned away even though the Accepts wording fits it.",
+ "reword": "Name a numerical integration rule (a named formula for approximating an integral, like Simpson's)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real, named rules, but they are spread across numerical analysis texts, Boost.Math, QUADPACK and cubature tables, so someone has to assemble them.",
+ "structure": "fine"
+}

@@ -1,0 +1,49 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Alan Turing",
+   "verdict": "fair",
+   "why": "He is the namesake and never won the award, so the prompt does not include him and the scope rules him out correctly."
+  },
+  {
+   "guess": "Linus Torvalds",
+   "verdict": "fair",
+   "why": "He has not won the Turing Award, so it is a wrong answer."
+  },
+  {
+   "guess": "Bill Gates",
+   "verdict": "fair",
+   "why": "He has not won the Turing Award, so it is a wrong answer."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Reaches for language and web pioneers, but the prompt says any winner and every one of their guesses is a winner."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Leans toward OS and architecture winners, but still reads the prompt as any winner."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as any winner and names winners from across the field."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Reads it as any winner. Their misses are famous non-winners, so those are wrong guesses, not a different reading."
+  }
+ ],
+ "surprises": [],
+ "clarity": 0,
+ "issue": "",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "ACM publishes the official list of Turing Award laureates, which defines the members exactly.",
+ "structure": "fine"
+}

@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Material UI",
+   "verdict": "scope-out",
+   "why": "MUI is a React component library; a sensible player calls it a UI/CSS framework, but scope excludes JS component sets, so the player will feel cheated."
+  },
+  {
+   "guess": "jQuery UI",
+   "verdict": "scope-out",
+   "why": "A JS widget library with a CSS theme; a sensible reading of 'CSS framework' could include it as a UI toolkit, but the scope excludes it."
+  },
+  {
+   "guess": "Blueprint",
+   "verdict": "bank-gap",
+   "why": "Blueprint CSS is in the bank as 'Blueprint CSS'; the short form 'Blueprint' is a scope-In short form that the matcher did not alias."
+  },
+  {
+   "guess": "Sass",
+   "verdict": "scope-out",
+   "why": "A preprocessor; some players count it as a CSS framework or tool, but the scope rules out preprocessors."
+  },
+  {
+   "guess": "Material",
+   "verdict": "fair",
+   "why": "Too vague: Material Design is a design language, not a named stylesheet. Materialize and Material Design Lite are the actual answers, and a bare 'Material' is ambiguous."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Library or toolkit for styling pages, including utility-first; matches the scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Well-known web styling framework; the named big names fit the scope, though Material UI is guessed from the JS side."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Grid and component frameworks plus newer ones fit the scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds the sense of a toolkit web designers use for styling sites; would object to Compass, Susy, Neat, Absurd, Phonon, Photon, Carbon, nes.css."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Compass",
+   "objection": "Sass library of mixins and tools, not a CSS framework (raised by developer, student, systems engineer and hobbyist)."
+  },
+  {
+   "answer": "Susy",
+   "objection": "Sass grid authoring toolkit, not a ready-made CSS framework."
+  },
+  {
+   "answer": "Neat",
+   "objection": "Sass grid library, not a CSS framework."
+  },
+  {
+   "answer": "Absurd",
+   "objection": "JS library that generates CSS, not a stylesheet framework."
+  },
+  {
+   "answer": "Photon",
+   "objection": "Desktop app UI kit (Electron), not a web styling framework."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank mixes Sass libraries (Compass, Susy, Neat), JS generators (Absurd), and app or design-system kits (Photon, Phonon, Carbon, GOV.UK Frontend) with ready-made stylesheet frameworks, and the scope turns away Material UI, jQuery UI and Sass, which players reasonably try.",
+ "reword": "Name a CSS framework (a ready-made stylesheet kit like Bootstrap)",
+ "sourcing": "open-ended",
+ "sourcing_why": "No authoritative registry defines CSS framework; membership depends on judgement about what counts (Sass tools, design systems, app UI kits) and the bank was assembled from a wiki category and cdnjs listing.",
+ "structure": "fine"
+}

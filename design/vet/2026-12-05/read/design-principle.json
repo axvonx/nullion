@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a software design principle",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a general code-design principle like SOLID or DRY, probably an acronym-style rule from clean-code talk, and they might also count single-letter SOLID members individually.",
+   "answers": [
+    "DRY",
+    "SOLID",
+    "KISS",
+    "YAGNI",
+    "single responsibility",
+    "separation of concerns"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an engineering rule of thumb for designing software, leaning toward modularity, abstraction and simplicity, and they widen it to include general systems principles like least privilege.",
+   "answers": [
+    "KISS",
+    "separation of concerns",
+    "encapsulation",
+    "least privilege",
+    "abstraction",
+    "modularity"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a formal object-oriented or software engineering design principle from coursework, most likely one of the SOLID principles or a related textbook concept.",
+   "answers": [
+    "SOLID",
+    "single responsibility",
+    "open/closed",
+    "Liskov substitution",
+    "dependency inversion",
+    "encapsulation"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a rule or guideline people follow when making software, which they narrow to simple well-known slogans or UX-like ideas since they know few formal principles.",
+   "answers": [
+    "KISS",
+    "DRY",
+    "keep it simple",
+    "modularity",
+    "open source",
+    "user friendly"
+   ]
+  }
+ ],
+ "other_readings": [
+  "UI/UX design principles such as consistency, affordance, visibility of system status, or Nielsen's heuristics",
+  "Visual or graphic design principles such as contrast, alignment, hierarchy, whitespace",
+  "Design patterns such as singleton, factory, observer, MVC",
+  "Architectural principles or styles such as microservices, REST, layered architecture, event-driven",
+  "Security design principles such as least privilege, defense in depth, fail-safe defaults",
+  "Unix philosophy tenets such as do one thing well, everything is a file",
+  "Programming paradigms such as object-oriented, functional, procedural",
+  "Software development methodologies or process principles such as agile, scrum, waterfall, TDD",
+  "Game design principles, for the gamer who treats software as games",
+  "Individual SOLID letters or acronym expansions treated as separate answers versus the SOLID acronym as a whole",
+  "Law-style named maxims such as Law of Demeter, Postel's law, Conway's law, Murphy's law"
+ ]
+}

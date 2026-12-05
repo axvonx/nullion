@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Windows Media Center",
+     "why": "A TV/DVR hub suite, not a plain media player."
+    },
+    {
+     "answer": "MythTV",
+     "why": "A DVR/backend platform, not a player."
+    },
+    {
+     "answer": "Freevo",
+     "why": "A home-theater/PVR framework rather than a player."
+    },
+    {
+     "answer": "XBMC4Xbox",
+     "why": "A console port of a media center, obscure variant."
+    },
+    {
+     "answer": "Stremio",
+     "why": "A streaming aggregator, not a local file player."
+    },
+    {
+     "answer": "Miro",
+     "why": "Mainly a podcast/video feed aggregator and downloader."
+    },
+    {
+     "answer": "Tomahawk",
+     "why": "A streaming-source aggregator, not a player of files."
+    },
+    {
+     "answer": "Nuclear",
+     "why": "A streaming client for online sources, not a classic player."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Windows Media Center",
+     "why": "A TV/PVR application suite, not a decoder/player."
+    },
+    {
+     "answer": "MythTV",
+     "why": "A backend PVR system, not a player."
+    },
+    {
+     "answer": "Stremio",
+     "why": "A streaming app front end, not a decoder-based player."
+    },
+    {
+     "answer": "Nuclear",
+     "why": "An Electron streaming front end."
+    },
+    {
+     "answer": "Miro",
+     "why": "A feed aggregator/downloader, not a lightweight player."
+    },
+    {
+     "answer": "Tomahawk",
+     "why": "A streaming aggregator rather than a player."
+    },
+    {
+     "answer": "Freevo",
+     "why": "A PVR/home-theater framework."
+    },
+    {
+     "answer": "Viewpoint Media Player",
+     "why": "A browser plugin for 3D content, not an audio/video player."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Stremio",
+     "why": "A streaming service client, not a classic desktop player."
+    },
+    {
+     "answer": "Nuclear",
+     "why": "A streaming app, not a classic player."
+    },
+    {
+     "answer": "Tomahawk",
+     "why": "A streaming aggregator."
+    },
+    {
+     "answer": "Windows Media Center",
+     "why": "A TV/DVR suite rather than a player."
+    },
+    {
+     "answer": "MythTV",
+     "why": "A PVR system, not a player."
+    },
+    {
+     "answer": "Viewpoint Media Player",
+     "why": "A 3D web plugin, not a multimedia player."
+    },
+    {
+     "answer": "TiMidity++",
+     "why": "A MIDI software synthesizer rather than a file player."
+    },
+    {
+     "answer": "Miro",
+     "why": "A feed/video aggregator."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "mpg123",
+     "why": "A command-line decoder I'd never install or use."
+    },
+    {
+     "answer": "ffplay",
+     "why": "A developer test tool bundled with FFmpeg, not a real player."
+    },
+    {
+     "answer": "TiMidity++",
+     "why": "A MIDI synthesizer tool, not a normal player."
+    },
+    {
+     "answer": "sidplayfp",
+     "why": "A niche command-line chiptune player."
+    },
+    {
+     "answer": "openmpt123",
+     "why": "A command-line tracker-music tool."
+    },
+    {
+     "answer": "Viewpoint Media Player",
+     "why": "A 3D browser plugin, not a media player."
+    },
+    {
+     "answer": "MythTV",
+     "why": "A DVR backend, too technical."
+    },
+    {
+     "answer": "Xine",
+     "why": "A library/engine rather than an app I'd use."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

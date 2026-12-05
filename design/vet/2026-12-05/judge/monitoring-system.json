@@ -1,0 +1,100 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "top",
+   "verdict": "scope-out",
+   "why": "A sysadmin reasonably reads 'monitoring system' as including OS process monitors, but the scope excludes process viewers like top and htop; the player may feel cheated."
+  },
+  {
+   "guess": "htop",
+   "verdict": "scope-out",
+   "why": "Same as top: a process viewer that the scope explicitly excludes, yet a sensible reading of 'monitor' includes it."
+  },
+  {
+   "guess": "Task Manager",
+   "verdict": "scope-out",
+   "why": "A well-known OS resource monitor; the scope excludes local interactive process viewers, though many players would count it."
+  },
+  {
+   "guess": "Wireshark",
+   "verdict": "fair",
+   "why": "A packet analyzer, not a monitoring system that collects metrics or alerts; it inspects traffic interactively."
+  },
+  {
+   "guess": "MSI Afterburner",
+   "verdict": "fair",
+   "why": "A GPU overclocking tool with an overlay; monitoring is secondary and it is a PC tuning utility, not a monitoring system."
+  },
+  {
+   "guess": "HWMonitor",
+   "verdict": "scope-out",
+   "why": "A hardware sensor monitor that is literally named a monitor; a sensible reading includes it, but the scope has no desktop hardware monitors and the bank lacks it."
+  },
+  {
+   "guess": "HWiNFO",
+   "verdict": "scope-out",
+   "why": "A hardware sensor and monitoring tool; sensible under the gamer reading but outside the scope's server/service focus."
+  },
+  {
+   "guess": "Core Temp",
+   "verdict": "scope-out",
+   "why": "A CPU temperature monitor; a sensible reading of 'monitor' includes it, but the scope is about systems that watch hosts and services and alert."
+  },
+  {
+   "guess": "Rainmeter",
+   "verdict": "fair",
+   "why": "A desktop customization/widget tool, not a monitoring system, though it can show stats."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Limited to DevOps/SRE observability and APM; ignores classic sysadmin and network tools. Would object at the reveal to Big Brother, Big Sister, GKrellM, Scrutiny, SmokePing, MRTG."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans to host, network and hardware monitoring; excludes app-level observability. Would object to Sentry, Honeycomb, Scout APM, Lightstep, Zipkin."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Resource/process monitors; sees dashboards, storage and SaaS as not monitors. Would object to Kibana, Grafana, Graphite, Healthchecks.io, Honeycomb."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as PC health/temperature/FPS monitors, a different sense from the enterprise infrastructure scope."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Big Brother",
+   "objection": "Web/app developer: an old sysadmin tool, not a modern observability/APM tool."
+  },
+  {
+   "answer": "Sentry",
+   "objection": "Systems/hardware engineer: application error tracking, not host/infrastructure monitoring."
+  },
+  {
+   "answer": "Honeycomb",
+   "objection": "Systems engineer and CS student: application observability SaaS, not host or OS-level monitoring."
+  },
+  {
+   "answer": "Kibana",
+   "objection": "CS student: only a visualization front end, not a monitor of resources or processes."
+  },
+  {
+   "answer": "Scrutiny",
+   "objection": "Web/app developer: a hard drive S.M.A.R.T. dashboard, hardware-focused rather than server/app monitoring."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Monitoring system' is read as a local PC/process/hardware monitor by several players (top, Task Manager, HWMonitor were turned away), while the scope covers server and service monitoring with alerting, and the bank spans APM, tracing and legacy network tools that each narrower reader finds out of place.",
+ "reword": "Name a server or infrastructure monitoring system (metrics, uptime or alerting)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named products, but they must be gathered from a wiki category, vendor lists and history across open-source and commercial products, with fuzzy edges at tracing, APM and log tools.",
+ "structure": "fine"
+}

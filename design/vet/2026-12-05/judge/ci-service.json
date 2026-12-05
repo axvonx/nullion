@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Netlify",
+   "verdict": "fair",
+   "why": "A hosting and deployment platform. Its builds exist to publish sites, not to test code, so it falls outside every sensible reading."
+  },
+  {
+   "guess": "Azure DevOps",
+   "verdict": "scope-out",
+   "why": "A suite whose CI feature is Azure Pipelines (in the bank). Players naming the broad CI/CD platform reasonably expect it to count, but the spec excludes the platform and accepts only the feature's own name."
+  },
+  {
+   "guess": "GitHub",
+   "verdict": "scope-out",
+   "why": "Players think of GitHub as the place CI happens, and GitHub Actions is the answer. The spec excludes the code host itself, so a reasonable guess is turned away."
+  },
+  {
+   "guess": "GitLab",
+   "verdict": "scope-out",
+   "why": "The platform alone is excluded as a code host. Only 'GitLab CI' is accepted, though a player naming GitLab clearly means its CI."
+  },
+  {
+   "guess": "Azure",
+   "verdict": "fair",
+   "why": "A cloud vendor, not a CI product. Azure Pipelines is accepted under its own name."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Holds a hosted, GitHub-adjacent CI/CD product sense. Objects to engines, frameworks and legacy or niche systems the scope accepts."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds a self-hosted build server sense with Jenkins in mind. Objects to hosted and mobile-focused services the scope includes."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as generic CI tools, in line with the scope. Only mild borderline doubts about engines and dashboards."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes the code hosts and cloud vendors (GitHub, GitLab, Azure) that the scope excludes as platforms."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Dagger",
+   "objection": "A portable pipeline engine/SDK rather than a CI service. Web, systems and student readers all object to it."
+  },
+  {
+   "answer": "Tinderbox",
+   "objection": "A build-status display rather than a CI server. Web, student and gamer readers object to it."
+  },
+  {
+   "answer": "Brigade",
+   "objection": "A Kubernetes event-scripting tool, not clearly a CI product. Web, student and gamer readers object to it."
+  },
+  {
+   "answer": "Apache Gump",
+   "objection": "An old dependency-integration build tool, not a service that builds and tests each change. Web readers object to it."
+  },
+  {
+   "answer": "Bitrise",
+   "objection": "A mobile-app SaaS, not a general or self-hosted build server. The systems/embedded reading objects to it."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players naming GitHub, GitLab or Azure DevOps (the platforms hosting the CI) are turned away, while the bank includes pipeline engines and status dashboards that many readers don't see as CI services.",
+ "reword": "Name a continuous integration service or server (a product like Jenkins or CircleCI, not a code host)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from Wikipedia's category and many vendor and project lists. No authoritative registry defines membership.",
+ "structure": "fine"
+}

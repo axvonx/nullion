@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "NFC",
+   "verdict": "fair",
+   "why": "Near-field communication is a short-range radio technology, not a payment system or scheme; it carries payments but does not move or settle money."
+  },
+  {
+   "guess": "Bitcoin",
+   "verdict": "scope-out",
+   "why": "Bitcoin is a sensible reading of 'payment system' for a CS student, but the scope excludes cryptocurrencies, so the player may feel cheated."
+  },
+  {
+   "guess": "Ethereum",
+   "verdict": "scope-out",
+   "why": "A blockchain network that students may count as a payment system; the scope excludes blockchain networks and cryptocurrencies."
+  },
+  {
+   "guess": "Steam Wallet",
+   "verdict": "bank-gap",
+   "why": "A named stored-value wallet that moves money for purchases fits the wallets sub-kind; the bank just lacks it. A gamer would sensibly type it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Limits it to providers and gateways they integrate into a website or app; the scope also covers standards, interbank rails and informal systems. Would object to ISO 8583, ISO 20022, EMV, SWIFT, hawala, Billing and Settlement Plan."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to point-of-sale tech, protocols and card hardware; the scope also covers consumer brands and web gateways. Would object to PayPal, Venmo, Klarna, Cash App, Wise, Razorpay, Paystack."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Includes cryptocurrency and banking networks; the scope excludes cryptocurrencies, though the textbook-scheme sense overlaps with the bank (DigiCash, Mondex, SWIFT, ACH)."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits it to consumer apps and services they pay with; the scope also covers back-end standards and protocols. Would object to ISO 8583, ISO 20022, EMV, SWIFT, BASE24, Interledger."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "ISO 8583",
+   "objection": "A message standard, not a provider, gateway or consumer app (web developer and gamer readings)."
+  },
+  {
+   "answer": "SWIFT",
+   "objection": "An interbank messaging network, not something you integrate for web payments or pay with (web developer and gamer readings)."
+  },
+  {
+   "answer": "EMV",
+   "objection": "A chip card standard, not a web gateway or an app (web developer and gamer readings)."
+  },
+  {
+   "answer": "PayPal",
+   "objection": "A consumer online brand, not point-of-sale technology or a protocol (hardware engineer reading)."
+  },
+  {
+   "answer": "hawala",
+   "objection": "An informal value transfer system with no API to integrate (web developer reading)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank mixes consumer brands, gateways, interbank rails and message standards, so developers, hardware engineers and gamers each read a narrower slice; and crypto and a gamer wallet guesses were turned away.",
+ "reword": "Name a payment system (a card network, bank rail, wallet, processor or payment standard; not crypto)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from wiki categories and gateway listings across many sources; no single registry defines them.",
+ "structure": "fine"
+}

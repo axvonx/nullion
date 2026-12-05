@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Jenkins one-at-a-time",
+   "verdict": "bank-gap",
+   "why": "The scope names it as an in-scope byte-at-a-time table hash, but the bank only has lookup3 and SpookyHash from the Jenkins family."
+  },
+  {
+   "guess": "division method",
+   "verdict": "scope-out",
+   "why": "A textbook hashing scheme, not a named function. The prompt allows this reading, but the scope excludes scheme families, so a student will feel cheated."
+  },
+  {
+   "guess": "multiplication method",
+   "verdict": "scope-out",
+   "why": "Same as the division method: a textbook scheme rather than a named function, and the scope rules it out."
+  },
+  {
+   "guess": "universal hashing",
+   "verdict": "scope-out",
+   "why": "A family of hash families, not a single named function. A textbook reader would offer it, but the scope excludes it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Fast non-crypto hashes and checksums, with a fuzzy pull toward MD5. This is close to the scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Fast non-secure hashes, with CRC, Fletcher and Jenkins counting. This is the scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as hash-table hashes only (plus textbook schemes). They would object to the checksum and CRC entries: Internet checksum, BSD checksum, SYSV checksum, Longitudinal redundancy check, cksum, CRC-8, CRC-16, CRC-24."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes MD5 and SHA-1 from file-download checks, or reads 'non-cryptographic' as 'unencrypted'. The scope excludes these."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "SHA-256",
+   "objection": "A textbook cryptographic hash, the exact thing the prompt excludes (web dev, systems and student readers all object)."
+  },
+  {
+   "answer": "MD5",
+   "objection": "Designed as a cryptographic hash. Systems and student readers say it does not belong."
+  },
+  {
+   "answer": "SHA-1",
+   "objection": "A cryptographic digest, even if broken. The web dev, systems and student readers object."
+  },
+  {
+   "answer": "BLAKE2",
+   "objection": "A cryptographic hash that is merely fast. Three readers object."
+  },
+  {
+   "answer": "SipHash",
+   "objection": "A keyed PRF built for security against hash flooding. The scope puts it out, and the web dev reader finds it crypto-ish."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank and the Accepts line admit cryptographic hashes (SHA-1, SHA-256, MD5, SHA-3, BLAKE2), which contradicts the prompt and the scope. Textbook-scheme answers are also turned away, and the student reader finds checksums out of place.",
+ "reword": "Name a fast non-cryptographic hash or checksum function (not SHA or MD5)",
+ "sourcing": "curated",
+ "sourcing_why": "Real named functions come from the Wikipedia categories and the smhasher list, but someone must assemble them and decide where checksums and keyed hashes fall.",
+ "structure": "fine"
+}

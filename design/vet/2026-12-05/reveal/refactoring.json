@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "strangler fig",
+     "why": "That's an architectural migration pattern, not a Fowler-catalog code refactoring."
+    },
+    {
+     "answer": "branch by abstraction",
+     "why": "It's a large-scale migration technique, not a catalog refactoring."
+    },
+    {
+     "answer": "parallel change",
+     "why": "It's a change strategy (expand/contract), not a named catalog refactoring."
+    },
+    {
+     "answer": "split table",
+     "why": "That's a database schema refactoring, not code."
+    },
+    {
+     "answer": "rename column",
+     "why": "It's a database schema change, not a code refactoring."
+    },
+    {
+     "answer": "drop column",
+     "why": "It's a database schema change and isn't even behaviour-preserving."
+    },
+    {
+     "answer": "introduce surrogate key",
+     "why": "It's a database refactoring, not a Fowler code refactoring."
+    },
+    {
+     "answer": "replace column with table",
+     "why": "It's a database schema refactoring, not a code one."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "strangler fig",
+     "why": "It's a system migration pattern, not a code cleanup operation."
+    },
+    {
+     "answer": "branch by abstraction",
+     "why": "It's a migration strategy rather than a local code restructuring."
+    },
+    {
+     "answer": "parallel change",
+     "why": "It's a process for rolling out changes, not a refactoring operation itself."
+    },
+    {
+     "answer": "split table",
+     "why": "It's a database schema change, not code restructuring."
+    },
+    {
+     "answer": "drop column",
+     "why": "It's a database schema deletion, not a structural cleanup."
+    },
+    {
+     "answer": "replace type code with subclasses",
+     "why": "It's a heavy OO-specific refactoring that has no place in low-level code."
+    },
+    {
+     "answer": "replace conditional with polymorphism",
+     "why": "It's an OO refactoring, not a low-level structural cleanup."
+    },
+    {
+     "answer": "collapse hierarchy",
+     "why": "It's a class-hierarchy operation that feels foreign to low-level code."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "strangler fig",
+     "why": "It's not in Fowler's Refactoring catalog; it's a migration pattern."
+    },
+    {
+     "answer": "branch by abstraction",
+     "why": "It's not in the catalog; it's a migration technique."
+    },
+    {
+     "answer": "parallel change",
+     "why": "It's not a catalog entry; it's a change strategy."
+    },
+    {
+     "answer": "split table",
+     "why": "It's a database refactoring from Ambler, not Fowler's code catalog."
+    },
+    {
+     "answer": "rename column",
+     "why": "It's a database refactoring from Ambler, not Fowler's code catalog."
+    },
+    {
+     "answer": "drop column",
+     "why": "It's a database refactoring and not behaviour-preserving."
+    },
+    {
+     "answer": "introduce surrogate key",
+     "why": "It's a database refactoring from Ambler, not in Fowler's code catalog."
+    },
+    {
+     "answer": "replace column with table",
+     "why": "It's a database refactoring, not in Fowler's catalog."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "strangler fig",
+     "why": "It sounds like a plant, and I don't see how it's a way of cleaning up code."
+    },
+    {
+     "answer": "drop column",
+     "why": "It deletes data, so it isn't cleanup that keeps behaviour the same."
+    },
+    {
+     "answer": "split table",
+     "why": "It sounds like furniture or a database operation, not code cleanup."
+    },
+    {
+     "answer": "introduce surrogate key",
+     "why": "It's database jargon, not code cleanup."
+    },
+    {
+     "answer": "replace column with table",
+     "why": "It's a database change, not code cleanup."
+    },
+    {
+     "answer": "branch by abstraction",
+     "why": "It sounds like version control or art, not code cleanup."
+    },
+    {
+     "answer": "introduce null object",
+     "why": "It adds a new object, so it doesn't sound like cleanup."
+    },
+    {
+     "answer": "introduce assertion",
+     "why": "It adds checks, which doesn't sound like cleanup."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Spotify",
+   "verdict": "scope-out",
+   "why": "A streaming service reads naturally as a 'media player' to the web dev and the gamer, and a Spotify desktop app does play audio. The scope excludes streaming services."
+  },
+  {
+   "guess": "YouTube",
+   "verdict": "scope-out",
+   "why": "A video site/service, excluded by scope, though many players would call it a place to play media."
+  },
+  {
+   "guess": "Video.js",
+   "verdict": "scope-out",
+   "why": "An embeddable HTML5 player library is a sensible reading for a web developer, but the scope excludes libraries and engines."
+  },
+  {
+   "guess": "GStreamer",
+   "verdict": "scope-out",
+   "why": "A media framework is a sensible reading for a systems engineer, but the scope excludes frameworks and engines."
+  },
+  {
+   "guess": "Plex",
+   "verdict": "scope-out",
+   "why": "A home-theater/media-center name that many players associate with playing media, but the scope excludes the Plex server and media servers generally."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes embeddable web player widgets and streaming/app players, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes frameworks, libraries and physical devices (GStreamer), which the scope excludes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Classic desktop player applications, in line with the scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes music/streaming apps (Spotify, Plex) that the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Stremio",
+   "objection": "A streaming aggregator client, not a classic player (web dev, systems, CS student readings)."
+  },
+  {
+   "answer": "Nuclear",
+   "objection": "An Electron streaming front end, not a classic player (web dev, systems, CS student readings)."
+  },
+  {
+   "answer": "Tomahawk",
+   "objection": "A streaming-source aggregator rather than a player (web dev, systems, CS student readings)."
+  },
+  {
+   "answer": "MythTV",
+   "objection": "A DVR/PVR backend system, not a player (all four readings)."
+  },
+  {
+   "answer": "Viewpoint Media Player",
+   "objection": "A 3D browser plugin, not an audio/video player (systems, CS student, gamer readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players readily count streaming services, frameworks and media servers as 'media players' and get turned away, and the bank contains streaming-aggregator and PVR entries that the same players object to.",
+ "reword": "Name a media player application (a program that plays audio or video files, not a streaming service or device)",
+ "sourcing": "curated",
+ "sourcing_why": "Real, named programs, but they must be assembled from Wikipedia categories and similar lists, with judgement needed at the edges (PVR suites, streaming clients).",
+ "structure": "fine"
+}

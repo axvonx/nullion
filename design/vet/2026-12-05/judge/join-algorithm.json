@@ -1,0 +1,74 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "inner join",
+   "verdict": "scope-out",
+   "why": "Non-programmers and web developers sensibly read 'join' as SQL join types, but the scope excludes join types as semantics, not algorithms."
+  },
+  {
+   "guess": "left join",
+   "verdict": "scope-out",
+   "why": "Same as inner join: a SQL join type, which the scope excludes."
+  },
+  {
+   "guess": "right join",
+   "verdict": "scope-out",
+   "why": "Same as inner join: a SQL join type, which the scope excludes."
+  },
+  {
+   "guess": "outer join",
+   "verdict": "scope-out",
+   "why": "Same as inner join: a SQL join type, which the scope excludes."
+  },
+  {
+   "guess": "full join",
+   "verdict": "scope-out",
+   "why": "Same as inner join: a SQL join type, which the scope excludes."
+  },
+  {
+   "guess": "nested loop",
+   "verdict": "bank-gap",
+   "why": "This is the nested-loop join, which is in the bank. Only the missing word 'join' made the matcher reject it."
+  },
+  {
+   "guess": "index nested loop",
+   "verdict": "bank-gap",
+   "why": "This is the index nested-loop join, which is in the bank. The matcher rejected it for the missing word 'join' and the missing hyphen."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Settles on physical execution of a SQL JOIN, though they first think of join types."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Query-execution join algorithms, as the scope intends."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Physical operators from a database course, as the scope intends."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats inner, left, right and outer joins as the algorithms, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "adaptive join",
+   "objection": "A textbook reader sees a vendor feature (SQL Server) that switches between hash and nested-loop, not a distinct textbook join algorithm."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Non-programmers read 'join algorithm' as SQL join types (inner, left, right, outer), which are rejected, and the reveal leaves them strongly bothered.",
+ "reword": "Name a physical join algorithm (how a database matches rows)",
+ "sourcing": "curated",
+ "sourcing_why": "Join algorithms are real and named, but the list must be assembled from textbooks, engine docs (Spark, DuckDB, Postgres) and papers, with no single registry.",
+ "structure": "fine"
+}

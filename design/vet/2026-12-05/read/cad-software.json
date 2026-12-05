@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a CAD program",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a computer-aided design program for drafting or 3D modeling, probably the famous ones like AutoCAD; might also stretch to Blender or Figma-style design tools.",
+   "answers": [
+    "AutoCAD",
+    "SolidWorks",
+    "Fusion 360",
+    "Blender",
+    "SketchUp",
+    "Onshape"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name engineering CAD software, mechanical or electronic (PCB/EDA) design, so both mechanical CAD and PCB tools count.",
+   "answers": [
+    "SolidWorks",
+    "AutoCAD",
+    "KiCad",
+    "Altium Designer",
+    "Fusion 360",
+    "Eagle"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a computer-aided design application used by engineers and architects to draw and model things, such as AutoCAD.",
+   "answers": [
+    "AutoCAD",
+    "SolidWorks",
+    "CATIA",
+    "Fusion 360",
+    "Inventor",
+    "FreeCAD"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name 3D modeling or design software for making things, such as for 3D printing, so Blender and Tinkercad come to mind alongside classic CAD.",
+   "answers": [
+    "Fusion 360",
+    "Blender",
+    "AutoCAD",
+    "Tinkercad",
+    "SketchUp",
+    "SolidWorks"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only mechanical/engineering solid-modeling CAD (excludes PCB/EDA, architecture, and mesh/art tools)",
+  "Includes electronic design automation / PCB layout tools (KiCad, Altium, Eagle, OrCAD)",
+  "Includes architectural/BIM software (Revit, ArchiCAD, Vectorworks)",
+  "Includes 3D art and animation modeling tools (Blender, Maya, 3ds Max, ZBrush)",
+  "Includes 3D printing slicers or hobby tools (Tinkercad, Cura, OpenSCAD)",
+  "Includes 2D vector/graphic design tools (Illustrator, Figma, Inkscape) as 'computer-aided design'",
+  "Includes CAM or CAE/simulation software (Mastercam, ANSYS) as adjacent CAD programs",
+  "Includes niche, industrial or legacy CAD (CATIA, NX, Creo, Pro/ENGINEER, MicroStation, Rhino, TurboCAD, DraftSight, BricsCAD)",
+  "Includes game-level or map editors treated as 'design' tools (Hammer, UnrealEd)"
+ ]
+}

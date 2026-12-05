@@ -1,0 +1,95 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "DDoS",
+   "verdict": "scope-out",
+   "why": "All four readers typed it, and floods against websites are a sensible 'web attack'. The scope excludes it as generic network-level, with only Slowloris in the bank."
+  },
+  {
+   "guess": "DoS",
+   "verdict": "scope-out",
+   "why": "Same as DDoS: a sensible reading includes denial of service against web servers, but the scope leaves generic DoS out."
+  },
+  {
+   "guess": "man in the middle",
+   "verdict": "scope-out",
+   "why": "Three readers typed it. It is a very common web-security answer, but the scope explicitly excludes it as not web-specific."
+  },
+  {
+   "guess": "man-in-the-middle",
+   "verdict": "scope-out",
+   "why": "The textbook reader typed it as a classic web-security attack, but the scope excludes it as generic."
+  },
+  {
+   "guess": "phishing",
+   "verdict": "scope-out",
+   "why": "The hobbyist's reading of 'online attack' includes it, but the scope excludes social engineering."
+  },
+  {
+   "guess": "brute force",
+   "verdict": "scope-out",
+   "why": "It is a plausible online attack, but the scope excludes it as generic, even though credential stuffing and password spraying are in the bank."
+  },
+  {
+   "guess": "DNS spoofing",
+   "verdict": "fair",
+   "why": "It is a DNS and network-layer attack, not web or HTTP, and only the systems reader's widened sense includes it."
+  },
+  {
+   "guess": "buffer overflow",
+   "verdict": "fair",
+   "why": "It is a generic memory-safety bug and not web-specific under any sensible reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "They read it as OWASP-style application-layer attacks, which is the scope. Their DDoS guess is the only stray."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "They include network-level flooding, spoofing, MITM and buffer overflow, which the scope excludes."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "They read it as classic web-security chapter categories. Their MITM and DoS guesses are generic extras."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "They read it as any online hack, including phishing, DDoS and brute force, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "LaTeX injection",
+   "objection": "Systems, hobbyist and developer readers see it as document typesetting, not a web attack."
+  },
+  {
+   "answer": "CSV injection",
+   "objection": "Systems and hobbyist readers see it as hitting spreadsheet software, not a website or online service."
+  },
+  {
+   "answer": "Drive-by download",
+   "objection": "Developer and textbook readers see it as client-side malware delivery, not an attack on a web app or protocol."
+  },
+  {
+   "answer": "Zip slip",
+   "objection": "The hobbyist sees an archive-extraction flaw, not an online or website attack."
+  },
+  {
+   "answer": "cursorjacking",
+   "objection": "Systems and textbook readers see an obscure UI-deception trick, not a service attack or classic category."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bare 'web attack' invites generic internet attacks (DDoS, MITM, phishing, brute force) that three of four readers typed and the scope rejects.",
+ "reword": "Name a web application attack (against websites, HTTP or cookies)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named across OWASP, PortSwigger, CWE and PayloadsAllTheThings, but no single registry defines the set.",
+ "structure": "fine"
+}

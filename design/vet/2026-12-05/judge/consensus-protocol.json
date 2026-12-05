@@ -1,0 +1,90 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Proof of Work",
+   "verdict": "scope-out",
+   "why": "A blockchain player reasonably reads it as consensus, but the scope excludes mechanisms; only protocols like Nakamoto consensus count."
+  },
+  {
+   "guess": "Proof of Stake",
+   "verdict": "scope-out",
+   "why": "It is a mechanism, not a named protocol, so the scope excludes it, though it is a sensible answer to 'consensus'."
+  },
+  {
+   "guess": "Delegated Proof of Stake",
+   "verdict": "scope-out",
+   "why": "A mechanism variant, excluded for the same reason as proof of stake."
+  },
+  {
+   "guess": "Proof of Authority",
+   "verdict": "scope-out",
+   "why": "A mechanism or permissioning model rather than a named protocol, so the scope excludes it."
+  },
+  {
+   "guess": "2PC",
+   "verdict": "scope-out",
+   "why": "Atomic commit is explicitly out, but many engineers count it as agreement, so the player will feel cheated."
+  },
+  {
+   "guess": "Two-phase commit",
+   "verdict": "scope-out",
+   "why": "Same as 2PC: a sensible reading includes it, but the scope rules out atomic commit."
+  },
+  {
+   "guess": "Byzantine Generals",
+   "verdict": "scope-out",
+   "why": "This names the problem, not the algorithm. The bank holds Lamport's solution as Oral Messages, so a textbook player will feel cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Narrows to Raft and Paxos but widens to proof of work, which the scope excludes as a mechanism."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds crash-fault and BFT only (and may add 2PC); would object to blockchain and sampling protocols: Nakamoto consensus, Gasper, Bitcoin-NG, Ouroboros Crypsinous, Snowball, Slush."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Textbook reading matches the scope, but they widen to commit protocols such as two-phase commit, which the scope excludes."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds crypto mining and staking mechanisms only, and would object to the classical and academic protocols: Phase King, Phase Queen, Oral Messages, Synod, Disk Paxos, Viewstamped Replication, Zab, Chandra-Toueg."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Phase King",
+   "objection": "Gamer reading (crypto mechanisms): an academic agreement algorithm with no blockchain link."
+  },
+  {
+   "answer": "Zab",
+   "objection": "Gamer reading: ZooKeeper's database protocol, not a crypto mechanism."
+  },
+  {
+   "answer": "Viewstamped Replication",
+   "objection": "Gamer reading: a database replication technique, not mining or staking."
+  },
+  {
+   "answer": "Nakamoto consensus",
+   "objection": "Systems reading (crash-fault or BFT): proof-of-work blockchain consensus is not fault-tolerant system agreement."
+  },
+  {
+   "answer": "Gasper",
+   "objection": "Systems reading: an Ethereum-specific proof-of-stake mechanism, not classical fault-tolerant consensus."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split between a blockchain-mechanism reading (proof of work or stake, which are rejected) and a classical-protocol reading, and some count two-phase commit, so rejections and reveal objections follow.",
+ "reword": "Name a consensus algorithm (a named protocol like Paxos, not a mechanism like proof of work)",
+ "sourcing": "curated",
+ "sourcing_why": "Named protocols are real and documented, but they must be assembled from many papers, specs and project docs (here harvested from TLA+ specs).",
+ "structure": "fine"
+}

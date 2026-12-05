@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a post-quantum signature scheme",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asks for a newer digital signature algorithm that resists quantum attacks, which they vaguely know from NIST news and TLS/browser post-quantum coverage; they would stay with the big NIST names and not think much about hash-based variants.",
+   "answers": [
+    "Dilithium",
+    "ML-DSA",
+    "Falcon",
+    "SPHINCS+",
+    "Kyber",
+    "XMSS"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asks for a PQC signature algorithm usable for things like secure boot and firmware signing, so they think of stateful hash-based schemes (LMS, XMSS) as well as the NIST standards.",
+   "answers": [
+    "LMS",
+    "XMSS",
+    "ML-DSA",
+    "Dilithium",
+    "SPHINCS+",
+    "Falcon"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asks for a lattice-, hash- or code-based signature scheme from the NIST PQC standardization, and they will give both the standard names and the original submission names.",
+   "answers": [
+    "CRYSTALS-Dilithium",
+    "Falcon",
+    "SPHINCS+",
+    "ML-DSA",
+    "SLH-DSA",
+    "Lamport"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Not sure exactly what a signature scheme is, but guesses it is a quantum-proof encryption or signing method from news stories, so they will type the few names they have heard, perhaps some that are not signature schemes.",
+   "answers": [
+    "Kyber",
+    "Dilithium",
+    "Falcon",
+    "lattice",
+    "AES-256",
+    "RSA"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: any post-quantum cryptographic algorithm (including key encapsulation like Kyber/ML-KEM), not only signatures",
+  "Narrower: only the algorithms standardized by NIST as FIPS (ML-DSA, SLH-DSA, FN-DSA)",
+  "Narrower: only the finalists or winners of the NIST PQC competition",
+  "Wider: includes the standards-body names (FIPS 204/205/206) and the older submission names as separate answers",
+  "Includes the stateful hash-based signature schemes standardized separately (LMS, XMSS) and the older ones like Lamport and Merkle signatures",
+  "Includes the newer NIST additional-signature-round candidates (e.g. UOV, MAYO, SQIsign, HAWK, CROSS)",
+  "Wider: includes schemes by family (lattice-based, hash-based, multivariate) rather than a specific named scheme",
+  "Wider: includes hybrid or classical-plus-PQ schemes such as Ed25519+Dilithium"
+ ]
+}

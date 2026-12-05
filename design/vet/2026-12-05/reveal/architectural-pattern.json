@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "shared-disk architecture",
+     "why": "That's a database/hardware clustering topology, not an app-structure pattern."
+    },
+    {
+     "answer": "shared-nothing architecture",
+     "why": "Distributed hardware/database partitioning, not how I structure an app."
+    },
+    {
+     "answer": "LCHH architecture",
+     "why": "Never heard of it, and it doesn't seem like a mainstream app pattern."
+    },
+    {
+     "answer": "Erlang process model",
+     "why": "A language runtime concurrency model, not an architectural pattern for apps."
+    },
+    {
+     "answer": "tuple space",
+     "why": "A coordination/data model from parallel computing, not an app architecture pattern."
+    },
+    {
+     "answer": "half-sync/half-async",
+     "why": "A low-level concurrency pattern, not app structure."
+    },
+    {
+     "answer": "proactor",
+     "why": "An I/O concurrency pattern, not an app architecture."
+    },
+    {
+     "answer": "REST",
+     "why": "An API style, not how you structure an application."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "model–view–presenter",
+     "why": "UI presentation pattern, not system-level layering or communication."
+    },
+    {
+     "answer": "model–view–viewmodel",
+     "why": "UI pattern, not a system-level architecture."
+    },
+    {
+     "answer": "model-view-update",
+     "why": "UI state-management pattern, not system-level."
+    },
+    {
+     "answer": "Flux",
+     "why": "A front-end framework data flow pattern, not system architecture."
+    },
+    {
+     "answer": "passive view",
+     "why": "A UI presentation pattern, not system-level."
+    },
+    {
+     "answer": "model-view-intent",
+     "why": "Android UI pattern, not a system architecture."
+    },
+    {
+     "answer": "micro frontend",
+     "why": "Web front-end organization, not system-level architecture."
+    },
+    {
+     "answer": "action–domain–responder",
+     "why": "A web MVC variant for PHP, not system-level."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Flux",
+     "why": "A framework-specific library pattern, not a textbook architectural pattern."
+    },
+    {
+     "answer": "LCHH architecture",
+     "why": "Not in Bass/Clements, POSA or Fowler as far as I know."
+    },
+    {
+     "answer": "Erlang process model",
+     "why": "A language runtime feature, not a catalogued architectural pattern."
+    },
+    {
+     "answer": "micro frontend",
+     "why": "A trendy industry technique, not a textbook pattern."
+    },
+    {
+     "answer": "serverless computing",
+     "why": "A cloud deployment model rather than an architectural pattern."
+    },
+    {
+     "answer": "REST",
+     "why": "An architectural style, but a web API style rather than a textbook pattern."
+    },
+    {
+     "answer": "data mesh",
+     "why": "A data management and organizational approach, not a software architectural pattern."
+    },
+    {
+     "answer": "passive view",
+     "why": "A Fowler GUI presentation pattern, closer to a design pattern than architecture."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "tuple space",
+     "why": "Sounds like a data structure or concept, not an architecture or pattern."
+    },
+    {
+     "answer": "LCHH architecture",
+     "why": "Never heard of it, and it doesn't sound like a real thing."
+    },
+    {
+     "answer": "Erlang process model",
+     "why": "Sounds like a programming language feature, not an architecture."
+    },
+    {
+     "answer": "supervisor tree",
+     "why": "Sounds like a management hierarchy, not an architecture."
+    },
+    {
+     "answer": "anti-corruption layer",
+     "why": "Sounds like a security feature, not an architecture."
+    },
+    {
+     "answer": "event-carried state transfer",
+     "why": "Sounds like a data transfer technique, not an architecture."
+    },
+    {
+     "answer": "REST",
+     "why": "An API protocol that doesn't sound like an architecture."
+    },
+    {
+     "answer": "leader-follower",
+     "why": "Sounds like a generic relationship, not an architecture."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

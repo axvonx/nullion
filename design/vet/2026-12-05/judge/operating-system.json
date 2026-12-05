@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Well-known everyday OSes are in scope; all their guesses scored."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "RTOSes and kernels (FreeRTOS, QNX, VxWorks, Zephyr) are complete OSes within scope and all scored."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Canonical, historical and Unix-family systems are exactly in scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as consumer systems and named releases; the scope counts the family not the release, but their guesses all scored. Would object to bank entries outside consumer-installed systems."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Yocto Project",
+   "objection": "Build framework for embedded Linux, not an OS (raised by all four readers)."
+  },
+  {
+   "answer": "VMware ESXi",
+   "objection": "Hypervisor, which the scope itself excludes; not an OS to most readers."
+  },
+  {
+   "answer": "Windows 10 version 1809",
+   "objection": "A build/version of an OS, not an OS in itself (CS student)."
+  },
+  {
+   "answer": "Award BIOS",
+   "objection": "Firmware, not an operating system (all four readers)."
+  },
+  {
+   "answer": "Turtlebot",
+   "objection": "A robot hardware platform, not an OS (all four readers)."
+  }
+ ],
+ "clarity": 1,
+ "issue": "The prompt reads as the scope intends and all guesses scored, but the bank contains non-OS items (firmware, build frameworks, hypervisors, hardware) and many release-level entries that readers dislike at the reveal.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Real, named systems with Wikipedia lists and categories, but the full set has to be assembled from many lists and the boundary with distros and versions is a judgement call.",
+ "structure": "fine"
+}

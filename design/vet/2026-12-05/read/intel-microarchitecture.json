@@ -1,0 +1,65 @@
+{
+ "prompt": "Name an Intel microarchitecture",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a CPU architecture/codename family from Intel, probably a recent consumer one they have seen in laptop or chip names; they might also wonder if x86 counts but would lean toward codenames.",
+   "answers": [
+    "Skylake",
+    "Alder Lake",
+    "Haswell",
+    "Raptor Lake",
+    "Sandy Bridge",
+    "Ivy Bridge"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an Intel core/CPU microarchitecture codename (e.g. a P-core or E-core design), and they would accept server, Atom, and older NetBurst designs as well as the current ones, widening to any Intel design.",
+   "answers": [
+    "Skylake",
+    "Golden Cove",
+    "NetBurst",
+    "Nehalem",
+    "Haswell",
+    "Sunny Cove"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an Intel microarchitecture as taught in architecture courses, so classic named designs, and they may also think of x86 or P6 as a lineage, narrowing to well-known generations in Hennessy and Patterson style texts.",
+   "answers": [
+    "P6",
+    "NetBurst",
+    "Core",
+    "Nehalem",
+    "Skylake",
+    "Pentium"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an Intel CPU generation or codename they know from gaming builds and reviews, treating 'Lake' names as the answer and possibly mixing in product lines like Core i7.",
+   "answers": [
+    "Alder Lake",
+    "Raptor Lake",
+    "Coffee Lake",
+    "Skylake",
+    "Sandy Bridge",
+    "Arrow Lake"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name an Intel CPU product line or brand (Core i7, Pentium, Celeron, Xeon, Atom) rather than a microarchitecture",
+  "Name an Intel instruction set or architecture such as x86, IA-32, IA-64/Itanium, or x86-64",
+  "Name an Intel CPU generation by number (e.g. 12th Gen, 13th Gen)",
+  "Name an Intel process node or manufacturing technology (e.g. 14nm, Intel 7, Intel 18A)",
+  "Name an Intel GPU microarchitecture (Xe, Gen9, Arc Alchemist, Battlemage)",
+  "Name an Intel core type or P-core/E-core design name only (Golden Cove, Gracemont, Redwood Cove)",
+  "Name a historical Intel processor model (4004, 8086, 80286, 386, 486)",
+  "Name an Intel server/Xeon platform codename (Sapphire Rapids, Ice Lake-SP, Emerald Rapids)",
+  "Name an Intel SoC or mobile platform (Centrino, Meteor Lake, Lunar Lake, Tiger Lake)"
+ ]
+}

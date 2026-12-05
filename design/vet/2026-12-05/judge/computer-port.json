@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Ethernet",
+   "verdict": "scope-out",
+   "why": "Players say 'Ethernet port' for the RJ-45 jack, so a sensible reading includes it. The scope drops it as a protocol named without a connector, and three of four players typed it."
+  },
+  {
+   "guess": "PCIe",
+   "verdict": "scope-out",
+   "why": "An embedded engineer reading 'interface' broadly would try it. The scope excludes internal bus slots, although SATA, U.2 and ATX 24-pin are in the bank."
+  },
+  {
+   "guess": "UART",
+   "verdict": "fair",
+   "why": "It is a serial hardware block and protocol, not a physical connector."
+  },
+  {
+   "guess": "serial",
+   "verdict": "bank-gap",
+   "why": "The bank has 'serial port' and DE-9, so a bare 'serial' is a normal short form that the matcher missed."
+  },
+  {
+   "guess": "parallel",
+   "verdict": "bank-gap",
+   "why": "The bank has 'parallel port' and DB-25, so a bare 'parallel' is a normal short form that the matcher missed."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes Ethernet as a networking port, which the scope excludes as a protocol. Mild reveal objections to mains and RF/audio connectors (Schuko, Edison plug, IEC C14, XLR, Speakon, Belling-Lee, PL-259, Amphenol connector)."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes internal buses and UART/PCIe, which the scope excludes. Objects to Schuko, Edison plug, Speakon connector and Belling-Lee connector as not computer interfaces."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a textbook I/O port sense. Would object to Schuko, Edison plug, Belling-Lee connector, PL-259 and Speakon connector, which fall outside computer I/O."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds a PC, console or monitor plug-in sense. Would object to Schuko, Edison plug, Belling-Lee connector, PL-259, Speakon connector, Hirose U.FL and Nokia Pop-Port."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Schuko",
+   "objection": "Mains wall plug, not a computer port (raised by all four readers)."
+  },
+  {
+   "answer": "Edison plug",
+   "objection": "Household wall power plug, not a computer connector (raised by all four readers)."
+  },
+  {
+   "answer": "Belling-Lee connector",
+   "objection": "TV antenna connector, not a computer port (raised by all four readers)."
+  },
+  {
+   "answer": "Speakon connector",
+   "objection": "Pro-audio speaker connector, not a computer interface (raised by all four readers)."
+  },
+  {
+   "answer": "PL-259",
+   "objection": "Ham radio RF connector, nothing to do with computer I/O."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The scope covers any electrical, RF and audio connector from any era, but players read 'computer port' as things on a computer, so mains plugs and RF connectors in the bank bother every reader, and Ethernet and PCIe guesses were turned away.",
+ "reword": "Name a connector or plug type (data, video, audio, RF or power)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named connectors, but they have to be assembled from several Wikipedia categories and the boundary with power and RF connectors is a judgement call.",
+ "structure": "fine"
+}

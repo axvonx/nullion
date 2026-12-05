@@ -1,0 +1,61 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "AES-256",
+   "verdict": "scope-out",
+   "why": "A sensible player reads this as AES, and the scope rules out key-size variants as separate answers. The player will feel cheated that it was refused instead of being folded into AES."
+  },
+  {
+   "guess": "ChaCha20",
+   "verdict": "fair",
+   "why": "It is a stream cipher, not a block cipher. The prompt says 'block', so a refusal is justified."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Symmetric fixed-block algorithms from crypto libraries, which is the scope's sense."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes lightweight and hardware ciphers, as the scope does."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the textbook Feistel/SPN canon only, and would object to Adiantum, BEAR and LION, Deoxys, and Ladder-DES as mode-like constructions."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats any encryption algorithm or setting as an answer, so they type AES-256 and ChaCha20, but they have no objections at the reveal."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "PC1",
+   "objection": "It is a stream cipher, so it is outside the scope. Web developer, embedded engineer and CS student readings all object."
+  },
+  {
+   "answer": "Adiantum",
+   "objection": "It is a wide-block disk-encryption construction built from ChaCha and AES, not a standalone block cipher. Objected to by the web developer, embedded and CS student readings."
+  },
+  {
+   "answer": "Deoxys",
+   "objection": "It is known mainly as an authenticated-encryption family on a tweakable block cipher, so it sits close to a mode. Objected to by the web developer and CS student readings."
+  },
+  {
+   "answer": "BEAR and LION",
+   "objection": "They are constructions assembled from a hash and a stream cipher, closer to a mode than a Feistel or SPN cipher. Objected to by the CS student reading."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank includes a stream cipher (PC1) and mode-like constructions (Adiantum, Deoxys, BEAR and LION), which several players reject as not being block ciphers, and key-size variants like AES-256 are turned away.",
+ "reword": "Name a block cipher (an algorithm like AES, not a mode or key size)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named designs, but they have to be assembled from the Wikipedia category, kernel crypto files and other lists. No single authoritative registry defines them.",
+ "structure": "fine"
+}

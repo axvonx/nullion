@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a timekeeping bug",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "A famous software bug related to dates, times, or time zones, such as a well-known named incident or classic date/time pitfall, not hardware clock faults.",
+   "answers": [
+    "Y2K",
+    "Y2038",
+    "leap year bug",
+    "daylight saving time bug",
+    "timezone bug",
+    "Zune leap year bug"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "A bug in how a system keeps or represents time, such as counter overflow, epoch rollover, clock drift or RTC failure, and I would widen it to hardware and firmware time faults.",
+   "answers": [
+    "Y2038",
+    "Unix epoch overflow",
+    "GPS week rollover",
+    "clock drift",
+    "Y2K",
+    "leap second bug"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "A named, well-documented software flaw tied to time representation or calendar handling, mostly the classic overflow and rollover problems from textbooks and lectures.",
+   "answers": [
+    "Y2K",
+    "Year 2038 problem",
+    "integer overflow",
+    "leap second",
+    "Patriot missile bug",
+    "GPS rollover"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A well-known time-related glitch or crash I have heard about in devices, games or the news, and I would narrow it to things that visibly broke consumer gadgets or games.",
+   "answers": [
+    "Y2K",
+    "Y2K38",
+    "Zune bug",
+    "daylight savings bug",
+    "leap year bug",
+    "Animal Crossing time travel"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A bug that causes timing problems, such as race conditions, timeouts or latency, rather than a date/time bug",
+  "A bug in the timekeeping software itself, such as NTP, cron, or the system clock",
+  "A hardware timekeeping fault such as crystal drift, RTC battery failure or clock skew",
+  "A bug in a game's internal timers, tick rate or frame timing",
+  "Any date-format or date-parsing bug, such as 12-hour vs 24-hour formats, DD/MM vs MM/DD ambiguity, or two-digit years",
+  "A specific named incident in the news rather than a general class of bug",
+  "Time-of-check to time-of-use (TOCTOU) bugs, reading 'timekeeping' loosely as timing-related",
+  "A time-based exploit or cheat, such as time-travel exploits in games",
+  "A bug in a clock or time-tracking app, such as timesheet, alarm, or calendar software"
+ ]
+}

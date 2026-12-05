@@ -1,0 +1,129 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "LLVM MC",
+     "why": "It's a compiler-infrastructure component, not a decompiler or tool I'd think of."
+    },
+    {
+     "answer": "Intel XED",
+     "why": "It's a low-level x86 encoder/decoder library, not a tool for reading apps."
+    },
+    {
+     "answer": "bddisasm",
+     "why": "It's an x86 decoder library, not an app-level decompiler."
+    },
+    {
+     "answer": "rellic",
+     "why": "It's a research LLVM-to-C library rather than a practical tool."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "javap",
+     "why": "It dumps JVM bytecode, not native binaries or firmware."
+    },
+    {
+     "answer": "ILSpy",
+     "why": "It decompiles .NET assemblies, not native code."
+    },
+    {
+     "answer": "dnSpy",
+     "why": "It's a .NET assembly tool, not native or firmware."
+    },
+    {
+     "answer": "jadx",
+     "why": "It decompiles Android Dex/APK bytecode, not native code."
+    },
+    {
+     "answer": "decompyle3",
+     "why": "It decompiles Python bytecode, not native binaries."
+    },
+    {
+     "answer": "uncompyle6",
+     "why": "It decompiles Python bytecode, not native binaries."
+    },
+    {
+     "answer": "Krakatau",
+     "why": "It's a JVM bytecode assembler/disassembler, not native."
+    },
+    {
+     "answer": "Recaf",
+     "why": "It's a Java bytecode editor, not a native reverse-engineering tool."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Recaf",
+     "why": "It's a niche Java bytecode editor, not a well-known textbook tool."
+    },
+    {
+     "answer": "JBytecodeViewer",
+     "why": "It's an obscure bytecode GUI wrapper, not a classic disassembler or decompiler."
+    },
+    {
+     "answer": "uncompyle6",
+     "why": "It works on Python bytecode, not machine code."
+    },
+    {
+     "answer": "decompyle3",
+     "why": "It works on Python bytecode, not machine code."
+    },
+    {
+     "answer": "baksmali",
+     "why": "It handles Dalvik bytecode, not machine code."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "LLVM MC",
+     "why": "It's a compiler internals component, not a tool for opening game files."
+    },
+    {
+     "answer": "Intel XED",
+     "why": "It's a developer library, not something for hacking or modding."
+    },
+    {
+     "answer": "bddisasm",
+     "why": "It's a developer library, not a standalone modding tool."
+    },
+    {
+     "answer": "Zydis",
+     "why": "It's a developer library, not a tool I could use on game files."
+    },
+    {
+     "answer": "iced-x86",
+     "why": "It's a programming library, not a modding tool."
+    },
+    {
+     "answer": "udis86",
+     "why": "It's a low-level library, not a usable modding tool."
+    },
+    {
+     "answer": "xdis",
+     "why": "It's a Python bytecode support library, not a modding tool."
+    },
+    {
+     "answer": "rellic",
+     "why": "It's a research library, not a usable tool for game hacking."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

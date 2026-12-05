@@ -1,0 +1,66 @@
+{
+ "prompt": "Name an error-detecting or error-correcting code",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a checksum or hash-like thing used to catch corrupted data, so they widen it to checksums and hashes, since they rarely meet true ECC codes.",
+   "answers": [
+    "CRC",
+    "checksum",
+    "parity bit",
+    "MD5",
+    "SHA-256",
+    "Hamming code"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a code used in memory, storage, or communications to detect or correct bit errors, and they think of ECC memory, CRC and FEC codes first.",
+   "answers": [
+    "CRC",
+    "Hamming code",
+    "Reed-Solomon",
+    "parity",
+    "ECC",
+    "BCH"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a classic coding-theory code from an information theory or networking course, narrowing to formal codes, not general hashes.",
+   "answers": [
+    "Hamming code",
+    "CRC",
+    "Reed-Solomon",
+    "parity bit",
+    "checksum",
+    "BCH code"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something that checks or fixes data errors, drawing on ECC RAM, file downloads and discs, so they widen it to checksums and hashes.",
+   "answers": [
+    "ECC",
+    "CRC",
+    "checksum",
+    "parity",
+    "Reed-Solomon",
+    "MD5"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow to true error-correcting codes only (Hamming, Reed-Solomon, LDPC, turbo), excluding detection-only codes like parity and CRC",
+  "Narrow to error-detecting codes only (parity, CRC, checksum)",
+  "Wider: any checksum or cryptographic hash (MD5, SHA-1, SHA-256) used for integrity verification",
+  "Wider: includes check digit schemes (Luhn, ISBN check digit, IBAN mod 97, EAN/UPC check digit)",
+  "Wider: includes the protocols or mechanisms that use them (ECC memory, ARQ, RAID parity, TCP checksum)",
+  "Wider: includes products and applications of codes (QR code error correction, PAR2, Blu-ray/CD CIRC)",
+  "Wider: includes line and channel codes or modern FEC (convolutional, Viterbi, turbo, LDPC, polar, Golay, Reed-Muller, Fire code, fountain/Raptor codes)",
+  "Different sense of code: programming error codes (HTTP 404, errno, exit codes), a misreading as 'an error code'",
+  "Wider: message authentication codes (HMAC, CMAC) as integrity-checking codes",
+  "Quantum error correction codes (Shor code, surface code, Steane code)"
+ ]
+}

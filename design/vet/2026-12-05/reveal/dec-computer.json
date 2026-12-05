@@ -1,0 +1,105 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Jensen",
+     "why": "Never heard of it as a DEC computer; a codename for an Alpha workstation, not a famous model."
+    },
+    {
+     "answer": "LSI-11",
+     "why": "It sounds like a chip or board rather than a computer."
+    },
+    {
+     "answer": "Multia",
+     "why": "Obscure thin-client oddity, not what I'd call a famous DEC computer."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Jensen",
+     "why": "It's a codename for the DEC 2000 AXP, which is already listed, so it counts as a duplicate/alias rather than a separate model."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "DECstation",
+     "why": "MIPS-based Ultrix workstation, a later product outside the PDP/VAX lines."
+    },
+    {
+     "answer": "AlphaServer",
+     "why": "Later Alpha product, not PDP or VAX."
+    },
+    {
+     "answer": "DECstation 5000/200",
+     "why": "Later MIPS workstation, not PDP/VAX."
+    },
+    {
+     "answer": "DECstation 2100",
+     "why": "Later MIPS workstation, not PDP/VAX."
+    },
+    {
+     "answer": "DEC 3000 AXP",
+     "why": "Alpha-era product, outside the PDP/VAX history."
+    },
+    {
+     "answer": "AlphaStation 600",
+     "why": "Later Alpha workstation, not PDP/VAX."
+    },
+    {
+     "answer": "Rainbow 100",
+     "why": "A personal computer, not a historically important PDP/VAX machine."
+    },
+    {
+     "answer": "Multia",
+     "why": "1990s Alpha/Intel thin client, not a historically important machine."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "VAX 9000",
+     "why": "Late mainframe-class system, not early computing or gaming history."
+    },
+    {
+     "answer": "AlphaServer 8400",
+     "why": "Large enterprise server, not an old hobbyist-style machine."
+    },
+    {
+     "answer": "DEC 7000 AXP",
+     "why": "Big enterprise Alpha system, nothing to do with early computing or gaming."
+    },
+    {
+     "answer": "VAX 8800",
+     "why": "Big enterprise-class VAX, not early or gaming related."
+    },
+    {
+     "answer": "VAX 8600",
+     "why": "Big enterprise-class VAX, not early or gaming related."
+    },
+    {
+     "answer": "Multia",
+     "why": "Obscure thin client, unrelated to early computing or gaming."
+    },
+    {
+     "answer": "Jensen",
+     "why": "Unknown codename, doesn't sound like a computer."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

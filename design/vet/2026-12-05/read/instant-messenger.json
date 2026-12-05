@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an instant messenger",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any chat/messaging app or service, modern ones like Slack or WhatsApp included, treating 'instant messenger' as loosely equal to a messaging app.",
+   "answers": [
+    "Slack",
+    "WhatsApp",
+    "Discord",
+    "Telegram",
+    "Signal",
+    "Messenger"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a real-time text chat protocol or client, leaning toward classic IM and open protocols, though they also accept modern apps.",
+   "answers": [
+    "IRC",
+    "XMPP",
+    "AIM",
+    "ICQ",
+    "Pidgin",
+    "Signal"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a classic instant messaging service or protocol from the history of networking, such as the 1990s-2000s clients, and also widen to modern apps.",
+   "answers": [
+    "AIM",
+    "ICQ",
+    "MSN Messenger",
+    "Yahoo Messenger",
+    "IRC",
+    "Slack"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a chat app people use to talk to friends, including gaming chat, with a nostalgic pull toward old-school messengers.",
+   "answers": [
+    "Discord",
+    "MSN Messenger",
+    "AIM",
+    "Skype",
+    "WhatsApp",
+    "Telegram"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only classic, pre-smartphone desktop IM clients (AIM, ICQ, MSN/Windows Live Messenger, Yahoo Messenger)",
+  "Name an IM protocol rather than a product (XMPP, IRC, SIP/SIMPLE, Matrix, OSCAR)",
+  "Name a multi-protocol IM client (Pidgin, Adium, Trillian, Miranda)",
+  "Facebook/Meta 'Messenger' specifically, reading 'Messenger' as the product name",
+  "Any messaging app including SMS/iMessage-style phone texting, mobile-first apps like WeChat, LINE, Viber",
+  "Workplace/team chat tools (Slack, Microsoft Teams, Google Chat)",
+  "Voice/video-centric communication apps with chat (Skype, Zoom, FaceTime, Discord)",
+  "Self-hosted or open-source/federated chat systems (Matrix/Element, Mattermost, Rocket.Chat, Zulip)"
+ ]
+}

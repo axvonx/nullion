@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a RISC-V extension",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They have heard of RISC-V as a CPU architecture but know little of its internals, so they take it as asking for the letter-named standard extensions and guess at the ones they half-remember, such as vector or floating point.",
+   "answers": [
+    "V",
+    "M",
+    "F",
+    "vector",
+    "compressed",
+    "atomic"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as asking for any ratified or widely implemented RISC-V ISA extension, using the single-letter names and Z-prefixed names as they appear in ISA strings like rv64gc.",
+   "answers": [
+    "M",
+    "A",
+    "C",
+    "F",
+    "D",
+    "V"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They think of the base ISA plus the standard modules in the Patterson and Hennessy textbook, so they type the letters from RV32IMAFDC, and they treat I as a base ISA that may or may not count as an extension.",
+   "answers": [
+    "M",
+    "A",
+    "F",
+    "D",
+    "C",
+    "I"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They have only a vague idea that RISC-V is an open-source chip design, so they guess that extensions are optional add-on features and type whichever feature names sound plausible, perhaps from CPU news.",
+   "answers": [
+    "vector",
+    "V",
+    "floating point",
+    "compressed",
+    "SIMD",
+    "crypto"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only single-letter standard extensions (I, M, A, F, D, Q, C, V, H, and so on), excluding Z-prefixed ones",
+  "Any named extension including Z-prefixed sub-extensions (Zicsr, Zifencei, Zba, Zbb, Zfh, Zk) and S-prefixed supervisor extensions (Svnapot, Sstc)",
+  "Ratified extensions only versus any proposed, draft, or vendor-specific one (T-Head XTheadVector, Andes, SiFive custom)",
+  "Spelled-out descriptive names (Vector, Compressed, Atomic, Hypervisor) versus the letter codes",
+  "Extension in the sense of a file extension or a software plugin or IDE extension for RISC-V development (such as a VS Code extension)",
+  "Groupings or profiles such as the G shorthand (IMAFD) and RVA23, which are not strictly extensions",
+  "Whether the I base integer ISA counts as an extension"
+ ]
+}

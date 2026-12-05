@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "apktool",
+   "verdict": "bank-gap",
+   "why": "apktool disassembles Android Dalvik DEX to smali (via baksmali) and is named as such; scope includes Android Dalvik tools, and baksmali/jadx are in the bank, so a well-known tool is missing."
+  },
+  {
+   "guess": "gdb",
+   "verdict": "scope-out",
+   "why": "gdb is a debugger; the scope excludes its disassemble and x/i subcommands, yet two players sensibly typed it as a disassembler. It is not a disassembler program by name, so the rejection may feel unfair, but the reading is sensible."
+  },
+  {
+   "guess": "cheat engine",
+   "verdict": "fair",
+   "why": "It is a memory scanner and debugger for game hacking, not primarily a disassembler or decompiler."
+  },
+  {
+   "guess": "ollydbg",
+   "verdict": "scope-out",
+   "why": "A debugger with a prominent disassembly view; sensible readings count it, but the scope excludes debuggers."
+  },
+  {
+   "guess": "x64dbg",
+   "verdict": "scope-out",
+   "why": "A debugger whose disassembly pane is central; the scope excludes debuggers, so a player who counts disassembly views will feel cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of Java, .NET and Android decompilers for apps; widens to reverse-engineering tools like apktool. Would object to native-only engines and libraries."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as native-binary and firmware tools only; objects to the bytecode tools (JVM, .NET, Dalvik, Python)."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as machine-code tools like objdump and Ghidra; objects to bytecode tools and obscure items."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Reads it as any game-hacking or modding tool, including debuggers and Cheat Engine; also objects to developer libraries."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "javap",
+   "objection": "Systems/embedded reading: it dumps JVM bytecode, not native binaries or firmware."
+  },
+  {
+   "answer": "ILSpy",
+   "objection": "Systems/embedded reading: it decompiles .NET assemblies, not native code."
+  },
+  {
+   "answer": "uncompyle6",
+   "objection": "Systems and CS-student readings: it works on Python bytecode, not machine code."
+  },
+  {
+   "answer": "Zydis",
+   "objection": "Gamer/modder reading: it is a developer library, not a tool for opening game files."
+  },
+  {
+   "answer": "LLVM MC",
+   "objection": "Web/app-dev and gamer readings: it is compiler infrastructure, not a decompiler or a usable tool."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split between native-only and bytecode readings, and some count debuggers (gdb, x64dbg, OllyDbg) that the scope excludes, while bank answers like javap, Zydis and LLVM MC bother several readers.",
+ "reword": "Name a disassembler or decompiler (a program that turns compiled code or bytecode back into assembly or source)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real, named tools, but they must be assembled from wikis, repos and several ecosystems; no single registry defines them.",
+ "structure": "fine"
+}

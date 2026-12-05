@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "split function",
+   "verdict": "fair",
+   "why": "Not a named catalogue refactoring; Fowler has Split Phase, Split Loop, Split Variable, and Extract Function covers the idea. Vague non-catalogue term."
+  },
+  {
+   "guess": "replace magic number with constant",
+   "verdict": "bank-gap",
+   "why": "Fowler's 1999 catalogue has Replace Magic Number with Symbolic Constant, and the 2018 edition has Replace Magic Literal. The bank has 'replace magic literal' but the common textbook name was rejected, so it is an alias gap."
+  },
+  {
+   "guess": "remove duplicate code",
+   "verdict": "fair",
+   "why": "Generic description of a goal, not a named refactoring."
+  },
+  {
+   "guess": "rewrite",
+   "verdict": "fair",
+   "why": "A rewrite is not behaviour-preserving restructuring and has no catalogue name."
+  },
+  {
+   "guess": "clean up code",
+   "verdict": "fair",
+   "why": "Generic phrase explicitly out of scope (cleanup, tidy-up)."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as Fowler-catalogue code refactorings only, excluding migration patterns and database refactorings. Would object to: strangler fig, branch by abstraction, parallel change, split table, rename column, drop column, introduce surrogate key, replace column with table."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as low-level structural code cleanup, excluding OO-specific refactorings, migration patterns and database changes. Would object to: strangler fig, branch by abstraction, parallel change, split table, drop column, replace type code with subclasses, replace conditional with polymorphism, collapse hierarchy."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as Fowler's Refactoring catalogue only, excluding migration patterns and Ambler database refactorings. Would object to: strangler fig, branch by abstraction, parallel change, split table, rename column, drop column, introduce surrogate key, replace column with table."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as plain code cleanup, excluding database and migration items and additions of new constructs. Would object to: strangler fig, drop column, split table, introduce surrogate key, replace column with table, branch by abstraction, introduce null object, introduce assertion."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "strangler fig",
+   "objection": "Web dev, CS student and systems reader see it as an architectural migration pattern, not a catalogue code refactoring."
+  },
+  {
+   "answer": "split table",
+   "objection": "Web dev and CS student call it a database schema change, not code refactoring."
+  },
+  {
+   "answer": "branch by abstraction",
+   "objection": "Several readers call it a migration strategy, not a catalogue refactoring."
+  },
+  {
+   "answer": "parallel change",
+   "objection": "Readers see it as a rollout or change strategy rather than a refactoring operation."
+  },
+  {
+   "answer": "drop column",
+   "objection": "Database schema deletion that is not behaviour-preserving, so it does not fit a refactoring under the code readings."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'a refactoring' as a Fowler code-level refactoring, but the bank also holds migration patterns and database refactorings, which the strong-bothered CS student and several others reject at the reveal; the textbook alias 'replace magic number with constant' was also turned away.",
+ "reword": "Name a refactoring (a code change that keeps behaviour, including database and migration ones)",
+ "sourcing": "curated",
+ "sourcing_why": "Names are real and documented, but they are spread across Fowler's two editions, Opdyke, Ambler and Sadalage, and Hammant, so someone must assemble them.",
+ "structure": "fine"
+}

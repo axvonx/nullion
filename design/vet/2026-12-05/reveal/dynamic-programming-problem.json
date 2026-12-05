@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Baum–Welch algorithm",
+     "why": "That's an EM training algorithm for hidden Markov models, not a DP interview problem."
+    },
+    {
+     "answer": "Knuth–Plass line breaking algorithm",
+     "why": "It's a typesetting algorithm, not a problem I'd call a DP problem."
+    },
+    {
+     "answer": "Cocke–Younger–Kasami algorithm",
+     "why": "It's a parsing algorithm, not a problem I'd think of as DP."
+    },
+    {
+     "answer": "BCJR algorithm",
+     "why": "It's a decoding algorithm from communications, not a DP problem."
+    },
+    {
+     "answer": "Bellman–Ford",
+     "why": "I think of it as a shortest-path algorithm, not a DP problem."
+    },
+    {
+     "answer": "Floyd–Warshall",
+     "why": "It's a graph algorithm, so I'm not sure why it counts as a DP problem."
+    },
+    {
+     "answer": "traveling salesman problem",
+     "why": "I know it as an NP-hard problem, not a DP one."
+    },
+    {
+     "answer": "Sankoff algorithm",
+     "why": "It's a bioinformatics algorithm, not a problem I'd call a DP problem."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "word break",
+     "why": "It's a string interview puzzle, not a practical routing or optimization problem."
+    },
+    {
+     "answer": "egg dropping problem",
+     "why": "It's a brain-teaser puzzle, not a practical DP problem."
+    },
+    {
+     "answer": "box stacking problem",
+     "why": "It's a puzzle, not a practical DP problem."
+    },
+    {
+     "answer": "palindrome partitioning",
+     "why": "It's a string puzzle with no practical routing or optimization angle."
+    },
+    {
+     "answer": "longest palindromic substring",
+     "why": "It's an interview puzzle, and it's usually solved without DP."
+    },
+    {
+     "answer": "Damerau–Levenshtein distance",
+     "why": "It's a string metric, not a routing or optimization problem."
+    },
+    {
+     "answer": "Smith–Waterman",
+     "why": "It's a bioinformatics alignment algorithm, not a routing or optimization problem."
+    },
+    {
+     "answer": "Nussinov algorithm",
+     "why": "It's RNA folding, which is far from networking and optimization."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Baum–Welch algorithm",
+     "why": "It's an EM algorithm, not a textbook DP problem."
+    },
+    {
+     "answer": "Knuth–Plass line breaking algorithm",
+     "why": "It's a typesetting algorithm, not a CLRS DP chapter problem."
+    },
+    {
+     "answer": "longest palindromic substring",
+     "why": "It isn't a CLRS DP problem, and it has non-DP solutions."
+    },
+    {
+     "answer": "Sellers algorithm",
+     "why": "It's an obscure approximate string matching algorithm, not a textbook DP problem."
+    },
+    {
+     "answer": "Myers–Miller algorithm",
+     "why": "It's a space-optimization variant for alignment, not a distinct textbook problem."
+    },
+    {
+     "answer": "BCJR algorithm",
+     "why": "It's a decoding algorithm, not a CLRS DP problem."
+    },
+    {
+     "answer": "Gotoh's algorithm",
+     "why": "It's an affine-gap alignment variant, not a textbook problem."
+    },
+    {
+     "answer": "bitonic tour",
+     "why": "It's fine, but it's a CLRS problem rather than a core chapter topic, so it's marginal."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Baum–Welch algorithm",
+     "why": "It sounds like a statistics algorithm, not a puzzle."
+    },
+    {
+     "answer": "BCJR algorithm",
+     "why": "It's a technical algorithm, not a puzzle."
+    },
+    {
+     "answer": "Hirschberg's algorithm",
+     "why": "It's a named algorithm, not a problem."
+    },
+    {
+     "answer": "Viterbi algorithm",
+     "why": "It's a named algorithm, not a puzzle problem."
+    },
+    {
+     "answer": "forward–backward algorithm",
+     "why": "It's an algorithm, not a problem."
+    },
+    {
+     "answer": "Cocke–Younger–Kasami algorithm",
+     "why": "It's a parsing algorithm, not a puzzle."
+    },
+    {
+     "answer": "Knuth–Plass line breaking algorithm",
+     "why": "It's a typesetting algorithm, not a puzzle."
+    },
+    {
+     "answer": "Myers–Miller algorithm",
+     "why": "It's an algorithm name, not a problem."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

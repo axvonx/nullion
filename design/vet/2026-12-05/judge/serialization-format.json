@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "TXT",
+   "verdict": "fair",
+   "why": "Plain text is a file extension with no structure or encoding rules of its own. It is not a named serialization format under any sensible reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Holds an API/config sense (JSON, YAML, RPC formats). Would object to IDoc, D-Bus, Turtle, HDF5 and NetCDF as outside that sense."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds a compact binary wire/storage sense. Would object to CSV, INI, Java properties, GeoJSON, JSON-LD, Turtle, SGML and IDoc as not compact encodings."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a sense of in-memory structures turned into a stream. Would object to INI, Java properties, SGML, D-Bus, IDoc, Turtle, HDF5 and Netstrings as not serializing data structures."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds a sense of familiar file formats seen in configs and saves. Would object to Hessian, D-Bus, IDoc, Common Data Representation and Java serialization as not file formats."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "D-Bus",
+   "objection": "Raised by all four readings. It is an IPC message bus and system, not a named data format. Its wire encoding is only a part of it."
+  },
+  {
+   "answer": "IDoc",
+   "objection": "Raised by all four readings. It is an SAP business document type or structure, not a general serialization format."
+  },
+  {
+   "answer": "HDF5",
+   "objection": "Web/app developer and student readings. It is a scientific data container file, closer to a storage engine than a serialization format."
+  },
+  {
+   "answer": "NetCDF",
+   "objection": "Web/app developer reading. It is a scientific array file format, not a serialization format for APIs or config."
+  },
+  {
+   "answer": "Turtle",
+   "objection": "Raised by developer, systems and student readings. It is an RDF notation, a syntax for a data model rather than a general serialization format."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt reads fine, but the bank includes D-Bus, IDoc, HDF5, NetCDF and Turtle, which several player types reject as not serialization formats at the reveal.",
+ "reword": "Name a text or binary format for serializing structured data",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named formats, but they are spread across a Wikipedia category, standards bodies and project docs. No single registry defines them.",
+ "structure": "fine"
+}

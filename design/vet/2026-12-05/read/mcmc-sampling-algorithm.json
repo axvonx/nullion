@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an MCMC sampling algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Probably something from statistics/ML that they half-remember, like Metropolis-Hastings, and they'd take MCMC as Markov chain Monte Carlo and try to name a known sampler, though they may be unsure and guess generally.",
+   "answers": [
+    "Metropolis-Hastings",
+    "Gibbs sampling",
+    "Monte Carlo",
+    "Hamiltonian Monte Carlo",
+    "NUTS",
+    "Markov chain"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "A numerical or statistical sampling method based on Markov chains; they know little about it beyond Monte Carlo basics and would name the most famous one or two and then guess related terms.",
+   "answers": [
+    "Metropolis-Hastings",
+    "Monte Carlo",
+    "Gibbs",
+    "Metropolis",
+    "Hamiltonian",
+    "random walk"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Markov chain Monte Carlo samplers as covered in ML/probabilistic modeling courses, so any named algorithm that builds a Markov chain with a target stationary distribution.",
+   "answers": [
+    "Metropolis-Hastings",
+    "Gibbs sampling",
+    "Hamiltonian Monte Carlo",
+    "NUTS",
+    "Metropolis",
+    "slice sampling"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Not sure what MCMC is; they'd guess it's some Monte Carlo thing like Monte Carlo tree search from game AI and might widen it to any Monte Carlo method.",
+   "answers": [
+    "Monte Carlo",
+    "MCTS",
+    "Monte Carlo tree search",
+    "Markov chain",
+    "Metropolis",
+    "Gibbs"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: any Monte Carlo method or randomized simulation algorithm, including non-Markov ones like MCTS, importance sampling, or rejection sampling",
+  "Narrower: the classic named MCMC algorithms only (Metropolis-Hastings, Gibbs)",
+  "Software reading: a sampler or inference engine in a probabilistic programming library (Stan, PyMC, JAGS, BUGS, emcee)",
+  "Bayesian inference reading: algorithms used for posterior sampling, including variational or SMC methods",
+  "Physics/simulation reading: algorithms used in statistical mechanics such as Metropolis, Wang-Landau, or simulated annealing",
+  "MCMC as a different acronym or not recognized, leading to guesses about something unrelated such as memory or networking"
+ ]
+}

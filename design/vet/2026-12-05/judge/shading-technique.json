@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Leans to 3D shading models like Phong and Gouraud, with only a passing thought of CSS gradients; all guesses scored."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to GPU rasterization interpolation models; would object to offline light-transport methods (path tracing, Metropolis light transport, bidirectional path tracing), beam tracing, visibility buffer, Irregular z-buffer, and neural shading."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits it to local illumination and polygon shading models; would object to visibility buffer, Irregular z-buffer, variable rate shading, Metropolis light transport, ReSTIR, shadow volume, and thin-film interference."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits it to visible effects from graphics menus; would object to the academic reflectance models (Kulla-Conty, Lommel-Seeliger, Hapke, He-Torrance-Sillion-Greenberg, Lafortune) and to visibility buffer and Irregular z-buffer."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "visibility buffer",
+   "objection": "CS student and systems engineer: it is a buffer layout for visibility, not a shading model."
+  },
+  {
+   "answer": "Irregular z-buffer",
+   "objection": "Systems engineer, CS student and gamer: it is a hidden-surface/shadow data structure, not a shading technique."
+  },
+  {
+   "answer": "Metropolis light transport",
+   "objection": "CS student and systems engineer: it is an offline sampling algorithm for global illumination, not local shading."
+  },
+  {
+   "answer": "beam tracing",
+   "objection": "Systems engineer and web developer: it is a geometric visibility/propagation method, not shading."
+  },
+  {
+   "answer": "thin-film interference",
+   "objection": "CS student and systems engineer: it is a physical optics phenomenon, not a shading algorithm."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank mixes classic shading models with light transport, visibility structures and academic reflectance models, so readers with a narrower 'shading model' sense object at the reveal.",
+ "reword": "Name a 3D rendering technique for shading or lighting surfaces",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real, named techniques, but they have to be assembled from several Wikipedia categories and the boundary with light transport and visibility methods is a judgement call.",
+ "structure": "fine"
+}

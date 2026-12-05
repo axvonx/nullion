@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a git subcommand",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asks for any command that follows 'git', like commit or push, and they think of the everyday workflow commands first.",
+   "answers": [
+    "commit",
+    "push",
+    "pull",
+    "merge",
+    "checkout",
+    "branch"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asks for any git command, and they lean toward the practical commands used for tracking down and fixing history, including some plumbing commands.",
+   "answers": [
+    "commit",
+    "rebase",
+    "bisect",
+    "diff",
+    "log",
+    "cherry-pick"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asks for the official git commands as documented, and they start with the basic commands from a tutorial or textbook chapter.",
+   "answers": [
+    "init",
+    "add",
+    "commit",
+    "clone",
+    "status",
+    "branch"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for a command they have seen when downloading projects from GitHub, so they stick to the few they know.",
+   "answers": [
+    "clone",
+    "pull",
+    "push",
+    "commit",
+    "add",
+    "fork"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any git command that includes its flags or options, such as 'commit -m' or 'push --force'",
+  "Any command from a git-based tool or hosting CLI, such as 'gh pr create' or 'git lfs'",
+  "Plumbing commands only, such as hash-object, cat-file or rev-parse",
+  "Aliases or commonly used shortcuts such as 'co', 'st' or 'git undo'",
+  "Concepts or actions in git that are not literal subcommands, such as fork, pull request or merge conflict"
+ ]
+}

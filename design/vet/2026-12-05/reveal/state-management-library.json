@@ -1,0 +1,124 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Ember Data",
+     "why": "It's a data/ORM layer for Ember, not really a general state management library."
+    },
+    {
+     "answer": "Apollo Client",
+     "why": "It's a GraphQL client; state management is a side feature."
+    },
+    {
+     "answer": "Relay",
+     "why": "It's a GraphQL data-fetching framework, not a state library."
+    },
+    {
+     "answer": "SWR",
+     "why": "It's a data-fetching/caching hook library, not app state management."
+    },
+    {
+     "answer": "Backbone.js",
+     "why": "It's an old MVC framework, not a state management library."
+    },
+    {
+     "answer": "Knockout.js",
+     "why": "It's an MVVM binding library, not a dedicated state library."
+    },
+    {
+     "answer": "Cycle.js",
+     "why": "It's a whole reactive framework, not a state library."
+    },
+    {
+     "answer": "Robot",
+     "why": "It's a finite state machine library; narrower than app state management."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Redux",
+     "why": "It's a web-style library, not the firmware state machine kind I first thought of."
+    },
+    {
+     "answer": "Zustand",
+     "why": "It's a React store, not a state machine library."
+    },
+    {
+     "answer": "Pinia",
+     "why": "It's a Vue store, nothing to do with firmware state machines."
+    },
+    {
+     "answer": "Backbone.js",
+     "why": "It's a web MVC framework, not a state machine library."
+    },
+    {
+     "answer": "Knockout.js",
+     "why": "It's a web UI binding library, not a state machine library."
+    },
+    {
+     "answer": "SWR",
+     "why": "It's a data-fetching hook, not state management in my sense."
+    },
+    {
+     "answer": "Apollo Client",
+     "why": "It's a GraphQL web client; why does that count as state management?"
+    },
+    {
+     "answer": "Relay",
+     "why": "It's a GraphQL web client framework, not state management in my sense."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Apollo Client",
+     "why": "It's a GraphQL client; caching is not general state management."
+    },
+    {
+     "answer": "Relay",
+     "why": "It's a GraphQL data-fetching framework, not a state library."
+    },
+    {
+     "answer": "SWR",
+     "why": "It's a fetching/caching hook library, not state management."
+    },
+    {
+     "answer": "TanStack Query",
+     "why": "It manages server cache, not application state in the textbook sense."
+    },
+    {
+     "answer": "RTK Query",
+     "why": "It's a data-fetching add-on, not a state management library."
+    },
+    {
+     "answer": "Ember Data",
+     "why": "It's an ORM-like data layer for a framework."
+    },
+    {
+     "answer": "Backbone.js",
+     "why": "It's an MVC framework, not a state library."
+    },
+    {
+     "answer": "Knockout.js",
+     "why": "It's an MVVM UI binding framework, not a state library."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

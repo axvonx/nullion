@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "tree-PLRU",
+     "why": "A CPU cache set-level approximation, not an application cache eviction policy like I use."
+    },
+    {
+     "answer": "bit-PLRU",
+     "why": "A hardware pseudo-LRU for cache sets, not something in browser, CDN or Redis caches."
+    },
+    {
+     "answer": "BRRIP",
+     "why": "A CPU last-level-cache hardware policy, not an application one."
+    },
+    {
+     "answer": "DRRIP",
+     "why": "A CPU last-level-cache hardware policy, not an application one."
+    },
+    {
+     "answer": "Hawkeye",
+     "why": "A hardware cache policy based on Belady emulation, not something I'd call an app cache policy."
+    },
+    {
+     "answer": "Mockingjay",
+     "why": "A CPU last-level-cache research policy, not an app cache policy."
+    },
+    {
+     "answer": "MPPPB",
+     "why": "A hardware cache placement/bypass predictor, not an app cache policy."
+    },
+    {
+     "answer": "MGLRU",
+     "why": "A Linux kernel page-reclaim feature, not a browser, CDN or Redis cache policy."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "AdaptSize",
+     "why": "A CDN admission-tuning scheme, not a hardware replacement policy."
+    },
+    {
+     "answer": "GDSF",
+     "why": "A web-proxy object-size-aware policy, not a line-eviction policy for a set."
+    },
+    {
+     "answer": "LRB",
+     "why": "A learned CDN caching policy, not a CPU or OS policy."
+    },
+    {
+     "answer": "SIEVE",
+     "why": "A web-cache eviction algorithm for key-value objects, not a hardware policy."
+    },
+    {
+     "answer": "W-TinyLFU",
+     "why": "An application cache admission and eviction hybrid (Caffeine), not hardware."
+    },
+    {
+     "answer": "TinyLFU",
+     "why": "An admission filter for application caches, not a set-based replacement policy."
+    },
+    {
+     "answer": "Hyperbolic caching",
+     "why": "Designed for application and web key-value caches, not hardware."
+    },
+    {
+     "answer": "SIZE",
+     "why": "Evicts the largest object, which is a web-proxy policy irrelevant to fixed-size lines."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "random replacement",
+     "why": "It's not a named algorithm with an acronym, so it feels like it's just picking at random, not a policy."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

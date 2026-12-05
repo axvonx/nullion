@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an ELF section",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Probably a vague memory of ELF binaries on Linux; they would guess at familiar-sounding sections like .text and .data, widening to anything they have seen in a binary or in objdump output.",
+   "answers": [
+    ".text",
+    ".data",
+    ".bss",
+    ".rodata",
+    ".symtab",
+    ".debug"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Names of sections in an ELF object file or executable, the ones shown by readelf -S, including linker and dynamic-linking sections.",
+   "answers": [
+    ".text",
+    ".data",
+    ".bss",
+    ".rodata",
+    ".symtab",
+    ".strtab"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Standard section names from the ELF specification, such as code, initialized data, uninitialized data, and symbol tables, as taught in OS or compilers courses.",
+   "answers": [
+    ".text",
+    ".data",
+    ".bss",
+    ".rodata",
+    ".symtab",
+    ".strtab"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure what ELF is beyond Linux executables; they might think of the fantasy creature or a game, then narrow to a vague guess at binary file parts, and would type the few names they have seen like .text or .data.",
+   "answers": [
+    ".text",
+    ".data",
+    ".bss",
+    "header",
+    "symbol table",
+    "code"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name an ELF segment (program header, e.g. PT_LOAD, PT_DYNAMIC) rather than a section",
+  "Name a part of the ELF file structure generally (ELF header, program header table, section header table)",
+  "Name a section by type (SHT_PROGBITS, SHT_NOBITS, SHT_SYMTAB) rather than by name",
+  "Name a section that appears in a specific context, such as dynamic linking (.dynamic, .got, .plt, .interp)",
+  "Name a debug-related section (.debug_info, .debug_line)",
+  "Fantasy reading: an elf section in a game or story, such as a group, unit, or faction of elves",
+  "ELF as another acronym (e.g. Extremely Low Frequency radio) with sections of that",
+  "Reading of 'section' as any named portion of an executable format, including PE or Mach-O, not only ELF"
+ ]
+}

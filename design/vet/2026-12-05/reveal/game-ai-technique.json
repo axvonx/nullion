@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Floyd-Warshall algorithm",
+     "why": "All-pairs shortest path is a generic graph algorithm, not something I'd call a game AI technique."
+    },
+    {
+     "answer": "bitboard",
+     "why": "A data representation for board games, not an AI technique."
+    },
+    {
+     "answer": "0x88 board representation",
+     "why": "A board indexing trick, not an AI technique."
+    },
+    {
+     "answer": "Zobrist hashing",
+     "why": "A hashing scheme, not AI behaviour."
+    },
+    {
+     "answer": "PettingZoo",
+     "why": "A multi-agent RL library, not a technique."
+    },
+    {
+     "answer": "Behavior Designer",
+     "why": "A Unity asset/tool, not a technique."
+    },
+    {
+     "answer": "Unity ML-Agents",
+     "why": "A toolkit rather than a technique."
+    },
+    {
+     "answer": "OpenAI Gym-style environments",
+     "why": "An interface/environment standard, not a technique."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "AlphaZero",
+     "why": "Huge compute and non-deterministic training; not cheap real-time NPC AI."
+    },
+    {
+     "answer": "Deep Deterministic Policy Gradient",
+     "why": "Heavy deep RL, not cheap or deterministic game NPC logic."
+    },
+    {
+     "answer": "Soft Actor-Critic",
+     "why": "Heavy deep RL, far from cheap real-time methods."
+    },
+    {
+     "answer": "Proximal Policy Optimization",
+     "why": "Heavy deep RL training method, not lightweight real-time NPC logic."
+    },
+    {
+     "answer": "PettingZoo",
+     "why": "A Python RL library, not an algorithm."
+    },
+    {
+     "answer": "Unity ML-Agents",
+     "why": "A toolkit, not an algorithm."
+    },
+    {
+     "answer": "Behavior Designer",
+     "why": "A commercial editor asset, not an algorithm."
+    },
+    {
+     "answer": "Nash equilibrium solver",
+     "why": "Expensive game-theory solver, not a real-time NPC method."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "PettingZoo",
+     "why": "A software library, not an algorithm."
+    },
+    {
+     "answer": "Behavior Designer",
+     "why": "A Unity plugin, not a textbook technique."
+    },
+    {
+     "answer": "Unity ML-Agents",
+     "why": "A toolkit, not a technique."
+    },
+    {
+     "answer": "OpenAI Gym-style environments",
+     "why": "An API convention, not an AI technique."
+    },
+    {
+     "answer": "Radiant AI",
+     "why": "A Bethesda product name, not a technique."
+    },
+    {
+     "answer": "bitboard",
+     "why": "A data structure, not an AI algorithm."
+    },
+    {
+     "answer": "0x88 board representation",
+     "why": "A board representation trick, not an AI algorithm."
+    },
+    {
+     "answer": "Floyd-Warshall algorithm",
+     "why": "A general graph algorithm, not game AI by itself."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Floyd-Warshall algorithm",
+     "why": "Never heard of it as game AI; sounds like pure math."
+    },
+    {
+     "answer": "bitboard",
+     "why": "Sounds like a data format, not how enemies act smart."
+    },
+    {
+     "answer": "0x88 board representation",
+     "why": "Board encoding, nothing to do with enemies acting smart."
+    },
+    {
+     "answer": "Zobrist hashing",
+     "why": "Hashing, not AI behaviour."
+    },
+    {
+     "answer": "PettingZoo",
+     "why": "Sounds like a library, not a way NPCs act smart."
+    },
+    {
+     "answer": "Unity ML-Agents",
+     "why": "A toolkit, not a technique."
+    },
+    {
+     "answer": "endgame tablebase",
+     "why": "A lookup database for chess, not enemy AI."
+    },
+    {
+     "answer": "Nash equilibrium solver",
+     "why": "Economics/math concept, not how NPCs act."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

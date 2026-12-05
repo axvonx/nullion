@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "eslint",
+   "verdict": "scope-out",
+   "why": "Developers and hobbyists commonly think of ESLint alongside Prettier and it can fix layout, but the scope rules linters, including autofix, out; a sensible reading makes players feel cheated."
+  },
+  {
+   "guess": "vscode",
+   "verdict": "fair",
+   "why": "An editor, not a formatter tool; its format feature is not a named formatter."
+  },
+  {
+   "guess": "notepad++",
+   "verdict": "fair",
+   "why": "A text editor, not a code formatter."
+  },
+  {
+   "guess": "pycharm",
+   "verdict": "fair",
+   "why": "An IDE; its reformat feature is not a named standalone tool."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of web ecosystem formatters and linters first; the bank has jq, Spotless, treefmt, Eclipse code formatter and sqlfluff that they would reject as not formatters or not tools."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as source code formatters for C/C++ and compiled languages; would object to data and config file tools such as bibtex-tidy, openapi-format, pyproject-fmt and jq."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as source pretty-printers; would object to non-program-source and wrapper entries such as bibtex-tidy, jq, treefmt and Spotless."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Unsure; expects an editor-like or familiar tool, and types editors and IDEs, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "jq",
+   "objection": "A JSON processor and query tool, not a source code formatter; objected to by all four readers."
+  },
+  {
+   "answer": "treefmt",
+   "objection": "A runner that dispatches to other formatters and formats nothing itself."
+  },
+  {
+   "answer": "Spotless",
+   "objection": "A build plugin that wraps other formatters rather than a formatter itself."
+  },
+  {
+   "answer": "bibtex-tidy",
+   "objection": "Tidies bibliography data, not program source code."
+  },
+  {
+   "answer": "Eclipse code formatter",
+   "objection": "An IDE feature rather than a standalone tool, despite the scope listing it."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank includes data-file tidiers (jq, bibtex-tidy, openapi-format), runners and wrappers (treefmt, Spotless), and an IDE feature, which several readers reject as not code formatters, while the ESLint and editor guesses are turned away.",
+ "reword": "Name a standalone code formatter (a tool that auto-reformats source code layout, e.g. gofmt)",
+ "sourcing": "curated",
+ "sourcing_why": "Real, named formatters exist for nearly every language, but no single authoritative registry exists; the list had to be assembled from conform.nvim and project trees.",
+ "structure": "fine"
+}

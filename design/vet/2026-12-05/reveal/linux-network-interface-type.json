@@ -1,0 +1,121 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Token Ring",
+     "why": "Legacy tech, not something seen in ifconfig/ip output on a modern box."
+    },
+    {
+     "answer": "fddi",
+     "why": "Obsolete network type, never seen in ip/ifconfig output."
+    },
+    {
+     "answer": "atm",
+     "why": "Legacy WAN tech, not an interface a web dev encounters."
+    },
+    {
+     "answer": "Frame relay",
+     "why": "Old WAN protocol, not an interface name seen on Linux."
+    },
+    {
+     "answer": "xfrm",
+     "why": "IPsec framework device, not a typical interface."
+    },
+    {
+     "answer": "PIMREG",
+     "why": "Multicast routing pseudo-device, nothing like Docker or eth0."
+    },
+    {
+     "answer": "vsockmon",
+     "why": "Monitoring device for VM sockets, not a regular network interface."
+    },
+    {
+     "answer": "CAN",
+     "why": "Automotive bus, not a network interface in their sense."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "PIMREG",
+     "why": "A multicast routing pseudo-interface, not a real ip link type."
+    },
+    {
+     "answer": "xfrm",
+     "why": "A framework/virtual device for IPsec, not really a standard link type."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "PIMREG",
+     "why": "Obscure kernel pseudo-device, not a generic kind of interface."
+    },
+    {
+     "answer": "netdevsim",
+     "why": "Kernel testing simulator, not a real interface type."
+    },
+    {
+     "answer": "nlmon",
+     "why": "Netlink monitor device, a debugging tool, not a general type."
+    },
+    {
+     "answer": "vsockmon",
+     "why": "Monitoring device for VM sockets, not a general interface kind."
+    },
+    {
+     "answer": "virt_wifi",
+     "why": "Test driver for virtual wifi, not a generic type."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Token Ring",
+     "why": "Ancient networking tech, never seen on a home Linux box."
+    },
+    {
+     "answer": "Frame relay",
+     "why": "Old WAN protocol, not something in home-lab output."
+    },
+    {
+     "answer": "atm",
+     "why": "Legacy tech, not a home interface."
+    },
+    {
+     "answer": "arcnet",
+     "why": "Ancient network standard, not an interface they have seen."
+    },
+    {
+     "answer": "CAN",
+     "why": "Car bus, not a network interface to them."
+    },
+    {
+     "answer": "PIMREG",
+     "why": "Meaningless kernel internals, not a network interface."
+    },
+    {
+     "answer": "netdevsim",
+     "why": "Kernel test device, not a real interface."
+    },
+    {
+     "answer": "hsr",
+     "why": "Industrial redundancy protocol, not a home-lab interface."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

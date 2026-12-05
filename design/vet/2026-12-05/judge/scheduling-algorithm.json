@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "cron",
+   "verdict": "fair",
+   "why": "cron is a job-runner product, not an algorithm, and the prompt asks for an algorithm. The scope rules it out explicitly."
+  },
+  {
+   "guess": "lru",
+   "verdict": "fair",
+   "why": "LRU is a cache and page-replacement policy. It decides what to evict, not what runs or is served next."
+  },
+  {
+   "guess": "priority queue",
+   "verdict": "bank-gap",
+   "why": "The scope includes priority queueing as a packet discipline and the bank has 'Priority queueing'. The matcher missed this near-alias, so a player who means the scheduling idea is turned away."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Stretches the prompt to cron-like job runners and queue ordering, which the scope treats as products or data structures rather than algorithms."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Kernel and RTOS schedulers, with I/O and packet schedulers as an accepted extension, line up with the scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the OS-chapter CPU list only. They would object to Token bucket, Random early detection, CHOKe, Dominant resource fairness, Weighted fair queueing and the scx_* schedulers as 'not a CPU textbook algorithm'."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds 'which program runs next' only. They would object to CoDel, Token bucket, Random early detection, Heavy-Hitter Filter and Kyber, which are network or disk mechanisms."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Random early detection",
+   "objection": "Raised by all four readers: it is an AQM drop policy that decides which packets to drop, not which is served next, so it falls outside the scope's own definition."
+  },
+  {
+   "answer": "CHOKe",
+   "objection": "Raised by the developer, the engineer and the gamer: it is a packet-dropping AQM scheme, not a scheduler."
+  },
+  {
+   "answer": "Token bucket",
+   "objection": "Raised by the developer, the student and the gamer: it is a rate limiter or shaper that does not choose what is served next."
+  },
+  {
+   "answer": "Cilk",
+   "objection": "Raised by all four readers: it is a language or runtime, not an algorithm. Its scheduling algorithm is work stealing, which is already in the bank."
+  },
+  {
+   "answer": "Max-min fairness",
+   "objection": "Raised by the developer and the engineer: it is an allocation criterion, not a scheduling algorithm."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'scheduling algorithm' as CPU or task scheduling, but the bank also holds packet-drop, rate-limiting and runtime entries (RED, CHOKe, Token bucket, Cilk) that do not decide what is served next, and a near-alias like 'priority queue' is turned away.",
+ "reword": "Name an OS or I/O scheduling algorithm (CPU, disk or packet)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they have to be assembled from textbooks, kernel source trees, wiki categories and papers, and the edges (AQM, runtimes) are fuzzy.",
+ "structure": "fine"
+}

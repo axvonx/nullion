@@ -1,0 +1,66 @@
+{
+ "prompt": "Name an image filter",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Names of CSS filter functions or image-processing effects applied to pictures, like blur or grayscale, as in CSS/Canvas/Photoshop-style filters.",
+   "answers": [
+    "blur",
+    "grayscale",
+    "sepia",
+    "brightness",
+    "contrast",
+    "invert"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Signal-processing style filters applied to image data (convolution kernels, denoising, edge detection), with a lean toward the algorithmic kind used in cameras and vision pipelines.",
+   "answers": [
+    "gaussian blur",
+    "median filter",
+    "sobel",
+    "bilateral filter",
+    "laplacian",
+    "bayer filter"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Classic named image-processing filters from a computer vision or DSP course, spatial and frequency-domain, rather than consumer photo effects.",
+   "answers": [
+    "gaussian blur",
+    "median filter",
+    "sobel",
+    "canny",
+    "laplacian",
+    "box filter"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Photo and video effects from apps and games like Instagram filters, Photoshop, or post-processing options such as bloom and film grain.",
+   "answers": [
+    "blur",
+    "sepia",
+    "black and white",
+    "vignette",
+    "sharpen",
+    "instagram"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Camera lens filters (physical): polarizer, ND filter, UV filter",
+  "Color filter array / sensor filters such as Bayer filter",
+  "Social media / Instagram / Snapchat face filters (named presets like Valencia, Clarendon, dog ears)",
+  "Game graphics post-processing and texture filtering: bilinear, trilinear, anisotropic, anti-aliasing, bloom",
+  "Photoshop/GIMP menu filters: unsharp mask, emboss, pixelate, liquify, oil paint",
+  "Resampling/interpolation filters: Lanczos, bicubic, nearest neighbor",
+  "Image file or content filters, such as NSFW or spam image filtering",
+  "Docker/container image filter (e.g. docker images --filter)",
+  "Edge-detection and morphological operators specifically: dilation, erosion, Prewitt",
+  "Noise-reduction or frequency-domain filters: low-pass, high-pass, Wiener, non-local means"
+ ]
+}

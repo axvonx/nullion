@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "c2pnb163v1",
+     "why": "Obscure binary-field curve I never see in TLS, JWT or library configs."
+    },
+    {
+     "answer": "c2tnb431r1",
+     "why": "Legacy X9.62 binary curve, not something in certificates or config."
+    },
+    {
+     "answer": "sect113r1",
+     "why": "Tiny deprecated binary curve, not used in modern TLS or JWT."
+    },
+    {
+     "answer": "BW6-761",
+     "why": "Pairing-friendly ZK curve, not a crypto library curve I'd configure."
+    },
+    {
+     "answer": "MNT4-753",
+     "why": "Academic pairing curve, not in TLS or JWT tooling."
+    },
+    {
+     "answer": "Pallas",
+     "why": "Zero-knowledge proof curve, not a web crypto curve."
+    },
+    {
+     "answer": "Grumpkin",
+     "why": "ZK-specific curve, not in web crypto."
+    },
+    {
+     "answer": "BLS24-315",
+     "why": "Research pairing curve, nowhere in web crypto."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "BLS24-317",
+     "why": "Research pairing curve, not in firmware or secure elements."
+    },
+    {
+     "answer": "BW6-633",
+     "why": "Academic ZK curve, not in firmware or tooling."
+    },
+    {
+     "answer": "Grumpkin",
+     "why": "ZK proving curve, not hardware crypto."
+    },
+    {
+     "answer": "Vesta",
+     "why": "ZK cycle curve, not in accelerators or secure elements."
+    },
+    {
+     "answer": "Baby Jubjub",
+     "why": "Circuit-oriented curve, not firmware."
+    },
+    {
+     "answer": "MNT6-753",
+     "why": "Academic pairing curve, not in hardware."
+    },
+    {
+     "answer": "Curve383187",
+     "why": "Obscure research curve, no hardware support."
+    },
+    {
+     "answer": "E-382",
+     "why": "Research curve, not in firmware or tooling."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Stark curve",
+     "why": "Blockchain-specific curve, not a textbook standard."
+    },
+    {
+     "answer": "Grumpkin",
+     "why": "Niche ZK curve, not in coursework."
+    },
+    {
+     "answer": "Baby Jubjub",
+     "why": "Application-specific circuit curve, not a standardized curve."
+    },
+    {
+     "answer": "Pallas",
+     "why": "Blockchain proof-system curve, not a standard."
+    },
+    {
+     "answer": "Vesta",
+     "why": "Blockchain proof-system curve, not a standard."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "c2pnb163v1",
+     "why": "Cryptic name I've never seen in wallets or SSH options."
+    },
+    {
+     "answer": "sect193r1",
+     "why": "Never seen in Bitcoin or SSH keygen."
+    },
+    {
+     "answer": "brainpoolP160r1",
+     "why": "Not among the curves in wallets or SSH."
+    },
+    {
+     "answer": "BW6-761",
+     "why": "Looks like a research code, not a wallet or SSH curve."
+    },
+    {
+     "answer": "MNT4-753",
+     "why": "Academic pairing curve, not in my settings."
+    },
+    {
+     "answer": "FRP256v1",
+     "why": "French standard curve I never see in wallets or SSH."
+    },
+    {
+     "answer": "c2tnb431r1",
+     "why": "Obscure curve not in wallet or SSH settings."
+    },
+    {
+     "answer": "Curve41417",
+     "why": "Obscure research curve, not in wallets or SSH."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

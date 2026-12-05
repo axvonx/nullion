@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "convex hull",
+   "verdict": "fair",
+   "why": "A geometric object, not a method; the scope rules it out and the prompt asks for an algorithm. The Accepts line names hulls as problems, so a player would not feel cheated."
+  },
+  {
+   "guess": "Voronoi diagram",
+   "verdict": "fair",
+   "why": "An object, not an algorithm. The method that builds it (Fortune's) counts."
+  },
+  {
+   "guess": "Voronoi",
+   "verdict": "fair",
+   "why": "Same as Voronoi diagram: names the object, not a construction method."
+  },
+  {
+   "guess": "Delaunay triangulation",
+   "verdict": "fair",
+   "why": "An object, not a method. Bowyer-Watson and Lawson flip are the algorithms."
+  },
+  {
+   "guess": "quadtree",
+   "verdict": "fair",
+   "why": "A data structure, not an algorithm, and the Accepts line speaks of algorithms for geometric problems."
+  },
+  {
+   "guess": "point in polygon",
+   "verdict": "bank-gap",
+   "why": "A problem name, not a method, but players mean the standard test; the bank has crossing number and winding number, so the problem name is a one-off instance and rejection is defensible, though the matcher could alias it."
+  },
+  {
+   "guess": "haversine",
+   "verdict": "scope-out",
+   "why": "A formula for great-circle distance, which the scope excludes as a formula; a 'map distance' reading finds it sensible."
+  },
+  {
+   "guess": "Bresenham",
+   "verdict": "scope-out",
+   "why": "Raster line algorithm, named explicitly out of scope, though it is a named geometric algorithm that graphics-minded players find sensible."
+  },
+  {
+   "guess": "line intersection",
+   "verdict": "fair",
+   "why": "A problem, not a named method; Bentley-Ottmann and Shamos-Hoey are the named algorithms."
+  },
+  {
+   "guess": "bounding box",
+   "verdict": "fair",
+   "why": "An object or data structure, not an algorithm."
+  },
+  {
+   "guess": "k-d tree",
+   "verdict": "scope-out",
+   "why": "A data structure, excluded by scope, but spatial indexing is a sensible reading of the prompt."
+  },
+  {
+   "guess": "ray tracing",
+   "verdict": "scope-out",
+   "why": "A rendering algorithm, excluded as graphics; a wider geometry-in-graphics reading finds it sensible."
+  },
+  {
+   "guess": "A*",
+   "verdict": "fair",
+   "why": "Graph pathfinding, not geometry of points and shapes."
+  },
+  {
+   "guess": "collision detection",
+   "verdict": "fair",
+   "why": "A problem class, not a named method; GJK and EPA are the named algorithms."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes hit testing, map distance and spatial structures that the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Reads it as rendering and CAD plus spatial indexing, including Bresenham and k-d trees that are out of scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as the textbook field, as the scope does."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Reads it as anything geometric in games, including ray tracing, A* and collision."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Delaunay tessellation field estimator",
+   "objection": "Several readers (developer, systems engineer, student, gamer) see an astrophysics density-estimation method, not a geometry algorithm."
+  },
+  {
+   "answer": "Paden–Kahan subproblems",
+   "objection": "All four readers see robot kinematics, not a computational geometry algorithm."
+  },
+  {
+   "answer": "progressive-iterative approximation method",
+   "objection": "All four readers see numerical curve fitting, not a geometry algorithm."
+  },
+  {
+   "answer": "geometric hashing",
+   "objection": "Systems engineer and gamer see computer-vision object recognition, not a geometry algorithm."
+  },
+  {
+   "answer": "even–odd rule",
+   "objection": "The textbook student sees a fill rule rather than a named algorithm."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Most players read it widely as any geometry-related algorithm in graphics, games or maps, so formulas, data structures and raster algorithms get rejected, and the bank also holds fringe entries (astrophysics, robot kinematics, curve fitting) that several players call non-geometry.",
+ "reword": "Name a computational geometry algorithm (like Graham scan or Bentley–Ottmann)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named but must be assembled from Wikipedia categories, CGAL and physics-engine sources; no single registry defines them.",
+ "structure": "fine"
+}

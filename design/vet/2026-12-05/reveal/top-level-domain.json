@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "cs",
+     "why": "Retired Czechoslovakia code, not a live TLD"
+    },
+    {
+     "answer": "yu",
+     "why": "Yugoslavia's TLD was removed, not a live suffix"
+    },
+    {
+     "answer": "zr",
+     "why": "Old Zaire code, long retired"
+    },
+    {
+     "answer": "tp",
+     "why": "Retired East Timor code, replaced by .tl"
+    },
+    {
+     "answer": "bl",
+     "why": "Saint Barthélemy ISO code that was never in use as a site suffix"
+    },
+    {
+     "answer": "bq",
+     "why": "ISO code with no real websites, not a usable TLD"
+    },
+    {
+     "answer": "nato",
+     "why": "Removed from the root, not something you can register"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "cs",
+     "why": "Deleted from the root zone, not a current TLD"
+    },
+    {
+     "answer": "yu",
+     "why": "Removed from the root zone in 2010"
+    },
+    {
+     "answer": "zr",
+     "why": "Removed from the root zone long ago"
+    },
+    {
+     "answer": "tp",
+     "why": "Deprecated and removed from the root zone"
+    },
+    {
+     "answer": "bl",
+     "why": "ISO code never delegated in the root zone"
+    },
+    {
+     "answer": "bq",
+     "why": "Reserved by ISO, never delegated in the root zone"
+    },
+    {
+     "answer": "sj",
+     "why": "Reserved for Svalbard, not actually delegated"
+    },
+    {
+     "answer": "nato",
+     "why": "Delisted from the root zone"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "cs",
+     "why": "Former Czechoslovakia code, no longer exists"
+    },
+    {
+     "answer": "yu",
+     "why": "Yugoslavia no longer exists and the TLD was retired"
+    },
+    {
+     "answer": "zr",
+     "why": "Zaire's old code, retired"
+    },
+    {
+     "answer": "tp",
+     "why": "Superseded by .tl, so not current"
+    },
+    {
+     "answer": "bl",
+     "why": "ISO 3166 entry that was never a delegated TLD"
+    },
+    {
+     "answer": "bq",
+     "why": "ISO 3166 entry that was never a delegated TLD"
+    },
+    {
+     "answer": "sj",
+     "why": "ISO 3166 reserved entry, not delegated"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "arpa",
+     "why": "Internet plumbing, not a website ending I have ever seen"
+    },
+    {
+     "answer": "cs",
+     "why": "Never seen a site ending like this"
+    },
+    {
+     "answer": "yu",
+     "why": "Not a real suffix for sites today"
+    },
+    {
+     "answer": "zr",
+     "why": "Not a real suffix for sites today"
+    },
+    {
+     "answer": "tp",
+     "why": "Not a real suffix for sites today"
+    },
+    {
+     "answer": "bl",
+     "why": "Looks like a random two-letter code, not a website ending"
+    },
+    {
+     "answer": "bq",
+     "why": "Looks like a random two-letter code, not a website ending"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

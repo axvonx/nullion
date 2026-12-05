@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "arm-none-eabi-gcc",
+   "verdict": "bank-gap",
+   "why": "A named GCC cross-compiler build for ARM; scope includes cross and native compilers, but it is a GCC configuration/invocation-like variant and the matcher did not map it to GCC. Players would feel it should count as GCC."
+  },
+  {
+   "guess": "iar",
+   "verdict": "bank-gap",
+   "why": "IAR C/C++ Compiler (IAR Embedded Workbench) is a real vendor embedded compiler within scope; the bank lacks it and the alias."
+  },
+  {
+   "guess": "visual studio",
+   "verdict": "fair",
+   "why": "An IDE, not a compiler program; the scope rules out vendor/IDE products as such."
+  },
+  {
+   "guess": "python",
+   "verdict": "fair",
+   "why": "An interpreter, explicitly out of scope, and a language name rather than a compiler."
+  },
+  {
+   "guess": "mingw",
+   "verdict": "bank-gap",
+   "why": "MinGW is a GCC port/toolchain for Windows; players reasonably see it as a compiler. Scope does not list it explicitly, but it is a compiler distribution that fits the category. Borderline, an alias of GCC at best."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes transpilers and tools like Babel; scope includes tsc and source-to-source but Babel (JS to JS) is borderline, mostly in scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds 'compiler' to native machine-code toolchains; scope also includes bytecode and source-to-source. Would object to Babel, tsc, CoffeeScript, Elm, PureScript, ClojureScript, Jython, javac."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Named compiler programs, classic and research ones welcome, which is the scope."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Thinks of IDEs, Java, Python and shader/game build tools, which the scope excludes or does not cover."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Yosys",
+   "objection": "Hardware synthesis tool for Verilog, not a programming-language compiler (web developer, CS student and gamer readings)."
+  },
+  {
+   "answer": "Go",
+   "objection": "Names a language, not the compiler program (gc); several readers object (web developer, CS student)."
+  },
+  {
+   "answer": "Rust",
+   "objection": "Names a language, not the compiler (rustc)."
+  },
+  {
+   "answer": "LLVM",
+   "objection": "Compiler infrastructure/framework, which the scope itself excludes as a library (CS student)."
+  },
+  {
+   "answer": "Babel",
+   "objection": "JS-to-JS transpiler that emits no machine code (systems/embedded engineer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players reject or accept entries inconsistently: language names (Go, Rust, Swift, Scala) and LLVM sit in the bank, while vendor embedded compilers (IAR) and GCC cross-toolchain names are turned away, and native-only readers object to transpilers and bytecode compilers.",
+ "reword": "Name a compiler (a program that translates source code, to machine code, bytecode, or another language)",
+ "sourcing": "curated",
+ "sourcing_why": "Compilers are real and named, but membership must be assembled from Wikipedia lists, categories and package trees; there is no single authoritative registry.",
+ "structure": "fine"
+}

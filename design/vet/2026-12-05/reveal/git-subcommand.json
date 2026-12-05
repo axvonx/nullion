@@ -1,0 +1,129 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "p4",
+     "why": "That's a Perforce bridge, not an everyday workflow command."
+    },
+    {
+     "answer": "cvsexportcommit",
+     "why": "A legacy CVS interop tool, nothing like day-to-day git use."
+    },
+    {
+     "answer": "http-backend",
+     "why": "A server-side CGI program, not something I type after git."
+    },
+    {
+     "answer": "unpack-objects",
+     "why": "Low-level plumbing, not a workflow command."
+    },
+    {
+     "answer": "mailsplit",
+     "why": "Internal mailbox plumbing, not a command I'd call a subcommand in daily use."
+    },
+    {
+     "answer": "fsmonitor--daemon",
+     "why": "Internal daemon with a double-dash name, not a normal subcommand."
+    },
+    {
+     "answer": "remote-ext",
+     "why": "A transport helper invoked by git itself, not a command I run."
+    },
+    {
+     "answer": "merge-one-file",
+     "why": "An internal helper script used by merge, not a subcommand I'd use."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "cvsserver",
+     "why": "A CVS emulation server for legacy clients, not a history-fixing command."
+    },
+    {
+     "answer": "archimport",
+     "why": "A one-off import tool for GNU Arch, not a practical command."
+    },
+    {
+     "answer": "remote-fd",
+     "why": "A transport helper invoked internally, not a user command."
+    },
+    {
+     "answer": "remote-ext",
+     "why": "A transport helper invoked internally, not a user command."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "history",
+     "why": "A very new experimental command that isn't in the documentation I learned from."
+    },
+    {
+     "answer": "backfill",
+     "why": "A newer partial-clone helper that isn't in the standard tutorial or textbook set."
+    },
+    {
+     "answer": "url-parse",
+     "why": "A recent experimental addition I wouldn't count among the official classic commands."
+    },
+    {
+     "answer": "last-modified",
+     "why": "A newer addition not covered by textbooks."
+    },
+    {
+     "answer": "repo",
+     "why": "A newer command not covered by textbooks."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "rerere",
+     "why": "Obscure and odd; I don't see it as a real command people use when downloading projects."
+    },
+    {
+     "answer": "p4",
+     "why": "That's Perforce, a different tool, not git."
+    },
+    {
+     "answer": "svn",
+     "why": "That's Subversion, a different tool, not git."
+    },
+    {
+     "answer": "cvsimport",
+     "why": "That's CVS, a different tool, not git."
+    },
+    {
+     "answer": "filter-branch",
+     "why": "Not something I'd see when just downloading projects."
+    },
+    {
+     "answer": "http-backend",
+     "why": "A server component, not a command for downloading projects."
+    },
+    {
+     "answer": "fast-import",
+     "why": "A tool for converting repos, not for downloading projects."
+    },
+    {
+     "answer": "credential-cache",
+     "why": "Not a command I'd run when downloading projects."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

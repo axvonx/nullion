@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "node",
+   "verdict": "fair",
+   "why": "Node.js is a JavaScript runtime, not a named web server. Its http module is explicitly out of scope."
+  },
+  {
+   "guess": "busybox httpd",
+   "verdict": "bank-gap",
+   "why": "It is a named lightweight embedded HTTP server, which the scope's lightweight and embedded sub-kind covers, but the bank lacks it."
+  },
+  {
+   "guess": "xampp",
+   "verdict": "fair",
+   "why": "XAMPP is a bundle of Apache, MariaDB and PHP, not a server program. The bundle reading is a different category."
+  },
+  {
+   "guess": "python http.server",
+   "verdict": "scope-out",
+   "why": "It is a plausible answer to 'a web server', but the scope explicitly excludes dev-only launchers, so a player who typed it will feel cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes runtimes and app platforms such as Node, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants general HTTP server daemons, so Gunicorn, Puma and Uvicorn (app servers) feel out of place; Google Web Server is also an objection."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a classic textbook-server sense. HTTP.sys, Warp, Mongoose, Cowboy and miniserve fall outside it."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes home-hosting bundles and dev launchers (XAMPP, http.server) that the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "HTTP.sys",
+   "objection": "A Windows kernel-mode driver, not a standalone server program (developer, CS student, gamer readings)."
+  },
+  {
+   "answer": "Google Web Server",
+   "objection": "A proprietary internal frontend that nobody can install or run (developer, systems, gamer readings)."
+  },
+  {
+   "answer": "Mongoose",
+   "objection": "An embeddable networking library, not a classic server (CS student, developer readings)."
+  },
+  {
+   "answer": "Warp",
+   "objection": "A Haskell library, not a server program (CS student reading)."
+  },
+  {
+   "answer": "Gunicorn",
+   "objection": "A Python WSGI app server, not a general HTTP server daemon (systems and gamer readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bare prompt invites runtimes, bundles, dev launchers and libraries, and the bank itself includes libraries, kernel drivers and internal servers that several readers reject as 'not a web server'.",
+ "reword": "Name a web server program (like nginx or IIS)",
+ "sourcing": "curated",
+ "sourcing_why": "Servers are real, named software, but the list must be assembled from wiki categories, ports trees and other sources, with no single authoritative registry.",
+ "structure": "fine"
+}

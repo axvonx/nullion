@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Zilog Z80 BCD-float",
+     "why": "BCD floats aren't what I think of as float/double; obscure and not IEEE."
+    },
+    {
+     "answer": "IBM Decimal Floating Point",
+     "why": "A decimal format, not the float/double binary types I mean."
+    },
+    {
+     "answer": "Burroughs B5000 format",
+     "why": "Ancient mainframe format, nothing to do with types I use."
+    },
+    {
+     "answer": "MIL-STD-1750A floating point",
+     "why": "Military avionics format, not a type I'd call a floating-point format."
+    },
+    {
+     "answer": "Type III unum",
+     "why": "Unums/posits aren't floating-point formats in my sense; exotic alternative number system."
+    },
+    {
+     "answer": "posit",
+     "why": "A different number system, not IEEE-style floating point."
+    },
+    {
+     "answer": "double-double",
+     "why": "A software technique built from two doubles, not a format."
+    },
+    {
+     "answer": "quad-double",
+     "why": "A software technique built from doubles, not a format."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "unum",
+     "why": "Generic family name, not a specific fixed floating-point encoding."
+    },
+    {
+     "answer": "posit",
+     "why": "Generic family name, and posits aren't floating-point proper."
+    },
+    {
+     "answer": "FP8",
+     "why": "Umbrella term; the specific encodings are E4M3 and E5M2."
+    },
+    {
+     "answer": "double-double",
+     "why": "A software technique pairing two doubles, not a hardware encoding."
+    },
+    {
+     "answer": "quad-double",
+     "why": "A software technique pairing four doubles, not a native encoding."
+    },
+    {
+     "answer": "double-single",
+     "why": "A software emulation trick on GPUs, not a format."
+    },
+    {
+     "answer": "Type III unum",
+     "why": "Posit-like tapered format, not a floating-point encoding."
+    },
+    {
+     "answer": "unum type I",
+     "why": "Variable-width interval-ish format, not a conventional floating-point encoding."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "posit",
+     "why": "Alternative to floating point, not IEEE-style floating point."
+    },
+    {
+     "answer": "unum",
+     "why": "A different representation than floating point."
+    },
+    {
+     "answer": "posit8",
+     "why": "Posits are not floating-point formats."
+    },
+    {
+     "answer": "Zilog Z80 BCD-float",
+     "why": "Obscure software BCD routine, not a textbook format."
+    },
+    {
+     "answer": "double-double",
+     "why": "A technique composing doubles rather than a format."
+    },
+    {
+     "answer": "quad-double",
+     "why": "A technique composing doubles rather than a format."
+    },
+    {
+     "answer": "Type III unum",
+     "why": "Not floating point in the textbook sense."
+    },
+    {
+     "answer": "unum type II",
+     "why": "Not floating point; a different representation."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Zilog Z80 BCD-float",
+     "why": "Old chip routine, nothing like GPU precision settings."
+    },
+    {
+     "answer": "IBM HFP extended",
+     "why": "Old mainframe format, not GPU/game precision."
+    },
+    {
+     "answer": "Burroughs B5000 format",
+     "why": "Ancient mainframe thing, not what I see in specs."
+    },
+    {
+     "answer": "MIL-STD-1750A floating point",
+     "why": "Military standard, not something in GPU specs."
+    },
+    {
+     "answer": "PDP-11 floating point",
+     "why": "Historic minicomputer format, not a modern spec."
+    },
+    {
+     "answer": "Type III unum",
+     "why": "Never seen in GPU specs; exotic math concept."
+    },
+    {
+     "answer": "Radiance RGBE",
+     "why": "Image file encoding, not a precision level."
+    },
+    {
+     "answer": "posit",
+     "why": "Alternative number system, not a precision level."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "HTML",
+   "verdict": "fair",
+   "why": "A markup language with no connection to hardware description."
+  },
+  {
+   "guess": "SPICE",
+   "verdict": "fair",
+   "why": "SPICE is a circuit simulator's netlist input, not an HDL in the term-of-art sense. Experts don't call it one, and 'hardware description language' is a named category, so turning it away is defensible."
+  },
+  {
+   "guess": "HDL",
+   "verdict": "fair",
+   "why": "This is the prompt's own abbreviation and the generic phrase, so it names the category rather than a member."
+  },
+  {
+   "guess": "Assembly",
+   "verdict": "fair",
+   "why": "Assembly is a software instruction-level language and does not describe hardware."
+  },
+  {
+   "guess": "Logisim",
+   "verdict": "fair",
+   "why": "Logisim is a schematic and simulation tool, not a language, so it is outside every sensible reading of 'language'."
+  },
+  {
+   "guess": "C",
+   "verdict": "fair",
+   "why": "C is a general-purpose software language, not an HDL. Only HLS dialects such as Handel-C or SystemC would qualify."
+  },
+  {
+   "guess": "Minecraft redstone",
+   "verdict": "fair",
+   "why": "A game mechanic, not a hardware description language."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "They read it as chip-design languages and only widened vaguely. Every real HDL they typed scored."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "They include classic HDLs, HLS and embedded DSLs, which is the scope. Their guesses all scored."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "They hold the textbook digital-logic sense. They would object to Verilog-A, MAST, SystemRDL, Network Definition Language, CHP, Kami and Dahlia as 'not a textbook HDL'."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "They widen to tools and games (Logisim, Minecraft redstone, C), which the scope excludes, but none of those are sensible HDL answers."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Network Definition Language",
+   "objection": "Every reading says it sounds like networking, not chip design."
+  },
+  {
+   "answer": "SystemRDL",
+   "objection": "Developer, engineer and student all say it describes registers and address maps, not hardware structure or behaviour."
+  },
+  {
+   "answer": "Kami",
+   "objection": "Engineer and student say it is a Coq verification framework, not an HDL."
+  },
+  {
+   "answer": "Dahlia",
+   "objection": "Developer, engineer and student all say it is an accelerator-design language, not a circuit HDL."
+  },
+  {
+   "answer": "Verilog-A",
+   "objection": "The textbook reader holds a digital-logic sense, so an analog-only language falls outside it."
+  }
+ ],
+ "clarity": 1,
+ "issue": "The prompt is fine, but a few bank entries (SystemRDL, Network Definition Language, Kami, Dahlia) are borderline HDLs, and analog-only entries like Verilog-A and MAST fall outside a digital-only reading.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from Wikipedia categories, GitHub samples and research projects. No single registry defines them.",
+ "structure": "fine"
+}

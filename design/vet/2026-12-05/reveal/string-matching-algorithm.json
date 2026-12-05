@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "DC3",
+     "why": "That's suffix array construction, not matching text."
+    },
+    {
+     "answer": "SA-IS",
+     "why": "Suffix array construction, not a string matching algorithm."
+    },
+    {
+     "answer": "Larsson-Sadakane",
+     "why": "Suffix sorting algorithm, not matching."
+    },
+    {
+     "answer": "Manber-Myers",
+     "why": "Suffix array construction, not matching."
+    },
+    {
+     "answer": "Ukkonen",
+     "why": "Suffix tree construction, not matching."
+    },
+    {
+     "answer": "McCreight",
+     "why": "Suffix tree construction, not matching."
+    },
+    {
+     "answer": "Weiner's algorithm",
+     "why": "Suffix tree construction, not matching."
+    },
+    {
+     "answer": "failure function",
+     "why": "A component of KMP, not an algorithm by itself."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Levenshtein automaton",
+     "why": "Approximate matching, not a classic substring search."
+    },
+    {
+     "answer": "Landau-Vishkin",
+     "why": "Approximate matching with k errors, not classic exact search."
+    },
+    {
+     "answer": "DC3",
+     "why": "Suffix array construction, not searching."
+    },
+    {
+     "answer": "SA-IS",
+     "why": "Suffix array construction, not searching."
+    },
+    {
+     "answer": "Larsson-Sadakane",
+     "why": "Suffix sorting, not a matching algorithm."
+    },
+    {
+     "answer": "Manber-Myers",
+     "why": "Suffix array construction, not matching."
+    },
+    {
+     "answer": "Farach's algorithm",
+     "why": "Suffix tree construction, not matching."
+    },
+    {
+     "answer": "failure function",
+     "why": "Just a KMP table, not an algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "DC3",
+     "why": "Suffix array construction, not in the string matching chapter."
+    },
+    {
+     "answer": "SA-IS",
+     "why": "Suffix array construction, not exact matching."
+    },
+    {
+     "answer": "Larsson-Sadakane",
+     "why": "Suffix sorting, not matching."
+    },
+    {
+     "answer": "Manber-Myers",
+     "why": "Suffix array construction, not matching."
+    },
+    {
+     "answer": "Ukkonen",
+     "why": "Suffix tree construction, not matching."
+    },
+    {
+     "answer": "McCreight",
+     "why": "Suffix tree construction, not matching."
+    },
+    {
+     "answer": "Weiner's algorithm",
+     "why": "Suffix tree construction, not matching."
+    },
+    {
+     "answer": "failure function",
+     "why": "A KMP component, not a standalone algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "DC3",
+     "why": "Doesn't sound like text matching; it's an obscure construction routine."
+    },
+    {
+     "answer": "SA-IS",
+     "why": "Doesn't sound like matching or comparing text."
+    },
+    {
+     "answer": "Larsson-Sadakane",
+     "why": "Not recognisable as search or find."
+    },
+    {
+     "answer": "Manber-Myers",
+     "why": "Doesn't look like text matching to me."
+    },
+    {
+     "answer": "Ukkonen",
+     "why": "Suffix tree building, not matching text."
+    },
+    {
+     "answer": "McCreight",
+     "why": "Suffix tree building, not matching text."
+    },
+    {
+     "answer": "Weiner's algorithm",
+     "why": "Suffix tree building, not matching text."
+    },
+    {
+     "answer": "failure function",
+     "why": "Sounds like error handling, not text matching."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

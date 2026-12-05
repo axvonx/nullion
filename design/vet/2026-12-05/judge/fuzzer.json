@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Burp Suite",
+   "verdict": "scope-out",
+   "why": "A sensible reading (web/security fuzzing tool) includes Burp Intruder, but the scope explicitly excludes vulnerability scanners and web proxies even with a fuzzing feature; players will feel cheated."
+  },
+  {
+   "guess": "OWASP ZAP",
+   "verdict": "scope-out",
+   "why": "ZAP is a web proxy/scanner with a fuzzer add-on; scope excludes it, though a security-minded player reasonably thinks of it as a fuzzing tool."
+  },
+  {
+   "guess": "KLEE",
+   "verdict": "fair",
+   "why": "Symbolic execution engine that solves for inputs rather than fuzzing; a different technique, and the scope excludes it."
+  },
+  {
+   "guess": "Metasploit",
+   "verdict": "fair",
+   "why": "Exploitation framework, not a fuzzer; a non-answer."
+  },
+  {
+   "guess": "Kali",
+   "verdict": "fair",
+   "why": "A Linux distribution of security tools, not a fuzzer."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Any tool feeding random or malformed input to find bugs; fits the scope, though they lean toward web/API tools and may expect Burp/ZAP."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Restricts to coverage-guided fuzzers for native code; the scope covers blind, protocol, web and generation fuzzers too. Would object to: wfuzz, ffuf, Sulley, SPIKE, Radamsa, zzuf, Peach, DotDotPwn."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Widens to classic and research fuzzers, which agrees with the scope; mild doubt about compiler program generators."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as a hacking/security tool; the scope includes developer-side testing fuzzers. Would object to: Csmith, YARPGen, SQLsmith, cargo-fuzz, Atheris, JQF, Zest."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Csmith",
+   "objection": "Random C program generator for compiler testing; readers see it as differential testing, not a fuzzer or hacking tool."
+  },
+  {
+   "answer": "YARPGen",
+   "objection": "Random program generator for compiler testing, not an input-mangling fuzzer or security tool."
+  },
+  {
+   "answer": "wfuzz",
+   "objection": "A web brute-forcing fuzzer without coverage guidance, aimed at web apps rather than native code (systems engineer reading)."
+  },
+  {
+   "answer": "SQLsmith",
+   "objection": "Generates random SQL to test databases; developer testing, not a hacking tool (hobbyist reading)."
+  },
+  {
+   "answer": "Go native fuzzing",
+   "objection": "A language built-in feature rather than a distinct named tool, per several readers."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players who think of web and security tools (Burp Suite, ZAP) are turned away by the scope, and the systems engineer's coverage-guided reading is bothered strongly by the many blind, web and protocol fuzzers in the bank.",
+ "reword": "Name a fuzzer (a dedicated tool that feeds generated or mutated inputs to software to find bugs)",
+ "sourcing": "curated",
+ "sourcing_why": "Fuzzers are real and named but spread across FuzzBench, GitHub projects, papers and security tooling, with no single authoritative registry.",
+ "structure": "fine"
+}

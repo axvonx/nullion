@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an HTTP status code",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any standard HTTP response status code, and they would probably start with the most familiar ones like 404 and 200 and then move on to the 5xx and 3xx ones.",
+   "answers": [
+    "404",
+    "200",
+    "500",
+    "403",
+    "301",
+    "401"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any HTTP response status code, and they would think of the ones seen in logs and in embedded web servers or REST endpoints, so they would favour the plain numeric codes.",
+   "answers": [
+    "200",
+    "404",
+    "500",
+    "503",
+    "400",
+    "302"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name any code from the HTTP spec (RFC 9110), and they would recall the textbook examples from each class (2xx, 3xx, 4xx, 5xx) and might type the number alone or with its reason phrase.",
+   "answers": [
+    "200",
+    "404",
+    "301",
+    "500",
+    "403",
+    "418"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name one of those error numbers you see in the browser when a page fails, so they would stick to the famous error codes they have actually met, and might add the word 'error' or the name.",
+   "answers": [
+    "404",
+    "403",
+    "500",
+    "503",
+    "502",
+    "418"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Accept the reason phrase instead of the number, such as 'Not Found' or 'Forbidden' or 'Teapot'.",
+  "Include unofficial or vendor-specific codes such as Cloudflare 520-527 or nginx 499 or IIS 440.",
+  "Count only codes in the official IANA registry, so that the joke or unofficial codes would not be accepted.",
+  "Name a whole class of codes, such as 4xx or 'client error', instead of a single specific code.",
+  "Mean the HTTP/1.x or HTTP/2 or HTTP/3 status line, so that codes like 100 Continue and 101 Switching Protocols count too.",
+  "Treat WebDAV codes (207, 422, 423) or other extension-protocol codes as acceptable answers.",
+  "Include codes from other protocols with similar status codes (FTP 550, SMTP 250) when the player thinks of 'status code' as a general term."
+ ]
+}

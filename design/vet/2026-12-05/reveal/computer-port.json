@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Schuko",
+     "why": "That's a mains power plug/socket, not a computer port."
+    },
+    {
+     "answer": "Edison plug",
+     "why": "Wall power plug, not a computer connector."
+    },
+    {
+     "answer": "IEC C14",
+     "why": "Mains power inlet; not really a port on a computer in my sense."
+    },
+    {
+     "answer": "XLR",
+     "why": "Audio/pro-AV connector, not a computer port."
+    },
+    {
+     "answer": "Speakon connector",
+     "why": "Speaker cable connector for audio amps, not a computer."
+    },
+    {
+     "answer": "Belling-Lee connector",
+     "why": "TV antenna connector, not a computer port."
+    },
+    {
+     "answer": "PL-259",
+     "why": "RF/ham radio connector, nothing to do with computers."
+    },
+    {
+     "answer": "Amphenol connector",
+     "why": "A manufacturer's brand of connectors, not a specific computer port."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Schuko",
+     "why": "Mains wall plug, not a computer interface."
+    },
+    {
+     "answer": "Edison plug",
+     "why": "Household power plug, not a computer interface."
+    },
+    {
+     "answer": "Speakon connector",
+     "why": "Pro audio speaker connector, not a computer interface."
+    },
+    {
+     "answer": "Belling-Lee connector",
+     "why": "TV antenna connector, not a computer interface."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Schuko",
+     "why": "Mains power plug, not a computer I/O port."
+    },
+    {
+     "answer": "Edison plug",
+     "why": "Wall power plug, not a computer I/O port."
+    },
+    {
+     "answer": "XLR",
+     "why": "Pro audio connector, not a standard computer I/O port."
+    },
+    {
+     "answer": "Speakon connector",
+     "why": "Speaker connector, not a computer port."
+    },
+    {
+     "answer": "Belling-Lee connector",
+     "why": "TV antenna connector, not a computer port."
+    },
+    {
+     "answer": "PL-259",
+     "why": "Ham radio RF connector, not computer I/O."
+    },
+    {
+     "answer": "Amphenol connector",
+     "why": "Manufacturer/brand family, not a specific standard port."
+    },
+    {
+     "answer": "IEC C13",
+     "why": "Power cord end, not an I/O port."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Schuko",
+     "why": "Wall power plug, not something on a PC or console."
+    },
+    {
+     "answer": "Edison plug",
+     "why": "Wall outlet plug, not a PC port."
+    },
+    {
+     "answer": "Belling-Lee connector",
+     "why": "TV antenna connector, not gaming gear."
+    },
+    {
+     "answer": "PL-259",
+     "why": "Ham radio connector, not a PC port."
+    },
+    {
+     "answer": "Speakon connector",
+     "why": "Speaker amp connector, not gaming gear."
+    },
+    {
+     "answer": "Attachment Unit Interface",
+     "why": "Obscure networking standard, not a plug I'd recognize on gear."
+    },
+    {
+     "answer": "Hirose U.FL",
+     "why": "Tiny RF antenna connector inside devices, not something I plug cables into."
+    },
+    {
+     "answer": "Nokia Pop-Port",
+     "why": "A phone connector, not PC, console, or monitor."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

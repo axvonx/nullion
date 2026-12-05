@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a state management library",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asks for a front-end JavaScript/TypeScript library for managing app state, like in React, and they would widen slightly to other frameworks' stores.",
+   "answers": [
+    "redux",
+    "mobx",
+    "zustand",
+    "recoil",
+    "vuex",
+    "pinia"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Unsure; they would first think of finite state machine libraries for firmware, then fall back to the web-style libraries they have heard of.",
+   "answers": [
+    "redux",
+    "boost statechart",
+    "xstate",
+    "qp",
+    "smc",
+    "mobx"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Takes it as a software library for managing application state, probably front-end, and also thinks of state machine or functional-reactive libraries.",
+   "answers": [
+    "redux",
+    "mobx",
+    "xstate",
+    "vuex",
+    "ngrx",
+    "rxjs"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Has only a vague idea of it as something that tracks program or game state; they would guess at the few names they have seen in passing.",
+   "answers": [
+    "redux",
+    "react",
+    "vuex",
+    "unity",
+    "mobx",
+    "state"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Finite state machine libraries (XState, Boost.Statechart, Stateless, Squirrel)",
+  "Reactive programming libraries (RxJS, ReactiveX, Combine)",
+  "Framework-specific stores only (Angular NgRx, Vue Pinia, Svelte stores, Flutter Provider/Bloc/Riverpod)",
+  "Game development state or save-data management (Unity, Godot state machines, ECS libraries)",
+  "Server-side or distributed state/session stores (Redis, etcd, Terraform state)",
+  "Infrastructure/config state management (Terraform, Ansible, Puppet, Salt)",
+  "Data-fetching and server-state caches (React Query, SWR, Apollo Client)",
+  "Mobile native state libraries (SwiftUI/Combine, Jetpack Compose, MvRx, Redux for iOS)",
+  "Functional/immutable data libraries (Immer, Immutable.js, Elm architecture)"
+ ]
+}

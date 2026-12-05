@@ -1,0 +1,63 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Node",
+   "verdict": "fair",
+   "why": "Node.js is a runtime built on V8, not an engine. The prompt says 'engine', and the scope states that the underlying engine counts instead."
+  },
+  {
+   "guess": "Deno",
+   "verdict": "fair",
+   "why": "Deno is a runtime built on V8, not an engine, so the prompt's word 'engine' correctly turns it away."
+  },
+  {
+   "guess": "Chrome",
+   "verdict": "fair",
+   "why": "Chrome is a browser, not an engine. A player who types it is answering a different question, and V8 is the engine inside it."
+  },
+  {
+   "guess": "Firefox",
+   "verdict": "fair",
+   "why": "Firefox is a browser, not an engine. SpiderMonkey is the engine inside it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Mostly engines, but they also try runtimes such as Node and Deno."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as any interpreter or VM, including small embeddable ones, which is what the scope covers."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as an ECMAScript-implementing interpreter or JIT VM, which matches the scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats it as 'something that runs JS' and so types browsers and Node."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "River Trail",
+   "objection": "It is a parallel-JS extension or API, not an engine. Objected to by the developer, the systems engineer and the CS student."
+  },
+  {
+   "answer": "ExtendScript",
+   "objection": "It is Adobe's scripting dialect and environment, not a distinct engine. Objected to by the developer, the systems engineer and the CS student."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Two bank entries, River Trail and ExtendScript, read as extensions or dialects rather than engines, and casual players drift to runtimes and browsers.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The engines are real and named, but they must be assembled from Wikipedia categories, project lists and source trees, with no single authoritative registry.",
+ "structure": "fine"
+}

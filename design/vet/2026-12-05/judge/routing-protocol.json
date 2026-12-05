@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "HTTP",
+   "verdict": "fair",
+   "why": "Application-layer protocol that exchanges no routing information."
+  },
+  {
+   "guess": "TCP/IP",
+   "verdict": "fair",
+   "why": "A protocol suite for transport and addressing, not a routing protocol."
+  },
+  {
+   "guess": "DHCP",
+   "verdict": "fair",
+   "why": "Configures host addresses and exchanges no reachability information."
+  },
+  {
+   "guess": "NAT",
+   "verdict": "fair",
+   "why": "Address translation, not a protocol for exchanging routes."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Drifts toward web/app routing, but every guess was a real network routing protocol and scored; at the reveal they object only to sensor, streaming and odd names, so they are mildly bothered."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Network-layer IGP/EGP plus mesh and low-power routing is the scope; the only objections are Narada, DCN Hello, Etch, RTMP and directed diffusion."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a textbook link-state/distance-vector and IGP/EGP sense; would object to sensor, overlay and odd entries such as LEACH, directed diffusion, Narada, DREAM and Etch, which are outside that sense."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes general home-network protocols (DHCP, NAT, TCP/IP), which the scope excludes; their rejections are fair."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Narada",
+   "objection": "Application-layer overlay multicast, not network-layer routing (systems engineer, CS student)."
+  },
+  {
+   "answer": "Etch",
+   "objection": "Not recognisable as a routing protocol to any reader (all four readings)."
+  },
+  {
+   "answer": "LEACH",
+   "objection": "A sensor-network clustering/energy protocol, not distance-vector or link-state routing (CS student, web developer)."
+  },
+  {
+   "answer": "directed diffusion",
+   "objection": "A data-centric dissemination paradigm rather than a routing protocol (systems engineer, CS student)."
+  }
+ ],
+ "clarity": 1,
+ "issue": "The common reading is IGP/EGP internet routing, so sensor-network, overlay-multicast and obscure entries (LEACH, directed diffusion, Narada, Etch) feel off-category, though the scope covers most of them and the objections are mild.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Real, named protocols exist across wiki categories, RFCs and vendor docs, but no single registry lists them, so someone must assemble them.",
+ "structure": "fine"
+}

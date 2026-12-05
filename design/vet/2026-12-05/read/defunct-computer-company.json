@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a computer hardware company that no longer exists",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any well-known tech company that made physical computer hardware and has since folded or been absorbed, widened to include famous brands like phone makers and PC makers, not just chip or board makers.",
+   "answers": [
+    "Sun Microsystems",
+    "Palm",
+    "Compaq",
+    "Commodore",
+    "Nokia",
+    "BlackBerry"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "A company that designed or manufactured computer hardware (chips, boards, systems) and is defunct or fully absorbed, widened to include acquired-and-dissolved firms like DEC and Sun, not just bankrupt ones.",
+   "answers": [
+    "DEC",
+    "Sun Microsystems",
+    "Cyrix",
+    "3dfx",
+    "Transmeta",
+    "SGI"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A historically important computer maker or chip firm from the textbooks that has ceased to exist, leaning toward mainframe and minicomputer era names and treating mergers as ending the company.",
+   "answers": [
+    "DEC",
+    "Sun Microsystems",
+    "Cray",
+    "Burroughs",
+    "Compaq",
+    "Commodore"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A company that made PCs, consoles, graphics cards or home computers that I or my parents owned and that is gone now, narrowed toward gaming and home-computer brands.",
+   "answers": [
+    "3dfx",
+    "Commodore",
+    "Atari",
+    "Sega",
+    "Voodoo",
+    "Gateway"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Includes companies that were acquired and absorbed (Compaq, Sun, DEC) as no longer existing, versus only ones that went bankrupt or dissolved",
+  "Strict reading excludes brands that still exist as a name or division under another owner (Atari, Palm, Gateway, Sega, Nokia)",
+  "Narrow reading: only component makers such as chips, GPUs, and drives (3dfx, Cyrix, Transmeta, Quantum)",
+  "Narrow reading: only whole-computer makers (Commodore, Compaq, Gateway, Sun)",
+  "Wide reading includes game console and handheld makers (Sega hardware, Atari, Ouya)",
+  "Wide reading includes phone, PDA and mobile device makers (Palm, Nokia mobile, BlackBerry, HTC)",
+  "Wide reading includes peripheral, storage and networking firms (Iomega, Quantum, Nortel, 3Com, Creative)",
+  "Counts a product line or brand as a company (Voodoo, Amiga)",
+  "Reading limited to home and personal computer era companies (Commodore, Atari, Amstrad, Sinclair, Acorn)",
+  "Reading limited to mainframe and supercomputer firms (Cray Research, Burroughs, Control Data, Thinking Machines)"
+ ]
+}

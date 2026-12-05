@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Bit rot",
+     "why": "Gradual decay of software or storage over time, not a specific bug in code."
+    },
+    {
+     "answer": "bit flip",
+     "why": "A hardware or radiation event, not a coding bug."
+    },
+    {
+     "answer": "silent data corruption",
+     "why": "A hardware or storage failure mode, not an everyday coding bug."
+    },
+    {
+     "answer": "moth",
+     "why": "The anecdotal original 'bug' is an insect, not a type of defect."
+    },
+    {
+     "answer": "GPS week number rollover",
+     "why": "A niche hardware and protocol date limitation, not a bug I would hit in everyday coding."
+    },
+    {
+     "answer": "Higgs-bugson",
+     "why": "A joke term for a theorized bug, not a real category."
+    },
+    {
+     "answer": "Billion laughs attack",
+     "why": "An attack technique, not a bug."
+    },
+    {
+     "answer": "Algorithm downgrade",
+     "why": "A protocol attack, not a coding bug."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Prompt injection",
+     "why": "An LLM application attack, not a classic software bug type."
+    },
+    {
+     "answer": "Clickjacking",
+     "why": "A UI-level web attack, not a defect in code."
+    },
+    {
+     "answer": "Tabnabbing",
+     "why": "A browser phishing trick, not a systems bug."
+    },
+    {
+     "answer": "moth",
+     "why": "An insect anecdote, not a bug type."
+    },
+    {
+     "answer": "Scunthorpe problem",
+     "why": "A content-filter false positive, not a systems fault."
+    },
+    {
+     "answer": "Dependency confusion",
+     "why": "A supply-chain attack, not a bug."
+    },
+    {
+     "answer": "Open redirect",
+     "why": "A web vulnerability, not a low-level fault."
+    },
+    {
+     "answer": "Cross-site WebSocket hijacking",
+     "why": "A web attack, not a bug in my domain."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "moth",
+     "why": "It is the origin anecdote of the word, not a category of error."
+    },
+    {
+     "answer": "Higgs-bugson",
+     "why": "A jocular term, not a formally recognized category."
+    },
+    {
+     "answer": "Loch Ness monster bug",
+     "why": "A humorous nickname, not a formal category."
+    },
+    {
+     "answer": "Hindenbug",
+     "why": "A jocular jargon term, not formal taxonomy."
+    },
+    {
+     "answer": "Sorcerer's Apprentice syndrome",
+     "why": "An informal protocol anecdote, not a standard category."
+    },
+    {
+     "answer": "Bit rot",
+     "why": "An informal term for gradual degradation, not a taught defect class."
+    },
+    {
+     "answer": "Prompt injection",
+     "why": "A recent attack class, not in the standard testing curriculum."
+    },
+    {
+     "answer": "Dependency confusion",
+     "why": "A supply-chain attack, not a software defect category in textbooks."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Write-what-where condition",
+     "why": "Obscure low-level exploit jargon, not a glitch players see."
+    },
+    {
+     "answer": "Parser differential",
+     "why": "Security jargon with no player-visible glitch."
+    },
+    {
+     "answer": "Confused deputy",
+     "why": "Abstract security concept, not a glitch."
+    },
+    {
+     "answer": "Mass assignment",
+     "why": "A web framework vulnerability, not something players experience."
+    },
+    {
+     "answer": "Algorithm downgrade",
+     "why": "A cryptographic attack, not a glitch."
+    },
+    {
+     "answer": "Double-checked locking",
+     "why": "A programming idiom, not a visible bug."
+    },
+    {
+     "answer": "Fragile binary interface problem",
+     "why": "A library compatibility issue for developers, not a glitch."
+    },
+    {
+     "answer": "Lapsed listener problem",
+     "why": "An internal memory-management pattern, not a visible glitch."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

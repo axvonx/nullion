@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "VESA Local Bus",
+     "why": "Old internal motherboard bus, not a connection on my laptop or phone."
+    },
+    {
+     "answer": "ISA",
+     "why": "Ancient internal expansion bus, not a modern port or wireless link."
+    },
+    {
+     "answer": "Micro Channel",
+     "why": "Obsolete internal IBM bus, nothing like a port I use."
+    },
+    {
+     "answer": "AMBA",
+     "why": "On-chip bus architecture, not a hardware connection standard."
+    },
+    {
+     "answer": "AXI",
+     "why": "Internal SoC bus, not something I plug in."
+    },
+    {
+     "answer": "HyperTransport",
+     "why": "Internal CPU interconnect, not a port or wireless link."
+    },
+    {
+     "answer": "VMBus",
+     "why": "Virtual hypervisor channel, not a hardware connection."
+    },
+    {
+     "answer": "Virtio",
+     "why": "Virtualization I/O interface, not a hardware connection standard."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Virtio",
+     "why": "Paravirtual software interface, not a physical bus."
+    },
+    {
+     "answer": "VMBus",
+     "why": "Hypervisor software channel, not a hardware bus."
+    },
+    {
+     "answer": "AHCI",
+     "why": "Host controller register interface for SATA, not a bus itself."
+    },
+    {
+     "answer": "Greybus",
+     "why": "Software protocol stack, not a physical bus."
+    },
+    {
+     "answer": "BCMA",
+     "why": "Broadcom's Linux kernel bus abstraction, really a software construct."
+    },
+    {
+     "answer": "SSB",
+     "why": "Sonics Silicon Backplane is kernel bus-driver terminology here, obscure on-chip fabric."
+    },
+    {
+     "answer": "HDMI",
+     "why": "Display/AV link, not a chip or peripheral bus in my sense."
+    },
+    {
+     "answer": "Memory Stick",
+     "why": "Flash card format, not a bus standard."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Lightning",
+     "why": "Proprietary Apple connector, not a classic bus standard from courses."
+    },
+    {
+     "answer": "HDMI",
+     "why": "Consumer video connector, not a bus or I/O standard from architecture texts."
+    },
+    {
+     "answer": "Memory Stick",
+     "why": "Storage card format, not a bus or I/O interface."
+    },
+    {
+     "answer": "Virtio",
+     "why": "Virtualization device interface, not a classic bus."
+    },
+    {
+     "answer": "VMBus",
+     "why": "Hypervisor software channel, not a classic bus."
+    },
+    {
+     "answer": "Greybus",
+     "why": "Modern Linux/Ara software protocol, not a textbook bus."
+    },
+    {
+     "answer": "BCMA",
+     "why": "Kernel driver abstraction, not a bus standard."
+    },
+    {
+     "answer": "AHCI",
+     "why": "Controller programming interface, not a bus."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "I2C",
+     "why": "Chip-level bus, not a port or connector on my PC."
+    },
+    {
+     "answer": "SPI",
+     "why": "Internal chip interface, not a port I can see."
+    },
+    {
+     "answer": "AXI",
+     "why": "On-chip SoC fabric, not a PC port or connector."
+    },
+    {
+     "answer": "AMBA",
+     "why": "Chip design architecture, not a port or connector."
+    },
+    {
+     "answer": "Virtio",
+     "why": "Virtual machine software interface, not a physical port."
+    },
+    {
+     "answer": "VMBus",
+     "why": "Virtual software channel, not a physical port."
+    },
+    {
+     "answer": "Greybus",
+     "why": "Software protocol, not a connector or port."
+    },
+    {
+     "answer": "SPMI",
+     "why": "Power-management chip bus, not a port on any device."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a proof system",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Probably proof-of-work or proof-of-stake from blockchain/crypto, or possibly a CAPTCHA-like check; they would read 'proof system' loosely as a consensus or anti-abuse mechanism.",
+   "answers": [
+    "proof of work",
+    "proof of stake",
+    "zero knowledge proof",
+    "captcha",
+    "proof of authority",
+    "proof of space"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Likely a formal verification tool or a consensus/mining scheme; they would lean toward formal methods used for verifying hardware and kernels, with proof-of-work as the fallback.",
+   "answers": [
+    "coq",
+    "isabelle",
+    "proof of work",
+    "tla+",
+    "z3",
+    "lean"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "A formal system for constructing or checking proofs, either a logical calculus or a proof assistant, or an interactive/zero-knowledge proof system from complexity theory.",
+   "answers": [
+    "coq",
+    "isabelle",
+    "lean",
+    "natural deduction",
+    "zero knowledge proof",
+    "interactive proof"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Crypto-style consensus mechanisms like those behind Bitcoin and Ethereum; they would not think of theorem provers and would stick to blockchain terms.",
+   "answers": [
+    "proof of work",
+    "proof of stake",
+    "bitcoin",
+    "zk-snark",
+    "proof of history",
+    "proof of burn"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A proof assistant or theorem prover (Coq/Rocq, Lean, Isabelle, Agda, HOL, ACL2)",
+  "A blockchain consensus mechanism (proof of work, proof of stake, proof of space, proof of authority)",
+  "A zero-knowledge proof system or protocol (zk-SNARK, zk-STARK, Bulletproofs, Groth16, PLONK)",
+  "A formal logical calculus or deductive system (natural deduction, sequent calculus, resolution, Hilbert system)",
+  "An interactive or probabilistically checkable proof system from complexity theory (IP, PCP, Arthur-Merlin)",
+  "An automated theorem prover or SAT/SMT solver (Z3, Vampire, E prover, CVC5)",
+  "A formal verification or specification tool (TLA+, Dafny, Alloy, Frama-C)",
+  "An anti-abuse or human-verification challenge (CAPTCHA, hashcash, proof of personhood)",
+  "A proof-of-concept or proof of identity/authentication system (a non-computing 'proof' sense such as ID verification)"
+ ]
+}

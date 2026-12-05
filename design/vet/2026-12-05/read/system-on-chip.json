@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a system on a chip",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a SoC chip, probably the phone or laptop processors they know from devices they build apps for, so Apple and Qualcomm chips first.",
+   "answers": [
+    "M1",
+    "A15 Bionic",
+    "Snapdragon",
+    "M2",
+    "Tensor",
+    "Exynos"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any SoC product or family, including embedded and microcontroller-class parts and FPGA SoCs, not just phone chips.",
+   "answers": [
+    "Raspberry Pi BCM2711",
+    "ESP32",
+    "Zynq",
+    "STM32MP1",
+    "i.MX 8",
+    "Snapdragon 8 Gen 3"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an example of a system on a chip, an integrated design with CPU, memory and peripherals on one die, likely a well-known ARM-based one.",
+   "answers": [
+    "Apple M1",
+    "Snapdragon",
+    "Raspberry Pi",
+    "ARM Cortex",
+    "Exynos",
+    "Tegra"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a chip that is a whole computer in one package, like those in consoles, handhelds, phones and single-board computers.",
+   "answers": [
+    "Steam Deck APU",
+    "Snapdragon",
+    "Apple M1",
+    "Tegra X1",
+    "Raspberry Pi",
+    "PS5 chip"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a company that makes SoCs (Qualcomm, Apple, MediaTek, Samsung) rather than a specific chip.",
+  "Name a device that contains an SoC (iPhone, Nintendo Switch, Raspberry Pi) rather than the chip itself.",
+  "Name a chip family or brand (Snapdragon, Exynos) versus a specific model (A15, M1, Snapdragon 8 Gen 3).",
+  "Name an SoC architecture or core design (ARM Cortex-A78, RISC-V) rather than a product.",
+  "Narrow: only mobile phone SoCs.",
+  "Narrow: only microcontroller-class SoCs in embedded systems (ESP32, RP2040).",
+  "Wide: any integrated design, including FPGA SoCs, Apple M-series laptop chips and game console APUs.",
+  "Name the abbreviation or expansion for system on a chip (SoC)."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "GATT",
+   "verdict": "scope-out",
+   "why": "GATT is a protocol/layer, and the scope excludes it. Two readers typed it, and the 'GATT profiles' reading (GATT-based LE profiles) is sensible, so they may feel cheated."
+  },
+  {
+   "guess": "BLE",
+   "verdict": "fair",
+   "why": "Bluetooth Low Energy is a radio/technology mode, not a profile."
+  },
+  {
+   "guess": "SDP",
+   "verdict": "fair",
+   "why": "Service Discovery Protocol is a protocol, not a profile. The scope excludes it by name."
+  },
+  {
+   "guess": "OBEX",
+   "verdict": "fair",
+   "why": "OBEX is an object-exchange protocol that profiles such as OPP and FTP use. It is not itself a profile."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Typed GATT and BLE, which are a protocol and a technology; otherwise reads it as consumer audio and LE profiles."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes lower-level layers like GATT; the other guesses are real profiles."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Lumps protocols (SDP, OBEX) in with spec profiles like GAP and SPP."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits it to modes visible in device settings, so they object to plumbing-level and legacy profiles."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "GAVDP",
+   "objection": "Gamer: internal plumbing under A2DP, never visible in device settings."
+  },
+  {
+   "answer": "GOEP",
+   "objection": "Gamer: a generic object-exchange layer, not a mode they can see or pick."
+  },
+  {
+   "answer": "GAP",
+   "objection": "Gamer: a foundational discovery/connection spec, not a labelled mode."
+  },
+  {
+   "answer": "DI",
+   "objection": "Gamer: Device ID is metadata exchange, not something they would choose."
+  },
+  {
+   "answer": "CSIP",
+   "objection": "Gamer: a low-level LE Audio mechanism that never appears in settings."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players blur profiles with protocols and layers (GATT, SDP, OBEX), and some read 'profile' as a user-visible device mode, so internal specs like GAVDP, GOEP and DI feel out of place.",
+ "reword": "Name a Bluetooth SIG profile (by acronym, e.g. one in the official spec list)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The Bluetooth SIG publishes the full list of adopted and withdrawn profile specifications.",
+ "structure": "fine"
+}

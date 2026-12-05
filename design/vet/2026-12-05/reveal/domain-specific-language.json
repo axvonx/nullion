@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Lua",
+     "why": "General-purpose scripting language, not a DSL."
+    },
+    {
+     "answer": "Tcl",
+     "why": "General-purpose scripting language."
+    },
+    {
+     "answer": "Solidity",
+     "why": "General-purpose smart contract language, not a domain-specific one in my daily work."
+    },
+    {
+     "answer": "Maple",
+     "why": "Computer algebra system with a full general programming language, not a DSL."
+    },
+    {
+     "answer": "Wolfram Language",
+     "why": "A general multi-paradigm language, not a DSL."
+    },
+    {
+     "answer": "Natural",
+     "why": "A general-purpose business programming language."
+    },
+    {
+     "answer": "OpenEdge ABL",
+     "why": "A general-purpose 4GL application language."
+    },
+    {
+     "answer": "AppleScript",
+     "why": "A general scripting language, not a DSL."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Lua",
+     "why": "General-purpose embeddable scripting language."
+    },
+    {
+     "answer": "Tcl",
+     "why": "General-purpose scripting language."
+    },
+    {
+     "answer": "HTML",
+     "why": "A markup language for web pages, not a hardware or tooling DSL."
+    },
+    {
+     "answer": "Markdown",
+     "why": "A lightweight text format, not a technical-domain DSL."
+    },
+    {
+     "answer": "Solidity",
+     "why": "A general contract programming language."
+    },
+    {
+     "answer": "Natural",
+     "why": "A general business programming language."
+    },
+    {
+     "answer": "Wolfram Language",
+     "why": "A general-purpose language."
+    },
+    {
+     "answer": "SystemC",
+     "why": "A C++ library and general modelling framework, not really a separate DSL."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Lua",
+     "why": "General-purpose scripting language."
+    },
+    {
+     "answer": "Tcl",
+     "why": "General-purpose scripting language."
+    },
+    {
+     "answer": "Natural",
+     "why": "A general-purpose language."
+    },
+    {
+     "answer": "Wolfram Language",
+     "why": "A general-purpose language."
+    },
+    {
+     "answer": "Solidity",
+     "why": "A general-purpose contract programming language."
+    },
+    {
+     "answer": "OpenEdge ABL",
+     "why": "A general-purpose 4GL."
+    },
+    {
+     "answer": "AppleScript",
+     "why": "A general-purpose scripting language."
+    },
+    {
+     "answer": "GDScript",
+     "why": "A general-purpose scripting language, even if tied to one engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "SQL",
+     "why": "A database query language, not a niche language I met in games or mods."
+    },
+    {
+     "answer": "Cryptol",
+     "why": "Cryptography specification language, obscure and nothing to do with games."
+    },
+    {
+     "answer": "Prototype Verification System",
+     "why": "A theorem-proving tool, not a language I would count."
+    },
+    {
+     "answer": "Augmented Backus-Naur Form",
+     "why": "A grammar notation, not a language used for a purpose."
+    },
+    {
+     "answer": "Business Process Model and Notation",
+     "why": "A diagram notation, not a language."
+    },
+    {
+     "answer": "regular expressions",
+     "why": "A pattern syntax, not a language."
+    },
+    {
+     "answer": "TLA+",
+     "why": "A formal specification notation, not a language I would count."
+    },
+    {
+     "answer": "Property Specification Language",
+     "why": "A formal verification notation, not a language I would count."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

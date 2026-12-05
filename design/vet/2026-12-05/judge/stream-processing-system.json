@@ -1,0 +1,105 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Kafka",
+   "verdict": "fair",
+   "why": "A message broker/log, explicitly out of scope; the prompt asks for processing, so rejection is defensible (Kafka Streams is accepted)."
+  },
+  {
+   "guess": "Kinesis",
+   "verdict": "fair",
+   "why": "Kinesis Data Streams is a broker/log like Kafka; out of scope as a transport rather than processing system."
+  },
+  {
+   "guess": "RabbitMQ",
+   "verdict": "fair",
+   "why": "A message broker, not a stream processor."
+  },
+  {
+   "guess": "GStreamer",
+   "verdict": "fair",
+   "why": "Media pipeline framework for audio/video streams; non-data streams are out and it is not what the prompt asks in the data sense."
+  },
+  {
+   "guess": "Google Dataflow",
+   "verdict": "bank-gap",
+   "why": "Informal name for Google Cloud Dataflow, which is in the bank; matcher should alias it."
+  },
+  {
+   "guess": "OBS",
+   "verdict": "fair",
+   "why": "Video broadcasting software, not data stream processing."
+  },
+  {
+   "guess": "Twitch",
+   "verdict": "fair",
+   "why": "A video streaming platform, outside the data processing sense."
+  },
+  {
+   "guess": "Steam Link",
+   "verdict": "fair",
+   "why": "Game streaming; not data stream processing."
+  },
+  {
+   "guess": "Plex",
+   "verdict": "fair",
+   "why": "Media server, not a stream processing system."
+  },
+  {
+   "guess": "Spark",
+   "verdict": "bank-gap",
+   "why": "Spark is the project name people use, and its streaming engine is in scope; bare 'Spark' is ambiguous (batch) but a near-miss alias to Spark Structured Streaming is plausible. Marginal."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Wants deployable platforms/tools in the Kafka ecosystem; the bank's algorithms, architectures and concepts fall outside. Would object to Boyer–Moore majority vote algorithm, Lossy Count Algorithm, Misra–Gries heavy hitters algorithm, asynchronous barrier snapshotting, watermarks, Lambda architecture."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants software frameworks/systems; the bank's algorithms, patterns and concepts fall outside. Would object to Boyer–Moore majority vote algorithm, Lossy Count Algorithm, watermarks, punctuations, Lambda architecture, the Dataflow model."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants distributed stream engines; in-process libraries and algorithms fall outside. Would object to Boyer–Moore majority vote algorithm, Lossy Count Algorithm, Project Reactor, Akka Streams, Pulsar Functions, Lambda architecture."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as video/game streaming software; the whole data-processing bank is foreign."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Boyer–Moore majority vote algorithm",
+   "objection": "An algorithm, not a system: objected to by the web developer, systems engineer, CS student and gamer readings."
+  },
+  {
+   "answer": "Lossy Count Algorithm",
+   "objection": "A synopsis algorithm, not a streaming system: objected to by all four readings."
+  },
+  {
+   "answer": "Misra–Gries heavy hitters algorithm",
+   "objection": "An algorithm, not a system: objected to by all four readings."
+  },
+  {
+   "answer": "Lambda architecture",
+   "objection": "An architecture pattern, not a specific system: objected to by the web developer, systems engineer and CS student readings."
+  },
+  {
+   "answer": "watermarks",
+   "objection": "A concept inside stream processors, not a system (the gamer also reads it as image watermarks)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt says 'system' but the bank includes algorithms, patterns and concepts (Boyer–Moore, Lossy Count, Misra–Gries, watermarks, Lambda architecture) that most readers say are not systems, and the term 'stream' invites video streaming and brokers.",
+ "reword": "Name a data stream processing engine or framework (e.g. Flink)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from vendor docs, papers and the streaming literature; no single registry exists.",
+ "structure": "fine"
+}

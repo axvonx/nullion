@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Accept",
+     "why": "That's a socket-unit option, not something in a .service file for my app."
+    },
+    {
+     "answer": "ListenNetlink",
+     "why": "It's an obscure socket-unit setting, nothing like the service options in my tutorials."
+    },
+    {
+     "answer": "OnBootSec",
+     "why": "It's a timer-unit option, not a service one."
+    },
+    {
+     "answer": "Where",
+     "why": "It belongs to mount units, not to running an app as a service."
+    },
+    {
+     "answer": "PathChanged",
+     "why": "It's a path-unit trigger, not a service setting."
+    },
+    {
+     "answer": "BPFProgram",
+     "why": "It's a kernel-level cgroup option I'd never put in a service file."
+    },
+    {
+     "answer": "AssertKernelModuleLoaded",
+     "why": "It's a low-level assertion that is far from the Node/Python service settings I know."
+    },
+    {
+     "answer": "SmackLabelIPIn",
+     "why": "It's a niche security-module setting, not a normal service option."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "ReadWriteOnly",
+     "why": "I don't know it as a real unit-file key."
+    },
+    {
+     "answer": "RequiresOverridable",
+     "why": "It's a removed legacy dependency key."
+    },
+    {
+     "answer": "SysVStartPriority",
+     "why": "It's an obsolete key that has been removed."
+    },
+    {
+     "answer": "PermissionsStartOnly",
+     "why": "It's deprecated and removed, so it shouldn't count as a valid directive."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Accept",
+     "why": "It's a [Socket] section key, not one of the [Unit], [Service] or [Install] ones."
+    },
+    {
+     "answer": "OnBootSec",
+     "why": "It's a [Timer] key, outside the core sections I learned."
+    },
+    {
+     "answer": "ListenFIFO",
+     "why": "It's a [Socket] key, not a core-section one."
+    },
+    {
+     "answer": "Where",
+     "why": "It's a [Mount] key, not a core-section one."
+    },
+    {
+     "answer": "SocketMode",
+     "why": "It's a [Socket] section key."
+    },
+    {
+     "answer": "PathChanged",
+     "why": "It's a [Path] section key."
+    },
+    {
+     "answer": "BPFProgram",
+     "why": "It's an exotic exec/cgroup setting, not in the course notes."
+    },
+    {
+     "answer": "Service",
+     "why": "It's a section name or a socket key, not a typical [Service] directive."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "AssertCPUPressure",
+     "why": "I've never seen this in any game-server or Pi service."
+    },
+    {
+     "answer": "BPFDelegateMaps",
+     "why": "It's a deep kernel feature, not a setting I'd copy-paste."
+    },
+    {
+     "answer": "ListenSequentialPacket",
+     "why": "It's a socket detail that is far from the few lines I use."
+    },
+    {
+     "answer": "Accept",
+     "why": "It's a socket option and has nothing to do with my service file."
+    },
+    {
+     "answer": "OnTimezoneChange",
+     "why": "It's a timer trigger I've never used in a service."
+    },
+    {
+     "answer": "SmackLabelIPOut",
+     "why": "It's a niche security-module label, not something I'd put in a service."
+    },
+    {
+     "answer": "TTYRows",
+     "why": "It's a terminal-size setting I've never used."
+    },
+    {
+     "answer": "Where",
+     "why": "It belongs to mounts, not to the services I make."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

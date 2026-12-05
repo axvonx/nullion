@@ -1,0 +1,85 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Deep Blue",
+   "verdict": "scope-out",
+   "why": "The 1997 IBM chess machine was an SP-based system that the press often called a supercomputer, and a sensible reading includes it. The scope treats it as special-purpose and leaves it out."
+  },
+  {
+   "guess": "ENIAC",
+   "verdict": "fair",
+   "why": "A 1945 general-purpose electronic computer, not a supercomputer; it is only a precursor."
+  },
+  {
+   "guess": "Cray",
+   "verdict": "fair",
+   "why": "This is the manufacturer, not a machine or model family. The prompt asks for a machine."
+  },
+  {
+   "guess": "IBM Watson",
+   "verdict": "fair",
+   "why": "Watson dates from 2011, after the cutoff, and is a software system."
+  },
+  {
+   "guess": "Blue Gene",
+   "verdict": "fair",
+   "why": "Blue Gene/L was delivered in 2004-05, after 2000, so the family is outside the cutoff."
+  },
+  {
+   "guess": "Deep Thought",
+   "verdict": "fair",
+   "why": "A custom-chip chess machine that is rarely called a supercomputer."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Expects famous machines such as Deep Blue, including special-purpose or AI showpieces. Sees clusters as not famous named machines."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to vector and MPP machines. Would object to Beowulf, Stone SouperComputer, Loki, Avalon, Berkeley NOW, IBM System/360 Model 91 and Teramac as not vector or MPP supercomputers."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Textbook lists such as CDC 6600, ILLIAC IV and Cray-1 fit the scope. Treats ENIAC as borderline, which the scope excludes."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes famous chess computers such as Deep Blue and Deep Thought and bare brand names like Cray. Unsure where the supercomputer cutoff falls."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "NEC SX-6",
+   "objection": "Delivered 2001-02, so it is after 2000. Four readings object, and this is a real scope violation in the bank."
+  },
+  {
+   "answer": "Beowulf",
+   "objection": "A commodity-PC cluster design, not a vector or MPP machine (systems engineer reading)."
+  },
+  {
+   "answer": "Stone SouperComputer",
+   "objection": "A hobbyist cluster of discarded office PCs, not a real vector or MPP system (systems engineer reading)."
+  },
+  {
+   "answer": "Loki",
+   "objection": "A Pentium Pro commodity cluster, not a vector or MPP machine (systems engineer reading)."
+  },
+  {
+   "answer": "Berkeley NOW",
+   "objection": "A network of workstations, not an MPP machine (systems engineer reading)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read it as famous machines including special-purpose ones such as Deep Blue, or as vector and MPP machines only, while the bank also holds commodity clusters and a post-2000 NEC SX-6.",
+ "reword": "Name a supercomputer model or cluster project from before 2000 (not a chess machine)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named machines, but they have to be assembled from wiki categories and historical lists. The TOP500 list covers only 1993 onward.",
+ "structure": "fine"
+}

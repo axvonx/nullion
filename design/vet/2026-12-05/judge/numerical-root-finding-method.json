@@ -1,0 +1,90 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "binary search",
+   "verdict": "fair",
+   "why": "Scope excludes it as a search for a sign change or a solution rather than a root-finding method; it is bisection's loose cousin but not a named root-finder, and a player who types it is loosely guessing."
+  },
+  {
+   "guess": "gradient descent",
+   "verdict": "fair",
+   "why": "Optimisation, not root finding; a loose widening that the prompt's 'root-finding' wording does not support."
+  },
+  {
+   "guess": "Babylonian method",
+   "verdict": "scope-out",
+   "why": "A sensible reading (square roots) includes it, and it is Newton's method on x^2 - a. The scope rules it out as a plain instance, so a player naming it will feel cheated."
+  },
+  {
+   "guess": "CORDIC",
+   "verdict": "fair",
+   "why": "Computes trig, hyperbolic and related functions by shift-and-add rotation; it is not an iterative root-finder for f(x)=0."
+  },
+  {
+   "guess": "quadratic formula",
+   "verdict": "fair",
+   "why": "Closed-form, not numerical or iterative; the prompt says 'numerical'."
+  },
+  {
+   "guess": "square root",
+   "verdict": "fair",
+   "why": "An operation, not a method."
+  },
+  {
+   "guess": "trial and error",
+   "verdict": "fair",
+   "why": "Not a named method."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of zero-finding of a function; objects to sequence/iteration accelerators, optimisation-flavoured methods and large linear algebra. Anderson acceleration, Aitken's delta-squared process, Powell's dogleg method and Newton–Krylov method fall outside that reading."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as solving f(x)=0, with a square-root slant. Objects to accelerators: Anderson acceleration and Aitken's delta-squared process are outside that reading."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as nonlinear f(x)=0 as taught in a course, mostly scalar. Aitken's delta-squared process, Anderson acceleration, quasi-Newton method and Powell's dogleg method fall outside that reading."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as a single-equation school-math root. Systems and optimisation-flavoured entries fall outside that reading: Newton's method for systems, Halley's method for systems, Newton–Krylov method, Anderson acceleration, Aitken's delta-squared process, Powell's dogleg method, quasi-Newton method, Broyden's method."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Anderson acceleration",
+   "objection": "Seen by every reader as a fixed-point speedup trick, not a root-finder (the 'root' membership is genuinely thin; it solves g(x)=x)."
+  },
+  {
+   "answer": "Aitken's delta-squared process",
+   "objection": "A sequence-acceleration technique, not a root-finder on its own; three of four readers object. Though the scope lists it explicitly."
+  },
+  {
+   "answer": "Powell's dogleg method",
+   "objection": "Read as trust-region optimisation rather than root finding."
+  },
+  {
+   "answer": "Newton–Krylov method",
+   "objection": "Read as large-scale linear algebra, not zero-finding."
+  },
+  {
+   "answer": "quasi-Newton method",
+   "objection": "A family mostly associated with optimisation, not a single named root-finding method."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players hear a single-equation school-math root (some think square roots), while the bank includes multidimensional systems, accelerators and optimisation-flavoured methods, and the Babylonian method is scoped out despite fitting a sensible square-root reading.",
+ "reword": "Name a numerical root-finding method (for solving f(x) = 0, or systems of equations)",
+ "sourcing": "curated",
+ "sourcing_why": "Methods are real and named, but must be assembled from Wikipedia's category, GSL and textbooks; no single registry defines them.",
+ "structure": "fine"
+}

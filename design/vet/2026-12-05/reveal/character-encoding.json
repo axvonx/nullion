@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Base64",
+     "why": "Binary-to-text encoding, not a character encoding."
+    },
+    {
+     "answer": "Base32",
+     "why": "Binary-to-text encoding, not a character encoding."
+    },
+    {
+     "answer": "Ascii85",
+     "why": "Binary-to-text encoding, not a text character encoding."
+    },
+    {
+     "answer": "yEnc",
+     "why": "Binary-to-text transfer encoding for Usenet, not a character encoding."
+    },
+    {
+     "answer": "quoted-printable",
+     "why": "MIME transfer encoding, not a character encoding."
+    },
+    {
+     "answer": "percent-encoding",
+     "why": "URL escaping scheme, not a character encoding."
+    },
+    {
+     "answer": "Xxencoding",
+     "why": "Old binary-to-text uuencode variant, not a character encoding."
+    },
+    {
+     "answer": "Baudot code",
+     "why": "Teleprinter code, not something used for the web."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Base64",
+     "why": "Binary-to-text encoding, not a mapping of characters to bit patterns."
+    },
+    {
+     "answer": "Ascii85",
+     "why": "Binary-to-text encoding, not a character encoding."
+    },
+    {
+     "answer": "yEnc",
+     "why": "Binary-to-text transfer encoding, not a character encoding."
+    },
+    {
+     "answer": "percent-encoding",
+     "why": "URL escaping, not a character-to-byte mapping."
+    },
+    {
+     "answer": "Universal Coded Character Set",
+     "why": "A character set, not an encoding of bytes."
+    },
+    {
+     "answer": "Chinese telegraph code",
+     "why": "Maps characters to numeric codes for telegraphy, not a byte or bit-pattern encoding."
+    },
+    {
+     "answer": "Braille ASCII",
+     "why": "Maps ASCII to braille dot patterns, not a computer encoding."
+    },
+    {
+     "answer": "Standard Compression Scheme for Unicode",
+     "why": "A compression scheme, not a plain character encoding."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Base64",
+     "why": "Binary-to-text encoding, not a standard mapping characters to numeric codes."
+    },
+    {
+     "answer": "Base32",
+     "why": "Binary-to-text encoding, not a character encoding."
+    },
+    {
+     "answer": "yEnc",
+     "why": "Binary-to-text transfer encoding, not a character encoding."
+    },
+    {
+     "answer": "quoted-printable",
+     "why": "MIME transfer encoding, not a character encoding."
+    },
+    {
+     "answer": "Standard Compression Scheme for Unicode",
+     "why": "A compression scheme, not a character-to-code mapping."
+    },
+    {
+     "answer": "Binary Ordered Compression for Unicode",
+     "why": "A compression scheme, not a character encoding."
+    },
+    {
+     "answer": "ISO 11548-1",
+     "why": "A braille standard, not a character-to-code mapping like ASCII."
+    },
+    {
+     "answer": "BRF",
+     "why": "Braille ready format for embossers, not a standard character encoding."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Amstrad CP/M Plus character set",
+     "why": "Obscure retro-computer set that doesn't look like something from file settings."
+    },
+    {
+     "answer": "Wabun code",
+     "why": "Japanese Morse code, not something used for computer letters."
+    },
+    {
+     "answer": "Chinese telegraph code",
+     "why": "Telegraph code, not a computer text format."
+    },
+    {
+     "answer": "Baudot code",
+     "why": "Old teleprinter code, not something they've seen in file settings."
+    },
+    {
+     "answer": "Mac OS Ogham",
+     "why": "Ancient-script Mac variant, not something from garbled text or file settings."
+    },
+    {
+     "answer": "DEC Special Graphics",
+     "why": "Terminal line-drawing set, not a letter encoding."
+    },
+    {
+     "answer": "ISO 10367 Box",
+     "why": "Box-drawing set, not a letter encoding."
+    },
+    {
+     "answer": "MouseText",
+     "why": "Apple II graphics symbols, not letter encoding."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

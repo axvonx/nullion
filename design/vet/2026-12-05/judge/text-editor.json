@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "sed",
+   "verdict": "fair",
+   "why": "sed is a stream editor, not a text editor in the interactive/file-editing sense; scope and Accepts line do not list it, and most readings would not count it as a text editor."
+  },
+  {
+   "guess": "word",
+   "verdict": "scope-out",
+   "why": "Microsoft Word is a word processor; a casual player reading 'text editor' loosely may type it, and the scope explicitly excludes word processors, so some players will feel cheated though the exclusion is defensible."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Leans to popular code editors; would object to non-code or niche tools in the bank such as Xerlin, Aewan, Source Program Maintenance Online II, Univac Text Editor."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds a Unix terminal-tradition sense; would object to GUI, non-Unix editors such as Notepad, Notepad++, VS Code, Atom, TextEdit, MS-DOS Editor, SimpleText, Brackets."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Plain-text editors only, no IDE-like tools; would object to VS Code, Light Table, Panic Nova, CPEditor, Xerlin, Aewan."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Simple GUI apps for writing text; would object to TECO, ed, SciTECO, SlickEdit, Xerlin, Aewan, CPEditor, Source Program Maintenance Online II."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Xerlin",
+   "objection": "XML tree editor, structured-data rather than plain text (raised by developer, CS student, and hobbyist readings)."
+  },
+  {
+   "answer": "Aewan",
+   "objection": "ASCII art editor, not a text editor in the writing or coding sense (developer, CS student, hobbyist)."
+  },
+  {
+   "answer": "CPEditor",
+   "objection": "Competitive-programming IDE-like tool, not a plain text editor (developer, CS student, hobbyist)."
+  },
+  {
+   "answer": "Notepad",
+   "objection": "Windows GUI editor, outside the Unix terminal tradition (systems engineer reading)."
+  },
+  {
+   "answer": "Light Table",
+   "objection": "IDE-style tool, not a plain text editor (CS student reading)."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Readers hold narrower senses (Unix terminal, code-only, simple apps), so some bank entries surprise them, but the objections are mild and mostly about field or obscurity, and the only real rejections (sed, Word) are reasonable.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Text editors are real named programs, but membership must be assembled from wiki categories, port trees and package listings; the boundary with IDEs and note apps takes judgement.",
+ "structure": "fine"
+}

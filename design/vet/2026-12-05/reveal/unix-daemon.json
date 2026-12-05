@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "ksoftirqd",
+     "why": "Kernel thread, not a server daemon like nginx or cron."
+    },
+    {
+     "answer": "kswapd",
+     "why": "Kernel thread for memory swapping, not a service I run."
+    },
+    {
+     "answer": "ktimers",
+     "why": "Kernel thread, not a background service."
+    },
+    {
+     "answer": "WindowServer",
+     "why": "macOS GUI compositor, not a server daemon."
+    },
+    {
+     "answer": "ReportMemoryException",
+     "why": "A macOS crash-reporting helper, not a service daemon."
+    },
+    {
+     "answer": "krfcommd",
+     "why": "Kernel Bluetooth thread, not a server service."
+    },
+    {
+     "answer": "mdworker",
+     "why": "macOS Spotlight worker process, not a server daemon."
+    },
+    {
+     "answer": "runit",
+     "why": "A process supervisor or init scheme, not a typical daemon."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "ksoftirqd",
+     "why": "Kernel thread, not a userspace daemon."
+    },
+    {
+     "answer": "kswapd",
+     "why": "Kernel thread, not a userspace daemon."
+    },
+    {
+     "answer": "ktimers",
+     "why": "Kernel thread (not a daemon process)."
+    },
+    {
+     "answer": "krfcommd",
+     "why": "Kernel thread, not a daemon."
+    },
+    {
+     "answer": "ksmbd-durable-scavenger",
+     "why": "Kernel thread in ksmbd, not a userspace daemon."
+    },
+    {
+     "answer": "ReportMemoryException",
+     "why": "Not a d-suffixed daemon, a macOS crash helper."
+    },
+    {
+     "answer": "Orthanc",
+     "why": "A DICOM medical imaging server application, not a system daemon."
+    },
+    {
+     "answer": "X Font Server",
+     "why": "Legacy X application, not a conventional d-style daemon name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "ksoftirqd",
+     "why": "Kernel thread, not a user-space daemon detached from a terminal."
+    },
+    {
+     "answer": "kswapd",
+     "why": "Kernel thread, not a daemon in the textbook sense."
+    },
+    {
+     "answer": "ktimers",
+     "why": "Kernel thread, not a daemon."
+    },
+    {
+     "answer": "krfcommd",
+     "why": "Kernel thread, not a daemon."
+    },
+    {
+     "answer": "WindowServer",
+     "why": "No d suffix, and a GUI service rather than a classic daemon."
+    },
+    {
+     "answer": "ReportMemoryException",
+     "why": "No d suffix, not a classic daemon."
+    },
+    {
+     "answer": "InternetSharing",
+     "why": "No d suffix, a macOS service rather than a classic daemon."
+    },
+    {
+     "answer": "runit",
+     "why": "A supervision suite, not a classic daemon."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "ksoftirqd",
+     "why": "Kernel internals thread, not a service I'd see or run."
+    },
+    {
+     "answer": "kswapd",
+     "why": "Kernel thread, not a service."
+    },
+    {
+     "answer": "ktimers",
+     "why": "Kernel thread, not a service."
+    },
+    {
+     "answer": "krfcommd",
+     "why": "Kernel thread, not a service."
+    },
+    {
+     "answer": "ksmbd-durable-scavenger",
+     "why": "Kernel internals thread, not a service."
+    },
+    {
+     "answer": "runit",
+     "why": "Init supervision tool, not a service itself."
+    },
+    {
+     "answer": "ReportMemoryException",
+     "why": "Seems like an error-reporting helper rather than a service."
+    },
+    {
+     "answer": "swaync",
+     "why": "A desktop notification center app, not a background service."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

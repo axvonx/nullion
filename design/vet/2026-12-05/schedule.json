@@ -1,0 +1,340 @@
+{
+ "days": 70,
+ "first": "2026-11-26",
+ "last": "2027-02-03",
+ "clusters": {
+  "AI and machine learning": {
+   "size": 7,
+   "same_day": 0,
+   "within_1": 2,
+   "within_3": 7,
+   "appearances": 15,
+   "same_day_examples": []
+  },
+  "Chips and microarchitecture": {
+   "size": 7,
+   "same_day": 3,
+   "within_1": 1,
+   "within_3": 6,
+   "appearances": 12,
+   "same_day_examples": [
+    "2026-12-08: arm-core, intel-microarchitecture",
+    "2027-01-19: cpu-socket, gpu-microarchitecture",
+    "2027-01-21: arm-core, intel-microarchitecture"
+   ]
+  },
+  "Classic algorithms and data structures": {
+   "size": 7,
+   "same_day": 3,
+   "within_1": 3,
+   "within_3": 7,
+   "appearances": 14,
+   "same_day_examples": [
+    "2026-11-26: data-structure, sorting-algorithm",
+    "2026-12-12: dynamic-programming-problem, string-matching-algorithm",
+    "2026-12-30: data-structure, computational-geometry-algorithm"
+   ]
+  },
+  "Community, events and licensing": {
+   "size": 3,
+   "same_day": 0,
+   "within_1": 1,
+   "within_3": 1,
+   "appearances": 7,
+   "same_day_examples": []
+  },
+  "Compilers and runtimes": {
+   "size": 6,
+   "same_day": 0,
+   "within_1": 0,
+   "within_3": 4,
+   "appearances": 12,
+   "same_day_examples": []
+  },
+  "Concurrency and distributed systems": {
+   "size": 6,
+   "same_day": 0,
+   "within_1": 1,
+   "within_3": 5,
+   "appearances": 15,
+   "same_day_examples": []
+  },
+  "Cryptographic primitives": {
+   "size": 10,
+   "same_day": 2,
+   "within_1": 11,
+   "within_3": 14,
+   "appearances": 19,
+   "same_day_examples": [
+    "2026-11-29: block-cipher, post-quantum-signature-scheme, non-cryptographic-hash-function",
+    "2027-01-14: historical-cipher, pseudorandom-number-generator"
+   ]
+  },
+  "Data formats and encodings": {
+   "size": 7,
+   "same_day": 1,
+   "within_1": 2,
+   "within_3": 6,
+   "appearances": 14,
+   "same_day_examples": [
+    "2027-02-03: video-codec, lossless-compression-algorithm"
+   ]
+  },
+  "Databases and data systems": {
+   "size": 7,
+   "same_day": 3,
+   "within_1": 0,
+   "within_3": 6,
+   "appearances": 13,
+   "same_day_examples": [
+    "2026-12-20: stream-processing-system, column-encoding-scheme",
+    "2026-12-31: database, time-series-database",
+    "2027-01-20: orm, stream-processing-system"
+   ]
+  },
+  "Debugging, analysis and testing tools": {
+   "size": 5,
+   "same_day": 0,
+   "within_1": 1,
+   "within_3": 4,
+   "appearances": 11,
+   "same_day_examples": []
+  },
+  "Desktop and media software": {
+   "size": 6,
+   "same_day": 5,
+   "within_1": 0,
+   "within_3": 2,
+   "appearances": 9,
+   "same_day_examples": [
+    "2026-12-06: assistive-technology, cad-software",
+    "2026-12-13: typeface, spreadsheet-function",
+    "2027-01-04: assistive-technology, cad-software"
+   ]
+  },
+  "Editors and build tooling": {
+   "size": 7,
+   "same_day": 2,
+   "within_1": 3,
+   "within_3": 5,
+   "appearances": 11,
+   "same_day_examples": [
+    "2026-12-16: ide, ci-service",
+    "2027-01-11: ide, ci-service, package-manager"
+   ]
+  },
+  "Famous failures": {
+   "size": 3,
+   "same_day": 0,
+   "within_1": 0,
+   "within_3": 0,
+   "appearances": 6,
+   "same_day_examples": []
+  },
+  "Game development": {
+   "size": 4,
+   "same_day": 0,
+   "within_1": 0,
+   "within_3": 1,
+   "appearances": 8,
+   "same_day_examples": []
+  },
+  "Gaming and consumer gadgets": {
+   "size": 5,
+   "same_day": 0,
+   "within_1": 3,
+   "within_3": 6,
+   "appearances": 12,
+   "same_day_examples": []
+  },
+  "Graphics and imaging": {
+   "size": 7,
+   "same_day": 1,
+   "within_1": 4,
+   "within_3": 7,
+   "appearances": 18,
+   "same_day_examples": [
+    "2026-12-03: shading-technique, 3d-model-file-format"
+   ]
+  },
+  "Instruction sets": {
+   "size": 5,
+   "same_day": 1,
+   "within_1": 1,
+   "within_3": 5,
+   "appearances": 9,
+   "same_day_examples": [
+    "2027-01-13: x86-instruction, riscv-extension"
+   ]
+  },
+  "Internet services": {
+   "size": 8,
+   "same_day": 0,
+   "within_1": 3,
+   "within_3": 8,
+   "appearances": 16,
+   "same_day_examples": []
+  },
+  "Libraries and web frameworks": {
+   "size": 12,
+   "same_day": 3,
+   "within_1": 6,
+   "within_3": 16,
+   "appearances": 23,
+   "same_day_examples": [
+    "2026-12-15: cms, dependency-injection-framework",
+    "2027-01-08: cms, logging-library",
+    "2027-01-21: css-framework, static-site-generator"
+   ]
+  },
+  "Linux kernel internals and ABI": {
+   "size": 13,
+   "same_day": 3,
+   "within_1": 9,
+   "within_3": 16,
+   "appearances": 24,
+   "same_day_examples": [
+    "2026-11-30: linux-device-node, linux-system-call",
+    "2027-01-02: linux-capability, linux-sysctl-key",
+    "2027-01-04: linux-system-call, linux-errno"
+   ]
+  },
+  "Networking and the internet stack": {
+   "size": 8,
+   "same_day": 2,
+   "within_1": 5,
+   "within_3": 8,
+   "appearances": 17,
+   "same_day_examples": [
+    "2026-12-01: network-protocol, dns-record-type",
+    "2027-01-30: top-level-domain, http-status-code"
+   ]
+  },
+  "Numerical methods": {
+   "size": 7,
+   "same_day": 1,
+   "within_1": 0,
+   "within_3": 8,
+   "appearances": 12,
+   "same_day_examples": [
+    "2027-01-17: numerical-quadrature-rule, mcmc-sampling-algorithm"
+   ]
+  },
+  "Operating systems and platform": {
+   "size": 7,
+   "same_day": 0,
+   "within_1": 2,
+   "within_3": 5,
+   "appearances": 17,
+   "same_day_examples": []
+  },
+  "Ops and infrastructure": {
+   "size": 3,
+   "same_day": 0,
+   "within_1": 0,
+   "within_3": 1,
+   "appearances": 7,
+   "same_day_examples": []
+  },
+  "PC hardware and peripherals": {
+   "size": 6,
+   "same_day": 1,
+   "within_1": 3,
+   "within_3": 4,
+   "appearances": 11,
+   "same_day_examples": [
+    "2026-12-31: removable-storage, memory-technology"
+   ]
+  },
+  "People in computing": {
+   "size": 7,
+   "same_day": 3,
+   "within_1": 5,
+   "within_3": 8,
+   "appearances": 13,
+   "same_day_examples": [
+    "2026-12-11: language-designer, hispanic-latino-computing-pioneer",
+    "2026-12-12: black-computing-pioneer, aapi-computing-pioneer",
+    "2027-02-01: lgbtq-person-in-computing, black-computing-pioneer"
+   ]
+  },
+  "Programming languages": {
+   "size": 6,
+   "same_day": 0,
+   "within_1": 1,
+   "within_3": 7,
+   "appearances": 14,
+   "same_day_examples": []
+  },
+  "Security attacks and defence": {
+   "size": 10,
+   "same_day": 2,
+   "within_1": 7,
+   "within_3": 11,
+   "appearances": 19,
+   "same_day_examples": [
+    "2026-12-16: copy-protection, sigint-codename",
+    "2027-01-26: copy-protection, disassembler"
+   ]
+  },
+  "Software design and quality": {
+   "size": 8,
+   "same_day": 1,
+   "within_1": 4,
+   "within_3": 7,
+   "appearances": 16,
+   "same_day_examples": [
+    "2026-12-27: design-principle, code-smell"
+   ]
+  },
+  "Systems resource algorithms": {
+   "size": 4,
+   "same_day": 1,
+   "within_1": 0,
+   "within_3": 1,
+   "appearances": 8,
+   "same_day_examples": [
+    "2026-11-27: garbage-collection-algorithm, memory-allocator"
+   ]
+  },
+  "Theory and discrete math": {
+   "size": 5,
+   "same_day": 1,
+   "within_1": 2,
+   "within_3": 2,
+   "appearances": 10,
+   "same_day_examples": [
+    "2026-12-25: computational-model, quantum-algorithm"
+   ]
+  },
+  "Unix userland and desktop": {
+   "size": 7,
+   "same_day": 1,
+   "within_1": 2,
+   "within_3": 6,
+   "appearances": 16,
+   "same_day_examples": [
+    "2027-02-03: unix-command, window-manager"
+   ]
+  },
+  "Version control and collaboration": {
+   "size": 4,
+   "same_day": 0,
+   "within_1": 1,
+   "within_3": 1,
+   "appearances": 10,
+   "same_day_examples": []
+  },
+  "Vintage computers and companies": {
+   "size": 5,
+   "same_day": 2,
+   "within_1": 2,
+   "within_3": 3,
+   "appearances": 7,
+   "same_day_examples": [
+    "2026-12-26: apple-macintosh-model, defunct-computer-company",
+    "2027-01-18: supercomputer-pre-2000, dec-computer"
+   ]
+  }
+ }
+}

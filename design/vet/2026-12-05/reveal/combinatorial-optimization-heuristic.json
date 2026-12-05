@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "quantum annealing",
+     "why": "That's quantum hardware/physics, not a heuristic I'd name."
+    },
+    {
+     "answer": "GSAT",
+     "why": "It's a SAT solver, not a routing or scheduling heuristic."
+    },
+    {
+     "answer": "WalkSAT",
+     "why": "It's a SAT solver, not a routing or scheduling heuristic."
+    },
+    {
+     "answer": "min-conflicts heuristic",
+     "why": "It's a constraint satisfaction method, not what I'd call combinatorial optimization."
+    },
+    {
+     "answer": "NSGA-III",
+     "why": "It's a multi-objective evolutionary algorithm, a niche variant rather than a heuristic I'd name."
+    },
+    {
+     "answer": "cross-entropy method",
+     "why": "It's a statistics and rare-event sampling method, not obviously a combinatorial heuristic."
+    },
+    {
+     "answer": "consensus based optimization",
+     "why": "It's a continuous multi-agent optimizer, not combinatorial."
+    },
+    {
+     "answer": "Luus-Jaakola",
+     "why": "It's a continuous-variable direct search, not combinatorial."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "rider optimization algorithm",
+     "why": "It's a nature-inspired metaphor method, not a practical placement or routing technique."
+    },
+    {
+     "answer": "brain storm optimization algorithm",
+     "why": "It's a metaphor-based swarm method with no practical EDA use."
+    },
+    {
+     "answer": "social cognitive optimization",
+     "why": "It's a metaphor-based method that isn't practical for layout."
+    },
+    {
+     "answer": "imperialist competitive algorithm",
+     "why": "It's a metaphor-based method, not a practical layout heuristic."
+    },
+    {
+     "answer": "firefly algorithm",
+     "why": "It's a metaphor-based, continuous-leaning swarm method."
+    },
+    {
+     "answer": "consensus based optimization",
+     "why": "It's a continuous optimizer, not combinatorial."
+    },
+    {
+     "answer": "Luus-Jaakola",
+     "why": "It's a continuous direct search, not combinatorial."
+    },
+    {
+     "answer": "random search",
+     "why": "It's not a real heuristic, just a baseline."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "consensus based optimization",
+     "why": "It's a continuous global optimizer, not combinatorial."
+    },
+    {
+     "answer": "Luus-Jaakola",
+     "why": "It's a continuous-domain direct search, not combinatorial."
+    },
+    {
+     "answer": "steepest descent",
+     "why": "It's a continuous gradient method, not a combinatorial heuristic."
+    },
+    {
+     "answer": "cross-entropy method",
+     "why": "It's mainly a sampling and continuous optimization method, a stretch for combinatorial."
+    },
+    {
+     "answer": "random search",
+     "why": "It's a trivial baseline, not a named heuristic."
+    },
+    {
+     "answer": "GSAT",
+     "why": "It's a SAT local search, not a classic NP-hard optimization heuristic."
+    },
+    {
+     "answer": "hyper-heuristic",
+     "why": "It's a heuristic selection framework, not a heuristic itself."
+    },
+    {
+     "answer": "SMPSO",
+     "why": "It's a continuous multi-objective particle swarm optimizer."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Fiduccia-Mattheyses",
+     "why": "It's circuit partitioning, not a puzzle or TSP trick."
+    },
+    {
+     "answer": "quantum annealing",
+     "why": "It's quantum hardware, not a puzzle-solving trick."
+    },
+    {
+     "answer": "GSAT",
+     "why": "It's a logic-formula solver, not a puzzle-style optimization trick."
+    },
+    {
+     "answer": "WalkSAT",
+     "why": "It's a logic-formula solver, not a puzzle-style optimization trick."
+    },
+    {
+     "answer": "largest differencing method",
+     "why": "It's a number partitioning method, not a TSP-like puzzle."
+    },
+    {
+     "answer": "modified due-date scheduling heuristic",
+     "why": "It's a factory scheduling rule, not a clever puzzle algorithm."
+    },
+    {
+     "answer": "min-conflicts heuristic",
+     "why": "It's a constraint-solving technique I wouldn't call optimization."
+    },
+    {
+     "answer": "IBEA",
+     "why": "It's an obscure multi-objective evolutionary algorithm that doesn't feel like a trick for puzzles."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

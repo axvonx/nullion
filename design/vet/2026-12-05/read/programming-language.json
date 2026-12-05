@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a programming language",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any general-purpose programming language they use or hear about daily, so they think of mainstream app and web languages and would likely treat markup like HTML as borderline but might still type it.",
+   "answers": [
+    "javascript",
+    "python",
+    "typescript",
+    "java",
+    "c#",
+    "go"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Any programming language, with a natural lean toward low-level and systems languages, and they would also accept hardware description languages as a stretch.",
+   "answers": [
+    "c",
+    "c++",
+    "rust",
+    "assembly",
+    "python",
+    "verilog"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Any well-known programming language including classic and teaching languages, with a wide view that includes historical and paradigm-defining ones.",
+   "answers": [
+    "python",
+    "java",
+    "c",
+    "c++",
+    "haskell",
+    "lisp"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Any language they have heard of from games, modding, scripting or tinkering, so they widen it to scripting and markup-ish languages and narrow to the few names they recognise.",
+   "answers": [
+    "python",
+    "java",
+    "c++",
+    "lua",
+    "html",
+    "javascript"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only general-purpose, Turing-complete languages, excluding markup and query languages such as HTML, CSS and SQL",
+  "Wider field including markup, query, config and shell languages (HTML, CSS, SQL, Bash, JSON, YAML)",
+  "Only currently popular or in-use languages, excluding historical ones like COBOL, Fortran, BASIC, Pascal",
+  "Only languages they personally know how to write",
+  "Esoteric or fun languages (Brainfuck, Scratch, Malbolge) as a playful reading",
+  "Visual or block languages like Scratch counted as programming languages",
+  "Hardware description languages (Verilog, VHDL) counted as programming languages",
+  "Wider reading of 'language' as any computer language, including machine code or assembly instruction sets"
+ ]
+}

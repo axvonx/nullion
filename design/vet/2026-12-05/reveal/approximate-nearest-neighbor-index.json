@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "KD-tree",
+     "why": "That's a textbook exact-search data structure, not a vector database or product."
+    },
+    {
+     "answer": "ball tree",
+     "why": "Generic data structure, not a vector DB or search library from AI/RAG stacks."
+    },
+    {
+     "answer": "LSH",
+     "why": "A technique, not a product I'd deploy."
+    },
+    {
+     "answer": "product quantization",
+     "why": "A compression method, not a database or library."
+    },
+    {
+     "answer": "spectral hashing",
+     "why": "An academic method, not a vector DB or library."
+    },
+    {
+     "answer": "iterative quantization",
+     "why": "A research technique, not a product."
+    },
+    {
+     "answer": "random projection trees",
+     "why": "An abstract algorithm, not a database or library."
+    },
+    {
+     "answer": "anisotropic quantization",
+     "why": "A quantization technique, not a database or library."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "KD-tree",
+     "why": "Exact-search structure, not an approximate index."
+    },
+    {
+     "answer": "ball tree",
+     "why": "Exact-search tree, not ANN."
+    },
+    {
+     "answer": "vp-tree",
+     "why": "Exact metric tree, not an ANN algorithm."
+    },
+    {
+     "answer": "SimHash",
+     "why": "Near-duplicate fingerprinting hash, not an ANN index."
+    },
+    {
+     "answer": "product quantization",
+     "why": "Compression codec, not an index by itself."
+    },
+    {
+     "answer": "OPQ",
+     "why": "Rotation for quantization, not an index."
+    },
+    {
+     "answer": "iterative quantization",
+     "why": "Binary code learning, not an index."
+    },
+    {
+     "answer": "balanced box-decomposition tree",
+     "why": "Not a well-known ANN library or algorithm in practice."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "product quantization",
+     "why": "Vector compression, not an index structure."
+    },
+    {
+     "answer": "OPQ",
+     "why": "A quantization rotation, not an index."
+    },
+    {
+     "answer": "additive quantization",
+     "why": "Compression scheme, not an index."
+    },
+    {
+     "answer": "composite quantization",
+     "why": "Compression scheme, not an index."
+    },
+    {
+     "answer": "anisotropic quantization",
+     "why": "Loss function for quantization, not an index."
+    },
+    {
+     "answer": "iterative quantization",
+     "why": "Binary code learning, not an index."
+    },
+    {
+     "answer": "locally-adaptive vector quantization",
+     "why": "Compression method, not an index."
+    },
+    {
+     "answer": "SimHash",
+     "why": "Fingerprint hash, not an ANN index."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "spectral hashing",
+     "why": "Sounds like a math concept, not a tool I've seen."
+    },
+    {
+     "answer": "iterative quantization",
+     "why": "Sounds like an abstract technique, not a named tool."
+    },
+    {
+     "answer": "anisotropic quantization",
+     "why": "A technical term, not a named product."
+    },
+    {
+     "answer": "composite quantization",
+     "why": "A generic technical term, not a tool name."
+    },
+    {
+     "answer": "random projection trees",
+     "why": "Descriptive phrase, not a named tool."
+    },
+    {
+     "answer": "hierarchical k-means tree",
+     "why": "Generic description, not a named tool."
+    },
+    {
+     "answer": "balanced box-decomposition tree",
+     "why": "Generic description, not a named tool."
+    },
+    {
+     "answer": "locally-adaptive vector quantization",
+     "why": "A long descriptive phrase, not a name I'd recognize."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

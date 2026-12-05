@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a software metric",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "A measure used to assess code or a software project, likely engineering metrics like code quality, performance or delivery, though they might also think of app/product metrics such as latency or uptime.",
+   "answers": [
+    "code coverage",
+    "cyclomatic complexity",
+    "lines of code",
+    "latency",
+    "test coverage",
+    "technical debt"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "A quantitative measure of a software system's runtime behavior or code, narrowed toward performance numbers like throughput and memory use, but also covering the classic code metrics.",
+   "answers": [
+    "latency",
+    "throughput",
+    "cyclomatic complexity",
+    "lines of code",
+    "memory usage",
+    "cpu utilization"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A formal software engineering metric from a textbook, such as complexity, size or cohesion measures used to quantify code or process.",
+   "answers": [
+    "cyclomatic complexity",
+    "lines of code",
+    "function points",
+    "halstead complexity",
+    "coupling",
+    "cohesion"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A number that measures how well software or a game runs, widening it to performance stats like FPS and ping since code-quality metrics are unfamiliar.",
+   "answers": [
+    "fps",
+    "latency",
+    "ping",
+    "frame time",
+    "benchmark score",
+    "cpu usage"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Software performance metrics at runtime (latency, throughput, FPS, CPU usage), not code metrics",
+  "Code quality or static analysis metrics only (complexity, coverage, maintainability index, code smells)",
+  "Software project and process metrics (velocity, burndown, cycle time, defect density, DORA metrics, MTTR)",
+  "Product and business metrics for software (DAU, MAU, churn, retention, conversion rate, NPS)",
+  "Operations and reliability metrics (uptime, SLA, error rate, MTBF, MTTR, the four golden signals)",
+  "Metrics as a monitoring data type (Prometheus counter, gauge, histogram), where metric means a time series",
+  "Software size and estimation measures (lines of code, function points, story points)",
+  "Metric as a metrics tool or product (Prometheus, Datadog, Grafana) rather than a measure itself",
+  "Software-specific benchmarks such as Geekbench or 3DMark scores"
+ ]
+}

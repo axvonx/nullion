@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "4X Movie",
+     "why": "Obscure game-cutscene format, not something you'd pick for web streaming or playback."
+    },
+    {
+     "answer": "Fraps",
+     "why": "A screen-recording tool whose codec is a niche capture format, not a web delivery codec."
+    },
+    {
+     "answer": "GoToMeeting codec",
+     "why": "Proprietary screen-sharing codec for one product, not a codec you choose when encoding."
+    },
+    {
+     "answer": "MDEC",
+     "why": "PlayStation hardware decoder format, irrelevant to browsers and apps."
+    },
+    {
+     "answer": "Alias PIX",
+     "why": "An image format, not a streaming or playback codec."
+    },
+    {
+     "answer": "BRender Pixel",
+     "why": "A pixel format, not a video codec."
+    },
+    {
+     "answer": "012v",
+     "why": "An uncompressed pixel layout, not a compression codec for the web."
+    },
+    {
+     "answer": "CRI Video",
+     "why": "Middleware for game cutscenes, not a web delivery codec."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Alias PIX",
+     "why": "An image format, not a video compression standard."
+    },
+    {
+     "answer": "BRender Pixel",
+     "why": "A pixel format, not a video codec."
+    },
+    {
+     "answer": "012v",
+     "why": "A raw pixel format (4:2:2 10-bit), not a compression codec."
+    },
+    {
+     "answer": "GoToMeeting codec",
+     "why": "A proprietary application codec, not a standard or hardware-decoded format."
+    },
+    {
+     "answer": "Fraps",
+     "why": "A capture tool's codec, not a standard from a standards body."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Fraps",
+     "why": "Software-specific capture codec, not in the MPEG/ITU lineage."
+    },
+    {
+     "answer": "Xvid",
+     "why": "An implementation of MPEG-4 Part 2, not a standard itself."
+    },
+    {
+     "answer": "DivX",
+     "why": "A commercial implementation of MPEG-4 Part 2, not a standard."
+    },
+    {
+     "answer": "GoToMeeting codec",
+     "why": "A proprietary product codec, not a standard."
+    },
+    {
+     "answer": "Bink Video",
+     "why": "A proprietary game codec, not from MPEG/ITU."
+    },
+    {
+     "answer": "EA MAD",
+     "why": "A game-company format, not from MPEG/ITU."
+    },
+    {
+     "answer": "Alias PIX",
+     "why": "An image format, not a video compression standard."
+    },
+    {
+     "answer": "BRender Pixel",
+     "why": "A pixel format, not a video compression standard."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Alias PIX",
+     "why": "An image format I'd never see as a video codec."
+    },
+    {
+     "answer": "BRender Pixel",
+     "why": "A pixel format, not a video codec I'd encounter."
+    },
+    {
+     "answer": "012v",
+     "why": "A raw pixel format, not something I'd see when ripping or recording."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

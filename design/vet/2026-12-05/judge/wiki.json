@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "archwiki",
+   "verdict": "bank-gap",
+   "why": "ArchWiki is a famous, self-hosted wiki in its own right, in the same class as the banked Memory Alpha, Wookieepedia and Lostpedia. The accepts line's single-topic exclusion makes it feel arbitrary."
+  },
+  {
+   "guess": "minecraft wiki",
+   "verdict": "scope-out",
+   "why": "It is a single-game wiki, which the scope excludes as a one-off instance. The game is hugely popular and the bank accepts Wookieepedia and Memory Alpha, so players will feel cheated."
+  },
+  {
+   "guess": "wowhead",
+   "verdict": "fair",
+   "why": "Wowhead is a game database and guide site with user comments. It is not a wiki."
+  },
+  {
+   "guess": "runescape wiki",
+   "verdict": "scope-out",
+   "why": "It is a single-game fan wiki that the scope excludes as a one-off instance. It is a sensible answer to 'Name a wiki', and the bank takes similar fandom wikis."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "They read it as any wiki site or software, which is the scope. Their only reveal objections are to borderline note and VCS tools."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "They read it as wiki engines and technical documentation wikis only. They would object to Wikipedia, Fandom, Conservapedia, Lurkmore, Sogou Baike, Notion, Obsidian and Roam Research, which fall outside that reading."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "They read it as open-edit wikis in Cunningham's sense. They would object to Notion, Obsidian, Roam Research, Baidu Baike, Sogou Baike, Baike.com, Fossil and Everything2."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "They read it as wiki websites for reference, including fan wikis, and not software. They would object to MediaWiki, DokuWiki, Wiki.js, TiddlyWiki, Confluence, Notion, Obsidian and Roam Research."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Wikipedia",
+   "objection": "Systems engineer: a general knowledge site, not wiki software for technical docs."
+  },
+  {
+   "answer": "Conservapedia",
+   "objection": "Systems engineer: a political general-knowledge site, not a technical wiki."
+  },
+  {
+   "answer": "MediaWiki",
+   "objection": "Gamer: wiki software, not a website they would read for reference."
+  },
+  {
+   "answer": "Confluence",
+   "objection": "Gamer: a corporate software product, not a reference site."
+  },
+  {
+   "answer": "Notion",
+   "objection": "Raised by all four readers: a notes/workspace app, not a wiki."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt does not say whether it means wiki software, wiki sites or hosts, so readers split three ways. Famous single-topic wikis such as Minecraft Wiki and ArchWiki are turned away while Wookieepedia and Memory Alpha are accepted, and note apps like Notion bother every reader.",
+ "reword": "Name a wiki (software, host or famous site, e.g. MediaWiki, Fandom, Wikipedia)",
+ "sourcing": "open-ended",
+ "sourcing_why": "Membership is a judgement call: thousands of topic wikis, plus borderline note apps and encyclopedias that may or may not count as wikis.",
+ "structure": "fine"
+}

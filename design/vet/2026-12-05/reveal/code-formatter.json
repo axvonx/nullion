@@ -1,0 +1,117 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "jq",
+     "why": "jq is a JSON processor; it is not a code formatter, even if it can pretty-print JSON."
+    },
+    {
+     "answer": "Spotless",
+     "why": "It is a build-plugin wrapper that runs other formatters, not a formatter itself."
+    },
+    {
+     "answer": "treefmt",
+     "why": "It is a multi-formatter runner, not a formatter itself."
+    },
+    {
+     "answer": "Eclipse code formatter",
+     "why": "It is an IDE feature rather than a standalone tool."
+    },
+    {
+     "answer": "sqlfluff",
+     "why": "It is mainly a SQL linter; I would not count it as a code formatter."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "jq",
+     "why": "It is a JSON query and processing tool, not a source code formatter."
+    },
+    {
+     "answer": "treefmt",
+     "why": "It only dispatches to other formatters and does not format anything itself."
+    },
+    {
+     "answer": "Spotless",
+     "why": "It is a build-tool plugin that wraps formatters, not a formatter."
+    },
+    {
+     "answer": "bibtex-tidy",
+     "why": "It tidies BibTeX bibliography files, which are not source code."
+    },
+    {
+     "answer": "openapi-format",
+     "why": "It reorders OpenAPI spec files, which are data and not code."
+    },
+    {
+     "answer": "pyproject-fmt",
+     "why": "It formats one specific Python packaging config file, not code."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "jq",
+     "why": "It is a JSON query language and processor, not a pretty-printer for source code."
+    },
+    {
+     "answer": "treefmt",
+     "why": "It is a wrapper that runs formatters, not a pretty-printer itself."
+    },
+    {
+     "answer": "Spotless",
+     "why": "It is a build plugin that applies other formatters, not a formatter."
+    },
+    {
+     "answer": "Eclipse code formatter",
+     "why": "It is a feature inside an IDE, not a standalone tool."
+    },
+    {
+     "answer": "sqlfluff",
+     "why": "It is primarily a linter, not a pretty-printer."
+    },
+    {
+     "answer": "bibtex-tidy",
+     "why": "It cleans bibliography data rather than formatting program source."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "oxfmt",
+     "why": "It looks like a cryptic name I would never connect with tidying code."
+    },
+    {
+     "answer": "jq",
+     "why": "It sounds like a JavaScript library or a query tool, not a formatter."
+    },
+    {
+     "answer": "treefmt",
+     "why": "It is a runner for other tools, not a formatter in the sense I know."
+    },
+    {
+     "answer": "Spotless",
+     "why": "It sounds like a cleaning product, and it only wraps other tools."
+    },
+    {
+     "answer": "bibtex-tidy",
+     "why": "I do not see how tidying a bibliography is code formatting."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

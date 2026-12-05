@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "bitmap allocator",
+     "why": "a technique, not a named product I'd call an allocator"
+    },
+    {
+     "answer": "first-fit allocator",
+     "why": "a textbook strategy, not a named allocator"
+    },
+    {
+     "answer": "best-fit allocator",
+     "why": "a textbook strategy, not something I'd name"
+    },
+    {
+     "answer": "next-fit allocator",
+     "why": "a textbook strategy, not a named allocator"
+    },
+    {
+     "answer": "half-fit",
+     "why": "an obscure algorithm name, not a real allocator I'd use"
+    },
+    {
+     "answer": "memblock",
+     "why": "kernel boot-time internals, not a general allocator"
+    },
+    {
+     "answer": "bootmem",
+     "why": "early-boot kernel mechanism, not a general memory allocator"
+    },
+    {
+     "answer": "Electric Fence",
+     "why": "a debugging tool for catching overruns, not an allocator"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Electric Fence",
+     "why": "a debugging malloc wrapper, not a production allocator"
+    },
+    {
+     "answer": "malloc",
+     "why": "the generic function, which the prompt excludes"
+    },
+    {
+     "answer": "stack allocator",
+     "why": "a generic scheme, not a named implementation"
+    },
+    {
+     "answer": "first-fit allocator",
+     "why": "a generic policy, not a named implementation"
+    },
+    {
+     "answer": "best-fit allocator",
+     "why": "a generic policy, not a named implementation"
+    },
+    {
+     "answer": "next-fit allocator",
+     "why": "a generic policy, not a named implementation"
+    },
+    {
+     "answer": "Contiguous Memory Allocator",
+     "why": "a kernel feature for DMA regions; arguably fits but is a descriptive name"
+    },
+    {
+     "answer": "Low Fragmentation Heap",
+     "why": "a Windows heap mode, not a standalone allocator"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Electric Fence",
+     "why": "a debugging tool, not an allocation strategy"
+    },
+    {
+     "answer": "Scudo",
+     "why": "a hardened product, not a textbook algorithm"
+    },
+    {
+     "answer": "hardened_malloc",
+     "why": "a security product, not a textbook strategy"
+    },
+    {
+     "answer": "mimalloc",
+     "why": "a product implementation, not a taught strategy"
+    },
+    {
+     "answer": "PartitionAlloc",
+     "why": "a product allocator, not a course concept"
+    },
+    {
+     "answer": "Mesh",
+     "why": "a research system, not a standard taught allocator"
+    },
+    {
+     "answer": "DieHarder",
+     "why": "a security-focused product, not a taught strategy"
+    },
+    {
+     "answer": "Zend MM",
+     "why": "a PHP engine memory manager, not a textbook strategy"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "first-fit allocator",
+     "why": "sounds like a technical concept, not a tool"
+    },
+    {
+     "answer": "bitmap allocator",
+     "why": "sounds like image handling, not memory"
+    },
+    {
+     "answer": "bootmem",
+     "why": "I don't see why a boot thing counts"
+    },
+    {
+     "answer": "memblock",
+     "why": "sounds like a hardware block, not an allocator"
+    },
+    {
+     "answer": "Segment Heap",
+     "why": "doesn't sound like an allocator"
+    },
+    {
+     "answer": "Low Fragmentation Heap",
+     "why": "sounds like a setting, not an allocator"
+    },
+    {
+     "answer": "Electric Fence",
+     "why": "sounds like a physical fence or security tool"
+    },
+    {
+     "answer": "Contiguous Memory Allocator",
+     "why": "sounds like a hardware feature"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

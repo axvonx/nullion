@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "critical section",
+     "why": "That's a region of code protected by a lock, not a lock itself."
+    },
+    {
+     "answer": "Dekker's algorithm",
+     "why": "It's a mutual exclusion algorithm, not a lock type I'd name."
+    },
+    {
+     "answer": "priority inheritance",
+     "why": "It's a scheduling protocol for avoiding priority inversion, not a lock."
+    },
+    {
+     "answer": "priority ceiling protocol",
+     "why": "It's a protocol, not a type of lock."
+    },
+    {
+     "answer": "room synchronization",
+     "why": "It's a concurrency technique, not a lock."
+    },
+    {
+     "answer": "Giant",
+     "why": "Just a FreeBSD name for its big kernel lock; doesn't read as a type of lock."
+    },
+    {
+     "answer": "lock cohorting",
+     "why": "It's a technique for building NUMA-aware locks, not a lock type."
+    },
+    {
+     "answer": "RCU",
+     "why": "It's a lock-free read-copy-update mechanism, so why does it count as a lock?"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "critical section",
+     "why": "It's the protected code region, not a lock."
+    },
+    {
+     "answer": "priority inheritance",
+     "why": "It's a protocol that mitigates priority inversion, not a lock."
+    },
+    {
+     "answer": "priority ceiling protocol",
+     "why": "It's a protocol, not a lock type."
+    },
+    {
+     "answer": "room synchronization",
+     "why": "It's an abstract concurrency technique, not a lock."
+    },
+    {
+     "answer": "Dekker's algorithm",
+     "why": "It's an algorithm for mutual exclusion, not a lock primitive."
+    },
+    {
+     "answer": "Eisenberg & McGuire algorithm",
+     "why": "It's an algorithm, not a lock type."
+    },
+    {
+     "answer": "two-phase locking",
+     "why": "It's a database protocol, not a low-level lock."
+    },
+    {
+     "answer": "AUTO-INC lock",
+     "why": "It's a database-specific lock, far from kernel or hardware locking."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "critical section",
+     "why": "Textbooks define it as the code segment, not as a lock."
+    },
+    {
+     "answer": "priority inheritance",
+     "why": "It's a protocol for priority inversion, not a lock."
+    },
+    {
+     "answer": "priority ceiling protocol",
+     "why": "It's a protocol, not a lock type."
+    },
+    {
+     "answer": "room synchronization",
+     "why": "It's not a standard textbook lock."
+    },
+    {
+     "answer": "RCU",
+     "why": "It's a synchronization mechanism that avoids locking for readers, so I wouldn't call it a lock."
+    },
+    {
+     "answer": "lock cohorting",
+     "why": "It's a construction technique, not a lock."
+    },
+    {
+     "answer": "futex",
+     "why": "It's a Linux kernel syscall/mechanism, not a textbook lock."
+    },
+    {
+     "answer": "Giant",
+     "why": "It's an obscure BSD name, not a recognizable lock type."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "critical section",
+     "why": "It sounds like a code region, not a lock."
+    },
+    {
+     "answer": "priority inheritance",
+     "why": "It's not a lock, just a scheduling idea."
+    },
+    {
+     "answer": "Dekker's algorithm",
+     "why": "It's an algorithm, not a lock."
+    },
+    {
+     "answer": "RCU",
+     "why": "It doesn't sound like a lock."
+    },
+    {
+     "answer": "Giant",
+     "why": "Doesn't sound like any lock."
+    },
+    {
+     "answer": "Redlock",
+     "why": "Sounds like a brand name, not a lock type I know."
+    },
+    {
+     "answer": "lock cohorting",
+     "why": "It's a technique, not a lock."
+    },
+    {
+     "answer": "room synchronization",
+     "why": "It has nothing to do with locks as I understand them."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "AMD GCN",
+     "why": "That's a GPU architecture, not a CPU architecture I compile code for."
+    },
+    {
+     "answer": "PTX",
+     "why": "NVIDIA GPU virtual ISA, not a CPU build target."
+    },
+    {
+     "answer": "JVM bytecode",
+     "why": "Bytecode for a virtual machine, not a CPU architecture."
+    },
+    {
+     "answer": "eBPF",
+     "why": "A kernel VM instruction set, not a CPU architecture I target in builds."
+    },
+    {
+     "answer": "Cray-1",
+     "why": "A historic supercomputer machine, not a build target."
+    },
+    {
+     "answer": "MIX",
+     "why": "Fictional teaching machine from Knuth, not a real CPU."
+    },
+    {
+     "answer": "MMIX",
+     "why": "Fictional teaching architecture, not something I ever compile for."
+    },
+    {
+     "answer": "Burroughs B5000",
+     "why": "A 1960s mainframe, not a modern CPU architecture family."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "WebAssembly",
+     "why": "A virtual stack machine ISA, not a real CPU or microcontroller."
+    },
+    {
+     "answer": "JVM bytecode",
+     "why": "Virtual machine bytecode, not a hardware CPU ISA."
+    },
+    {
+     "answer": "MIX",
+     "why": "Fictional Knuth machine, not real hardware."
+    },
+    {
+     "answer": "MMIX",
+     "why": "Fictional teaching ISA, never a real chip."
+    },
+    {
+     "answer": "LC-3",
+     "why": "Teaching architecture, not a real production CPU."
+    },
+    {
+     "answer": "AMD GCN",
+     "why": "GPU ISA, not a CPU or microcontroller ISA."
+    },
+    {
+     "answer": "PTX",
+     "why": "Virtual GPU ISA, not a real CPU."
+    },
+    {
+     "answer": "DLX",
+     "why": "Academic textbook design, never a real product."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "AMD GCN",
+     "why": "A GPU microarchitecture ISA, not a textbook ISA."
+    },
+    {
+     "answer": "Qualcomm Hexagon",
+     "why": "A DSP ISA that doesn't fit the CISC/RISC textbook framing."
+    },
+    {
+     "answer": "Cray-1",
+     "why": "A machine name, not an ISA per se."
+    },
+    {
+     "answer": "Unisys 2200 Series",
+     "why": "A machine family name, not a formally specified ISA."
+    },
+    {
+     "answer": "Elbrus 2000",
+     "why": "A VLIW processor family, not a textbook ISA."
+    },
+    {
+     "answer": "TRIPS architecture",
+     "why": "An experimental research architecture, not a standard course ISA."
+    },
+    {
+     "answer": "CDC 6000 series",
+     "why": "A hardware family, not a specific textbook ISA."
+    },
+    {
+     "answer": "IBM Series/1",
+     "why": "A minicomputer product line, not an ISA."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "WebAssembly",
+     "why": "That's a web thing, not a processor architecture."
+    },
+    {
+     "answer": "JVM bytecode",
+     "why": "That's Java software, not a chip."
+    },
+    {
+     "answer": "eBPF",
+     "why": "A Linux software feature, not a processor architecture."
+    },
+    {
+     "answer": "PTX",
+     "why": "That's NVIDIA's GPU code format, not a processor type."
+    },
+    {
+     "answer": "AMD GCN",
+     "why": "A graphics card design, not a CPU architecture."
+    },
+    {
+     "answer": "MIX",
+     "why": "Imaginary computer, not a real processor."
+    },
+    {
+     "answer": "MMIX",
+     "why": "Imaginary computer, not a real processor."
+    },
+    {
+     "answer": "Cray-1",
+     "why": "A specific supercomputer, not a processor architecture."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

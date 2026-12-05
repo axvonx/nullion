@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a named graph or graph family",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Probably asks for a graph data structure type or a graph in the sense of a chart or graph database, so they narrow to familiar graph kinds like DAG, tree and social graph, and may think of GraphQL or Neo4j-style graphs rather than named graphs in math.",
+   "answers": [
+    "DAG",
+    "tree",
+    "bipartite graph",
+    "social graph",
+    "knowledge graph",
+    "directed graph"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Thinks of graph types used in systems work such as dependency graphs, control flow graphs and state machines, and reads 'named' loosely as any well-known kind of graph, not only graphs with proper names.",
+   "answers": [
+    "DAG",
+    "control flow graph",
+    "dependency graph",
+    "call graph",
+    "tree",
+    "de Bruijn graph"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Reads it as a named graph from graph theory (a graph with its own name, or a standard family like complete graphs or cycles) and answers with textbook examples.",
+   "answers": [
+    "Petersen graph",
+    "complete graph",
+    "bipartite graph",
+    "cycle graph",
+    "K5",
+    "hypercube"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Not sure what a named graph is, so they widen it to any well-known graph or chart type or network structure they have seen, and may name familiar ones like a line graph or bar graph.",
+   "answers": [
+    "bar graph",
+    "line graph",
+    "pie chart",
+    "tree",
+    "network graph",
+    "scatter plot"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Charts and plots that people call graphs: bar graph, line graph, pie chart, histogram, scatter plot",
+  "Graph of a function in math: parabola, sine wave, exponential curve, y=x^2",
+  "RDF named graphs in semantic web and triple stores (a graph given an IRI name in a dataset)",
+  "Specific famous graphs only, with proper names: Petersen graph, Heawood graph, Kneser graph, Königsberg bridges graph, Zachary's karate club",
+  "Graph families in graph theory only: complete, bipartite, planar, regular, trees, cycle, path, star, wheel",
+  "Graph databases and products: Neo4j, GraphQL, Google Knowledge Graph, Facebook social graph, Microsoft Graph",
+  "Graph kinds in computing: DAG, control flow graph, call graph, dependency graph, state graph",
+  "Graph-named things in software: Microsoft Graph API, Graphviz, TensorFlow computation graph, Git commit graph"
+ ]
+}

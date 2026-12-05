@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "CAP_SETUID",
+     "why": "That's a kernel privilege flag, not something Linux can do in the everyday sense I meant (servers, gaming)."
+    },
+    {
+     "answer": "CAP_SYS_ADMIN",
+     "why": "A root-privilege constant, not a general ability or feature of Linux as I understood the prompt."
+    },
+    {
+     "answer": "CAP_NET_RAW",
+     "why": "A privilege bit for raw sockets, not a general Linux capability like running servers."
+    },
+    {
+     "answer": "CAP_CHOWN",
+     "why": "It's a permission constant, not a feature or use of Linux in my sense."
+    },
+    {
+     "answer": "CAP_BPF",
+     "why": "A specific privilege name; I expected broad abilities, so why does this count?"
+    },
+    {
+     "answer": "CAP_WAKE_ALARM",
+     "why": "Obscure kernel privilege constant, not what I'd call something Linux can do."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an ORM",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name an object-relational mapper library or framework used to talk to databases from code, in any language.",
+   "answers": [
+    "Hibernate",
+    "SQLAlchemy",
+    "Entity Framework",
+    "Django ORM",
+    "Prisma",
+    "ActiveRecord"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an object-relational mapping tool, though they rarely use them and would think of the well-known Java and Python ones.",
+   "answers": [
+    "Hibernate",
+    "SQLAlchemy",
+    "Entity Framework",
+    "ActiveRecord",
+    "Django ORM",
+    "Sequelize"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an object-relational mapping tool that bridges object-oriented code and relational databases, as taught in database and software engineering courses.",
+   "answers": [
+    "Hibernate",
+    "SQLAlchemy",
+    "Entity Framework",
+    "JPA",
+    "Django ORM",
+    "ActiveRecord"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure what ORM stands for; guesses it is some database-related tool and offers whatever framework names they have heard of, or hesitates.",
+   "answers": [
+    "Hibernate",
+    "SQLAlchemy",
+    "Django",
+    "Prisma",
+    "Entity Framework",
+    "Rails"
+   ]
+  }
+ ],
+ "other_readings": [
+  "ORM as Object-Role Modeling, the conceptual data modeling method (e.g. NIAM, FCO-IM)",
+  "ORM as Operational Risk Management or Operational Readiness Management, a non-software sense",
+  "ORM as Oracle Resource Manager or other vendor-specific acronym",
+  "ORM as Online Reputation Management (marketing/SEO tools)",
+  "ORM as Object Request Broker confusion (ORB), naming CORBA implementations",
+  "ORM as Operations Resource Management or Optical Rack Mount hardware sense",
+  "ORM as Object-Relational Mapping concept rather than a tool, so answering with languages or database names (e.g. SQL)",
+  "Narrower: ORMs only in one language ecosystem (Java/JPA, Python, Ruby, .NET, JavaScript/TypeScript)"
+ ]
+}

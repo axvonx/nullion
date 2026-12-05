@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Alpha",
+   "verdict": "fair",
+   "why": "Alpha is DEC's CPU architecture/chip, not a machine; the scope excludes chips and names the machines AlphaServer, AlphaStation and DEC 3000 AXP."
+  },
+  {
+   "guess": "DEC Rainbow",
+   "verdict": "bank-gap",
+   "why": "The Rainbow 100 is in scope and in the bank; the DEC-prefixed short form of the model name is a legitimate alias the matcher missed."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Any DEC computer, with the famous PDP/VAX names first; obscure entries are an obscurity complaint, not a membership one."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any DEC system or model line from minicomputers through Alpha servers and workstations, which is the scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits it to the PDP and VAX lines from OS and architecture history; would object to DECstation, AlphaServer, DEC 3000 AXP, Rainbow 100, Multia, AlphaStation, DEC 4000 AXP, DECstation 5000/200 and DECstation 2100."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits it to old, early-computing machines; would object to VAX 9000, AlphaServer 8400, DEC 7000 AXP, VAX 8800, VAX 8600 and Multia."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "DECstation",
+   "objection": "CS student: a MIPS/Ultrix workstation line, not PDP or VAX."
+  },
+  {
+   "answer": "AlphaServer",
+   "objection": "CS student: a later Alpha product outside the PDP/VAX history."
+  },
+  {
+   "answer": "DEC 3000 AXP",
+   "objection": "CS student: an Alpha-era machine, not PDP/VAX."
+  },
+  {
+   "answer": "Rainbow 100",
+   "objection": "CS student: a personal computer, not a historically important PDP/VAX machine."
+  },
+  {
+   "answer": "Jensen",
+   "objection": "Several players: an internal codename for the DEC 2000 AXP, not a model name, and it duplicates a listed entry."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The textbook reader takes it as the PDP/VAX lines and objects to the MIPS and Alpha machines, while the bare 'Alpha' and 'DEC Rainbow' guesses were turned away.",
+ "reword": "Name a DEC computer or model line (PDP, VAX, DECstation, Alpha and more)",
+ "sourcing": "curated",
+ "sourcing_why": "DEC's models are real and well documented but must be assembled from many sources (Wikipedia, MAME, DEC handbooks), with no single authoritative registry.",
+ "structure": "fine"
+}

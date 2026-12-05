@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a music-making program",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name software for making music, which they take to mean DAWs and music apps, though they may also stretch to browser-based or coding tools like Web Audio apps.",
+   "answers": [
+    "Ableton Live",
+    "FL Studio",
+    "GarageBand",
+    "Logic Pro",
+    "Audacity",
+    "Spotify"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name software that generates or sequences audio, which they read as including DAWs but also trackers, synths, and low-level or open-source audio tools.",
+   "answers": [
+    "Ardour",
+    "Audacity",
+    "Pure Data",
+    "SuperCollider",
+    "FL Studio",
+    "Csound"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a program for composing or synthesizing music, which they read broadly to include notation software and algorithmic composition languages as well as DAWs.",
+   "answers": [
+    "MuseScore",
+    "Finale",
+    "Max/MSP",
+    "SuperCollider",
+    "Pro Tools",
+    "GarageBand"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a DAW or music production app, the kind they have tried or seen on YouTube, and they would stay with mainstream names.",
+   "answers": [
+    "FL Studio",
+    "Ableton",
+    "GarageBand",
+    "Audacity",
+    "BandLab",
+    "Reaper"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Music playback programs (media players such as Spotify, iTunes, VLC, Winamp) mistaking 'making' for 'playing'",
+  "Only full DAWs (digital audio workstations), excluding editors, notation software and plugins",
+  "Music notation or scoring software only (MuseScore, Sibelius, Finale)",
+  "Programming languages or environments for live-coding or algorithmic music (Sonic Pi, TidalCycles, SuperCollider)",
+  "Hardware-style or virtual instruments and synthesizer plugins (Serum, Massive, VST synths)",
+  "Mobile music-making apps only (GarageBand iOS, BandLab, Koala Sampler)",
+  "Trackers and chiptune tools (FastTracker, LSDj, Famitracker)",
+  "Game-based music creation (Rocksmith, Guitar Hero, Beat Saber editors, Minecraft note blocks)",
+  "Audio editing or recording software generally (Audacity, Adobe Audition)",
+  "AI music generators (Suno, Udio)"
+ ]
+}

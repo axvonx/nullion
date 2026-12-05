@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an FFT algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a specific algorithm or variant for computing the Fast Fourier Transform, probably something they've seen in a library like NumPy, FFTW or a JS audio library.",
+   "answers": [
+    "Cooley-Tukey",
+    "FFTW",
+    "Radix-2",
+    "Bluestein",
+    "Rader",
+    "Radix-4"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedder engineer",
+   "reads_as": "Name an FFT algorithm or variant as used in DSP and hardware implementations, so radix and decomposition types as well as named algorithms count.",
+   "answers": [
+    "Cooley-Tukey",
+    "Radix-2",
+    "Radix-4",
+    "Split-radix",
+    "Bluestein",
+    "Good-Thomas"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a named algorithm for computing the discrete Fourier transform in O(n log n), from the algorithms textbook canon.",
+   "answers": [
+    "Cooley-Tukey",
+    "Radix-2",
+    "Bluestein",
+    "Rader",
+    "Prime-factor algorithm",
+    "Split-radix"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something related to the Fast Fourier Transform, maybe a tool or the best-known algorithm; they are unsure whether software names count, so they stay with what they've heard of.",
+   "answers": [
+    "Cooley-Tukey",
+    "FFTW",
+    "Radix-2",
+    "Fast Fourier Transform",
+    "DFT",
+    "Bluestein"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a software library or implementation that does FFT (FFTW, KissFFT, cuFFT, FFTPACK, Intel MKL, pocketfft)",
+  "Name a person associated with FFT (Cooley, Tukey, Gauss, Bluestein)",
+  "Name a radix or decomposition scheme only (radix-2, radix-4, split-radix, mixed-radix)",
+  "Name a decimation approach (decimation-in-time, decimation-in-frequency)",
+  "Name a hardware architecture for FFT (pipelined, butterfly, SDF, MDC)",
+  "Name a related transform or algorithm (DFT, DCT, NTT, Winograd)",
+  "Name an FFT-based application (convolution, spectrum analyzer, audio spectrogram)",
+  "Name a Fourier-type algorithm for non-uniform or sparse data (NUFFT, sparse FFT)"
+ ]
+}

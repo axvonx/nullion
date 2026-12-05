@@ -1,0 +1,129 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Time-Sensitive Networking",
+     "why": "That's a family of features or a task group, not a standard I'd name."
+    },
+    {
+     "answer": "Data center bridging",
+     "why": "It's an umbrella term for several amendments, not one 802 standard."
+    },
+    {
+     "answer": "BroadR-Reach",
+     "why": "It's an automotive brand name, not an 802 standard I know."
+    },
+    {
+     "answer": "Bluetooth",
+     "why": "It's its own brand and not what I think of as an IEEE 802 standard."
+    },
+    {
+     "answer": "Token Ring",
+     "why": "That's a legacy technology, not an everyday standard like Wi-Fi or Ethernet."
+    },
+    {
+     "answer": "Resilient Packet Ring",
+     "why": "It's not Wi-Fi or Ethernet and not something I'd count."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Bluetooth",
+     "why": "Bluetooth is a Bluetooth SIG spec; the IEEE standard is 802.15.1, so the brand name shouldn't count."
+    },
+    {
+     "answer": "BroadR-Reach",
+     "why": "It's an industry or OPEN Alliance name, later standardised as 802.3bw, not an IEEE standard name."
+    },
+    {
+     "answer": "Time-Sensitive Networking",
+     "why": "It's a task group or umbrella name, not a numbered standard."
+    },
+    {
+     "answer": "Audio Video Bridging",
+     "why": "It's an umbrella name for a set of standards, not a single one."
+    },
+    {
+     "answer": "Data center bridging",
+     "why": "It's a marketing umbrella for several amendments, not a standard."
+    },
+    {
+     "answer": "Inter-Access Point Protocol",
+     "why": "It was 802.11F, a withdrawn recommended practice, not a standard."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "BroadR-Reach",
+     "why": "It's a vendor or industry name, not a textbook IEEE 802 standard."
+    },
+    {
+     "answer": "Time-Sensitive Networking",
+     "why": "It's a collective name for a task group, not a canonical standard."
+    },
+    {
+     "answer": "Audio Video Bridging",
+     "why": "It's an umbrella branding of several standards, not a single one."
+    },
+    {
+     "answer": "Data center bridging",
+     "why": "It's an umbrella term, not a numbered standard."
+    },
+    {
+     "answer": "Energy-Efficient Ethernet",
+     "why": "It's a feature name (802.3az), not the standard's own name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Token Ring",
+     "why": "It's ancient and not Wi-Fi or Ethernet, nothing I've seen on a router."
+    },
+    {
+     "answer": "token bus network",
+     "why": "It's an obsolete non-Ethernet technology, not an everyday standard."
+    },
+    {
+     "answer": "Resilient Packet Ring",
+     "why": "It's not Wi-Fi or Ethernet."
+    },
+    {
+     "answer": "Bluetooth",
+     "why": "It's a product brand, not an IEEE 802 standard in my sense."
+    },
+    {
+     "answer": "Link Layer Discovery Protocol",
+     "why": "It's a protocol, not a Wi-Fi or Ethernet standard."
+    },
+    {
+     "answer": "Stream Reservation Protocol",
+     "why": "It's a protocol, not a router or NIC standard."
+    },
+    {
+     "answer": "802.15.4",
+     "why": "It's not Wi-Fi or Ethernet."
+    },
+    {
+     "answer": "802.16",
+     "why": "It's WiMAX, not Wi-Fi or Ethernet."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "open source",
+   "verdict": "fair",
+   "why": "A general Linux trait, not a kernel privilege; outside the scope's intended sense, though a sensible reading of the loose prompt."
+  },
+  {
+   "guess": "gaming",
+   "verdict": "fair",
+   "why": "A use case, not a capability constant; a wrong-sense answer."
+  },
+  {
+   "guess": "run servers",
+   "verdict": "fair",
+   "why": "A use case, not a CAP_ name; a wrong-sense answer."
+  },
+  {
+   "guess": "customization",
+   "verdict": "fair",
+   "why": "A general feature of Linux, not a CAP_ name; a wrong-sense answer."
+  },
+  {
+   "guess": "multitasking",
+   "verdict": "fair",
+   "why": "A general OS feature, not a CAP_ name; a wrong-sense answer."
+  },
+  {
+   "guess": "security",
+   "verdict": "fair",
+   "why": "A generic term, not a CAP_ name; a wrong-sense answer."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Reads it as fine-grained root privileges (CAP_ names), the scope's sense."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as capabilities(7) CAP_* constants, exactly the scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as POSIX capabilities splitting root's power, matching the scope."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads 'capability' as an everyday ability or feature of Linux (servers, gaming), not a kernel privilege."
+  }
+ ],
+ "surprises": [],
+ "clarity": 2,
+ "issue": "The bare word 'capability' also means 'something Linux can do', so non-programmers answer with general features and then find the whole bank is kernel privilege constants.",
+ "reword": "Name a Linux kernel capability (a CAP_ privilege)",
+ "sourcing": "enumerable",
+ "sourcing_why": "capabilities(7) and the kernel's capability.h define the full list of CAP_ names.",
+ "structure": "fine"
+}

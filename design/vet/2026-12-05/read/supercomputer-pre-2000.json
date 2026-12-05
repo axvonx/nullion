@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a supercomputer built before 2000",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a famous historic supercomputer from before the year 2000, likely a well-known named machine like Deep Blue or a Cray; they would not worry about strict TOP500 definitions.",
+   "answers": [
+    "Deep Blue",
+    "Cray-1",
+    "ENIAC",
+    "Cray",
+    "IBM Watson",
+    "Blue Gene"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an actual high-performance machine from the vector or MPP era (Cray, Connection Machine, ASCI systems) built before 2000, and they would avoid anything that is really a general-purpose early computer.",
+   "answers": [
+    "Cray-1",
+    "Cray-2",
+    "CDC 6600",
+    "ASCI Red",
+    "Connection Machine",
+    "Cray X-MP"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a historically significant supercomputer from before 2000, drawing on textbook lists such as the CDC 6600, ILLIAC IV and Cray-1, and treating ENIAC as borderline.",
+   "answers": [
+    "CDC 6600",
+    "Cray-1",
+    "ILLIAC IV",
+    "Deep Blue",
+    "ENIAC",
+    "Connection Machine"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a famous old supercomputer they have heard of from news or documentaries, most likely the chess computer or the early Cray machines, and they would be unsure where the cutoff for supercomputer falls.",
+   "answers": [
+    "Deep Blue",
+    "Cray",
+    "ENIAC",
+    "Cray-1",
+    "Deep Thought",
+    "ASCI Red"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a machine that held the number one spot on the TOP500 list before 2000 (e.g. ASCI Red, Numerical Wind Tunnel, Fugaku does not count)",
+  "Name the manufacturer or line of supercomputer rather than a specific machine (Cray, Fujitsu, NEC, Thinking Machines)",
+  "Name any very early large computer (ENIAC, Colossus, UNIVAC, Whirlwind) as a precursor to supercomputers, not just machines labelled supercomputers",
+  "Name only machines that were completed before 2000 and are no longer in service, i.e. retired historical systems",
+  "Name a special-purpose machine such as Deep Blue or Deep Thought, which is a chess computer and not a general supercomputer",
+  "Name a national-lab or government machine such as ASCI Red, ASCI White, Blue Pacific or Earth Simulator (Earth Simulator is 2002 and would be wrong)",
+  "Name a Japanese or non-US supercomputer such as the NEC SX series, Fujitsu VP or Numerical Wind Tunnel",
+  "Name a Cray model number specifically (Cray-1, X-MP, Y-MP, C90, T3E)"
+ ]
+}

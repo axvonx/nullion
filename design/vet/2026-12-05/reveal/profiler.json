@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "AddressSanitizer",
+     "why": "a memory error detector, not a performance profiler"
+    },
+    {
+     "answer": "LeakSanitizer",
+     "why": "finds leaks, not a profiler"
+    },
+    {
+     "answer": "Memcheck",
+     "why": "Valgrind's error checker, not profiling"
+    },
+    {
+     "answer": "Electric Fence",
+     "why": "a buffer overrun debugger, not a profiler"
+    },
+    {
+     "answer": "jemalloc",
+     "why": "a memory allocator, not a profiler"
+    },
+    {
+     "answer": "Bootchart",
+     "why": "boot-time charting, not app profiling"
+    },
+    {
+     "answer": "Mudflap",
+     "why": "a pointer-checking tool, not a profiler"
+    },
+    {
+     "answer": "PAPI",
+     "why": "a hardware counter library for HPC, not an app profiler"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "flame graph",
+     "why": "a visualization technique, not a tool"
+    },
+    {
+     "answer": "AddressSanitizer",
+     "why": "a correctness checker, not performance analysis"
+    },
+    {
+     "answer": "Electric Fence",
+     "why": "a debugging allocator, not a profiler"
+    },
+    {
+     "answer": "Mudflap",
+     "why": "a bounds checker, not performance analysis"
+    },
+    {
+     "answer": "jemalloc",
+     "why": "an allocator, not a profiler"
+    },
+    {
+     "answer": "Purify",
+     "why": "a memory error checker, not a profiler"
+    },
+    {
+     "answer": "Pixie",
+     "why": "a Kubernetes observability platform, not a low-level profiler"
+    },
+    {
+     "answer": "Blackfire Profiler",
+     "why": "a PHP web profiler, not native or kernel"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "AddressSanitizer",
+     "why": "a memory error detector, not a profiler as taught"
+    },
+    {
+     "answer": "Electric Fence",
+     "why": "a debugging malloc, not a profiler"
+    },
+    {
+     "answer": "Mudflap",
+     "why": "a bounds checker, not a profiler"
+    },
+    {
+     "answer": "jemalloc",
+     "why": "a memory allocator, not a profiler"
+    },
+    {
+     "answer": "Bootchart",
+     "why": "boot visualizer, not a program profiler"
+    },
+    {
+     "answer": "Pixie",
+     "why": "a Kubernetes observability tool, not a classic profiler"
+    },
+    {
+     "answer": "flame graph",
+     "why": "a visualization, not a profiler program"
+    },
+    {
+     "answer": "Memcheck",
+     "why": "a memory error checker, not a profiler"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "cProfile",
+     "why": "a Python code profiler, not a game or hardware benchmarking tool"
+    },
+    {
+     "answer": "Valgrind",
+     "why": "a programmer debugging tool, not a game or hardware monitor"
+    },
+    {
+     "answer": "gprof",
+     "why": "a developer-only code profiler, not what I'd measure game performance with"
+    },
+    {
+     "answer": "DTrace",
+     "why": "a kernel tracing tool, not a benchmark or monitor"
+    },
+    {
+     "answer": "AddressSanitizer",
+     "why": "a compiler memory checker, not a performance measurement tool"
+    },
+    {
+     "answer": "Electric Fence",
+     "why": "a malloc debugger, nothing to do with performance"
+    },
+    {
+     "answer": "Mudflap",
+     "why": "a compiler pointer checker, not a profiler"
+    },
+    {
+     "answer": "Insure++",
+     "why": "a C++ error checker, not a performance monitor"
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

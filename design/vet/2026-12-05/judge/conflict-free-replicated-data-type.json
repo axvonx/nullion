@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Yjs",
+   "verdict": "fair",
+   "why": "A library, not a data type; the prompt asks for a type and the scope explicitly excludes products and libraries (YATA is the type inside it)."
+  },
+  {
+   "guess": "Google Docs",
+   "verdict": "fair",
+   "why": "A product (and it uses OT, not CRDTs), so wrong under any sensible reading of 'data type'."
+  },
+  {
+   "guess": "Automerge",
+   "verdict": "fair",
+   "why": "A CRDT library, not a data type; the prompt says 'data type' so a library answer is out."
+  },
+  {
+   "guess": "Figma",
+   "verdict": "fair",
+   "why": "A product that uses CRDT-like ideas; not a data type."
+  },
+  {
+   "guess": "Redis",
+   "verdict": "fair",
+   "why": "A database product, not a data type; the type would be named separately (e.g. counter or set)."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Considers libraries like Yjs and Automerge as possible answers, which the scope excludes, though the word 'type' mostly steers them to named types."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds to classic counters and sets for databases; would object to Peritext, Fugue, YATA, Chronofold, JSON CRDT, Kleppmann's replicated tree, CmRDT, CvRDT as outside that reading."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits to the Shapiro survey catalogue; would object to Peritext, Fugue, YATA, Chronofold, JSON CRDT, Kleppmann's replicated tree, CmRDT, CvRDT as outside that reading."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Does not know the term; guesses apps and products, which are excluded. Typed 'counter', which the bank accepts as a generic term."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "CmRDT",
+   "objection": "Several readers see it as a class or classification of CRDTs, not a specific design you would name."
+  },
+  {
+   "answer": "CvRDT",
+   "objection": "Several readers see it as a class or classification of CRDTs, not a specific design you would name."
+  },
+  {
+   "answer": "set",
+   "objection": "Too generic; names a family, not a particular CRDT, and the scope itself says generic names like 'replicated set' are out."
+  },
+  {
+   "answer": "counter",
+   "objection": "Too generic; names a family, not a particular CRDT, and the scope itself says generic names like 'distributed counter' are out."
+  },
+  {
+   "answer": "Peritext",
+   "objection": "Systems engineer and textbook reader see a recent rich-text editing algorithm outside the classic counter/set catalogue."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players who know the term split between classic counters/sets and newer text-editing designs, and the bank accepts generic words (set, counter) and family names (CmRDT, CvRDT) that the scope itself rules out, while product answers are turned away.",
+ "reword": "Name a CRDT design (a specific counter, set, register or text type, not a library)",
+ "sourcing": "curated",
+ "sourcing_why": "CRDT designs are real and named in papers (Shapiro et al. survey, text-editing papers) but must be assembled from many sources; the harvest sources (generic data-type categories, src/redis) do not define them.",
+ "structure": "fine"
+}

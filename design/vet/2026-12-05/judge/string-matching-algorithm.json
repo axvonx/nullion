@@ -1,0 +1,95 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "regex",
+   "verdict": "scope-out",
+   "why": "Regex matching is a sensible reading of 'string matching', but the scope explicitly excludes regex engines and matching."
+  },
+  {
+   "guess": "Levenshtein distance",
+   "verdict": "scope-out",
+   "why": "Edit distance is commonly thought of as fuzzy string matching, but scope excludes distance/alignment methods that score similarity."
+  },
+  {
+   "guess": "fuzzy matching",
+   "verdict": "fair",
+   "why": "A generic description, not a named algorithm; falls under generic descriptions with no proper name."
+  },
+  {
+   "guess": "naive search",
+   "verdict": "fair",
+   "why": "Generic description with no proper name, explicitly excluded."
+  },
+  {
+   "guess": "grep",
+   "verdict": "scope-out",
+   "why": "A hobbyist reasonably offers it as text matching, but the scope excludes tools built on a method."
+  },
+  {
+   "guess": "fuzzy search",
+   "verdict": "fair",
+   "why": "Generic description, not a named algorithm."
+  },
+  {
+   "guess": "Levenshtein",
+   "verdict": "scope-out",
+   "why": "Same as Levenshtein distance: a sensible reading includes it, but scope excludes distance methods."
+  },
+  {
+   "guess": "Ctrl+F",
+   "verdict": "fair",
+   "why": "A user feature, not an algorithm; outside every sensible reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes regex and library-level comparison and fuzzy matching, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of classic substring search; would object to approximate and suffix-construction answers such as Levenshtein automaton, Landau-Vishkin, DC3, SA-IS, Larsson-Sadakane, Manber-Myers, Farach's algorithm."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of exact string matching chapter; would object to suffix-construction answers such as DC3, SA-IS, Larsson-Sadakane, Manber-Myers, Ukkonen, McCreight, Weiner's algorithm, and to the failure function."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Thinks of everyday find, search and autocorrect features and tools rather than named algorithms."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "DC3",
+   "objection": "Suffix array construction, not matching or searching (all four readings object)."
+  },
+  {
+   "answer": "SA-IS",
+   "objection": "Suffix array construction, not matching or searching (all four readings object)."
+  },
+  {
+   "answer": "Larsson-Sadakane",
+   "objection": "Suffix sorting, not matching (all four readings object)."
+  },
+  {
+   "answer": "Weiner's algorithm",
+   "objection": "Suffix tree construction, not matching (developer, student and hobbyist readings)."
+  },
+  {
+   "answer": "failure function",
+   "objection": "A KMP component rather than a standalone algorithm (all four readings object)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Several bank answers are suffix array/tree construction algorithms (DC3, SA-IS, Larsson-Sadakane, Weiner, Ukkonen, McCreight) that players do not see as matching, and common guesses like regex, Levenshtein and grep are rejected under a sensible reading.",
+ "reword": "Name an algorithm for finding a pattern string in a text (e.g. Boyer-Moore)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named algorithms, but they must be assembled from Wikipedia categories, textbooks (e.g. Charras and Lecroq's exact matching catalogue) and source trees; no single authoritative registry exists.",
+ "structure": "fine"
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an IEEE 802 standard",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "They think of networking standards they know from daily life, mainly Wi-Fi and Ethernet, and expect a number or a number plus name to be accepted.",
+   "answers": [
+    "802.11",
+    "802.3",
+    "802.11ac",
+    "802.11n",
+    "802.15",
+    "802.1Q"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "They read it as any standard in the IEEE 802 LAN/MAN family, including less common working groups, and answer with precise numbers and suffixes.",
+   "answers": [
+    "802.3",
+    "802.11",
+    "802.15.4",
+    "802.1Q",
+    "802.1X",
+    "802.3af"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "They read it as the classic networking-textbook standards such as Ethernet, Wi-Fi, Bluetooth and VLAN tagging, and answer with canonical numbers.",
+   "answers": [
+    "802.3",
+    "802.11",
+    "802.15.1",
+    "802.1Q",
+    "802.1X",
+    "802.16"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They read it as Wi-Fi and Ethernet standards they have seen on routers and network cards, answering with Wi-Fi version names and numbers.",
+   "answers": [
+    "802.11ac",
+    "802.11n",
+    "802.11ax",
+    "802.11g",
+    "802.3",
+    "802.11b"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only the base working-group numbers (802.3, 802.11, 802.15), not amendments like 802.11ac",
+  "Only Wi-Fi amendments (802.11a/b/g/n/ac/ax/be)",
+  "Name by common name rather than number (Ethernet, Wi-Fi, Bluetooth, WiMAX)",
+  "Any IEEE standard, not specifically 802, so answers like 754 or 1394 might be tried",
+  "Wireless-only standards (802.11, 802.15, 802.16, 802.22)",
+  "Ethernet-family variants (802.3af, 802.3at, 802.3ab, 802.3z)",
+  "Security/management standards (802.1X, 802.1Q, 802.1D, 802.1AE)"
+ ]
+}

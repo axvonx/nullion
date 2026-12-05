@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "TLRW",
+     "why": "That's a software transactional memory algorithm, not database concurrency control."
+    },
+    {
+     "answer": "LogTM",
+     "why": "That's a hardware transactional memory design, not something I'd call a protocol for database writes."
+    },
+    {
+     "answer": "TCC",
+     "why": "Transactional Coherence and Consistency is a hardware architecture, not a protocol I'd know as concurrency control."
+    },
+    {
+     "answer": "RingSTM",
+     "why": "A software transactional memory scheme, not database locking or optimistic and pessimistic strategies."
+    },
+    {
+     "answer": "Bartok-STM",
+     "why": "It's a research STM runtime, not a concurrency control protocol in my sense."
+    },
+    {
+     "answer": "McRT-STM",
+     "why": "A research STM runtime, not something that counts as database concurrency control."
+    },
+    {
+     "answer": "Thomas write rule",
+     "why": "It's a tweak to timestamp ordering, not a protocol by itself."
+    },
+    {
+     "answer": "Calvin",
+     "why": "It's a whole distributed database system, not a concurrency control protocol."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Calvin",
+     "why": "That's a distributed database system, not OS or hardware synchronization."
+    },
+    {
+     "answer": "Hekaton",
+     "why": "It's SQL Server's in-memory engine, a product rather than a protocol."
+    },
+    {
+     "answer": "Silo",
+     "why": "A database system, not a synchronization protocol."
+    },
+    {
+     "answer": "ARIES/KVL",
+     "why": "Index key-value locking for a database, nothing to do with kernel or hardware mutual exclusion."
+    },
+    {
+     "answer": "predicate locking",
+     "why": "Database predicate-level locking, not an OS or hardware primitive."
+    },
+    {
+     "answer": "snapshot isolation",
+     "why": "That's a database isolation level, not mutual exclusion or synchronization."
+    },
+    {
+     "answer": "commitment ordering",
+     "why": "A database schedule-serializability property, not a systems synchronization protocol."
+    },
+    {
+     "answer": "Lehman-Yao B-link protocol",
+     "why": "A database B-tree index protocol, not OS or hardware level."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Calvin",
+     "why": "It's a database system architecture, not a textbook serializability protocol."
+    },
+    {
+     "answer": "Hekaton",
+     "why": "It's a Microsoft product engine, not a protocol."
+    },
+    {
+     "answer": "Silo",
+     "why": "It's a database system rather than a textbook protocol."
+    },
+    {
+     "answer": "Thomas write rule",
+     "why": "It's a modification of timestamp ordering, not a standalone protocol."
+    },
+    {
+     "answer": "TLRW",
+     "why": "A software transactional memory algorithm, not a database transaction schedule protocol."
+    },
+    {
+     "answer": "LogTM",
+     "why": "A hardware transactional memory design, not database transaction concurrency control."
+    },
+    {
+     "answer": "TCC",
+     "why": "A hardware transactional memory architecture, not in my database textbook."
+    },
+    {
+     "answer": "BOHM",
+     "why": "A research database system, not textbook concurrency control."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "snapshot isolation",
+     "why": "Sounds like a database or backup term, not about handling many things at once."
+    },
+    {
+     "answer": "wait-die",
+     "why": "Doesn't sound like a real protocol, and I wouldn't connect it to concurrency."
+    },
+    {
+     "answer": "Calvin",
+     "why": "It's just a name. Why does that count?"
+    },
+    {
+     "answer": "Hekaton",
+     "why": "Sounds like a product name, not a protocol."
+    },
+    {
+     "answer": "Silo",
+     "why": "A farm silo? It doesn't sound like concurrency control."
+    },
+    {
+     "answer": "Aria",
+     "why": "Sounds like music, not a computing protocol."
+    },
+    {
+     "answer": "Cicada",
+     "why": "It's an insect, so why does it count?"
+    },
+    {
+     "answer": "TicToc",
+     "why": "I'd think of the app, not a protocol."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

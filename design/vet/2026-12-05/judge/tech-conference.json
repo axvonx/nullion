@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Hot Chips",
+   "verdict": "bank-gap",
+   "why": "Named in the scope's hardware sub-kind and examples as a leak-tier answer, yet the matcher rejected it; the bank is missing it."
+  },
+  {
+   "guess": "Embedded World",
+   "verdict": "bank-gap",
+   "why": "A recurring named embedded-computing trade show in Nuremberg, so it fits the 'Any recurring named event whose subject is computing, software, hardware' rule and the industry-specific reading; the bank lacks it."
+  },
+  {
+   "guess": "USENIX",
+   "verdict": "fair",
+   "why": "This is the organization, which the scope excludes; the events are USENIX ATC and USENIX Security. The Accepts line asks for a series name."
+  },
+  {
+   "guess": "PAX",
+   "verdict": "bank-gap",
+   "why": "PAX is a recurring gaming convention, and a gaming-events reading is sensible. Gamescom and Tokyo Game Show are in the bank, and the scope admits computing-adjacent shows with a substantial technology program. Strictly it is a games and culture expo, so this is borderline, but the bank should hold it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of software, web and cloud developer events; academic, chip and robotics venues fall outside it. The scope also includes hardware, research and security venues."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of hardware and systems events; consumer games shows and blogging, SEO and culture events fall outside it."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of academic or major industry venues; hackathon series, vendor showcases and game shows fall outside it."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of consumer-facing gadget and games expos; the many academic research conferences in the bank fall outside it."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "MICCAI",
+   "objection": "Web or app developer: a medical imaging research conference, not a developer event."
+  },
+  {
+   "answer": "ICRA",
+   "objection": "Web or app developer: a robotics research conference, not software, web or cloud."
+  },
+  {
+   "answer": "International Symposium on Microarchitecture",
+   "objection": "Web or app developer, and the gamer: a CPU-design research venue."
+  },
+  {
+   "answer": "Summer Game Fest",
+   "objection": "Systems or hardware engineer, and the CS student: a game-trailer announcement showcase, not a conference or systems event."
+  },
+  {
+   "answer": "SIGMOD",
+   "objection": "Tech-savvy gamer: a database research conference, not a consumer expo."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank is heavy with academic research conferences (about half), while players tend to read 'tech conference or trade show' as a famous industry or consumer event, and they also see real, recurring shows rejected (Hot Chips, Embedded World).",
+ "reword": "Name a computing conference or trade show (industry, open-source, security or academic)",
+ "sourcing": "open-ended",
+ "sourcing_why": "No single registry lists all computing conferences and trade shows. Membership turns on judgement of what counts as 'tech', and wiki categories only partly cover the field.",
+ "structure": "fine"
+}

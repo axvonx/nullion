@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a top-level domain",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a DNS top-level domain, like the suffix at the end of a website address; they would think of the common generic TLDs first and then country codes and trendy startup ones.",
+   "answers": [
+    ".com",
+    ".org",
+    ".net",
+    ".io",
+    ".dev",
+    ".app"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a DNS TLD from the root zone, and they would be aware it includes both generic and country-code ones, so they start with the original ones and infrastructure ones.",
+   "answers": [
+    ".com",
+    ".net",
+    ".org",
+    ".edu",
+    ".gov",
+    ".arpa"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a DNS top-level domain as taught in networking courses, starting with the original generic TLDs from the 1980s and then country codes.",
+   "answers": [
+    ".com",
+    ".edu",
+    ".org",
+    ".gov",
+    ".net",
+    ".mil"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a website ending, like what comes after the dot in a URL, drawing on sites they visit and meme or gaming domains.",
+   "answers": [
+    ".com",
+    ".org",
+    ".net",
+    ".io",
+    ".gg",
+    ".tv"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Country-code TLDs only (ccTLDs such as .uk, .de, .jp)",
+  "Generic TLDs only (gTLDs such as .com, .xyz, .shop)",
+  "Original 1980s TLDs only (.com, .org, .net, .edu, .gov, .mil, .int, .arpa)",
+  "Name a TLD as a bare label without the dot (com, org, uk)",
+  "Name a TLD in the sense of a specific well-known site's domain, such as google.com",
+  "Top-level directory in a filesystem (/etc, /usr, /var), reading domain as a namespace",
+  "Top-level domain in the sense of Active Directory or other non-DNS naming hierarchies (forest root domain)",
+  "Top-level domain in the sense of a subject area or problem domain (domain-driven design)",
+  "Internationalized or non-Latin TLDs (e.g. .рф, .中国)",
+  "Sponsored or restricted TLDs only (.edu, .gov, .museum, .aero)"
+ ]
+}

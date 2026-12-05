@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a continuous integration service",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a hosted CI/CD product or tool for automatically building and testing code on commit, like the ones used with GitHub repos.",
+   "answers": [
+    "GitHub Actions",
+    "CircleCI",
+    "Jenkins",
+    "GitLab CI",
+    "Travis CI",
+    "Netlify"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a build automation server or CI system used to build and test firmware and software, likely self-hosted, with Jenkins first in mind.",
+   "answers": [
+    "Jenkins",
+    "Buildbot",
+    "TeamCity",
+    "GitLab CI",
+    "Bamboo",
+    "Azure DevOps"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a software tool or service that implements continuous integration as described in software engineering texts, which merges and tests changes frequently.",
+   "answers": [
+    "Jenkins",
+    "Travis CI",
+    "GitHub Actions",
+    "CircleCI",
+    "TeamCity",
+    "Hudson"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name some developer service that automatically builds or tests code, which they vaguely know from GitHub or from game modding and open-source projects.",
+   "answers": [
+    "GitHub Actions",
+    "Jenkins",
+    "GitHub",
+    "Travis",
+    "GitLab",
+    "Azure"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a CI product only, excluding CD or deployment platforms like Argo CD or Spinnaker",
+  "Name a self-hosted CI server only, such as Jenkins, TeamCity or Buildbot",
+  "Name a cloud-hosted CI SaaS only, such as CircleCI or Travis CI",
+  "Name a CI/CD platform in the broad sense, including code hosts and cloud vendors like GitLab, Azure DevOps, AWS CodeBuild or Google Cloud Build",
+  "Name a CI service specific to a platform, such as Xcode Cloud, Bitrise or Codemagic for mobile apps",
+  "Name a service by company or product family rather than the specific product, such as Atlassian, JetBrains or Microsoft",
+  "Name a CI tool by the underlying pipeline technology or config format, such as Tekton, Drone or Concourse"
+ ]
+}

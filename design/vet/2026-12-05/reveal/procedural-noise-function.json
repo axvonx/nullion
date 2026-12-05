@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Gaussian random field",
+     "why": "A statistical model, not a noise function from graphics or game dev."
+    },
+    {
+     "answer": "Lévy noise",
+     "why": "A stochastic process from math and physics, not a texture or terrain noise."
+    },
+    {
+     "answer": "Weierstrass–Mandelbrot function",
+     "why": "A fractal math function, not something I'd call a procedural noise function."
+    },
+    {
+     "answer": "Fourier-synthesis noise",
+     "why": "Sounds like a signal-processing technique, not a standard graphics noise."
+    },
+    {
+     "answer": "spectral noise synthesis",
+     "why": "A generic signal-processing technique, not a named noise function."
+    },
+    {
+     "answer": "Jenkins hash noise",
+     "why": "A hash function used for randomness, not a noise function for textures."
+    },
+    {
+     "answer": "diamond-square algorithm",
+     "why": "A terrain subdivision algorithm, not a noise function."
+    },
+    {
+     "answer": "domain warping",
+     "why": "A technique applied to noise, not a noise function itself."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "domain warping",
+     "why": "A distortion technique applied on top of noise, not a noise generator."
+    },
+    {
+     "answer": "Blender Original",
+     "why": "A Blender-specific basis option, not a noise function in general."
+    },
+    {
+     "answer": "ridged multifractal",
+     "why": "A fractal combination of noise octaves rather than a noise function itself."
+    },
+    {
+     "answer": "hybrid multifractal",
+     "why": "A fractal combination of noise octaves rather than a noise function itself."
+    },
+    {
+     "answer": "heterogeneous multifractal",
+     "why": "A fractal combination of noise octaves rather than a noise function itself."
+    },
+    {
+     "answer": "Perlin-Worley noise",
+     "why": "A shader blend for clouds, not a standalone noise function."
+    },
+    {
+     "answer": "Inigo Quilez gradient noise",
+     "why": "A person's implementation of gradient noise, not a distinct function."
+    },
+    {
+     "answer": "psrdnoise",
+     "why": "A specific shader library implementation of simplex noise, not a distinct function."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Blender Original",
+     "why": "A Blender-specific basis, not a textbook noise function."
+    },
+    {
+     "answer": "ping-pong noise",
+     "why": "A shader-community term, not in the SIGGRAPH literature."
+    },
+    {
+     "answer": "Inigo Quilez gradient noise",
+     "why": "A personal implementation of gradient noise, not a distinct function in the literature."
+    },
+    {
+     "answer": "Jenkins hash noise",
+     "why": "A hash function, not a coherent lattice noise."
+    },
+    {
+     "answer": "Gaussian random field",
+     "why": "A statistical construct, not a coherent graphics noise function."
+    },
+    {
+     "answer": "Lévy noise",
+     "why": "A stochastic process, not a graphics noise function."
+    },
+    {
+     "answer": "domain warping",
+     "why": "A technique, not a noise function."
+    },
+    {
+     "answer": "diamond-square algorithm",
+     "why": "A midpoint-displacement algorithm, not a coherent gradient or lattice noise."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Gaussian random field",
+     "why": "Sounds like pure math, not a terrain or texture noise from games or Blender."
+    },
+    {
+     "answer": "Lévy noise",
+     "why": "Sounds like pure math, not a terrain or texture noise from games or Blender."
+    },
+    {
+     "answer": "Weierstrass–Mandelbrot function",
+     "why": "A math function, not a noise type I'd know from games or tools."
+    },
+    {
+     "answer": "Jenkins hash noise",
+     "why": "Sounds like a hash function, not a terrain or texture noise."
+    },
+    {
+     "answer": "Fourier-synthesis noise",
+     "why": "Sounds like signal processing, not a game or Blender noise type."
+    },
+    {
+     "answer": "spectral noise synthesis",
+     "why": "Sounds like signal processing, not a game or Blender noise type."
+    },
+    {
+     "answer": "sparse convolution noise",
+     "why": "Sounds like a technical method, not a noise type from games or tools."
+    },
+    {
+     "answer": "phasor noise",
+     "why": "Sounds like a signal-processing technique, not a game or Blender noise type."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Graphcore IPU",
+     "why": "An AI accelerator, not a GPU architecture."
+    },
+    {
+     "answer": "Knights Landing",
+     "why": "A Xeon Phi CPU-style accelerator, not a GPU."
+    },
+    {
+     "answer": "Knights Corner",
+     "why": "A Xeon Phi coprocessor, not a GPU."
+    },
+    {
+     "answer": "Knights Ferry",
+     "why": "A Xeon Phi prototype, not a GPU."
+    },
+    {
+     "answer": "Graphics Synthesizer",
+     "why": "PlayStation 2 console chip, not a desktop GPU architecture."
+    },
+    {
+     "answer": "Latte",
+     "why": "The Wii U console GPU; I wouldn't count it."
+    },
+    {
+     "answer": "Rankine",
+     "why": "An obscure old Nvidia architecture (GeForce FX); not what I had in mind."
+    },
+    {
+     "answer": "Immortalis",
+     "why": "A mobile GPU brand; I was thinking of desktop GPUs."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Graphcore IPU",
+     "why": "An AI accelerator, not a GPU."
+    },
+    {
+     "answer": "Knights Landing",
+     "why": "A many-core x86 Xeon Phi, not a GPU."
+    },
+    {
+     "answer": "Knights Corner",
+     "why": "A many-core x86 Xeon Phi, not a GPU."
+    },
+    {
+     "answer": "Voodoo",
+     "why": "A brand/product line, not a microarchitecture name."
+    },
+    {
+     "answer": "ATI Rage",
+     "why": "A product brand, not an architecture."
+    },
+    {
+     "answer": "Intel Xe",
+     "why": "A broad family umbrella, not a single microarchitecture."
+    },
+    {
+     "answer": "Immortalis",
+     "why": "A brand tier of Arm's Valhall-based designs, not a distinct microarchitecture."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Graphcore IPU",
+     "why": "Not a GPU; a different kind of accelerator."
+    },
+    {
+     "answer": "Knights Landing",
+     "why": "Xeon Phi is not a GPU."
+    },
+    {
+     "answer": "Knights Corner",
+     "why": "Xeon Phi is not a GPU."
+    },
+    {
+     "answer": "Adreno",
+     "why": "A mobile GPU brand, not in my textbook lineage."
+    },
+    {
+     "answer": "Voodoo",
+     "why": "A product brand, not an architecture."
+    },
+    {
+     "answer": "ATI Rage",
+     "why": "A product line, not an architecture."
+    },
+    {
+     "answer": "Latte",
+     "why": "A console chip, not a textbook architecture."
+    },
+    {
+     "answer": "Immortalis",
+     "why": "A brand name, not a textbook architecture."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Graphcore IPU",
+     "why": "Not a graphics card at all."
+    },
+    {
+     "answer": "Knights Landing",
+     "why": "Not a consumer graphics card."
+    },
+    {
+     "answer": "Knights Corner",
+     "why": "Not a consumer graphics card."
+    },
+    {
+     "answer": "Adreno",
+     "why": "Phone GPU, not a GeForce, Radeon or Arc generation."
+    },
+    {
+     "answer": "Bifrost",
+     "why": "Arm mobile GPU, not a consumer graphics card."
+    },
+    {
+     "answer": "Midgard",
+     "why": "Arm mobile GPU, not a consumer graphics card."
+    },
+    {
+     "answer": "CDNA",
+     "why": "AMD datacenter compute architecture, not a Radeon gaming generation."
+    },
+    {
+     "answer": "Graphics Synthesizer",
+     "why": "PS2 console chip, not a consumer graphics card."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

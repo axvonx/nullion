@@ -1,0 +1,105 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Android Emulator",
+   "verdict": "scope-out",
+   "why": "A web or app developer sensibly reads the prompt as a mobile device emulator. The scope covers only hardware and console emulators and drops app-testing tools."
+  },
+  {
+   "guess": "iOS Simulator",
+   "verdict": "scope-out",
+   "why": "It sits under the mobile-device reading, but it is a simulator that runs native builds. The scope does not count it as hardware emulation."
+  },
+  {
+   "guess": "Genymotion",
+   "verdict": "scope-out",
+   "why": "It is an Android virtual device product built on virtualisation. The scope excludes virtualisers, though a dev reads it as an emulator."
+  },
+  {
+   "guess": "BlueStacks",
+   "verdict": "scope-out",
+   "why": "Many people call it an Android emulator, but it is an app player built on virtualisation. The scope does not include it."
+  },
+  {
+   "guess": "Docker",
+   "verdict": "fair",
+   "why": "Container runtime, not an emulator under any sensible reading."
+  },
+  {
+   "guess": "Renode",
+   "verdict": "bank-gap",
+   "why": "It is an embedded and SoC hardware emulation framework, which fits 'reproduces hardware so unchanged software runs'. The bank's harvest categories missed it."
+  },
+  {
+   "guess": "VirtualBox",
+   "verdict": "scope-out",
+   "why": "A hypervisor, explicitly excluded, yet many players treat VM products as emulators."
+  },
+  {
+   "guess": "JTAG",
+   "verdict": "fair",
+   "why": "It is a debug interface standard, not an emulator."
+  },
+  {
+   "guess": "Wine",
+   "verdict": "fair",
+   "why": "Its name says it is not an emulator, and it is a compatibility layer, so rejecting it is defensible."
+  },
+  {
+   "guess": "RetroArch",
+   "verdict": "scope-out",
+   "why": "Gamers commonly call it an emulator, but it is a frontend for libretro cores, which the scope excludes."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "different",
+   "note": "Thinks of mobile and dev-tool emulators and simulators such as the Android Emulator and iOS Simulator, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes in-circuit emulators, embedded targets and hypervisors such as VirtualBox, which the scope leaves out."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Machine-on-machine emulation, with the emulator/simulator/VM distinction, closely matches the scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks only of console and arcade emulators, so they would object to non-game system, calculator, router and mainframe emulators in the bank."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Dynamips",
+   "objection": "Gamer: a Cisco router emulator, not a game console or arcade emulator."
+  },
+  {
+   "answer": "Free42",
+   "objection": "Gamer, systems engineer and CS student: a calculator reimplementation, not a console or machine emulator."
+  },
+  {
+   "answer": "SIMH",
+   "objection": "Gamer and CS student: a historical computer simulator, not a game emulator and called a simulator."
+  },
+  {
+   "answer": "Bochs",
+   "objection": "Gamer: emulates x86 PCs, not consoles or arcade. CS student: blurs the emulator/simulator line."
+  },
+  {
+   "answer": "Virtual PC",
+   "objection": "Systems engineer and CS student: a virtualisation product more than an emulator."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'emulator' as mobile or dev tools, VMs, or games only, so valid guesses like Android Emulator, VirtualBox and RetroArch are rejected and the bank's PC, calculator and router emulators surprise gamers.",
+ "reword": "Name a hardware emulator (a program that mimics an old computer, console or arcade machine)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and nameable, but they come from several Wikipedia categories plus distribution packaging, and the cut between emulator, simulator and VM takes judgement.",
+ "structure": "fine"
+}

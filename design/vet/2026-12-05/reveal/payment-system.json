@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "ISO 8583",
+     "why": "A message standard, not a provider or API to integrate."
+    },
+    {
+     "answer": "ISO 20022",
+     "why": "A messaging standard, not a gateway."
+    },
+    {
+     "answer": "EMV",
+     "why": "A card chip standard, not a web gateway."
+    },
+    {
+     "answer": "SWIFT",
+     "why": "An interbank messaging network, not something you integrate for web payments."
+    },
+    {
+     "answer": "hawala",
+     "why": "An informal value transfer system, no API."
+    },
+    {
+     "answer": "hundi",
+     "why": "A traditional informal transfer instrument, not integrable."
+    },
+    {
+     "answer": "Eurocheque",
+     "why": "A legacy paper cheque scheme."
+    },
+    {
+     "answer": "Billing and Settlement Plan",
+     "why": "An airline ticket settlement system, not a web gateway."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "PayPal",
+     "why": "A brand online service, not point-of-sale tech or protocol."
+    },
+    {
+     "answer": "Venmo",
+     "why": "A consumer app brand, not underlying tech."
+    },
+    {
+     "answer": "Klarna",
+     "why": "A buy-now-pay-later brand, not hardware or protocol."
+    },
+    {
+     "answer": "Cash App",
+     "why": "A consumer app brand."
+    },
+    {
+     "answer": "Wise",
+     "why": "A money transfer brand, not card hardware tech."
+    },
+    {
+     "answer": "Mollie",
+     "why": "A web payment provider, no POS or hardware tie."
+    },
+    {
+     "answer": "Paystack",
+     "why": "A web gateway brand."
+    },
+    {
+     "answer": "Razorpay",
+     "why": "A web gateway brand."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Cash App",
+     "why": "A commercial consumer app, not a scheme from courses."
+    },
+    {
+     "answer": "Venmo",
+     "why": "A consumer app, not a textbook scheme."
+    },
+    {
+     "answer": "Shop Pay",
+     "why": "A merchant checkout feature, not a scheme."
+    },
+    {
+     "answer": "LG Pay",
+     "why": "A phone vendor wallet brand."
+    },
+    {
+     "answer": "Samsung Pay",
+     "why": "A phone vendor wallet brand."
+    },
+    {
+     "answer": "Speedpass",
+     "why": "A fuel loyalty fob, not an electronic cash scheme."
+    },
+    {
+     "answer": "LevelUp",
+     "why": "A restaurant loyalty app."
+    },
+    {
+     "answer": "Zolotaya Korona",
+     "why": "A regional remittance brand, not a textbook scheme."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "ISO 8583",
+     "why": "A technical message standard, not an app I pay with."
+    },
+    {
+     "answer": "ISO 20022",
+     "why": "A messaging standard, not an app or service."
+    },
+    {
+     "answer": "BASE24",
+     "why": "Bank backend software, not a consumer service."
+    },
+    {
+     "answer": "EMV",
+     "why": "A chip standard, not an app."
+    },
+    {
+     "answer": "SWIFT",
+     "why": "An interbank network, not something consumers pay with."
+    },
+    {
+     "answer": "Interledger",
+     "why": "A protocol, not a consumer app."
+    },
+    {
+     "answer": "GNU Taler",
+     "why": "A niche protocol, not a mainstream app."
+    },
+    {
+     "answer": "Billing and Settlement Plan",
+     "why": "An airline settlement system, not consumer-facing."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

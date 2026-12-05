@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a domain-specific language",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asked for a special-purpose language for one problem area rather than a general-purpose one, and they lean toward languages they use daily such as query, markup and styling languages.",
+   "answers": [
+    "SQL",
+    "HTML",
+    "CSS",
+    "regex",
+    "GraphQL",
+    "YAML"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asked for a language built for a narrow technical domain, and they lean toward hardware description and build or tooling languages.",
+   "answers": [
+    "Verilog",
+    "VHDL",
+    "SQL",
+    "Makefile",
+    "regex",
+    "SystemVerilog"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asked for a textbook DSL, a language designed for a specific application domain as opposed to a general-purpose language, so they pick the classic examples.",
+   "answers": [
+    "SQL",
+    "regex",
+    "BNF",
+    "HTML",
+    "LaTeX",
+    "Prolog"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure of the term, they take it as a niche or specialized language used for one purpose, and they lean toward things they have met in games, mods, config files or web pages.",
+   "answers": [
+    "HTML",
+    "SQL",
+    "CSS",
+    "Lua",
+    "G-code",
+    "LaTeX"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wide reading: any specialized notation or formal language, including markup, data formats and config languages such as JSON, XML, YAML, Markdown",
+  "Narrow reading: only true programming languages that are domain-specific, excluding markup and data formats",
+  "Reading 'domain' as internet domain or DNS, and so a language for that",
+  "Reading 'domain-specific' as embedded or scripting languages in a particular app or game, such as Lua, GDScript, UnrealScript",
+  "Reading it as an embedded DSL (internal DSL inside a host language) such as Rails routes, LINQ, or Gradle's Groovy/Kotlin DSL",
+  "Reading it as a hardware or engineering domain: HDLs, PLC languages, G-code",
+  "Reading it as a scientific or math domain: R, MATLAB, Mathematica, Wolfram Language",
+  "Reading 'language' broadly to include natural-language jargon for a field, though unlikely for a computing game"
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "scipy",
+   "verdict": "fair",
+   "why": "A whole library, not a named solver; solve_ivp or odeint are the solvers."
+  },
+  {
+   "guess": "numpy",
+   "verdict": "fair",
+   "why": "General array library with no ODE solver of its own."
+  },
+  {
+   "guess": "wolfram alpha",
+   "verdict": "fair",
+   "why": "A web service or product, not a named solver; DSolve and NDSolve are the in-scope names."
+  },
+  {
+   "guess": "matlab",
+   "verdict": "fair",
+   "why": "A whole platform, not a solver; ode45 and ode15s are the solvers."
+  },
+  {
+   "guess": "python",
+   "verdict": "fair",
+   "why": "A programming language, not a solver."
+  },
+  {
+   "guess": "mathematica",
+   "verdict": "fair",
+   "why": "A whole system, not a solver; NDSolve and DSolve are the in-scope names."
+  },
+  {
+   "guess": "sundials",
+   "verdict": "bank-gap",
+   "why": "A named solver package (CVODE/IDA/ARKODE suite) the scope explicitly lists as CVODE/SUNDIALS; the bank has only CVODE, IDA and SUNDIALS ARKODE."
+  },
+  {
+   "guess": "simulink",
+   "verdict": "fair",
+   "why": "A modelling environment, not a solver, though it has selectable solvers."
+  },
+  {
+   "guess": "backward euler",
+   "verdict": "bank-gap",
+   "why": "A classic named method, the same as 'implicit Euler' already in the bank, so it is a synonym missing from the matcher."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of software libraries and functions for initial-value problems; objects to boundary-value, delay and DAE codes as not plain ODE solvers."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of numerical integrators for simulation and control; objects to symbolic solvers, boundary-value and delay codes, and DAE codes."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of named numerical methods for initial-value problems; objects to symbolic software functions, boundary-value routines and delay codes."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Guesses at a math tool or calculator such as Wolfram Alpha, MATLAB or Python; does not know what ODE means."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Maple dsolve",
+   "objection": "Systems engineer and CS student: symbolic CAS command, not a numerical integration method."
+  },
+  {
+   "answer": "SymPy dsolve",
+   "objection": "Systems engineer and CS student: symbolic algebra function, not a numerical integrator."
+  },
+  {
+   "answer": "bvp4c",
+   "objection": "Web developer, systems engineer and CS student: boundary-value solver, not an initial-value ODE solver."
+  },
+  {
+   "answer": "dde23",
+   "objection": "Web developer, systems engineer and CS student: solves delay differential equations, not ODEs."
+  },
+  {
+   "answer": "DASSL",
+   "objection": "Systems engineer and web developer: a DAE solver, not an ODE integrator."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The scope includes symbolic, boundary-value, delay and DAE solvers, but typical readers take 'ODE solver' as a numerical initial-value integrator, and the Accepts line also says only numerical integration, which contradicts the wider bank.",
+ "reword": "Name a numerical method or software routine for solving differential equations (e.g. Runge-Kutta, ode45)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but must be assembled from many libraries, textbooks and software docs with no single registry.",
+ "structure": "fine"
+}

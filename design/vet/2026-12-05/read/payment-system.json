@@ -1,0 +1,69 @@
+{
+ "prompt": "Name a payment system",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a payment provider or gateway/API that you integrate into a website or app to take online payments.",
+   "answers": [
+    "Stripe",
+    "PayPal",
+    "Square",
+    "Braintree",
+    "Adyen",
+    "Apple Pay"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a payment technology or protocol used at point of sale or in card hardware, leaning toward the underlying tech rather than brands.",
+   "answers": [
+    "EMV",
+    "NFC",
+    "Visa",
+    "Mastercard",
+    "SWIFT",
+    "Apple Pay"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a payment system as in electronic payment or digital cash schemes covered in security and networking courses, widening to cryptocurrency and banking networks.",
+   "answers": [
+    "Bitcoin",
+    "PayPal",
+    "SWIFT",
+    "ACH",
+    "Visa",
+    "Ethereum"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a consumer app or service you pay with online, in stores or in game stores, such as wallets and phone payments.",
+   "answers": [
+    "PayPal",
+    "Apple Pay",
+    "Google Pay",
+    "Steam Wallet",
+    "Venmo",
+    "Visa"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a payment card network or scheme (Visa, Mastercard, Amex), not wallets or processors",
+  "Name a cryptocurrency or blockchain used for payments (Bitcoin, Ethereum, Monero)",
+  "Name an interbank or settlement system (SWIFT, ACH, SEPA, Fedwire, CHIPS)",
+  "Name a mobile wallet or tap-to-pay system (Apple Pay, Google Pay, Samsung Pay)",
+  "Name a peer-to-peer money transfer app (Venmo, Cash App, Zelle, Wise)",
+  "Name a regional or national payment system (UPI, Alipay, WeChat Pay, M-Pesa, Pix, iDEAL)",
+  "Name a payment processor or gateway used by merchants (Stripe, Adyen, Square, Worldpay)",
+  "Name a payment protocol or standard (EMV, NFC, 3-D Secure, ISO 8583, PCI DSS)",
+  "Name a micropayment or web payment mechanism (HTTP 402, Lightning Network, Web Monetization)",
+  "Name a digital game-store currency or in-app purchase system (Steam Wallet, Robux, V-Bucks, Google Play Billing)",
+  "Name a point-of-sale hardware terminal or system (Verifone, Clover, Ingenico)",
+  "Name a buy-now-pay-later service (Klarna, Afterpay, Affirm)",
+  "Name a payment method type, not a system (cash, cheque, credit card)"
+ ]
+}

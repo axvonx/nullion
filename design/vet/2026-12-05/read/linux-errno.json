@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a Linux errno value",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it asks for the error codes seen in Node/Python/C errors, like ENOENT or EACCES, and would answer with the symbolic names, probably not the numbers.",
+   "answers": [
+    "ENOENT",
+    "EACCES",
+    "EEXIST",
+    "EADDRINUSE",
+    "ECONNREFUSED",
+    "EPERM"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They think it asks for any errno constant from errno.h such as EINVAL or EAGAIN, and accept names, with numbers as possible alternates.",
+   "answers": [
+    "EINVAL",
+    "EAGAIN",
+    "ENOMEM",
+    "EIO",
+    "EBUSY",
+    "EINTR"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They think it asks for the classic POSIX errno constants from the man page or textbook, and they would start with the most canonical ones.",
+   "answers": [
+    "EPERM",
+    "ENOENT",
+    "EINTR",
+    "EIO",
+    "EBADF",
+    "EINVAL"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They vaguely think it asks for a Linux error code or message they have seen in a terminal, and would type a name or the plain-English message, unsure of the exact format.",
+   "answers": [
+    "permission denied",
+    "ENOENT",
+    "file not found",
+    "EACCES",
+    "no such file or directory",
+    "EPERM"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Numeric values only, such as 1, 2, 13 (EPERM=1, ENOENT=2, EACCES=13)",
+  "The human-readable strerror message strings, such as 'No such file or directory'",
+  "Process exit codes or shell exit statuses (like 127 or 1) rather than errno",
+  "Kernel-specific or Linux-only errnos (like ERESTARTSYS, ENOTRECOVERABLE) as opposed to generic POSIX ones",
+  "Negative return values from kernel functions (like -ENOMEM) as used in kernel code",
+  "Only the errno names that are POSIX-standard",
+  "The errno variable itself or the errno command-line tool from moreutils"
+ ]
+}

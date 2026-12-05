@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "WordPress",
+   "verdict": "fair",
+   "why": "It is a CMS, not a framework for building web apps; the Accepts line excludes it and most developers would not call it a framework."
+  },
+  {
+   "guess": "Node",
+   "verdict": "fair",
+   "why": "Node.js is a JavaScript runtime, not a web framework. The framework built on it (Express) is in the bank."
+  },
+  {
+   "guess": "Bootstrap",
+   "verdict": "scope-out",
+   "why": "It is widely called a front-end or CSS framework, so a sensible reading includes it. The Accepts line (web applications or HTTP services) and the harvest sources (TechEmpower, TodoMVC) leave out CSS kits, so the player feels cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Backend and frontend frameworks both count; their library-versus-framework quibbles are minor and mostly pedantic."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as lightweight server-side frameworks only. They would object to browser-side entries: React, Angular, Svelte, Gatsby, Polymer."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as standard full-stack or server-side frameworks. They would object to Streamlit, Gatsby, Preact, Lit, Reagent."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes CMSs, runtimes and CSS kits (WordPress, Node, Bootstrap), which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "React",
+   "objection": "Systems engineer: a frontend UI library, not a server framework."
+  },
+  {
+   "answer": "Angular",
+   "objection": "Systems engineer: a heavy browser-side framework, not a lightweight server one."
+  },
+  {
+   "answer": "Svelte",
+   "objection": "Systems engineer: a frontend compiler/UI tool, not for web servers."
+  },
+  {
+   "answer": "Gatsby",
+   "objection": "Systems engineer and CS student: a static site generator, not a server or standard framework."
+  },
+  {
+   "answer": "Streamlit",
+   "objection": "Several readers: a data-app tool, not a web framework."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Web framework' is ambiguous between frontend and backend, and CSS kits or CMSs fall in a gray zone, so a systems engineer objects to the browser-side entries and a gamer's Bootstrap is rejected.",
+ "reword": "Name a web application framework (frontend or backend; not a CMS or CSS kit)",
+ "sourcing": "curated",
+ "sourcing_why": "Many real, named frameworks exist, but they have to be assembled from several lists (TechEmpower, TodoMVC and others). No single authoritative registry defines membership.",
+ "structure": "fine"
+}

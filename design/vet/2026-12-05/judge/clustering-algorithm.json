@@ -1,0 +1,85 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "k-nearest neighbors",
+   "verdict": "fair",
+   "why": "kNN is a supervised classifier, not clustering; scope rules it out correctly and it is a wrong answer."
+  },
+  {
+   "guess": "kubernetes",
+   "verdict": "fair",
+   "why": "A container orchestration tool, not an algorithm that groups data points."
+  },
+  {
+   "guess": "knn",
+   "verdict": "fair",
+   "why": "Same as k-nearest neighbors: a supervised/nearest-neighbour method, not clustering."
+  },
+  {
+   "guess": "paxos",
+   "verdict": "fair",
+   "why": "A distributed consensus protocol, a different sense of 'cluster'; not data clustering."
+  },
+  {
+   "guess": "random forest",
+   "verdict": "fair",
+   "why": "A supervised ensemble classifier, not clustering."
+  },
+  {
+   "guess": "neural network",
+   "verdict": "fair",
+   "why": "A generic model family, not a clustering algorithm."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Holds the mainstream ML/data-science library sense; bank entries from statistics, phylogenetics, cartography, NLP fall outside it."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Narrows to well-known ML clustering algorithms; objects to field-specific methods and views SOM as a neural net for visualization."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Textbook partitional/hierarchical/density/model-based sense; excludes feature-level or domain-specific methods."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Vague reading of grouping algorithms accommodates the whole bank; no objections."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "neighbor joining",
+   "objection": "Phylogenetic tree-construction method, not a data-science/textbook clustering algorithm (web dev, systems, CS student readers)."
+  },
+  {
+   "answer": "Jenks natural breaks",
+   "objection": "1D map-classification/binning method rather than an ML clustering algorithm (all three technical readers)."
+  },
+  {
+   "answer": "feature agglomeration",
+   "objection": "Merges features, not data points, so it is dimensionality reduction rather than clustering of points."
+  },
+  {
+   "answer": "Brown clustering",
+   "objection": "NLP word-class induction method, a stretch as a general clustering algorithm."
+  },
+  {
+   "answer": "latent class analysis",
+   "objection": "A statistical latent-variable model from the social sciences, not a clustering algorithm from ML libraries."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Technical readers hold a mainstream ML sense of 'clustering algorithm' while the bank includes field-specific entries (neighbor joining, Jenks, Brown clustering, feature agglomeration), but the objections are mild and every guess scored or was fairly rejected.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Members are real, named algorithms but must be assembled from Wikipedia's cluster-analysis category, scikit-learn and papers; no single authoritative registry exists.",
+ "structure": "fine"
+}

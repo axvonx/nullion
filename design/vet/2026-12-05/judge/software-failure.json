@@ -1,0 +1,115 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "CrowdStrike outage",
+   "verdict": "scope-out",
+   "why": "A very natural answer under 'software failure', but the scope explicitly excludes service outages with no separate named failure; the player will feel cheated."
+  },
+  {
+   "guess": "left-pad",
+   "verdict": "bank-gap",
+   "why": "The 2016 npm left-pad unpublishing incident is a named, well-documented failure with its own story; it is not a bug type or generic outage, so the scope admits it and the bank lacks it."
+  },
+  {
+   "guess": "Cloudflare outage",
+   "verdict": "scope-out",
+   "why": "A service/cloud outage, explicitly excluded, though a sensible reading of 'software failure' includes it."
+  },
+  {
+   "guess": "null pointer exception",
+   "verdict": "fair",
+   "why": "A bug type/exception class, which the scope excludes and the Accepts line states; it is a category, not a named failure."
+  },
+  {
+   "guess": "Toyota unintended acceleration",
+   "verdict": "bank-gap",
+   "why": "A named, documented case (firmware/software analysis in the Bookout v. Toyota trial) with its own story; in scope but missing from the bank."
+  },
+  {
+   "guess": "Patriot missile failure",
+   "verdict": "bank-gap",
+   "why": "This is the Dhahran failure, which is in the bank; the matcher rejected the shortened name, so it is an alias gap rather than a missing answer."
+  },
+  {
+   "guess": "Patriot missile",
+   "verdict": "bank-gap",
+   "why": "Same Dhahran failure as above, typed more loosely; an alias gap in matching."
+  },
+  {
+   "guess": "blue screen of death",
+   "verdict": "fair",
+   "why": "An error screen type, i.e. a generic failure display rather than a named incident."
+  },
+  {
+   "guess": "CrowdStrike",
+   "verdict": "scope-out",
+   "why": "The 2024 CrowdStrike update outage is a very famous software failure that the scope excludes as an IT outage; players will feel cheated."
+  },
+  {
+   "guess": "Cyberpunk 2077 launch",
+   "verdict": "scope-out",
+   "why": "A well-known broken-launch story that a sensible reading of 'software failure' includes, but the scope covers named bugs and incidents and does not clearly admit failed product launches; it is arguably a failed product rather than a named failure."
+  },
+  {
+   "guess": "crash",
+   "verdict": "fair",
+   "why": "A generic failure mode, not a specific named failure."
+  },
+  {
+   "guess": "Windows update",
+   "verdict": "fair",
+   "why": "A generic product or process, not a specific named failure."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as production incidents and outages in web/cloud services, which the scope excludes in part; the bank's older hardware, spacecraft and medical failures fall outside that reading."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as safety-critical or embedded failures with real-world consequences; the bank's consumer and web-security entries fall outside it."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as classic textbook case studies; the bank's recent CPU side channels and obscure chip bugs fall outside it."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as consumer-facing crashes, bad updates and broken launches; the bank's spacecraft, military and CPU-vulnerability entries fall outside it."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Mariner 1",
+   "objection": "A web or app developer and a consumer gamer would both say a 1962 rocket is not a software failure they know of."
+  },
+  {
+   "answer": "Pentium F00F bug",
+   "objection": "A web or app developer and a CS student read it as a CPU hardware flaw, not a software failure."
+  },
+  {
+   "answer": "Cyrix coma bug",
+   "objection": "A web or app developer and a CS student see a CPU hardware defect, not software."
+  },
+  {
+   "answer": "Denver International Airport baggage system",
+   "objection": "Systems engineers and web developers see a project management failure rather than a software bug or outage."
+  },
+  {
+   "answer": "Ariane 5 Flight 501",
+   "objection": "A consumer gamer reads it as a rocket failure, not consumer software."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Many players read 'software failure' as outages, crashes and broken launches, which the scope excludes, so CrowdStrike and similar guesses are turned away, while the bank holds many hardware-flaw and spacecraft entries that some readers see as not software.",
+ "reword": "Name a famous bug or defect with its own name (Ariane 5, Heartbleed, Therac-25)",
+ "sourcing": "curated",
+ "sourcing_why": "Named failures are real and documented, but no single registry lists them; someone has to assemble them from Wikipedia categories and incident histories, with fame as the cut.",
+ "structure": "Bank tiers look inverted: Heartbleed and Log4Shell sit in the easiest tier beside Y2K, while Therac-25 and Knight Capital are mid-tier and appear twice (Knight Capital and Knight Capital 2012 trading loss), so duplicates should be merged."
+}

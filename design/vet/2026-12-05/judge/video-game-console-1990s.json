@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Sega Genesis",
+   "verdict": "fair",
+   "why": "Launched in 1988 (Japan) and 1989 (US), so it is a late-1980s console. Its popularity was in the 1990s, but the prompt asks for 1990s consoles, and the Mega Drive is excluded as an alias of a pre-1990 console."
+  },
+  {
+   "guess": "Neo Geo",
+   "verdict": "bank-gap",
+   "why": "Players mean the Neo Geo AES, a 1990 console, and the bare brand name is how people say it. The bank only has 'Neo Geo AES' and 'Neo Geo CD', so the bare name should alias to the AES."
+  },
+  {
+   "guess": "Game Boy",
+   "verdict": "fair",
+   "why": "First released in 1989, so it falls outside the 1990s. Game Boy Color (1998) is the in-scope Game Boy entry."
+  },
+  {
+   "guess": "TurboGrafx-16",
+   "verdict": "fair",
+   "why": "US launch was in 1989 and the PC Engine launched in 1987, so it is pre-1990. The bank has the later TurboDuo and TurboExpress."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Home consoles only, mainstream. They exclude handhelds, tabletop machines and toy-like consoles, which the scope includes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as any 1990s console, including obscure hardware and possibly handhelds, which fits the scope. Only the multimedia-appliance and repackaged-C64 entries bother them."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Home consoles only. They reject all handhelds, including the Virtual Boy and Sega Nomad."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Any console including handhelds and regional systems, which fits the scope. Mild doubts about CDTV, the C64 Games System and Pico concern the kind of machine, not the reading."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Game Gear",
+   "objection": "A handheld, not a home console (web developer and CS student readings)."
+  },
+  {
+   "answer": "Game Boy Color",
+   "objection": "A handheld, not a home console (web developer and CS student readings)."
+  },
+  {
+   "answer": "Virtual Boy",
+   "objection": "A portable or tabletop headset, not a home console (web developer and CS student readings)."
+  },
+  {
+   "answer": "Neo Geo Pocket",
+   "objection": "A handheld, not a home console (web developer and CS student readings)."
+  },
+  {
+   "answer": "Sega Nomad",
+   "objection": "A portable handheld, not a home console (CS student reading)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Many players read 'video game console' as home consoles only, but the scope also counts handhelds and tabletop systems, so the reveal shows handhelds that strongly bother them.",
+ "reword": "Name a video game console from the 1990s (home or handheld)",
+ "sourcing": "curated",
+ "sourcing_why": "Release dates and names are well documented, but the full list of 1990s consoles has to be assembled from several sources and regional names.",
+ "structure": "fine"
+}

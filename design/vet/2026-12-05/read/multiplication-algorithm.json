@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a multiplication algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a named algorithm for multiplying numbers, probably for big integers; they would think of the famous ones from interviews or Wikipedia, and may wonder whether matrix multiplication counts.",
+   "answers": [
+    "Karatsuba",
+    "Strassen",
+    "long multiplication",
+    "Schönhage-Strassen",
+    "FFT multiplication",
+    "Toom-Cook"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a method used to multiply binary numbers in hardware or software, such as in an ALU or multiplier circuit, narrowing to integer and fixed-width multipliers.",
+   "answers": [
+    "Booth",
+    "shift and add",
+    "Wallace tree",
+    "Dadda",
+    "Karatsuba",
+    "Baugh-Wooley"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a named algorithm for multiplying integers (or matrices) from an algorithms course, with asymptotic complexity in mind.",
+   "answers": [
+    "Karatsuba",
+    "Strassen",
+    "Schönhage-Strassen",
+    "Toom-Cook",
+    "Booth",
+    "Harvey-van der Hoeven"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a way of multiplying numbers, widening it to include schoolbook and mental-math methods as well as any computer algorithm they have heard of.",
+   "answers": [
+    "long multiplication",
+    "Karatsuba",
+    "lattice",
+    "FFT",
+    "binary multiplication",
+    "Russian peasant"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Matrix multiplication algorithm (Strassen, Coppersmith-Winograd, Winograd, AlphaTensor)",
+  "Hardware multiplier architecture or circuit (Wallace tree, Dadda, array multiplier, Booth encoder)",
+  "Modular multiplication for cryptography (Montgomery, Barrett)",
+  "Any manual or pen-and-paper method, including non-computing ones (lattice, Russian peasant, Egyptian, Vedic, grid or box method)",
+  "Polynomial multiplication algorithm",
+  "Floating-point multiplication procedure",
+  "Algorithm in the broad sense, including the multiplication step of other things, such as scalar multiplication on elliptic curves (double-and-add)"
+ ]
+}

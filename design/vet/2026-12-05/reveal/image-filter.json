@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Butterworth filter",
+     "why": "Analog/DSP frequency-response design, not an image effect in CSS/Canvas/Photoshop."
+    },
+    {
+     "answer": "Gabor filter",
+     "why": "Feature-extraction kernel from vision, not a picture effect."
+    },
+    {
+     "answer": "Savitzky-Golay filter",
+     "why": "1D signal smoothing, not an image filter I'd apply to pictures."
+    },
+    {
+     "answer": "Wiener filter",
+     "why": "Signal restoration theory, not a CSS/Photoshop-style filter."
+    },
+    {
+     "answer": "DexiNed",
+     "why": "A deep-learning edge detection network, not a filter function."
+    },
+    {
+     "answer": "BlurPool",
+     "why": "A neural network pooling layer, not an image filter."
+    },
+    {
+     "answer": "Richardson-Lucy deconvolution",
+     "why": "Scientific deconvolution algorithm, not an image effect."
+    },
+    {
+     "answer": "gray world",
+     "why": "A color constancy assumption/algorithm, not a filter effect."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "sepia",
+     "why": "Consumer color effect, not signal-processing filtering."
+    },
+    {
+     "answer": "vignette",
+     "why": "Artistic effect, not a signal filter."
+    },
+    {
+     "answer": "CRT scanlines",
+     "why": "Stylistic display effect, not filtering of image data."
+    },
+    {
+     "answer": "Chromatic aberration",
+     "why": "A lens artifact or game effect, not a filter."
+    },
+    {
+     "answer": "oil paint",
+     "why": "Artistic effect, not an algorithmic vision-pipeline filter."
+    },
+    {
+     "answer": "feColorMatrix",
+     "why": "An SVG element, not a filter in the signal sense."
+    },
+    {
+     "answer": "BlurPool",
+     "why": "A neural network layer, not an image filter."
+    },
+    {
+     "answer": "Savitzky-Golay filter",
+     "why": "1D signal smoothing, not typically an image filter."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "sepia",
+     "why": "Consumer photo effect, not a classic course filter."
+    },
+    {
+     "answer": "vignette",
+     "why": "Consumer photo effect."
+    },
+    {
+     "answer": "CRT scanlines",
+     "why": "Display/game effect, not a textbook filter."
+    },
+    {
+     "answer": "Chromatic aberration",
+     "why": "Lens artifact or game effect, not a textbook filter."
+    },
+    {
+     "answer": "oil paint",
+     "why": "Consumer artistic effect."
+    },
+    {
+     "answer": "feColorMatrix",
+     "why": "A web SVG primitive, not a classic named filter."
+    },
+    {
+     "answer": "BlurPool",
+     "why": "A deep-learning layer, not a classic filter."
+    },
+    {
+     "answer": "DexiNed",
+     "why": "A neural network, not a classic filter."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Butterworth filter",
+     "why": "Signal-processing term, not a photo or video effect."
+    },
+    {
+     "answer": "Savitzky-Golay filter",
+     "why": "Math smoothing technique, not an app effect."
+    },
+    {
+     "answer": "Wiener filter",
+     "why": "Textbook DSP, not a photo effect."
+    },
+    {
+     "answer": "Gabor filter",
+     "why": "Vision feature-extraction kernel, not a photo effect."
+    },
+    {
+     "answer": "Sobel operator",
+     "why": "An edge-detection operator, not an effect I would apply."
+    },
+    {
+     "answer": "Laplacian operator",
+     "why": "A math operator, not a photo effect."
+    },
+    {
+     "answer": "Richardson-Lucy deconvolution",
+     "why": "Scientific algorithm, not an effect."
+    },
+    {
+     "answer": "DexiNed",
+     "why": "A neural network model, not a photo or video filter."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "SDF",
+     "why": "Sounds like a file format or definition language, not a parser generator I'd name"
+    },
+    {
+     "answer": "TMG",
+     "why": "Ancient obscure tool, not a modern grammar-based generator"
+    },
+    {
+     "answer": "META II",
+     "why": "1960s compiler-writing system, not a parser generator in my sense"
+    },
+    {
+     "answer": "Compiler Description Language",
+     "why": "A generic name, not a specific tool I'd recognize as a parser generator"
+    },
+    {
+     "answer": "S/SL",
+     "why": "A syntax/semantic language, not a parser generator I'd think of"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Rascal",
+     "why": "A metaprogramming language, not a yacc/lex-style C parser generator"
+    },
+    {
+     "answer": "SDF",
+     "why": "A syntax definition formalism, not a yacc-lineage tool"
+    },
+    {
+     "answer": "Compiler Description Language",
+     "why": "Not a specific yacc-like tool generating C parser code"
+    },
+    {
+     "answer": "Xtext",
+     "why": "A language-workbench framework for Eclipse, not a C parser generator"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "tree-sitter",
+     "why": "An incremental parsing library for editors, not a textbook LL/LR generator"
+    },
+    {
+     "answer": "Rascal",
+     "why": "A metaprogramming language and workbench rather than a parser generator"
+    },
+    {
+     "answer": "Xtext",
+     "why": "A language engineering framework, more than a parser generator"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

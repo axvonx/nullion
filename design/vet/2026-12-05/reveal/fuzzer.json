@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Csmith",
+     "why": "It generates random C programs to test compilers. That isn't a tool that feeds malformed input to programs."
+    },
+    {
+     "answer": "YARPGen",
+     "why": "It's a random program generator for compiler testing, not a fuzzer in the input-mangling sense."
+    },
+    {
+     "answer": "Go native fuzzing",
+     "why": "It's a built-in language feature, not a named fuzzing tool."
+    },
+    {
+     "answer": "P2IM",
+     "why": "It's a firmware peripheral-modeling research system, not a fuzzer I'd name."
+    },
+    {
+     "answer": "Redqueen",
+     "why": "It's a research technique/paper, not a tool I'd think of as a fuzzer."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "wfuzz",
+     "why": "It's a web brute-forcing fuzzer with no coverage guidance, and it targets web apps rather than native code."
+    },
+    {
+     "answer": "ffuf",
+     "why": "It's a web content discovery fuzzer, not coverage-guided and not for native code."
+    },
+    {
+     "answer": "Sulley",
+     "why": "It's a blind, generation-based protocol fuzzer with no coverage feedback."
+    },
+    {
+     "answer": "SPIKE",
+     "why": "It's an old block-based network protocol fuzzer with no coverage guidance."
+    },
+    {
+     "answer": "Radamsa",
+     "why": "It's a black-box mutational fuzzer with no coverage feedback."
+    },
+    {
+     "answer": "zzuf",
+     "why": "It's a simple random bit-flipping fuzzer, not coverage-guided."
+    },
+    {
+     "answer": "Peach",
+     "why": "It's a generation/model-based fuzzer, not coverage-guided."
+    },
+    {
+     "answer": "DotDotPwn",
+     "why": "It's a directory traversal fuzzer for web and FTP services, not a coverage-guided native code fuzzer."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Csmith",
+     "why": "It's a random program generator for compiler testing, which I'd file under differential testing rather than fuzzing."
+    },
+    {
+     "answer": "YARPGen",
+     "why": "It's a random program generator for compilers, which is borderline fuzzing."
+    },
+    {
+     "answer": "Go native fuzzing",
+     "why": "It's a language feature rather than a distinct named tool."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Csmith",
+     "why": "It makes random programs to test compilers. That isn't a hacking tool."
+    },
+    {
+     "answer": "YARPGen",
+     "why": "It's a compiler test generator, not a hacking or security tool."
+    },
+    {
+     "answer": "SQLsmith",
+     "why": "It generates random SQL queries to test databases. That's developer testing, not hacking."
+    },
+    {
+     "answer": "Go native fuzzing",
+     "why": "It's a programming language feature, not a hacking tool."
+    },
+    {
+     "answer": "cargo-fuzz",
+     "why": "It's a Rust developer testing plugin, not a hacking tool I'd recognize."
+    },
+    {
+     "answer": "Atheris",
+     "why": "It's a Python fuzzing library for developers, not a hacking tool."
+    },
+    {
+     "answer": "JQF",
+     "why": "It's a Java testing research framework, not a security tool."
+    },
+    {
+     "answer": "Zest",
+     "why": "It's an academic algorithm in a Java testing framework, not a hacking tool."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

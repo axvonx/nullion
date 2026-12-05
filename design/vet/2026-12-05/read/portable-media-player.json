@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a portable media player",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a consumer device for playing music/video on the go, so they think of famous hardware like the iPod and Walkman, and also maybe phone-era media apps.",
+   "answers": [
+    "iPod",
+    "Walkman",
+    "Zune",
+    "Discman",
+    "iPod Touch",
+    "MP3 player"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a dedicated handheld digital audio/video player device, thinking of specific hardware brands and models and the codecs/SoCs inside them.",
+   "answers": [
+    "iPod",
+    "Zune",
+    "Sansa",
+    "iriver",
+    "Cowon",
+    "Walkman"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known portable music player product from computing history, narrowing to the classic MP3 player era.",
+   "answers": [
+    "iPod",
+    "Walkman",
+    "Zune",
+    "Discman",
+    "Rio",
+    "MP3 player"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a handheld device for playing music/video, widening to include gaming handhelds and hobbyist DAPs that play media, and possibly software like Rockbox.",
+   "answers": [
+    "iPod",
+    "PSP",
+    "Zune",
+    "Sansa",
+    "FiiO",
+    "Walkman"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Portable media player software/apps (VLC, Winamp, Plex mobile) rather than hardware",
+  "Only dedicated digital audio players (DAPs) for audiophiles, such as FiiO, Astell&Kern, Sony NW",
+  "Any portable device that plays media, including smartphones, tablets, Nintendo DS, PSP, Game Boy-type handhelds",
+  "Analog/physical-media portable players only, like cassette Walkman, Discman, portable CD/MiniDisc players",
+  "Portable video players such as Archos, PSP UMD, or portable DVD players",
+  "Streaming devices that are portable, such as Chromecast, Fire TV Stick, or Apple TV",
+  "Portable media player as a category name or format (PMP, DAP, MP3 player)"
+ ]
+}

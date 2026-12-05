@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "418 I'm a teapot",
+     "why": "April Fools' joke code (RFC 2324), not a real standard status code in practice, though it is registered"
+    },
+    {
+     "answer": "102 Processing",
+     "why": "WebDAV extension, deprecated; not a core standard HTTP code"
+    },
+    {
+     "answer": "207 Multi-Status",
+     "why": "WebDAV-specific, not core HTTP"
+    },
+    {
+     "answer": "208 Already Reported",
+     "why": "WebDAV extension, not core HTTP"
+    },
+    {
+     "answer": "226 IM Used",
+     "why": "Delta-encoding extension, essentially never used"
+    },
+    {
+     "answer": "305 Use Proxy",
+     "why": "Deprecated, no longer part of the standard in practice"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "418 I'm a teapot",
+     "why": "A joke code, not something seen in logs or real servers"
+    },
+    {
+     "answer": "103 Early Hints",
+     "why": "Rarely seen in logs or embedded servers"
+    },
+    {
+     "answer": "207 Multi-Status",
+     "why": "WebDAV-only, not seen in embedded REST endpoints"
+    },
+    {
+     "answer": "208 Already Reported",
+     "why": "WebDAV-only, not seen in embedded REST endpoints"
+    },
+    {
+     "answer": "226 IM Used",
+     "why": "Delta-encoding extension, never seen in practice"
+    },
+    {
+     "answer": "506 Variant Also Negotiates",
+     "why": "Transparent content negotiation, never seen in real logs"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "418 I'm a teapot",
+     "why": "From the April Fools RFC 2324, not part of the RFC 9110 spec I studied"
+    },
+    {
+     "answer": "102 Processing",
+     "why": "WebDAV (RFC 2518/4918), not in RFC 9110"
+    },
+    {
+     "answer": "207 Multi-Status",
+     "why": "WebDAV (RFC 4918), not in RFC 9110"
+    },
+    {
+     "answer": "208 Already Reported",
+     "why": "WebDAV extension (RFC 5842), not in RFC 9110"
+    },
+    {
+     "answer": "226 IM Used",
+     "why": "RFC 3229 delta encoding, not in RFC 9110"
+    },
+    {
+     "answer": "423 Locked",
+     "why": "WebDAV (RFC 4918), not in RFC 9110"
+    },
+    {
+     "answer": "424 Failed Dependency",
+     "why": "WebDAV (RFC 4918), not in RFC 9110"
+    },
+    {
+     "answer": "508 Loop Detected",
+     "why": "WebDAV extension (RFC 5842), not in RFC 9110"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "200 OK",
+     "why": "It's not an error number; a successful response is not what I see when a page fails"
+    },
+    {
+     "answer": "201 Created",
+     "why": "Success code, not an error I would see in the browser"
+    },
+    {
+     "answer": "202 Accepted",
+     "why": "Success code, not an error"
+    },
+    {
+     "answer": "204 No Content",
+     "why": "Success code, not an error"
+    },
+    {
+     "answer": "206 Partial Content",
+     "why": "Success code, not an error"
+    },
+    {
+     "answer": "301 Moved Permanently",
+     "why": "Redirect, not an error shown when a page fails"
+    },
+    {
+     "answer": "302 Found",
+     "why": "Redirect, not an error page"
+    },
+    {
+     "answer": "101 Switching Protocols",
+     "why": "Informational code, not an error and never shown in the browser"
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

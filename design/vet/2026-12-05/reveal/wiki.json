@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Notion",
+     "why": "Notion is a notes/workspace app, not a wiki."
+    },
+    {
+     "answer": "Obsidian",
+     "why": "Obsidian is a local note-taking app, not a wiki."
+    },
+    {
+     "answer": "Roam Research",
+     "why": "Roam is a networked note tool, not a wiki."
+    },
+    {
+     "answer": "Trac",
+     "why": "Trac is a bug tracker/project tool that merely includes a wiki."
+    },
+    {
+     "answer": "Fossil",
+     "why": "Fossil is a version control system that bundles a wiki, not a wiki."
+    },
+    {
+     "answer": "Everything2",
+     "why": "Everything2 is a user-written content site, not really a wiki."
+    },
+    {
+     "answer": "Baidu Baike",
+     "why": "Baidu Baike is a closed online encyclopedia, not a real wiki."
+    },
+    {
+     "answer": "GitBook",
+     "why": "GitBook is a documentation platform, not really a wiki."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Wikipedia",
+     "why": "Wikipedia is a general knowledge site, not wiki software for technical or internal docs."
+    },
+    {
+     "answer": "Fandom",
+     "why": "Fandom is a fan-content hosting site, not a technical wiki engine."
+    },
+    {
+     "answer": "Notion",
+     "why": "Notion is a workspace/notes app, not a wiki engine."
+    },
+    {
+     "answer": "Obsidian",
+     "why": "Obsidian is a personal note app, not a wiki engine."
+    },
+    {
+     "answer": "Roam Research",
+     "why": "Roam is a note-taking tool, not a wiki engine."
+    },
+    {
+     "answer": "Conservapedia",
+     "why": "Conservapedia is a general-knowledge political site, not a technical wiki."
+    },
+    {
+     "answer": "Lurkmore",
+     "why": "Lurkmore is a meme humor site, not a technical wiki."
+    },
+    {
+     "answer": "Sogou Baike",
+     "why": "Sogou Baike is a consumer encyclopedia, not a wiki engine."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Notion",
+     "why": "Notion is not a wiki in Cunningham's sense."
+    },
+    {
+     "answer": "Obsidian",
+     "why": "Obsidian is a personal note tool, not a collaborative wiki."
+    },
+    {
+     "answer": "Roam Research",
+     "why": "Roam is a notes tool, not a canonical wiki."
+    },
+    {
+     "answer": "Baidu Baike",
+     "why": "Baidu Baike is editorially controlled, not an open wiki."
+    },
+    {
+     "answer": "Sogou Baike",
+     "why": "Sogou Baike is a controlled encyclopedia, not an open wiki."
+    },
+    {
+     "answer": "Baike.com",
+     "why": "Baike.com is a controlled encyclopedia, not a true wiki."
+    },
+    {
+     "answer": "Fossil",
+     "why": "Fossil is a version control system, not a canonical wiki."
+    },
+    {
+     "answer": "Everything2",
+     "why": "Everything2 lacks the open-edit wiki model."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "MediaWiki",
+     "why": "MediaWiki is wiki software, not a website I'd read for reference."
+    },
+    {
+     "answer": "DokuWiki",
+     "why": "DokuWiki is wiki software, not a site."
+    },
+    {
+     "answer": "Wiki.js",
+     "why": "Wiki.js is wiki software, not a site."
+    },
+    {
+     "answer": "TiddlyWiki",
+     "why": "TiddlyWiki is software, not a website."
+    },
+    {
+     "answer": "Confluence",
+     "why": "Confluence is a corporate software product, not a reference site."
+    },
+    {
+     "answer": "Notion",
+     "why": "Notion is a notes app, not a wiki website."
+    },
+    {
+     "answer": "Obsidian",
+     "why": "Obsidian is a notes app, not a wiki website."
+    },
+    {
+     "answer": "Roam Research",
+     "why": "Roam is a notes app, not a wiki website."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

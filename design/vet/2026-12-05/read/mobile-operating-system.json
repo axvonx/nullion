@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a smartphone or mobile operating system",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asked for the platforms they target when building apps, so the big two first, then other mobile OSes they know of, treating 'smartphone OS' and 'mobile OS' as the same list.",
+   "answers": [
+    "Android",
+    "iOS",
+    "iPadOS",
+    "HarmonyOS",
+    "KaiOS",
+    "Windows Phone"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Widens it to any OS that runs on phone-class hardware, including open-source Linux-based and legacy or embedded-ish mobile platforms, not just the consumer duopoly.",
+   "answers": [
+    "Android",
+    "iOS",
+    "Tizen",
+    "Sailfish OS",
+    "postmarketOS",
+    "Symbian"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Names the canonical mobile OSes from textbooks and history, including defunct ones, treating it as a general recall question.",
+   "answers": [
+    "Android",
+    "iOS",
+    "Symbian",
+    "BlackBerry OS",
+    "Windows Phone",
+    "Palm OS"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Thinks of phones they have owned or heard of, including custom ROMs and well-known forks, and narrows to consumer-facing names rather than technical ones.",
+   "answers": [
+    "Android",
+    "iOS",
+    "LineageOS",
+    "Windows Phone",
+    "HarmonyOS",
+    "Ubuntu Touch"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only currently maintained or actively sold smartphone OSes (excluding defunct ones like Symbian, webOS, Windows Phone)",
+  "Only the dominant market-share OSes (Android and iOS)",
+  "Mobile OS broadly including tablets and wearables (iPadOS, watchOS, Wear OS)",
+  "Android-based vendor skins or custom ROMs counted as separate OSes (One UI, MIUI, LineageOS, GrapheneOS)",
+  "Device or phone names mistaken for OSes (iPhone, Galaxy, Pixel)",
+  "Historical or legacy mobile OSes only",
+  "Linux-based open or alternative mobile OSes only (Ubuntu Touch, postmarketOS, Sailfish OS)",
+  "Mobile OS kernel or underlying base (Linux, Darwin, XNU)"
+ ]
+}

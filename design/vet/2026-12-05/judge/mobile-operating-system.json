@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Holds 'smartphone OS' to platforms they would target; would object to Newton OS, Windows CE, Magic Cap, PenPoint OS, iPadOS (PDA/tablet/embedded) and LineageOS, GrapheneOS, Paranoid Android (Android ROMs)."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants phone-class hardware only; would object to Newton OS, PenPoint OS, Magic Cap, Windows RT, iPadOS, BlackBerry Tablet OS, OpenZaurus, Familiar Linux (PDA/tablet OSes)."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants canonical phone OSes; would object to LineageOS, crDroid, AOKP, SlimRoms, PixelExperience, Resurrection Remix OS (hobbyist ROMs) and Newton OS, Magic Cap (PDA OSes)."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Wants consumer-facing names; would object to Windows CE, EPOC, Mer, Access Linux Platform, Mobilinux, REX OS, Qt Extended, SHR (technical or middleware names)."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "LineageOS",
+   "objection": "Developer and CS-student readings call it a custom Android ROM, not a distinct OS or canonical mobile OS."
+  },
+  {
+   "answer": "crDroid",
+   "objection": "CS-student reading calls it a hobbyist Android ROM, not a textbook OS; it sits beside AOKP, SlimRoms and others like it."
+  },
+  {
+   "answer": "Newton OS",
+   "objection": "Developer, engineer and student readings say it ran on PDAs, not phones."
+  },
+  {
+   "answer": "iPadOS",
+   "objection": "Developer and engineer readings say it is a tablet OS, not a smartphone OS."
+  },
+  {
+   "answer": "Windows CE",
+   "objection": "Developer and gamer readings see a general embedded OS, not a smartphone OS or consumer phone name."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Smartphone or mobile OS' reads as phone OSes only to several player types, but the bank also holds PDA and tablet OSes and a run of Android ROMs that those readers reject.",
+ "reword": "Name a mobile operating system (phone, PDA or tablet; not a launcher or skin)",
+ "sourcing": "curated",
+ "sourcing_why": "Wikipedia categories list many mobile OSes, but someone must assemble and prune them across vendors, eras and Android forks, and there is no authoritative registry.",
+ "structure": "fine"
+}

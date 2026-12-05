@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an x86 instruction",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any assembly mnemonic from the x86 CPU instruction set, though they only vaguely know it and would stick to the few they have seen in disassembly or Stack Overflow.",
+   "answers": [
+    "mov",
+    "push",
+    "pop",
+    "jmp",
+    "add",
+    "call"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an x86 machine instruction mnemonic, and they would start with the everyday ones but quickly move to more specific ones, including SIMD and system instructions.",
+   "answers": [
+    "mov",
+    "lea",
+    "xor",
+    "cmp",
+    "syscall",
+    "cpuid"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an instruction from the x86 ISA as covered in a computer architecture or assembly course, so basic integer, stack and control-flow mnemonics.",
+   "answers": [
+    "mov",
+    "add",
+    "sub",
+    "push",
+    "pop",
+    "jmp"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something the x86 processor can be told to do or an instruction set extension, so they would mix real mnemonics with extension names like SSE or AVX.",
+   "answers": [
+    "mov",
+    "nop",
+    "AVX",
+    "SSE",
+    "add",
+    "jmp"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Instruction set extension or feature rather than a single instruction (SSE, AVX, MMX, AES-NI, x86-64, VT-x)",
+  "Any x86-family instruction including 16-bit/real-mode or x87 floating-point instructions (fld, fadd)",
+  "A system-level or privileged instruction specifically (hlt, cli, lgdt, wrmsr)",
+  "A machine code opcode or byte value (0x90, 0xCC) rather than an assembly mnemonic",
+  "A full assembly statement with operands (mov eax, 1) rather than only the mnemonic",
+  "An x86 CPU model or processor (8086, 80386, Pentium) read as 'x86 ... name'",
+  "Instruction in the sense of the CPU pipeline or a micro-operation rather than an ISA mnemonic"
+ ]
+}

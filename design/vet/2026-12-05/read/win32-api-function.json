@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a Windows API function",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any function from the Win32/Windows API that a program can call, so they think of the well-known ones like MessageBox and CreateFile, widening to anything in the Windows SDK.",
+   "answers": [
+    "CreateFile",
+    "MessageBox",
+    "CreateProcess",
+    "GetLastError",
+    "ReadFile",
+    "WriteFile"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "A Win32 or NT-level function exported from kernel32, user32 or ntdll, so they lean toward low-level calls for memory, handles, threads and drivers.",
+   "answers": [
+    "CreateFile",
+    "VirtualAlloc",
+    "DeviceIoControl",
+    "CreateThread",
+    "NtCreateFile",
+    "WaitForSingleObject"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A classic Win32 API call as shown in OS textbooks such as Silberschatz and in Windows programming books like Petzold, so they think of process, thread and file examples.",
+   "answers": [
+    "CreateProcess",
+    "CreateFile",
+    "CreateThread",
+    "WaitForSingleObject",
+    "ReadFile",
+    "CloseHandle"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A function name they have seen in error messages, modding or cheat tools, DLL errors, or scripting, so they pick short famous ones and widen to anything that looks like an API call.",
+   "answers": [
+    "MessageBox",
+    "CreateFile",
+    "GetAsyncKeyState",
+    "SetWindowPos",
+    "FindWindow",
+    "GetTickCount"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only the classic Win32 API (kernel32, user32, gdi32), excluding COM, .NET, WinRT and DirectX",
+  "Any API call from Windows including DirectX, Direct3D, WinRT, .NET or COM interfaces",
+  "Native NT API (Nt/Zw functions, ntdll) only",
+  "Windows API function names as shown in the API Documentation, with the A/W suffix such as CreateFileA or CreateFileW",
+  "Windows system calls or syscalls as an OS concept, rather than documented API functions",
+  "Windows command-line commands or PowerShell cmdlets mistaken for functions"
+ ]
+}

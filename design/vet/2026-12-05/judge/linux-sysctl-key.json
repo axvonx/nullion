@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "kernel.shmmax",
+   "verdict": "bank-gap",
+   "why": "Real key at /proc/sys/kernel/shmmax, documented in admin-guide/sysctl/kernel.rst, and in scope. The bank is missing it."
+  },
+  {
+   "guess": "kernel.hostname",
+   "verdict": "bank-gap",
+   "why": "Real key at /proc/sys/kernel/hostname, documented in kernel.rst, and in scope. The bank is missing it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as performance-tuning keys (net/vm). Would object to dev.cdrom.lock, abi.vsyscall32 and debug.exception-trace."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any /proc/sys tunable in dotted form, which is the scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as well-known OS or networking course keys. Would object to dev.cdrom.lock and net.ipv4.vs.sync_qlen_max."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as performance-tweak keys. Would object to kernel.yama.ptrace_scope, kernel.modules_disabled, net.ipv4.icmp_echo_ignore_all, kernel.ctrl-alt-del, dev.cdrom.lock and kernel.unprivileged_bpf_disabled."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "dev.cdrom.lock",
+   "objection": "Gamer, developer and student readings all see a CD-ROM tray setting as not a performance or standard-course tunable."
+  },
+  {
+   "answer": "net.ipv4.vs.sync_qlen_max",
+   "objection": "CS student: niche IPVS load-balancer key, outside standard networking coursework."
+  },
+  {
+   "answer": "kernel.yama.ptrace_scope",
+   "objection": "Gamer: security hardening, not a performance tweak."
+  },
+  {
+   "answer": "kernel.modules_disabled",
+   "objection": "Gamer: security lockdown switch, not a performance setting."
+  },
+  {
+   "answer": "debug.exception-trace",
+   "objection": "Developer: debug output toggle, not a tuning parameter."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'sysctl key' as performance-tuning keys, but the scope accepts any /proc/sys tunable (security, hardware, debug), and two real keys (kernel.shmmax, kernel.hostname) were turned away.",
+ "reword": "Name a Linux sysctl key (any tunable under /proc/sys, e.g. vm.swappiness)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The kernel's sysctl tables, /proc/sys and the admin-guide/sysctl docs define the full member list.",
+ "structure": "fine"
+}

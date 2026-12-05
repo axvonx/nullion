@@ -1,0 +1,133 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "quantum signal processing",
+     "why": "That's a technique/framework, not a named algorithm I'd give."
+    },
+    {
+     "answer": "linear combination of unitaries",
+     "why": "Sounds like a method or primitive, not an algorithm."
+    },
+    {
+     "answer": "qubitization",
+     "why": "A technique for Hamiltonian simulation, not an algorithm in my sense."
+    },
+    {
+     "answer": "Trotter-based simulation",
+     "why": "A simulation method, not a famous named algorithm."
+    },
+    {
+     "answer": "quantum sort",
+     "why": "Sounds generic, not a recognized named quantum algorithm."
+    },
+    {
+     "answer": "quantum Fourier transform",
+     "why": "A subroutine, not a standalone algorithm."
+    },
+    {
+     "answer": "quantum period finding",
+     "why": "A generic description of what Shor's does, not a distinct name."
+    },
+    {
+     "answer": "amplitude amplification",
+     "why": "A subroutine/technique, not a famous algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "quantum sort",
+     "why": "Generic label, not an established named algorithm."
+    },
+    {
+     "answer": "quantum signal processing",
+     "why": "A framework/technique rather than an algorithm running on hardware."
+    },
+    {
+     "answer": "linear combination of unitaries",
+     "why": "A technique/primitive, not an algorithm."
+    },
+    {
+     "answer": "qubitization",
+     "why": "A technique for block encoding/simulation, not a standalone algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "quantum sort",
+     "why": "Not a canonical named algorithm in Nielsen and Chuang."
+    },
+    {
+     "answer": "Rodeo algorithm",
+     "why": "Niche research method, not in the textbook canon."
+    },
+    {
+     "answer": "quantum mean estimation",
+     "why": "A generic task, not a named canonical algorithm."
+    },
+    {
+     "answer": "quantum period finding",
+     "why": "A problem description/subroutine rather than a named algorithm."
+    },
+    {
+     "answer": "quantum eigenvalue transformation of unitary matrices",
+     "why": "A technique/framework, not a textbook algorithm."
+    },
+    {
+     "answer": "Trotter-based simulation",
+     "why": "A simulation method, not a named quantum algorithm in the canon."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "quantum Fourier transform",
+     "why": "Sounds like a math tool, not an algorithm from encryption-breaking news."
+    },
+    {
+     "answer": "linear combination of unitaries",
+     "why": "Sounds like math jargon, not an algorithm."
+    },
+    {
+     "answer": "quantum signal processing",
+     "why": "Sounds like a technique, not an algorithm in the news."
+    },
+    {
+     "answer": "qubitization",
+     "why": "Sounds like a concept, not an algorithm."
+    },
+    {
+     "answer": "quantum sort",
+     "why": "Sounds generic, not a real famous algorithm."
+    },
+    {
+     "answer": "Trotter-based simulation",
+     "why": "A physics simulation technique, not an algorithm I'd recognize."
+    },
+    {
+     "answer": "quantum mean estimation",
+     "why": "Sounds like a statistics task, not a famous algorithm."
+    },
+    {
+     "answer": "quantum period finding",
+     "why": "Describes a task, not a named algorithm."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

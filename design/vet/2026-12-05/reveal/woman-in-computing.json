@@ -1,0 +1,85 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Tsong Yueh Chen",
+     "why": "Not a woman. He is a male software-testing researcher."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Tsong Yueh Chen",
+     "why": "Not a woman. He is a male software-testing researcher."
+    },
+    {
+     "answer": "Timnit Gebru",
+     "why": "AI ethics and advocacy, not a hardware, systems or language contribution."
+    },
+    {
+     "answer": "Joy Buolamwini",
+     "why": "Algorithmic-bias research and activism, not a systems contribution."
+    },
+    {
+     "answer": "Lucy Suchman",
+     "why": "An anthropologist of human-computer interaction, not a systems or hardware person."
+    },
+    {
+     "answer": "Sue Black",
+     "why": "Known for advocacy and preserving Bletchley Park, not a technical contribution to systems."
+    },
+    {
+     "answer": "Katie Bouman",
+     "why": "Imaging algorithm for the black hole picture, not systems or hardware."
+    },
+    {
+     "answer": "Fei-Fei Li",
+     "why": "AI and vision research, not hardware, systems or languages."
+    },
+    {
+     "answer": "Regina Barzilay",
+     "why": "Machine learning for NLP and medicine, far from hardware or systems."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Tsong Yueh Chen",
+     "why": "Not a woman, so he doesn't belong in a list of female pioneers."
+    },
+    {
+     "answer": "Limor Fried",
+     "why": "A hardware entrepreneur (Adafruit), not a textbook computer scientist or Turing-level pioneer."
+    },
+    {
+     "answer": "Lucy Suchman",
+     "why": "An anthropologist, not a computer scientist."
+    },
+    {
+     "answer": "Mary Lou Jepsen",
+     "why": "An entrepreneur and display engineer, not a history-of-computing figure."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "objects_to": [
+    {
+     "answer": "Tsong Yueh Chen",
+     "why": "Not a woman. He is a male researcher."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

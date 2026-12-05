@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Lenslok",
+     "why": "1980s physical lens code scheme for games, not media/app DRM or license keys"
+    },
+    {
+     "answer": "10NES",
+     "why": "NES console lockout chip, hardware protection, not app or streaming DRM"
+    },
+    {
+     "answer": "code wheel",
+     "why": "Paper manual-based game protection, not software DRM tech"
+    },
+    {
+     "answer": "Video Encoded Invisible Light",
+     "why": "Obscure analog video watermark/protection, not app or streaming DRM"
+    },
+    {
+     "answer": "Analog Protection System",
+     "why": "Analog video copy-protection signal, not streaming or app DRM"
+    },
+    {
+     "answer": "Serial Copy Management System",
+     "why": "Digital audio tape copy-limiting standard, not app or streaming DRM"
+    },
+    {
+     "answer": "region lock",
+     "why": "A restriction policy, not a DRM scheme or technology itself"
+    },
+    {
+     "answer": "Digimarc",
+     "why": "A watermarking company, not a DRM scheme"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Adobe Digital Editions",
+     "why": "An ebook reader application, not a low-level protection mechanism"
+    },
+    {
+     "answer": "Windows Genuine Advantage",
+     "why": "Software validation program, not a hardware or low-level mechanism"
+    },
+    {
+     "answer": "Office Genuine Advantage",
+     "why": "Software validation program, not a hardware or low-level mechanism"
+    },
+    {
+     "answer": "Microsoft Product Activation",
+     "why": "Software license activation, not hardware or low-level protection"
+    },
+    {
+     "answer": "Coral Consortium",
+     "why": "An interoperability consortium, not a protection mechanism"
+    },
+    {
+     "answer": "Project DReaM",
+     "why": "Open DRM research project, not a hardware mechanism"
+    },
+    {
+     "answer": "Readium LCP",
+     "why": "Ebook licensing software scheme, not a hardware or low-level mechanism"
+    },
+    {
+     "answer": "Kindle DRM",
+     "why": "Ebook software DRM, not a hardware or low-level mechanism"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Lenslok",
+     "why": "Obscure 1980s game gimmick, not a canonical textbook DRM scheme"
+    },
+    {
+     "answer": "code wheel",
+     "why": "Paper manual-based game protection, not a textbook scheme"
+    },
+    {
+     "answer": "Steam CEG",
+     "why": "Game-specific wrapper, not a textbook DRM scheme"
+    },
+    {
+     "answer": "Windows Genuine Advantage",
+     "why": "OS validation program, not a media DRM scheme"
+    },
+    {
+     "answer": "Themida",
+     "why": "Packer/obfuscator, not a media DRM scheme"
+    },
+    {
+     "answer": "VMProtect",
+     "why": "Code virtualization protector, not a media DRM scheme"
+    },
+    {
+     "answer": "region lock",
+     "why": "A policy, not an encryption scheme"
+    },
+    {
+     "answer": "Extended Copy Protection",
+     "why": "Sony rootkit-like CD software, scandal rather than textbook canon"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "High-bandwidth Digital Content Protection",
+     "why": "HDMI video link protection, not a game or PC media protection"
+    },
+    {
+     "answer": "Content Scramble System",
+     "why": "DVD encryption, not game copy protection"
+    },
+    {
+     "answer": "FairPlay",
+     "why": "Apple music/video DRM, not a game protection"
+    },
+    {
+     "answer": "Widevine",
+     "why": "Browser streaming DRM, not a game protection"
+    },
+    {
+     "answer": "Conax",
+     "why": "Pay-TV conditional access, not a game protection"
+    },
+    {
+     "answer": "VideoGuard",
+     "why": "Pay-TV conditional access, not a game protection"
+    },
+    {
+     "answer": "Nagravision",
+     "why": "Pay-TV conditional access, not a game protection"
+    },
+    {
+     "answer": "Kindle DRM",
+     "why": "Ebook DRM, not a game protection"
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

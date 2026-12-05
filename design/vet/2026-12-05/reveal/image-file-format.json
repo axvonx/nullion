@@ -1,0 +1,113 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "VML",
+     "why": "It's an XML markup language for vector graphics in old IE/Office, not an image file format."
+    },
+    {
+     "answer": "Sixel",
+     "why": "It's a terminal graphics escape-sequence encoding, not a file format used on the web or in apps."
+    },
+    {
+     "answer": "FITS",
+     "why": "It's an astronomy data container, not a web or app image format."
+    },
+    {
+     "answer": "VICAR",
+     "why": "It's a NASA/JPL science data format, nothing to do with web or app images."
+    },
+    {
+     "answer": "JBIG",
+     "why": "It's a bilevel compression standard rather than an image file type I'd ever ship."
+    },
+    {
+     "answer": "PlayStation TIM",
+     "why": "It's a console-specific texture format, not a web or app format."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "VML",
+     "why": "It's a markup language for vector graphics, not an image file format."
+    },
+    {
+     "answer": "Sixel",
+     "why": "It's a terminal escape-sequence encoding for graphics, not a file format."
+    },
+    {
+     "answer": "JBIG",
+     "why": "It's a compression standard/codec rather than an image file format."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "VML",
+     "why": "It's an XML vector markup language, not a textbook image file format."
+    },
+    {
+     "answer": "Sixel",
+     "why": "It's a terminal graphics protocol, not a standard image file format."
+    },
+    {
+     "answer": "JBIG",
+     "why": "It's a compression algorithm/standard, not an image file format."
+    },
+    {
+     "answer": "Ultra HDR",
+     "why": "It's an extension of JPEG (a gain-map convention), not a separate image format."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "VML",
+     "why": "It's code that describes vector graphics, not a file type I'd save."
+    },
+    {
+     "answer": "Sixel",
+     "why": "It's a terminal output trick, not a file I'd ever save."
+    },
+    {
+     "answer": "FITS",
+     "why": "It's a telescope data format I'd never see saving screenshots or art."
+    },
+    {
+     "answer": "VICAR",
+     "why": "It's a space-probe science format, not something I'd see saving screenshots, art or textures."
+    },
+    {
+     "answer": "Scitex CT",
+     "why": "It's a prepress/printing-industry format, not one I'd see when saving art or textures."
+    },
+    {
+     "answer": "CALS Raster",
+     "why": "It's a military/government document format I'd never encounter."
+    },
+    {
+     "answer": "JBIG",
+     "why": "It's a compression standard, not a file type I'd save."
+    },
+    {
+     "answer": "Cartesian Perceptual Compression",
+     "why": "It's a niche scanned-document compression format, not a file type I'd ever see."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

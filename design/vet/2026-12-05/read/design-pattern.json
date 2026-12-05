@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a design pattern",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a software design pattern, likely a Gang of Four one or a common app-architecture pattern like MVC, used in everyday application code.",
+   "answers": [
+    "singleton",
+    "observer",
+    "factory",
+    "mvc",
+    "decorator",
+    "strategy"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a software design pattern, widening a bit to include concurrency, embedded or low-level idioms such as state machines and RAII, though the classic GoF names come first.",
+   "answers": [
+    "singleton",
+    "observer",
+    "state machine",
+    "factory",
+    "producer consumer",
+    "RAII"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name one of the canonical Gang of Four design patterns (creational, structural, behavioral) from the textbook catalog.",
+   "answers": [
+    "singleton",
+    "factory method",
+    "observer",
+    "adapter",
+    "abstract factory",
+    "strategy"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a software or game-programming pattern they have heard of, probably from game dev or modding, with a vague sense that it might also mean a UI or visual design pattern.",
+   "answers": [
+    "singleton",
+    "mvc",
+    "observer",
+    "factory",
+    "state",
+    "object pool"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Architectural patterns such as microservices, MVC, MVVM, event sourcing, CQRS, or layered architecture",
+  "Concurrency or distributed-systems patterns such as circuit breaker, saga, pub/sub, or producer-consumer",
+  "Enterprise integration or cloud patterns such as repository, dependency injection, or sidecar",
+  "UI/UX design patterns such as hamburger menu, infinite scroll, breadcrumbs, or modal dialog",
+  "Game programming patterns such as game loop, component, object pool, or flyweight",
+  "Anti-patterns or idioms, such as spaghetti code, god object, RAII, or pimpl",
+  "Visual or graphic design patterns, such as grids, color schemes, or typography"
+ ]
+}

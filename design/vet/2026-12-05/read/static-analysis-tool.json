@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a static analysis tool",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a linter or code-quality scanner for source code, mostly JS/TS or similar languages, probably something they run in CI or editor.",
+   "answers": [
+    "ESLint",
+    "SonarQube",
+    "Prettier",
+    "TypeScript",
+    "Pylint",
+    "Snyk"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a tool that analyzes C/C++ source or binaries without running them, like a bug finder or MISRA checker, widening to formal verification tools.",
+   "answers": [
+    "Coverity",
+    "cppcheck",
+    "clang-tidy",
+    "PVS-Studio",
+    "lint",
+    "Frama-C"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a program analysis tool that examines code without executing it, in the textbook sense of static versus dynamic analysis, including classic lint and compilers' analyzers.",
+   "answers": [
+    "lint",
+    "FindBugs",
+    "SonarQube",
+    "Coverity",
+    "Clang Static Analyzer",
+    "SpotBugs"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a program that inspects a file or program without running it, likely thinking of reverse engineering or malware analysis tools like Ghidra, and not sure it means source code linters.",
+   "answers": [
+    "Ghidra",
+    "IDA Pro",
+    "VirusTotal",
+    "Wireshark",
+    "Cheat Engine",
+    "Visual Studio"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Static analysis of binaries and malware (disassemblers/decompilers like Ghidra, IDA, Binary Ninja, radare2) rather than source code",
+  "Security-focused SAST tools only (Semgrep, CodeQL, Checkmarx, Fortify, Veracode)",
+  "Linters or code formatters only (ESLint, Pylint, RuboCop, flake8)",
+  "Type checkers counted as static analysis (mypy, TypeScript, Pyright, Flow)",
+  "Formal verification and abstract interpretation tools (Frama-C, Astrée, CBMC, TLA+)",
+  "Compiler warnings and sanitizers treated as static analysis (GCC -Wall, Clang)",
+  "Code quality and metrics platforms (SonarQube, Code Climate, Codacy)",
+  "Static analysis in non-software senses (static structural analysis in engineering, static website analyzers, static electricity, etc.)",
+  "Dependency and license scanners (Dependabot, Snyk, Trivy) as static analysis of packages"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a Linux tracing tool",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any tool for debugging or inspecting what a running program or process is doing on Linux, likely a command-line utility like strace, widened to include profilers and general debuggers.",
+   "answers": [
+    "strace",
+    "ltrace",
+    "gdb",
+    "perf",
+    "tcpdump",
+    "wireshark"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Kernel and system-level tracing facilities on Linux, such as ftrace, perf, eBPF-based tools and LTTng, narrowed to the kernel tracing ecosystem.",
+   "answers": [
+    "ftrace",
+    "perf",
+    "strace",
+    "bpftrace",
+    "ebpf",
+    "lttng"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Classic system-call and library-call tracers taught in OS courses, with some wider debugging and profiling tools thrown in.",
+   "answers": [
+    "strace",
+    "gdb",
+    "ltrace",
+    "valgrind",
+    "perf",
+    "dtrace"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Some command-line tool that watches what a program or the system is doing, and they only know a few names, widening it to monitors and network sniffers.",
+   "answers": [
+    "strace",
+    "wireshark",
+    "htop",
+    "gdb",
+    "top",
+    "tcpdump"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Tracing as network packet tracing or route tracing (traceroute, mtr, tcpdump, wireshark)",
+  "Tracing as performance profiling or sampling (perf, valgrind, gprof, flamegraph)",
+  "Tracing as debugging in general (gdb, lldb, valgrind)",
+  "Tracing as only kernel-level frameworks (ftrace, kprobes, tracepoints, eBPF, SystemTap, LTTng)",
+  "Tracing as system monitoring (top, htop, iotop, sysstat)",
+  "Tracing as distributed or application tracing (Jaeger, OpenTelemetry, Zipkin)",
+  "Tracing as graphics or ray tracing tools available on Linux (Blender, POV-Ray)",
+  "Tracing as security auditing or process monitoring (auditd, sysdig, falco)"
+ ]
+}

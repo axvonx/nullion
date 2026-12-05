@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Dapper",
+     "why": "It's a micro-ORM that only maps query results; many devs wouldn't call it a real ORM."
+    },
+    {
+     "answer": "Persistent",
+     "why": "Haskell library that's more a type-safe storage layer than a classic ORM."
+    },
+    {
+     "answer": "Ecto",
+     "why": "Elixir's Ecto is a data mapper/query DSL, not an object mapper; there are no objects."
+    },
+    {
+     "answer": "Realm",
+     "why": "It's a mobile object database, not a mapper onto a relational database."
+    },
+    {
+     "answer": "ObjectBox",
+     "why": "An embedded NoSQL object database, not a relational mapper."
+    },
+    {
+     "answer": "Odoo ORM",
+     "why": "It's a framework's internal ORM, not a standalone library."
+    },
+    {
+     "answer": "Squeal",
+     "why": "A Haskell SQL type-level DSL, not really an object mapper."
+    },
+    {
+     "answer": "minidb",
+     "why": "A tiny SQLite wrapper; hardly a recognized ORM."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Realm",
+     "why": "It's a mobile database, not an ORM."
+    },
+    {
+     "answer": "ObjectBox",
+     "why": "It's an object database, not a relational mapper."
+    },
+    {
+     "answer": "Dapper",
+     "why": "It's a thin query helper, not a full ORM."
+    },
+    {
+     "answer": "Ecto",
+     "why": "More a query DSL than an object mapper."
+    },
+    {
+     "answer": "Squeal",
+     "why": "A SQL DSL, not an ORM."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Dapper",
+     "why": "A micro-ORM with no object-graph mapping, identity map or unit of work, so it doesn't fit the textbook definition."
+    },
+    {
+     "answer": "Realm",
+     "why": "An object database; there is no relational mapping."
+    },
+    {
+     "answer": "ObjectBox",
+     "why": "An object-oriented NoSQL database, not an object-relational bridge."
+    },
+    {
+     "answer": "MongoEngine",
+     "why": "It maps to MongoDB, a document store, so it's an ODM and not relational."
+    },
+    {
+     "answer": "Mongoose",
+     "why": "It's an ODM for MongoDB, not relational."
+    },
+    {
+     "answer": "Mongoid",
+     "why": "It's an ODM for MongoDB, not relational."
+    },
+    {
+     "answer": "Morphia",
+     "why": "It's a MongoDB ODM, not relational."
+    },
+    {
+     "answer": "PynamoDB",
+     "why": "It targets DynamoDB, a NoSQL store, so it's not object-relational."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Room",
+     "why": "It sounds like a generic word, not a tool; why does it count?"
+    },
+    {
+     "answer": "Bun",
+     "why": "I know Bun as a JavaScript runtime, so this seems odd."
+    },
+    {
+     "answer": "Ent",
+     "why": "It's a short common word, so it's a surprising answer."
+    },
+    {
+     "answer": "Storm",
+     "why": "I know Storm as a generic name, so it looks like a random word."
+    },
+    {
+     "answer": "Persistent",
+     "why": "It's an ordinary adjective, not a recognizable tool."
+    },
+    {
+     "answer": "Realm",
+     "why": "It sounds like a fantasy game term, not a database tool."
+    },
+    {
+     "answer": "Lucid",
+     "why": "It's an ordinary adjective, so it seems odd as an answer."
+    },
+    {
+     "answer": "Ming",
+     "why": "It sounds like a person's name or a dynasty, not a tool."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

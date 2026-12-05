@@ -1,0 +1,58 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "GAVDP",
+     "why": "Internal plumbing underneath A2DP. It never appears in any device setting."
+    },
+    {
+     "answer": "GOEP",
+     "why": "A generic object-exchange layer, not a mode I can see or pick on a device."
+    },
+    {
+     "answer": "GAP",
+     "why": "A foundational spec layer for discovery and connection, not a labelled mode on my headset or controller."
+    },
+    {
+     "answer": "DI",
+     "why": "Device ID is just metadata exchange, not a mode I'd ever see or choose."
+    },
+    {
+     "answer": "CSIP",
+     "why": "Coordinated Set Identification is a low-level LE Audio mechanism that never shows up in settings."
+    },
+    {
+     "answer": "ESP",
+     "why": "Environmental Sensing is a niche sensor service I'd never see on a headset, controller or phone."
+    },
+    {
+     "answer": "CTP",
+     "why": "Cordless Telephony is an obsolete, unseen profile that no modern device labels."
+    },
+    {
+     "answer": "ICP",
+     "why": "Intercom is an obsolete, unseen profile that no modern device labels."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

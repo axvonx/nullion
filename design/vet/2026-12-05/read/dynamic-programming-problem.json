@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a dynamic programming problem",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asked for a classic problem that is solved with dynamic programming; they vaguely recall interview questions and would give well-known ones like Fibonacci, though they may be unsure what counts as DP.",
+   "answers": [
+    "fibonacci",
+    "knapsack",
+    "longest common subsequence",
+    "coin change",
+    "climbing stairs",
+    "edit distance"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asked for a named algorithmic problem solvable by DP; they think of routing and shortest-path algorithms from networking and optimization, and would narrow toward practical ones.",
+   "answers": [
+    "knapsack",
+    "fibonacci",
+    "shortest path",
+    "viterbi",
+    "longest common subsequence",
+    "edit distance"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asked for a canonical problem from the DP chapter of an algorithms textbook (CLRS), and would list textbook staples first and possibly widen to named algorithms.",
+   "answers": [
+    "0/1 knapsack",
+    "longest common subsequence",
+    "matrix chain multiplication",
+    "rod cutting",
+    "edit distance",
+    "longest increasing subsequence"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure what dynamic programming is exactly; they guess it is some kind of coding puzzle or algorithm problem and would offer the few famous ones they have heard of, such as Fibonacci or knapsack.",
+   "answers": [
+    "fibonacci",
+    "knapsack",
+    "traveling salesman",
+    "tower of hanoi",
+    "shortest path",
+    "coin change"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a problem that is classically solved by DP, including graph algorithms (Floyd-Warshall, Bellman-Ford) as named algorithms rather than problems",
+  "Name a DP algorithm or technique (memoization, tabulation, Viterbi, CYK, Needleman-Wunsch) rather than a problem",
+  "Name a problem that is only solvable by DP, excluding those with greedy or other solutions",
+  "Name a LeetCode-style problem tagged dynamic programming (house robber, climbing stairs, unique paths, word break)",
+  "Name a bioinformatics or NLP DP problem (sequence alignment, Smith-Waterman, parsing)",
+  "Name an NP-hard problem that DP can solve in pseudo-polynomial time (subset sum, partition, knapsack)",
+  "Dynamic programming in the Bellman sense: name an optimal control or operations research problem (inventory, resource allocation, optimal stopping)"
+ ]
+}

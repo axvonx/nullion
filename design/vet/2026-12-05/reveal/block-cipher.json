@@ -1,0 +1,72 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "PC1",
+     "why": "PC1 (Pukall Cipher 1) is a stream cipher, not a block cipher."
+    },
+    {
+     "answer": "Adiantum",
+     "why": "It is a wide-block construction built from ChaCha and AES, not a standalone block cipher from a crypto library."
+    },
+    {
+     "answer": "Deoxys",
+     "why": "Deoxys is mainly known as an authenticated-encryption family, with the block cipher only as its core."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "PC1",
+     "why": "PC1 is a stream cipher, so it doesn't belong among block ciphers."
+    },
+    {
+     "answer": "Adiantum",
+     "why": "It is a construction layered on ChaCha and AES for disk encryption, not a primitive block cipher."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Adiantum",
+     "why": "It is a wide-block encryption construction, effectively a mode, not a textbook Feistel or SPN cipher."
+    },
+    {
+     "answer": "PC1",
+     "why": "PC1 is a stream cipher, not a block cipher."
+    },
+    {
+     "answer": "BEAR and LION",
+     "why": "They are constructions assembled from a hash and a stream cipher, closer to a mode than a Feistel or SPN cipher."
+    },
+    {
+     "answer": "Deoxys",
+     "why": "Deoxys is an authenticated-encryption family built on a tweakable block cipher, so it sits closer to a mode of operation."
+    },
+    {
+     "answer": "Ladder-DES",
+     "why": "It is a variant construction wrapped around DES, not a distinct canonical cipher."
+    },
+    {
+     "answer": "Triple DES",
+     "why": "It is DES applied three times, a mode-like composition rather than its own design."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

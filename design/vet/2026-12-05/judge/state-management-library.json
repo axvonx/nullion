@@ -1,0 +1,85 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "boost statechart",
+   "verdict": "scope-out",
+   "why": "A C++ finite-state-machine library. Systems readers sensibly read 'state management library' that way, but the scope covers only front-end and client-side libraries."
+  },
+  {
+   "guess": "qp",
+   "verdict": "scope-out",
+   "why": "QP is an embedded state-machine framework. It fits the firmware reading of the prompt, but it is outside the front-end scope."
+  },
+  {
+   "guess": "smc",
+   "verdict": "scope-out",
+   "why": "State Machine Compiler generates FSM code for many languages. It fits the FSM reading, but it is not a front-end app-state library."
+  },
+  {
+   "guess": "rxjs",
+   "verdict": "fair",
+   "why": "A general reactive-streams library, not a state store. NgRx is built on it, but RxJS itself is not state management."
+  },
+  {
+   "guess": "react",
+   "verdict": "fair",
+   "why": "A UI framework, not a state management library. Its built-in hooks are explicitly out of scope."
+  },
+  {
+   "guess": "unity",
+   "verdict": "fair",
+   "why": "A game engine, not a state management library."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads it as front-end JS/TS app-state libraries and widens slightly to other frameworks, which is the scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "different",
+   "note": "Thinks first of firmware finite-state-machine libraries, so they feel the web-only scope is arbitrary."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as front-end app-state libraries and adds state machines and reactive libraries, which the scope largely covers (XState, Cycle.js)."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Has a vague idea of program or game state and guesses at engines and frameworks (react, unity). They read it as a different thing from the front-end store."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Apollo Client",
+   "objection": "Web dev, CS student and systems engineer all say it is a GraphQL client, not general state management."
+  },
+  {
+   "answer": "Relay",
+   "objection": "Web dev, CS student and systems engineer all say it is a GraphQL data-fetching framework, not a state library."
+  },
+  {
+   "answer": "SWR",
+   "objection": "Web dev, CS student and systems engineer all say it is a fetching/caching hook, not app state management."
+  },
+  {
+   "answer": "Backbone.js",
+   "objection": "Web dev, CS student and systems engineer all say it is an MVC framework, not a state library."
+  },
+  {
+   "answer": "Knockout.js",
+   "objection": "Web dev, CS student and systems engineer all say it is an MVVM binding library, not a dedicated state library."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Several readers expect a dedicated front-end store or an FSM library, so server-state caches and old MVC/MVVM frameworks in the bank feel out of place, and systems readers' FSM guesses are turned away.",
+ "reword": "Name a front-end JavaScript state management library (e.g. for React, Vue or Angular)",
+ "sourcing": "curated",
+ "sourcing_why": "The libraries are real and named but no registry defines 'state management'; someone has to assemble them from many places, and borderline cases such as Backbone and Apollo need judgement.",
+ "structure": "fine"
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Deutsch-Schorr-Waite algorithm",
+     "why": "That's a pointer-reversal graph traversal technique, not a memory-management strategy I'd name from a runtime."
+    },
+    {
+     "answer": "Morris algorithm",
+     "why": "Obscure academic compaction algorithm, not something real runtimes expose."
+    },
+    {
+     "answer": "Lisp2 algorithm",
+     "why": "Academic compaction scheme, not a named strategy in JVM, V8 or Python."
+    },
+    {
+     "answer": "Brooks forwarding pointer",
+     "why": "That's a barrier or technique inside a collector, not a collector algorithm."
+    },
+    {
+     "answer": "snapshot-at-the-beginning",
+     "why": "A marking invariant or barrier style, not a collector I'd name."
+    },
+    {
+     "answer": "trial deletion",
+     "why": "A cycle-detection technique within reference counting, not a strategy on its own."
+    },
+    {
+     "answer": "Beltway",
+     "why": "Research framework, not a common named approach in mainstream runtimes."
+    },
+    {
+     "answer": "Sapphire",
+     "why": "Academic Java research collector, ignored by mainstream developers."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "concurrent garbage collection",
+     "why": "A property or category, not a specific algorithm."
+    },
+    {
+     "answer": "incremental garbage collection",
+     "why": "Describes a scheduling style, not a specific collector."
+    },
+    {
+     "answer": "generational garbage collection",
+     "why": "A broad design category, not a specific collector algorithm."
+    },
+    {
+     "answer": "conservative garbage collection",
+     "why": "A pointer-identification approach, not a specific algorithm."
+    },
+    {
+     "answer": "accurate garbage collection",
+     "why": "Describes precise stack and heap scanning, not an algorithm."
+    },
+    {
+     "answer": "tri-color marking",
+     "why": "An abstraction for marking, not a complete collector."
+    },
+    {
+     "answer": "Brooks forwarding pointer",
+     "why": "A barrier technique, not a collector."
+    },
+    {
+     "answer": "snapshot-at-the-beginning",
+     "why": "A write-barrier invariant, not a collector."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Epsilon GC",
+     "why": "A no-op JVM product, not a textbook algorithm and it doesn't reclaim anything."
+    },
+    {
+     "answer": "G1",
+     "why": "A JVM product name, not a literature algorithm."
+    },
+    {
+     "answer": "ZGC",
+     "why": "A product name, not a textbook algorithm."
+    },
+    {
+     "answer": "Shenandoah",
+     "why": "A product name from OpenJDK."
+    },
+    {
+     "answer": "Parallel GC",
+     "why": "A HotSpot product configuration, not a textbook algorithm."
+    },
+    {
+     "answer": "Serial GC",
+     "why": "A HotSpot product name."
+    },
+    {
+     "answer": "Oilpan",
+     "why": "Blink's product collector, not from the literature."
+    },
+    {
+     "answer": "Orinoco",
+     "why": "V8's product project name, not a textbook algorithm."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Deutsch-Schorr-Waite algorithm",
+     "why": "Reads like a person-name algorithm, not a cleanup thing I'd have heard of; feels like graph theory."
+    },
+    {
+     "answer": "Brooks forwarding pointer",
+     "why": "Sounds like a pointer data trick, not a garbage collector."
+    },
+    {
+     "answer": "snapshot-at-the-beginning",
+     "why": "Sounds like a backup concept, not garbage collection."
+    },
+    {
+     "answer": "trial deletion",
+     "why": "Sounds like a trial or deletion feature, not an algorithm."
+    },
+    {
+     "answer": "tri-color marking",
+     "why": "Sounds like a graphics or coloring thing."
+    },
+    {
+     "answer": "accurate garbage collection",
+     "why": "Just an adjective on the term, not a name."
+    },
+    {
+     "answer": "C4",
+     "why": "Sounds like explosives, not a collector."
+    },
+    {
+     "answer": "Metronome",
+     "why": "Sounds like a music tool, not garbage collection."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

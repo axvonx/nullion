@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a scheduling algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Probably asks about task or job scheduling in general, so they think of OS CPU scheduling but also cron-like job schedulers and queue ordering; they widen it to anything that decides what runs when.",
+   "answers": [
+    "round robin",
+    "fifo",
+    "cron",
+    "priority scheduling",
+    "shortest job first",
+    "lru"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Reads it as a CPU/OS or real-time task scheduling algorithm, narrowing to kernel and RTOS schedulers, and may also include I/O and packet schedulers.",
+   "answers": [
+    "round robin",
+    "cfs",
+    "rate monotonic",
+    "earliest deadline first",
+    "fifo",
+    "priority scheduling"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Reads it as the classic operating-systems CPU scheduling algorithms from the textbook chapter, narrowing to that canonical list.",
+   "answers": [
+    "round robin",
+    "fcfs",
+    "shortest job first",
+    "priority scheduling",
+    "multilevel feedback queue",
+    "srtf"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Vaguely thinks of how a computer decides which program runs next, so recalls a few names heard in passing; may also think of game or task queues.",
+   "answers": [
+    "round robin",
+    "fifo",
+    "first come first served",
+    "shortest job first",
+    "priority queue",
+    "cfs"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Disk I/O scheduling algorithms (elevator/SCAN, C-SCAN, LOOK, deadline, noop)",
+  "Network packet scheduling or queueing disciplines (weighted fair queueing, token bucket, fq_codel)",
+  "Real-time scheduling specifically (rate monotonic, earliest deadline first)",
+  "Job/workflow or batch cluster scheduling (Kubernetes scheduler, Slurm, cron, Airflow)",
+  "Operating-system scheduler implementations by name (Linux CFS, O(1) scheduler, EEVDF, BFS, Windows scheduler)",
+  "Classical optimization scheduling problems (job-shop, list scheduling, Johnson's rule)",
+  "Process/page-related algorithms conflated with scheduling (LRU, page replacement)",
+  "GPU or thread/warp scheduling",
+  "Calendar or meeting scheduling (non-computing sense)"
+ ]
+}

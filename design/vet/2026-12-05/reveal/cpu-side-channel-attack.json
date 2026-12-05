@@ -1,0 +1,117 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "power analysis",
+     "why": "A physical measurement technique, not a named CPU vulnerability I know of."
+    },
+    {
+     "answer": "acoustic cryptanalysis",
+     "why": "Listening to hardware noise is not a CPU vulnerability in my sense."
+    },
+    {
+     "answer": "electromagnetic attack",
+     "why": "A physical lab attack, not a branded CPU bug or a timing attack."
+    },
+    {
+     "answer": "Plundervolt",
+     "why": "Voltage fault injection, not a data-leaking side channel."
+    },
+    {
+     "answer": "Rowhammer",
+     "why": "A DRAM bit-flip attack, not a CPU side channel."
+    },
+    {
+     "answer": "PLATYPUS",
+     "why": "Power-interface attack, not a speculative-execution bug."
+    },
+    {
+     "answer": "Collide+Power",
+     "why": "A power side channel, outside the branded speculative-execution bugs I know."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Rowhammer",
+     "why": "A DRAM disturbance fault attack, not a side channel against the processor."
+    },
+    {
+     "answer": "Plundervolt",
+     "why": "Fault injection through voltage control, not a leakage side channel."
+    },
+    {
+     "answer": "Zenbleed",
+     "why": "A register-clearing bug that leaks data directly, not a side channel."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Rowhammer",
+     "why": "A fault-injection attack on DRAM, not a side channel."
+    },
+    {
+     "answer": "Plundervolt",
+     "why": "Fault injection, not an information-leaking side channel."
+    },
+    {
+     "answer": "Zenbleed",
+     "why": "A direct data-leaking bug, not a classic side channel."
+    },
+    {
+     "answer": "Load Value Injection",
+     "why": "Injects attacker data into the victim rather than leaking data."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "timing attack",
+     "why": "A generic technique, not a CPU flaw with a catchy name."
+    },
+    {
+     "answer": "power analysis",
+     "why": "A generic lab technique, not a named CPU flaw that got patched."
+    },
+    {
+     "answer": "acoustic cryptanalysis",
+     "why": "Generic technique with no catchy name and no Intel or AMD patches."
+    },
+    {
+     "answer": "electromagnetic attack",
+     "why": "Generic technique, not a named CPU flaw."
+    },
+    {
+     "answer": "bounds check bypass",
+     "why": "A descriptive label, not a catchy name."
+    },
+    {
+     "answer": "Branch target injection",
+     "why": "A descriptive label for Spectre v2, not a catchy name."
+    },
+    {
+     "answer": "cross-thread-rsb",
+     "why": "A bland technical label, not a catchy flaw name."
+    },
+    {
+     "answer": "Processor MMIO Stale Data",
+     "why": "A bland advisory title, not a catchy name."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

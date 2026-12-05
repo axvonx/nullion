@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a Unix signal",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it asks for any POSIX/Linux signal name, the kind seen when killing processes or handling Ctrl+C in Node or Python, so they reach for the famous ones.",
+   "answers": [
+    "SIGKILL",
+    "SIGTERM",
+    "SIGINT",
+    "SIGHUP",
+    "SIGSTOP",
+    "SIGUSR1"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They take it as any standard signal from signal(7), with attention to the ones relevant to crashes, faults and process control, and they type full SIG names.",
+   "answers": [
+    "SIGSEGV",
+    "SIGTERM",
+    "SIGKILL",
+    "SIGINT",
+    "SIGBUS",
+    "SIGCHLD"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They read it as a signal from the POSIX standard list in an operating systems course, so they type the classic textbook examples.",
+   "answers": [
+    "SIGINT",
+    "SIGKILL",
+    "SIGSEGV",
+    "SIGTERM",
+    "SIGALRM",
+    "SIGCHLD"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They think it asks for the command-line kill signals they have seen in Linux guides or forum fixes for frozen programs, and they know only a few, possibly typing them without the SIG prefix.",
+   "answers": [
+    "SIGKILL",
+    "kill -9",
+    "SIGTERM",
+    "SIGINT",
+    "SIGSTOP",
+    "SIGHUP"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any signal by number or short name without SIG prefix (9, KILL, TERM, HUP)",
+  "Only real-time signals (SIGRTMIN to SIGRTMAX)",
+  "Only signals that terminate a process by default",
+  "Only signals that cannot be caught or ignored (SIGKILL, SIGSTOP)",
+  "Signals specific to a Unix variant (BSD SIGINFO, SIGEMT, Linux SIGSTKFLT)",
+  "Signal in the electrical/hardware sense (e.g. a Unix-system line or interrupt signal)",
+  "Keyboard combos that send signals (Ctrl+C, Ctrl+Z, Ctrl+\\)"
+ ]
+}

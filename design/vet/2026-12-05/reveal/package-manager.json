@@ -1,0 +1,121 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Windows Installer",
+     "why": "It's an installer/MSI service, not a package manager like npm or pip."
+    },
+    {
+     "answer": "Synaptic",
+     "why": "It's a GUI front-end for apt, not a package manager itself."
+    },
+    {
+     "answer": "PackageKit",
+     "why": "It's an abstraction layer/daemon, not a package manager people name."
+    },
+    {
+     "answer": "Emdebian Grip",
+     "why": "It's a Debian-derived distribution, not a package manager."
+    },
+    {
+     "answer": "eepm",
+     "why": "Obscure wrapper tool; doesn't feel like a real package manager."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Windows Installer",
+     "why": "It's an installer service for MSI packages, not a system package manager for Linux or build environments."
+    },
+    {
+     "answer": "Synaptic",
+     "why": "It's a GUI front-end over apt/dpkg, not a package manager."
+    },
+    {
+     "answer": "PackageKit",
+     "why": "It's a D-Bus abstraction layer over real package managers."
+    },
+    {
+     "answer": "Emdebian Grip",
+     "why": "It's a distribution/embedded Debian flavour, not a package manager."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Windows Installer",
+     "why": "It installs MSI packages but doesn't resolve dependencies like a package manager."
+    },
+    {
+     "answer": "Synaptic",
+     "why": "It's a graphical front-end, not itself the package manager."
+    },
+    {
+     "answer": "PackageKit",
+     "why": "It's a front-end abstraction layer, not a package manager."
+    },
+    {
+     "answer": "Emdebian Grip",
+     "why": "It's a distribution, not a tool that installs and resolves dependencies."
+    },
+    {
+     "answer": "dpkg",
+     "why": "It installs and removes .deb files but doesn't resolve dependencies; apt does."
+    },
+    {
+     "answer": "rpm",
+     "why": "Low-level tool that doesn't resolve dependencies; yum/dnf do that."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Emdebian Grip",
+     "why": "Sounds like a Linux distribution, not a tool for installing software."
+    },
+    {
+     "answer": "Cabal",
+     "why": "Haskell build tool that sounds like a developer library, not an app installer."
+    },
+    {
+     "answer": "Conan",
+     "why": "A C/C++ library dependency tool for programmers, not for installing software on a computer."
+    },
+    {
+     "answer": "vcpkg",
+     "why": "A C/C++ library manager for developers, not a tool for installing apps."
+    },
+    {
+     "answer": "Hex",
+     "why": "Elixir/Erlang library registry for programmers; doesn't seem like an app installer."
+    },
+    {
+     "answer": "Pub",
+     "why": "Dart language library tool; not something installing software on a computer."
+    },
+    {
+     "answer": "DUB",
+     "why": "D language build/dependency tool, not an app installer."
+    },
+    {
+     "answer": "Bundler",
+     "why": "Ruby gem dependency bundler for programmers, not a general software installer."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

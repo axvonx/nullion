@@ -1,0 +1,85 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Palm",
+   "verdict": "bank-gap",
+   "why": "Palm, Inc. is a handheld hardware maker absorbed by HP and is in the bank as 'Palm, Inc.'. The scope accepts the short form people use, so the matcher is missing the alias."
+  },
+  {
+   "guess": "Nokia",
+   "verdict": "fair",
+   "why": "Nokia still trades under its own name and is not a computer hardware maker. The wide phone reading does not make it defunct."
+  },
+  {
+   "guess": "BlackBerry",
+   "verdict": "fair",
+   "why": "BlackBerry still trades under its own name, now as a software and security firm. It is not a defunct company."
+  },
+  {
+   "guess": "Sega",
+   "verdict": "fair",
+   "why": "Sega still exists as a company, only out of the console business, and it is mainly a game publisher. It is not a defunct hardware maker."
+  },
+  {
+   "guess": "Voodoo",
+   "verdict": "fair",
+   "why": "Voodoo is a product line of 3dfx, not a company. The prompt asks for a company."
+  },
+  {
+   "guess": "Gateway",
+   "verdict": "scope-out",
+   "why": "Gateway was absorbed by Acer, just as Compaq was absorbed by HP, and a player would expect it to count. The scope excludes it as a brand a living owner still sells under, while accepting Compaq on the same footing."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Widens to phone and PDA makers such as Nokia and BlackBerry, which the scope excludes when they still trade."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Chips, boards and systems, including firms that were acquired and dissolved, which is the scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Leans toward mainframe and minicomputer names. They would object to Compaq, Palm, Inc., Leap Motion, Drobo and Cyrix-era PC or consumer firms."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits to gaming and home-computer brands. They would object to Wang Laboratories, Burroughs Corporation, Nortel, Mellanox Technologies and Cavium."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Nortel",
+   "objection": "Telecom equipment maker, not computer hardware (engineer and gamer readings)."
+  },
+  {
+   "answer": "Wang Laboratories",
+   "objection": "Office word-processor and minicomputer firm, not a gaming or home-computer brand (gamer reading)."
+  },
+  {
+   "answer": "Burroughs Corporation",
+   "objection": "Mainframe maker, nothing a home or gaming player owned (gamer reading)."
+  },
+  {
+   "answer": "Palm, Inc.",
+   "objection": "Handheld and smartphone maker, not a mainframe or minicomputer era name (textbook reading)."
+  },
+  {
+   "answer": "Leap Motion",
+   "objection": "Gesture-controller peripheral whose brand lives on as Ultraleap, and not textbook history (engineer and textbook readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split on whether absorbed brands (Gateway, Palm), phone and consumer-gadget makers, and telecom firms count, and Gateway is rejected while the equally absorbed Compaq is accepted.",
+ "reword": "Name a computer hardware company (not a product line) that went bankrupt or was absorbed and no longer exists",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real, named companies drawn from Wikipedia defunct-company categories, but someone must assemble them and decide the hardware boundary.",
+ "structure": "fine"
+}

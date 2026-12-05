@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a parser generator",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asks for tools that generate parsers from a grammar; they may think of ANTLR first and may also consider JSON/markup parsing libraries, but narrow to grammar-based generators.",
+   "answers": [
+    "ANTLR",
+    "yacc",
+    "bison",
+    "PEG.js",
+    "lex",
+    "tree-sitter"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for classic compiler-construction tools that turn a grammar into C parser code, so they think of the Unix yacc/lex lineage.",
+   "answers": [
+    "yacc",
+    "bison",
+    "lex",
+    "flex",
+    "ANTLR",
+    "lemon"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for a compiler-theory tool that generates LL or LR parsers from a grammar specification, so they recall the canonical textbook tools.",
+   "answers": [
+    "yacc",
+    "bison",
+    "ANTLR",
+    "lex",
+    "JavaCC",
+    "CUP"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure what a parser generator is; guesses at well-known programming tools that read or process text, and may widen to anything related to parsing or compiling.",
+   "answers": [
+    "ANTLR",
+    "yacc",
+    "bison",
+    "regex",
+    "lex",
+    "compiler"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any parsing library or parser combinator toolkit (e.g. Parsec, nom, Boost.Spirit), not just generators from a grammar file",
+  "Lexer generators (lex, flex) counted as parser generators, since they are often paired with yacc/bison",
+  "Specific parsers for a data format (e.g. JSON, XML, or HTML parsers such as BeautifulSoup, jq), read as 'name a parser'",
+  "Compiler-compiler tools in general, including full compiler frameworks (LLVM, GCC)",
+  "Parsing algorithm or technique names (LALR, LL(1), Earley, packrat) rather than tools"
+ ]
+}

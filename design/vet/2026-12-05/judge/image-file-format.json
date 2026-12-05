@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "raw",
+   "verdict": "fair",
+   "why": "RAW names a family of camera-specific formats (CR2, NEF, DNG), not one format. The engineer meant raw pixel dumps, which also isn't a named format. Specific raw formats like DNG are in the bank."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Limits it to web and app formats. Would object to VML, Sixel, FITS, VICAR, JBIG and PlayStation TIM as not web or app formats."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as any image format, including low-level and raw ones, which is the scope. Their objections (VML, Sixel, JBIG) are about the bank's membership, not their reading."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits it to standard textbook formats. Would object to VML, Sixel, JBIG and Ultra HDR. The Ultra HDR objection is weak, since it is a distinct format."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits it to formats they meet when saving screenshots, art or textures. Would object to FITS, VICAR, Scitex CT, CALS Raster, Cartesian Perceptual Compression, JBIG, Sixel and VML."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "VML",
+   "objection": "All four readings call it an XML markup language for vector graphics, not an image file format."
+  },
+  {
+   "answer": "Sixel",
+   "objection": "All four readings call it a terminal escape-sequence encoding rather than a file format."
+  },
+  {
+   "answer": "JBIG",
+   "objection": "All four readings call it a bilevel compression standard, and the scope excludes compression methods on their own."
+  },
+  {
+   "answer": "FITS",
+   "objection": "The web developer and the gamer see it as an astronomy data container, not an image format."
+  },
+  {
+   "answer": "VICAR",
+   "objection": "The web developer and the gamer see it as a NASA/JPL science data format, not an everyday image format."
+  }
+ ],
+ "clarity": 1,
+ "issue": "The prompt matches the scope. The mild friction comes from a few bank entries (VML, Sixel, JBIG) that read as markup, encoding or codec rather than image files, and from the generic 'raw' guess.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "No single registry defines image formats. Members are real and named, but someone has to assemble them from Wikipedia categories, ImageMagick coders and similar sources.",
+ "structure": "fine"
+}

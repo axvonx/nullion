@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "YAML",
+   "verdict": "scope-out",
+   "why": "A wide-reading player sees YAML as a config language, but the scope excludes data and serialization formats that carry data rather than instructions."
+  },
+  {
+   "guess": "Makefile",
+   "verdict": "bank-gap",
+   "why": "The scope counts Makefile syntax as a notation and the bank has Make, so 'Makefile' is a natural alias for the language that the matcher is missing."
+  },
+  {
+   "guess": "Prolog",
+   "verdict": "fair",
+   "why": "Prolog is a general-purpose logic programming language, so it is outside the scope. Only Prolog-style query notation counts."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Query, markup and styling languages are all in scope; only the YAML guess strays."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds a hardware, build and tooling sense and would object to HTML, Markdown and other non-hardware, non-tooling bank answers."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Textbook DSL sense matches the scope. Their reveal objections to scripting languages like Lua, Tcl and AppleScript show the general-purpose-versus-DSL line is fuzzy."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as any niche language met in games, mods or config files. The reveal objections to SQL and regex are wrong, but the reading itself is loose."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Lua",
+   "objection": "Web and CS-student readings call it a general-purpose scripting language, not a DSL."
+  },
+  {
+   "answer": "Tcl",
+   "objection": "Web and CS-student readings call it a general-purpose scripting language."
+  },
+  {
+   "answer": "Solidity",
+   "objection": "Several readings see a general-purpose contract programming language rather than a DSL."
+  },
+  {
+   "answer": "Wolfram Language",
+   "objection": "Several readings see a general multi-paradigm language, not a DSL."
+  },
+  {
+   "answer": "HTML",
+   "objection": "A hardware or tooling reading says a web markup language is not a technical-domain DSL."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The scope admits scripting and math languages (Lua, Tcl, Wolfram Language, AppleScript) and some general-purpose-looking ones (Solidity, OpenEdge ABL), which several players reject as general-purpose, and guesses like YAML and Makefile get turned away.",
+ "reword": "Name a language built for one specific field (such as querying, hardware design or document markup)",
+ "sourcing": "open-ended",
+ "sourcing_why": "Whether a language counts as domain-specific is a judgement call with no authoritative registry. The bank is assembled from Wikipedia categories and syntax-highlighter lists.",
+ "structure": "fine"
+}

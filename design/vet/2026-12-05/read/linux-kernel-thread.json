@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a Linux kernel thread",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think of the kernel threads that show up in top/htop on a Linux box, so they'd name the ones they've seen like kworker or ksoftirqd, and may also loosely mix in generic process names like systemd.",
+   "answers": [
+    "kworker",
+    "ksoftirqd",
+    "kswapd",
+    "systemd",
+    "init",
+    "migration"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as the in-kernel threads (kthreads, children of kthreadd, shown in brackets in ps) and would name the standard ones by their exact names, including per-CPU variants.",
+   "answers": [
+    "kthreadd",
+    "kworker",
+    "ksoftirqd",
+    "kswapd0",
+    "rcu_sched",
+    "migration"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They read it as kernel-space threads created by the kernel for background work like memory reclaim, flushing and scheduling, and would recall the ones named in OS textbooks.",
+   "answers": [
+    "kswapd",
+    "kthreadd",
+    "ksoftirqd",
+    "kworker",
+    "pdflush",
+    "khugepaged"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They only vaguely know the term and would widen it to well-known Linux processes or daemons they've seen in a task manager, guessing at names that start with k or are core system processes.",
+   "answers": [
+    "kworker",
+    "systemd",
+    "init",
+    "kswapd",
+    "ksoftirqd",
+    "kthreadd"
+   ]
+  }
+ ],
+ "other_readings": [
+  "User-space threads (pthreads) running on Linux, such as a thread in any Linux application",
+  "Any Linux process or daemon, e.g. systemd, sshd, cron",
+  "Kernel thread as a concept or API: kthread_create, kthread_run, workqueues",
+  "Names of threading libraries/models on Linux: pthreads, NPTL, LinuxThreads",
+  "Kernel-level threads vs. user-level threads in the one-to-one threading model (OS theory sense)",
+  "Per-CPU kernel threads specifically, e.g. ksoftirqd/0, migration/0, cpuhp/0, watchdog/0",
+  "Kernel threads of specific subsystems, e.g. jbd2, kcompactd, kblockd, nfsd, usb-storage"
+ ]
+}

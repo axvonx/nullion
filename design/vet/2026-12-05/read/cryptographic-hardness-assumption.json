@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a cryptographic hardness assumption",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asks for the math problems that crypto like RSA and TLS rely on being hard; they'd narrow to the few they know from HTTPS/JWT/SSH work, mostly factoring and discrete log.",
+   "answers": [
+    "RSA",
+    "factoring",
+    "discrete log",
+    "elliptic curve",
+    "DLP",
+    "ECDLP"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for the hard problems underlying the primitives they deploy (RSA, ECC, AES, hashes), widening to include symmetric/hash security notions like collision resistance as 'assumptions'.",
+   "answers": [
+    "integer factorization",
+    "discrete logarithm",
+    "ECDLP",
+    "RSA problem",
+    "collision resistance",
+    "one-way function"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for a formal computational hardness assumption used in provable security, such as those in a crypto course or Katz-Lindell.",
+   "answers": [
+    "discrete log",
+    "factoring",
+    "DDH",
+    "CDH",
+    "RSA assumption",
+    "LWE"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Vaguely asks for the 'hard math' that keeps encryption safe, widening to anything that sounds like a crypto trick; they'd recall prime factoring and maybe quantum-resistance buzzwords.",
+   "answers": [
+    "prime factorization",
+    "factoring large primes",
+    "RSA",
+    "discrete logarithm",
+    "elliptic curves",
+    "lattice"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any security assumption in crypto in general, including non-computational ones like random oracle model, ideal cipher model, or trusted setup",
+  "Names of hard problems only (e.g., factoring, SVP), rather than named assumptions (e.g., DDH, LWE)",
+  "Post-quantum assumptions only (LWE, SIS, code-based syndrome decoding, isogenies)",
+  "Symmetric/hash assumptions such as collision resistance, preimage resistance, PRF/PRP security, or existence of one-way functions",
+  "Cryptosystems rather than assumptions (RSA, Diffie-Hellman, ElGamal) named as the thing that is assumed hard",
+  "Broader complexity-theoretic assumptions such as P≠NP or the existence of one-way functions",
+  "Practical operational assumptions such as 'secure key storage', 'trusted hardware', or 'attacker can't read memory' (non-mathematical sense of assumption)"
+ ]
+}

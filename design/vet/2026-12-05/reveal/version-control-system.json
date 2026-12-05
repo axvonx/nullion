@@ -1,0 +1,104 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Panvalet",
+     "why": "A mainframe source library manager, not a repo tool like Git."
+    },
+    {
+     "answer": "The Librarian",
+     "why": "A mainframe source library utility I've never seen used for modern code repos."
+    },
+    {
+     "answer": "CA Librarian",
+     "why": "Another mainframe library manager, not a repository tool like Git."
+    },
+    {
+     "answer": "CA Endevor",
+     "why": "A mainframe change and deployment manager, not what I'd call a VCS."
+    },
+    {
+     "answer": "ChangeMan",
+     "why": "A mainframe change management product rather than a repo tool."
+    },
+    {
+     "answer": "IC Manage",
+     "why": "Manages chip design data, not source code repos."
+    },
+    {
+     "answer": "DesignSync",
+     "why": "A hardware design data manager, not a code repo tool."
+    },
+    {
+     "answer": "Piper",
+     "why": "Google's internal monorepo system, which nobody can actually use."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Piper",
+     "why": "Google's internal, unavailable system, not a tool a shop would pick."
+    },
+    {
+     "answer": "CA Endevor",
+     "why": "Mainframe deployment and change management, not source revision control as I know it."
+    },
+    {
+     "answer": "ChangeMan",
+     "why": "Change management workflow product rather than a plain revision control system."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Panvalet",
+     "why": "A mainframe library manager that doesn't fit the centralized/distributed taxonomy from class."
+    },
+    {
+     "answer": "The Librarian",
+     "why": "A source library tool, not a VCS in the textbook sense."
+    },
+    {
+     "answer": "CA Librarian",
+     "why": "A mainframe library tool, not covered as a VCS in courses."
+    },
+    {
+     "answer": "CA Endevor",
+     "why": "Change and release management, not a version control system as taught."
+    },
+    {
+     "answer": "ChangeMan",
+     "why": "A change management suite, which is a broader category than a VCS."
+    },
+    {
+     "answer": "IC Manage",
+     "why": "Design data management for chips, not a source VCS."
+    },
+    {
+     "answer": "DesignSync",
+     "why": "Hardware design data management, not a textbook VCS."
+    },
+    {
+     "answer": "Piper",
+     "why": "Proprietary internal monorepo system that no course classifies."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

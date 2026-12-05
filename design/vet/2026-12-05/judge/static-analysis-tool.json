@@ -1,0 +1,100 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Prettier",
+   "verdict": "fair",
+   "why": "A code formatter that does no analysis; the scope excludes formatters and most developers know it is not an analyser."
+  },
+  {
+   "guess": "TypeScript",
+   "verdict": "scope-out",
+   "why": "A reader who counts type checkers (mypy, Pyright, Flow are in scope) will expect tsc/TypeScript to count. The scope excludes compilers and the bank has no tsc entry, so this one feels cheated."
+  },
+  {
+   "guess": "Snyk",
+   "verdict": "bank-gap",
+   "why": "Snyk Code is in the bank, but players say 'Snyk' and the bare name was rejected. It needs an alias or a prefix match."
+  },
+  {
+   "guess": "Ghidra",
+   "verdict": "scope-out",
+   "why": "Static analysis of binaries is a sensible reading of the prompt, and the Accepts line mentions binary code. Ghidra inspects code without running it, but it is a reverse-engineering tool rather than a bug finder, so the scope leaves it out."
+  },
+  {
+   "guess": "IDA Pro",
+   "verdict": "scope-out",
+   "why": "Same as Ghidra: a static disassembler for reverse engineering, outside the bug-finding scope."
+  },
+  {
+   "guess": "VirusTotal",
+   "verdict": "fair",
+   "why": "A multi-engine antivirus and sandbox scanning service, not a code analyser. It also runs files dynamically."
+  },
+  {
+   "guess": "Wireshark",
+   "verdict": "fair",
+   "why": "A network packet analyser, unrelated to code analysis."
+  },
+  {
+   "guess": "Cheat Engine",
+   "verdict": "fair",
+   "why": "A dynamic memory scanner and editor for running processes."
+  },
+  {
+   "guess": "Visual Studio",
+   "verdict": "fair",
+   "why": "An IDE, not a named analysis tool. IDE inspections are out of scope."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Holds a linter/code-quality sense centred on JS/TS. Would object to Frama-C, Liquid Haskell, KeY, Astrée, C Bounded Model Checker, Dialyzer, Joern and Fluctuat as not linters."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds a C/C++ and binary bug-finder sense. Would object to ESLint, RuboCop, Biome, pycodestyle, rumdl, hadolint, zizmor and checkmake as non-C linters."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Textbook static versus dynamic analysis fits the scope. Only a few product-style or non-code tools bother them."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as reverse-engineering and malware inspection (Ghidra, IDA), which the scope does not cover. Would object to the whole linter bank."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "CodeScene",
+   "objection": "Analyses repository history and team behaviour, not program code (CS student reading)."
+  },
+  {
+   "answer": "rumdl",
+   "objection": "A Markdown linter, not source or binary program analysis (systems, CS student and gamer readings)."
+  },
+  {
+   "answer": "deptry",
+   "objection": "Checks dependency declarations, not program analysis (CS student reading)."
+  },
+  {
+   "answer": "guarddog",
+   "objection": "A malicious-package scanner, not static program analysis in the textbook sense (CS student reading)."
+  },
+  {
+   "answer": "ESLint",
+   "objection": "A JavaScript linter, not C/C++ or binary analysis or file inspection (systems and gamer readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split between linter, C bug-finder and reverse-engineering readings; the gamer is strongly bothered and Ghidra/IDA/TypeScript guesses were turned away under sensible readings.",
+ "reword": "Name a static code analysis tool (linter, bug finder or verifier)",
+ "sourcing": "curated",
+ "sourcing_why": "Wikipedia categories and a few other lists name many real tools, but someone has to assemble and filter them (linters versus formatters versus dependency scanners).",
+ "structure": "fine"
+}

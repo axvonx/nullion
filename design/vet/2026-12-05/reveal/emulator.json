@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Free42",
+     "why": "It's a calculator (HP-42S) emulator, not a dev tool or platform emulator."
+    },
+    {
+     "answer": "x48",
+     "why": "HP-48 calculator emulator, not something a dev would think of."
+    },
+    {
+     "answer": "Dynamips",
+     "why": "Cisco router emulator, networking rather than a dev platform emulator."
+    },
+    {
+     "answer": "Hercules",
+     "why": "IBM mainframe emulator, far from app/mobile dev tooling."
+    },
+    {
+     "answer": "SIMH",
+     "why": "Historical minicomputer simulator, not a dev emulator."
+    },
+    {
+     "answer": "Fellow",
+     "why": "Amiga emulator, obscure retro hobby thing, not a dev tool."
+    },
+    {
+     "answer": "Wzonka-Lad",
+     "why": "Obscure Vectrex/Arcade-style hobby emulator, not a dev tool."
+    },
+    {
+     "answer": "Mac286",
+     "why": "Obscure old PC-on-Mac emulator, not relevant to dev work."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Dolphin",
+     "why": "A game console emulator for gaming; not a hardware or in-circuit emulator."
+    },
+    {
+     "answer": "ZSNES",
+     "why": "Hobbyist game emulator, not system-level or accurate hardware emulation."
+    },
+    {
+     "answer": "NESticle",
+     "why": "Hobbyist NES game emulator, not a serious hardware emulator."
+    },
+    {
+     "answer": "UltraHLE",
+     "why": "High-level emulation hack for games, not true hardware emulation."
+    },
+    {
+     "answer": "Virtual PC",
+     "why": "A virtualization product more than an architecture emulator."
+    },
+    {
+     "answer": "Connectix Virtual Game Station",
+     "why": "Consumer product to play PlayStation games, not a hardware emulator."
+    },
+    {
+     "answer": "Bleem!",
+     "why": "Commercial game-playing product, not a hardware emulator."
+    },
+    {
+     "answer": "Free42",
+     "why": "A calculator app clone, not a system or CPU emulator."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Virtual PC",
+     "why": "Closer to a virtual machine/hypervisor, which they distinguish from emulators."
+    },
+    {
+     "answer": "Dynamips",
+     "why": "Emulates router hardware, a niche case rather than a classic machine emulator."
+    },
+    {
+     "answer": "Free42",
+     "why": "A calculator reimplementation/app, not emulating a machine architecture on another."
+    },
+    {
+     "answer": "SIMH",
+     "why": "They'd call it a simulator, which they distinguish from emulators."
+    },
+    {
+     "answer": "UltraHLE",
+     "why": "High-level emulation doesn't really emulate the machine, it reimplements APIs."
+    },
+    {
+     "answer": "Bleem!",
+     "why": "Uses HLE-style tricks; a commercial product rather than a textbook emulator."
+    },
+    {
+     "answer": "Connectix Virtual Game Station",
+     "why": "A commercial product with HLE-style approach, not a textbook example."
+    },
+    {
+     "answer": "Bochs",
+     "why": "Often described as a PC simulator/emulator on same architecture, blurs their emulator vs simulator line."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "QEMU",
+     "why": "General system emulator/virtualizer, not a game console emulator."
+    },
+    {
+     "answer": "Bochs",
+     "why": "Emulates x86 PCs, not consoles or arcade."
+    },
+    {
+     "answer": "Virtual PC",
+     "why": "Runs Windows in a VM, not for retro games."
+    },
+    {
+     "answer": "86Box",
+     "why": "Emulates PC hardware, not a console or arcade."
+    },
+    {
+     "answer": "PCem",
+     "why": "PC hardware emulator, not a console."
+    },
+    {
+     "answer": "Dynamips",
+     "why": "Cisco router emulator, nothing to do with games."
+    },
+    {
+     "answer": "SIMH",
+     "why": "Old mainframe/minicomputer simulator, not a game emulator."
+    },
+    {
+     "answer": "Free42",
+     "why": "A calculator emulator, not games."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

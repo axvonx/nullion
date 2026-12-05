@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a hypervisor",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a virtualization hypervisor product, the kind used to run VMs or that cloud and dev tools sit on, mostly thinking of well-known desktop and server names.",
+   "answers": [
+    "VMware",
+    "VirtualBox",
+    "Hyper-V",
+    "KVM",
+    "Xen",
+    "Docker"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a virtual machine monitor, type 1 or type 2, and they would widen it to include embedded and partitioning hypervisors as well as the mainstream server ones.",
+   "answers": [
+    "KVM",
+    "Xen",
+    "ESXi",
+    "Hyper-V",
+    "QEMU",
+    "Jailhouse"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a virtual machine monitor, with the textbook type 1 (bare-metal) versus type 2 (hosted) split in mind, and they reach for the classic examples.",
+   "answers": [
+    "Xen",
+    "VMware ESXi",
+    "KVM",
+    "Hyper-V",
+    "VirtualBox",
+    "VMware Workstation"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name software for running virtual machines on a PC or home server, narrowing to the tools used for homelabs, emulation and running other operating systems.",
+   "answers": [
+    "VirtualBox",
+    "VMware",
+    "Proxmox",
+    "Hyper-V",
+    "QEMU",
+    "Parallels"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a hypervisor vendor or company (VMware, Microsoft, Oracle) rather than a specific product",
+  "Only type 1 (bare-metal) hypervisors count; type 2 hosted products like VirtualBox would be excluded",
+  "Only type 2 (hosted) hypervisors, as run on desktops, count",
+  "Wider: any virtualization or containerization tool, including Docker, LXC and Podman",
+  "Wider: virtualization platforms and management stacks built on hypervisors, such as Proxmox, OpenStack, oVirt and vSphere",
+  "Narrower: cloud provider hypervisors such as AWS Nitro, Azure's hypervisor and Google's KVM-based one",
+  "Narrower: mobile, embedded or automotive hypervisors such as QNX Hypervisor, PikeOS, ACRN, Jailhouse and Gunyah",
+  "Gaming-console hypervisors, such as the Xbox One hypervisor or the PS4 and Nintendo Switch ones",
+  "Historical hypervisors, such as CP-40, CP-67 and VM/370, or Mac-specific ones such as Hypervisor.framework and Parallels"
+ ]
+}

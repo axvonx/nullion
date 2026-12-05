@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "github",
+   "verdict": "scope-out",
+   "why": "Hosting site, explicitly out of scope, yet developers and hobbyists commonly conflate it with the VCS and will feel cheated at rejection."
+  },
+  {
+   "guess": "gitlab",
+   "verdict": "scope-out",
+   "why": "Forge/hosting platform ruled out by scope, but a non-programmer plausibly types it under a loose reading."
+  },
+  {
+   "guess": "bitbucket",
+   "verdict": "scope-out",
+   "why": "Hosting service ruled out by scope, though loosely read as a VCS by casual players."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as source-code repo tools like Git; would object to mainframe library managers, chip-design data managers and Google's internal Piper."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes legacy centralized source revision control; only mild objections to change-management products and Piper."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the textbook centralized/distributed source VCS sense; would object to mainframe library tools, change-management suites, chip-design data managers and Piper."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Loosely includes hosting sites like GitHub, GitLab and Bitbucket, which scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Panvalet",
+   "objection": "Web developer and CS student: a mainframe source library manager, not a repo tool or textbook VCS."
+  },
+  {
+   "answer": "CA Endevor",
+   "objection": "Developer, embedded engineer and student: mainframe change and deployment management, not a version control system."
+  },
+  {
+   "answer": "ChangeMan",
+   "objection": "Developer, embedded engineer and student: a change management product, broader than a VCS."
+  },
+  {
+   "answer": "IC Manage",
+   "objection": "Developer and student: chip-design data management, not a source code VCS."
+  },
+  {
+   "answer": "Piper",
+   "objection": "All three programmer readers: Google's internal monorepo system that no one outside can use or classify."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Hosting sites like GitHub, GitLab and Bitbucket are commonly conflated with VCSs and get rejected, while the bank includes mainframe library, change-management and design-data tools that most programmers would not call a VCS.",
+ "reword": "Name a version control system (the software itself, not a hosting site)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but the list must be assembled from many wiki categories and source trees, with no single authoritative registry.",
+ "structure": "fine"
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Rectangle",
+     "why": "A macOS window snapping utility, not a Linux window manager."
+    },
+    {
+     "answer": "Amethyst",
+     "why": "A macOS tiling add-on, not a Linux WM."
+    },
+    {
+     "answer": "VirtuaWin",
+     "why": "A Windows virtual desktop add-on, not a real window manager in my sense."
+    },
+    {
+     "answer": "Phoc",
+     "why": "A Wayland compositor shell for phones; feels like a component rather than a window manager."
+    },
+    {
+     "answer": "Project Looking Glass",
+     "why": "A Sun 3D desktop environment experiment, not a window manager."
+    },
+    {
+     "answer": "Visual User Environment",
+     "why": "That's a desktop environment (CDE's predecessor), not a window manager."
+    },
+    {
+     "answer": "DeskSpace",
+     "why": "A macOS desktop-switching utility, not a window manager."
+    },
+    {
+     "answer": "Metisse",
+     "why": "A research window-system framework, not a typical WM."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Rectangle",
+     "why": "macOS snapping app, not X11 or Wayland."
+    },
+    {
+     "answer": "Amethyst",
+     "why": "macOS tiling add-on, not X11/Wayland."
+    },
+    {
+     "answer": "VirtuaWin",
+     "why": "Windows add-on, not X11/Wayland."
+    },
+    {
+     "answer": "DeskSpace",
+     "why": "macOS utility, not X11/Wayland."
+    },
+    {
+     "answer": "Visual User Environment",
+     "why": "A desktop environment, not a WM or compositor."
+    },
+    {
+     "answer": "Project Looking Glass",
+     "why": "A 3D desktop environment, not a plain WM."
+    },
+    {
+     "answer": "yabai",
+     "why": "A macOS tiling tool, not X11/Wayland."
+    },
+    {
+     "answer": "Metisse",
+     "why": "A framework for window system experiments, not a standard WM."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Rectangle",
+     "why": "A macOS utility, not a window manager in the X sense."
+    },
+    {
+     "answer": "Amethyst",
+     "why": "A macOS add-on, not an X WM separate from the display server."
+    },
+    {
+     "answer": "yabai",
+     "why": "A macOS tool that works atop the system's window server, not an X WM."
+    },
+    {
+     "answer": "VirtuaWin",
+     "why": "A Windows add-on, not an X-style WM."
+    },
+    {
+     "answer": "DeskSpace",
+     "why": "A macOS desktop switcher, not a window manager."
+    },
+    {
+     "answer": "Visual User Environment",
+     "why": "A desktop environment, not a WM."
+    },
+    {
+     "answer": "Project Looking Glass",
+     "why": "A 3D desktop environment, not a classic WM."
+    },
+    {
+     "answer": "Phoc",
+     "why": "A compositor shell, not a classic standalone WM."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Ultrix Window Manager",
+     "why": "Obscure old Unix thing; not something I'd think of as a window manager on my desktop."
+    },
+    {
+     "answer": "Macintosh-Like Virtual Window Manager",
+     "why": "A historical Unix WM I've never seen; doesn't feel like a real desktop tool."
+    },
+    {
+     "answer": "Scwm",
+     "why": "A Scheme-scripted research WM; seems too niche to count."
+    },
+    {
+     "answer": "Metisse",
+     "why": "A research framework, not something I'd use."
+    },
+    {
+     "answer": "cosmic-comp",
+     "why": "A compositor component of a desktop environment; why does that count?"
+    },
+    {
+     "answer": "Phoc",
+     "why": "A compositor for phone shells, not a WM I'd name."
+    },
+    {
+     "answer": "Gala",
+     "why": "Part of elementary OS's desktop; feels like a piece of a desktop environment."
+    },
+    {
+     "answer": "Mutter",
+     "why": "A GNOME compositor library; why does that count as a window manager?"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

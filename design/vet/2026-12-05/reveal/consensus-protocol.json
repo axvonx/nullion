@@ -1,0 +1,133 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Phase King",
+     "why": "Academic synchronous Byzantine agreement algorithm, not a protocol I'd associate with real databases or clusters."
+    },
+    {
+     "answer": "Phase Queen",
+     "why": "Textbook theoretical agreement algorithm, not a practical consensus protocol in systems I use."
+    },
+    {
+     "answer": "Oral Messages",
+     "why": "Lamport's theoretical algorithm for the Byzantine generals problem; it doesn't read as a named protocol."
+    },
+    {
+     "answer": "Ben-Or",
+     "why": "Theoretical randomized consensus result, not something used in real systems."
+    },
+    {
+     "answer": "Dolev-Strong",
+     "why": "Theoretical broadcast protocol, not a consensus protocol I'd recognize."
+    },
+    {
+     "answer": "ABA",
+     "why": "Just an abbreviation for asynchronous binary agreement, a building block rather than a named protocol."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Nakamoto consensus",
+     "why": "Proof-of-work probabilistic consensus is blockchain stuff, not crash-fault or BFT agreement."
+    },
+    {
+     "answer": "Ouroboros Crypsinous",
+     "why": "Privacy-focused proof-of-stake blockchain protocol, not fault-tolerant system agreement."
+    },
+    {
+     "answer": "Gasper",
+     "why": "Ethereum proof-of-stake mechanism, blockchain-specific."
+    },
+    {
+     "answer": "Bitcoin-NG",
+     "why": "Blockchain scaling protocol, not classical fault-tolerant consensus."
+    },
+    {
+     "answer": "Snowball",
+     "why": "Avalanche-family gossip sampling protocol, probabilistic and crypto-oriented."
+    },
+    {
+     "answer": "Slush",
+     "why": "Avalanche-family crypto sampling protocol; seems too minimal to count as consensus."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Nakamoto consensus",
+     "why": "Proof-of-work blockchain mechanism, not a classic algorithm solving the consensus problem."
+    },
+    {
+     "answer": "Ouroboros Crypsinous",
+     "why": "Niche cryptocurrency proof-of-stake variant, not a textbook algorithm."
+    },
+    {
+     "answer": "Gasper",
+     "why": "Ethereum-specific blockchain mechanism, not a classic consensus algorithm."
+    },
+    {
+     "answer": "Bitcoin-NG",
+     "why": "Blockchain throughput protocol, not a classic consensus algorithm."
+    },
+    {
+     "answer": "Ripple Protocol Consensus Algorithm",
+     "why": "Cryptocurrency-specific ledger agreement, not textbook."
+    },
+    {
+     "answer": "Cordial Miners",
+     "why": "Cryptocurrency-oriented protocol, not a textbook algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Phase King",
+     "why": "Academic algorithm with no connection to crypto or mining; why does it count?"
+    },
+    {
+     "answer": "Phase Queen",
+     "why": "Academic agreement algorithm with no blockchain link."
+    },
+    {
+     "answer": "Oral Messages",
+     "why": "Sounds like a communication method, not a consensus mechanism."
+    },
+    {
+     "answer": "Synod",
+     "why": "Sounds like a church assembly, not a consensus mechanism."
+    },
+    {
+     "answer": "Disk Paxos",
+     "why": "Database storage-oriented variant, not a crypto mechanism."
+    },
+    {
+     "answer": "Viewstamped Replication",
+     "why": "Database replication technique, not a mining or staking mechanism."
+    },
+    {
+     "answer": "Zab",
+     "why": "ZooKeeper's database-oriented protocol, not crypto."
+    },
+    {
+     "answer": "Chandra-Toueg",
+     "why": "Academic failure-detector algorithm, nothing to do with blockchain."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

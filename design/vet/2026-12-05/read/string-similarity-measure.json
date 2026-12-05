@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a string similarity measure",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asked for an algorithm or metric that scores how alike two strings are, like the fuzzy-matching and search libraries they have used; they would think of edit distance first.",
+   "answers": [
+    "levenshtein",
+    "fuzzy matching",
+    "cosine similarity",
+    "jaro-winkler",
+    "hamming distance",
+    "jaccard"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asked for a distance or difference metric between two strings or bit sequences, so they lean toward Hamming and other edit-style distances rather than NLP-style similarity.",
+   "answers": [
+    "hamming distance",
+    "levenshtein",
+    "edit distance",
+    "crc",
+    "longest common subsequence",
+    "jaccard"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asked for a formal string metric or similarity algorithm from algorithms or information retrieval courses, such as edit distances and set-overlap measures on n-grams.",
+   "answers": [
+    "levenshtein distance",
+    "hamming distance",
+    "jaccard similarity",
+    "longest common subsequence",
+    "jaro-winkler",
+    "cosine similarity"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure what a string is exactly, but guesses it is about how close two pieces of text are, like spellcheck or search suggestions, so they would name the one or two terms they have heard.",
+   "answers": [
+    "levenshtein",
+    "fuzzy search",
+    "hamming",
+    "cosine similarity",
+    "autocorrect",
+    "diff"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrower: only edit-distance-family measures (Levenshtein, Damerau-Levenshtein, Hamming, LCS), excluding token or vector measures",
+  "Wider: any text similarity measure including semantic ones (embedding cosine similarity, BERT score, BLEU, ROUGE, TF-IDF)",
+  "Phonetic algorithms treated as similarity measures (Soundex, Metaphone)",
+  "Hashing-based similarity (SimHash, MinHash, locality-sensitive or fuzzy hashes like ssdeep)",
+  "Compression-based similarity (normalized compression distance)",
+  "Fuzzy-matching tools or libraries (fuzzywuzzy, RapidFuzz, agrep) rather than the measures themselves",
+  "String as in bit string or DNA sequence, so Hamming or Needleman-Wunsch alignment scores"
+ ]
+}

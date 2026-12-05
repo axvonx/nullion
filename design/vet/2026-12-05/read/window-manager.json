@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a window manager",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Probably asks for a desktop/OS window manager on Linux (tiling or stacking), though they might briefly think of the OS GUI layer generally and mention Windows or macOS components.",
+   "answers": [
+    "i3",
+    "Mutter",
+    "KWin",
+    "Openbox",
+    "dwm",
+    "Sway"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for an X11 or Wayland window manager or compositor program, the software that places and decorates windows; they lean toward minimalist or tiling ones and may include compositors.",
+   "answers": [
+    "dwm",
+    "i3",
+    "Openbox",
+    "Sway",
+    "twm",
+    "awesome"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for a window manager in the X Window System sense, a program separate from the display server; they lean toward classic and historical ones, and may also think of the Windows or macOS desktop managers.",
+   "answers": [
+    "twm",
+    "Mutter",
+    "KWin",
+    "fvwm",
+    "Quartz Compositor",
+    "DWM"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Thinks of the thing that manages windows on their desktop, so they name the OS's own window system or the tools they have tried, such as tiling add-ons, and may include desktop environments loosely.",
+   "answers": [
+    "Windows",
+    "KDE",
+    "GNOME",
+    "i3",
+    "Rectangle",
+    "FancyZones"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Desktop environment names (GNOME, KDE Plasma, Xfce) treated as window managers",
+  "Wayland compositors specifically (Sway, Hyprland, Weston)",
+  "Only tiling window managers (i3, dwm, bspwm, xmonad)",
+  "Operating systems' built-in window systems (Windows DWM, macOS Quartz Compositor/WindowServer, Aqua)",
+  "Historical or GUI environments (Presentation Manager, Mac OS Finder, Motif/mwm, Amiga Intuition)",
+  "Window management utilities or add-ons for Windows/macOS (PowerToys FancyZones, Rectangle, Magnet, AquaSnap)",
+  "Web or app UI window libraries or frameworks that manage in-app windows (Qt, GTK, SDL windowing)",
+  "Browser or terminal tab/pane managers (tmux, screen) as window managers"
+ ]
+}

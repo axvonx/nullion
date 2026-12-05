@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Altair 8800",
+     "why": "A hobbyist kit from the 1970s, not a consumer home computer of the 1980s."
+    },
+    {
+     "answer": "KIM-1",
+     "why": "A single-board trainer from 1976, not a consumer computer."
+    },
+    {
+     "answer": "Apple I",
+     "why": "Hand-built 1976 board, not an 1980s machine."
+    },
+    {
+     "answer": "Cambridge Z88",
+     "why": "A portable notebook, not a home computer."
+    },
+    {
+     "answer": "Pravetz 8",
+     "why": "A Bulgarian Apple II clone; not a famous consumer brand."
+    },
+    {
+     "answer": "Elwro 800 Junior",
+     "why": "An obscure Polish machine, not a famous consumer PC."
+    },
+    {
+     "answer": "Agat",
+     "why": "A Soviet Apple II clone, not a famous consumer brand."
+    },
+    {
+     "answer": "Osborne 1",
+     "why": "A portable business computer, not a home machine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Altair 8800",
+     "why": "A 1975 kit, not an 1980s consumer machine."
+    },
+    {
+     "answer": "KIM-1",
+     "why": "A 1976 single-board trainer, not a consumer machine."
+    },
+    {
+     "answer": "Apple I",
+     "why": "A 1976 hand-built board, outside the 1980s."
+    },
+    {
+     "answer": "Acorn Archimedes",
+     "why": "A 32-bit ARM machine, not 8-bit or 16-bit."
+    },
+    {
+     "answer": "Sharp X68000",
+     "why": "A 16/32-bit workstation-class machine on the 68000, not a typical 8/16-bit home micro."
+    },
+    {
+     "answer": "Amstrad PC1512",
+     "why": "A generic IBM PC clone for offices, not a distinct home microcomputer."
+    },
+    {
+     "answer": "Osborne 1",
+     "why": "A portable business computer, not a home machine."
+    },
+    {
+     "answer": "Kaypro II",
+     "why": "A portable CP/M business computer, not a home machine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Pravetz 8",
+     "why": "A clone of the Apple II with no historical significance in textbooks."
+    },
+    {
+     "answer": "Elwro 800 Junior",
+     "why": "An obscure regional machine, not historically significant."
+    },
+    {
+     "answer": "Mattel Aquarius",
+     "why": "A flop with little historical significance."
+    },
+    {
+     "answer": "Enterprise 64",
+     "why": "A late, obscure machine of little significance."
+    },
+    {
+     "answer": "Agat",
+     "why": "A Soviet Apple II clone, not a significant machine."
+    },
+    {
+     "answer": "TK-2000",
+     "why": "A Brazilian Apple II clone of little significance."
+    },
+    {
+     "answer": "Camputers Lynx",
+     "why": "A minor, obscure British machine."
+    },
+    {
+     "answer": "Sord M5",
+     "why": "A minor, obscure machine of little significance."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Altair 8800",
+     "why": "A front-panel kit with no games to play."
+    },
+    {
+     "answer": "KIM-1",
+     "why": "A trainer board, not a gaming machine."
+    },
+    {
+     "answer": "Apple I",
+     "why": "A bare board from 1976, not a game machine."
+    },
+    {
+     "answer": "Osborne 1",
+     "why": "A business portable, not for games."
+    },
+    {
+     "answer": "Kaypro II",
+     "why": "A business CP/M machine, not for games."
+    },
+    {
+     "answer": "Cambridge Z88",
+     "why": "A notebook for writing, not games."
+    },
+    {
+     "answer": "Amstrad PC1512",
+     "why": "A business-oriented PC, not a game machine."
+    },
+    {
+     "answer": "Amstrad PCW",
+     "why": "A word processor, not for games."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

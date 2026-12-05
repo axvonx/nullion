@@ -1,0 +1,133 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "IDoc",
+     "why": "SAP document format/structure, not a general serialization format I'd name"
+    },
+    {
+     "answer": "D-Bus",
+     "why": "an IPC message bus/protocol, not a data format"
+    },
+    {
+     "answer": "Turtle",
+     "why": "RDF syntax for semantic web; feels like a data model notation, not serialization for APIs"
+    },
+    {
+     "answer": "HDF5",
+     "why": "scientific data container, not an API/config format"
+    },
+    {
+     "answer": "NetCDF",
+     "why": "scientific array file format, not for APIs or config"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "CSV",
+     "why": "loose text table, not a compact structured wire format"
+    },
+    {
+     "answer": "INI",
+     "why": "config file syntax, not a wire/storage encoding"
+    },
+    {
+     "answer": "Java properties",
+     "why": "config file, not compact or binary"
+    },
+    {
+     "answer": "GeoJSON",
+     "why": "domain-specific JSON schema, not a format in itself"
+    },
+    {
+     "answer": "Turtle",
+     "why": "RDF text syntax, not an encoding for wire or storage"
+    },
+    {
+     "answer": "JSON-LD",
+     "why": "semantic web layer on JSON, not a compact encoding"
+    },
+    {
+     "answer": "SGML",
+     "why": "markup meta-language, not a serialization encoding"
+    },
+    {
+     "answer": "IDoc",
+     "why": "SAP business document structure, not an encoding"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "INI",
+     "why": "config file convention, not a serialization format of data structures"
+    },
+    {
+     "answer": "Java properties",
+     "why": "flat key-value config, not serializing in-memory structures"
+    },
+    {
+     "answer": "SGML",
+     "why": "a markup meta-language, not serialization"
+    },
+    {
+     "answer": "D-Bus",
+     "why": "IPC system; its wire format is part of it but it's not itself a format"
+    },
+    {
+     "answer": "IDoc",
+     "why": "an SAP document type, not a general serialization format"
+    },
+    {
+     "answer": "Turtle",
+     "why": "RDF notation, a syntax for a data model rather than general serialization"
+    },
+    {
+     "answer": "HDF5",
+     "why": "file container for scientific datasets rather than a serialization format"
+    },
+    {
+     "answer": "Netstrings",
+     "why": "just a framing scheme, not a format for data structures"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Hessian",
+     "why": "never seen it, and sounds like a binary RPC protocol"
+    },
+    {
+     "answer": "D-Bus",
+     "why": "sounds like a system message bus, not a file format"
+    },
+    {
+     "answer": "IDoc",
+     "why": "a business system document, not a file format I'd know"
+    },
+    {
+     "answer": "Common Data Representation",
+     "why": "sounds like a generic concept, not a named file format"
+    },
+    {
+     "answer": "Java serialization",
+     "why": "a language feature, not a file format I'd have seen"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

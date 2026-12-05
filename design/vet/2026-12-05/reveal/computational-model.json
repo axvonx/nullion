@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Lenia",
+     "why": "That's a continuous artificial-life simulation, not a model of computation I'd name."
+    },
+    {
+     "answer": "Abelian sandpile model",
+     "why": "It's a physics/math toy model, not a computation model."
+    },
+    {
+     "answer": "Hamiltonian quantum computation",
+     "why": "Obscure physics formulation, not a model I'd call a computational model."
+    },
+    {
+     "answer": "Robertson-Webb query model",
+     "why": "It's about fair cake-cutting, not computation."
+    },
+    {
+     "answer": "Boltzmann machine",
+     "why": "That's a machine learning model, not a model of computation."
+    },
+    {
+     "answer": "Markov chain",
+     "why": "It's a probability model, not a computational model."
+    },
+    {
+     "answer": "chemical reaction network",
+     "why": "Chemistry modelling, not what I'd call a computational model."
+    },
+    {
+     "answer": "Scott information system",
+     "why": "Domain theory construct, not a model of computation."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Lenia",
+     "why": "An artificial-life simulation, not a model of how computation is organized."
+    },
+    {
+     "answer": "Abelian sandpile model",
+     "why": "A physics/combinatorics model, not an execution model."
+    },
+    {
+     "answer": "Robertson-Webb query model",
+     "why": "It's a fair-division query model, unrelated to computing hardware or execution."
+    },
+    {
+     "answer": "Scott information system",
+     "why": "Abstract denotational semantics, not an execution model."
+    },
+    {
+     "answer": "call-by-push-value",
+     "why": "A language semantics paradigm, not a machine or architecture model."
+    },
+    {
+     "answer": "calculus of constructions",
+     "why": "A type theory/proof system, not how computation is executed."
+    },
+    {
+     "answer": "Markov chain",
+     "why": "A stochastic process, not a computation model."
+    },
+    {
+     "answer": "Boltzmann machine",
+     "why": "A statistical ML model, not an execution or architecture model."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Lenia",
+     "why": "A continuous ALife system, not a standard formal model from a theory-of-computation course."
+    },
+    {
+     "answer": "Abelian sandpile model",
+     "why": "A statistical physics model, not a formal model of computation."
+    },
+    {
+     "answer": "Markov chain",
+     "why": "A probability concept, not an automaton or machine model of computation."
+    },
+    {
+     "answer": "Boltzmann machine",
+     "why": "A neural network learning model, not a formal model of computation."
+    },
+    {
+     "answer": "Robertson-Webb query model",
+     "why": "A model of fair division query complexity, not a computing model."
+    },
+    {
+     "answer": "MapReduce",
+     "why": "A programming framework, not a formal model of computation."
+    },
+    {
+     "answer": "partitioned global address space",
+     "why": "A memory model for parallel programming, not a formal model of computation."
+    },
+    {
+     "answer": "Warren Abstract Machine",
+     "why": "A Prolog implementation target, not a theoretical model."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Robertson-Webb query model",
+     "why": "Never heard of it and it sounds like cake-cutting, not computers."
+    },
+    {
+     "answer": "calculus of constructions",
+     "why": "It sounds like math or logic, not a machine or way computers work."
+    },
+    {
+     "answer": "Scott information system",
+     "why": "Sounds like an information-theory concept, not a computer model."
+    },
+    {
+     "answer": "call-by-push-value",
+     "why": "Sounds like a programming technique, not a model."
+    },
+    {
+     "answer": "chemical reaction network",
+     "why": "Sounds like chemistry, not computing."
+    },
+    {
+     "answer": "Abelian sandpile model",
+     "why": "Sounds like a physics simulation, not a computer model."
+    },
+    {
+     "answer": "Hamiltonian quantum computation",
+     "why": "Physics jargon, unclear why it counts as a model."
+    },
+    {
+     "answer": "stochastic computing",
+     "why": "Sounds like a statistics idea, not a computational model."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

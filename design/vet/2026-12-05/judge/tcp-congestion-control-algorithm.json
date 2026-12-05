@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "CAKE",
+   "verdict": "scope-out",
+   "why": "CAKE is a queue discipline/shaper, not a window-adjusting algorithm; scope excludes qdiscs. A hobbyist might plausibly read the prompt widely, but the prompt says TCP congestion control, so the exclusion is mostly defensible; mild cheated feeling at most."
+  },
+  {
+   "guess": "fq_codel",
+   "verdict": "scope-out",
+   "why": "Queue discipline/AQM, explicitly out of scope. Players who associate it with congestion/bufferbloat settings may feel it should count, though it does not act on TCP's congestion window."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Thinks of famous TCP variants Reno, Cubic, BBR; consistent with scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as Linux-selectable modules only; would object to bank entries that are not Linux tcp_* modules: additive increase/multiplicative decrease, binomial congestion control, GAIMD, Sprout, TIMELY, Swift, Copa, PCC, Zeta-TCP, TCP Tahoe."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as classic textbook TCP variants; would object to Sprout, TIMELY, Swift, PCC, Copa, which are not TCP variants."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Widens to bufferbloat/QoS algorithms such as CAKE and fq_codel, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "additive increase/multiplicative decrease",
+   "objection": "A general principle/rule, not a named TCP algorithm (web developer, systems engineer, hobbyist readings)."
+  },
+  {
+   "answer": "binomial congestion control",
+   "objection": "A family/framework, not a specific selectable algorithm (web developer, systems engineer, hobbyist)."
+  },
+  {
+   "answer": "GAIMD",
+   "objection": "A theoretical generalization of AIMD, not an implemented named algorithm (web developer, systems engineer, hobbyist)."
+  },
+  {
+   "answer": "Sprout",
+   "objection": "A cellular-network interactive-video research protocol, not a TCP algorithm (web developer, CS student, hobbyist)."
+  },
+  {
+   "answer": "TIMELY",
+   "objection": "A datacenter RTT-based scheme, not a TCP variant (web developer, CS student, hobbyist)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank mixes TCP window algorithms with general principles (AIMD, binomial, GAIMD) and non-TCP datacenter/cellular schemes (Sprout, TIMELY, Swift), and CAKE/fq_codel guesses are rejected under a plausible bufferbloat reading.",
+ "reword": "Name a TCP congestion control algorithm (a named variant like Reno or BBR)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but must be assembled from Linux modules, FreeBSD cc, Wikipedia's list and research papers; no single registry defines them.",
+ "structure": "fine"
+}

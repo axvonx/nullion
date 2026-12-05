@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a sorting algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any well-known sorting algorithm, the kind used on arrays or lists in code, probably the ones from interviews or built-in sort functions.",
+   "answers": [
+    "quicksort",
+    "merge sort",
+    "bubble sort",
+    "insertion sort",
+    "heap sort",
+    "selection sort"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a sorting algorithm, leaning toward practical or in-place ones used in libraries, kernels and constrained devices, though any classic one counts.",
+   "answers": [
+    "quicksort",
+    "heapsort",
+    "merge sort",
+    "insertion sort",
+    "radix sort",
+    "introsort"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name any comparison or non-comparison sorting algorithm from an algorithms course, so the full textbook list is fair game.",
+   "answers": [
+    "merge sort",
+    "quicksort",
+    "heap sort",
+    "bubble sort",
+    "insertion sort",
+    "counting sort"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a sorting algorithm they have heard of, probably the famous or funny ones from YouTube visualizations, without knowing details.",
+   "answers": [
+    "bubble sort",
+    "quick sort",
+    "merge sort",
+    "bogosort",
+    "selection sort",
+    "insertion sort"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a sorting algorithm by its specific named variants or hybrids (Timsort, Introsort, Dual-pivot quicksort, Shellsort)",
+  "Name the sort function or method of a language or library (Python sorted, Array.prototype.sort, std::sort, qsort)",
+  "Name a Unix sort tool or database ORDER BY operation (sort command, external merge sort)",
+  "Name a sorting algorithm in a broader sense, including non-comparison or parallel ones (bitonic sort, sorting networks, bucket sort)",
+  "Name a joke or esoteric sorting algorithm (bogosort, sleep sort, stooge sort, slowsort)",
+  "Name a sorting algorithm in a non-computing sense, such as physical card, mail or laundry sorting methods"
+ ]
+}

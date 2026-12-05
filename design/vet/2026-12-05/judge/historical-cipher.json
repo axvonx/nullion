@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "DES",
+   "verdict": "scope-out",
+   "why": "A systems engineer can reasonably call DES a retired historical cipher, but the scope stops before modern computing and treats it as a modern algorithm, so the player may feel cheated."
+  },
+  {
+   "guess": "Morse code",
+   "verdict": "fair",
+   "why": "Morse is an encoding with no secret key, not a cipher, and the scope explicitly excludes it. Only a loose reading of 'code' would accept it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Wants famous classic ciphers such as Caesar, Vigenère and Atbash, which fits the scope. Their reveal objections are about generic classes and code systems, not a different reading."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Leans toward machines, which fits the scope, but stretches to DES, which the scope excludes as a modern algorithm."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Classical substitution, transposition and rotor machines before modern cryptography is the scope almost exactly."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats codes and ciphers as the same thing, so they try Morse code, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Rotor machine",
+   "objection": "A category of device, not a specific named cipher. Raised by all four readings."
+  },
+  {
+   "answer": "Transposition cipher",
+   "objection": "A generic type, not a particular named cipher. Raised by the web developer, systems engineer and gamer readings."
+  },
+  {
+   "answer": "Polyalphabetic cipher",
+   "objection": "A general class of ciphers, not a named one. Raised by the web developer, systems engineer and gamer readings."
+  },
+  {
+   "answer": "Simple substitution",
+   "objection": "A generic description rather than a named cipher. Raised by the web developer, systems engineer and gamer readings."
+  },
+  {
+   "answer": "Null cipher",
+   "objection": "Steganography-like concealment rather than encryption, which the scope itself excludes. Raised by the web developer and CS student readings."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt asks for 'a historical cipher', but the bank holds generic classes (Rotor machine, Transposition cipher, Polyalphabetic cipher, Simple substitution) and a steganographic trick (Null cipher), and DES is rejected under a reading many players find sensible.",
+ "reword": "Name a specific historical cipher or cipher machine (pre-1970)",
+ "sourcing": "curated",
+ "sourcing_why": "The names are real and documented, but they have to be assembled from the Wikipedia classical-cipher and rotor-machine categories plus the pycipher listing, and no authoritative registry defines membership.",
+ "structure": "fine"
+}

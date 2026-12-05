@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "White noise",
+   "verdict": "scope-out",
+   "why": "The audio/signal sense of 'noise' is a sensible reading of the prompt (procedural sound), but the scope excludes it. White noise is also the incoherent base that value noise is built on."
+  },
+  {
+   "guess": "Pink noise",
+   "verdict": "scope-out",
+   "why": "It is a 1/f noise that is procedurally generated, so a sensible audio/signal reading includes it, but the scope rules out non-graphics noise colours."
+  },
+  {
+   "guess": "LFSR",
+   "verdict": "fair",
+   "why": "It is a pseudo-random bit generator, not a coherent noise function. The scope excludes generic RNGs and no sensible reading treats it as a noise function."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Holds graphics/game-dev texture and terrain noise only; would object to math and signal-processing items and to techniques that are not noise functions."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Starts wide (signal noise, PRNGs) but settles on base graphics noise generators. Would object to fractal combinations, blends and implementations."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds coherent gradient/lattice noise from the SIGGRAPH literature, so would object to hashes, statistical constructs, techniques and tool-specific terms."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds noise types seen in terrain generators and Blender; would object to math and signal-processing items."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Lévy noise",
+   "objection": "A stochastic process from math and physics, not a texture or terrain noise (web developer, CS student, gamer)."
+  },
+  {
+   "answer": "Jenkins hash noise",
+   "objection": "A hash function, not a coherent noise function (web developer, CS student, gamer)."
+  },
+  {
+   "answer": "Gaussian random field",
+   "objection": "A statistical construct, not a graphics or game noise function (web developer, CS student, gamer)."
+  },
+  {
+   "answer": "diamond-square algorithm",
+   "objection": "A terrain subdivision algorithm, not a noise function (web developer, CS student)."
+  },
+  {
+   "answer": "domain warping",
+   "objection": "A technique applied on top of noise, not a noise function itself (web developer, systems engineer, CS student)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read it as graphics texture/terrain noise (Perlin-style), but the bank also accepts math, signal-processing, hash and technique entries, and the audio 'noise' reading was turned away.",
+ "reword": "Name a coherent noise function used in graphics (like Perlin noise)",
+ "sourcing": "curated",
+ "sourcing_why": "Noise families are real and named, but they are scattered across a wiki category, papers and shader libraries and must be assembled by hand.",
+ "structure": "fine"
+}

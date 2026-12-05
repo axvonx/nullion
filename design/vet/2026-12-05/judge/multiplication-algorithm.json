@@ -1,0 +1,85 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Strassen",
+   "verdict": "scope-out",
+   "why": "Strassen is a famous multiplication algorithm, but for matrices. The developer and CS-student readings both allow matrices, the scope excludes them, and the Accepts line even says matrices are accepted."
+  },
+  {
+   "guess": "shift and add",
+   "verdict": "bank-gap",
+   "why": "The bank has 'Shift-and-add multiplication' (and 'Sequential shift-add multiplier'). The matcher missed this obvious alias."
+  },
+  {
+   "guess": "Dadda",
+   "verdict": "bank-gap",
+   "why": "The bank has 'Dadda multiplier'. Dropping 'multiplier' should still match."
+  },
+  {
+   "guess": "lattice",
+   "verdict": "bank-gap",
+   "why": "The bank has 'Lattice multiplication'. A bare 'lattice' is the common short form."
+  },
+  {
+   "guess": "FFT",
+   "verdict": "bank-gap",
+   "why": "The bank has 'FFT-based multiplication' and 'Number-theoretic transform multiplication'. A bare 'FFT' is a reasonable alias for the player's intent."
+  },
+  {
+   "guess": "binary multiplication",
+   "verdict": "fair",
+   "why": "This describes the number system, not a named algorithm. It is too generic to count as an answer."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as software algorithms for big integers (with matrices as a possible extra), so they object to hardware circuits, physical aids and finger tricks. Their Barrett/Montgomery reduction objections are wrong, since the scope counts modular multiplication."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as binary or fixed-width multiplier methods, so they object to galactic algorithms, manual decimal aids and algebra mnemonics."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Includes matrix multiplication (Strassen) and expects algorithms with complexity analysis. They also object to physical devices, finger tricks and hardware circuits."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Wants any way of multiplying, including schoolbook and mental-math methods, which fits the scope. Nothing at the reveal bothered them."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Napier's bones",
+   "objection": "Developer, hardware and CS-student readings call it a physical calculating device, not an algorithm."
+  },
+  {
+   "answer": "Genaille–Lucas rulers",
+   "objection": "Developer, hardware and CS-student readings call it a manual decimal calculating aid, not an algorithm."
+  },
+  {
+   "answer": "Chinese finger multiplication",
+   "objection": "All three technical readings call it a finger-counting trick, not a named algorithm for big integers or binary numbers."
+  },
+  {
+   "answer": "FOIL method",
+   "objection": "Hardware and CS-student readings call it an algebra mnemonic for binomials, not a multiplication algorithm with analysis."
+  },
+  {
+   "answer": "Massey–Omura multiplier",
+   "objection": "The developer reading calls it a finite-field hardware multiplier, not number multiplication."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Matrix multiplication (Strassen) is a sensible reading that the scope rules out while the Accepts line says matrices count, and several reveal answers (hand aids, finger tricks, GF(2^m) hardware) bother technical readers.",
+ "reword": "Name a method for multiplying numbers (not matrices)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real, named methods, but they must be assembled from Wikipedia's Multiplication category plus hardware and cryptography literature, and no single registry defines them.",
+ "structure": "fine"
+}

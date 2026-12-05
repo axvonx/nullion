@@ -1,0 +1,133 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "CP-67",
+     "why": "1960s IBM mainframe control program, not a product devs would call a hypervisor"
+    },
+    {
+     "answer": "CP-40",
+     "why": "research-era IBM system, not a modern virtualization product"
+    },
+    {
+     "answer": "VM/370",
+     "why": "historic mainframe OS, not something I'd run or use"
+    },
+    {
+     "answer": "VM/ESA",
+     "why": "legacy mainframe OS, not a hypervisor product I know"
+    },
+    {
+     "answer": "HAXM",
+     "why": "just an Intel acceleration driver for emulators, not a hypervisor in itself"
+    },
+    {
+     "answer": "Denali",
+     "why": "academic research system, not a product"
+    },
+    {
+     "answer": "lguest",
+     "why": "obscure experimental Linux demo, not a product"
+    },
+    {
+     "answer": "INTEGRITY Multivisor",
+     "why": "embedded RTOS partitioning product, not VM virtualization for dev/cloud"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "HAXM",
+     "why": "an accelerator driver/extension, not a full VMM"
+    },
+    {
+     "answer": "Logical Domains",
+     "why": "a Sun feature/branding for partitioning rather than a named hypervisor"
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "HAXM",
+     "why": "it's an acceleration module for QEMU/Android emulator, not a VMM with a type 1/2 classification"
+    },
+    {
+     "answer": "QEMU",
+     "why": "it's an emulator; only a hypervisor when paired with KVM, so type is unclear"
+    },
+    {
+     "answer": "KVM",
+     "why": "a Linux kernel module, blurs the type 1 vs 2 split"
+    },
+    {
+     "answer": "Wind River Helix",
+     "why": "a platform/product suite, not a classic VMM example"
+    },
+    {
+     "answer": "Logical Domains",
+     "why": "a vendor feature name rather than a VMM"
+    },
+    {
+     "answer": "NVMM",
+     "why": "NetBSD kernel accelerator, not a standalone hypervisor"
+    },
+    {
+     "answer": "vmm(4)",
+     "why": "a kernel driver man-page entry, not a named hypervisor"
+    },
+    {
+     "answer": "Hafnium",
+     "why": "a secure partition manager, not a classic VMM"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "CP-67",
+     "why": "1960s mainframe software, not something to run on a PC or home server"
+    },
+    {
+     "answer": "CP-40",
+     "why": "1960s mainframe research system, not usable on a PC"
+    },
+    {
+     "answer": "VM/370",
+     "why": "mainframe OS, not for PC or homelab"
+    },
+    {
+     "answer": "VM/ESA",
+     "why": "mainframe OS, not for PC or homelab"
+    },
+    {
+     "answer": "z/VM",
+     "why": "IBM mainframe hypervisor, not PC or home server software"
+    },
+    {
+     "answer": "PowerVM",
+     "why": "IBM Power server virtualization, not a PC or homelab tool"
+    },
+    {
+     "answer": "PikeOS",
+     "why": "embedded/safety-critical RTOS hypervisor, not for PCs"
+    },
+    {
+     "answer": "Wind River Helix",
+     "why": "embedded industrial platform, not homelab software"
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

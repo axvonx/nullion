@@ -1,0 +1,130 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "classes",
+   "verdict": "bank-gap",
+   "why": "Classes are a core, manual-documented language feature; the bank has inheritance and abstract class but not class itself."
+  },
+  {
+   "guess": "promises",
+   "verdict": "bank-gap",
+   "why": "Promises are a specified feature in JavaScript (ECMAScript spec); a sensible answer the bank lacks, though less universal than async/await."
+  },
+  {
+   "guess": "templates",
+   "verdict": "bank-gap",
+   "why": "C++ templates are a canonical language feature in the standard; bank has generics but not templates."
+  },
+  {
+   "guess": "inline assembly",
+   "verdict": "bank-gap",
+   "why": "Documented construct in C/C++/Rust (asm!); within the Accepts line, just missing."
+  },
+  {
+   "guess": "macros",
+   "verdict": "bank-gap",
+   "why": "Bank has preprocessor macro, function-like macro, derive macro, but bare 'macros' is a plausible answer that was rejected."
+  },
+  {
+   "guess": "manual memory management",
+   "verdict": "fair",
+   "why": "A practice/approach rather than a named construct; garbage collection is a feature but this is its absence."
+  },
+  {
+   "guess": "volatile",
+   "verdict": "bank-gap",
+   "why": "A named C/C++/Java keyword/qualifier documented in specs; bank misses it."
+  },
+  {
+   "guess": "recursion",
+   "verdict": "bank-gap",
+   "why": "A capability described in language manuals and textbooks; fits the Accepts line, missing from the bank."
+  },
+  {
+   "guess": "encapsulation",
+   "verdict": "bank-gap",
+   "why": "Standard OOP capability found in language docs (access modifiers, private); plausible answer missing."
+  },
+  {
+   "guess": "variables",
+   "verdict": "bank-gap",
+   "why": "Basic construct in every language manual; the bank omits the simplest constructs (variables, loops, functions, if, arrays) while including const and switch statement."
+  },
+  {
+   "guess": "loops",
+   "verdict": "bank-gap",
+   "why": "Named construct in every language spec; missing while switch statement and goto are present."
+  },
+  {
+   "guess": "functions",
+   "verdict": "bank-gap",
+   "why": "Fundamental construct; bank has first-class functions and variadic functions but not functions."
+  },
+  {
+   "guess": "if statements",
+   "verdict": "bank-gap",
+   "why": "Basic control-flow construct; bank has switch statement and ternary operator but not if."
+  },
+  {
+   "guess": "classes",
+   "verdict": "bank-gap",
+   "why": "Same as above for the hobbyist reading: simplest familiar construct, absent from the bank."
+  },
+  {
+   "guess": "arrays",
+   "verdict": "bank-gap",
+   "why": "Basic data construct; bank has tuple and struct but not arrays."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Limits to features of JS/Python/TS; C/Rust-specific entries fall outside their sense."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits to low-level C/C++/Rust mechanisms; high-level scripting sugar falls outside."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits to general paradigm-level concepts; language-specific tooling/syntax falls outside."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits to basic familiar constructs; advanced theory/jargon falls outside, and the simple terms they typed were all rejected."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "derive macro",
+   "objection": "Rust-specific compile-time tooling; web dev, CS student and hobbyist all say it is not a general language feature."
+  },
+  {
+   "answer": "concept-based polymorphism",
+   "objection": "C++20-specific jargon; not a feature of web languages, not a general theory concept, not basic."
+  },
+  {
+   "answer": "preprocessor macro",
+   "objection": "C preprocessing is tooling rather than a language feature in JS/Python/TS or a theory concept."
+  },
+  {
+   "answer": "algebraic effects",
+   "objection": "Research-language theory concept; not a low-level mechanism and not basic code."
+  },
+  {
+   "answer": "list comprehension",
+   "objection": "High-level scripting sugar outside a systems engineer's low-level sense."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt is so broad that players reasonably offer the most basic constructs (variables, loops, functions, classes, if) and general concepts (recursion, encapsulation), which the bank skips in favour of advanced and niche features, and the reveal looks arbitrary across language families.",
+ "reword": "Name a named advanced feature of a programming language (e.g. closures, generics, pattern matching)",
+ "sourcing": "open-ended",
+ "sourcing_why": "No registry of language features exists; what counts as a feature, and at what granularity, is a judgement call across many languages.",
+ "structure": "Too fuzzy a kind: 'feature' spans basic syntax, paradigms, type-system and language-specific items with no clear boundary, and the bank is a grab-bag harvested from the Rust, CPython, OpenJDK and LLVM source trees."
+}

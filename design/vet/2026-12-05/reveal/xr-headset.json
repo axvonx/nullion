@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Sensorama",
+     "why": "1950s arcade booth, not a consumer headset product"
+    },
+    {
+     "answer": "Ivan Sutherland's head-mounted 3D display",
+     "why": "research prototype, not a product I could buy"
+    },
+    {
+     "answer": "IVAS",
+     "why": "military program, not a consumer headset"
+    },
+    {
+     "answer": "Q-Warrior",
+     "why": "military enterprise helmet display, not consumer"
+    },
+    {
+     "answer": "Daqri Smart Helmet",
+     "why": "industrial hard hat, not consumer"
+    },
+    {
+     "answer": "VPL EyePhone",
+     "why": "obscure 1980s legacy device, not consumer"
+    },
+    {
+     "answer": "EyeTap",
+     "why": "research wearable, not a consumer product"
+    },
+    {
+     "answer": "Virtuality",
+     "why": "1990s arcade company/systems, not a consumer headset"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Sensorama",
+     "why": "an arcade booth with no head-mounted display"
+    },
+    {
+     "answer": "Virtuality",
+     "why": "a company/arcade product line, not a specific model"
+    },
+    {
+     "answer": "Meta smart glasses",
+     "why": "mostly camera/audio glasses with no true display, and not a specific model"
+    },
+    {
+     "answer": "Project Iris",
+     "why": "unreleased concept, not an actual device"
+    },
+    {
+     "answer": "Meta Company",
+     "why": "a company name, not a model"
+    },
+    {
+     "answer": "Pico",
+     "why": "a brand, not a specific model"
+    },
+    {
+     "answer": "Meta Quest",
+     "why": "a product line rather than a single model"
+    },
+    {
+     "answer": "Samsung Galaxy Glasses",
+     "why": "unreleased or unclear device, not a specific model"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Sensorama",
+     "why": "Heilig's machine was a stationary booth, not head-mounted"
+    },
+    {
+     "answer": "Nintendo Labo VR",
+     "why": "a cardboard accessory kit, not a headset in the textbook sense"
+    },
+    {
+     "answer": "Meta smart glasses",
+     "why": "camera/audio glasses, not a true HMD"
+    },
+    {
+     "answer": "Meta Company",
+     "why": "a company, not a headset"
+    },
+    {
+     "answer": "Project Iris",
+     "why": "an unreleased concept, not a known headset"
+    },
+    {
+     "answer": "Virtuality",
+     "why": "an arcade company/brand, not a specific headset"
+    },
+    {
+     "answer": "Samsung Galaxy Glasses",
+     "why": "not a notable established device"
+    },
+    {
+     "answer": "Pimax",
+     "why": "a brand, not a canonical headset"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "IVAS",
+     "why": "a military AR system, not a gaming headset"
+    },
+    {
+     "answer": "Q-Warrior",
+     "why": "military helmet display, not for gaming"
+    },
+    {
+     "answer": "Daqri Smart Helmet",
+     "why": "industrial AR hard hat, not for gaming"
+    },
+    {
+     "answer": "Sensorama",
+     "why": "1960s booth, not a headset I could game on"
+    },
+    {
+     "answer": "Epson Moverio",
+     "why": "enterprise/hobby AR glasses, not gaming VR"
+    },
+    {
+     "answer": "Golden-i",
+     "why": "an industrial hands-free wearable, not a gaming headset"
+    },
+    {
+     "answer": "Vuzix",
+     "why": "enterprise smart glasses, not VR gaming"
+    },
+    {
+     "answer": "Meta smart glasses",
+     "why": "camera and audio glasses, not a VR/AR gaming headset"
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "AF_ALG",
+     "why": "It's the kernel crypto API interface, not an address family for addressing endpoints."
+    },
+    {
+     "answer": "AF_KEY",
+     "why": "It's for IPsec key management messages, not a normal address family."
+    },
+    {
+     "answer": "AF_ROUTE",
+     "why": "It's a routing-table control socket, not something you'd connect to or address."
+    },
+    {
+     "answer": "AF_XDP",
+     "why": "It's a fast packet-I/O interface, so it feels like a feature and not an address family."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "AF_ALG",
+     "why": "It's a crypto API interface, not a textbook protocol or address family."
+    },
+    {
+     "answer": "AF_KEY",
+     "why": "It's a key-management interface, not a protocol family from the textbook."
+    },
+    {
+     "answer": "AF_XDP",
+     "why": "It's a modern kernel packet-processing mechanism, not a textbook address family."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "AF_UNIX",
+     "why": "It's local file-path communication, not a network address type like IP."
+    },
+    {
+     "answer": "AF_ALG",
+     "why": "It's about cryptography, not network addresses."
+    },
+    {
+     "answer": "AF_KEY",
+     "why": "It's about encryption keys, not an address type."
+    },
+    {
+     "answer": "AF_ROUTE",
+     "why": "It's about routing tables, not an address kind."
+    },
+    {
+     "answer": "AF_NETLINK",
+     "why": "It's internal kernel-to-program messaging, not a network address."
+    },
+    {
+     "answer": "AF_XDP",
+     "why": "It's a packet-processing feature, not an address type."
+    },
+    {
+     "answer": "AF_PACKET",
+     "why": "It's raw packet access, not a kind of address."
+    },
+    {
+     "answer": "AF_CAN",
+     "why": "It's a car/industrial bus protocol, not a network address kind in their sense."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

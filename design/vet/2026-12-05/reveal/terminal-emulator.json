@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "libvterm",
+     "why": "That's a parsing library, not an app I run."
+    },
+    {
+     "answer": "QTermWidget",
+     "why": "A widget library for embedding, not a terminal app."
+    },
+    {
+     "answer": "VTE",
+     "why": "A GTK widget library, not a terminal I open."
+    },
+    {
+     "answer": "pyte",
+     "why": "A Python library for parsing terminal streams, not an app."
+    },
+    {
+     "answer": "xterm.js",
+     "why": "A browser component library, not a standalone terminal app."
+    },
+    {
+     "answer": "pw3270",
+     "why": "That's an IBM 3270 mainframe emulator, not a shell terminal."
+    },
+    {
+     "answer": "x3270",
+     "why": "A mainframe 3270 emulator, not a shell terminal."
+    },
+    {
+     "answer": "suite3270",
+     "why": "A mainframe 3270 emulator suite, not for running a shell."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "libvterm",
+     "why": "A library, not a program that emulates a terminal."
+    },
+    {
+     "answer": "pyte",
+     "why": "A Python library for terminal parsing, not a terminal program."
+    },
+    {
+     "answer": "QTermWidget",
+     "why": "A widget library, not a program."
+    },
+    {
+     "answer": "VTE",
+     "why": "A widget library, not a standalone program."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Warp",
+     "why": "A modern AI-flavoured app, not a VT100-style emulator I think of."
+    },
+    {
+     "answer": "Hyper",
+     "why": "An Electron web-tech terminal, not a classic VT emulator."
+    },
+    {
+     "answer": "Windows Terminal",
+     "why": "A modern tabbed host, not a classic hardware terminal emulator."
+    },
+    {
+     "answer": "Tabby",
+     "why": "An Electron app, not a classic VT-style emulator."
+    },
+    {
+     "answer": "Fluent Terminal",
+     "why": "A UWP app, not a historic terminal emulator."
+    },
+    {
+     "answer": "Cmder",
+     "why": "A Windows console wrapper, not a hardware terminal emulator."
+    },
+    {
+     "answer": "Console2",
+     "why": "A wrapper around the Windows console, not a hardware terminal emulator."
+    },
+    {
+     "answer": "libvterm",
+     "why": "A library, not a terminal emulator program."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "libvterm",
+     "why": "A code library, not an app I open to type commands."
+    },
+    {
+     "answer": "pyte",
+     "why": "A Python library, not a window I can open."
+    },
+    {
+     "answer": "QTermWidget",
+     "why": "A developer component, not an app."
+    },
+    {
+     "answer": "VTE",
+     "why": "A developer library, not an app."
+    },
+    {
+     "answer": "pw3270",
+     "why": "A mainframe emulator, not a command-line window."
+    },
+    {
+     "answer": "x3270",
+     "why": "A mainframe emulator, not a command-line window."
+    },
+    {
+     "answer": "RUMBA",
+     "why": "A mainframe terminal emulator, not a command-line window."
+    },
+    {
+     "answer": "kmscon",
+     "why": "A Linux console replacement, not an app I open on PC or Mac."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

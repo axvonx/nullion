@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Clippy",
+   "verdict": "scope-out",
+   "why": "Clippy is the Office Assistant (1997), a character and feature inside general-purpose software that a gamer reasonably counts as an early AI. The scope excludes AI features inside general-purpose software, so the player is turned away."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads it as any famous pre-2012 AI system or program, which is close to the scope. They only doubt whether libraries and languages count."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds a classic symbolic or game-playing sense. They would object to Siri, Google Translate, Cleverbot, Kuki, Akinator, scikit-learn, Kaldi and Theano as not classic AI programs."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a landmark-research sense. They would object to Siri, Google Translate, Akinator, Kuki, SimSimi, Prolog, OpenCV and Dlib as products, languages or libraries rather than landmark programs."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds a sense of recognizable chatbots, assistants and game opponents. They would object strongly to Prolog, LISP, Coq, scikit-learn, Theano, OpenCV, Weka and Mahout as code tools, not AIs."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Prolog",
+   "objection": "Readers of an AI program as a recognizable agent or system see a programming language, not an AI."
+  },
+  {
+   "answer": "OpenCV",
+   "objection": "Readers of a landmark or famous AI see a computer-vision code library, not an AI program."
+  },
+  {
+   "answer": "scikit-learn",
+   "objection": "Readers of an AI program as a recognizable system see an ML code library, not an AI."
+  },
+  {
+   "answer": "Google Translate",
+   "objection": "Readers of a classic or landmark AI program see a consumer web service, not a research program."
+  },
+  {
+   "answer": "Coq",
+   "objection": "Readers of an AI program as a recognizable AI see a proof assistant, not an AI."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players hear 'AI program' as a famous agent-like system (chatbot, game player, expert system), but the bank also holds languages, libraries and toolkits (Prolog, OpenCV, scikit-learn) and consumer products. Clippy-style assistants are turned away.",
+ "reword": "Name a famous AI system from before 2012 (chess engine, chatbot, expert system, etc.)",
+ "sourcing": "open-ended",
+ "sourcing_why": "Membership of 'AI program' is a judgement call: there is no registry, and the boundary between AI systems, libraries, languages and products is fuzzy.",
+ "structure": "fine"
+}

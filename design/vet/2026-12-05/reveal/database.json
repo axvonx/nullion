@@ -1,0 +1,133 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Microsoft Excel",
+     "why": "A spreadsheet, not a database management system."
+    },
+    {
+     "answer": "Airtable",
+     "why": "Spreadsheet-style app, not a DBMS for storing application data."
+    },
+    {
+     "answer": "Prometheus",
+     "why": "A monitoring system with a time-series store, not a general application database."
+    },
+    {
+     "answer": "Google Fusion Tables",
+     "why": "A discontinued data visualization/table web service, not a DBMS."
+    },
+    {
+     "answer": "Extensible Storage Engine",
+     "why": "An embedded storage library, not a DBMS used for app data."
+    },
+    {
+     "answer": "Access Database Engine",
+     "why": "A data-access component/driver, not a database product."
+    },
+    {
+     "answer": "Tkrzw",
+     "why": "A low-level storage library, not an app database product."
+    },
+    {
+     "answer": "MUMPS",
+     "why": "A programming language with a built-in database, not a database product."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Microsoft Excel",
+     "why": "A spreadsheet application, not an engine or storage library."
+    },
+    {
+     "answer": "Airtable",
+     "why": "A high-level SaaS app, which is exactly what I excluded."
+    },
+    {
+     "answer": "Amazon Aurora",
+     "why": "A managed cloud service, not an engine or library."
+    },
+    {
+     "answer": "Google BigQuery",
+     "why": "A high-level cloud service, not an engine or library."
+    },
+    {
+     "answer": "Snowflake",
+     "why": "A cloud data platform service, not an engine or library."
+    },
+    {
+     "answer": "Cloudflare D1",
+     "why": "A hosted app service, not an engine or library."
+    },
+    {
+     "answer": "Google Fusion Tables",
+     "why": "A web app service, not an engine or storage library."
+    },
+    {
+     "answer": "FileMaker Pro",
+     "why": "A high-level app platform, not an engine or library."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Microsoft Excel",
+     "why": "A spreadsheet, not a DBMS."
+    },
+    {
+     "answer": "Airtable",
+     "why": "A spreadsheet-database hybrid app, not a textbook DBMS."
+    },
+    {
+     "answer": "Prometheus",
+     "why": "A monitoring tool, not a classic DBMS."
+    },
+    {
+     "answer": "Access Database Engine",
+     "why": "A component for accessing files, not a DBMS."
+    },
+    {
+     "answer": "MUMPS",
+     "why": "A programming language, not a DBMS."
+    },
+    {
+     "answer": "Google Fusion Tables",
+     "why": "A web service for tables, not a DBMS."
+    },
+    {
+     "answer": "Windows Internal Database",
+     "why": "An internal component of Windows products, not a standalone DBMS."
+    },
+    {
+     "answer": "Extensible Storage Engine",
+     "why": "A storage engine, not a full DBMS."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Access Database Engine",
+     "why": "Sounds like a driver component, not a database I would name."
+    },
+    {
+     "answer": "Extensible Storage Engine",
+     "why": "A hidden Windows component, not well-known database software."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

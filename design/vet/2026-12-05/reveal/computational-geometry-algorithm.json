@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Delaunay tessellation field estimator",
+     "why": "That's an astrophysics density-estimation method, not a geometry algorithm I'd meet."
+    },
+    {
+     "answer": "progressive-iterative approximation method",
+     "why": "Curve/surface fitting numerics; not something I'd call a geometry algorithm."
+    },
+    {
+     "answer": "Paden–Kahan subproblems",
+     "why": "Robot kinematics, not points/shapes/maps."
+    },
+    {
+     "answer": "Laplacian smoothing",
+     "why": "A mesh/image smoothing technique, doesn't read as a geometry algorithm."
+    },
+    {
+     "answer": "Seidel's linear programming",
+     "why": "Linear programming optimization, not geometry to me."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Delaunay tessellation field estimator",
+     "why": "Astronomy density estimation, not rendering, CAD or layout."
+    },
+    {
+     "answer": "farthest-first traversal",
+     "why": "Clustering/sampling heuristic, not a layout or rendering operation."
+    },
+    {
+     "answer": "geometric hashing",
+     "why": "Computer-vision object recognition, not rendering or CAD."
+    },
+    {
+     "answer": "Paden–Kahan subproblems",
+     "why": "Robotics kinematics, not graphics or layout."
+    },
+    {
+     "answer": "progressive-iterative approximation method",
+     "why": "Numerical curve fitting, not something seen in practice in rendering or CAD."
+    },
+    {
+     "answer": "Megiddo's prune and search",
+     "why": "Abstract optimization technique, not a line/polygon operation."
+    },
+    {
+     "answer": "prune and search",
+     "why": "A generic algorithm paradigm, not a geometry operation."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Delaunay tessellation field estimator",
+     "why": "Astrophysics statistics method, not a computational geometry algorithm."
+    },
+    {
+     "answer": "Paden–Kahan subproblems",
+     "why": "Robot kinematics, not in CLRS or de Berg."
+    },
+    {
+     "answer": "progressive-iterative approximation method",
+     "why": "Numerical approximation for curves, not a classic CG algorithm."
+    },
+    {
+     "answer": "Laplacian smoothing",
+     "why": "Mesh-processing technique, not textbook computational geometry."
+    },
+    {
+     "answer": "prune and search",
+     "why": "A general paradigm, not a specific geometry algorithm."
+    },
+    {
+     "answer": "even–odd rule",
+     "why": "A fill rule, a rule rather than a named algorithm."
+    },
+    {
+     "answer": "nonzero-rule",
+     "why": "A fill rule, not a named algorithm."
+    },
+    {
+     "answer": "farthest-first traversal",
+     "why": "Clustering heuristic rather than a classic CG algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Delaunay tessellation field estimator",
+     "why": "Sounds like science research, nothing to do with games."
+    },
+    {
+     "answer": "Paden–Kahan subproblems",
+     "why": "Robotics math, not games or graphics."
+    },
+    {
+     "answer": "progressive-iterative approximation method",
+     "why": "Academic curve-fitting, not game geometry."
+    },
+    {
+     "answer": "Akl–Toussaint heuristic",
+     "why": "Obscure convex hull speedup, not something in games."
+    },
+    {
+     "answer": "geometric hashing",
+     "why": "Image recognition, not games."
+    },
+    {
+     "answer": "Seidel's linear programming",
+     "why": "Optimization math, not game geometry."
+    },
+    {
+     "answer": "Preparata–Hong",
+     "why": "Abstract hull algorithm, nothing about games or graphics."
+    },
+    {
+     "answer": "Chazelle's triangulation",
+     "why": "Theoretical algorithm, not game or graphics related."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

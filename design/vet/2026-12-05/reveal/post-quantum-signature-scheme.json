@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Lamport signature",
+     "why": "A 1979 one-time scheme, not a newer NIST-style PQ signature like the ones in browser news."
+    },
+    {
+     "answer": "Lamport",
+     "why": "A bare surname, and the scheme is a textbook one-time signature, not a modern PQ standard."
+    },
+    {
+     "answer": "Winternitz one-time signature",
+     "why": "A building block for hash-based schemes, not a deployable signature scheme."
+    },
+    {
+     "answer": "Merkle signature scheme",
+     "why": "A 1970s-era construction, not one of the new NIST names."
+    },
+    {
+     "answer": "GGH",
+     "why": "An old lattice scheme that was broken, so not a current PQ signature."
+    },
+    {
+     "answer": "Rainbow",
+     "why": "Broken in the NIST process, so why does it count as quantum-resistant?"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Rainbow",
+     "why": "Broken and unusable for secure boot or firmware signing."
+    },
+    {
+     "answer": "GGH",
+     "why": "A broken historical lattice scheme with no practical use for signing."
+    },
+    {
+     "answer": "RaCoSS",
+     "why": "Broken early on and not a usable signature."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Lamport",
+     "why": "A bare name for a one-time hash-based signature, not a NIST PQC scheme."
+    },
+    {
+     "answer": "GGH",
+     "why": "Not a NIST submission, and an old broken scheme."
+    },
+    {
+     "answer": "BLISS",
+     "why": "A lattice scheme that was never a NIST submission."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

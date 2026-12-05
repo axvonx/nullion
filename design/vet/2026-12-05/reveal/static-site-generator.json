@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Next.js",
+     "why": "It's a React app framework with server rendering; not primarily a static site generator."
+    },
+    {
+     "answer": "Nuxt",
+     "why": "A full-stack Vue framework, not really a static site generator."
+    },
+    {
+     "answer": "SvelteKit",
+     "why": "An app framework that can prerender, but it isn't an SSG."
+    },
+    {
+     "answer": "Statamic",
+     "why": "A CMS, not a static generator."
+    },
+    {
+     "answer": "GitBook",
+     "why": "A hosted documentation platform rather than a generator tool."
+    },
+    {
+     "answer": "Brunch",
+     "why": "A frontend asset build tool, not a site generator."
+    },
+    {
+     "answer": "django-distill",
+     "why": "A Django plugin that exports static pages, not a standalone SSG."
+    },
+    {
+     "answer": "HubPress",
+     "why": "A blogging app on GitHub Pages, not an SSG as such."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Next.js",
+     "why": "A web app framework, not a markdown-to-static-pages tool."
+    },
+    {
+     "answer": "Nuxt",
+     "why": "A Vue app framework, not a simple static generator."
+    },
+    {
+     "answer": "SvelteKit",
+     "why": "A full web app framework, not a minimal markdown-to-HTML tool."
+    },
+    {
+     "answer": "Statamic",
+     "why": "A CMS, not a markdown-to-page generator."
+    },
+    {
+     "answer": "Jupyter Book",
+     "why": "Built around notebooks and publishing books, not simple markdown-to-web."
+    },
+    {
+     "answer": "Quarto",
+     "why": "A scientific publishing system, not a simple static site tool."
+    },
+    {
+     "answer": "Brunch",
+     "why": "An asset build tool, not a site generator."
+    },
+    {
+     "answer": "gist-txt",
+     "why": "A gist text viewer, doesn't fit the idea of a generator."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Next.js",
+     "why": "It does server-side rendering and dynamic pages, the opposite of ahead-of-time static generation."
+    },
+    {
+     "answer": "Nuxt",
+     "why": "It does server-side rendering, so it isn't purely static."
+    },
+    {
+     "answer": "SvelteKit",
+     "why": "A dynamic app framework, not defined by static generation."
+    },
+    {
+     "answer": "Statamic",
+     "why": "A dynamic CMS that serves pages from a server."
+    },
+    {
+     "answer": "GitBook",
+     "why": "A hosted platform, not a generator program."
+    },
+    {
+     "answer": "Brunch",
+     "why": "A build tool for assets, not a static HTML generator."
+    },
+    {
+     "answer": "pub-server",
+     "why": "A server serves pages, which conflicts with the static idea."
+    },
+    {
+     "answer": "django-distill",
+     "why": "A Django extension; the site is dynamic and this only exports it."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Next.js",
+     "why": "It's a developer framework for web apps, not a simple site or blog maker."
+    },
+    {
+     "answer": "Nuxt",
+     "why": "A developer framework that needs a server, so it doesn't fit."
+    },
+    {
+     "answer": "SvelteKit",
+     "why": "An app framework, not a simple blog tool."
+    },
+    {
+     "answer": "Statamic",
+     "why": "A CMS with a server and database, the opposite of what they meant."
+    },
+    {
+     "answer": "Brunch",
+     "why": "A build tool, not a site maker."
+    },
+    {
+     "answer": "Quarto",
+     "why": "A scientific publishing tool, not a simple site builder."
+    },
+    {
+     "answer": "Jupyter Book",
+     "why": "Aimed at notebooks and academic books, not simple sites."
+    },
+    {
+     "answer": "pub-server",
+     "why": "Sounds like a server, which contradicts a no-server site."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

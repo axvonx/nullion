@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Lists mainstream browsers; engine thought is dropped when typing, consistent with scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes text-mode and lightweight browsers, which the scope covers."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Restricts to historically or academically notable browsers; the scope has no such limit."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Restricts to browsers people use or know; the scope includes historical and obscure ones."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Dolphin Anty",
+   "objection": "Several readers (developer, embedded engineer, CS student, hobbyist) see an anti-detect multi-account profile manager rather than a regular browser."
+  },
+  {
+   "answer": "Ghostzilla",
+   "objection": "Developer and embedded engineer see a Firefox-based disguise hack or extension, not a standalone browser."
+  },
+  {
+   "answer": "Vanadium",
+   "objection": "Developer and embedded engineer see a hardened WebView/Chromium build for GrapheneOS, not a distinct browser product."
+  },
+  {
+   "answer": "Emacs/W3",
+   "objection": "Developer and hobbyist see an Emacs package, not a browser program."
+  },
+  {
+   "answer": "EWW",
+   "objection": "Developer and hobbyist see a built-in Emacs text renderer, not a browser."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Readers with narrower popularity or historical-notability senses, plus a few borderline bank entries (Dolphin Anty, Ghostzilla, Vanadium, Emacs-based viewers), draw only mild objections.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Browsers are real, named products, but the full set must be assembled from Wikipedia categories and many historical sources, with no single authoritative registry.",
+ "structure": "fine"
+}

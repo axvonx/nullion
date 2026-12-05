@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of modern LLM consumer products, so older rule-based bots like ELIZA, Dr. Sbaitso, PARRY, Racter and MegaHAL fall outside that sense, though the scope explicitly includes them."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Takes in voice assistants, early chatbots and current LLMs. Their reveal objections (Amazon Q, Woebot, Intercom Fin, Neuro-sama, Brave Leo) are all conversational named agents and so are wrong."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Includes historical and current chatbots. Their objections to Amazon Q, My AI, Brave Leo and Intercom Fin are wrong, since these are named conversational assistants."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Consumer LLMs and voice assistants all scored. Their reveal objections to PARRY, Racter, Meena and Sparrow are about obscurity or usability, not membership."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "ELIZA",
+   "objection": "web or app developer: a 1960s script, not a modern LLM assistant"
+  },
+  {
+   "answer": "Dr. Sbaitso",
+   "objection": "web or app developer: a 1990s DOS toy, not a modern LLM product"
+  },
+  {
+   "answer": "PARRY",
+   "objection": "web or app developer: a 1970s simulation, not a modern LLM assistant"
+  },
+  {
+   "answer": "Racter",
+   "objection": "web or app developer: an old program, not a modern LLM"
+  },
+  {
+   "answer": "MegaHAL",
+   "objection": "web or app developer: an old Markov chatbot, not an LLM"
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players read 'AI assistant' as modern LLM products only, so the historical rule-based bots in the bank feel slightly off, though 'chatbot' covers them and no guess was rejected.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Wikipedia's Category:Chatbots gives a base list, but products across eras, voice assistants and LLM apps have to be assembled from many places, and no single registry defines the set.",
+ "structure": "fine"
+}

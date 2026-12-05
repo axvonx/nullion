@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Streamlit",
+     "why": "a Python data-app tool, not a web framework in my stack sense"
+    },
+    {
+     "answer": "Spark",
+     "why": "Spark Java is a micro framework but the name reads as the big data engine"
+    },
+    {
+     "answer": "Lit",
+     "why": "a small web components library, not a framework"
+    },
+    {
+     "answer": "Reagent",
+     "why": "a ClojureScript wrapper around React, not a framework"
+    },
+    {
+     "answer": "Binding.scala",
+     "why": "a data-binding library, not a full framework"
+    },
+    {
+     "answer": "Knockout",
+     "why": "an MVVM library, not a full framework"
+    },
+    {
+     "answer": "Preact",
+     "why": "a React-like library, not a framework"
+    },
+    {
+     "answer": "React",
+     "why": "officially a UI library, not a framework"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "React",
+     "why": "a frontend UI library, not a server framework"
+    },
+    {
+     "answer": "Angular",
+     "why": "a heavy browser-side framework, not a lightweight server one"
+    },
+    {
+     "answer": "Svelte",
+     "why": "a frontend compiler/UI tool, not for web servers"
+    },
+    {
+     "answer": "Gatsby",
+     "why": "a static site generator, not a server framework"
+    },
+    {
+     "answer": "Streamlit",
+     "why": "a data-app tool, not a web server framework"
+    },
+    {
+     "answer": "Preact",
+     "why": "a browser UI library, not a server framework"
+    },
+    {
+     "answer": "Polymer",
+     "why": "a web components library for the browser, not a server"
+    },
+    {
+     "answer": "Aurelia",
+     "why": "a browser-side frontend framework, not for servers"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Streamlit",
+     "why": "a data-science app tool, not taught as a web framework"
+    },
+    {
+     "answer": "Gatsby",
+     "why": "a static site generator, not a standard framework"
+    },
+    {
+     "answer": "Preact",
+     "why": "a small React clone library, not a textbook framework"
+    },
+    {
+     "answer": "Lit",
+     "why": "a web components library, not a full-stack framework"
+    },
+    {
+     "answer": "Reagent",
+     "why": "a React wrapper, not a framework"
+    },
+    {
+     "answer": "Binding.scala",
+     "why": "a niche data-binding library, not a framework"
+    },
+    {
+     "answer": "Spark",
+     "why": "I know Spark as the big data engine, not a web framework"
+    },
+    {
+     "answer": "Eve",
+     "why": "an ambiguous name that is not a framework I know from courses"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Spark",
+     "why": "I know it as the big data tool, not for websites"
+    },
+    {
+     "answer": "Gemini",
+     "why": "I know it as an AI or a protocol, not a website tool"
+    },
+    {
+     "answer": "Echo",
+     "why": "sounds like a smart speaker, not a website builder"
+    },
+    {
+     "answer": "Eve",
+     "why": "sounds like a game or a name, not a website tool"
+    },
+    {
+     "answer": "Ninja",
+     "why": "a common word, doesn't sound like a website tool"
+    },
+    {
+     "answer": "Streamlit",
+     "why": "sounds like a streaming tool, not a website builder"
+    },
+    {
+     "answer": "Fiber",
+     "why": "sounds like internet cable, not a web framework"
+    },
+    {
+     "answer": "Falcon",
+     "why": "sounds like a rocket or a car, not a website tool"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

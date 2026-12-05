@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "CAN",
+   "verdict": "bank-gap",
+   "why": "Controller Area Network is a documented communication protocol (ISO 11898) and the bank already includes I2C, SMBus, Modbus, CANopen and SAE J1939, so scope admits it; the bank just lacks the plain name."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Holds internet/web-facing protocols only; would object to chip, vehicle and lighting buses and non-internet items in the bank."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Wants any communication protocol including buses and fieldbus, which the scope covers; objections to academic crypto protocols and Bitcoin are mild."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds OSI/TCP-IP layered-model protocols only; would object to buses and non-layered items."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds protocols met in home networking; would object to industrial, vehicle and avionics buses and academic crypto protocols."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "DMX512",
+   "objection": "Stage lighting serial control is not a network protocol for the web developer and the CS student."
+  },
+  {
+   "answer": "I2C",
+   "objection": "On-board chip bus, not a network protocol for the web developer and the CS student."
+  },
+  {
+   "answer": "SAE J1939",
+   "objection": "Vehicle bus standard, not a network protocol for the web developer, CS student and hobbyist."
+  },
+  {
+   "answer": "CANopen",
+   "objection": "Industrial/automotive bus, nothing to do with the internet or home networks for the web developer and the hobbyist."
+  },
+  {
+   "answer": "Bitcoin protocol",
+   "objection": "Cryptocurrency consensus rules, not a network protocol for the web developer, the CS student and the embedded engineer."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank includes serial/bus, fieldbus and academic crypto protocols that most players, who think of internet/TCP-IP protocols, will not count as network protocols, and CAN is turned away though its siblings are accepted.",
+ "reword": "Name a communication protocol (internet, bus or fieldbus)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from Wikipedia categories, Wireshark dissectors and kernel trees rather than from one authoritative registry.",
+ "structure": "fine"
+}

@@ -1,0 +1,129 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "RGB9E5",
+     "why": "That's a shared-exponent HDR pixel format, not a texture compression scheme as I think of it."
+    },
+    {
+     "answer": "RGBM",
+     "why": "RGBM is an encoding trick for HDR in an ordinary texture, not a compression format."
+    },
+    {
+     "answer": "RGBE",
+     "why": "RGBE is the Radiance HDR pixel encoding, not texture compression."
+    },
+    {
+     "answer": "XMD",
+     "why": "I don't know it as a texture compression format; it looks out of place."
+    },
+    {
+     "answer": "Morton-ordered block schemes",
+     "why": "Morton ordering is a memory layout, not a named format I could enter."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Basis Universal",
+     "why": "It's a software transcoding container, not a hardware-implemented block format."
+    },
+    {
+     "answer": "BasisLZ",
+     "why": "It's a supercompression layer, not a GPU-native block format."
+    },
+    {
+     "answer": "Crunch",
+     "why": "It's a software recompression layer on top of DXT, not hardware-decoded."
+    },
+    {
+     "answer": "Neural Texture Compression",
+     "why": "It's a neural technique, not a fixed-function block format in GPUs."
+    },
+    {
+     "answer": "RGB9E5",
+     "why": "It's a shared-exponent pixel format with no block compression."
+    },
+    {
+     "answer": "RGBM",
+     "why": "It's a software encoding convention, not hardware compression."
+    },
+    {
+     "answer": "RGBE",
+     "why": "It's a pixel encoding, not block compression."
+    },
+    {
+     "answer": "Morton-ordered block schemes",
+     "why": "It's a memory swizzle layout, not a compression scheme."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "RGB9E5",
+     "why": "It's a pixel representation with a shared exponent, not a compression algorithm."
+    },
+    {
+     "answer": "RGBM",
+     "why": "It's an HDR encoding hack, not a compression algorithm."
+    },
+    {
+     "answer": "RGBE",
+     "why": "It's an HDR pixel encoding, not a compression algorithm."
+    },
+    {
+     "answer": "Morton-ordered block schemes",
+     "why": "Z-order is an ordering of data and doesn't compress anything."
+    },
+    {
+     "answer": "GNF",
+     "why": "GNF is a PlayStation texture file container, not a compression algorithm."
+    },
+    {
+     "answer": "XMD",
+     "why": "I can't place it as a texture compression algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "RGB9E5",
+     "why": "Sounds like a color-precision setting, not a compression format I've seen."
+    },
+    {
+     "answer": "RGBM",
+     "why": "Looks like a color encoding, not compression."
+    },
+    {
+     "answer": "RGBE",
+     "why": "This looks like an HDR color format, not texture compression."
+    },
+    {
+     "answer": "Morton-ordered block schemes",
+     "why": "It's a technical memory-layout idea, not a format name."
+    },
+    {
+     "answer": "Neural Texture Compression",
+     "why": "It's a research technique, not a format used in game settings or mods."
+    },
+    {
+     "answer": "XMD",
+     "why": "Never seen it in game settings or modding tools, so it doesn't seem to count."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

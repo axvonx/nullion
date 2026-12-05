@@ -1,0 +1,124 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Satya Nadella",
+     "why": "A Microsoft executive, not an engineer or inventor of hardware or systems."
+    },
+    {
+     "answer": "Sundar Pichai",
+     "why": "A CEO and product executive, not a hardware or systems pioneer."
+    },
+    {
+     "answer": "Jerry Yang",
+     "why": "Yahoo founder, a web portal business rather than hardware or chips."
+    },
+    {
+     "answer": "Steve Chen",
+     "why": "YouTube co-founder, a consumer web service rather than foundational systems work."
+    },
+    {
+     "answer": "Alexandr Wang",
+     "why": "AI data company founder and executive, not a hardware or systems contributor."
+    },
+    {
+     "answer": "Nikesh Arora",
+     "why": "A business executive with no engineering or inventor contribution."
+    },
+    {
+     "answer": "Scott Wu",
+     "why": "Founder of an AI coding startup, which is neither foundational nor hardware."
+    },
+    {
+     "answer": "Tien Tzuo",
+     "why": "A SaaS billing executive, not an engineer or inventor."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Jerry Yang",
+     "why": "A company founder, not an academic or researcher, and not a theorist."
+    },
+    {
+     "answer": "Steve Chen",
+     "why": "A YouTube entrepreneur, not a CS researcher."
+    },
+    {
+     "answer": "Sabeer Bhatia",
+     "why": "Hotmail founder and entrepreneur, not an academic pioneer."
+    },
+    {
+     "answer": "Satya Nadella",
+     "why": "A corporate CEO, not a researcher, and not a US-based academic."
+    },
+    {
+     "answer": "Sundar Pichai",
+     "why": "A corporate CEO, not a research pioneer."
+    },
+    {
+     "answer": "Jensen Huang",
+     "why": "A company founder and CEO, not an academic or theorist."
+    },
+    {
+     "answer": "Scott Wu",
+     "why": "A startup founder and competitive programmer, not a foundational researcher."
+    },
+    {
+     "answer": "Nikesh Arora",
+     "why": "A business executive with no academic CS contribution."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Andrew Yao",
+     "why": "A theoretical computer scientist, not a famous industry or gaming figure."
+    },
+    {
+     "answer": "Madhu Sudan",
+     "why": "A theory academic, not a company or product person."
+    },
+    {
+     "answer": "Sanjeev Arora",
+     "why": "A complexity theorist, not a tech industry figure."
+    },
+    {
+     "answer": "Umesh Vazirani",
+     "why": "A quantum computing theorist, not an industry name."
+    },
+    {
+     "answer": "Subhash Kak",
+     "why": "An academic, not a founder or CEO of a known company or product."
+    },
+    {
+     "answer": "Leon O. Chua",
+     "why": "An academic circuit theorist, not an industry pioneer I'd know."
+    },
+    {
+     "answer": "Thomas Kailath",
+     "why": "A professor of information systems, not a famous tech or gaming figure."
+    },
+    {
+     "answer": "Jiawei Han",
+     "why": "A data mining professor, not a tech industry personality."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

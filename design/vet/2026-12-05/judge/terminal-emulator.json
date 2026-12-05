@@ -1,0 +1,90 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Terminal",
+   "verdict": "bank-gap",
+   "why": "Plain 'Terminal' is how people name macOS Terminal.app, which the scope includes. The bank only matches the exact name 'Terminal.app', so three readers were turned away."
+  },
+  {
+   "guess": "minicom",
+   "verdict": "bank-gap",
+   "why": "minicom is a well-known serial terminal emulator program (VT102), in the same family as the accepted PuTTY, Tera Term and SecureCRT. The scope covers it and the bank lacks it."
+  },
+  {
+   "guess": "screen",
+   "verdict": "fair",
+   "why": "GNU screen is a multiplexer, which the scope excludes. It is only a loose fit for a serial-console reading."
+  },
+  {
+   "guess": "VT100",
+   "verdict": "fair",
+   "why": "This is a hardware terminal model, not a program, and the prompt asks for an emulator."
+  },
+  {
+   "guess": "Command Prompt",
+   "verdict": "fair",
+   "why": "This is a shell running on the Windows console host, not a terminal emulator."
+  },
+  {
+   "guess": "PowerShell",
+   "verdict": "fair",
+   "why": "This is a shell, not a terminal emulator."
+  },
+  {
+   "guess": "cmd",
+   "verdict": "fair",
+   "why": "This is a shell (cmd.exe), not a terminal emulator."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as a standalone app they open. They would object to libvterm, QTermWidget, VTE, pyte and xterm.js (libraries or components), and to the 3270 mainframe emulators pw3270, x3270 and suite3270."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Serial and desktop emulators are both in scope. Only the libraries (libvterm, pyte, QTermWidget, VTE) bother them, and the scope counts libvterm and VTE explicitly."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as classic VT-style emulators. They would object to Warp, Hyper, Windows Terminal, Tabby, Fluent Terminal, Cmder, Console2 and libvterm. Several of those objections are weak, since modern terminals do emulate VT."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats terminal as any command-line window, so they type shells (cmd, PowerShell). They would object to libvterm, pyte, QTermWidget, VTE, pw3270, x3270, RUMBA and kmscon, which are not apps for typing commands."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "libvterm",
+   "objection": "All four readers call it a library, not a program or app they would open."
+  },
+  {
+   "answer": "pyte",
+   "objection": "A Python parsing library rather than an app or window, which developer, systems and gamer readers all object to."
+  },
+  {
+   "answer": "QTermWidget",
+   "objection": "A widget component for embedding, not a terminal app, which developer, systems and gamer readers all object to."
+  },
+  {
+   "answer": "x3270",
+   "objection": "A mainframe 3270 emulator, not a shell terminal, which developer and gamer readers object to."
+  },
+  {
+   "answer": "kmscon",
+   "objection": "A Linux console replacement, not an app opened on a PC or Mac, which the gamer reader objects to."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players hear 'terminal emulator' as an app that runs a shell, but the bank also holds libraries and widgets (libvterm, VTE, pyte) and 3270 mainframe emulators, while the plain name 'Terminal' and minicom were turned away.",
+ "reword": "Name a terminal emulator (a terminal app or emulation library, not a shell)",
+ "sourcing": "curated",
+ "sourcing_why": "Terminal emulators are real, named programs with many published lists, but someone has to assemble them across platforms and eras, and the library edge cases need judgement.",
+ "structure": "fine"
+}

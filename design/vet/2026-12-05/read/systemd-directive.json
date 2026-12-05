@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a systemd unit directive",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "They think it asks for a setting you put in a .service file, probably something they've copied from a tutorial to run a Node or Python app as a service, and they take 'directive' to mean the Key=value options.",
+   "answers": [
+    "ExecStart",
+    "Restart",
+    "WantedBy",
+    "After",
+    "User",
+    "WorkingDirectory"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "They take it as any option in a unit file across service, socket, timer, mount and so on, and widen it to the full set of unit-file keys, including the less common ones.",
+   "answers": [
+    "ExecStart",
+    "After",
+    "Requires",
+    "Type",
+    "WantedBy",
+    "ExecStartPre"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "They think it asks for the standard keys in the [Unit], [Service] and [Install] sections, as taught in the man pages and Linux course notes, and they lean toward the dependency-ordering ones.",
+   "answers": [
+    "Description",
+    "ExecStart",
+    "After",
+    "Requires",
+    "WantedBy",
+    "Type"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They think it asks for a line they've seen when making a service for a game server or a Raspberry Pi project, so they stick to the few options they have copy-pasted.",
+   "answers": [
+    "ExecStart",
+    "Restart",
+    "User",
+    "WantedBy",
+    "Description",
+    "After"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Section headers such as [Unit], [Service], [Install] counted as directives",
+  "Unit types such as service, socket, timer, mount, target, mistaken for directives",
+  "Only directives of the [Service] section",
+  "Only directives of the [Unit] section, such as Description, After, Requires, Wants, Conflicts",
+  "Systemctl subcommands such as start, enable, status, mistaken for directives",
+  "Specifiers such as %i, %n, %h that appear inside unit files",
+  "Sandboxing or security directives such as ProtectSystem, PrivateTmp, NoNewPrivileges",
+  "Resource control directives such as MemoryMax, CPUQuota",
+  "Directives in other unit types, such as OnCalendar for timers or ListenStream for sockets",
+  "Any systemd configuration option, including those in systemd.conf, journald.conf or logind.conf"
+ ]
+}

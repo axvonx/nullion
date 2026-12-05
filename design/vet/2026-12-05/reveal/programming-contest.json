@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "IOI",
+     "why": "That's an international olympiad for students, not a website I'd practice on."
+    },
+    {
+     "answer": "IOCCC",
+     "why": "Obfuscated code contest, not solving algorithm problems."
+    },
+    {
+     "answer": "Underhanded C Contest",
+     "why": "Writing sneaky code isn't an algorithm problem contest."
+    },
+    {
+     "answer": "Obfuscated Perl Contest",
+     "why": "Obfuscation contest, nothing like LeetCode-style platforms."
+    },
+    {
+     "answer": "Zero Robotics",
+     "why": "A robotics programming game on the space station, not an algorithm judge."
+    },
+    {
+     "answer": "Multi-Agent Programming Contest",
+     "why": "Agent-simulation research contest, not a problem-solving site."
+    },
+    {
+     "answer": "Kaggle",
+     "why": "Data science and machine learning competitions, not algorithm problems."
+    },
+    {
+     "answer": "PC²",
+     "why": "Contest control software, not a site or contest to solve problems on."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "LeetCode",
+     "why": "Interview-prep site, not a classic algorithmic contest or judge."
+    },
+    {
+     "answer": "Kaggle",
+     "why": "Machine learning data competitions, not a programming contest."
+    },
+    {
+     "answer": "TechGig",
+     "why": "Recruiting and hiring-oriented platform, not a classic contest."
+    },
+    {
+     "answer": "PC²",
+     "why": "It's contest management software, not a contest or judge itself."
+    },
+    {
+     "answer": "Zero Robotics",
+     "why": "Robotics education competition, not a classic programming contest."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "IOI",
+     "why": "It's the International Olympiad in Informatics, an olympiad, which the prompt excludes."
+    },
+    {
+     "answer": "IOCCC",
+     "why": "Obfuscated C is not an algorithmic contest."
+    },
+    {
+     "answer": "Underhanded C Contest",
+     "why": "A code-subversion contest, not algorithmic problem solving."
+    },
+    {
+     "answer": "Obfuscated Perl Contest",
+     "why": "Obfuscation, not algorithmic competition."
+    },
+    {
+     "answer": "Kaggle",
+     "why": "Machine learning competition platform, not algorithmic."
+    },
+    {
+     "answer": "PC²",
+     "why": "Software that runs ICPC-style contests, not a contest or judge itself."
+    },
+    {
+     "answer": "Zero Robotics",
+     "why": "Robotics competition, not algorithmic programming."
+    },
+    {
+     "answer": "Multi-Agent Programming Contest",
+     "why": "Agent-based AI contest, not classic algorithmic problems."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "IOI",
+     "why": "A national-style olympiad for students, which feels excluded by the prompt."
+    },
+    {
+     "answer": "PC²",
+     "why": "Sounds like contest administration software, not a site or game to play."
+    },
+    {
+     "answer": "Multi-Agent Programming Contest",
+     "why": "Academic research contest, not a site or game I'd practice on."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

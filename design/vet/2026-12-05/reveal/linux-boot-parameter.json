@@ -1,0 +1,137 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "disable_ipv6",
+     "why": "Not a kernel boot parameter; the real one is ipv6.disable. It's a sysctl-style name."
+    },
+    {
+     "answer": "nvme.quirks",
+     "why": "Obscure module parameter, not a boot option I'd think of."
+    },
+    {
+     "answer": "workqueue.watchdog_thresh",
+     "why": "Internal module parameter, not something you'd pass in GRUB from a tutorial."
+    },
+    {
+     "answer": "hardlockup_all_cpu_backtrace",
+     "why": "Deep kernel debugging knob, not a typical boot option."
+    },
+    {
+     "answer": "rcupdate.rcu_expedited",
+     "why": "Kernel internals tuning, not a typical boot parameter."
+    },
+    {
+     "answer": "kfence.sample_interval",
+     "why": "Obscure memory-debug module parameter; I'd not call it a boot parameter."
+    },
+    {
+     "answer": "vmscape",
+     "why": "A CPU vulnerability name, not obviously a boot parameter."
+    },
+    {
+     "answer": "reg_file_data_sampling",
+     "why": "A CPU vulnerability name, not obviously a boot parameter."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "disable_ipv6",
+     "why": "The documented parameter is ipv6.disable; disable_ipv6 is a sysctl, not a boot parameter."
+    },
+    {
+     "answer": "vmalloc",
+     "why": "Documented as vmalloc=nn[KMG] on some architectures only; borderline."
+    },
+    {
+     "answer": "enforcing",
+     "why": "Documented as enforcing= for SELinux; fine, but easily confused with a sysctl."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "disable_ipv6",
+     "why": "That's a sysctl, not a boot parameter in bootparam."
+    },
+    {
+     "answer": "nvme.quirks",
+     "why": "Module parameter, not in the bootparam man page."
+    },
+    {
+     "answer": "kfence.sample_interval",
+     "why": "Module parameter with a dotted prefix, not a classic boot parameter."
+    },
+    {
+     "answer": "workqueue.watchdog_thresh",
+     "why": "Module parameter, not classic boot option."
+    },
+    {
+     "answer": "rcupdate.rcu_expedited",
+     "why": "Subsystem module parameter, not a classic boot option."
+    },
+    {
+     "answer": "usbcore.autosuspend",
+     "why": "Module parameter rather than a core boot option."
+    },
+    {
+     "answer": "vmscape",
+     "why": "A vulnerability name, not something I recall as a boot option."
+    },
+    {
+     "answer": "kgdboc",
+     "why": "A debugger module option, not a classic boot parameter."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "hardlockup_all_cpu_backtrace",
+     "why": "Kernel developer debug option, not a GRUB fix I'd copy from a forum."
+    },
+    {
+     "answer": "workqueue.watchdog_thresh",
+     "why": "Developer-only tuning, not a GRUB fix I'd copy from a forum."
+    },
+    {
+     "answer": "rcupdate.rcu_expedited",
+     "why": "Kernel internals tuning, not a flag I'd add to GRUB."
+    },
+    {
+     "answer": "kfence.sample_interval",
+     "why": "Kernel debugging knob, not a forum-guide flag."
+    },
+    {
+     "answer": "dma_debug",
+     "why": "Developer debugging option, not a fix for broken drivers."
+    },
+    {
+     "answer": "kgdboc",
+     "why": "Kernel debugger setup, not a flag I'd copy from a guide."
+    },
+    {
+     "answer": "reg_file_data_sampling",
+     "why": "Obscure CPU vulnerability name, not a forum-guide flag."
+    },
+    {
+     "answer": "tp_printk",
+     "why": "Developer tracing option, not a driver-fix flag."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Chromium",
+     "why": "It's the open-source browser project/engine base, not what people ship or test against as a product; borderline but odd."
+    },
+    {
+     "answer": "Dolphin Anty",
+     "why": "It's an anti-detect multi-account tool, not a regular web browser."
+    },
+    {
+     "answer": "Vanadium",
+     "why": "It's a hardened Android WebView/browser component for GrapheneOS, not a mainstream browser."
+    },
+    {
+     "answer": "Ghostzilla",
+     "why": "A Firefox extension that disguised browsing as a hidden panel, not a standalone browser."
+    },
+    {
+     "answer": "Emacs/W3",
+     "why": "It's an Emacs package, not a browser program they'd think of."
+    },
+    {
+     "answer": "EWW",
+     "why": "It's an Emacs built-in text renderer, not what they'd call a browser."
+    },
+    {
+     "answer": "Line Mode Browser",
+     "why": "A historic CERN tool, not a browser they'd name or test against."
+    },
+    {
+     "answer": "Cliqz",
+     "why": "A discontinued privacy browser and search project, far from the mainstream browsers they test."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Dolphin Anty",
+     "why": "It's an anti-detect profile manager for multi-accounting, not a browser program in the lightweight/text-mode sense."
+    },
+    {
+     "answer": "Ghostzilla",
+     "why": "It was a Firefox-based disguise hack, not a distinct lightweight browser."
+    },
+    {
+     "answer": "Vanadium",
+     "why": "It's a WebView/browser build tied to GrapheneOS, a hardened Chromium variant rather than a separate browser."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Dolphin Anty",
+     "why": "A commercial anti-detect tool with no historical or academic significance."
+    },
+    {
+     "answer": "Yahoo Axis",
+     "why": "A short-lived branded product with no academic or historical importance."
+    },
+    {
+     "answer": "Cake Browser",
+     "why": "An obscure mobile browser with no academic or historical significance."
+    },
+    {
+     "answer": "Comet",
+     "why": "A recent AI-branded browser with no textbook standing."
+    },
+    {
+     "answer": "Zen Browser",
+     "why": "A recent Firefox fork, not historically notable."
+    },
+    {
+     "answer": "Kylo",
+     "why": "A TV-oriented Chromium-era browser, not a textbook entry."
+    },
+    {
+     "answer": "Opera GX",
+     "why": "A gaming-marketed variant, not historically notable."
+    },
+    {
+     "answer": "Cốc Cốc",
+     "why": "A regional browser with no textbook standing."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Line Mode Browser",
+     "why": "A 1990s CERN terminal tool nobody uses or has heard of."
+    },
+    {
+     "answer": "ViolaWWW",
+     "why": "An ancient Unix research browser, not one they would name."
+    },
+    {
+     "answer": "Cello",
+     "why": "An early 1990s Windows browser, not something people use now."
+    },
+    {
+     "answer": "MidasWWW",
+     "why": "A historic research browser, not a name they know."
+    },
+    {
+     "answer": "TkWWW",
+     "why": "A historic Tk-based browser, far from popular choices."
+    },
+    {
+     "answer": "Emacs/W3",
+     "why": "An Emacs package, not what they would call a browser."
+    },
+    {
+     "answer": "EWW",
+     "why": "It's an Emacs feature, not a browser they'd use."
+    },
+    {
+     "answer": "Dolphin Anty",
+     "why": "Seems like a tool for multi-accounting, not a normal browser, and it is easily confused with the Dolphin browser."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

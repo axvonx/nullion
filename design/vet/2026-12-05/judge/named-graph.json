@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "bar graph",
+   "verdict": "fair",
+   "why": "A chart, not a mathematical graph of vertices and edges; outside the scope and 'named graph' does not sensibly cover charts."
+  },
+  {
+   "guess": "pie chart",
+   "verdict": "fair",
+   "why": "A chart, not a vertex-edge graph; a non-answer."
+  },
+  {
+   "guess": "network graph",
+   "verdict": "fair",
+   "why": "Generic term with no specific graph kind; matches the generic-words exclusion and is too vague to be a named family."
+  },
+  {
+   "guess": "scatter plot",
+   "verdict": "fair",
+   "why": "A plot, not a vertex-edge graph; a non-answer."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Reads it as data-structure or product graphs (social, knowledge, GraphQL/Neo4j); their typed answers mostly land in the bank anyway."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Reads 'named' loosely as any well-known graph kind in systems work (CFG, call graph, dependency graph); the scope includes these, so it largely matches."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a pure graph-theory sense (named graphs and textbook families); objects to application topologies, datasets and models as 'not a named graph'. Objections: bus topology, ring topology, star topology, Zachary's karate club, configuration model, stochastic block model, Cartesian product of graphs."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as charts and plots or generic network pictures; the mathematical sense is unfamiliar."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Zachary's karate club",
+   "objection": "A real-world social dataset, not a graph kind or family (textbook reader, developer, systems reader)."
+  },
+  {
+   "answer": "stochastic block model",
+   "objection": "A statistical generative model, not a graph or family (all four readers)."
+  },
+  {
+   "answer": "configuration model",
+   "objection": "A random-graph recipe, not a named graph (developer, systems, textbook readers)."
+  },
+  {
+   "answer": "Cartesian product of graphs",
+   "objection": "An operation on graphs, not a graph or family (systems, textbook, gamer readers)."
+  },
+  {
+   "answer": "bus topology",
+   "objection": "A network layout rather than a named graph; the textbook name would be a path or star (developer, textbook readers)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt does not say 'graph' means vertices and edges, so some players think of charts, while the bank also mixes in random-graph models, operations and datasets that readers do not accept as named graphs.",
+ "reword": "Name a named graph or graph family (vertices and edges, e.g. Petersen graph, DAG, hypercube)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from Wikipedia categories, NetworkX and Sage generators, and codebase trees, with no single registry.",
+ "structure": "fine"
+}

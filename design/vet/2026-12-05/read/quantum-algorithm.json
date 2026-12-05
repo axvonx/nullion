@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a quantum algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asks for a famous quantum computing algorithm by name; they know very few, so they'd go with the best-known ones like Shor's and Grover's.",
+   "answers": [
+    "Shor's algorithm",
+    "Grover's algorithm",
+    "Quantum Fourier Transform",
+    "Deutsch-Jozsa",
+    "QAOA",
+    "VQE"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for an algorithm that runs on a quantum computer, and they lean toward ones relevant to gate-model hardware and near-term devices, as well as the famous textbook ones.",
+   "answers": [
+    "Shor",
+    "Grover",
+    "QFT",
+    "VQE",
+    "QAOA",
+    "phase estimation"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for any named algorithm from the quantum computing canon, and they'd list textbook ones from Nielsen and Chuang, including the early oracle-based ones.",
+   "answers": [
+    "Shor's algorithm",
+    "Grover's algorithm",
+    "Deutsch-Jozsa algorithm",
+    "Simon's algorithm",
+    "Quantum phase estimation",
+    "Bernstein-Vazirani"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for a well-known algorithm that quantum computers use, probably the ones in news articles about breaking encryption; they know only a couple.",
+   "answers": [
+    "Shor's algorithm",
+    "Grover's algorithm",
+    "quantum annealing",
+    "Shor",
+    "Grover",
+    "quantum teleportation"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: any quantum-related protocol or technique, not just algorithms (quantum teleportation, BB84 key distribution, superdense coding, quantum error correction codes).",
+  "Wider: quantum-inspired or quantum-annealing methods (simulated or quantum annealing, D-Wave), not only gate-model algorithms.",
+  "Narrower: only the famous speedup algorithms with proven advantage (Shor, Grover).",
+  "Narrower: only variational or hybrid NISQ-era algorithms (VQE, QAOA, quantum neural networks).",
+  "Wider: quantum subroutines or primitives such as QFT, amplitude amplification, phase estimation, HHL, and quantum walks, counted as algorithms.",
+  "Wider: post-quantum cryptography algorithms (Kyber, Dilithium, lattice-based schemes), read as algorithms related to quantum computing.",
+  "Wider: classical algorithms for simulating quantum systems or circuits (tensor networks, Monte Carlo), read as quantum algorithms."
+ ]
+}

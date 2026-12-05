@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "consistent hashing",
+     "why": "It's a partitioning technique, not a system or database."
+    },
+    {
+     "answer": "rendezvous hashing",
+     "why": "A hashing algorithm, not a system or database."
+    },
+    {
+     "answer": "Ketama hashing",
+     "why": "A hashing scheme/library, not a DHT system or datastore."
+    },
+    {
+     "answer": "Maglev hashing",
+     "why": "A load-balancer hashing algorithm, not a DHT system or database."
+    },
+    {
+     "answer": "jump consistent hashing",
+     "why": "A hash function for bucket assignment, not a system."
+    },
+    {
+     "answer": "RandomPartitioner",
+     "why": "A Cassandra config component, not a system by itself."
+    },
+    {
+     "answer": "Chord finger tables",
+     "why": "A data structure within Chord, not a DHT system."
+    },
+    {
+     "answer": "Vivaldi-coordinate overlays",
+     "why": "A network coordinate technique, not a DHT database."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "consistent hashing",
+     "why": "An algorithm, not a P2P/overlay DHT protocol or implementation."
+    },
+    {
+     "answer": "Dynamo",
+     "why": "A datacenter key-value store, not a P2P overlay protocol."
+    },
+    {
+     "answer": "Riak",
+     "why": "A datacenter database, not a P2P overlay DHT."
+    },
+    {
+     "answer": "Voldemort",
+     "why": "A datacenter key-value store, not an overlay network."
+    },
+    {
+     "answer": "Maglev hashing",
+     "why": "A load-balancer hashing scheme, not an overlay DHT."
+    },
+    {
+     "answer": "Cassandra token ring",
+     "why": "A database partitioning ring, not a P2P overlay protocol."
+    },
+    {
+     "answer": "Murmur3Partitioner",
+     "why": "A hash function partitioner, not a DHT protocol."
+    },
+    {
+     "answer": "jump consistent hashing",
+     "why": "A hashing function, not an overlay protocol."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Dynamo",
+     "why": "A production key-value store, not a classic academic overlay design."
+    },
+    {
+     "answer": "Riak",
+     "why": "A product, not an academic DHT protocol."
+    },
+    {
+     "answer": "Voldemort",
+     "why": "A product, not an academic DHT protocol."
+    },
+    {
+     "answer": "Ketama hashing",
+     "why": "A practical library scheme, not an academic DHT."
+    },
+    {
+     "answer": "Maglev hashing",
+     "why": "A load-balancer technique, not a DHT algorithm."
+    },
+    {
+     "answer": "Murmur3Partitioner",
+     "why": "A Cassandra hash partitioner, not a DHT algorithm."
+    },
+    {
+     "answer": "Cassandra token ring",
+     "why": "An implementation detail of a product, not a literature protocol."
+    },
+    {
+     "answer": "Ethereum discv5",
+     "why": "A practical protocol, not a classic academic overlay."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "consistent hashing",
+     "why": "An abstract algorithm, not an app or protocol I'd recognize as a DHT."
+    },
+    {
+     "answer": "Maglev hashing",
+     "why": "A load-balancer hashing method, nothing to do with torrenting."
+    },
+    {
+     "answer": "jump consistent hashing",
+     "why": "A hash function, not an app or P2P protocol."
+    },
+    {
+     "answer": "RandomPartitioner",
+     "why": "A database configuration setting, not a P2P app."
+    },
+    {
+     "answer": "Murmur3Partitioner",
+     "why": "A database hash setting, not a P2P app or protocol."
+    },
+    {
+     "answer": "Vivaldi-coordinate overlays",
+     "why": "A network coordinate technique, not a P2P app I've seen."
+    },
+    {
+     "answer": "Riak",
+     "why": "A database, not a torrent or P2P thing."
+    },
+    {
+     "answer": "Voldemort",
+     "why": "A database, not a torrent or P2P thing."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

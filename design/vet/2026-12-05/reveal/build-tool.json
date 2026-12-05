@@ -1,0 +1,133 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Autoconf",
+     "why": "generates configure scripts, not a build tool I'd name"
+    },
+    {
+     "answer": "Libtool",
+     "why": "library linking helper, not a build tool"
+    },
+    {
+     "answer": "EasyBuild",
+     "why": "HPC software installation framework, not a build tool"
+    },
+    {
+     "answer": "BuildStream",
+     "why": "niche integration/image build framework, not what I'd count"
+    },
+    {
+     "answer": "kas",
+     "why": "setup tool for Yocto/bitbake, not a build tool"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Gulp",
+     "why": "JS task runner, not a compile/link build system"
+    },
+    {
+     "answer": "Grunt",
+     "why": "JS task runner, not a compile/link build system"
+    },
+    {
+     "answer": "Turborepo",
+     "why": "monorepo task orchestrator, not a compiler build system"
+    },
+    {
+     "answer": "Nx",
+     "why": "monorepo task orchestrator, not a compile/link system"
+    },
+    {
+     "answer": "EasyBuild",
+     "why": "HPC software installer, not a project build system"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Turborepo",
+     "why": "modern monorepo orchestrator, not a classic build tool"
+    },
+    {
+     "answer": "Nx",
+     "why": "monorepo tooling, not a classic build automation tool"
+    },
+    {
+     "answer": "Rolldown",
+     "why": "JS bundler, not classic build automation"
+    },
+    {
+     "answer": "esbuild",
+     "why": "JS bundler, not a classic build automation tool"
+    },
+    {
+     "answer": "Parcel",
+     "why": "web bundler, not a classic build tool"
+    },
+    {
+     "answer": "EasyBuild",
+     "why": "HPC package installer, not a build automation tool"
+    },
+    {
+     "answer": "Mage",
+     "why": "Go task runner, not a classic build tool"
+    },
+    {
+     "answer": "Please",
+     "why": "obscure; unclear it is a classic build tool"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Just",
+     "why": "command runner with a common-word name; doesn't sound like a build tool"
+    },
+    {
+     "answer": "Stack",
+     "why": "sounds like a generic term, not a build tool"
+    },
+    {
+     "answer": "Boot",
+     "why": "sounds like a startup term, not a build tool"
+    },
+    {
+     "answer": "Mill",
+     "why": "common word, not obviously a build tool"
+    },
+    {
+     "answer": "Please",
+     "why": "common word, not obviously a build tool"
+    },
+    {
+     "answer": "Mix",
+     "why": "common word, not obviously a build tool"
+    },
+    {
+     "answer": "Shake",
+     "why": "common word, not obviously a build tool"
+    },
+    {
+     "answer": "Jam",
+     "why": "common word, not obviously a build tool"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

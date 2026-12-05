@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": ".debug",
+   "verdict": "fair",
+   "why": ".debug is not a real ELF section name in the spec or toolchains; real ones are .debug_info, .debug_line, etc. (.debug_* family is in scope, but the bare .debug is not a defined section)."
+  },
+  {
+   "guess": "header",
+   "verdict": "fair",
+   "why": "ELF header is a file structure, not a section; the scope excludes it and a player naming it has misread the term."
+  },
+  {
+   "guess": "code",
+   "verdict": "fair",
+   "why": "A generic description, not a section name; the player did not give a name."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of familiar binary sections seen in objdump; kernel and compiler-specific names fall outside it. Would object to __ksymtab, __ex_table, __param, .gnu.linkonce.this_module, .BTF_ids, .llvm_faultmaps."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Sections shown by readelf -S, including linker and dynamic-linking ones; no objections at the reveal."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds to sections in the ELF spec as taught in courses; would object to .note.stapsdt, .llvm.call-graph-profile, .llvm_stackmaps, .BTF_ids, __ksymtab, .gnu.linkonce.this_module, .tm_clone_table, .stack_sizes."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Vague sense of binary file parts like .text and .data; would object to __ksymtab, __ex_table, .gnu.linkonce.this_module, .BTF_ids."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "__ksymtab",
+   "objection": "Kernel-internal symbol table; web developer, student and hobbyist all say it is not a section they would recognise as ELF."
+  },
+  {
+   "answer": ".gnu.linkonce.this_module",
+   "objection": "Kernel module/GNU linker internal; three readers say it is not a standard section."
+  },
+  {
+   "answer": ".BTF_ids",
+   "objection": "Kernel BPF-specific; three readers say it is not a standard ELF section."
+  },
+  {
+   "answer": ".llvm_stackmaps",
+   "objection": "LLVM runtime metadata, not part of the ELF spec; the student reads it as outside the standard."
+  },
+  {
+   "answer": ".tm_clone_table",
+   "objection": "GCC transactional-memory artifact, not in the ELF spec; the student objects."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Readers who hold to the ELF spec or the familiar sections find kernel, LLVM and GCC-specific names in the bank surprising, but the Accepts line says extensions count and only mild objections were raised.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "The spec and gABI define a core list, but the full set of extension sections is spread across binutils, glibc, LLVM and kernel sources and has to be assembled from them.",
+ "structure": "fine"
+}

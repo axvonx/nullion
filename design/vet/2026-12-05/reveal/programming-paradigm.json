@@ -1,0 +1,153 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "lambda calculus",
+     "why": "That's a math formalism, not a style of programming I'd use."
+    },
+    {
+     "answer": "combinatory logic",
+     "why": "A theoretical system, not a paradigm I'd name."
+    },
+    {
+     "answer": "CCS",
+     "why": "A process calculus, not a programming paradigm."
+    },
+    {
+     "answer": "pi-calculus",
+     "why": "A formal calculus, not a paradigm."
+    },
+    {
+     "answer": "membrane computing",
+     "why": "A bio-inspired computing model, not a programming style."
+    },
+    {
+     "answer": "Linda coordination model",
+     "why": "A coordination model, not a paradigm I'd name."
+    },
+    {
+     "answer": "Kahn process networks",
+     "why": "A theoretical model of computation, not a paradigm."
+    },
+    {
+     "answer": "bigraphical programming",
+     "why": "Obscure formalism that doesn't seem like a paradigm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "lambda calculus",
+     "why": "A math model, not a way of structuring programs."
+    },
+    {
+     "answer": "CCS",
+     "why": "A process algebra, not a paradigm."
+    },
+    {
+     "answer": "pi-calculus",
+     "why": "A formal calculus, not a paradigm."
+    },
+    {
+     "answer": "membrane computing",
+     "why": "A natural-computing model, not a programming paradigm."
+    },
+    {
+     "answer": "combinatory logic",
+     "why": "A theoretical logic system, not a paradigm."
+    },
+    {
+     "answer": "Linda coordination model",
+     "why": "A coordination model, not a paradigm."
+    },
+    {
+     "answer": "chemical programming model",
+     "why": "Exotic model of computation, not a real paradigm."
+    },
+    {
+     "answer": "bigraphical programming",
+     "why": "A theoretical formalism, not a practical paradigm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "CCS",
+     "why": "A process calculus, a formalism rather than a paradigm."
+    },
+    {
+     "answer": "pi-calculus",
+     "why": "A process calculus, not a paradigm in the textbook taxonomy."
+    },
+    {
+     "answer": "process calculus",
+     "why": "A family of formal models, not a paradigm."
+    },
+    {
+     "answer": "membrane computing",
+     "why": "A model of computation, not a programming paradigm."
+    },
+    {
+     "answer": "Linda coordination model",
+     "why": "A coordination model, not a paradigm."
+    },
+    {
+     "answer": "communicating sequential processes",
+     "why": "A formal process algebra, not a paradigm."
+    },
+    {
+     "answer": "Kahn process networks",
+     "why": "A model of computation, not a paradigm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "lambda calculus",
+     "why": "Sounds like math, not a kind of programming."
+    },
+    {
+     "answer": "combinatory logic",
+     "why": "Sounds like math or logic, not a programming approach."
+    },
+    {
+     "answer": "CCS",
+     "why": "An acronym that doesn't sound like a programming approach."
+    },
+    {
+     "answer": "pi-calculus",
+     "why": "Sounds like math, not programming."
+    },
+    {
+     "answer": "membrane computing",
+     "why": "Sounds like biology, not programming."
+    },
+    {
+     "answer": "Linda coordination model",
+     "why": "Sounds like a person's name, not a programming approach."
+    },
+    {
+     "answer": "quantum programming",
+     "why": "Sounds like physics hardware, not a style of coding."
+    },
+    {
+     "answer": "term rewriting",
+     "why": "Sounds like text editing, not a programming approach."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

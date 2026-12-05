@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Takes it as any messaging app or service, so they object to the bank's protocol entries (XMPP, IRC, SIMPLE, Message Session Relay Protocol, OMA Instant Messaging and Presence Service, OSCAR, SILC, Matrix)."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans to classic IM and open protocols, so they object to Slack, Microsoft Teams, Kik, Beeper, Tango, Xfire and Hike Messenger."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants historical IM, so they object to modern or workplace apps: Beeper, Kik, Hike Messenger, Tango, Olvid, Session, Slack, Microsoft Teams."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Wants chat apps for talking to friends, so they object to protocol specs (Message Session Relay Protocol, OMA Instant Messaging and Presence Service, SIMPLE, OSCAR, SILC, XMPP) and enterprise messengers (IBM Sametime, Microsoft Lync)."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Message Session Relay Protocol",
+   "objection": "App-minded readers (web developer, gamer) say it is a protocol spec, not a messaging app."
+  },
+  {
+   "answer": "OMA Instant Messaging and Presence Service",
+   "objection": "App-minded readers (web developer, gamer) say it is a telecom standards spec, not an app or service."
+  },
+  {
+   "answer": "SILC",
+   "objection": "App-minded readers (web developer, gamer) say it is a protocol, not an app people chat on."
+  },
+  {
+   "answer": "IBM Sametime",
+   "objection": "The gamer reading says enterprise software is not an instant messenger for talking to friends."
+  },
+  {
+   "answer": "Tango",
+   "objection": "The systems engineer and CS student say it is a mobile video-call/social app, not a text chat protocol or classic IM."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Instant messenger\" reads as a chat app to most players, but the bank also holds many bare protocol specs and enterprise tools, which several readers object to at the reveal.",
+ "reword": "Name an instant-messaging app, network or protocol (e.g. ICQ, WhatsApp, XMPP)",
+ "sourcing": "curated",
+ "sourcing_why": "Messengers, clients and protocols are real and named, but someone has to assemble them from many wiki categories and lists with no single registry.",
+ "structure": "fine"
+}

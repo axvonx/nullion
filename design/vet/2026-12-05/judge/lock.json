@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Kensington lock",
+   "verdict": "fair",
+   "why": "A physical security-slot lock for hardware; not a concurrency primitive, and the scope excludes non-computing/physical locks."
+  },
+  {
+   "guess": "padlock",
+   "verdict": "fair",
+   "why": "A physical lock, outside the scope's computing-synchronization sense and a non-answer for this bank."
+  },
+  {
+   "guess": "screen lock",
+   "verdict": "scope-out",
+   "why": "A sensible reading of 'type of lock' in computing includes device locks, but the scope explicitly excludes it, so a non-programmer may feel cheated."
+  },
+  {
+   "guess": "caps lock",
+   "verdict": "scope-out",
+   "why": "Caps Lock is a computing term with 'lock' in the name; a sensible reading includes it but the scope excludes keyboard toggles."
+  },
+  {
+   "guess": "bitlocker",
+   "verdict": "fair",
+   "why": "Disk encryption product, not a type of lock; it's a brand name and not a lock kind under any sensible reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of application-level mutex/rwlock and database locks; would object to non-lock items like critical section, Dekker's algorithm, priority inheritance, priority ceiling protocol, room synchronization, lock cohorting, RCU, Giant."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of low-level kernel/hardware primitives; would object to critical section, priority inheritance, priority ceiling protocol, room synchronization, Dekker's algorithm, Eisenberg & McGuire algorithm, two-phase locking, AUTO-INC lock."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of textbook primitives and DB lock modes; would object to critical section, priority inheritance, priority ceiling protocol, room synchronization, RCU, lock cohorting, futex, Giant."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Widens to any thing called a lock (screen lock, Caps Lock, padlock, Kensington lock), which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "priority inheritance",
+   "objection": "A scheduling protocol for priority inversion, not a lock (all four readers object); it is also not covered by the scope's In list."
+  },
+  {
+   "answer": "critical section",
+   "objection": "Readers see it as the protected code region, not a lock."
+  },
+  {
+   "answer": "priority ceiling protocol",
+   "objection": "A protocol for avoiding priority inversion, not a type of lock."
+  },
+  {
+   "answer": "room synchronization",
+   "objection": "An abstract concurrency technique, not a lock."
+  },
+  {
+   "answer": "Dekker's algorithm",
+   "objection": "Readers call it a mutual exclusion algorithm, not a lock type."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'lock' as a concrete lock primitive (or any computing/physical lock), but the bank also includes protocols, algorithms, and code regions (priority inheritance, critical section, room synchronization) and rejects Caps Lock and screen lock.",
+ "reword": "Name a type of lock (concurrency/mutual exclusion, e.g. in an OS or database)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named locks and algorithms, but they must be assembled from many sources (Wikipedia, Linux kernel, database docs, papers); no single registry defines them.",
+ "structure": "Fine at the head (mutex, spinlock, semaphore), but the tail drifts into protocols and algorithms that are not locks, and the category is fuzzy where it borders mutual-exclusion algorithms."
+}

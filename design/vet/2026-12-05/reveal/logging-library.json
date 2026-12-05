@@ -1,0 +1,149 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "log",
+     "why": "Just Go's/Rust's standard 'log' package or a generic word; vague as a named library."
+    },
+    {
+     "answer": "console_bridge",
+     "why": "A C++ ROS console shim, not a mainstream app logging library."
+    },
+    {
+     "answer": "liblogging",
+     "why": "A syslog/rsyslog-style C library, not an app logging framework."
+    },
+    {
+     "answer": "log4shib",
+     "why": "A Shibboleth fork of log4cpp, niche C++ and not something I'd name."
+    },
+    {
+     "answer": "osgi-service-log",
+     "why": "An OSGi service spec, not really a logging library I'd pick."
+    },
+    {
+     "answer": "Avalon LogKit",
+     "why": "Dead Apache Avalon component, not a library I'd consider current."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Monolog",
+     "why": "PHP web library, not system-level."
+    },
+    {
+     "answer": "Serilog",
+     "why": ".NET app framework, not system-level."
+    },
+    {
+     "answer": "winston",
+     "why": "Node.js app logger, not system-level."
+    },
+    {
+     "answer": "Log::Log4perl",
+     "why": "Perl scripting library, not C/C++ or system-level."
+    },
+    {
+     "answer": "Semantic Logger",
+     "why": "Ruby app logging, not system-level."
+    },
+    {
+     "answer": "Horde_Log",
+     "why": "PHP framework component, not system-level."
+    },
+    {
+     "answer": "PEAR Log",
+     "why": "PHP package, not system-level."
+    },
+    {
+     "answer": "log4js",
+     "why": "Browser/Node JS logger, not my domain."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "vanessa_logger",
+     "why": "Obscure; not a canonical course logging framework."
+    },
+    {
+     "answer": "Log::LogLite",
+     "why": "Minor Perl module, not a canonical framework."
+    },
+    {
+     "answer": "Twiggy",
+     "why": "Not a name I'd recognize as a logging framework; seems obscure and odd."
+    },
+    {
+     "answer": "console_bridge",
+     "why": "ROS-specific shim, not a standard logging framework."
+    },
+    {
+     "answer": "Avalon LogKit",
+     "why": "Defunct, not taught."
+    },
+    {
+     "answer": "osgi-service-log",
+     "why": "A specification service, not a logging framework in courses."
+    },
+    {
+     "answer": "log",
+     "why": "Too generic; not a named framework."
+    },
+    {
+     "answer": "tracing",
+     "why": "Sounds like a distributed tracing/diagnostics concept rather than a logging library."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "log",
+     "why": "Just a generic word, not a named tool."
+    },
+    {
+     "answer": "tracing",
+     "why": "Sounds like a generic term, not a logging tool."
+    },
+    {
+     "answer": "quill",
+     "why": "Sounds like a writing tool or rich text editor, not obviously a logger."
+    },
+    {
+     "answer": "fern",
+     "why": "Just a plant name; why does that count?"
+    },
+    {
+     "answer": "Twiggy",
+     "why": "Sounds like a person or nickname, not a log tool."
+    },
+    {
+     "answer": "lager",
+     "why": "A beer; odd to see as a logger."
+    },
+    {
+     "answer": "Eliot",
+     "why": "A name, not recognizable as a logging library."
+    },
+    {
+     "answer": "zap",
+     "why": "Sounds like a generic word, not a logger."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

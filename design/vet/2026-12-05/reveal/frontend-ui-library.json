@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Redux",
+     "why": "State management library, not a UI library."
+    },
+    {
+     "answer": "MobX",
+     "why": "State management, not UI components or rendering."
+    },
+    {
+     "answer": "Zustand",
+     "why": "State store, not a UI library."
+    },
+    {
+     "answer": "Vuex",
+     "why": "State management for Vue, not UI."
+    },
+    {
+     "answer": "Pinia",
+     "why": "State store for Vue, not a UI library."
+    },
+    {
+     "answer": "Recoil",
+     "why": "State management library, not UI."
+    },
+    {
+     "answer": "Gatsby",
+     "why": "Static site generator/meta-framework, not a UI library."
+    },
+    {
+     "answer": "Remix",
+     "why": "Full-stack routing framework, not a UI library."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "jQuery",
+     "why": "DOM/JS helper library, not a GUI widget toolkit."
+    },
+    {
+     "answer": "Tailwind CSS",
+     "why": "CSS utility classes, not a widget toolkit."
+    },
+    {
+     "answer": "Redux",
+     "why": "State container, nothing to do with GUI toolkits."
+    },
+    {
+     "answer": "Prototype.js",
+     "why": "General JS utility library, not a GUI toolkit."
+    },
+    {
+     "answer": "Next.js",
+     "why": "Web server/rendering framework, not a widget library."
+    },
+    {
+     "answer": "Gatsby",
+     "why": "Static site generator, not a GUI toolkit."
+    },
+    {
+     "answer": "Zustand",
+     "why": "State store, not a widget toolkit."
+    },
+    {
+     "answer": "Pinia",
+     "why": "State store, not a GUI toolkit."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Redux",
+     "why": "State management, not a GUI library."
+    },
+    {
+     "answer": "MobX",
+     "why": "State management, not a GUI framework."
+    },
+    {
+     "answer": "Zustand",
+     "why": "State store, not a GUI library."
+    },
+    {
+     "answer": "Vuex",
+     "why": "State management plugin, not a GUI toolkit."
+    },
+    {
+     "answer": "Pinia",
+     "why": "State store, not a GUI toolkit."
+    },
+    {
+     "answer": "Recoil",
+     "why": "State management, not a GUI library."
+    },
+    {
+     "answer": "Gatsby",
+     "why": "Static site generator, not a GUI library."
+    },
+    {
+     "answer": "Remix",
+     "why": "Server-side routing framework, not a GUI library."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Redux",
+     "why": "Never heard of it as a look-good web tool; sounds like backend plumbing."
+    },
+    {
+     "answer": "Zustand",
+     "why": "Obscure state tool, doesn't make sites look good."
+    },
+    {
+     "answer": "Pinia",
+     "why": "Sounds like a data thing, not about appearance."
+    },
+    {
+     "answer": "Recoil",
+     "why": "State tool, not about how sites look."
+    },
+    {
+     "answer": "htmx",
+     "why": "Sounds like a data/protocol tool, not visual styling."
+    },
+    {
+     "answer": "Gatsby",
+     "why": "Site builder, not a look-and-feel tool."
+    },
+    {
+     "answer": "Remix",
+     "why": "Routing/server framework, not visual."
+    },
+    {
+     "answer": "Stimulus",
+     "why": "Behavior-wiring JS, not about making things look good."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

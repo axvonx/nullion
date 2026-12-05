@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Euphoria",
+     "why": "It's a character animation/behavior synthesis engine, not a physics library I'd use."
+    },
+    {
+     "answer": "RealFlow",
+     "why": "Commercial fluid simulation software for VFX, not a game or web physics library."
+    },
+    {
+     "answer": "Endorphin",
+     "why": "Animation software, not a physics engine."
+    },
+    {
+     "answer": "MBDyn",
+     "why": "Multibody dynamics scientific solver, not a dev-facing game physics library."
+    },
+    {
+     "answer": "Simulation Open Framework Architecture",
+     "why": "Medical simulation framework, not what I think of as a physics engine."
+    },
+    {
+     "answer": "PhysBAM",
+     "why": "Academic VFX research code, not a library I'd name here."
+    },
+    {
+     "answer": "Genesis",
+     "why": "Too generic a name; it's a robotics/embodied AI platform, not a typical physics engine."
+    },
+    {
+     "answer": "Digital Molecular Matter",
+     "why": "A destruction/material tech, not a general physics engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Matter.js",
+     "why": "JavaScript library, not C/C++ middleware."
+    },
+    {
+     "answer": "Cannon.js",
+     "why": "JavaScript web library, not C/C++."
+    },
+    {
+     "answer": "Planck.js",
+     "why": "JavaScript port of Box2D, not C/C++."
+    },
+    {
+     "answer": "Euphoria",
+     "why": "Procedural animation middleware, not a physics simulation library."
+    },
+    {
+     "answer": "Endorphin",
+     "why": "Animation tool, not a physics engine."
+    },
+    {
+     "answer": "Brax",
+     "why": "Python/JAX differentiable simulator for ML, not C/C++ middleware."
+    },
+    {
+     "answer": "Chaos Cloth",
+     "why": "A cloth component of Unreal's Chaos, not a physics engine in itself."
+    },
+    {
+     "answer": "Havok Cloth",
+     "why": "A cloth add-on module, not a standalone physics engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Euphoria",
+     "why": "Animation synthesis, not a rigid-body physics engine."
+    },
+    {
+     "answer": "Endorphin",
+     "why": "Animation authoring tool, not a physics engine."
+    },
+    {
+     "answer": "Havok Cloth",
+     "why": "Cloth module, not a rigid-body engine."
+    },
+    {
+     "answer": "Chaos Cloth",
+     "why": "Cloth subsystem, not a rigid-body engine."
+    },
+    {
+     "answer": "RealFlow",
+     "why": "Commercial fluid VFX tool, not a rigid-body engine or textbook library."
+    },
+    {
+     "answer": "Digital Molecular Matter",
+     "why": "Proprietary material and fracture tech, not a general rigid-body engine."
+    },
+    {
+     "answer": "Obi",
+     "why": "Unity rope and softbody plugin, not a rigid-body engine."
+    },
+    {
+     "answer": "Genesis",
+     "why": "Ambiguous name; it's a recent platform I don't see as a classic physics engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Tiny Differentiable Simulator",
+     "why": "Research tool, not something branded in games."
+    },
+    {
+     "answer": "SPlisHSPlasH",
+     "why": "Academic fluid research code, not a product I'd see in game credits."
+    },
+    {
+     "answer": "PhysBAM",
+     "why": "Academic research code, never seen in games."
+    },
+    {
+     "answer": "MBDyn",
+     "why": "Engineering solver, not a game physics engine."
+    },
+    {
+     "answer": "Simulation Open Framework Architecture",
+     "why": "Medical simulation framework, nothing to do with games."
+    },
+    {
+     "answer": "Mantaflow",
+     "why": "Fluid research framework, not a game physics brand."
+    },
+    {
+     "answer": "RaiSim",
+     "why": "Robotics simulator, not game physics."
+    },
+    {
+     "answer": "Brax",
+     "why": "ML research simulator, not a game physics engine."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

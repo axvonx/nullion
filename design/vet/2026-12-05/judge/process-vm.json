@@ -1,0 +1,90 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Python VM",
+   "verdict": "bank-gap",
+   "why": "Common name for CPython's bytecode VM (the scope accepts CPython and 'Lua VM' scored as Lua); it only needs an alias."
+  },
+  {
+   "guess": "LLVM",
+   "verdict": "fair",
+   "why": "A compiler infrastructure whose IR is not run by a bytecode VM; the scope excludes compilers and IRs."
+  },
+  {
+   "guess": "Smalltalk VM",
+   "verdict": "bank-gap",
+   "why": "The scope lists Smalltalk-80 and Squeak/Pharo (Cog) as in-scope, but the bank lacks them or an alias."
+  },
+  {
+   "guess": "Java",
+   "verdict": "fair",
+   "why": "A language, not the VM; the prompt asks for a virtual machine, and the answer is JVM."
+  },
+  {
+   "guess": "VirtualBox",
+   "verdict": "fair",
+   "why": "A hypervisor; the word 'bytecode' rules out system VMs."
+  },
+  {
+   "guess": "Python",
+   "verdict": "fair",
+   "why": "A language name, not the VM (CPython is the VM)."
+  },
+  {
+   "guess": "VMware",
+   "verdict": "fair",
+   "why": "A hypervisor, not a bytecode VM."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of language runtimes they use; objects to CHIP-8, SCUMM, Warren Abstract Machine, SECD machine, AML interpreter, SWEET16, classic BPF and Tcl."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Widens to embedded and kernel VMs, as the scope does; the Tcl, CLISP, Jinitiator, LeJOS, Unladen Swallow and Da Vinci Machine objections are about entry naming."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants classic language-implementation process VMs; objects to CHIP-8, SCUMM, AML interpreter, eBPF, Tcl, Jinitiator and Unladen Swallow (the V8 objection is wrong, since Ignition is bytecode)."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Blurs bytecode VMs with VirtualBox-style system VMs and narrows to Java; objects to Tcl, classic BPF, AML interpreter, Warren Abstract Machine, SECD machine, Unladen Swallow and Jinitiator (the BEAM objection is only about obscurity)."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Tcl",
+   "objection": "Named as a language, not a VM (web developer, systems engineer, CS student and gamer readers all object)."
+  },
+  {
+   "answer": "AML interpreter",
+   "objection": "A firmware (ACPI) interpreter, not a language runtime (web developer, CS student, gamer)."
+  },
+  {
+   "answer": "Unladen Swallow",
+   "objection": "A CPython speed-up project, not a VM (systems engineer, CS student, gamer)."
+  },
+  {
+   "answer": "Jinitiator",
+   "objection": "A browser Java plug-in product, not a VM design (systems engineer, CS student, gamer)."
+  },
+  {
+   "answer": "CHIP-8",
+   "objection": "A retro game-console spec, not a language or compilers-course VM (web developer, CS student)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split between language-runtime, system-VM and obscure-spec readings, and the deep tiers hold entries (Tcl, AML interpreter, Unladen Swallow, Jinitiator) that several players say are not VMs, while Smalltalk VM and Python VM were turned away.",
+ "reword": "Name a bytecode virtual machine or interpreter (not a hypervisor)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but no single registry exists; they must be assembled from wiki categories and source trees.",
+ "structure": "fine"
+}

@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "neighbor joining",
+     "why": "That's a phylogenetic tree-building method, not a data-science clustering algorithm."
+    },
+    {
+     "answer": "Jenks natural breaks",
+     "why": "It's a 1D map-classification binning method, not what I'd call ML clustering."
+    },
+    {
+     "answer": "latent class analysis",
+     "why": "That's a statistical modelling technique from the social sciences, not a clustering algorithm from my libraries."
+    },
+    {
+     "answer": "Linde-Buzo-Gray",
+     "why": "It's a vector-quantization codebook algorithm, not something I'd call clustering."
+    },
+    {
+     "answer": "feature agglomeration",
+     "why": "It reduces features, so it isn't grouping data points."
+    },
+    {
+     "answer": "Brown clustering",
+     "why": "It's an NLP word-class method, not a general clustering algorithm."
+    },
+    {
+     "answer": "quantum clustering",
+     "why": "It's an exotic physics-inspired method, not the tutorial kind."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "neighbor joining",
+     "why": "It builds phylogenetic trees; it isn't one of the well-known ML clustering algorithms."
+    },
+    {
+     "answer": "Jenks natural breaks",
+     "why": "It's a 1D classification/binning method for cartography."
+    },
+    {
+     "answer": "Brown clustering",
+     "why": "It's a linguistics/NLP word-class method."
+    },
+    {
+     "answer": "latent class analysis",
+     "why": "It's a statistical latent-variable model, not a clustering algorithm."
+    },
+    {
+     "answer": "feature agglomeration",
+     "why": "It groups features, not data points."
+    },
+    {
+     "answer": "self-organizing map",
+     "why": "I think of it as a neural network for visualization or dimensionality reduction."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "neighbor joining",
+     "why": "It's a phylogenetic tree-construction method, not a textbook clustering algorithm."
+    },
+    {
+     "answer": "Jenks natural breaks",
+     "why": "It's 1D data classification (essentially optimal binning), not a partitioning algorithm from the textbooks."
+    },
+    {
+     "answer": "feature agglomeration",
+     "why": "It's dimensionality reduction that merges features, not clustering of points."
+    },
+    {
+     "answer": "Brown clustering",
+     "why": "It's a word-class induction method for language models, a stretch as a general clustering algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

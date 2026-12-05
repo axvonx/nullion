@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Award BIOS",
+     "why": "That's firmware, not an operating system."
+    },
+    {
+     "answer": "Yocto Project",
+     "why": "It's a build framework for embedded Linux, not an OS."
+    },
+    {
+     "answer": "Hiren's BootCD",
+     "why": "It's a rescue toolkit disc, not an OS."
+    },
+    {
+     "answer": "machine code monitor",
+     "why": "It's a low-level debugging tool, not an OS."
+    },
+    {
+     "answer": "Xbox Mode",
+     "why": "It's a UI mode, not an OS."
+    },
+    {
+     "answer": "Windows Preinstallation Environment",
+     "why": "It's a deployment tool, not an OS I'd name."
+    },
+    {
+     "answer": "Motoblur",
+     "why": "It's a vendor UI skin, not an OS."
+    },
+    {
+     "answer": "Turtlebot",
+     "why": "It's a robot platform, not an OS."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Award BIOS",
+     "why": "It's firmware, not an OS."
+    },
+    {
+     "answer": "Yocto Project",
+     "why": "It's a build system for distros, not an OS."
+    },
+    {
+     "answer": "Turtlebot",
+     "why": "It's a robot hardware platform, not an OS."
+    },
+    {
+     "answer": "Motoblur",
+     "why": "It's a UI skin on Android, not an OS."
+    },
+    {
+     "answer": "Xbox Mode",
+     "why": "It's a shell/UI mode on Windows, not an OS."
+    },
+    {
+     "answer": "machine code monitor",
+     "why": "It's a monitor program, not an OS."
+    },
+    {
+     "answer": "Overledger",
+     "why": "It's a blockchain interoperability layer, not an OS."
+    },
+    {
+     "answer": "Sharp 507SH",
+     "why": "It's a phone model, not an OS."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Android 15",
+     "why": "A specific release is a version, not the OS itself."
+    },
+    {
+     "answer": "Windows 10 version 1809",
+     "why": "A build/version of an OS, not an OS in itself."
+    },
+    {
+     "answer": "Award BIOS",
+     "why": "BIOS firmware isn't an OS."
+    },
+    {
+     "answer": "Yocto Project",
+     "why": "A build framework, not an OS."
+    },
+    {
+     "answer": "Sharp 507SH",
+     "why": "A phone handset model, not an OS."
+    },
+    {
+     "answer": "Turtlebot",
+     "why": "A robot platform, not an OS."
+    },
+    {
+     "answer": "Hiren's BootCD",
+     "why": "A utility boot disc, not an OS."
+    },
+    {
+     "answer": "Xbox Mode",
+     "why": "A UI mode, not an OS."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Award BIOS",
+     "why": "BIOS firmware isn't an OS."
+    },
+    {
+     "answer": "Yocto Project",
+     "why": "A developer toolkit, not an OS I'd install."
+    },
+    {
+     "answer": "machine code monitor",
+     "why": "Not an OS to me."
+    },
+    {
+     "answer": "Overledger",
+     "why": "Sounds like blockchain tech, not an OS."
+    },
+    {
+     "answer": "Turtlebot",
+     "why": "A robot, not an OS."
+    },
+    {
+     "answer": "Sharp 507SH",
+     "why": "A phone model, not an OS."
+    },
+    {
+     "answer": "Motoblur",
+     "why": "A skin/UI, not an OS."
+    },
+    {
+     "answer": "Xbox Mode",
+     "why": "A mode in Windows, not an OS."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

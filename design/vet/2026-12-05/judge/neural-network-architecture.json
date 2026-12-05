@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "diffusion",
+   "verdict": "scope-out",
+   "why": "Diffusion models are a named family of generative models that the web-dev and gamer readings sensibly include. The scope treats them as a training or sampling method, since the backbone is a U-Net or DiT, and does not list them."
+  },
+  {
+   "guess": "GPT",
+   "verdict": "scope-out",
+   "why": "GPT is a named family of decoder-only transformers, so players will feel cheated. The scope rules out trained models, and the bank has the Transformer instead."
+  },
+  {
+   "guess": "LLM",
+   "verdict": "fair",
+   "why": "It names a kind of model by task and scale, not a wiring or architecture. It is outside the scope under any careful reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any deep-learning model type, so diffusion counts. The scope excludes diffusion as a method, not an architecture."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits the prompt to deployable vision and small-model architectures. Theoretical or cognitive-science designs in the bank fall outside that sense: Helmholtz machine, Grossberg network, interactive activation and competition networks, bidirectional associative memory, tensor product network, hierarchical temporal memory, compositional pattern-producing network."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Canonical families from a course match the scope. Their objections to the niche items are mostly about obscurity or technique-versus-architecture."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Gives chatbot and image-generator buzzwords (GPT, LLM, diffusion), which the scope excludes as models, tasks or methods."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "early-exit network",
+   "objection": "Student and web-dev readings: it is an inference technique applied to existing networks, not an architecture type."
+  },
+  {
+   "answer": "group method of data handling",
+   "objection": "Student and web-dev readings: it is a polynomial regression or statistical modelling method, not a neural network."
+  },
+  {
+   "answer": "adaptive neuro fuzzy inference system",
+   "objection": "Student and web-dev readings: it is a fuzzy-logic hybrid system, not a standard neural network family."
+  },
+  {
+   "answer": "hierarchical temporal memory",
+   "objection": "Systems reading: it is a brain-theory framework, not a deployable network topology."
+  },
+  {
+   "answer": "Helmholtz machine",
+   "objection": "Systems reading: it is a theoretical generative model with no deployment or accelerator relevance."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'neural network architecture' as any AI model type, so diffusion and GPT are rejected while the bank holds obscure historical designs and technique-like items.",
+ "reword": "Name a neural network architecture (a design like CNN or LSTM, not a specific trained model)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named designs, but they must be assembled from Wikipedia categories and library listings, and the edges (hypernetwork, early-exit, GMDH) are judgement calls.",
+ "structure": "fine"
+}

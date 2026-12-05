@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a string matching algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name an algorithm for searching for or matching text patterns in strings, and they would think first of regex and common library-level things, widening to anything that compares strings.",
+   "answers": [
+    "regex",
+    "Levenshtein distance",
+    "fuzzy matching",
+    "KMP",
+    "Boyer-Moore",
+    "Rabin-Karp"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a classic substring search algorithm, thinking of efficient low-level pattern searching, with some widening to hashing-based and automaton-based matching.",
+   "answers": [
+    "Boyer-Moore",
+    "KMP",
+    "Rabin-Karp",
+    "Aho-Corasick",
+    "naive search",
+    "Z algorithm"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an exact string-searching algorithm from the algorithms textbook chapter on string matching, possibly widening to edit distance and approximate matching.",
+   "answers": [
+    "KMP",
+    "Boyer-Moore",
+    "Rabin-Karp",
+    "Aho-Corasick",
+    "Z algorithm",
+    "Levenshtein distance"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something that matches or compares text, vaguely thinking of search, find, or autocorrect, and not sure of formal names.",
+   "answers": [
+    "regex",
+    "grep",
+    "fuzzy search",
+    "Levenshtein",
+    "Ctrl+F",
+    "KMP"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only exact substring search algorithms (excluding approximate/fuzzy matching and edit distance)",
+  "Approximate or fuzzy string matching and similarity metrics (Levenshtein, Jaro-Winkler, Hamming distance, soundex)",
+  "Regular expression engines and pattern-matching tools (regex, glob, grep, NFA/DFA matching)",
+  "Multi-pattern search or string indexing structures (Aho-Corasick, suffix tree, suffix array, trie)",
+  "String alignment and sequence matching in bioinformatics (Smith-Waterman, Needleman-Wunsch, BLAST)",
+  "Phonetic matching algorithms (Soundex, Metaphone)",
+  "Longest common subsequence or diff algorithms (LCS, Myers diff)",
+  "Hash-based or fingerprint-based text comparison (Rabin-Karp, MinHash, simhash)",
+  "Wildcard or glob matching in file systems"
+ ]
+}

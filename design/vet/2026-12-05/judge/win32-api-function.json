@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "NtCreateFile",
+   "verdict": "scope-out",
+   "why": "A sensible reading (native NT API, ntdll) includes it, but the scope excludes native ntdll exports. Note NtCreateFile is actually documented by Microsoft in the WDK docs, and ZwCreateFile is accepted, so the rule is inconsistent and feels unfair."
+  },
+  {
+   "guess": "GetAsyncKeyState",
+   "verdict": "bank-gap",
+   "why": "Documented user32 Win32 function squarely in scope; the bank simply lacks it."
+  },
+  {
+   "guess": "SetWindowPos",
+   "verdict": "bank-gap",
+   "why": "Documented user32 function, in scope; missing from the bank."
+  },
+  {
+   "guess": "FindWindow",
+   "verdict": "bank-gap",
+   "why": "Documented user32 function, in scope; missing from the bank."
+  },
+  {
+   "guess": "GetTickCount",
+   "verdict": "bank-gap",
+   "why": "Documented kernel32 function, in scope; missing from the bank."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of app-callable SDK functions; the bank's WDK kernel-mode routines fall outside that. KeWaitForSingleObject, IoCreateDevice, ZwCreateDirectoryObject, MmBuildMdlForNonPagedPool, PoFxRegisterDevice are not 'a Windows API function' to them."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans to kernel32/user32/ntdll low-level calls; objects to GDI, COM, Winsock and shell items (BitBlt, TextOut, CoCreateInstance, WSAStartup, getaddrinfo, ShellExecute). Also expects ntdll Nt functions, which the scope rejects."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Classic Win32 process/thread/file calls; objects to many WDK routines such as KeWaitForSingleObject, IoReportDetectedDevice, ZwCreateDirectoryObject, MmBuildMdlForNonPagedPool, PoFxRegisterDevice, WmiFireEvent, and to getaddrinfo."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Picks short famous user32/kernel32 calls; the scope covers them, though the bank misses several."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "KeWaitForSingleObject",
+   "objection": "Kernel-mode WDK routine that apps cannot call, not a Win32 function (developer and textbook readings)."
+  },
+  {
+   "answer": "IoCreateDevice",
+   "objection": "Driver-only function, not callable from a normal program."
+  },
+  {
+   "answer": "ZwCreateDirectoryObject",
+   "objection": "Kernel-internal Zw routine, not part of the app-facing or classic Win32 API."
+  },
+  {
+   "answer": "MmBuildMdlForNonPagedPool",
+   "objection": "Kernel memory-manager routine, far outside the Win32 SDK."
+  },
+  {
+   "answer": "AddDevice",
+   "objection": "A driver callback you implement, not a function you call or an exported API function."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'Windows API' as app-level Win32, but the bank is dominated by WDK kernel-mode routines, and common user32/kernel32 guesses and NtCreateFile are turned away.",
+ "reword": "Name a Win32 or Windows driver (WDK) function (e.g. CreateFile, IoCreateDevice)",
+ "sourcing": "curated",
+ "sourcing_why": "Microsoft documents thousands of functions across the SDK and WDK; members are real and named but must be assembled from many docs trees.",
+ "structure": "fine"
+}

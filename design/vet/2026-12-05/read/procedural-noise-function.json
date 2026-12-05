@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a procedural noise function",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a function or algorithm used to generate procedural noise for textures or terrain, probably the famous ones from graphics and game dev; they would not think of audio or random number generators.",
+   "answers": [
+    "Perlin noise",
+    "Simplex noise",
+    "Worley noise",
+    "Value noise",
+    "Open Simplex",
+    "Gradient noise"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Could be a noise function in the signal or random-generation sense, so they widen it to pseudo-random or noise generators but then narrow to the well-known graphics ones as the safe answer.",
+   "answers": [
+    "Perlin noise",
+    "Simplex noise",
+    "White noise",
+    "LFSR",
+    "Worley noise",
+    "Pink noise"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a coherent gradient or lattice noise function from computer graphics, textbook-style, with Perlin as the canonical example and others from the SIGGRAPH literature.",
+   "answers": [
+    "Perlin noise",
+    "Simplex noise",
+    "Worley noise",
+    "Value noise",
+    "Gabor noise",
+    "Wavelet noise"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name the noise types used to generate Minecraft-style terrain, textures, or maps in games and tools like Blender; they know a few names from terrain generators and shader tools.",
+   "answers": [
+    "Perlin noise",
+    "Simplex noise",
+    "Voronoi",
+    "Worley noise",
+    "Cellular noise",
+    "Fractal noise"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Noise in the audio/signal sense: white, pink, brown noise generators as procedural sound",
+  "Pseudo-random number generators or hash functions treated as noise functions (e.g. xorshift, PCG, Mersenne Twister)",
+  "Fractal composition techniques over base noise (fBm, ridged multifractal, turbulence) rather than base noise functions",
+  "Specific function names in shader or engine APIs (e.g. GLSL noise(), Unity Mathf.PerlinNoise, snoise)",
+  "Dithering or blue noise as sampling or image-processing noise patterns",
+  "Diamond-square or midpoint displacement as procedural terrain generators, not strictly noise functions"
+ ]
+}

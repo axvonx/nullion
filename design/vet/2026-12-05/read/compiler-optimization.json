@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a compiler optimization",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a technique a compiler or build tool applies to make code faster or smaller, widened to include JS bundler optimizations like minification and tree shaking.",
+   "answers": [
+    "minification",
+    "tree shaking",
+    "inlining",
+    "dead code elimination",
+    "loop unrolling",
+    "constant folding"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a low-level transformation a compiler (GCC/LLVM) performs on code, narrowed to machine-code and backend optimizations like those enabled by -O2/-O3.",
+   "answers": [
+    "inlining",
+    "loop unrolling",
+    "dead code elimination",
+    "vectorization",
+    "register allocation",
+    "tail call optimization"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic textbook compiler optimization pass, such as those on intermediate representation or data-flow analysis.",
+   "answers": [
+    "constant folding",
+    "dead code elimination",
+    "common subexpression elimination",
+    "loop invariant code motion",
+    "strength reduction",
+    "inlining"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a setting or trick that makes software or games run faster, vaguely a compiler flag or build setting, not sure of exact terms.",
+   "answers": [
+    "O3",
+    "inlining",
+    "loop unrolling",
+    "dead code elimination",
+    "link time optimization",
+    "multithreading"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Optimizations performed by a specific compiler or flag set (e.g. GCC -O2, -Os, -O3, -ffast-math) rather than technique names",
+  "Optimizations applied to the compiler itself (making the compiler run faster, e.g. PGO-built compiler, incremental compilation, parallel builds)",
+  "JIT or runtime optimizations in VMs (e.g. hidden classes, inline caching, deoptimization, tracing)",
+  "Optimization levels or goals (speed vs size, -Os, -Oz) rather than individual transformations",
+  "Whole-program or build-level optimizations (LTO, PGO, unity builds, precompiled headers)",
+  "Hardware-level or CPU-related optimizations such as instruction scheduling, branch prediction hints, prefetching",
+  "Shader or GPU compiler optimizations in graphics context",
+  "Web bundler or minifier optimizations treated as compiler optimizations (minification, tree shaking, code splitting)",
+  "Name of a compiler that is optimizing (e.g. GCC, LLVM, Clang) misread as the answer"
+ ]
+}

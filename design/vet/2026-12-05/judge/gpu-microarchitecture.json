@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Mali Valhalla",
+   "verdict": "fair",
+   "why": "Misspelling of Valhall; the matcher rejected a typo, and the architecture is in the bank as Valhall."
+  },
+  {
+   "guess": "Xe",
+   "verdict": "bank-gap",
+   "why": "Xe is a named Intel GPU architecture in scope; the bank has Intel Xe, Xe-HPG, Xe-LP, Xe-HPC and Xe2 but the bare 'Xe' did not match, so it should be an alias of Intel Xe."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of desktop Nvidia/AMD GPUs; would object to console, mobile, accelerator and Xeon Phi entries. Objections: Graphcore IPU, Knights Landing, Knights Corner, Knights Ferry, Graphics Synthesizer, Latte, Immortalis."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any GPU microarchitecture across vendors including mobile and integrated, which is the scope's sense."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Classic Nvidia textbook lineage; would object to Adreno, Voodoo, ATI Rage, Latte, Immortalis, Graphcore IPU, Knights Landing, Knights Corner."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Consumer GeForce/Radeon/Arc generations only; would object to Graphcore IPU, Knights Landing, Knights Corner, Adreno, Bifrost, Midgard, CDNA, Graphics Synthesizer."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Knights Landing",
+   "objection": "Xeon Phi is a many-core x86 accelerator, not a GPU (raised by all four readers)."
+  },
+  {
+   "answer": "Graphcore IPU",
+   "objection": "An AI accelerator, not a GPU (raised by all four readers); the scope admits it only as 'GPU-like'."
+  },
+  {
+   "answer": "Knights Corner",
+   "objection": "Xeon Phi coprocessor, not a GPU."
+  },
+  {
+   "answer": "Graphics Synthesizer",
+   "objection": "A PlayStation 2 console chip, not a desktop or consumer graphics card architecture."
+  },
+  {
+   "answer": "Immortalis",
+   "objection": "A brand tier of Arm's Valhall-based designs, not a distinct microarchitecture."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The scope stretches 'GPU microarchitecture' to GPU-like accelerators (Xeon Phi, IPU) and brand names (Voodoo, ATI Rage, Immortalis), which several readers reject as not a GPU or not an architecture, and bare 'Xe' is turned away.",
+ "reword": "Name a GPU architecture generation (e.g. Pascal, RDNA, Valhall)",
+ "sourcing": "curated",
+ "sourcing_why": "Real vendor-named architectures, but they must be assembled from many vendors, wiki categories and driver trees; there is no single registry.",
+ "structure": "fine"
+}

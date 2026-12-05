@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "runtime error",
+   "verdict": "bank-gap",
+   "why": "A runtime failure class is in scope and sits beside the banked Syntax error and Logic error; the bank is missing it."
+  },
+  {
+   "guess": "glitch",
+   "verdict": "fair",
+   "why": "A generic synonym for bug, not a kind of defect."
+  },
+  {
+   "guess": "crash",
+   "verdict": "scope-out",
+   "why": "A gamer's sensible reading (bug by symptom) includes it, but a crash is a failure symptom, not a named defect class, so the scope rules it out."
+  },
+  {
+   "guess": "lag",
+   "verdict": "fair",
+   "why": "A performance symptom, not a named kind of software defect."
+  },
+  {
+   "guess": "clipping",
+   "verdict": "scope-out",
+   "why": "A real, named game bug under the gamer's reading, but the scope covers code-level defect classes, so it is ruled out."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as everyday runtime and logic errors, so would object to bit rot, bit flip, silent data corruption, GPS week number rollover and moth as hardware or non-code."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Low-level memory and concurrency kinds are central to the scope; the only objections are to web-attack entries in the bank."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "The taxonomy sense matches the scope; only jocular names are questioned, and the scope includes those on purpose."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as player-visible glitches and symptoms (crash, lag, clipping), which the scope does not cover."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Prompt injection",
+   "objection": "An attack on LLM applications, not a software defect class (systems engineer, CS student)."
+  },
+  {
+   "answer": "Clickjacking",
+   "objection": "A UI-level web attack, not a defect in code (systems engineer)."
+  },
+  {
+   "answer": "Dependency confusion",
+   "objection": "A supply-chain attack, not a bug (systems engineer, CS student)."
+  },
+  {
+   "answer": "Billion laughs attack",
+   "objection": "An attack technique, not a kind of bug (web developer)."
+  },
+  {
+   "answer": "Algorithm downgrade",
+   "objection": "A protocol or crypto attack, not a coding bug (web developer, gamer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Non-programmers read 'bug' as player-visible glitch or symptom, and the bank holds many security attacks (injections, hijacking, supply-chain) that the scope's own Out rules exclude and that engineers reject at the reveal.",
+ "reword": "Name a type of software defect (a class of coding error, not a symptom)",
+ "sourcing": "open-ended",
+ "sourcing_why": "No registry defines named kinds of bug; folklore terms, taxonomy vocabulary and weakness classes overlap, so membership is a judgement call.",
+ "structure": "fine"
+}

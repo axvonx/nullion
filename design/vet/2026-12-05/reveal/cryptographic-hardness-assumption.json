@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Merkle-Hellman knapsack problem",
+     "why": "That's an old knapsack cryptosystem that was broken, not a hard problem modern crypto relies on."
+    },
+    {
+     "answer": "Hidden number problem",
+     "why": "I know it as a technique for attacking leaky implementations, not as something that keeps HTTPS or JWT safe."
+    },
+    {
+     "answer": "knowledge of exponent assumption",
+     "why": "It's a niche, non-standard assumption, not one of the hard problems behind the crypto I use."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Merkle-Hellman knapsack problem",
+     "why": "It names a broken scheme, not a hardness assumption behind anything deployed."
+    },
+    {
+     "answer": "Hidden number problem",
+     "why": "It's mostly a lattice attack on side-channel leakage, not an assumption that deployed primitives are built on."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Merkle-Hellman knapsack problem",
+     "why": "It's a broken cryptosystem, not a formal assumption used in provable security."
+    },
+    {
+     "answer": "Hidden Field Equations problem",
+     "why": "HFE is a multivariate scheme, and the textbook assumption is MQ, so this feels like a scheme name rather than a standard assumption."
+    },
+    {
+     "answer": "Hidden number problem",
+     "why": "It's a cryptanalytic framework for attacks, not a standard assumption in provable security."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Apple Silicon",
+   "verdict": "scope-out",
+   "why": "The gamer reading sensibly takes this as a processor brand or family, and the prompt allows product or brand answers. Apple Silicon is a family of SoCs that implement AArch64, so the scope excludes it as a chip, even though AArch64 is in the bank."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Takes it as CPU architectures that code is compiled for (build targets). Would object to AMD GCN, PTX, JVM bytecode, eBPF, Cray-1, MIX, MMIX and Burroughs B5000."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Takes it as real hardware CPU or MCU ISAs, which is close to the scope. Would object to WebAssembly, JVM bytecode, PTX, AMD GCN and MIX as non-hardware or non-CPU, and to MMIX, LC-3 and DLX as teaching-only designs."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Takes it as formally specified textbook ISAs. Would object to Qualcomm Hexagon, Cray-1, Unisys 2200 Series, TRIPS architecture, CDC 6000 series, IBM Series/1 and AMD GCN."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as a processor type or brand (Apple Silicon, consoles, phones), unsure whether chip or ISA is meant. Would object to the software, GPU and fictional entries."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "WebAssembly",
+   "objection": "Virtual machine bytecode, not a hardware CPU ISA. The scope lists it as out, so it should not be in the bank."
+  },
+  {
+   "answer": "JVM bytecode",
+   "objection": "Virtual machine bytecode, not a chip or CPU ISA. The scope lists it as out, so it should not be in the bank."
+  },
+  {
+   "answer": "eBPF",
+   "objection": "A kernel VM instruction set, not a hardware processor ISA, and not something you build for as a CPU target."
+  },
+  {
+   "answer": "PTX",
+   "objection": "A virtual GPU ISA and intermediate representation. The scope lists it as out, so it should not be in the bank."
+  },
+  {
+   "answer": "AMD GCN",
+   "objection": "A GPU architecture, not a CPU or microcontroller ISA. Several readers object to it."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bare phrase 'instruction set architecture' invites chip brands (Apple Silicon) and CPU-only readings, and the bank also holds bytecode and GPU entries that the scope excludes and that bother several readers.",
+ "reword": "Name a CPU instruction set architecture (not a chip or bytecode)",
+ "sourcing": "curated",
+ "sourcing_why": "Real, named ISAs are listed in Wikipedia's category and comparison pages and in LLVM, GCC and QEMU target directories, but someone must merge these and filter out chips, VMs and variants.",
+ "structure": "fine"
+}

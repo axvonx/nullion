@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Wall–Sun–Sun primes",
+     "why": "A set of hypothetical primes, none known to exist, so it is not a sequence anyone could list."
+    },
+    {
+     "answer": "Stirling numbers",
+     "why": "A two-index triangle of numbers, not a single integer sequence."
+    },
+    {
+     "answer": "Euler's totient function sequence",
+     "why": "It is a function, not a sequence name I'd give in an interview."
+    },
+    {
+     "answer": "Beatty sequence",
+     "why": "Depends on a real-number parameter, so it is a family of sequences, not one."
+    },
+    {
+     "answer": "automatic sequence",
+     "why": "A class of sequences, not a specific sequence."
+    },
+    {
+     "answer": "irrationality sequence",
+     "why": "A property of a class of sequences, not a concrete sequence."
+    },
+    {
+     "answer": "Weyl sequence",
+     "why": "Its terms are fractional parts of real numbers, not integers."
+    },
+    {
+     "answer": "Lehmer sequence",
+     "why": "A general family of sequences, not a single integer sequence."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Wall–Sun–Sun primes",
+     "why": "No such primes are known, so it is not a usable sequence."
+    },
+    {
+     "answer": "Dedekind numbers",
+     "why": "Pure math with no practical use in my work, but counting monotone Boolean functions makes it only borderline."
+    },
+    {
+     "answer": "Weyl sequence",
+     "why": "Fractional-part real numbers, not integers."
+    },
+    {
+     "answer": "irrationality sequence",
+     "why": "A property of sequences, not an integer sequence."
+    },
+    {
+     "answer": "Beatty sequence",
+     "why": "Built from irrational numbers, a family rather than one sequence."
+    },
+    {
+     "answer": "automatic sequence",
+     "why": "A class of sequences, not a specific one."
+    },
+    {
+     "answer": "Stirling numbers",
+     "why": "A two-index triangle of numbers, not one sequence."
+    },
+    {
+     "answer": "elliptic divisibility sequence",
+     "why": "A family of sequences from number theory, not a sequence I'd name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Wall–Sun–Sun primes",
+     "why": "None are known, so it is not a catalogued integer sequence."
+    },
+    {
+     "answer": "Weyl sequence",
+     "why": "Equidistributed real-valued sequence, not an integer sequence."
+    },
+    {
+     "answer": "irrationality sequence",
+     "why": "A property of sequences, not a named sequence."
+    },
+    {
+     "answer": "automatic sequence",
+     "why": "A class of sequences, not a single named one."
+    },
+    {
+     "answer": "Beatty sequence",
+     "why": "A parametric family from irrational numbers, not one sequence."
+    },
+    {
+     "answer": "Lehmer sequence",
+     "why": "A family of Lucas-type sequences, not a single sequence."
+    },
+    {
+     "answer": "elliptic divisibility sequence",
+     "why": "A family of sequences, not a single one."
+    },
+    {
+     "answer": "Euler's totient function sequence",
+     "why": "It is a function, not a named sequence."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Gray code",
+     "why": "It's a computing encoding, not a number pattern from school."
+    },
+    {
+     "answer": "De Bruijn sequence",
+     "why": "A cyclic sequence of symbols from combinatorics, not a number pattern I know."
+    },
+    {
+     "answer": "maximum-length sequence",
+     "why": "A binary sequence from signal processing, not a number pattern."
+    },
+    {
+     "answer": "Weyl sequence",
+     "why": "Real-number fractional parts, not integers or a puzzle pattern."
+    },
+    {
+     "answer": "irrationality sequence",
+     "why": "An abstract property, not a number pattern."
+    },
+    {
+     "answer": "automatic sequence",
+     "why": "A class of sequences from theoretical computer science, not a pattern."
+    },
+    {
+     "answer": "Wall–Sun–Sun primes",
+     "why": "No such primes are known, so it is not a pattern I could name."
+    },
+    {
+     "answer": "elliptic divisibility sequence",
+     "why": "A research-level family of sequences, not a famous pattern."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

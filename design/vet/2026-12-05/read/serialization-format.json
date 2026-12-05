@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a data serialization format",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a text or binary format for serializing data for APIs and config, like what gets sent over the wire or saved to files; they would think of JSON first and widen to config and RPC formats.",
+   "answers": [
+    "JSON",
+    "XML",
+    "YAML",
+    "protobuf",
+    "CSV",
+    "TOML"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a compact or binary wire/storage format for structured data, including RPC and embedded-friendly encodings, though they would accept JSON too.",
+   "answers": [
+    "protobuf",
+    "JSON",
+    "CBOR",
+    "MessagePack",
+    "ASN.1",
+    "FlatBuffers"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a format that converts in-memory data structures into a byte or text stream for storage or transmission, so textbook examples like XML and JSON come first and ASN.1 or XDR as formal standards.",
+   "answers": [
+    "JSON",
+    "XML",
+    "protocol buffers",
+    "YAML",
+    "ASN.1",
+    "Avro"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a file or data format they have seen in configs, mods, or saves, probably not knowing 'serialization' precisely and guessing at familiar text formats.",
+   "answers": [
+    "JSON",
+    "XML",
+    "CSV",
+    "YAML",
+    "INI",
+    "TXT"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: any file format or data format at all (PNG, MP3, PDF, ZIP), treating serialization as just saving data",
+  "Narrower: only text-based human-readable formats (JSON, XML, YAML)",
+  "Narrower: only binary formats (protobuf, MessagePack, CBOR, BSON)",
+  "Language-specific serialization mechanisms such as Python pickle, Java Serializable, or Go gob",
+  "Config-file formats (TOML, INI, YAML, .properties) rather than wire formats",
+  "Tabular or data-exchange formats such as CSV, TSV, Parquet, Excel",
+  "Big-data and storage formats such as Avro, Parquet, ORC",
+  "Markup languages like HTML or Markdown counted as serialization formats",
+  "Schema/IDL-based formats and RPC frameworks (protobuf, Thrift, Cap'n Proto, gRPC)",
+  "Network or hardware-level data encodings (ASN.1, XDR, Manchester, UTF-8) read as serialization at a lower layer",
+  "Serial communication protocols (UART, SPI, I2C) misread via 'serial' as serialization"
+ ]
+}

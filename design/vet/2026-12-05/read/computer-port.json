@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a computer port or connector",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any physical port or connector on a computer, so they think of the common ones on laptops and peripherals, and may also stretch to networking ports like Ethernet, though they would resist TCP ports since the prompt says connector.",
+   "answers": [
+    "USB",
+    "HDMI",
+    "Ethernet",
+    "USB-C",
+    "Thunderbolt",
+    "DisplayPort"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Any physical interface or connector standard on a computer or board, widening to legacy and embedded buses and headers, not just consumer ports.",
+   "answers": [
+    "USB",
+    "HDMI",
+    "RJ45",
+    "PCIe",
+    "SATA",
+    "UART"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A physical computer port, narrowing to the classic textbook list of standard I/O ports including legacy ones, though they might briefly wonder about software ports.",
+   "answers": [
+    "USB",
+    "HDMI",
+    "VGA",
+    "Ethernet",
+    "serial",
+    "parallel"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A physical port or plug on a PC, console, or monitor, focused on what they plug cables into when building or setting up gaming gear.",
+   "answers": [
+    "HDMI",
+    "USB",
+    "DisplayPort",
+    "USB-C",
+    "Ethernet",
+    "audio jack"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Network (software) port, such as 80, 443, or 22, or protocol ports like HTTP and SSH",
+  "Port as in software porting, a version of a program on another platform",
+  "Internal connectors only, such as motherboard headers and slots like SATA, PCIe, M.2, or the 24-pin ATX",
+  "Legacy ports only, such as PS/2, VGA, serial, parallel, or DB-25",
+  "Cable or plug types, including power connectors like barrel jack, IEC C13, or Molex",
+  "Video and display connectors only, such as HDMI, DVI, VGA, or DisplayPort",
+  "Wireless or logical interfaces counted as connectors, such as Bluetooth or Wi-Fi",
+  "Expansion bus and storage interface standards rather than ports, such as PCI, SCSI, or NVMe"
+ ]
+}

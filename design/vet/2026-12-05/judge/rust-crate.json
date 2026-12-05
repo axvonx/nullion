@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "cortex-m",
+   "verdict": "bank-gap",
+   "why": "A real crates.io package (embedded Cortex-M support crate); scope includes any crate on crates.io, so the bank is just missing it."
+  },
+  {
+   "guess": "embedded-hal",
+   "verdict": "bank-gap",
+   "why": "A real, very well-known crates.io crate; in scope, bank is missing it."
+  },
+  {
+   "guess": "std",
+   "verdict": "fair",
+   "why": "The standard library is explicitly out of scope, and it is not a crate you pick; the Accepts line says crates.io packages."
+  },
+  {
+   "guess": "ggez",
+   "verdict": "bank-gap",
+   "why": "A real crates.io 2D game framework; in scope, bank is missing it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Restricts to popular web/app libraries; the scope covers any crate on crates.io, including -sys, tools and obscure ones. Would object to aws-lc-sys, libgit2-sys, zstd-sys, wasm-bindgen-macro-support, mdbook, userfaultfd-sys."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any crates.io package, leaning low-level; the scope is compatible and -sys crates fit."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Restricts to well-known foundational libraries and wonders about std; scope allows obscure and internal sub-crates. Would object to wasm-bindgen-macro-support, tree-sitter-sdml, zoneinfo-compiled, versionize-derive, mdbook."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of game-related or recognisable libraries; the scope spans all domains. Would object to mdbook, aws-lc-sys, libgit2-sys, tree-sitter-vim, zstd-sys."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "mdbook",
+   "objection": "A command-line documentation tool, not a library you depend on (web/app, CS student and gamer readings)."
+  },
+  {
+   "answer": "wasm-bindgen-macro-support",
+   "objection": "An internal helper sub-crate not meant for direct use (web dev and CS student readings)."
+  },
+  {
+   "answer": "aws-lc-sys",
+   "objection": "Raw FFI bindings to a C library, not a Rust library people would name (web dev and gamer readings)."
+  },
+  {
+   "answer": "zstd-sys",
+   "objection": "Low-level generated C bindings, not a library in its own right (web dev and gamer readings)."
+  },
+  {
+   "answer": "versionize-derive",
+   "objection": "An internal derive-macro sub-crate, not a standalone library (CS student reading)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt reads as 'a well-known library' but the bank includes -sys bindings, internal sub-crates, grammar packages and binary tools like mdbook, while real crates such as embedded-hal, cortex-m and ggez were rejected.",
+ "reword": "Name a Rust crate (any package on crates.io)",
+ "sourcing": "enumerable",
+ "sourcing_why": "crates.io is an authoritative registry that defines membership by package name, so every member can be looked up.",
+ "structure": "fine"
+}

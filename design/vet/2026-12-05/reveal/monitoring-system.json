@@ -1,0 +1,133 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Big Brother",
+     "why": "Old, obscure sysadmin tool, not a modern observability/APM tool."
+    },
+    {
+     "answer": "Big Sister",
+     "why": "Legacy network monitor clone, not DevOps observability."
+    },
+    {
+     "answer": "GKrellM",
+     "why": "Desktop widget for local PC stats, not server/app monitoring."
+    },
+    {
+     "answer": "Scrutiny",
+     "why": "Hard drive S.M.A.R.T. dashboard, hardware-focused."
+    },
+    {
+     "answer": "SmokePing",
+     "why": "Network latency grapher, not app/uptime monitoring."
+    },
+    {
+     "answer": "MRTG",
+     "why": "Ancient router traffic grapher, not modern DevOps tooling."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Sentry",
+     "why": "Application error tracking, not infrastructure/host monitoring."
+    },
+    {
+     "answer": "Honeycomb",
+     "why": "Application observability SaaS, not host/hardware monitoring."
+    },
+    {
+     "answer": "Scout APM",
+     "why": "Application performance monitoring, not infrastructure."
+    },
+    {
+     "answer": "Lightstep",
+     "why": "Distributed tracing SaaS, not system monitoring."
+    },
+    {
+     "answer": "Zipkin",
+     "why": "Tracing tool for microservices, not host/network monitoring."
+    },
+    {
+     "answer": "Kibana",
+     "why": "Log visualization UI, not a monitoring system itself."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Kibana",
+     "why": "Just a visualization front end, not a monitor of resources or processes."
+    },
+    {
+     "answer": "Grafana",
+     "why": "Dashboard visualizer, doesn't itself monitor anything."
+    },
+    {
+     "answer": "Graphite",
+     "why": "Time-series storage/graphing, not a monitor."
+    },
+    {
+     "answer": "Healthchecks.io",
+     "why": "Cron ping service, not a resource/process monitor."
+    },
+    {
+     "answer": "Honeycomb",
+     "why": "Commercial observability SaaS, not an OS-level monitoring concept."
+    },
+    {
+     "answer": "Cabot",
+     "why": "Obscure alerting wrapper, hardly a recognized monitoring system."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Prometheus",
+     "why": "Server metrics system, not a PC health/FPS monitor."
+    },
+    {
+     "answer": "Datadog",
+     "why": "Enterprise cloud monitoring, not for a gaming PC."
+    },
+    {
+     "answer": "Splunk",
+     "why": "Enterprise log analytics, not PC health monitoring."
+    },
+    {
+     "answer": "Dynatrace",
+     "why": "Enterprise APM, nothing to do with PC temps or FPS."
+    },
+    {
+     "answer": "New Relic",
+     "why": "Enterprise app monitoring, not a PC tool."
+    },
+    {
+     "answer": "Zipkin",
+     "why": "Distributed tracing for services, not PC monitoring."
+    },
+    {
+     "answer": "HP OpenView",
+     "why": "Legacy enterprise network management suite."
+    },
+    {
+     "answer": "IBM Tivoli Monitoring",
+     "why": "Enterprise server monitoring, not a PC tool."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

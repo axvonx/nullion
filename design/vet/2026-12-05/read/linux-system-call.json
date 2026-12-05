@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a Linux system call",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asked to name a syscall exposed by the Linux kernel, probably the common ones seen in strace output or file/network code, like open or read.",
+   "answers": [
+    "open",
+    "read",
+    "write",
+    "fork",
+    "close",
+    "socket"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asked for a kernel syscall as in the syscall table, widening to include low-level ones like mmap, ioctl and epoll.",
+   "answers": [
+    "mmap",
+    "ioctl",
+    "epoll_wait",
+    "clone",
+    "execve",
+    "futex"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asked for a classic POSIX/Unix system call from OS courses, narrowing to process and file ones.",
+   "answers": [
+    "fork",
+    "exec",
+    "wait",
+    "pipe",
+    "open",
+    "read"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure what a system call is exactly, guessing it means a Linux command or something the OS does, so they widen to shell commands and recall a few real syscall names.",
+   "answers": [
+    "sudo",
+    "ls",
+    "chmod",
+    "kill",
+    "mount",
+    "read"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a Linux shell command or utility (ls, grep, chmod), confusing 'system call' with a command",
+  "Name a glibc wrapper or C library function (printf, malloc, fopen) rather than a raw kernel syscall",
+  "Name a POSIX/Unix system call generally, not specific to Linux (fork, exec, pipe)",
+  "Name a Linux-specific syscall that is not in POSIX (epoll_wait, inotify_init, futex, io_uring_enter)",
+  "Name a syscall by its actual kernel name including variants (openat, clone3, execve) as shown in strace",
+  "Name a call to a system service, such as a D-Bus or systemd call or a library API"
+ ]
+}

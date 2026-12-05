@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "JPA",
+   "verdict": "bank-gap",
+   "why": "Java Persistence API is the standard object-persistence spec that Hibernate and EclipseLink implement, and people say it as the Java ORM. The scope covers frameworks named as the ORM design, and the bank already accepts the sibling spec Java Data Objects, so leaving JPA out is inconsistent."
+  },
+  {
+   "guess": "Rails",
+   "verdict": "fair",
+   "why": "Rails is a whole web framework, not an ORM. Its ORM, ActiveRecord, is accepted."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads it as a mapper library or framework in any language, which is the scope. Their reveal objections (Dapper, Ecto, Realm) are mild edge cases."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as an object-relational mapping tool and thinks first of the Java and Python ones. That is a common-case view and does not narrow the scope. Their reveal objections are mild."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the strictly relational textbook sense, so document-store ODMs and object databases fall outside it. They would object to Mongoose, Mongoid, MongoEngine, Morphia, PynamoDB, Realm, ObjectBox and Dapper."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Does not know the acronym and guesses at framework names. Their reveal complaints are about common-word names such as Room, Bun, Ent and Storm, which is obscurity or unfamiliarity rather than membership."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Mongoose",
+   "objection": "CS student: an ODM for MongoDB, which is not relational, so not an object-relational mapper."
+  },
+  {
+   "answer": "MongoEngine",
+   "objection": "CS student: maps to a document store, so an ODM and not relational."
+  },
+  {
+   "answer": "Realm",
+   "objection": "CS student, web developer and embedded engineer: a mobile object database, not a mapper onto a relational database."
+  },
+  {
+   "answer": "ObjectBox",
+   "objection": "CS student, web developer and embedded engineer: an embedded NoSQL object database, not a relational mapper."
+  },
+  {
+   "answer": "Dapper",
+   "objection": "CS student, web developer and embedded engineer: a thin micro-ORM with no identity map or unit of work, so not a real ORM."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The textbook reading of ORM means relational-only, so players feel that ODMs and object databases (Mongoose, Realm, ObjectBox) do not belong, and the spec-style answer JPA is turned away.",
+ "reword": "Name an ORM (a library or framework that maps database data to objects, relational or document)",
+ "sourcing": "curated",
+ "sourcing_why": "No authoritative registry of ORMs exists. The real, named members have to be assembled from many language ecosystems.",
+ "structure": "fine"
+}

@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "syslog",
+   "verdict": "scope-out",
+   "why": "Players reasonably treat syslog as a logging tool, but the scope excludes it as a protocol, daemon and API (syslog(3)) rather than a library."
+  },
+  {
+   "guess": "logstash",
+   "verdict": "scope-out",
+   "why": "It is a log collector and pipeline. Players who read the prompt as log tooling or management will feel cheated, but the scope excludes it."
+  },
+  {
+   "guess": "splunk",
+   "verdict": "scope-out",
+   "why": "It is a log analysis product, which the scope excludes. The gamer's wider 'any log tool' reading includes it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Wants an in-code app logging framework, which is the scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds a C/C++ and system-level sense (plus syslog-style tools). Would object to the app-level libraries in other languages: Monolog, Serilog, winston, Log::Log4perl, Semantic Logger, Horde_Log, PEAR Log, log4js."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Wants canonical logging frameworks, which sit inside the scope. Their reveal objections are about obscurity or genericness, not membership."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Widens the prompt to any log tool, including syslog, Logstash and Splunk, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Monolog",
+   "objection": "Systems engineer: a PHP web library, not a C/C++ or system-level logger."
+  },
+  {
+   "answer": "Serilog",
+   "objection": "Systems engineer: a .NET app framework, not system-level."
+  },
+  {
+   "answer": "winston",
+   "objection": "Systems engineer: a Node.js app logger, not system-level."
+  },
+  {
+   "answer": "Log::Log4perl",
+   "objection": "Systems engineer: a Perl scripting library, not C/C++ or system-level."
+  },
+  {
+   "answer": "Semantic Logger",
+   "objection": "Systems engineer: Ruby app logging, not system-level."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt invites log tooling (syslog, Logstash, Splunk) that the scope rejects, and a systems reader expects only C/C++ system loggers, so both groups are turned away or bothered.",
+ "reword": "Name a logging library (code a program uses to write its own log messages)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real, named libraries, but they must be assembled from many language ecosystems, with no single registry.",
+ "structure": "fine"
+}

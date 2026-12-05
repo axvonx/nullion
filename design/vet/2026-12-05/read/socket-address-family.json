@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a socket address family",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it means the address family constants passed to socket() in code, like AF_INET, and would type the common ones, possibly also IPv4/IPv6 in plain words.",
+   "answers": [
+    "AF_INET",
+    "AF_INET6",
+    "AF_UNIX",
+    "IPv4",
+    "IPv6",
+    "AF_UNSPEC"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as the AF_* domain constants of the BSD/POSIX/Linux sockets API, and would go beyond the common ones to Linux-specific families like netlink and packet.",
+   "answers": [
+    "AF_INET",
+    "AF_INET6",
+    "AF_UNIX",
+    "AF_NETLINK",
+    "AF_PACKET",
+    "AF_CAN"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They read it as the protocol/address families in the textbook sockets API, mainly IPv4, IPv6 and Unix domain, with some older families like AppleTalk or IPX from the textbook.",
+   "answers": [
+    "AF_INET",
+    "AF_INET6",
+    "AF_UNIX",
+    "AF_LOCAL",
+    "AF_UNSPEC",
+    "AF_APPLETALK"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They are unsure and take it to mean the kinds of network address, like IP versions, and would guess IPv4, IPv6 and possibly Bluetooth, or MAC address.",
+   "answers": [
+    "IPv4",
+    "IPv6",
+    "AF_INET",
+    "Bluetooth",
+    "Unix",
+    "MAC"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a socket address structure type (sockaddr_in, sockaddr_in6, sockaddr_un) rather than the AF_ constant",
+  "Name a socket type (SOCK_STREAM, SOCK_DGRAM, SOCK_RAW) mistaken for address family",
+  "Name a transport protocol used with sockets (TCP, UDP, SCTP)",
+  "Name an IP version or network-layer addressing scheme (IPv4, IPv6) in plain words",
+  "Name a PF_* protocol family constant (PF_INET, PF_UNIX) instead of AF_*",
+  "Name an address family in the Windows Winsock sense (AF_INET, AF_IRDA, AF_BTH)",
+  "Name a non-IP address family like Bluetooth (AF_BLUETOOTH), CAN, or VSOCK",
+  "Name a physical electrical socket or CPU socket type (e.g., LGA1700, AM5), a hardware-socket reading"
+ ]
+}

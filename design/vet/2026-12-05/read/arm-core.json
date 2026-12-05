@@ -1,0 +1,65 @@
+{
+ "prompt": "Name an ARM core",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a CPU core design from ARM, probably the Cortex line or something like Apple's M-series chips that people know run on ARM, widening to any ARM-based chip.",
+   "answers": [
+    "Cortex-A78",
+    "Cortex-A53",
+    "Apple M1",
+    "Cortex-M0",
+    "Snapdragon",
+    "Cortex-A72"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a specific ARM-designed processor core (Cortex-A, Cortex-R, Cortex-M, Neoverse, or classic ARMn cores), not an SoC or a vendor chip.",
+   "answers": [
+    "Cortex-M4",
+    "Cortex-A53",
+    "Cortex-M0",
+    "Cortex-A72",
+    "Neoverse N1",
+    "Cortex-R5"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an ARM processor core or architecture generation, narrowing to well-known textbook examples like ARM7 and Cortex-M, and widening to ARMv-numbered architectures.",
+   "answers": [
+    "ARM7",
+    "Cortex-M3",
+    "ARM9",
+    "ARM11",
+    "Cortex-A9",
+    "ARM1"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a chip or processor that uses ARM, widening 'core' to phone and device chips and Cortex cores, since they mostly know brand names rather than ARM's own core names.",
+   "answers": [
+    "Cortex-A78",
+    "Apple M1",
+    "Snapdragon 8 Gen 2",
+    "Cortex-X1",
+    "Raspberry Pi",
+    "Tegra X1"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Core as in a whole ARM-based SoC or chip family (Apple A-series/M-series, Snapdragon, Exynos, Tensor, Graviton)",
+  "Core as an ARM architecture version (ARMv7, ARMv8-A, ARMv9)",
+  "Core as a Cortex family or profile (Cortex-A, Cortex-R, Cortex-M)",
+  "Core as a GPU core from ARM (Mali, Immortalis)",
+  "Core as a big.LITTLE core role (big, LITTLE, prime)",
+  "Core as a historical ARM-branded core (ARM2, ARM6, ARM7TDMI, StrongARM, XScale)",
+  "Core as a server/infrastructure core (Neoverse N1, V1, Graviton)",
+  "Core as a third-party licensed ARM-compatible core design (Apple Firestorm, Qualcomm Kryo, Samsung Mongoose, Nvidia Carmel)",
+  "Core as a high-performance Cortex-X variant"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "serverless",
+   "verdict": "scope-out",
+   "why": "Serverless is a cloud deployment model, but the bank itself has 'serverless computing' as an answer; the matcher rejected the short form 'serverless', which is a bank-gap/alias issue. Players typing it feel cheated since the bank accepts it."
+  },
+  {
+   "guess": "pub/sub",
+   "verdict": "bank-gap",
+   "why": "Alias of publish–subscribe, which is in the bank; the matcher failed to normalise the abbreviation."
+  },
+  {
+   "guess": "microkernel",
+   "verdict": "bank-gap",
+   "why": "Bank has 'microkernel architecture'; the bare 'microkernel' is a common alias and in scope."
+  },
+  {
+   "guess": "pipeline",
+   "verdict": "bank-gap",
+   "why": "Unix pipeline is explicitly in scope as 'pipe and filter'; 'pipeline' is a common alias the matcher missed."
+  },
+  {
+   "guess": "broker",
+   "verdict": "bank-gap",
+   "why": "Broker pattern (POSA) is in scope; bank only has 'broker topology'. Bare 'broker' is a legitimate POSA pattern name."
+  },
+  {
+   "guess": "singleton",
+   "verdict": "scope-out",
+   "why": "A sensible reading (GoF patterns) includes it, but the scope excludes class-level design patterns."
+  },
+  {
+   "guess": "x86",
+   "verdict": "fair",
+   "why": "A CPU instruction set architecture, not a software architectural pattern."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Focus on app-structure patterns (MVC and relatives, microservices); sees system/data-layer patterns as outside."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as system-level layering and communication patterns, so UI presentation patterns feel off."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Textbook architectural patterns distinct from GoF, matching the scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes hardware architectures and GoF design patterns, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "shared-nothing architecture",
+   "objection": "Web/app developer: a distributed database/hardware partitioning topology, not an app-structure pattern."
+  },
+  {
+   "answer": "shared-disk architecture",
+   "objection": "Web/app developer: a database/hardware clustering topology, not an app-structure pattern."
+  },
+  {
+   "answer": "model–view–presenter",
+   "objection": "Systems engineer: a UI presentation pattern, not system-level layering or communication."
+  },
+  {
+   "answer": "model–view–viewmodel",
+   "objection": "Systems engineer: a UI pattern, not a system-level architecture."
+  },
+  {
+   "answer": "micro frontend",
+   "objection": "Systems engineer: web front-end organisation, not a system-level architecture."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Guesses that are in scope (pub/sub, microkernel, pipeline, broker, serverless) were turned away by the matcher, and the bare word 'architecture' invites hardware ISAs and GoF patterns, while app-focused and systems-focused players find parts of the bank outside their reading.",
+ "reword": "Name a software architectural pattern (e.g. a system-level style, not a code-level design pattern)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named across POSA, Fowler, cloud and distributed-systems references, but no single authoritative registry lists them; someone must assemble them from several catalogues.",
+ "structure": "fine"
+}

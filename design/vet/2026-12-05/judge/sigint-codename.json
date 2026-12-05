@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Dual_EC_DRBG",
+   "verdict": "fair",
+   "why": "It is a public NIST random-number standard, not a leaked NSA/GCHQ codename. It appears in the Bullrun documents, but the name itself was never a codename."
+  },
+  {
+   "guess": "Stuxnet",
+   "verdict": "fair",
+   "why": "Researchers named it, and it is malware rather than a codename from leaked documents. The prompt asks for a leaked codename, so rejecting it is defensible."
+  },
+  {
+   "guess": "Echelon",
+   "verdict": "bank-gap",
+   "why": "It is a long-running Five Eyes signals-intelligence program in which NSA took part, and its name became public through whistleblowers and reporting. That fits the joint-programs and other-leaks rules, so the bank should probably include it."
+  },
+  {
+   "guess": "Pegasus",
+   "verdict": "fair",
+   "why": "It is commercial spyware from NSO Group, an Israeli company, not an NSA or GCHQ program."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as Snowden-era mass-surveillance programs only. They would object to the Shadow Brokers exploits (EternalBlue, DoublePulsar, FUZZBUNCH), the ANT implants (COTTONMOUTH, IRATEMONK, RAGEMASTER, TOTECHASER) and Nitro Zeus."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes the hacking tools and implants as well as the surveillance programs, which is the same breadth as the scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as Snowden-document mass-surveillance and cryptanalysis programs only. They would object to EternalBlue, DoublePulsar, FUZZBUNCH, COTTONMOUTH, DROPOUTJEEP, Nitro Zeus, ThinThread and Trailblazer."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Treats famous leaked spy programs and exploits as one pool and does not separate NSA from GCHQ, which fits the scope."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "EternalBlue",
+   "objection": "The web developer and the CS student read the prompt as Snowden-era surveillance programs, and this is a Shadow Brokers exploit."
+  },
+  {
+   "answer": "COTTONMOUTH",
+   "objection": "The web developer and the CS student see an ANT catalog hardware implant, not a mass-surveillance program."
+  },
+  {
+   "answer": "DoublePulsar",
+   "objection": "The web developer and the CS student see a Shadow Brokers hacking implant, not a surveillance program."
+  },
+  {
+   "answer": "Nitro Zeus",
+   "objection": "The web developer and the CS student see a cyberattack contingency plan, not a surveillance or cryptanalysis program."
+  },
+  {
+   "answer": "ThinThread",
+   "objection": "The CS student sees a pre-Snowden program that did not come from the Snowden documents."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players who hear 'leaked NSA/GCHQ codename' as Snowden-era mass surveillance will object to the exploits, implants and cyberwar plans in the bank.",
+ "reword": "Name a leaked NSA or GCHQ codename (surveillance program, hacking tool or implant)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real and well documented in the Snowden, ANT and Shadow Brokers leaks, but there is no single registry. They have to be assembled from many sources and press lists.",
+ "structure": "fine"
+}

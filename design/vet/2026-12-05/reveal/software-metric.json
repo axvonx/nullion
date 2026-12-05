@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Weissman score",
+     "why": "That's a fictional compression metric from a TV show, not a real software engineering metric."
+    },
+    {
+     "answer": "domain-to-range ratio",
+     "why": "A niche testing concept, not a code quality, performance or delivery metric."
+    },
+    {
+     "answer": "LCSAJ",
+     "why": "A test coverage construct (linear code sequence and jump) that isn't a metric I'd think of."
+    },
+    {
+     "answer": "Weighted Micro Function Points",
+     "why": "An obscure proprietary sizing variant, not something I'd call a standard metric."
+    },
+    {
+     "answer": "DSQI",
+     "why": "Design structure quality index is an academic design metric, not an engineering metric in practice."
+    },
+    {
+     "answer": "information flow complexity",
+     "why": "Academic design-level measure, far from the delivery or quality metrics I use."
+    },
+    {
+     "answer": "specialization index",
+     "why": "Textbook OO design metric that I wouldn't consider a software metric in daily work."
+    },
+    {
+     "answer": "method hiding factor",
+     "why": "MOOD-suite OO metric, academic rather than practical."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "story points",
+     "why": "An agile estimation unit, not a measure of runtime behavior or code."
+    },
+    {
+     "answer": "burndown",
+     "why": "A sprint-tracking chart, not a runtime or code metric."
+    },
+    {
+     "answer": "velocity",
+     "why": "Agile team throughput measure, not about system runtime behavior."
+    },
+    {
+     "answer": "Weissman score",
+     "why": "Fictional compression score from a TV show, not a real software measure."
+    },
+    {
+     "answer": "deployment frequency",
+     "why": "A delivery process metric, not runtime behavior or code."
+    },
+    {
+     "answer": "lead time",
+     "why": "A process or delivery measure, not a property of the software system."
+    },
+    {
+     "answer": "DORA metrics",
+     "why": "A team delivery performance framework, not runtime or code measurement."
+    },
+    {
+     "answer": "use case points",
+     "why": "A requirements-based effort estimation technique, not a measure of the system itself."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Weissman score",
+     "why": "It's a fictional metric from Silicon Valley, not in any textbook."
+    },
+    {
+     "answer": "p99 latency",
+     "why": "A runtime operations statistic, not a formal complexity, size or cohesion metric."
+    },
+    {
+     "answer": "requests per second",
+     "why": "An operational performance figure, not a formal software engineering metric."
+    },
+    {
+     "answer": "Apdex",
+     "why": "A user satisfaction index from ops monitoring, not a textbook code or process metric."
+    },
+    {
+     "answer": "error rate",
+     "why": "A production monitoring number rather than a formal textbook metric."
+    },
+    {
+     "answer": "availability",
+     "why": "An operational reliability figure, not a formal code or process metric."
+    },
+    {
+     "answer": "deployment frequency",
+     "why": "A DevOps practice metric from industry, not from textbooks."
+    },
+    {
+     "answer": "burndown",
+     "why": "A chart in agile tooling, not a formal metric measure."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "cyclomatic complexity",
+     "why": "A code analysis measure, not a number of how well software runs."
+    },
+    {
+     "answer": "lines of code",
+     "why": "Counts code size, not how well the software performs."
+    },
+    {
+     "answer": "function points",
+     "why": "An abstract sizing measure for projects, not a performance stat."
+    },
+    {
+     "answer": "story points",
+     "why": "A planning estimate for dev teams, not about how software runs."
+    },
+    {
+     "answer": "Halstead volume",
+     "why": "A code-analysis formula, not a performance number."
+    },
+    {
+     "answer": "Maintainability Index",
+     "why": "A code-quality score that says nothing about how well the program runs."
+    },
+    {
+     "answer": "LCOM",
+     "why": "An object-oriented code cohesion measure, not a performance metric."
+    },
+    {
+     "answer": "cohesion among methods of class",
+     "why": "A code design measure, not about how software runs."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a font or typeface",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any font family or typeface name, likely ones used in web design or CSS, e.g. Google Fonts and system fonts, and also coding fonts.",
+   "answers": [
+    "Arial",
+    "Helvetica",
+    "Times New Roman",
+    "Roboto",
+    "Comic Sans",
+    "Fira Code"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Any typeface name, and they lean toward monospace or terminal and bitmap fonts since those are what they see in terminals, IDEs and embedded displays.",
+   "answers": [
+    "Courier",
+    "Monospace",
+    "DejaVu Sans Mono",
+    "Consolas",
+    "Terminus",
+    "Liberation Mono"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Any well-known typeface, probably the classic print and typography ones, plus the TeX and academic ones they have seen in papers.",
+   "answers": [
+    "Times New Roman",
+    "Computer Modern",
+    "Helvetica",
+    "Garamond",
+    "Courier New",
+    "Palatino"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Any font they know from Word, Windows, or game and mod UIs, and memes, so common and famous fonts.",
+   "answers": [
+    "Comic Sans",
+    "Arial",
+    "Times New Roman",
+    "Papyrus",
+    "Calibri",
+    "Impact"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only monospace or programming fonts (a coding font like a terminal or IDE font)",
+  "Only fonts bundled with an operating system (Windows, macOS, Linux)",
+  "Only web-safe or Google Fonts used in CSS",
+  "Only typeface families as opposed to specific styles, weights or file formats (e.g. Arial Bold or TrueType)",
+  "A font technology or format name (TrueType, OpenType, WOFF) rather than a typeface",
+  "Only fonts the player has seen in a computing context, excluding print-only typefaces like Garamond or Bodoni",
+  "Only classic type categories (serif, sans-serif, monospace), as generic family names"
+ ]
+}

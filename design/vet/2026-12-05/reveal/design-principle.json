@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Amdahl's law",
+     "why": "A performance law, not a code-design principle."
+    },
+    {
+     "answer": "Gustafson's law",
+     "why": "A parallel-speedup law, not a design principle."
+    },
+    {
+     "answer": "Brooks's law",
+     "why": "About project management and staffing, not code design."
+    },
+    {
+     "answer": "PACELC",
+     "why": "A distributed-systems theorem, not a clean-code principle."
+    },
+    {
+     "answer": "Waterbed theory",
+     "why": "An obscure complexity-conservation idea, not a design principle."
+    },
+    {
+     "answer": "Three-click rule",
+     "why": "A UX heuristic, not a code-design principle."
+    },
+    {
+     "answer": "Occam's razor",
+     "why": "A general philosophy rule, not specific to software design."
+    },
+    {
+     "answer": "Form follows function",
+     "why": "An architecture and industrial design slogan, not a software principle."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Three-click rule",
+     "why": "A web UX heuristic, not an engineering design rule."
+    },
+    {
+     "answer": "Form follows function",
+     "why": "A general design slogan, not a software engineering rule."
+    },
+    {
+     "answer": "Occam's razor",
+     "why": "A philosophical heuristic, not a software design principle."
+    },
+    {
+     "answer": "Tesler's law",
+     "why": "A UX observation about conserved complexity, not a design rule."
+    },
+    {
+     "answer": "Natural mapping",
+     "why": "A usability concept for physical controls, not software design."
+    },
+    {
+     "answer": "Separation of content and presentation",
+     "why": "A web-specific concern, not a general principle."
+    },
+    {
+     "answer": "Brooks's law",
+     "why": "A project management observation, not a design principle."
+    },
+    {
+     "answer": "Conway's law",
+     "why": "An observation about organizations, not a design rule."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Three-click rule",
+     "why": "A UX folk heuristic, not a formal textbook principle."
+    },
+    {
+     "answer": "Form follows function",
+     "why": "An architecture slogan, not a software engineering principle."
+    },
+    {
+     "answer": "Occam's razor",
+     "why": "A philosophical principle, not a software design principle."
+    },
+    {
+     "answer": "Worse is better",
+     "why": "An essay's design philosophy, not a formal principle."
+    },
+    {
+     "answer": "Brooks's law",
+     "why": "Project management, not a design principle."
+    },
+    {
+     "answer": "Amdahl's law",
+     "why": "A performance bound, not a design principle."
+    },
+    {
+     "answer": "Gustafson's law",
+     "why": "A performance scaling law, not a design principle."
+    },
+    {
+     "answer": "Mechanical sympathy",
+     "why": "An informal performance-engineering term, not a formal principle."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Liskov substitution principle",
+     "why": "A formal OOP concept, not a simple slogan."
+    },
+    {
+     "answer": "Dependency inversion principle",
+     "why": "Formal jargon, not a well-known slogan."
+    },
+    {
+     "answer": "Acyclic dependencies principle",
+     "why": "Formal package-design jargon, not a simple guideline."
+    },
+    {
+     "answer": "Command–query separation",
+     "why": "Technical OOP method-design jargon, not a general guideline."
+    },
+    {
+     "answer": "PACELC",
+     "why": "A database theorem, not a rule people follow when making software."
+    },
+    {
+     "answer": "Complete mediation",
+     "why": "A security-design term, not a simple slogan."
+    },
+    {
+     "answer": "Kerckhoffs's principle",
+     "why": "A cryptography principle, not a software-making guideline."
+    },
+    {
+     "answer": "Amdahl's law",
+     "why": "A math formula about speedup, not a rule people follow."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "AVX",
+   "verdict": "fair",
+   "why": "It is an instruction set extension, not a single instruction mnemonic; the prompt asks for 'an instruction' and the Accepts line asks for mnemonics."
+  },
+  {
+   "guess": "SSE",
+   "verdict": "fair",
+   "why": "It is an extension family name, not a mnemonic; 'an instruction' points to a single instruction, so rejecting it is defensible."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Any assembly mnemonic; the common ones are accepted."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Mnemonics including SIMD and system instructions, which the Accepts line covers."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds to basic integer, stack and control-flow mnemonics, so the exotic SIMD, AMX, SGX and system bank entries fall outside their course-level sense, though a rare mnemonic is still an instruction."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Partly reads it as extension names (SSE, AVX), a different category from single mnemonics."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "REP",
+   "objection": "All four readers object: it is a prefix that repeats another instruction, not an instruction itself."
+  },
+  {
+   "answer": "XACQUIRE",
+   "objection": "Developer, systems engineer and student object: it is a lock-elision hint prefix, not an instruction."
+  },
+  {
+   "answer": "EENTER",
+   "objection": "Developer, systems engineer and student object: it is an SGX leaf function selected via EAX, not a mnemonic."
+  },
+  {
+   "answer": "WAKEUP",
+   "objection": "Developer and student object: it is a GETSEC leaf function, not a mnemonic."
+  },
+  {
+   "answer": "VENDSCALESH",
+   "objection": "Systems engineer and student object: it is not a real mnemonic (VSCALEFSH is)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank contains prefixes (REP, XACQUIRE), SGX/GETSEC leaf functions (EENTER, WAKEUP) and non-mnemonic or family names (VENDSCALESH, VPBROADCAST), which several readers do not consider instructions, and extension names like SSE/AVX are turned away although a sensible reader offers them.",
+ "reword": "Name an x86 instruction mnemonic (e.g. MOV, not an extension name)",
+ "sourcing": "enumerable",
+ "sourcing_why": "Intel's SDM instruction set reference lists every mnemonic, so membership is defined by an authoritative document.",
+ "structure": "fine"
+}

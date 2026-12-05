@@ -1,0 +1,115 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Wilmer Valderrama",
+   "verdict": "fair",
+   "why": "An actor with no computing work."
+  },
+  {
+   "guess": "Nat Friedman",
+   "verdict": "fair",
+   "why": "Not Hispanic or Latino, so he is outside every reading."
+  },
+  {
+   "guess": "Jorge Cham",
+   "verdict": "fair",
+   "why": "Known as the PhD Comics cartoonist, not for computing work."
+  },
+  {
+   "guess": "Mario Molina",
+   "verdict": "fair",
+   "why": "A chemist, not a computing figure."
+  },
+  {
+   "guess": "Alberto Santos-Dumont",
+   "verdict": "fair",
+   "why": "An aviation pioneer, not computing."
+  },
+  {
+   "guess": "Leonardo Torres Quevedo",
+   "verdict": "scope-out",
+   "why": "A Spanish computing and automata pioneer. 'Hispanic' sensibly includes Spain, but the scope excludes him by name, so a textbook reader will feel cheated."
+  },
+  {
+   "guess": "Ramón Verea",
+   "verdict": "scope-out",
+   "why": "A Spanish-born inventor of an early calculator. A sensible 'Hispanic' reading includes him, but the scope's Spain exclusion rules him out."
+  },
+  {
+   "guess": "Evelyn Berezin",
+   "verdict": "fair",
+   "why": "A computing pioneer, but not Hispanic or Latino."
+  },
+  {
+   "guess": "Jorge Luis Borges",
+   "verdict": "fair",
+   "why": "A writer, not a computing figure."
+  },
+  {
+   "guess": "Carlos Slim",
+   "verdict": "fair",
+   "why": "A telecom and business magnate, not notable for computing work."
+  },
+  {
+   "guess": "Javier Soltero",
+   "verdict": "bank-gap",
+   "why": "A software executive and founder (Acompli, Outlook, Cortana), comparable to the bank's Rauch and Duarte. He is only valid if Wikipedia records him as Hispanic or Latino."
+  },
+  {
+   "guess": "Reggie Fils-Aimé",
+   "verdict": "fair",
+   "why": "A games executive of Haitian descent, not Hispanic or Latino."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as modern tech founders and engineers. Academics and theorists fall outside: Sadosky, Goles, Becher, Bertossi, Arenas, Geffner, Sontag, plus Ochoa."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as hardware and systems engineers. Objects to Duarte, Rauch, Bers, Hidalgo, Gershenson, Sadosky and von Ahn as non-systems."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as historic or academic CS figures, and counts Spain as Hispanic. Objects to Ochoa, Rauch, Duarte, Bers, Hidalgo, Mena Quintero and Linietsky."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Reads it as famous tech, games and business figures, which the scope excludes. Their reveal objections are mostly about obscurity, not membership."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Ellen Ochoa",
+   "objection": "An astronaut and engineer, not a computing figure (three readers)."
+  },
+  {
+   "answer": "Marina Umaschi Bers",
+   "objection": "An education and child-development researcher, not a CS or systems pioneer."
+  },
+  {
+   "answer": "César Hidalgo",
+   "objection": "A physicist and data and economics researcher, not a computing pioneer."
+  },
+  {
+   "answer": "Matías Duarte",
+   "objection": "A UI designer, not a systems engineer or an academic or textbook figure."
+  },
+  {
+   "answer": "Guillermo Rauch",
+   "objection": "A startup founder, not a foundational or historic computing figure."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Pioneer' and 'Hispanic' are ambiguous: players expect either historic or famous tech names and may include Spain, while the bank is mostly Latin American and US Latino academics plus a few founders and a NASA engineer.",
+ "reword": "Name a Latin American or US Latino computer scientist or engineer",
+ "sourcing": "open-ended",
+ "sourcing_why": "Membership depends on notability in computing and on Wikipedia's ethnic classification, with no registry defining the set.",
+ "structure": "fine"
+}

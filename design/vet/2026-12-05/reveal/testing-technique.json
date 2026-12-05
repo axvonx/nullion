@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "symbolic execution",
+     "why": "Program analysis research method, not an everyday testing practice."
+    },
+    {
+     "answer": "model checking",
+     "why": "Formal verification, not testing I'd do in an app."
+    },
+    {
+     "answer": "fault tree analysis",
+     "why": "Safety engineering analysis, not a software test."
+    },
+    {
+     "answer": "X-machine testing",
+     "why": "Obscure formal theory, not a practical testing type."
+    },
+    {
+     "answer": "change impact analysis",
+     "why": "Analysis of what a change affects, not a way of testing."
+    },
+    {
+     "answer": "ioco testing",
+     "why": "Academic formal conformance theory, not an everyday technique."
+    },
+    {
+     "answer": "augmented reality-based testing",
+     "why": "Niche; not a testing technique I'd recognize."
+    },
+    {
+     "answer": "think aloud protocol",
+     "why": "A UX research method, not software testing."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "A/B testing",
+     "why": "Product experiment on users, not verification of software correctness."
+    },
+    {
+     "answer": "think aloud protocol",
+     "why": "UX research method, not a verification approach."
+    },
+    {
+     "answer": "pseudolocalization",
+     "why": "An i18n preparation trick, not verification of low-level behavior."
+    },
+    {
+     "answer": "playtest",
+     "why": "Game design feedback, not software verification."
+    },
+    {
+     "answer": "change impact analysis",
+     "why": "Planning analysis, not a method of verifying software."
+    },
+    {
+     "answer": "specification by example",
+     "why": "Requirements collaboration practice, not a testing technique."
+    },
+    {
+     "answer": "self-testing code",
+     "why": "A vague design idea, not a distinct verification method."
+    },
+    {
+     "answer": "crowdsourced testing",
+     "why": "A staffing model, not a verification technique."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "A/B testing",
+     "why": "Marketing experiment, not in the software testing taxonomy."
+    },
+    {
+     "answer": "chaos engineering",
+     "why": "An operations practice, not a textbook testing technique."
+    },
+    {
+     "answer": "playtest",
+     "why": "Game industry term, not a textbook technique."
+    },
+    {
+     "answer": "think aloud protocol",
+     "why": "HCI research method, not a testing technique."
+    },
+    {
+     "answer": "change impact analysis",
+     "why": "Maintenance analysis, not a testing technique."
+    },
+    {
+     "answer": "fault tree analysis",
+     "why": "Safety analysis method, not a software testing technique."
+    },
+    {
+     "answer": "pseudolocalization",
+     "why": "Localization trick, not a classification of testing."
+    },
+    {
+     "answer": "test-driven development",
+     "why": "A development process, not a testing technique in the taxonomy."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "symbolic execution",
+     "why": "Sounds like abstract math, not how software gets tested."
+    },
+    {
+     "answer": "equivalence partitioning",
+     "why": "Formal jargon, not something I've seen in games or apps."
+    },
+    {
+     "answer": "model checking",
+     "why": "Formal verification theory, not playtesting or bug hunting."
+    },
+    {
+     "answer": "fault tree analysis",
+     "why": "Engineering analysis diagram, not game or app testing."
+    },
+    {
+     "answer": "X-machine testing",
+     "why": "Abstract theory, nothing I recognize as testing."
+    },
+    {
+     "answer": "change impact analysis",
+     "why": "A planning exercise, not testing."
+    },
+    {
+     "answer": "cause-effect graphing",
+     "why": "A diagramming method, not hands-on testing."
+    },
+    {
+     "answer": "classification tree method",
+     "why": "Abstract design method, not how apps get tested."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

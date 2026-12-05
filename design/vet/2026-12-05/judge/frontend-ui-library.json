@@ -1,0 +1,95 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Qt",
+   "verdict": "scope-out",
+   "why": "A desktop GUI toolkit is a sensible reading of 'front-end UI library', but the scope limits it to browser-side JavaScript."
+  },
+  {
+   "guess": "GTK",
+   "verdict": "scope-out",
+   "why": "Native desktop GUI toolkit; a sensible reading of the prompt, but the scope excludes it."
+  },
+  {
+   "guess": "LVGL",
+   "verdict": "scope-out",
+   "why": "Embedded GUI library; the prompt allows it under a wide reading, but the scope excludes native and embedded toolkits."
+  },
+  {
+   "guess": "wxWidgets",
+   "verdict": "scope-out",
+   "why": "Desktop GUI toolkit; a sensible reading of the prompt, but the scope excludes it."
+  },
+  {
+   "guess": "Dear ImGui",
+   "verdict": "scope-out",
+   "why": "Game and tool UI library; a plausible reading of the prompt, but the scope excludes it."
+  },
+  {
+   "guess": "Swing",
+   "verdict": "scope-out",
+   "why": "Java desktop GUI toolkit; a textbook UI library, but the scope excludes it."
+  },
+  {
+   "guess": "JavaFX",
+   "verdict": "scope-out",
+   "why": "Java desktop GUI toolkit; a textbook UI library, but the scope excludes it."
+  },
+  {
+   "guess": "Unity",
+   "verdict": "fair",
+   "why": "A game engine rather than a UI library; it is outside every sensible reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as view layers and component kits, so state stores and meta-frameworks fall outside. The scope also covers state, styling, and meta-frameworks. Objects to Redux, MobX, Zustand, Vuex, Pinia, Recoil, Gatsby, Remix."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "different",
+   "note": "Reads it as native, desktop, and embedded GUI widget toolkits, which the scope excludes entirely. Most of the web bank does not fit their reading."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "different",
+   "note": "Reads it as GUI toolkits across web and desktop, so Qt, Swing and JavaFX fit their reading but are out of scope. Objects to state and static-site entries."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as web tools that make sites look good, so behavior and state libraries fall outside. Objects to Redux, Zustand, Pinia, Recoil, htmx, Gatsby, Remix, Stimulus."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Redux",
+   "objection": "State container rather than a UI library (web developer, student, gamer)."
+  },
+  {
+   "answer": "Zustand",
+   "objection": "State store with no rendering or components (web developer, gamer)."
+  },
+  {
+   "answer": "Pinia",
+   "objection": "Vue state store, not a UI library (web developer, gamer)."
+  },
+  {
+   "answer": "Gatsby",
+   "objection": "Static site generator rather than a UI library (web developer, gamer)."
+  },
+  {
+   "answer": "Remix",
+   "objection": "Routing and server framework, not a UI library (web developer, gamer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Front-end UI library' invites native, desktop and embedded GUI toolkits, which are turned away, and the bank includes state stores and site generators that most readers do not count as UI libraries.",
+ "reword": "Name a JavaScript front-end framework or UI library for the web (e.g. a view, component, or styling library)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named libraries, but the bank was assembled from DefinitelyTyped listings and needs curation to separate UI libraries from other packages.",
+ "structure": "fine"
+}

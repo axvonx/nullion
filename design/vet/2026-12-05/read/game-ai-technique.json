@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a game AI technique",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asks for techniques used to make non-player characters behave intelligently in video games, which they think of mostly as pathfinding and generic AI/ML terms.",
+   "answers": [
+    "A*",
+    "pathfinding",
+    "behavior tree",
+    "state machine",
+    "minimax",
+    "neural network"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asks for algorithms that drive NPC decision-making and movement in games, with emphasis on cheap, deterministic, real-time methods.",
+   "answers": [
+    "A*",
+    "finite state machine",
+    "behavior tree",
+    "navmesh",
+    "flocking",
+    "dijkstra"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asks for classic AI algorithms applied to games, including both NPC behavior and game-playing search, and would lean toward textbook search and planning methods.",
+   "answers": [
+    "minimax",
+    "alpha-beta pruning",
+    "A*",
+    "monte carlo tree search",
+    "behavior tree",
+    "finite state machine"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for the ways game enemies and NPCs are made to act smart, which they know from game names, modding and YouTube explainers rather than from code.",
+   "answers": [
+    "pathfinding",
+    "behavior tree",
+    "state machine",
+    "A*",
+    "navmesh",
+    "machine learning"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Techniques for AI that plays games as an agent (AlphaGo, Deep Blue, reinforcement learning, MCTS, minimax) rather than NPC behavior",
+  "Techniques that make a game feel intelligent or adaptive, such as dynamic difficulty adjustment, rubber-banding, or director systems (Left 4 Dead)",
+  "Procedural content generation techniques (Perlin noise, wave function collapse) read as game AI",
+  "Specific named game AI systems or products (Deep Blue, AlphaGo, Stockfish, GOAP in F.E.A.R.) rather than generic techniques",
+  "Machine learning methods used in games broadly, such as reinforcement learning, deep Q-networks, neural nets, genetic algorithms",
+  "Techniques for AI-driven non-player dialogue or LLM-powered NPCs",
+  "Cheating or anti-cheat AI techniques, or AI used in game development tooling (upscaling like DLSS, animation)"
+ ]
+}

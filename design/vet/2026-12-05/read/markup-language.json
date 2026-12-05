@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a markup language",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asked for a language used to annotate or structure documents or data with tags, and they widen it to include data-serialization formats like XML and YAML as well as HTML.",
+   "answers": [
+    "HTML",
+    "XML",
+    "Markdown",
+    "YAML",
+    "JSON",
+    "XHTML"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asked for a tag-based document or data description language, and they lean toward config and schema formats like XML, while treating Markdown and LaTeX as the other typesetting-style options.",
+   "answers": [
+    "XML",
+    "HTML",
+    "YAML",
+    "Markdown",
+    "LaTeX",
+    "SGML"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asked for a formal markup language in the textbook sense, meaning a descendant of SGML that annotates text with tags, and they would include typesetting languages like LaTeX but not treat JSON as markup.",
+   "answers": [
+    "HTML",
+    "XML",
+    "SGML",
+    "XHTML",
+    "LaTeX",
+    "Markdown"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asked for a language used to format web pages or text, and they narrow it to the familiar names from websites, wikis, forums and README files.",
+   "answers": [
+    "HTML",
+    "Markdown",
+    "XML",
+    "BBCode",
+    "CSS",
+    "JSON"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only formal tag-based document markup languages such as HTML, XML, SGML and XHTML, excluding lightweight languages like Markdown and data formats like JSON and YAML",
+  "Wide: any language used for formatting, structure or configuration, including CSS, JSON, YAML, TOML and LaTeX",
+  "Lightweight markup only: Markdown, reStructuredText, AsciiDoc, Textile, wikitext, BBCode",
+  "Domain-specific XML-based markup languages such as SVG, MathML, KML, VoiceXML, XAML, RSS and Atom",
+  "Typesetting and document-preparation languages such as LaTeX, TeX, troff, RTF and PostScript",
+  "Literal 'Markup Language' as an acronym ending in ML, so any ML-named language such as HTML, XML, YAML or QML, or even functional languages like ML",
+  "UI-description languages such as XAML, QML, FXML and Android layout XML"
+ ]
+}

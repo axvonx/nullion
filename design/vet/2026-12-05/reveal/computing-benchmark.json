@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "MMLU",
+     "why": "LLM evaluation dataset, not a speed/performance test tool"
+    },
+    {
+     "answer": "Humanity's Last Exam",
+     "why": "AI knowledge exam, not a performance benchmark in my sense"
+    },
+    {
+     "answer": "POPLmark challenge",
+     "why": "Programming-language theory challenge, not a speed test"
+    },
+    {
+     "answer": "GLUE",
+     "why": "NLP task benchmark, not measuring speed"
+    },
+    {
+     "answer": "TruthfulQA",
+     "why": "Measures LLM truthfulness, not performance speed"
+    },
+    {
+     "answer": "Rugg/Feldman benchmarks",
+     "why": "Obscure historical, not something I'd call a tool"
+    },
+    {
+     "answer": "Server Efficiency Rating Tool",
+     "why": "Enterprise server energy rating, far from my sense"
+    },
+    {
+     "answer": "LFR benchmark",
+     "why": "Graph community-detection test generator, not a speed test"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "MMLU",
+     "why": "LLM quiz benchmark, not a system performance suite"
+    },
+    {
+     "answer": "Humanity's Last Exam",
+     "why": "AI knowledge test, not system performance"
+    },
+    {
+     "answer": "GLUE",
+     "why": "NLP language-understanding benchmark, not hardware/system"
+    },
+    {
+     "answer": "TruthfulQA",
+     "why": "LLM truthfulness evaluation, not system performance"
+    },
+    {
+     "answer": "POPLmark challenge",
+     "why": "PL theory mechanization challenge, not performance"
+    },
+    {
+     "answer": "Benchmark.js",
+     "why": "JS microbenchmark library, not an industry-standard suite"
+    },
+    {
+     "answer": "UserBenchmark",
+     "why": "Consumer site/app, not an industry-standard suite"
+    },
+    {
+     "answer": "HumanEval",
+     "why": "Code-generation LLM test, not system performance"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Geekbench AI",
+     "why": "Modern consumer app, not a classic textbook benchmark"
+    },
+    {
+     "answer": "AnTuTu",
+     "why": "Mobile consumer app, not in textbooks"
+    },
+    {
+     "answer": "Humanity's Last Exam",
+     "why": "Recent LLM exam, not a classic system benchmark"
+    },
+    {
+     "answer": "TruthfulQA",
+     "why": "LLM evaluation, not historic CPU/system performance"
+    },
+    {
+     "answer": "Locust",
+     "why": "Modern load-testing tool, not a classic named benchmark"
+    },
+    {
+     "answer": "ddosify",
+     "why": "Load-testing tool, not a textbook benchmark"
+    },
+    {
+     "answer": "IFEval",
+     "why": "LLM instruction-following test, not architecture benchmark"
+    },
+    {
+     "answer": "MMLU-Pro",
+     "why": "LLM test, not classic CPU/system benchmark"
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "MMLU",
+     "why": "AI quiz dataset, not a PC testing program with scores"
+    },
+    {
+     "answer": "GLUE",
+     "why": "NLP research benchmark, not something I run on my PC"
+    },
+    {
+     "answer": "TPC-H",
+     "why": "Database benchmark spec, not a PC/GPU test"
+    },
+    {
+     "answer": "LINPACK",
+     "why": "HPC math library benchmark, not a gaming tool"
+    },
+    {
+     "answer": "POPLmark challenge",
+     "why": "Academic PL challenge, not a program for PC scores"
+    },
+    {
+     "answer": "Humanity's Last Exam",
+     "why": "AI exam, not a PC benchmark"
+    },
+    {
+     "answer": "JMH",
+     "why": "Java microbenchmark harness, a dev library not a PC score tool"
+    },
+    {
+     "answer": "YCSB",
+     "why": "Database workload benchmark, not for my rig"
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

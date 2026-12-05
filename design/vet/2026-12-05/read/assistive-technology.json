@@ -1,0 +1,65 @@
+{
+ "prompt": "Name an assistive or accessibility technology",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name software or tools that help disabled users access content, so they think of screen readers and ARIA/WCAG things they test against, narrowing to web accessibility tech.",
+   "answers": [
+    "screen reader",
+    "NVDA",
+    "JAWS",
+    "VoiceOver",
+    "ARIA",
+    "text to speech"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a device or hardware/software aid for people with disabilities, widening to physical devices like hearing aids and input hardware as well as software.",
+   "answers": [
+    "screen reader",
+    "braille display",
+    "hearing aid",
+    "cochlear implant",
+    "eye tracking",
+    "switch access"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a technology that helps people with disabilities use computers, as in HCI and accessibility chapters, so they list the classic canonical examples.",
+   "answers": [
+    "screen reader",
+    "speech recognition",
+    "braille display",
+    "screen magnifier",
+    "text to speech",
+    "closed captions"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a gadget or feature that helps disabled people use devices or play games, thinking of things like the Xbox Adaptive Controller and phone accessibility settings.",
+   "answers": [
+    "xbox adaptive controller",
+    "subtitles",
+    "voice control",
+    "screen reader",
+    "colorblind mode",
+    "eye tracker"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Physical, non-computing assistive devices such as wheelchairs, canes, prosthetics, white canes, walkers",
+  "Medical or sensory devices such as hearing aids, cochlear implants, glasses",
+  "Specific named products or brands, such as JAWS, NVDA, VoiceOver, TalkBack, Dragon NaturallySpeaking",
+  "Standards, guidelines and APIs such as WCAG, ARIA, Section 508, MSAA/UI Automation",
+  "Operating-system accessibility features such as high contrast mode, sticky keys, magnifier, narrator",
+  "Input methods and alternatives such as sip-and-puff, switch devices, head tracking, on-screen keyboard, mouth stick",
+  "Communication aids such as AAC devices, sign language translation, closed captioning, text relay",
+  "Cognitive or learning aids such as dyslexia fonts, reading rulers, text prediction, reminders",
+  "Broader meaning of accessibility technology that includes any tech making things easier to use, such as voice assistants, autocorrect, or dark mode"
+ ]
+}

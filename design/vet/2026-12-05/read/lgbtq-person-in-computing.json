@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an LGBTQ+ person in computing",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a well-known publicly LGBTQ+ person who is famous in tech or computing, probably a founder, executive, or open source figure.",
+   "answers": [
+    "Tim Cook",
+    "Alan Turing",
+    "Peter Thiel",
+    "Lynn Conway",
+    "Chelsea Manning",
+    "Audrey Tang"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a historically or technically significant LGBTQ+ figure in computing, leaning toward pioneers and engineers rather than corporate executives.",
+   "answers": [
+    "Alan Turing",
+    "Lynn Conway",
+    "Tim Cook",
+    "Sophie Wilson",
+    "Audrey Tang",
+    "Christopher Strachey"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an LGBTQ+ person with a place in computer science history, so the first thing that comes to mind is the famous codebreaker and theorist.",
+   "answers": [
+    "Alan Turing",
+    "Lynn Conway",
+    "Sophie Wilson",
+    "Tim Cook",
+    "Audrey Tang",
+    "Peter Thiel"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any well-known LGBTQ+ person connected to tech, including CEOs, game industry people, and public figures, not necessarily programmers.",
+   "answers": [
+    "Tim Cook",
+    "Alan Turing",
+    "Chelsea Manning",
+    "Peter Thiel",
+    "Anita Sarkeesian",
+    "Wendy Carlos"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only living people, so historical figures like Turing would not count",
+  "Only transgender people in computing (the T of LGBTQ+)",
+  "Only executives and business leaders in the tech industry",
+  "Only engineers and programmers, excluding executives, activists and politicians",
+  "Only open source and internet community figures, such as Debian or Linux contributors",
+  "Only people in the video game industry",
+  "Any LGBTQ+ person who has used or been affected by computers, including activists and whistleblowers",
+  "Only people who were persecuted or outed because of their identity, as in the Turing story"
+ ]
+}

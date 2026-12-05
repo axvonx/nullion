@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "/dev/sda",
+     "why": "Real disk node, not a pseudo-device like null/zero."
+    },
+    {
+     "answer": "/dev/ttyS0",
+     "why": "Physical serial port hardware, not a pseudo-device."
+    },
+    {
+     "answer": "/dev/hda",
+     "why": "Legacy IDE disk, real hardware."
+    },
+    {
+     "answer": "/dev/sr0",
+     "why": "Optical drive hardware, not a pseudo-device."
+    },
+    {
+     "answer": "/dev/nvme0n1",
+     "why": "Physical NVMe storage, not a pseudo-device."
+    },
+    {
+     "answer": "/dev/video0",
+     "why": "Webcam hardware node, not a pseudo-device."
+    },
+    {
+     "answer": "/dev/lp0",
+     "why": "Parallel printer hardware, not a pseudo-device."
+    },
+    {
+     "answer": "/dev/fd0",
+     "why": "Floppy drive hardware, not a pseudo-device."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "/dev/mapper/control",
+     "why": "Device-mapper control interface, not a hardware node."
+    },
+    {
+     "answer": "/dev/btrfs-control",
+     "why": "Filesystem control interface, not hardware."
+    },
+    {
+     "answer": "/dev/vmmon",
+     "why": "Third-party VMware module node, not a standard kernel device."
+    },
+    {
+     "answer": "/dev/nvidiactl",
+     "why": "Proprietary driver control node, not a standard kernel device."
+    },
+    {
+     "answer": "/dev/3dfx",
+     "why": "Obsolete vendor-specific node, not a standard device."
+    },
+    {
+     "answer": "/dev/scanners/cuecat",
+     "why": "Obscure non-standard entry, not a standard kernel device."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "/dev/vmmon",
+     "why": "Proprietary VMware module node, not a classic Unix device."
+    },
+    {
+     "answer": "/dev/nvidiactl",
+     "why": "Proprietary driver node, not a textbook device."
+    },
+    {
+     "answer": "/dev/zkshim",
+     "why": "Third-party/obscure out-of-tree node, not a classic Unix device."
+    },
+    {
+     "answer": "/dev/3dfx",
+     "why": "Vendor-specific legacy graphics node, not classic."
+    },
+    {
+     "answer": "/dev/scanners/cuecat",
+     "why": "Obscure non-standard entry, not classic."
+    },
+    {
+     "answer": "/dev/kchuid",
+     "why": "Out-of-tree obscure node, not textbook."
+    },
+    {
+     "answer": "/dev/btrfs-control",
+     "why": "Filesystem control node, not a classic device."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "/dev/null",
+     "why": "Abstract pseudo-device, not a drive or peripheral."
+    },
+    {
+     "answer": "/dev/zero",
+     "why": "Pseudo-device, not storage or peripheral."
+    },
+    {
+     "answer": "/dev/full",
+     "why": "Pseudo-device, not storage or peripheral."
+    },
+    {
+     "answer": "/dev/random",
+     "why": "Software random source, not hardware."
+    },
+    {
+     "answer": "/dev/urandom",
+     "why": "Software random source, not hardware."
+    },
+    {
+     "answer": "/dev/loop0",
+     "why": "Virtual loop device, not a physical drive."
+    },
+    {
+     "answer": "/dev/mem",
+     "why": "Memory access node, not a storage device or peripheral."
+    },
+    {
+     "answer": "/dev/ptmx",
+     "why": "Pseudo-terminal multiplexer, abstract, not a peripheral."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

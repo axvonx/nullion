@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a color space",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a color model or color format used for specifying colors on screens, like in CSS, design tools, or image handling, and the answer would be a short acronym.",
+   "answers": [
+    "RGB",
+    "HSL",
+    "HSV",
+    "CMYK",
+    "sRGB",
+    "hex"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a color encoding or pixel format used in displays, video, or image pipelines, with a lean toward how it is represented in hardware.",
+   "answers": [
+    "RGB",
+    "YUV",
+    "YCbCr",
+    "RGB565",
+    "CMYK",
+    "sRGB"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a formal color space or model from graphics and imaging theory, including the perceptual and device-independent ones.",
+   "answers": [
+    "RGB",
+    "CMYK",
+    "HSV",
+    "CIELAB",
+    "CIE XYZ",
+    "YCbCr"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a color setting or gamut they see in monitor specs, display menus, and photo or video editing, and they would think of the named standards rather than the models.",
+   "answers": [
+    "sRGB",
+    "RGB",
+    "Adobe RGB",
+    "DCI-P3",
+    "Rec. 2020",
+    "CMYK"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Color space as a gamut or standard (sRGB, Adobe RGB, DCI-P3, Rec. 709, Rec. 2020) versus a color model (RGB, CMYK, HSV)",
+  "Perceptual or device-independent spaces only (CIELAB, CIE XYZ, CIELUV, Oklab)",
+  "Video and broadcast color encodings (YUV, YCbCr, YIQ, Rec. 601, Rec. 709)",
+  "Pixel formats or bit-depth layouts (RGB565, RGBA8888, indexed/palette, grayscale)",
+  "Print and ink color systems (CMYK, Pantone, spot colors)",
+  "Named color systems and palettes (Pantone, RAL, Munsell, NCS, web-safe colors)",
+  "Color formats in CSS or web syntax (hex, rgb(), hsl(), hwb(), lab(), oklch())",
+  "HDR and wide-gamut transfer functions or formats (PQ, HLG, Dolby Vision)",
+  "Specific color-management or camera/film spaces (ProPhoto RGB, ACES, LogC, S-Log)",
+  "Literal color naming, as in naming a color such as red or blue (a misreading of space)"
+ ]
+}

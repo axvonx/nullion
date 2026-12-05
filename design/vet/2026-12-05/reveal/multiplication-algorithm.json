@@ -1,0 +1,124 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Barrett reduction",
+     "why": "It's a modular reduction technique, not a multiplication algorithm."
+    },
+    {
+     "answer": "Montgomery reduction",
+     "why": "It's a reduction step, not a multiplication algorithm itself."
+    },
+    {
+     "answer": "Chinese finger multiplication",
+     "why": "A finger-counting trick, not a named algorithm for big integers."
+    },
+    {
+     "answer": "Napier's bones",
+     "why": "A physical calculating device, not an algorithm."
+    },
+    {
+     "answer": "Genaille–Lucas rulers",
+     "why": "A physical calculating aid, not an algorithm."
+    },
+    {
+     "answer": "Pezaris array multiplier",
+     "why": "A hardware circuit, not a software algorithm."
+    },
+    {
+     "answer": "4:2 compressor tree multiplier",
+     "why": "A hardware circuit design, not an algorithm."
+    },
+    {
+     "answer": "Massey–Omura multiplier",
+     "why": "A finite-field hardware multiplier, not number multiplication."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Harvey-van der Hoeven algorithm",
+     "why": "A purely theoretical galactic algorithm, not used for hardware or fixed-width multipliers."
+    },
+    {
+     "answer": "Schönhage–Strassen algorithm",
+     "why": "A big-integer software algorithm, not a binary multiplier method."
+    },
+    {
+     "answer": "Fürer's algorithm",
+     "why": "A theoretical asymptotic algorithm, not a hardware method."
+    },
+    {
+     "answer": "Napier's bones",
+     "why": "A manual decimal calculating device, not binary multiplication."
+    },
+    {
+     "answer": "FOIL method",
+     "why": "A pencil-and-paper algebra mnemonic for binomials, not a binary multiplication method."
+    },
+    {
+     "answer": "Chinese finger multiplication",
+     "why": "A manual finger-counting method, not binary hardware or software."
+    },
+    {
+     "answer": "Genaille–Lucas rulers",
+     "why": "A manual decimal calculating aid, not binary multiplication."
+    },
+    {
+     "answer": "Winograd's inner-product trick",
+     "why": "It's an algebraic trick for matrix or inner products, not a binary integer multiplier."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Barrett reduction",
+     "why": "A modular reduction method, not a multiplication algorithm."
+    },
+    {
+     "answer": "Montgomery reduction",
+     "why": "A reduction method, not a multiplication algorithm."
+    },
+    {
+     "answer": "FOIL method",
+     "why": "An algebra mnemonic for binomials, not an algorithm with a complexity analysis."
+    },
+    {
+     "answer": "Napier's bones",
+     "why": "A physical device, not an algorithm in the algorithms-course sense."
+    },
+    {
+     "answer": "Chinese finger multiplication",
+     "why": "A finger-counting trick with no asymptotic analysis."
+    },
+    {
+     "answer": "Genaille–Lucas rulers",
+     "why": "A physical device, not an algorithm."
+    },
+    {
+     "answer": "Mastrovito multiplier",
+     "why": "A GF(2^m) hardware multiplier, not an integer or matrix algorithm."
+    },
+    {
+     "answer": "Pezaris array multiplier",
+     "why": "A hardware circuit, not an algorithm studied for asymptotic complexity."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

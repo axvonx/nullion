@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reaches for the famous signals; the scope covers all of them, and the AIX/Solaris objections are only about obscurity or platform."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as any signal from signal(7). The scope is wider (all Unix-likes), but this is a fair subset and the objections are platform-based."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as the POSIX standard list only; objects to SIGSTKFLT, SIGWINCH, SIGPWR, SIGINFO, SIGTHR, SIGJVM1, SIGDANGER, SIGSOUND and the other vendor-specific names."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as command-line kill signals; objects to SIGSTKFLT, SIGWINCH, SIGCHLD, SIGJVM1, SIGSOUND, SIGLWP, SIGRTMIN, SIGDANGER, which are not kill signals."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "SIGDANGER",
+   "objection": "POSIX reader: an AIX-only low-memory signal, not on the POSIX list."
+  },
+  {
+   "answer": "SIGJVM1",
+   "objection": "POSIX reader: a Solaris vendor-reserved signal, not POSIX."
+  },
+  {
+   "answer": "SIGSOUND",
+   "objection": "POSIX reader: an AIX-specific signal, not POSIX."
+  },
+  {
+   "answer": "SIGWINCH",
+   "objection": "POSIX reader: a BSD/Linux terminal-resize signal, not in POSIX (and not a kill signal for the gamer)."
+  },
+  {
+   "answer": "SIGSTKFLT",
+   "objection": "POSIX reader: a Linux-specific, effectively unused signal, not POSIX."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank spans every Unix-like system and many vendor-specific names, but the bare prompt reads as POSIX or Linux kill signals, so a strong reveal bothers the CS reader and several AIX/Solaris names draw membership objections.",
+ "reword": "Name a Unix signal (any Unix-like system, POSIX or vendor-specific)",
+ "sourcing": "curated",
+ "sourcing_why": "Real, named signals, but they are scattered across the headers and man pages of Linux, BSD, Solaris and AIX, with no single authoritative registry.",
+ "structure": "fine"
+}

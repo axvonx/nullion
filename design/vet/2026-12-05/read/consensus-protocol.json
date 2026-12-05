@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a consensus protocol",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asks for a distributed-systems consensus algorithm like those behind databases and clusters, and they would likely narrow to the famous ones (Raft, Paxos) and perhaps widen to blockchain mechanisms like proof of work.",
+   "answers": [
+    "Raft",
+    "Paxos",
+    "Proof of Work",
+    "Proof of Stake",
+    "Zab",
+    "PBFT"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asks for an agreement protocol among nodes in a distributed or fault-tolerant system, and they would narrow to crash-fault and Byzantine-fault-tolerant algorithms, possibly also thinking of bus arbitration or two-phase commit.",
+   "answers": [
+    "Paxos",
+    "Raft",
+    "PBFT",
+    "Viewstamped Replication",
+    "2PC",
+    "Zab"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asks for a classic distributed-computing algorithm that solves the consensus problem, so they would answer with textbook algorithms (Paxos, Raft, Byzantine agreement) and may widen to commit protocols.",
+   "answers": [
+    "Paxos",
+    "Raft",
+    "PBFT",
+    "Two-phase commit",
+    "Multi-Paxos",
+    "Byzantine Generals"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Thinks mainly of cryptocurrency and blockchain, where nodes agree on the ledger, so they would narrow to mining and staking mechanisms and would not know the database-oriented protocols well.",
+   "answers": [
+    "Proof of Work",
+    "Proof of Stake",
+    "Bitcoin",
+    "Raft",
+    "Delegated Proof of Stake",
+    "Proof of Authority"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Blockchain consensus mechanisms only (proof of work, proof of stake, delegated PoS, proof of authority)",
+  "Classical crash-fault-tolerant replication protocols only (Paxos, Raft, Zab, Viewstamped Replication)",
+  "Byzantine fault tolerant protocols only (PBFT, Tendermint, HotStuff)",
+  "Specific named blockchain consensus protocols or implementations (Nakamoto consensus, Tendermint, Ouroboros, Avalanche, Casper)",
+  "Atomic commit protocols such as two-phase and three-phase commit counted as consensus",
+  "Gossip or epidemic protocols and leaderless or eventual-consistency methods (Gossip, CRDTs, Paxos variants like EPaxos)",
+  "Network or hardware agreement mechanisms such as spanning tree election, bus arbitration, or clock synchronization (NTP, PTP) treated as consensus",
+  "Social or political consensus procedures, such as IETF 'rough consensus' or Apache voting, read as a protocol of human agreement"
+ ]
+}

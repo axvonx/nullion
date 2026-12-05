@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a file-sharing network or program",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any well-known peer-to-peer or file transfer/sharing service or client, mostly consumer ones like torrent clients, with cloud storage sharing like Dropbox as a possible wider reading.",
+   "answers": [
+    "BitTorrent",
+    "Dropbox",
+    "Google Drive",
+    "uTorrent",
+    "WeTransfer",
+    "Napster"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a protocol, network or program for moving or sharing files, so FTP-style protocols and P2P networks both count, not just consumer apps.",
+   "answers": [
+    "BitTorrent",
+    "FTP",
+    "Samba",
+    "NFS",
+    "SCP",
+    "rsync"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a peer-to-peer file-sharing network or system as discussed in networking courses, with classic examples first and protocols as a wider fallback.",
+   "answers": [
+    "Napster",
+    "BitTorrent",
+    "Gnutella",
+    "Kazaa",
+    "eDonkey",
+    "FTP"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a P2P or piracy-style download program or a popular file-sharing site/app they have used or heard of, widening to cloud sharing and transfer tools.",
+   "answers": [
+    "BitTorrent",
+    "uTorrent",
+    "LimeWire",
+    "Napster",
+    "Mega",
+    "Dropbox"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only classic peer-to-peer networks or clients (Napster, Gnutella, Kazaa, eDonkey), excluding cloud storage and protocols",
+  "Only BitTorrent clients (qBittorrent, Transmission, Deluge, uTorrent, Vuze)",
+  "File-transfer protocols and tools (FTP, SFTP, SCP, rsync, HTTP) count as file sharing",
+  "Cloud storage and sync services (Dropbox, Google Drive, OneDrive, iCloud, Mega) count as file sharing",
+  "Local network or OS file-sharing services (SMB/Samba, NFS, AFP, AirDrop, Windows file sharing, Nearby Share)",
+  "One-off transfer or send services (WeTransfer, Send Anywhere, Snapdrop, Magic Wormhole, Firefox Send)",
+  "Illicit piracy-oriented sites and tools (The Pirate Bay, Usenet, DC++, Soulseek, 1fichier, Rapidgator)",
+  "Messaging or collaboration apps with file sharing features (Slack, Discord, Teams, WhatsApp)",
+  "Decentralized or distributed storage networks (IPFS, Freenet, Tor onion sharing, Syncthing, Resilio Sync)",
+  "Source code or version-control hosting treated as sharing (GitHub, GitLab)",
+  "Current/active services only versus historical ones including defunct (Napster, LimeWire, Kazaa, Megaupload)"
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "afs_syscall",
+     "why": "Unimplemented placeholder slot, not a syscall anyone calls."
+    },
+    {
+     "answer": "tuxcall",
+     "why": "Reserved stub that does nothing, so it doesn't feel like a real syscall."
+    },
+    {
+     "answer": "gtty",
+     "why": "Ancient reserved slot, not something seen in strace or real code."
+    },
+    {
+     "answer": "getdtablesize",
+     "why": "A libc function, not a kernel syscall."
+    },
+    {
+     "answer": "seteuid",
+     "why": "A libc wrapper around setresuid, not its own syscall."
+    },
+    {
+     "answer": "arc_usr_cmpxchg",
+     "why": "Architecture-specific ARC call, not a Linux syscall in my sense."
+    },
+    {
+     "answer": "s390_sthyi",
+     "why": "Mainframe-only call, not a general Linux syscall."
+    },
+    {
+     "answer": "fchown32",
+     "why": "A legacy 32-bit variant of fchown, which feels like a duplicate rather than a distinct syscall."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "afs_syscall",
+     "why": "Unimplemented stub that returns ENOSYS, not a real syscall."
+    },
+    {
+     "answer": "tuxcall",
+     "why": "Reserved slot with no implementation."
+    },
+    {
+     "answer": "break",
+     "why": "Reserved legacy slot that was never implemented."
+    },
+    {
+     "answer": "gtty",
+     "why": "Reserved legacy slot that was never implemented."
+    },
+    {
+     "answer": "prof",
+     "why": "Reserved legacy slot that was never implemented."
+    },
+    {
+     "answer": "phys",
+     "why": "Reserved legacy slot that was never implemented."
+    },
+    {
+     "answer": "getdtablesize",
+     "why": "A libc function, not in the syscall table."
+    },
+    {
+     "answer": "seteuid",
+     "why": "A glibc wrapper, not a kernel entry point."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "bpf",
+     "why": "Linux-specific and not a classic POSIX or Unix process or file call."
+    },
+    {
+     "answer": "perf_event_open",
+     "why": "Linux-specific tracing call, not in OS course material."
+    },
+    {
+     "answer": "landlock_create_ruleset",
+     "why": "A modern Linux security API, not a classic Unix call."
+    },
+    {
+     "answer": "keyctl",
+     "why": "Linux keyring management, not a classic POSIX call."
+    },
+    {
+     "answer": "kcmp",
+     "why": "A Linux-specific process comparison call, not POSIX."
+    },
+    {
+     "answer": "spu_create",
+     "why": "A Cell processor call, not a textbook Unix syscall."
+    },
+    {
+     "answer": "rtas",
+     "why": "PowerPC firmware interface, not a Unix process or file call."
+    },
+    {
+     "answer": "getdtablesize",
+     "why": "A BSD library function, not a syscall."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "clock_gettime64",
+     "why": "Looks like a technical duplicate of clock_gettime, so it's odd that it counts separately."
+    },
+    {
+     "answer": "fchown32",
+     "why": "A numbered variant of fchown, so it looks like a duplicate rather than a different thing."
+    },
+    {
+     "answer": "tuxcall",
+     "why": "Doesn't sound like a real command or OS action."
+    },
+    {
+     "answer": "afs_syscall",
+     "why": "Doesn't sound like a real command or OS action."
+    },
+    {
+     "answer": "arc_usr_cmpxchg",
+     "why": "Cryptic chip-specific name that doesn't look like a Linux thing at all."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

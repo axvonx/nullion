@@ -1,0 +1,100 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "DynamoDB",
+   "verdict": "scope-out",
+   "why": "A web developer sensibly reads this as the Dynamo lineage, but DynamoDB is a managed service rather than the Dynamo design, so it is not matched."
+  },
+  {
+   "guess": "Cassandra",
+   "verdict": "bank-gap",
+   "why": "The scope accepts Cassandra's token ring, and the bank has 'Cassandra token ring' but does not alias the bare system name."
+  },
+  {
+   "guess": "Redis Cluster",
+   "verdict": "scope-out",
+   "why": "Hash-slot partitioning is a sensible reading, but the scope excludes Redis-style stores unless they are named as a DHT."
+  },
+  {
+   "guess": "Memcached",
+   "verdict": "fair",
+   "why": "It has no built-in key placement. Distribution is done client-side, so it is not a DHT."
+  },
+  {
+   "guess": "BitTorrent",
+   "verdict": "fair",
+   "why": "It is the file-sharing protocol and app, not the DHT. The DHT answer is 'Mainline DHT'."
+  },
+  {
+   "guess": "uTorrent",
+   "verdict": "fair",
+   "why": "It is a client application, not a DHT design."
+  },
+  {
+   "guess": "IPFS",
+   "verdict": "scope-out",
+   "why": "A hobbyist would plausibly type it, but the scope accepts only 'IPFS DHT' or 'IPFS Kademlia DHT', not the whole project."
+  },
+  {
+   "guess": "eMule",
+   "verdict": "scope-out",
+   "why": "It is an application that uses the Kad DHT. A player who reads the prompt as 'something using a DHT' would feel cheated, though the scope wants the DHT itself."
+  },
+  {
+   "guess": "Bitcoin",
+   "verdict": "fair",
+   "why": "It is a blockchain, not a DHT, and falls outside every sensible reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Wants DHT-style distributed databases such as Dynamo and Cassandra. The scope includes some of these, but the reader expects systems, not algorithms."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds a P2P/overlay-only sense. Would object to Dynamo, Riak, Voldemort, Cassandra token ring, Maglev hashing, jump consistent hashing and Murmur3Partitioner as datacenter or hashing items."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds an academic-protocol sense. Would object to Dynamo, Riak, Voldemort, Ketama hashing, Maglev hashing, Murmur3Partitioner and Ethereum discv5 as product or practical items."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as 'a P2P app or thing that uses a DHT', such as BitTorrent, IPFS or eMule, rather than a protocol or design."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "consistent hashing",
+   "objection": "A web developer, an engineer and a hobbyist each call it an abstract technique, not a DHT, system or protocol."
+  },
+  {
+   "answer": "Maglev hashing",
+   "objection": "Systems, student and hobbyist readers call it a load-balancer hashing method, not a DHT."
+  },
+  {
+   "answer": "Dynamo",
+   "objection": "A systems or textbook reader calls it a datacenter production key-value store, not a P2P overlay or academic protocol."
+  },
+  {
+   "answer": "Murmur3Partitioner",
+   "objection": "Readers of all kinds call it a Cassandra hash-partitioner config component, not a DHT."
+  },
+  {
+   "answer": "Riak",
+   "objection": "A systems, textbook or hobbyist reader calls it a database product, not a P2P DHT."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split between a P2P-protocol sense, a distributed-database sense and a 'P2P app using a DHT' sense. The bank mixes all three, so several guesses are rejected and several bank items surprise readers.",
+ "reword": "Name a DHT protocol or design (e.g. a peer-to-peer lookup overlay or a consistent-hashing scheme)",
+ "sourcing": "curated",
+ "sourcing_why": "DHT designs are real and named, but no single registry lists them. The bank was assembled from papers, projects and databases, and the broad scope leaves borderline calls.",
+ "structure": "fine"
+}

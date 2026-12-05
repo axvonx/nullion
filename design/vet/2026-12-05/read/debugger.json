@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a debugger",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a software debugging tool, most likely a browser DevTools or IDE debugger, widened to any well-known debugger.",
+   "answers": [
+    "chrome devtools",
+    "gdb",
+    "pdb",
+    "visual studio debugger",
+    "xcode debugger",
+    "firefox developer tools"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a low-level or native debugger, including hardware debug probes and JTAG tools, not just software-only ones.",
+   "answers": [
+    "gdb",
+    "lldb",
+    "windbg",
+    "jtag",
+    "openocd",
+    "valgrind"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic, well-known program debugger from courses and textbooks, mostly command-line ones for C and similar languages.",
+   "answers": [
+    "gdb",
+    "lldb",
+    "pdb",
+    "jdb",
+    "valgrind",
+    "dbx"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a tool for inspecting or cracking software and game executables, narrowed to reverse-engineering debuggers like those used for modding and cheating, widened to anything called a debugger.",
+   "answers": [
+    "x64dbg",
+    "ollydbg",
+    "cheat engine",
+    "ida",
+    "ghidra",
+    "gdb"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A person who debugs, i.e. a programmer or engineer who fixes bugs (e.g. a famous developer).",
+  "A physical debugging aid or technique, such as rubber duck debugging or a logic analyzer.",
+  "Any debugging tool broadly, including profilers, loggers, and sanitizers (strace, Wireshark, AddressSanitizer).",
+  "Built-in language or IDE debuggers by name (VS Code debugger, PyCharm debugger, Chrome DevTools) rather than standalone programs.",
+  "Hardware debuggers or probes only (J-Link, ST-Link, JTAG adapter, Bus Pirate).",
+  "Kernel or low-level system debuggers only (kgdb, WinDbg, SoftICE).",
+  "Reverse-engineering disassemblers and debuggers (IDA, Ghidra, x64dbg, Radare2).",
+  "Historical debuggers (DDT, Turbo Debugger, DEBUG.COM, SoftICE)."
+ ]
+}

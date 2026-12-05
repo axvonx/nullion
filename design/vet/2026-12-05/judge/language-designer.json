@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Ryan Dahl",
+   "verdict": "fair",
+   "why": "He wrote Node.js and Deno, which are runtimes, not a language. Even the web-dev reading is a stretch, and the scope names him as Out."
+  },
+  {
+   "guess": "Linus Torvalds",
+   "verdict": "fair",
+   "why": "He wrote the Linux kernel and Git, not a language. No sensible reading of 'language designer' includes him."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Wants a famous language creator. Their guesses all scored or were fairly rejected. Their reveal objections are mild and about HTML, groups and non-language figures."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans toward systems languages. Would object to Tim Berners-Lee, Stephen Wolfram, Seymour Papert, Jeremy Ashkenas, Hundred Rabbits and CODASYL as outside that lean."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as historically notable language creators, which sits inside the scope. Objects only to Terry A. Davis and Donald Knuth, plus the group entries."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Wants a name behind a popular language. Would object to Seymour Papert, Konrad Zuse, Herbert A. Simon, Tim Berners-Lee, Hundred Rabbits and CODASYL as outside 'popular language'."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Tim Berners-Lee",
+   "objection": "All four readings say he invented the web, not a programming language. HTML is markup, so it reads as a different thing from a programming language."
+  },
+  {
+   "answer": "CODASYL",
+   "objection": "All four readings say it is a committee, not a person. The prompt says 'a ... designer', which suggests an individual."
+  },
+  {
+   "answer": "Hundred Rabbits",
+   "objection": "All four readings say it is an art collective, not a person. It is an obscure, odd entry for 'designer'."
+  },
+  {
+   "answer": "Donald Knuth",
+   "objection": "Three readings know him for TAOCP, algorithms and TeX, not as a language designer."
+  },
+  {
+   "answer": "Edsger W. Dijkstra",
+   "objection": "The web developer reading knows him for algorithms and structured programming, not for creating a language."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt reads as 'a person who made a programming language', but the bank also holds committees, collectives and markup-language authors (CODASYL, Hundred Rabbits, Tim Berners-Lee), which all four player types object to at the reveal.",
+ "reword": "Name a computer language designer (a person or team)",
+ "sourcing": "curated",
+ "sourcing_why": "The designers are real and named, but someone has to assemble them from Wikipedia infoboxes, HOPL papers and language specs, and credit for co-design takes judgement.",
+ "structure": "fine"
+}

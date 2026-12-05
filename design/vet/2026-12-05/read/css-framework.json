@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a CSS framework",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a front-end CSS library or toolkit for styling web pages, such as utility-first or component frameworks, and I'd include Tailwind-style tools even though purists may argue.",
+   "answers": [
+    "Bootstrap",
+    "Tailwind",
+    "Bulma",
+    "Foundation",
+    "Materialize",
+    "Semantic UI"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a well-known web styling framework; this is outside my field, so I'd give the few big names I've heard of, mostly Bootstrap.",
+   "answers": [
+    "Bootstrap",
+    "Tailwind",
+    "Foundation",
+    "Bulma",
+    "Material UI",
+    "jQuery UI"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a framework built on CSS for web layout and styling, and I'd think of the classic grid/component frameworks like Bootstrap, with some awareness of newer ones.",
+   "answers": [
+    "Bootstrap",
+    "Tailwind CSS",
+    "Foundation",
+    "Bulma",
+    "Blueprint",
+    "Skeleton"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a well-known toolkit that web designers use for styling sites; I only know a couple of names, mostly Bootstrap, and I'm unsure what counts.",
+   "answers": [
+    "Bootstrap",
+    "Tailwind",
+    "Bulma",
+    "Foundation",
+    "Sass",
+    "Material"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a CSS preprocessor or superset language (Sass, Less, Stylus), counting them as frameworks",
+  "Name a component or UI library built on CSS such as Material UI, Ant Design, Chakra UI, or Semantic UI",
+  "Name a CSS-in-JS library (styled-components, Emotion) as a framework",
+  "Name a design system (Material Design, Carbon, Fluent, Primer) rather than a framework",
+  "Name a JS or full-stack web framework that works with CSS (React, Angular, Vue) as a broader reading",
+  "Name a CSS methodology or architecture (BEM, OOCSS, SMACSS) as a framework",
+  "Name a classless or minimal CSS framework (Pico, Water.css, Milligram, Skeleton)"
+ ]
+}

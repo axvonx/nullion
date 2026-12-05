@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a web server",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a piece of web server software that serves HTTP requests, probably the common ones like Nginx or Apache, but also runtimes and app servers I use like Node or Caddy.",
+   "answers": [
+    "nginx",
+    "apache",
+    "caddy",
+    "node",
+    "iis",
+    "tomcat"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name server software that speaks HTTP, and I would widen it to lightweight or embedded servers as well as the big daemons, though the hardware sense of a machine hosting websites also crosses my mind.",
+   "answers": [
+    "apache",
+    "nginx",
+    "lighttpd",
+    "httpd",
+    "busybox httpd",
+    "iis"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known HTTP server program from the textbooks and course projects, so the classic Apache first, then the major competitors and Java servlet containers.",
+   "answers": [
+    "apache",
+    "nginx",
+    "iis",
+    "tomcat",
+    "jetty",
+    "lighttpd"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name software I could run at home to host a site or a game or media panel, so the famous ones I have heard of from self-hosting and Minecraft or Raspberry Pi tutorials.",
+   "answers": [
+    "apache",
+    "nginx",
+    "xampp",
+    "iis",
+    "caddy",
+    "python http.server"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a physical server machine or hardware that hosts websites (Dell PowerEdge, rack server)",
+  "Name a web hosting provider or company (AWS, GoDaddy, Cloudflare)",
+  "Name a web application framework or runtime (Express, Django, Flask, Node.js, Rails)",
+  "Name a Java application server or servlet container only (Tomcat, Jetty, WildFly)",
+  "Name a reverse proxy, load balancer or CDN (HAProxy, Varnish, Cloudflare)",
+  "Name a specific website's server, such as a well-known site's host",
+  "Name a server stack bundle (LAMP, XAMPP, MAMP, WAMP)",
+  "Name a server operating system used for web hosting (Ubuntu Server, Debian, CentOS)",
+  "Name an HTTP server library or module in a language (Go net/http, Python http.server, Hyper)",
+  "Name a historical or early web server (CERN httpd, NCSA HTTPd)"
+ ]
+}

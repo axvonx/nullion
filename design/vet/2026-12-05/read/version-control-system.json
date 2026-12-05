@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a version control system",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a source code version control tool like the ones used for managing code repositories, so mostly Git and its hosting-adjacent relatives.",
+   "answers": [
+    "git",
+    "svn",
+    "mercurial",
+    "github",
+    "perforce",
+    "cvs"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a source code revision control system, including older centralized ones still found in legacy embedded and firmware shops.",
+   "answers": [
+    "git",
+    "svn",
+    "cvs",
+    "perforce",
+    "mercurial",
+    "clearcase"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a VCS as taught in software engineering courses, distinguishing centralized from distributed systems.",
+   "answers": [
+    "git",
+    "svn",
+    "mercurial",
+    "cvs",
+    "rcs",
+    "bazaar"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name the thing programmers use to track code changes, and they may loosely include hosting sites or game-dev tools they have heard of.",
+   "answers": [
+    "git",
+    "github",
+    "svn",
+    "gitlab",
+    "perforce",
+    "bitbucket"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a hosting platform or service for repositories (GitHub, GitLab, Bitbucket), conflating the platform with the VCS itself",
+  "Name a VCS for game development or large binary assets (Perforce Helix Core, Plastic SCM, Unity Version Control)",
+  "Name a version control system for non-code content such as documents or design files (Google Docs history, Figma, Dropbox, SharePoint)",
+  "Name a historical or legacy VCS (SCCS, RCS, CVS, Visual SourceSafe)",
+  "Name a distributed VCS specifically (Git, Mercurial, Bazaar, Darcs, Fossil)",
+  "Name a Git client or tool (SourceTree, GitKraken, Tower), reading 'system' loosely as any version control software",
+  "Name a version control system for data or ML (DVC, Git LFS, lakeFS)",
+  "Name a software versioning scheme (semver, calver), reading 'version control' as numbering versions",
+  "Name a package or dependency version manager (nvm, pyenv, asdf)"
+ ]
+}

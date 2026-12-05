@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a penetration testing tool",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a software tool used to test web apps and networks for security vulnerabilities, leaning toward web-focused ones like proxies and scanners.",
+   "answers": [
+    "Burp Suite",
+    "OWASP ZAP",
+    "Metasploit",
+    "Nmap",
+    "sqlmap",
+    "Nikto"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a tool for probing networks, systems or devices for weaknesses, widened to include low-level and hardware attack tools and packet utilities.",
+   "answers": [
+    "Nmap",
+    "Metasploit",
+    "Wireshark",
+    "Kali Linux",
+    "Hydra",
+    "Flipper Zero"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic, well-known security assessment tool of the kind taught in security courses, including scanners, exploit frameworks and password crackers.",
+   "answers": [
+    "Nmap",
+    "Metasploit",
+    "Wireshark",
+    "Nessus",
+    "John the Ripper",
+    "Burp Suite"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a hacker tool, like the ones in Kali Linux or on hacking-themed videos, including gadgets and distros rather than strictly software tools.",
+   "answers": [
+    "Kali Linux",
+    "Metasploit",
+    "Nmap",
+    "Wireshark",
+    "Flipper Zero",
+    "Hashcat"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name an operating system or distro built for pentesting (Kali Linux, Parrot OS, BlackArch)",
+  "Name a physical hardware pentest device (Flipper Zero, WiFi Pineapple, Raspberry Pi, USB Rubber Ducky, Proxmark)",
+  "Name a password cracking tool only (John the Ripper, Hashcat, Hydra)",
+  "Name a web application security testing tool only (Burp Suite, ZAP, sqlmap)",
+  "Name a network scanner or sniffer only (Nmap, Wireshark, Masscan, tcpdump)",
+  "Name a vulnerability scanner only (Nessus, OpenVAS, Nikto, Qualys)",
+  "Name an exploitation framework only (Metasploit, Cobalt Strike, Sliver)",
+  "Name a wireless attack tool only (Aircrack-ng, Kismet, Wifite)",
+  "Name a post-exploitation or Active Directory tool (Mimikatz, BloodHound, Impacket)",
+  "Name a technique or type of test rather than a tool (SQL injection, fuzzing, social engineering, phishing)",
+  "Name any security tool, including defensive ones (firewall, antivirus, Snort)"
+ ]
+}

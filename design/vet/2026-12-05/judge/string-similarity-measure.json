@@ -1,0 +1,85 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "fuzzy matching",
+   "verdict": "fair",
+   "why": "Names a task or family, not one measure."
+  },
+  {
+   "guess": "edit distance",
+   "verdict": "scope-out",
+   "why": "Many players use 'edit distance' as a synonym for Levenshtein, and the scope rules the family name out, so a player who types it will feel cheated."
+  },
+  {
+   "guess": "crc",
+   "verdict": "fair",
+   "why": "A checksum for error detection, not a similarity measure."
+  },
+  {
+   "guess": "fuzzy search",
+   "verdict": "fair",
+   "why": "A search feature or task, not a measure."
+  },
+  {
+   "guess": "autocorrect",
+   "verdict": "fair",
+   "why": "An application that uses similarity measures, not a measure itself."
+  },
+  {
+   "guess": "diff",
+   "verdict": "fair",
+   "why": "A tool that compares files, not a named string similarity measure."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Wants a named metric from fuzzy-matching libraries, which is the scope's reading."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as edit-style distances over strings or bit sequences. They would object to cosine similarity, soft cosine measure, soft TF-IDF, Monge-Elkan, Strike a Match, Sorensen-Dice coefficient and Jaccard index as NLP or set measures."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Edit distances and n-gram set-overlap measures sit squarely inside the scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Reads it loosely as how close two pieces of text are. Their guesses land inside the scope, though they also typed non-answers like autocorrect."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Bray-Curtis dissimilarity",
+   "objection": "All four readers see it as an ecology abundance measure rather than a string measure."
+  },
+  {
+   "answer": "Forbes coefficient",
+   "objection": "All four readers see it as an ecology co-occurrence coefficient, not a string measure."
+  },
+  {
+   "answer": "Lee distance",
+   "objection": "A coding-theory metric on symbols mod q, not a way to compare text, per the web developer, CS student and gamer readers."
+  },
+  {
+   "answer": "Chapman mean length",
+   "objection": "It compares only lengths, not content, so the web developer, CS student, systems engineer and gamer readers do not accept it as a similarity measure."
+  },
+  {
+   "answer": "Russell-Rao coefficient",
+   "objection": "A binary-vector match coefficient from statistics, not a string measure, per the web developer and gamer readers."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players who type the family name 'edit distance' are turned away, and the bank holds ecology, coding-theory and length-only coefficients that readers do not accept as string measures.",
+ "reword": "Name a specific algorithm that scores how alike two strings are",
+ "sourcing": "curated",
+ "sourcing_why": "The measures are real and named, but they must be gathered from papers, library docs and Wikipedia categories, and the category boundary is fuzzy.",
+ "structure": "fine"
+}

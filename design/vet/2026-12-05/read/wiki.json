@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a wiki",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any wiki site or wiki software, leaning toward well-known sites and engines like Wikipedia and Confluence that they use daily.",
+   "answers": [
+    "wikipedia",
+    "confluence",
+    "mediawiki",
+    "fandom",
+    "notion",
+    "github wiki"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a wiki engine or documentation wiki, narrowing to software that hosts internal or technical wikis rather than general knowledge sites.",
+   "answers": [
+    "mediawiki",
+    "wikipedia",
+    "dokuwiki",
+    "confluence",
+    "archwiki",
+    "trac"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a wiki in the sense of the concept Ward Cunningham pioneered, so original and canonical examples come first, with Wikipedia as the obvious instance.",
+   "answers": [
+    "wikipedia",
+    "wikiwikiweb",
+    "mediawiki",
+    "wikimedia",
+    "wiktionary",
+    "wikibooks"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a wiki website, widening to any game or fandom wiki they use for reference, rather than wiki software.",
+   "answers": [
+    "wikipedia",
+    "fandom",
+    "minecraft wiki",
+    "wowhead",
+    "runescape wiki",
+    "wikia"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wiki software or engine only (MediaWiki, DokuWiki, TiddlyWiki, XWiki, Confluence), not specific sites",
+  "Wikimedia Foundation projects only (Wikipedia, Wiktionary, Wikibooks, Wikidata, Wikimedia Commons)",
+  "Wiki hosting platforms or farms (Fandom, Miraheze, Wikia, Wikidot, Notion)",
+  "Specific topical or game wikis (Minecraft Wiki, Bulbapedia, ArchWiki, Memory Alpha)",
+  "Personal knowledge-base or note tools with wiki features (Obsidian, Notion, Roam, TiddlyWiki)",
+  "Developer-platform wikis (GitHub Wiki, GitLab Wiki, Azure DevOps Wiki)",
+  "Historical wikis and the origin of the term (WikiWikiWeb, Ward Cunningham's original)",
+  "Wiki as the word itself, meaning the Hawaiian term for quick, and the sense of a wiki as a concept"
+ ]
+}

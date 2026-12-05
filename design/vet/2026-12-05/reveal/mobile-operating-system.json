@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Newton OS",
+     "why": "A PDA OS from the 1990s, not a smartphone or mobile OS I'd target."
+    },
+    {
+     "answer": "Windows CE",
+     "why": "A general embedded OS, not a smartphone OS as such."
+    },
+    {
+     "answer": "LineageOS",
+     "why": "A custom ROM built on Android, not a distinct platform I'd target."
+    },
+    {
+     "answer": "GrapheneOS",
+     "why": "A hardened Android fork, not a separate platform."
+    },
+    {
+     "answer": "Paranoid Android",
+     "why": "A custom Android ROM, not a platform."
+    },
+    {
+     "answer": "Magic Cap",
+     "why": "A 1990s PDA OS, not a smartphone OS."
+    },
+    {
+     "answer": "PenPoint OS",
+     "why": "A pen-computing tablet OS from the early 90s, not a phone OS."
+    },
+    {
+     "answer": "iPadOS",
+     "why": "A tablet OS, not a smartphone OS."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Newton OS",
+     "why": "Ran on PDAs, not phone-class hardware."
+    },
+    {
+     "answer": "PenPoint OS",
+     "why": "Ran on pen tablets, not phones."
+    },
+    {
+     "answer": "Magic Cap",
+     "why": "Ran on PDAs, not phones."
+    },
+    {
+     "answer": "Windows RT",
+     "why": "Ran on ARM tablets and PCs, not phones."
+    },
+    {
+     "answer": "iPadOS",
+     "why": "A tablet OS, not a phone OS."
+    },
+    {
+     "answer": "BlackBerry Tablet OS",
+     "why": "Targeted the PlayBook tablet, not phones."
+    },
+    {
+     "answer": "OpenZaurus",
+     "why": "Targeted Zaurus PDAs, not phones."
+    },
+    {
+     "answer": "Familiar Linux",
+     "why": "Targeted iPAQ PDAs, not phones."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "LineageOS",
+     "why": "A custom ROM, not a canonical mobile OS."
+    },
+    {
+     "answer": "crDroid",
+     "why": "A hobbyist Android ROM, not a textbook OS."
+    },
+    {
+     "answer": "AOKP",
+     "why": "A hobbyist Android ROM, not a textbook OS."
+    },
+    {
+     "answer": "SlimRoms",
+     "why": "A hobbyist Android ROM, not a textbook OS."
+    },
+    {
+     "answer": "PixelExperience",
+     "why": "A hobbyist Android ROM, not a textbook OS."
+    },
+    {
+     "answer": "Resurrection Remix OS",
+     "why": "A hobbyist Android ROM, not a textbook OS."
+    },
+    {
+     "answer": "Newton OS",
+     "why": "A PDA OS, not a phone OS."
+    },
+    {
+     "answer": "Magic Cap",
+     "why": "A PDA OS, not a phone OS."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Windows CE",
+     "why": "A technical embedded OS, not a consumer phone name."
+    },
+    {
+     "answer": "EPOC",
+     "why": "A technical codename-style OS I'd never name as a phone OS."
+    },
+    {
+     "answer": "Mer",
+     "why": "A technical middleware project, not a consumer phone OS."
+    },
+    {
+     "answer": "Access Linux Platform",
+     "why": "A technical platform name that never reached consumers."
+    },
+    {
+     "answer": "Mobilinux",
+     "why": "A technical embedded Linux distribution, not a consumer name."
+    },
+    {
+     "answer": "REX OS",
+     "why": "A technical firmware OS for feature phones, not consumer-facing."
+    },
+    {
+     "answer": "Qt Extended",
+     "why": "A framework, not an OS I'd call a phone OS."
+    },
+    {
+     "answer": "SHR",
+     "why": "A technical Linux software stack, not a consumer phone OS."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a Windows version",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any release of Microsoft Windows the desktop OS, mostly the modern ones they have used or targeted in browser testing.",
+   "answers": [
+    "Windows 10",
+    "Windows 11",
+    "Windows 7",
+    "Windows XP",
+    "Windows 8",
+    "Windows Server 2019"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a Microsoft Windows OS release, widening to include NT-family, Server and embedded/IoT editions as well as consumer ones.",
+   "answers": [
+    "Windows 10",
+    "Windows 11",
+    "Windows NT",
+    "Windows XP",
+    "Windows 7",
+    "Windows Server 2022"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a Microsoft Windows operating system release, including the historical lineage from 3.1 and 95 through NT and the modern versions.",
+   "answers": [
+    "Windows 10",
+    "Windows 11",
+    "Windows 95",
+    "Windows XP",
+    "Windows NT",
+    "Windows 3.1"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a consumer Windows release they have actually used or played games on, including the nostalgic and infamous ones.",
+   "answers": [
+    "Windows 10",
+    "Windows 11",
+    "Windows 7",
+    "Windows XP",
+    "Windows 98",
+    "Windows Vista"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a specific build or feature-update version number such as 22H2, 21H1 or 1809",
+  "Name a Windows NT kernel version number such as 10.0, 6.1 or 5.1",
+  "Name a Windows edition or SKU such as Home, Pro, Enterprise or Education",
+  "Name a Windows Server release only, such as Server 2003, 2012 or 2016",
+  "Name a Windows mobile or embedded release such as Windows Phone, Windows CE or Windows RT",
+  "Name a codename for a Windows version such as Longhorn, Chicago, Whistler or Cairo",
+  "Name a pre-NT MS-DOS-based Windows release such as 1.0, 2.0, 3.0, 95, 98 or ME",
+  "Name a version of the Windows API or Win32 subsystem, or of a Windows component like the .NET Framework or Windows Installer"
+ ]
+}

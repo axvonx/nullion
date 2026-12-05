@@ -1,0 +1,121 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Macintosh 128K",
+     "why": "I meant current Mac lines; a 1984 machine isn't something I'd think of as a Mac model today."
+    },
+    {
+     "answer": "Macintosh SE/30",
+     "why": "Vintage 68k machine, not a current Mac line."
+    },
+    {
+     "answer": "Macintosh Classic",
+     "why": "Old beige compact, not a modern Mac."
+    },
+    {
+     "answer": "Quadra 605",
+     "why": "Doesn't even say Mac; a 90s Quadra isn't what I'd call a current Mac."
+    },
+    {
+     "answer": "Performa 6400",
+     "why": "Performa is a 90s consumer line, not a current Mac."
+    },
+    {
+     "answer": "Workgroup Server 95",
+     "why": "A 90s server, not a laptop or desktop I'd use."
+    },
+    {
+     "answer": "PowerBook Duo 230",
+     "why": "Ancient laptop, not a modern MacBook."
+    },
+    {
+     "answer": "Twentieth Anniversary Macintosh",
+     "why": "A collectible oddity from 1997, not a current line."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Xserve",
+     "why": "A rackmount server, not really a Mac computer model in my sense."
+    },
+    {
+     "answer": "Workgroup Server 95",
+     "why": "A server product, not a Mac desktop or laptop in my sense."
+    },
+    {
+     "answer": "Workgroup Server 80",
+     "why": "Server product, not a Mac computer model in my sense."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Mac Studio",
+     "why": "A modern Apple silicon machine, not historic."
+    },
+    {
+     "answer": "MacBook Air",
+     "why": "Modern, not part of the classic line I meant."
+    },
+    {
+     "answer": "MacBook Pro",
+     "why": "Current product, not historic Macintosh."
+    },
+    {
+     "answer": "iMac Pro",
+     "why": "Recent machine, not historic classic."
+    },
+    {
+     "answer": "Mac mini",
+     "why": "Modern line, not what I meant by classic."
+    },
+    {
+     "answer": "Mac Pro (Late 2013)",
+     "why": "Recent trashcan Mac, not a classic model."
+    },
+    {
+     "answer": "Power Mac G5",
+     "why": "2000s PowerPC tower, not the classic Macintosh line."
+    },
+    {
+     "answer": "iMac G4",
+     "why": "2000s consumer all-in-one, not part of the classic line."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Xserve",
+     "why": "A rack server, not a laptop or desktop I'd call a Mac."
+    },
+    {
+     "answer": "Workgroup Server 95",
+     "why": "A server, not a laptop or desktop Mac."
+    },
+    {
+     "answer": "Workgroup Server 80",
+     "why": "A server, not a laptop or desktop Mac."
+    },
+    {
+     "answer": "Macintosh Server G4",
+     "why": "A server, not a regular desktop Mac."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

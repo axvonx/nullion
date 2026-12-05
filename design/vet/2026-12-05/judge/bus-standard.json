@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Bluetooth",
+   "verdict": "bank-gap",
+   "why": "Bluetooth is a standard peripheral interface for keyboards, mice and audio, and the Accepts line says 'peripheral interface'. The bank already takes HDMI, Lightning and CEC, and Linux drivers/ has a Bluetooth tree, so its absence looks like a gap."
+  },
+  {
+   "guess": "Ethernet",
+   "verdict": "fair",
+   "why": "Ethernet is a networking standard, not a bus or peripheral interface. The bank holds only its chip-level interfaces (MII, MDIO), so rejection is defensible."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as user-facing external ports and wireless links, so internal and legacy buses feel out of place. Would object to VESA Local Bus, ISA, Micro Channel, AMBA, AXI, HyperTransport, VMBus and Virtio."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as physical buses between chips, boards and peripherals, so software or virtual interfaces look out of place. Would object to Virtio, VMBus, Greybus, AHCI, BCMA and Memory Stick."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as classic architecture-course buses and I/O standards, so consumer connectors and software layers feel off. Would object to Lightning, HDMI, Memory Stick, Virtio, VMBus, Greybus, BCMA and AHCI."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as visible ports and connectors on a PC, so chip-level and software buses feel off. Would object to I2C, SPI, AXI, AMBA, Virtio, VMBus, Greybus and SPMI."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Virtio",
+   "objection": "Engineer, student and gamer readings: a paravirtual software interface, not a physical bus or port."
+  },
+  {
+   "answer": "VMBus",
+   "objection": "Engineer, student and gamer readings: a hypervisor software channel, not a hardware bus."
+  },
+  {
+   "answer": "Greybus",
+   "objection": "Engineer, student and gamer readings: a software protocol stack, not a physical bus."
+  },
+  {
+   "answer": "AHCI",
+   "objection": "Engineer and student readings: a SATA controller register interface, not a bus itself."
+  },
+  {
+   "answer": "BCMA",
+   "objection": "Engineer and student readings: a Linux kernel bus abstraction, not a bus standard."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt mixes physical buses with ports and software or virtual interfaces. The bank leans on Linux and FreeBSD driver 'bus' names (Virtio, VMBus, Greybus, BCMA, AHCI), which bother several reader types, and Bluetooth is turned away.",
+ "reword": "Name a hardware bus or interface standard for connecting chips, boards or peripherals (wired, internal or external)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real, named standards, but no single registry covers them. They have to be assembled from kernel driver trees and from lists of standards bodies such as PCI-SIG and USB-IF.",
+ "structure": "fine"
+}

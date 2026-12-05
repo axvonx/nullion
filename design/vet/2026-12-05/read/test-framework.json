@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a test framework",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a software unit/integration/end-to-end testing framework, probably for JavaScript or whatever languages they use, and they would widen it to any language's test library.",
+   "answers": [
+    "Jest",
+    "Cypress",
+    "JUnit",
+    "pytest",
+    "Mocha",
+    "Selenium"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a software testing framework, likely a C/C++ unit test framework, though they might also think of hardware verification or test benches and widen to any language.",
+   "answers": [
+    "Google Test",
+    "Unity",
+    "CppUTest",
+    "JUnit",
+    "pytest",
+    "Ceedling"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an xUnit-style unit testing framework taught in courses, widening to any language and mostly thinking of the classic unit testing tools.",
+   "answers": [
+    "JUnit",
+    "pytest",
+    "unittest",
+    "NUnit",
+    "Selenium",
+    "Jest"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure, but guesses it means software testing tools used by developers, possibly game QA or hardware benchmark tools; they would narrow to a name they have heard of and might misread it as benchmarking.",
+   "answers": [
+    "Selenium",
+    "JUnit",
+    "Jest",
+    "pytest",
+    "Cypress",
+    "Postman"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A hardware or electronics test framework (e.g., boundary scan/JTAG, hardware verification such as UVM, test benches)",
+  "A performance, benchmarking or load testing framework (JMeter, Locust, 3DMark-style tools)",
+  "A browser/UI automation or end-to-end framework specifically (Selenium, Cypress, Playwright)",
+  "A behavior-driven development (BDD) framework specifically (Cucumber, RSpec, Behave)",
+  "A mocking or test double library (Mockito, Sinon) counted as part of a test framework",
+  "A mobile app testing framework (Appium, Espresso, XCTest)",
+  "A security or penetration testing framework (Metasploit, OWASP ZAP)",
+  "A statistical or A/B testing framework",
+  "A non-computing test framework such as an educational, psychological, or exam framework",
+  "A game QA or game engine test framework (Unity Test Framework, Unreal Automation)"
+ ]
+}

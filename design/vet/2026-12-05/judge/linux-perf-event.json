@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "cpu usage",
+   "verdict": "fair",
+   "why": "It is a generic performance phrase, not the name of any event in perf list or the uapi header."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as CPU and cache stats, so tracing plumbing and derived metrics fall outside their sense (dummy, bpf-output, cgroup-switches, IPC)."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Takes it as the names perf list shows across hardware, software, tracepoint and PMU events. Their IPC objection is minor, since newer perf list prints IPC as a metric."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as architecture-course hardware counters plus a few software events, so tracepoints, BPF and placeholder events fall outside it (dummy, bpf-output, kmem:kmalloc, syscalls:sys_enter_openat, block:block_rq_issue, IPC)."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as a performance stat or metric, so non-measurement events fall outside it (dummy, bpf-output, cgroup-switches, alignment-faults, emulation-faults, sched:sched_migrate_task, tlb:tlb_flush)."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "dummy",
+   "objection": "A placeholder event that counts nothing, so it is not a performance stat or counter (raised by the developer, student and gamer readings)."
+  },
+  {
+   "answer": "bpf-output",
+   "objection": "A plumbing event for BPF programs to emit data, not a measured counter (developer, student and gamer readings)."
+  },
+  {
+   "answer": "cgroup-switches",
+   "objection": "Container bookkeeping rather than a CPU or cache stat (developer and gamer readings)."
+  },
+  {
+   "answer": "kmem:kmalloc",
+   "objection": "A kernel tracepoint, not a hardware counter or simple software event (student reading)."
+  },
+  {
+   "answer": "IPC",
+   "objection": "A derived ratio that perf stat prints, not an event you can count (developer and student readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'perf event' as a CPU or performance stat, but the bank also holds placeholder, BPF, tracepoint and derived-metric entries that fall outside that reading.",
+ "reword": "Name a Linux perf event (anything perf list shows: counter or tracepoint)",
+ "sourcing": "enumerable",
+ "sourcing_why": "perf list, perf_event_open(2) and the uapi perf_event.h define the generic events, and the tracepoint and vendor PMU names come from the kernel and vendor event lists.",
+ "structure": "fine"
+}

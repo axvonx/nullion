@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a character encoding",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a text character encoding like those used for web pages, files and APIs, such as UTF-8; they read 'character encoding' as text encoding and not as other encodings like Base64.",
+   "answers": [
+    "UTF-8",
+    "ASCII",
+    "UTF-16",
+    "ISO-8859-1",
+    "Latin-1",
+    "Unicode"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a scheme mapping characters to bytes or bit patterns, including legacy and low-level ones like ASCII and EBCDIC; they widen it to old code pages and teleprinter codes.",
+   "answers": [
+    "ASCII",
+    "UTF-8",
+    "EBCDIC",
+    "UTF-16",
+    "Latin-1",
+    "Baudot"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a standard that maps characters to numeric codes; they lean on textbook examples like ASCII and Unicode and may name Unicode itself even though it is a character set, not an encoding.",
+   "answers": [
+    "ASCII",
+    "Unicode",
+    "UTF-8",
+    "UTF-16",
+    "EBCDIC",
+    "UTF-32"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a text format or code that computers use for letters, which they half-remember from file settings and garbled text; they may widen it to things like Base64 or binary.",
+   "answers": [
+    "UTF-8",
+    "ASCII",
+    "Unicode",
+    "Binary",
+    "Base64",
+    "Latin-1"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: any data encoding or code that represents information, such as Base64, Morse code, Huffman coding, hex, binary, Braille, or barcodes",
+  "Narrower: only Unicode transformation formats (UTF-8, UTF-16, UTF-32)",
+  "Wider: character sets and code pages as well as encodings, such as Unicode, Windows-1252, or Code Page 437",
+  "Historical reading: telegraph and teleprinter codes such as Morse, Baudot, or Murray code",
+  "Regional reading: East Asian encodings such as Shift-JIS, GB2312, Big5, or EUC-KR",
+  "Video and audio reading: codecs such as H.264, MP3, or AAC, where 'encoding' means media encoding"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a leaked NSA or GCHQ program codename",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any surveillance program codename revealed by the Snowden leaks, mainly NSA ones like PRISM, and probably not stretching to Shadow Brokers tools.",
+   "answers": [
+    "PRISM",
+    "XKeyscore",
+    "Tempora",
+    "Upstream",
+    "Bullrun",
+    "Muscular"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a leaked NSA or GCHQ codename, widened to include hacking tools and implants from Shadow Brokers and the ANT catalog as well as Snowden-era programs.",
+   "answers": [
+    "EternalBlue",
+    "PRISM",
+    "XKeyscore",
+    "DoublePulsar",
+    "Quantum Insert",
+    "DROPOUTJEEP"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a mass surveillance or cryptanalysis program from the Snowden documents, with an eye to ones discussed in security courses and papers.",
+   "answers": [
+    "PRISM",
+    "Bullrun",
+    "XKeyscore",
+    "Dual_EC_DRBG",
+    "Tempora",
+    "Stuxnet"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name the famous leaked spy programs and exploits in the news, such as PRISM and the exploit behind WannaCry, and wouldn't separate NSA from GCHQ much.",
+   "answers": [
+    "PRISM",
+    "EternalBlue",
+    "Stuxnet",
+    "Tempora",
+    "Echelon",
+    "Pegasus"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only programs leaked by Edward Snowden in 2013, excluding the Shadow Brokers dumps and Vault 7",
+  "Only hacking tools, exploits and implants leaked by Shadow Brokers (EternalBlue, DoublePulsar, FUZZBUNCH) or the ANT catalog",
+  "Wider: any publicly exposed intelligence-agency program codename, including CIA Vault 7 (Weeping Angel), Five Eyes partners, or older ones like Echelon",
+  "Narrower: only mass-surveillance or data-collection programs, excluding malware and exploits",
+  "Narrower: only GCHQ programs like Tempora, Optic Nerve, Karma Police, or only NSA programs",
+  "Codenames of malware or operations attributed to NSA but not leaked directly (Stuxnet, Flame, Equation Group tools)",
+  "Cryptography-focused: leaked programs aimed at breaking or weakening encryption (Bullrun, Edgehill, Dual_EC_DRBG)"
+ ]
+}

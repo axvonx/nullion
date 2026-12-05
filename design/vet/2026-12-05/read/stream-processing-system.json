@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a stream processing system",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Names of data streaming/event-processing platforms like those used in backend pipelines, probably Kafka-ecosystem tools, ignoring video/media streaming.",
+   "answers": [
+    "Kafka",
+    "Apache Flink",
+    "Spark Streaming",
+    "Kafka Streams",
+    "Kinesis",
+    "RabbitMQ"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Software frameworks for continuous real-time data processing, possibly also dataflow or signal-processing pipelines, widened a bit to include low-level or DSP/GPU stream concepts.",
+   "answers": [
+    "Kafka",
+    "Flink",
+    "Storm",
+    "Spark Streaming",
+    "GStreamer",
+    "Samza"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Distributed data stream processing engines from the literature and courses, i.e. systems that process unbounded data with dataflow models.",
+   "answers": [
+    "Apache Flink",
+    "Apache Storm",
+    "Spark Streaming",
+    "Kafka Streams",
+    "Apache Samza",
+    "Google Dataflow"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure; leans toward streaming services or software for video streaming/broadcasting, and only partly toward data pipelines, naming whatever sounds like a streaming system.",
+   "answers": [
+    "OBS",
+    "Kafka",
+    "Twitch",
+    "Steam Link",
+    "Plex",
+    "Spark"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Video/audio streaming platform (Netflix, Twitch, YouTube, Spotify) read as 'stream processing' in the media sense",
+  "Live game or broadcast streaming software (OBS, Streamlabs, Steam Remote Play)",
+  "Media pipeline frameworks that process audio/video streams (GStreamer, FFmpeg)",
+  "Message brokers and event-streaming platforms (Kafka, Pulsar, RabbitMQ, Redpanda) rather than processing engines",
+  "Managed cloud streaming services (AWS Kinesis, Google Dataflow, Azure Stream Analytics)",
+  "Streaming SQL/database systems (ksqlDB, Materialize, RisingWave, Esper)",
+  "GPU/hardware stream processing (CUDA, stream processors, FPGAs, DSP)",
+  "Programming-language stream abstractions (Java Streams, Rx, Akka Streams, Unix pipes)",
+  "Stream processing as a Unix/shell concept (awk, sed, grep pipelines)"
+ ]
+}

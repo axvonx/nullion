@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "pod2man",
+     "why": "Perl POD to man page converter, not API/code docs or a docs site tool."
+    },
+    {
+     "answer": "help2man",
+     "why": "Makes man pages from --help output, not code documentation from source."
+    },
+    {
+     "answer": "txt2man",
+     "why": "Converts plain text to man pages; not a documentation generator for code."
+    },
+    {
+     "answer": "xmltoman",
+     "why": "XML to man page converter, not API docs tooling."
+    },
+    {
+     "answer": "Imagix 4D",
+     "why": "Code analysis/visualization tool, not a docs generator in my sense."
+    },
+    {
+     "answer": "Noweb",
+     "why": "Literate programming tool, not API docs from comments."
+    },
+    {
+     "answer": "pve-doc-generator",
+     "why": "Proxmox-internal man page/doc builder, not a general documentation tool."
+    },
+    {
+     "answer": "TestDox",
+     "why": "Turns test names into readable specs; not API documentation."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Docusaurus",
+     "why": "Static website framework for docs sites; doesn't extract docs from source comments."
+    },
+    {
+     "answer": "VitePress",
+     "why": "Static site generator, doesn't extract from source comments."
+    },
+    {
+     "answer": "MkDocs",
+     "why": "Markdown site builder, no source comment extraction."
+    },
+    {
+     "answer": "Docsify",
+     "why": "Renders markdown docs in browser; not extracting from code."
+    },
+    {
+     "answer": "Swagger",
+     "why": "API spec tooling, not extraction from C/C++ comments."
+    },
+    {
+     "answer": "Antora",
+     "why": "Docs site assembler, not a source-comment extractor."
+    },
+    {
+     "answer": "Redoc",
+     "why": "Renders OpenAPI specs, not from source comments."
+    },
+    {
+     "answer": "Slate",
+     "why": "Static API docs page template, not extracting from code."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Docusaurus",
+     "why": "Website framework, not a classic reference generator from annotated source."
+    },
+    {
+     "answer": "VitePress",
+     "why": "Modern static site tool, not a classic annotated-source tool."
+    },
+    {
+     "answer": "Docsify",
+     "why": "Markdown site renderer, not from annotated source."
+    },
+    {
+     "answer": "Swagger",
+     "why": "API spec tooling, not a classic source-annotation doc generator."
+    },
+    {
+     "answer": "Imagix 4D",
+     "why": "Commercial code analysis/visualization tool, not a documentation generator."
+    },
+    {
+     "answer": "TestDox",
+     "why": "Test-name-to-sentence tool, not reference documentation."
+    },
+    {
+     "answer": "pve-doc-generator",
+     "why": "Obscure Proxmox build script, not a classic tool."
+    },
+    {
+     "answer": "help2man",
+     "why": "Generates man pages from --help output, not annotated source."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Imagix 4D",
+     "why": "Code analysis tool, not something that makes docs or wikis I've seen on GitHub."
+    },
+    {
+     "answer": "pve-doc-generator",
+     "why": "Internal Proxmox script, not a docs site or wiki tool."
+    },
+    {
+     "answer": "TestDox",
+     "why": "Testing-related tool, not docs or wiki."
+    },
+    {
+     "answer": "Noweb",
+     "why": "Literate programming tool, not a docs site or wiki maker."
+    },
+    {
+     "answer": "kernel-doc",
+     "why": "Linux kernel comment extractor, not a docs site I've seen."
+    },
+    {
+     "answer": "texi2html",
+     "why": "Texinfo converter, not a docs site I've seen."
+    },
+    {
+     "answer": "docbook2man",
+     "why": "Man page converter, not a docs or wiki tool."
+    },
+    {
+     "answer": "xmltoman",
+     "why": "Man page converter, not a docs or wiki tool."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

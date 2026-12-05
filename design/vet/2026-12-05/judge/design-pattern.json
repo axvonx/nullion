@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "state machine",
+   "verdict": "bank-gap",
+   "why": "State machines are a widely taught behavioral idiom, closely tied to the State pattern, and the bank already accepts broad non-GoF patterns like game loop and pipeline. A systems player would feel cheated by the rejection."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "GoF plus common app-architecture patterns; the bank covers this, though it also includes distributed-systems and storage items they find outside it."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as GoF plus concurrency and low-level idioms, so web, ORM and frontend patterns fall outside it."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as only the 23 canonical GoF patterns, so the bank's many non-GoF entries fall outside."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as game-programming patterns, so database and enterprise jargon falls outside; they also half-consider UI or visual patterns."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "dependency injection",
+   "objection": "CS student: not one of the 23 GoF patterns."
+  },
+  {
+   "answer": "model-view-controller",
+   "objection": "CS student: an architectural pattern, not a GoF pattern."
+  },
+  {
+   "answer": "circuit breaker",
+   "objection": "CS student: a cloud resilience pattern, not GoF."
+  },
+  {
+   "answer": "Single Table Inheritance",
+   "objection": "Systems engineer and gamer: a database ORM mapping scheme, not a systems or game pattern."
+  },
+  {
+   "answer": "transactional outbox",
+   "objection": "Gamer: backend messaging jargon unrelated to games."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt reads as the classic 23 GoF patterns to textbook readers, but the bank spans enterprise, cloud, distributed and database patterns, so a strong reveal objection arises and state machine was rejected.",
+ "reword": "Name a software design pattern (e.g. Singleton, Observer, MVC, Saga)",
+ "sourcing": "open-ended",
+ "sourcing_why": "No single authority defines 'design pattern'; GoF's 23 are enumerable, but the wider set across catalogues, enterprise, cloud and game patterns is a judgement call.",
+ "structure": "fine"
+}

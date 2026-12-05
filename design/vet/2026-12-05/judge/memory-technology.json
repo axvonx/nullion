@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "cache",
+   "verdict": "bank-gap",
+   "why": "The bank includes 'cache memory' (Off-by-one), so bare 'cache' is a legitimate answer that the matcher failed to alias to it."
+  },
+  {
+   "guess": "NVMe",
+   "verdict": "fair",
+   "why": "NVMe is a storage interface/protocol for accessing SSDs, not a memory technology itself."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Wants common RAM/storage names; the bank covers these. Caching tools like Redis are a loose side thought."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds circuit/cell-level semiconductor memory technology; products, media, and features fall outside it. Objects: DVD, CD-ROM, floppy disk, SD card, USB flash drive, CompactFlash, DDR5, ECC memory."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds textbook hierarchy/taxonomy memory types; consumer products and vendor brands fall outside it. Objects: DVD, SD card, CompactFlash, USB flash drive, DataFlash, ECC memory."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds purchasable products/standards on spec sheets; obscure chip-level and historical types are mostly objections to obscurity, though some are outside the product sense. Objects: core rope, twistor, OTP memory, PROM."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "DVD",
+   "objection": "Optical disc media/format, not a circuit-level or textbook memory technology (engineer and CS student)."
+  },
+  {
+   "answer": "SD card",
+   "objection": "A card form factor/product, not a memory technology; the underlying tech is NAND flash (engineer and CS student)."
+  },
+  {
+   "answer": "USB flash drive",
+   "objection": "A packaged product, not a memory technology or hierarchy level (engineer and CS student)."
+  },
+  {
+   "answer": "ECC memory",
+   "objection": "An error-correction feature/scheme, not a memory technology or type (engineer and CS student)."
+  },
+  {
+   "answer": "CompactFlash",
+   "objection": "A card format/standard, not a memory cell technology or textbook category (engineer and CS student)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt and accepts line are broad enough to mix cell-level technologies, storage media, card formats and features, so engineers and CS students object to products and formats in the bank, and a bare 'cache' is turned away.",
+ "reword": "Name a computer memory or storage technology (e.g. DRAM, flash, magnetic tape)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named but must be assembled from many sources (kernel MTD drivers, textbooks, history), with no single authoritative registry.",
+ "structure": "fine"
+}

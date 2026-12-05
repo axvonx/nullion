@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Cascading Style Sheets",
+     "why": "CSS is styling, not a programming language."
+    },
+    {
+     "answer": "CSS preprocessor",
+     "why": "A category of tooling, not a specific programming language."
+    },
+    {
+     "answer": "XPath",
+     "why": "A query/selector language, not a general-purpose programming language."
+    },
+    {
+     "answer": "Mapbox Style Specification",
+     "why": "A JSON style spec, not a programming language."
+    },
+    {
+     "answer": "VisiCalc",
+     "why": "A spreadsheet application, not a language."
+    },
+    {
+     "answer": "TouchDesigner",
+     "why": "A visual tool/application, not a language."
+    },
+    {
+     "answer": "Svelte",
+     "why": "A UI framework/compiler, not a language."
+    },
+    {
+     "answer": "Metaobject Protocol",
+     "why": "A concept/protocol, not a language."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Cascading Style Sheets",
+     "why": "Stylesheet language, not programming."
+    },
+    {
+     "answer": "VisiCalc",
+     "why": "A spreadsheet program, not a language."
+    },
+    {
+     "answer": "Metaobject Protocol",
+     "why": "A design concept, not a language."
+    },
+    {
+     "answer": "Lean file format family",
+     "why": "A file format, not a language."
+    },
+    {
+     "answer": "Mapbox Style Specification",
+     "why": "A map styling spec, not a programming language."
+    },
+    {
+     "answer": "Windows App Studio",
+     "why": "A app-building tool, not a language."
+    },
+    {
+     "answer": "Visual Novel Maker",
+     "why": "A game-making tool, not a language."
+    },
+    {
+     "answer": "Shakespeare",
+     "why": "An esoteric joke language; not a serious programming language."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "VisiCalc",
+     "why": "A spreadsheet program, not a programming language."
+    },
+    {
+     "answer": "Metaobject Protocol",
+     "why": "A concept from the literature, not a language."
+    },
+    {
+     "answer": "Cascading Style Sheets",
+     "why": "A style language, not a programming language."
+    },
+    {
+     "answer": "Lean file format family",
+     "why": "A file format, not a language."
+    },
+    {
+     "answer": "Windows App Studio",
+     "why": "A development tool, not a language."
+    },
+    {
+     "answer": "TouchDesigner",
+     "why": "A visual software environment, not a language."
+    },
+    {
+     "answer": "Svelte",
+     "why": "A framework, not a language."
+    },
+    {
+     "answer": "Mapbox Style Specification",
+     "why": "A data specification, not a language."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Metaobject Protocol",
+     "why": "Sounds like an abstract concept, not a language."
+    },
+    {
+     "answer": "Lean file format family",
+     "why": "A file format family, not a language."
+    },
+    {
+     "answer": "Mapbox Style Specification",
+     "why": "A spec document, not a language."
+    },
+    {
+     "answer": "CSS preprocessor",
+     "why": "A tooling category, not a named language."
+    },
+    {
+     "answer": "Windows App Studio",
+     "why": "An app builder tool, not a language."
+    },
+    {
+     "answer": "VisiCalc",
+     "why": "A spreadsheet app, not a language."
+    },
+    {
+     "answer": "Tensilica Instruction Extension",
+     "why": "Chip-design jargon, not a language they'd recognise."
+    },
+    {
+     "answer": "Global Arrays",
+     "why": "A library/toolkit, not a language."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Rotor machine",
+     "why": "That's a category of device, not a specific famous cipher."
+    },
+    {
+     "answer": "Polyalphabetic cipher",
+     "why": "A general class of ciphers, not a named historical cipher."
+    },
+    {
+     "answer": "Transposition cipher",
+     "why": "A generic type, not a particular cipher."
+    },
+    {
+     "answer": "Simple substitution",
+     "why": "A generic description, not a named cipher."
+    },
+    {
+     "answer": "Reservehandverfahren",
+     "why": "Never heard of it; sounds like a procedure rather than a cipher I'd know."
+    },
+    {
+     "answer": "Shackle code",
+     "why": "A field code rather than a cipher, and not the kind of thing from tutorials."
+    },
+    {
+     "answer": "Null cipher",
+     "why": "Steganography-like trick, not what I'd call an encryption method."
+    },
+    {
+     "answer": "Slidex",
+     "why": "A tactical code system, not a cipher in my sense."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Rotor machine",
+     "why": "A class of machine, not a specific cipher."
+    },
+    {
+     "answer": "Transposition cipher",
+     "why": "A generic category, not a specific cipher or machine."
+    },
+    {
+     "answer": "Polyalphabetic cipher",
+     "why": "A generic category, not a specific cipher or machine."
+    },
+    {
+     "answer": "Simple substitution",
+     "why": "A generic description rather than a named cipher."
+    },
+    {
+     "answer": "Tap code",
+     "why": "A signalling code for prisoners, not a cipher from wartime machines."
+    },
+    {
+     "answer": "Shackle code",
+     "why": "A hand-authenticated code, not a machine or real cipher."
+    },
+    {
+     "answer": "Slidex",
+     "why": "A tactical code system, not a cipher."
+    },
+    {
+     "answer": "Copiale cipher",
+     "why": "An 18th-century manuscript cipher, not a machine or wartime cipher."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Tap code",
+     "why": "A signalling code, not a textbook cipher family."
+    },
+    {
+     "answer": "Shackle code",
+     "why": "A code, not a cipher."
+    },
+    {
+     "answer": "Slidex",
+     "why": "A code system, not a cipher."
+    },
+    {
+     "answer": "Book cipher",
+     "why": "Really a code or key-method, not a textbook classical cipher."
+    },
+    {
+     "answer": "Null cipher",
+     "why": "Steganography, not a substitution or transposition cipher."
+    },
+    {
+     "answer": "One-time pad",
+     "why": "Not a classical cipher, as it's the modern information-theoretic secure system."
+    },
+    {
+     "answer": "Rotor machine",
+     "why": "A category of device rather than a specific cipher."
+    },
+    {
+     "answer": "Mlecchita vikalpa",
+     "why": "An ancient Indian cipher description, not a textbook entry."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Rotor machine",
+     "why": "A generic category, not a famous cipher I know from history or films."
+    },
+    {
+     "answer": "Transposition cipher",
+     "why": "Too generic, not a famous named secret code."
+    },
+    {
+     "answer": "Polyalphabetic cipher",
+     "why": "A technical class, not a named cipher."
+    },
+    {
+     "answer": "Simple substitution",
+     "why": "Generic description, not a famous cipher."
+    },
+    {
+     "answer": "Myszkowski transposition cipher",
+     "why": "Obscure technical variant, not a famous code."
+    },
+    {
+     "answer": "Homophonic substitution cipher",
+     "why": "A technical category, not a famous cipher."
+    },
+    {
+     "answer": "Double transposition cipher",
+     "why": "A technical method, not a famous named cipher."
+    },
+    {
+     "answer": "Straddling checkerboard",
+     "why": "A technique, not a famous secret code."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

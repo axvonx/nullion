@@ -1,0 +1,71 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "lex",
+   "verdict": "scope-out",
+   "why": "All four players typed it. It is the classic partner of yacc and is often counted as part of the yacc/lex toolchain, but the scope excludes lexer generators because they build tokenisers, not parsers."
+  },
+  {
+   "guess": "flex",
+   "verdict": "scope-out",
+   "why": "Same as lex: a sensible yacc/bison-lineage reading includes it, but it is a lexer generator and the scope rules it out."
+  },
+  {
+   "guess": "regex",
+   "verdict": "fair",
+   "why": "A pattern notation, not a tool that generates a parser from a grammar."
+  },
+  {
+   "guess": "compiler",
+   "verdict": "fair",
+   "why": "A generic category word, not a named parser generator. Compiler-compiler is an alias, but a bare 'compiler' is not."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Narrows to grammar-based generators, as the scope does. Their reveal objections (SDF, TMG, META II, CDL, S/SL) are about unfamiliarity, not membership."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds a yacc-lineage, C-emitting sense. Would object to Rascal, SDF, Xtext and Compiler Description Language as not that kind."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a textbook LL/LR generator sense. Would object to tree-sitter, Rascal and Xtext as not that kind."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Unsure what the term means and guesses at anything text-processing or compiling (regex, lex, compiler). The bank did not bother them."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Rascal",
+   "objection": "Systems engineer and CS student: a metaprogramming language and workbench, not a parser generator."
+  },
+  {
+   "answer": "Xtext",
+   "objection": "Systems engineer and CS student: a language-engineering framework, not a yacc-style or textbook generator."
+  },
+  {
+   "answer": "SDF",
+   "objection": "Systems engineer: a syntax definition formalism, not a yacc-lineage tool."
+  },
+  {
+   "answer": "tree-sitter",
+   "objection": "CS student: an incremental editor parsing library, not a textbook LL/LR generator."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players who think of the yacc/lex pair will type lex or flex and be turned away, and readers with a yacc or textbook sense object to workbench-style entries like Rascal, Xtext and SDF.",
+ "reword": "Name a parser generator (a tool that builds a parser from a grammar, not a tokenizer)",
+ "sourcing": "curated",
+ "sourcing_why": "Real, named tools are listed in Wikipedia's parser-generator category and comparison pages, but someone must assemble and vet them, since there is no single authoritative registry.",
+ "structure": "fine"
+}

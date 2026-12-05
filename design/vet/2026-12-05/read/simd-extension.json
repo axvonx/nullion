@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a SIMD extension",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it asks for a CPU instruction-set extension for parallel vector operations, and they would reach for the famous ones they have seen in browsers, WebAssembly or performance blog posts.",
+   "answers": [
+    "AVX",
+    "SSE",
+    "AVX2",
+    "NEON",
+    "WebAssembly SIMD",
+    "AVX-512"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as any vector or SIMD instruction-set extension across architectures (x86, ARM, RISC-V, PowerPC), and they start with the mainstream ones and then branch out to other architectures.",
+   "answers": [
+    "AVX2",
+    "NEON",
+    "SSE2",
+    "AVX-512",
+    "SVE",
+    "RVV"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They think of the classic textbook SIMD extensions that appear in computer architecture courses, mostly Intel's historical lineage, and they would name them in historical order.",
+   "answers": [
+    "MMX",
+    "SSE",
+    "AVX",
+    "AltiVec",
+    "NEON",
+    "3DNow!"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They vaguely recognize SIMD extensions as CPU feature flags they have seen in CPU-Z, emulator requirements or game system requirements, and they name the ones they have seen on spec lists.",
+   "answers": [
+    "AVX",
+    "AVX2",
+    "SSE",
+    "SSE4.2",
+    "AVX-512",
+    "MMX"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only x86/Intel/AMD SIMD extensions (MMX, SSE, AVX families)",
+  "Only the headline family names rather than specific versions (SSE vs SSE4.1, AVX vs AVX2)",
+  "SIMD extensions of a specific non-x86 architecture such as ARM (NEON, SVE, SVE2, Helium/MVE) or RISC-V (RVV)",
+  "A programming-language, library or API level SIMD feature (Rust std::simd, .NET System.Numerics.Vector, WebAssembly SIMD, OpenMP simd, ISPC) rather than a hardware ISA extension",
+  "GPU-style SIMD/SIMT models (CUDA, warps) treated as SIMD extensions",
+  "Historic or vendor-specific extensions (3DNow!, AltiVec/VMX, VIS, MDMX, MAX, MIPS MSA)",
+  "Any extension with a SIMD component, such as Intel AMX, VNNI, or Cell SPU instructions"
+ ]
+}

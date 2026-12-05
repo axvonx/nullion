@@ -1,0 +1,137 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Rockbox",
+     "why": "It's firmware software, not a consumer device you'd buy."
+    },
+    {
+     "answer": "iPodLinux",
+     "why": "A hobbyist OS port, not a player product."
+    },
+    {
+     "answer": "Zune software",
+     "why": "Desktop sync software, not a portable player."
+    },
+    {
+     "answer": "MP3 player",
+     "why": "A generic category, not a specific device name."
+    },
+    {
+     "answer": "Portable Media Center",
+     "why": "A Microsoft platform/spec, not a specific product."
+    },
+    {
+     "answer": "Yoto",
+     "why": "A kids' audio-card player; not a typical portable media player."
+    },
+    {
+     "answer": "Archos",
+     "why": "Just a brand, not a specific player."
+    },
+    {
+     "answer": "Samsung Galaxy Player",
+     "why": "Essentially an Android phone without cellular; borderline."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Rockbox",
+     "why": "Firmware, not a hardware device."
+    },
+    {
+     "answer": "iPodLinux",
+     "why": "An OS port, not a device."
+    },
+    {
+     "answer": "Zune software",
+     "why": "PC software, not a dedicated player."
+    },
+    {
+     "answer": "MP3 player",
+     "why": "A generic category, not a model."
+    },
+    {
+     "answer": "Portable Media Center",
+     "why": "A software platform/reference spec, not a device itself."
+    },
+    {
+     "answer": "Yoto",
+     "why": "A kids' audio-card player; not a dedicated general-purpose media player."
+    },
+    {
+     "answer": "Samsung Galaxy Player",
+     "why": "A general-purpose Android device, not a dedicated player."
+    },
+    {
+     "answer": "iPod Touch",
+     "why": "A general-purpose iOS device rather than a dedicated player."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Rockbox",
+     "why": "Alternative firmware, not a product from the MP3 player era."
+    },
+    {
+     "answer": "iPodLinux",
+     "why": "A hobbyist port, not a well-known player."
+    },
+    {
+     "answer": "Zune software",
+     "why": "Software, not a player."
+    },
+    {
+     "answer": "Samsung Galaxy Player",
+     "why": "A post-MP3 Android device, outside the classic era."
+    },
+    {
+     "answer": "PonoPlayer",
+     "why": "A 2010s hi-res crowdfunded player, not the classic era."
+    },
+    {
+     "answer": "Yoto",
+     "why": "A modern kids' player, not the classic MP3 era."
+    },
+    {
+     "answer": "HiBy",
+     "why": "A modern audiophile brand, not the classic era."
+    },
+    {
+     "answer": "Astell&Kern",
+     "why": "A modern hi-res audiophile brand, not the classic era."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Zune software",
+     "why": "Desktop software, not a handheld device."
+    },
+    {
+     "answer": "MP3 player",
+     "why": "A generic category, not a specific device."
+    },
+    {
+     "answer": "Portable Media Center",
+     "why": "A Microsoft platform label, not a specific device."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

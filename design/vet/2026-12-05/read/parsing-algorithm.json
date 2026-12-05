@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a parsing algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name an algorithm for parsing text or data, most likely JSON, HTML, XML or other formats they handle daily, or a well-known parser type, and they would widen it to include parser approaches in general.",
+   "answers": [
+    "recursive descent",
+    "regex",
+    "DOM parsing",
+    "SAX",
+    "LL parser",
+    "JSON.parse"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a parsing technique used in compilers, protocol handling or firmware, such as a grammar-driven parser or a state machine for decoding byte streams, narrowing it to formal parsing of languages and protocols.",
+   "answers": [
+    "LR",
+    "recursive descent",
+    "LALR",
+    "state machine",
+    "LL(1)",
+    "yacc"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a formal parsing algorithm for context-free grammars from a compilers or theory course, so they would think of top-down and bottom-up named algorithms.",
+   "answers": [
+    "CYK",
+    "LL(1)",
+    "LR(1)",
+    "Earley",
+    "recursive descent",
+    "shift-reduce"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a way a computer reads and interprets text or files, and they would be unsure and guess at general terms they have heard of, widening it to anything that sounds like parsing or text matching.",
+   "answers": [
+    "regex",
+    "JSON",
+    "recursive descent",
+    "XML parser",
+    "string splitting",
+    "lexer"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a parsing algorithm in natural language processing (dependency parsing, constituency parsing, CKY for NLP, transition-based parsing)",
+  "Name a parser generator or tool (yacc, Bison, ANTLR) rather than an algorithm",
+  "Name a data format parser (JSON, XML, HTML, CSV parser) rather than a general algorithm",
+  "Name a string-matching or searching algorithm (KMP, Boyer-Moore, regex matching), widening parsing to text processing",
+  "Name a parsing algorithm in a broad sense such as Pratt parsing, PEG/packrat parsing, or parser combinators",
+  "Name a command-line argument parsing approach or library (getopt, argparse)",
+  "Name a protocol or binary format parsing technique (TLV decoding, packet dissection)"
+ ]
+}

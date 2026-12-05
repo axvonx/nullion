@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "MIN",
+   "verdict": "bank-gap",
+   "why": "MIN is a built-in function in Excel, Calc and Sheets and fits the math/statistics sub-kind. It is as common as MAX, which the bank has."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Reads it as a built-in function in Excel or Google Sheets, which is within scope. Their reveal objections are about obscurity or Sheets-only status, and Sheets is in scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to simple arithmetic and logic functions. They would object to GOOGLEFINANCE, IMPORTRANGE, HYPERLINK, ENCODEURL and LAMBDA, which fall outside that reading."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as any built-in spreadsheet function. Lookup, logical and statistical functions are only where they start, not a limit, so most of their objections are about relevance rather than membership."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Reads it as any Excel or Sheets formula. Their objections are about obscurity (BESSELJ, DSTDEVP) or Sheets-only status, and neither is a membership objection."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "GOOGLEFINANCE",
+   "objection": "systems engineer: a data fetch, not arithmetic or logic"
+  },
+  {
+   "answer": "IMPORTRANGE",
+   "objection": "systems engineer: a Sheets-only data import, not arithmetic or logic"
+  },
+  {
+   "answer": "HYPERLINK",
+   "objection": "systems engineer: it makes a link, not arithmetic or logic"
+  },
+  {
+   "answer": "ENCODEURL",
+   "objection": "systems engineer: URL string encoding, not arithmetic or logic"
+  },
+  {
+   "answer": "LAMBDA",
+   "objection": "systems engineer: defines custom functions, a language feature rather than a simple function"
+  }
+ ],
+ "clarity": 1,
+ "issue": "The prompt names no app, so players may assume Excel only or arithmetic and logic only, and the Sheets-only and web or data functions can feel out of place.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Excel, LibreOffice and Google Sheets each publish their own function lists, but the answer set is the union of three separate documented lists that someone has to merge.",
+ "structure": "fine"
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "British Tabulating Machine Company",
+     "why": "Punch-card tabulator maker from the early 1900s, not a computer hardware brand I'd think of."
+    },
+    {
+     "answer": "Benson-Lehner Corporation",
+     "why": "Obscure plotting and data-reduction equipment firm, not famous computer hardware."
+    },
+    {
+     "answer": "Reeves Instrument Corporation",
+     "why": "Analog instrument maker, not a computer company I'd recognize."
+    },
+    {
+     "answer": "Elliott Brothers",
+     "why": "Old instrument and early computer firm, not a well-known tech brand."
+    },
+    {
+     "answer": "Powers-Samas",
+     "why": "Punch-card machine maker, not what I'd call computer hardware."
+    },
+    {
+     "answer": "Eye-Fi",
+     "why": "Wireless SD cards for cameras; not really computer hardware."
+    },
+    {
+     "answer": "Linear Technology",
+     "why": "Analog chip maker, not famous computer hardware."
+    },
+    {
+     "answer": "Burr-Brown Corporation",
+     "why": "Analog component maker, not a computer hardware brand."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Nortel",
+     "why": "Telecom equipment maker went bankrupt; not computer hardware."
+    },
+    {
+     "answer": "PictureTel",
+     "why": "Videoconferencing vendor, not computer hardware."
+    },
+    {
+     "answer": "Eye-Fi",
+     "why": "Consumer wireless SD cards; not computer design or manufacture."
+    },
+    {
+     "answer": "Votrax",
+     "why": "Speech synthesizer maker, peripheral rather than computer hardware."
+    },
+    {
+     "answer": "Faroudja",
+     "why": "Video processing chips for TVs, not computer hardware."
+    },
+    {
+     "answer": "General Instrument",
+     "why": "Diversified electronics conglomerate, not specifically computer hardware."
+    },
+    {
+     "answer": "Chumby",
+     "why": "Consumer internet gadget, not really computer hardware."
+    },
+    {
+     "answer": "Leap Motion",
+     "why": "Motion controller peripheral; the brand still exists under Ultraleap."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Palm, Inc.",
+     "why": "Handheld and smartphone maker, not a mainframe or minicomputer era name."
+    },
+    {
+     "answer": "Cybiko",
+     "why": "Teen toy handheld, not a historically important computer maker."
+    },
+    {
+     "answer": "Chumby",
+     "why": "Consumer gadget, not a textbook computer maker."
+    },
+    {
+     "answer": "Eye-Fi",
+     "why": "Camera memory card gadget, not a textbook computer firm."
+    },
+    {
+     "answer": "Pixel Qi",
+     "why": "Display startup, not a computer or chip firm."
+    },
+    {
+     "answer": "Compaq",
+     "why": "Absorbed by HP, so it counts as a merger; I treat that as ending it but it's a PC clone maker, not a textbook name."
+    },
+    {
+     "answer": "Leap Motion",
+     "why": "Modern gesture controller startup, not textbook history."
+    },
+    {
+     "answer": "Drobo",
+     "why": "Consumer storage box, not historically important computing."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Nortel",
+     "why": "Telecom gear, not PCs, consoles, or gaming hardware."
+    },
+    {
+     "answer": "Wang Laboratories",
+     "why": "Office word processor and minicomputer maker, not gaming or home computers."
+    },
+    {
+     "answer": "Burroughs Corporation",
+     "why": "Mainframe maker, nothing I or my parents owned."
+    },
+    {
+     "answer": "Amdahl Corporation",
+     "why": "Mainframe maker, not a home computer brand."
+    },
+    {
+     "answer": "British Tabulating Machine Company",
+     "why": "Punch-card machines from decades back, not home hardware."
+    },
+    {
+     "answer": "Cavium",
+     "why": "Server networking chips, not consumer or gaming hardware."
+    },
+    {
+     "answer": "Violin Memory",
+     "why": "Enterprise flash storage, not consumer hardware."
+    },
+    {
+     "answer": "Mellanox Technologies",
+     "why": "Datacenter networking, not something gamers owned."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

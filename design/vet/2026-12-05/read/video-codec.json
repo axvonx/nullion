@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a video codec",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a video compression format/codec used for streaming or playback in browsers and apps, like what you pick when encoding video for the web.",
+   "answers": [
+    "h264",
+    "vp9",
+    "av1",
+    "h265",
+    "hevc",
+    "vp8"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a video compression standard or codec implementation, including hardware-decoded formats and standards from ITU/MPEG bodies.",
+   "answers": [
+    "h.264",
+    "h.265",
+    "av1",
+    "mpeg-2",
+    "vp9",
+    "h.266"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a video compression standard from the MPEG/ITU lineage, as in a multimedia or compression chapter.",
+   "answers": [
+    "mpeg-4",
+    "h.264",
+    "mpeg-2",
+    "h.261",
+    "h.265",
+    "mpeg-1"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a video format or codec they have seen when recording, ripping or downloading video, and they may blur codecs with file containers.",
+   "answers": [
+    "h264",
+    "h265",
+    "av1",
+    "xvid",
+    "divx",
+    "mp4"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Container formats (MP4, MKV, AVI, WebM) treated as codecs, a common conflation",
+  "Software codec implementations or encoders (x264, x265, libvpx, FFmpeg, NVENC) rather than the standards",
+  "Codec packs or players (K-Lite, VLC) as codecs",
+  "Historic or legacy codecs only (Cinepak, Indeo, RealVideo, Sorenson, DivX)",
+  "Professional or production/intermediate codecs (ProRes, DNxHD, CineForm)",
+  "Any codec including audio (MP3, AAC, Opus) read as a generic codec",
+  "Broadcast or streaming standards (ATSC, DVB) or webcam/video-call codecs (H.263, VP8)",
+  "Lossless or screen-capture codecs (FFV1, HuffYUV, Lagarith, UT Video)"
+ ]
+}

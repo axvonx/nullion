@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a DRM or copy-protection scheme",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a digital rights management system or software license/copy-protection technology, leaning toward media and app DRM such as video streaming and app stores, and also license-key schemes.",
+   "answers": [
+    "Widevine",
+    "FairPlay",
+    "PlayReady",
+    "Denuvo",
+    "license key",
+    "HDCP"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a hardware or low-level content or copy protection mechanism, such as media encryption, secure boot-style attestation, dongles, or disc and console protections, widening to any DRM.",
+   "answers": [
+    "HDCP",
+    "CSS",
+    "AACS",
+    "dongle",
+    "TPM",
+    "Widevine"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known digital rights management or software copy-protection scheme from the textbook canon, mostly media-focused and historical, such as DVD and Blu-ray encryption.",
+   "answers": [
+    "CSS",
+    "AACS",
+    "DRM",
+    "FairPlay",
+    "Widevine",
+    "SecuROM"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a PC game or media copy protection that gamers have complained about or cracked, narrowing to games, with disc-era schemes and Steam also in mind.",
+   "answers": [
+    "Denuvo",
+    "SecuROM",
+    "StarForce",
+    "Steam",
+    "SafeDisc",
+    "Origin"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only video game copy protection (Denuvo, SecuROM, SafeDisc, StarForce, Steam CEG)",
+  "Only media and streaming content protection (Widevine, FairPlay, PlayReady, HDCP, CSS, AACS)",
+  "Only physical or hardware copy protection (dongles, floppy-disk tricks, code wheels, laserlock)",
+  "Software licensing and activation systems (license keys, product activation, FlexLM, Microsoft Genuine Advantage)",
+  "Platform or storefront DRM products (Steam, Epic, GOG Galaxy as DRM-free contrast, Apple App Store, Kindle DRM, Adobe Adept)",
+  "Historical or retro copy protection (manual lookups, Lenslok, code wheels, Copy-lock, Alpha-Disc)",
+  "Music or e-book DRM specifically (FairPlay, Windows Media DRM, Adobe Adept, Kindle KFX)",
+  "Anti-tamper or obfuscation tools (VMProtect, Themida, Arxan) counted as copy protection",
+  "Generic mechanism names such as watermarking, encryption, or activation counted as schemes"
+ ]
+}

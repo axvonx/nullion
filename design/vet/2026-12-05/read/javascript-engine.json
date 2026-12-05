@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a JavaScript engine",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a JS runtime/engine that executes JavaScript, mostly the browser engines and Node's engine, possibly confusing engines with runtimes like Node or Deno.",
+   "answers": [
+    "V8",
+    "SpiderMonkey",
+    "JavaScriptCore",
+    "Node",
+    "Chakra",
+    "Deno"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an implementation of a JS interpreter/VM, including small embeddable engines for constrained devices, not just browser ones.",
+   "answers": [
+    "V8",
+    "QuickJS",
+    "Duktape",
+    "SpiderMonkey",
+    "JavaScriptCore",
+    "JerryScript"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a JavaScript engine (interpreter/JIT-compiling VM) that implements ECMAScript, the well-known browser ones first.",
+   "answers": [
+    "V8",
+    "SpiderMonkey",
+    "JavaScriptCore",
+    "Chakra",
+    "Rhino",
+    "Nashorn"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something that runs JavaScript in browsers or apps, likely thinking of browsers and Node/Chrome rather than strict engine names.",
+   "answers": [
+    "V8",
+    "Chrome",
+    "Node",
+    "SpiderMonkey",
+    "Firefox",
+    "Chakra"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A JavaScript runtime or platform (Node.js, Deno, Bun) rather than a strict engine",
+  "A browser that contains a JS engine (Chrome, Firefox, Safari, Edge)",
+  "A JavaScript framework or library (React, Angular, Vue), reading 'engine' loosely",
+  "A game engine written in or scripted with JavaScript (Phaser, Three.js, Babylon.js, PlayCanvas)",
+  "A template engine or rendering engine for JavaScript (Handlebars, EJS, Blink, WebKit)",
+  "A JS engine for the JVM specifically (Rhino, Nashorn, GraalJS)",
+  "An embeddable or lightweight JS engine for IoT/embedded use (QuickJS, Duktape, Espruino, JerryScript, Hermes)",
+  "A historical JS engine (Chakra, JScript, Carakan, Nitro, Futhark, KJS)"
+ ]
+}

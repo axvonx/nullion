@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Xerlin",
+     "why": "It's an XML tree editor, not a general text or code editor."
+    },
+    {
+     "answer": "Aewan",
+     "why": "It edits ASCII art, which isn't a text editor in the code-editing sense."
+    },
+    {
+     "answer": "CPEditor",
+     "why": "It's a niche competitive-programming tool, not a mainstream text editor."
+    },
+    {
+     "answer": "Source Program Maintenance Online II",
+     "why": "It's an obscure mainframe utility, nothing I'd call a text editor."
+    },
+    {
+     "answer": "Univac Text Editor",
+     "why": "It's a vintage mainframe tool that has nothing to do with the editors I use."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Notepad",
+     "why": "It's a Windows GUI editor, outside the Unix terminal tradition."
+    },
+    {
+     "answer": "Notepad++",
+     "why": "It's a Windows GUI editor, not a Unix terminal one."
+    },
+    {
+     "answer": "VS Code",
+     "why": "It's an Electron GUI IDE-like tool, not a Unix-tradition editor."
+    },
+    {
+     "answer": "Atom",
+     "why": "It's an Electron GUI editor, not a Unix terminal one."
+    },
+    {
+     "answer": "TextEdit",
+     "why": "It's a macOS rich-text app, not a Unix editor."
+    },
+    {
+     "answer": "MS-DOS Editor",
+     "why": "It's DOS, not Unix."
+    },
+    {
+     "answer": "SimpleText",
+     "why": "It's a classic Mac OS app with no Unix lineage."
+    },
+    {
+     "answer": "Brackets",
+     "why": "It's a web-dev GUI editor, not a Unix terminal one."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Xerlin",
+     "why": "It's an XML-specific editor, not for plain text files."
+    },
+    {
+     "answer": "Aewan",
+     "why": "It's an ASCII art editor, not a plain-text editor."
+    },
+    {
+     "answer": "CPEditor",
+     "why": "It's a competitive-programming IDE, not a plain text editor."
+    },
+    {
+     "answer": "VS Code",
+     "why": "It's a full IDE-like environment, beyond a plain text editor."
+    },
+    {
+     "answer": "Light Table",
+     "why": "It's an IDE-style tool, not a plain text editor."
+    },
+    {
+     "answer": "Panic Nova",
+     "why": "It's a modern IDE-like code editor, not a plain text one."
+    },
+    {
+     "answer": "elementary Code",
+     "why": "It's a desktop-specific code editor, not a plain text editor."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "TECO",
+     "why": "It's an arcane command-language tool, not a simple app."
+    },
+    {
+     "answer": "ed",
+     "why": "It's a line editor with no visible text, not a simple app for writing."
+    },
+    {
+     "answer": "SciTECO",
+     "why": "It's a cryptic macro-language editor, not a simple app."
+    },
+    {
+     "answer": "Xerlin",
+     "why": "It's an XML tree tool, not a simple text editor."
+    },
+    {
+     "answer": "Aewan",
+     "why": "It's for making ASCII art, not for writing text."
+    },
+    {
+     "answer": "CPEditor",
+     "why": "It's a competitive-programming tool, not a simple text app."
+    },
+    {
+     "answer": "SlickEdit",
+     "why": "It's a heavy professional IDE, not a simple text app."
+    },
+    {
+     "answer": "Source Program Maintenance Online II",
+     "why": "It's a mainframe tool I wouldn't think of as a text editor."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

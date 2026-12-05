@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a DNS record type",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any DNS record type, thinking of the records they set in a domain registrar or Cloudflare panel when pointing a site or email at a host.",
+   "answers": [
+    "A",
+    "CNAME",
+    "MX",
+    "TXT",
+    "AAAA",
+    "NS"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name any standard DNS resource record type, leaning toward the infrastructure and zone-file records used to run name servers and reverse lookups.",
+   "answers": [
+    "A",
+    "AAAA",
+    "NS",
+    "PTR",
+    "SOA",
+    "CNAME"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name any DNS resource record type from the textbook list (RFC 1035 core types), as in a networking course table.",
+   "answers": [
+    "A",
+    "NS",
+    "CNAME",
+    "MX",
+    "SOA",
+    "PTR"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a DNS record they have seen when setting up a game server, home lab, Minecraft domain or email, so mostly the common ones they've edited in a DNS panel.",
+   "answers": [
+    "A",
+    "CNAME",
+    "TXT",
+    "MX",
+    "SRV",
+    "AAAA"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrower: only records in everyday use (A, AAAA, CNAME, MX, TXT), so obscure types would be seen as not counting",
+  "Wider: any type in the IANA registry, including obscure, obsolete and experimental ones (HINFO, WKS, MD, MF, NULL, AFSDB, ISDN, X25)",
+  "Security-focused: DNSSEC and certificate-related records (DNSKEY, RRSIG, DS, NSEC, NSEC3, TLSA, CAA, SSHFP)",
+  "Pseudo-types and query types counted as record types (ANY, AXFR, IXFR, OPT)",
+  "Email-focused: records for mail authentication and routing (MX, TXT, SPF, DKIM, DMARC)",
+  "Spelled-out names rather than mnemonics (Address record, Canonical Name, Mail Exchange, Name Server, Pointer, Start of Authority)",
+  "Service-discovery and modern records (SRV, NAPTR, SVCB, HTTPS, URI)",
+  "Provider-specific pseudo-records presented as record types (ALIAS, ANAME, URL redirect, Cloudflare proxied records)",
+  "Obsolete or deprecated types counted separately (SPF type 99 as distinct from TXT)"
+ ]
+}

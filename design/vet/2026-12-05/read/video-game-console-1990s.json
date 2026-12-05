@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a video game console from the 1990s",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any well-known home gaming console released in the 1990s, so they think of the big mainstream ones like PlayStation and Nintendo 64, and mostly ignore handhelds and obscure systems.",
+   "answers": [
+    "PlayStation",
+    "Nintendo 64",
+    "Sega Genesis",
+    "Super Nintendo",
+    "Sega Saturn",
+    "Dreamcast"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a game console that launched in the 1990s, which widens to include lesser-known and technically notable hardware such as the 3DO, Jaguar and Neo Geo, and possibly handhelds.",
+   "answers": [
+    "Sega Saturn",
+    "Nintendo 64",
+    "PlayStation",
+    "Atari Jaguar",
+    "3DO",
+    "Neo Geo"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a home video game console from the 1990s, so they stick to the famous mainstream systems and probably start with Nintendo and Sony.",
+   "answers": [
+    "PlayStation",
+    "N64",
+    "SNES",
+    "Sega Genesis",
+    "Dreamcast",
+    "Game Boy"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any console released in the 1990s, including handhelds and obscure or regional systems, and they would try to pick ones that are less obvious to score higher.",
+   "answers": [
+    "Sega Saturn",
+    "Neo Geo",
+    "Atari Jaguar",
+    "TurboGrafx-16",
+    "3DO",
+    "Game Gear"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only home consoles, excluding handhelds like Game Boy, Game Gear and Lynx",
+  "Handhelds count as consoles, so Game Boy, Game Gear, Atari Lynx and WonderSwan are valid",
+  "Consoles first released (launched) in the 1990s only, versus any console that was sold or popular during the 1990s such as the NES or Atari 2600",
+  "Region-specific releases count, such as Super Famicom, PC Engine, Mega Drive, PC-FX and Playdia",
+  "Name must be an exact console model versus a brand or family such as Nintendo, Sega or Sony",
+  "Include add-ons and variants such as Sega CD, Sega 32X, Virtual Boy, Game Boy Color and PlayStation 1 Slim",
+  "Include PC-based or computer-console hybrids such as Amiga CD32, CDTV, Pippin and FM Towns Marty",
+  "Release counted in any region, including 1990s consoles that only launched in Japan or Europe"
+ ]
+}

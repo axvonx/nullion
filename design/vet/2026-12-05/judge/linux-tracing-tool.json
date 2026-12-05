@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "gdb",
+   "verdict": "scope-out",
+   "why": "Three of four players typed it, and debugging is a sensible reading, but the scope excludes debuggers (only rr counts)."
+  },
+  {
+   "guess": "wireshark",
+   "verdict": "scope-out",
+   "why": "Packet tracing is a sensible reading of 'tracing tool', yet the scope excludes network analysers, even though tcpdump is accepted by the obvious-answer audit. Players will find that inconsistent."
+  },
+  {
+   "guess": "htop",
+   "verdict": "fair",
+   "why": "A process monitor, not a tracer, so it is outside the scope under any tracing reading."
+  },
+  {
+   "guess": "top",
+   "verdict": "fair",
+   "why": "A live resource monitor that records no execution trace."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Counts any inspecting or debugging utility, including profilers and gdb, which the scope excludes."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to kernel tracing. They would object to Valgrind, gprof, apitrace, OProfile, javacalls, rubystat, phpflow and auditd, which sit outside that sense."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Starts from syscall and library tracers but adds debuggers and profilers such as gdb and valgrind."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Counts any command-line watcher or monitor and network sniffers (wireshark, htop, top), and does not know most bank names."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Valgrind",
+   "objection": "Systems engineer reading: a user-space memory checker, not kernel tracing."
+  },
+  {
+   "answer": "gprof",
+   "objection": "Systems engineer reading: a compile-time user-space profiler, not kernel tracing."
+  },
+  {
+   "answer": "apitrace",
+   "objection": "Systems engineer reading: traces OpenGL/graphics API calls, not Linux kernel tracing."
+  },
+  {
+   "answer": "javacalls",
+   "objection": "Systems engineer reading: a Java-runtime script, not kernel tracing."
+  },
+  {
+   "answer": "auditd",
+   "objection": "Systems engineer reading: a security audit daemon, not a tracing tool."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'tracing tool' as any debugging, profiling or network tool, so gdb and wireshark are turned away, while the bank accepts tcpdump, Valgrind and gprof and also holds obscure ftrace internals.",
+ "reword": "Name a Linux tool for tracing kernel or program execution (like strace)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named tools, but they must be assembled from bcc, bpftrace, perf-tools, kernel docs and perf source, with no single registry.",
+ "structure": "fine"
+}

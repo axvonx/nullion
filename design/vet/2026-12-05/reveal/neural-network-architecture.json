@@ -1,0 +1,149 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "efficiently updatable neural network",
+     "why": "That's a chess-engine evaluation network (NNUE), not something I'd think of as a deep learning model type."
+    },
+    {
+     "answer": "Receptron",
+     "why": "Never seen it in any ML library; it's not a recognized architecture."
+    },
+    {
+     "answer": "compositional pattern-producing network",
+     "why": "It's an evolutionary-computation niche thing, not a deep learning model type."
+    },
+    {
+     "answer": "cerebellar model articulation controller",
+     "why": "It's an old control-theory model, not an ML library architecture."
+    },
+    {
+     "answer": "adaptive neuro fuzzy inference system",
+     "why": "It's a fuzzy-logic hybrid, not a deep learning architecture."
+    },
+    {
+     "answer": "group method of data handling",
+     "why": "It's a statistical modelling method, not a neural network architecture."
+    },
+    {
+     "answer": "hierarchical temporal memory",
+     "why": "It's a Numenta brain theory, not a standard deep learning model."
+    },
+    {
+     "answer": "early-exit network",
+     "why": "It's an inference technique applied to existing networks, not an architecture type."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Helmholtz machine",
+     "why": "It's a theoretical generative model with no edge or accelerator relevance."
+    },
+    {
+     "answer": "Grossberg network",
+     "why": "It's a textbook theoretical model, not something that runs on inference hardware."
+    },
+    {
+     "answer": "interactive activation and competition networks",
+     "why": "It's a cognitive-psychology model, not a deployable architecture."
+    },
+    {
+     "answer": "bidirectional associative memory",
+     "why": "It's a classic theoretical memory model, not a deployment architecture."
+    },
+    {
+     "answer": "Receptron",
+     "why": "It's not a known architecture for inference hardware."
+    },
+    {
+     "answer": "compositional pattern-producing network",
+     "why": "It's an evolutionary art and generation tool, not an edge model."
+    },
+    {
+     "answer": "hierarchical temporal memory",
+     "why": "It's a brain-theory framework, not a deployable network topology."
+    },
+    {
+     "answer": "tensor product network",
+     "why": "It's an abstract cognitive-science construct, not a practical model."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "efficiently updatable neural network",
+     "why": "It's a chess-engine evaluation network, not a canonical course architecture."
+    },
+    {
+     "answer": "Receptron",
+     "why": "It's not in any textbook I know and seems too niche to count as canonical."
+    },
+    {
+     "answer": "early-exit network",
+     "why": "It's an inference technique, not a network family."
+    },
+    {
+     "answer": "hypernetwork",
+     "why": "It's a technique of one network generating weights for another, not a canonical family."
+    },
+    {
+     "answer": "group method of data handling",
+     "why": "My course treats it as a polynomial regression method, not a neural network."
+    },
+    {
+     "answer": "adaptive neuro fuzzy inference system",
+     "why": "It's a fuzzy-logic hybrid system rather than a standard neural network family."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "ADALINE",
+     "why": "It's an obscure old-school model, nothing like the AI I know from chatbots and image generators."
+    },
+    {
+     "answer": "Elman network",
+     "why": "It's an old academic term, not a buzzword for modern AI models."
+    },
+    {
+     "answer": "radial basis function network",
+     "why": "It's a math-textbook term, not like the AI behind chatbots and image generators."
+    },
+    {
+     "answer": "cerebellar model articulation controller",
+     "why": "It sounds like a control-system device rather than an AI model."
+    },
+    {
+     "answer": "neural gas",
+     "why": "It sounds like a physics or chemistry term, not an AI model."
+    },
+    {
+     "answer": "general regression neural network",
+     "why": "It's a statistics method, not a chatbot-or-image-generator style AI."
+    },
+    {
+     "answer": "learning vector quantization",
+     "why": "It's a classic classification algorithm, not a buzzword AI model."
+    },
+    {
+     "answer": "group method of data handling",
+     "why": "It sounds like a data-processing method, not an AI model."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

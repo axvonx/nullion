@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Frama-C",
+     "why": "Formal verification framework for C, not a linter or code-quality scanner I'd run in CI."
+    },
+    {
+     "answer": "Liquid Haskell",
+     "why": "Refinement type verifier for Haskell, not a linter."
+    },
+    {
+     "answer": "KeY",
+     "why": "Deductive Java verification tool, not a code-quality scanner."
+    },
+    {
+     "answer": "Astrée",
+     "why": "Abstract-interpretation analyzer for safety-critical C, not something web devs use."
+    },
+    {
+     "answer": "C Bounded Model Checker",
+     "why": "Model checker for C programs, not a linter."
+    },
+    {
+     "answer": "Dialyzer",
+     "why": "Erlang type discrepancy tool, not a mainstream linter."
+    },
+    {
+     "answer": "Joern",
+     "why": "Code property graph research platform, not a linter."
+    },
+    {
+     "answer": "Fluctuat",
+     "why": "Floating-point abstract-interpretation analyzer, far from linting."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "ESLint",
+     "why": "JavaScript linter, not C/C++ or binaries."
+    },
+    {
+     "answer": "RuboCop",
+     "why": "Ruby style linter, not systems analysis."
+    },
+    {
+     "answer": "Biome",
+     "why": "JS/TS formatter and linter, not a bug finder for C/C++."
+    },
+    {
+     "answer": "pycodestyle",
+     "why": "Python style checker only, not a bug finder."
+    },
+    {
+     "answer": "rumdl",
+     "why": "Markdown linter, not source or binary analysis."
+    },
+    {
+     "answer": "hadolint",
+     "why": "Dockerfile linter, not C/C++ analysis."
+    },
+    {
+     "answer": "zizmor",
+     "why": "GitHub Actions workflow linter, not a code analyzer."
+    },
+    {
+     "answer": "checkmake",
+     "why": "Makefile linter, not C/C++ analysis."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "pycodestyle",
+     "why": "Only checks PEP 8 formatting, not program analysis."
+    },
+    {
+     "answer": "rumdl",
+     "why": "Markdown linter, not program analysis."
+    },
+    {
+     "answer": "Veracode",
+     "why": "Commercial scanning platform, more product than analysis technique."
+    },
+    {
+     "answer": "Snyk Code",
+     "why": "Commercial product label rather than a classic analysis tool."
+    },
+    {
+     "answer": "guarddog",
+     "why": "Malicious-package scanner, not program analysis in the textbook sense."
+    },
+    {
+     "answer": "govulncheck",
+     "why": "Mostly a dependency vulnerability checker."
+    },
+    {
+     "answer": "deptry",
+     "why": "Checks dependency declarations, not program analysis."
+    },
+    {
+     "answer": "CodeScene",
+     "why": "Analyzes repository history and behavior, not static program analysis."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "ESLint",
+     "why": "A code linter, not Ghidra-style file inspection."
+    },
+    {
+     "answer": "SonarQube",
+     "why": "Code quality dashboard for developers, not reverse engineering."
+    },
+    {
+     "answer": "Pylint",
+     "why": "Source linter, not inspecting programs or files."
+    },
+    {
+     "answer": "RuboCop",
+     "why": "Ruby style checker, not a malware or reverse engineering tool."
+    },
+    {
+     "answer": "Checkstyle",
+     "why": "Java formatting checker, not file or binary inspection."
+    },
+    {
+     "answer": "Biome",
+     "why": "Web code formatter and linter, not analysis of programs."
+    },
+    {
+     "answer": "hadolint",
+     "why": "Dockerfile linter, not inspecting programs."
+    },
+    {
+     "answer": "rumdl",
+     "why": "Markdown linter, not program inspection."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

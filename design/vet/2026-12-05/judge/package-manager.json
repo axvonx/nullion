@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "maven",
+   "verdict": "scope-out",
+   "why": "Many players read 'package manager' as any language dependency manager, and Maven fetches and resolves dependencies, but the scope excludes build systems."
+  },
+  {
+   "guess": "steam",
+   "verdict": "fair",
+   "why": "Steam is a game store and launcher. It is an app store or distribution platform, outside the package-manager sense."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Thinks of language ecosystem tools first, but the scope covers those and OS managers alike."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Leads with OS-level managers, and the scope includes both OS and language tools."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as install, upgrade, remove and resolve dependencies, which is the scope definition. Maven was typed under a build-tool reading."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of tools that install apps on a computer. Would object to Cabal, Conan, vcpkg, Hex, Pub, DUB and Bundler as developer library tools."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Windows Installer",
+   "objection": "Raised by all four readers: it is an MSI install service that does not resolve dependencies, not a package manager."
+  },
+  {
+   "answer": "Emdebian Grip",
+   "objection": "Raised by all four readers: it is a Debian-derived distribution, not a package manager."
+  },
+  {
+   "answer": "PackageKit",
+   "objection": "Raised by three readers: it is a D-Bus abstraction layer over real package managers, not a manager people name."
+  },
+  {
+   "answer": "Synaptic",
+   "objection": "Raised by three readers: it is a GUI front-end over apt, not itself the package manager."
+  },
+  {
+   "answer": "Conan",
+   "objection": "The gamer reading (tools that install apps) rejects it as a C/C++ library tool for programmers."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players who read 'package manager' as any dependency tool are turned away on Maven, and every reader balks at non-manager bank entries like Windows Installer and Emdebian Grip.",
+ "reword": "Name a package manager (a tool like apt, npm or Homebrew, not a build tool or app store)",
+ "sourcing": "curated",
+ "sourcing_why": "Package managers are real, named tools, but no single registry lists them. They must be assembled from distro, language and OS sources.",
+ "structure": "fine"
+}

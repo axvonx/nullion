@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "speculative execution",
+     "why": "That's a CPU hardware feature, not something a compiler or bundler does."
+    },
+    {
+     "answer": "instruction scheduling",
+     "why": "Low-level backend detail, not the build-tool optimizations I think of."
+    },
+    {
+     "answer": "register allocation",
+     "why": "Backend machine-code concern, not a build/bundler optimization."
+    },
+    {
+     "answer": "shrink wrapping",
+     "why": "Machine-level prologue/epilogue placement, far from my sense of the prompt."
+    },
+    {
+     "answer": "software pipelining",
+     "why": "Machine-level scheduling for CPUs, not a build or bundler technique."
+    },
+    {
+     "answer": "loop-closed SSA",
+     "why": "Compiler-internal IR form, not an optimization that makes code faster or smaller."
+    },
+    {
+     "answer": "superword-level parallelism",
+     "why": "Low-level SIMD backend technique, not a web/app build optimization."
+    },
+    {
+     "answer": "bypass slow division",
+     "why": "CPU-specific machine-level trick, not something I'd call a build optimization."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "tree shaking",
+     "why": "JS bundler technique, not a GCC/LLVM machine-code optimization."
+    },
+    {
+     "answer": "speculative execution",
+     "why": "That's CPU hardware behavior, not a compiler transformation."
+    },
+    {
+     "answer": "partial evaluation",
+     "why": "Program-specialization theory, not a backend -O2/-O3 optimization."
+    },
+    {
+     "answer": "deforestation",
+     "why": "Functional-language transformation, not a GCC/LLVM backend optimization."
+    },
+    {
+     "answer": "escape analysis",
+     "why": "Mostly a JVM/Go managed-runtime technique, not what -O2 does in GCC/LLVM."
+    },
+    {
+     "answer": "loop-closed SSA",
+     "why": "An IR form, not an optimization that changes the machine code."
+    },
+    {
+     "answer": "compile-time function execution",
+     "why": "A language feature (D CTFE) rather than a backend optimization."
+    },
+    {
+     "answer": "flattening transformation",
+     "why": "Nested data-parallel language transformation, not a GCC/LLVM backend pass."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "tree shaking",
+     "why": "A JS bundler feature, not a classic textbook compiler pass."
+    },
+    {
+     "answer": "speculative execution",
+     "why": "CPU hardware mechanism, not a compiler optimization."
+    },
+    {
+     "answer": "profile-guided optimization",
+     "why": "A workflow or build strategy, not a textbook IR or data-flow pass."
+    },
+    {
+     "answer": "link-time optimization",
+     "why": "A build stage or mode, not a classic pass."
+    },
+    {
+     "answer": "automatic parallelization",
+     "why": "Not a classic textbook pass; it's more advanced and specialized."
+    },
+    {
+     "answer": "loop-closed SSA",
+     "why": "An IR form or property, not an optimization."
+    },
+    {
+     "answer": "mem2reg",
+     "why": "An LLVM-specific pass name, not a textbook term."
+    },
+    {
+     "answer": "code layout",
+     "why": "Vague, and not a classic pass in the textbooks."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "loop-closed SSA",
+     "why": "Sounds like an internal data format, not a setting or trick that speeds things up."
+    },
+    {
+     "answer": "constraint elimination",
+     "why": "Abstract jargon, doesn't seem like a speed setting or trick."
+    },
+    {
+     "answer": "critical edge splitting",
+     "why": "Graph-theory term, not something that makes software run faster."
+    },
+    {
+     "answer": "speculative execution",
+     "why": "A CPU feature, not a compiler flag or build setting."
+    },
+    {
+     "answer": "n-ary reassociation",
+     "why": "Algebra jargon, not a speed setting or trick."
+    },
+    {
+     "answer": "deforestation",
+     "why": "Sounds unrelated to speeding up software; not a flag or build setting."
+    },
+    {
+     "answer": "partial evaluation",
+     "why": "Theory term, not a flag or setting I'd know."
+    },
+    {
+     "answer": "flattening transformation",
+     "why": "Theory-sounding, not a build setting or trick."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

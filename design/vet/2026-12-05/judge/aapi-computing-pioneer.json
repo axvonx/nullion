@@ -1,0 +1,90 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Morris Chang",
+   "verdict": "bank-gap",
+   "why": "Wikipedia calls him a Taiwanese-American engineer and businessman, and as founder of TSMC he fits the hardware and company-founder scope. The bank already holds other chip founders."
+  },
+  {
+   "guess": "Federico Faggin",
+   "verdict": "fair",
+   "why": "Italian-American, so not AAPI."
+  },
+  {
+   "guess": "Dave Cutler",
+   "verdict": "fair",
+   "why": "Not AAPI."
+  },
+  {
+   "guess": "Manuel Blum",
+   "verdict": "fair",
+   "why": "Venezuelan-American, so not AAPI."
+  },
+  {
+   "guess": "Leslie Lamport",
+   "verdict": "fair",
+   "why": "Not AAPI."
+  },
+  {
+   "guess": "Shafi Goldwasser",
+   "verdict": "fair",
+   "why": "Israeli-American. Wikipedia does not classify her as Asian American, and the scope excludes West Asian people."
+  },
+  {
+   "guess": "Jawed Karim",
+   "verdict": "bank-gap",
+   "why": "YouTube co-founder of Bangladeshi descent. The bank includes co-founder Steve Chen, so his absence is a gap."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Reads it as famous AAPI tech founders, CEOs and engineers, which fits the scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to hardware, chip or systems engineers and inventors. Would object to Satya Nadella, Sundar Pichai, Jerry Yang, Steve Chen, Alexandr Wang, Nikesh Arora, Scott Wu and Tien Tzuo."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits it to academics and theorists. Would object to Jerry Yang, Steve Chen, Sabeer Bhatia, Satya Nadella, Sundar Pichai, Jensen Huang, Scott Wu and Nikesh Arora."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits it to well-known industry and company figures. Would mildly object to Andrew Yao, Madhu Sudan, Sanjeev Arora, Umesh Vazirani, Subhash Kak, Leon O. Chua, Thomas Kailath and Jiawei Han."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Satya Nadella",
+   "objection": "Hardware and systems reader: a corporate executive, not an engineer or inventor."
+  },
+  {
+   "answer": "Jerry Yang",
+   "objection": "Textbook reader: a web company founder, not a researcher or theorist."
+  },
+  {
+   "answer": "Nikesh Arora",
+   "objection": "Both the hardware reader and the textbook reader: a business executive with no technical contribution."
+  },
+  {
+   "answer": "Scott Wu",
+   "objection": "Hardware and textbook readers: an AI coding startup founder, not a foundational contributor."
+  },
+  {
+   "answer": "Madhu Sudan",
+   "objection": "Industry reader: a theory academic, not a company or product figure."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Pioneer' and 'computing' leave open whether answers are executives, hardware inventors or academics, so engineer-minded and textbook-minded players object to the many founders and CEOs, and a valid chip founder (Morris Chang) was turned away.",
+ "reword": "Name an Asian American or Pacific Islander person notable in computing (founder, engineer or researcher)",
+ "sourcing": "open-ended",
+ "sourcing_why": "Membership depends on Wikipedia's AAPI classification plus a judgement of computing notability, with no authoritative list.",
+ "structure": "The Pacific Islander half has no bank entries, so the category is effectively Asian American only."
+}

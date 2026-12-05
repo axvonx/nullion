@@ -1,0 +1,64 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Angular",
+   "verdict": "bank-gap",
+   "why": "Scope lists Angular's injector, and the bank has 'Angular injector'. The bare name 'Angular' is a missing alias."
+  },
+  {
+   "guess": "Fruit",
+   "verdict": "bank-gap",
+   "why": "Google Fruit is in scope and in the bank. The short form 'Fruit' is a missing alias."
+  },
+  {
+   "guess": "CDI",
+   "verdict": "bank-gap",
+   "why": "Scope accepts standards-based containers named by their spec, so CDI is in scope. The bank has only Weld."
+  },
+  {
+   "guess": "Zenject",
+   "verdict": "bank-gap",
+   "why": "Zenject is a well-known Unity-engine DI framework and fits the scope, which covers any language. The bank is missing it."
+  },
+  {
+   "guess": ".NET",
+   "verdict": "fair",
+   "why": "A platform, not a DI framework."
+  },
+  {
+   "guess": "Docker",
+   "verdict": "fair",
+   "why": "A container runtime, unrelated to DI."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Scans mainstream JVM, .NET, JS and PHP containers, which is the scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Leans toward C++ (Boost.DI, Fruit, Hypodermic) but accepts general-purpose and Java answers. C++ is in scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Thinks of the classic Java containers, all of which are in scope."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Guesses at named frameworks. Zenject is a correct guess that the bank missed."
+  }
+ ],
+ "surprises": [],
+ "clarity": 1,
+ "issue": "'Framework' suggests only full frameworks, but small containers like Pimple count, and 'Unity' collides with the game engine name. Both draw mild reveal objections.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "No single registry defines DI containers. They have to be assembled from per-language ecosystem lists, package indexes and GitHub.",
+ "structure": "fine"
+}

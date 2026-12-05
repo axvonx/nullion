@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Game Boy",
+     "why": "Handheld, not a home console."
+    },
+    {
+     "answer": "PlayStation Portable",
+     "why": "Handheld, not a home console."
+    },
+    {
+     "answer": "Nintendo DS",
+     "why": "Handheld, not a home console."
+    },
+    {
+     "answer": "Playdate",
+     "why": "Tiny handheld indie device, not a mainstream home console."
+    },
+    {
+     "answer": "Game & Watch",
+     "why": "Single-game handheld LCD toy, not a console."
+    },
+    {
+     "answer": "Barcode Battler",
+     "why": "Handheld gadget, not a home console."
+    },
+    {
+     "answer": "Arduboy",
+     "why": "Hobbyist handheld dev kit, not a mainstream console."
+    },
+    {
+     "answer": "ZX Spectrum Vega",
+     "why": "Retro home computer clone, effectively a PC-style device."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Merlin",
+     "why": "Electronic handheld toy, not a gaming platform with a real architecture."
+    },
+    {
+     "answer": "Stunt Cycle",
+     "why": "Single-game dedicated toy, not a platform."
+    },
+    {
+     "answer": "Game & Watch",
+     "why": "Fixed-function LCD game, not a programmable platform."
+    },
+    {
+     "answer": "Pixter",
+     "why": "Children's drawing toy, not a gaming platform."
+    },
+    {
+     "answer": "Gameroom Tele-Pong",
+     "why": "Hardwired Pong-chip unit, no programmable platform."
+    },
+    {
+     "answer": "Atari Flashback",
+     "why": "Plug-and-play emulation box, not an original platform."
+    },
+    {
+     "answer": "TV Tennis Electrotennis",
+     "why": "Hardwired discrete-logic Pong clone, not a platform."
+    },
+    {
+     "answer": "Action Max",
+     "why": "VHS-based light-gun accessory, not a real gaming SoC platform."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Barcode Battler",
+     "why": "Obscure toy gadget, not a famous console."
+    },
+    {
+     "answer": "Pixter",
+     "why": "Kids' toy, not a console."
+    },
+    {
+     "answer": "Merlin",
+     "why": "Handheld electronic toy, not a console."
+    },
+    {
+     "answer": "Stunt Cycle",
+     "why": "Toy, not a console."
+    },
+    {
+     "answer": "Thumby",
+     "why": "Tiny hobbyist keychain gadget, not a famous console."
+    },
+    {
+     "answer": "Arduboy",
+     "why": "Hobbyist Arduino-based gadget, not a famous console."
+    },
+    {
+     "answer": "ZX Spectrum Vega",
+     "why": "Retro computer clone, not a console."
+    },
+    {
+     "answer": "Design Master Denshi Mangajuku",
+     "why": "Drawing/educational gadget, not a game console."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Merlin",
+     "why": "Electronic toy, not a console."
+    },
+    {
+     "answer": "Design Master Denshi Mangajuku",
+     "why": "Drawing/manga-education device, not a game console."
+    },
+    {
+     "answer": "Pixter",
+     "why": "Kids' drawing toy, not a game console."
+    },
+    {
+     "answer": "Stunt Cycle",
+     "why": "Single-game toy, not a console."
+    },
+    {
+     "answer": "Video Challenger",
+     "why": "Interactive VHS toy, not really a console."
+    },
+    {
+     "answer": "Action Max",
+     "why": "VHS accessory, not a true console."
+    },
+    {
+     "answer": "Atari Flashback",
+     "why": "Plug-and-play emulation box, borderline as a console."
+    },
+    {
+     "answer": "ZX Spectrum Vega",
+     "why": "Retro computer-clone plug-and-play, not a true console."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "/dev/stdout",
+   "verdict": "fair",
+   "why": "/dev/stdout is a symlink to /proc/self/fd/1, not a device node; scope explicitly excludes symlinks like /dev/stdin."
+  },
+  {
+   "guess": "/dev/spidev0.0",
+   "verdict": "scope-out",
+   "why": "A real character device created by the spidev driver and a sensible answer, but it is a per-instance numbered node, which the scope excludes, even though the bank accepts equivalents like /dev/spi0, /dev/i2c-0 and /dev/ttyS0."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of pseudo-devices only (null, zero, random, tty); real hardware nodes are outside this reading. Would object to /dev/sda, /dev/ttyS0, /dev/hda, /dev/sr0, /dev/nvme0n1, /dev/video0, /dev/lp0, /dev/fd0."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any kernel-backed block or character node, hardware or not; fits the scope. Their objections concern obscurity or non-standard origin, which is not membership."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of classic Unix devices only; out-of-tree and vendor nodes fall outside. Would object to /dev/vmmon, /dev/nvidiactl, /dev/zkshim, /dev/3dfx, /dev/kchuid, /dev/btrfs-control."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of storage and peripherals only; pseudo-devices are outside. Would object to /dev/null, /dev/zero, /dev/full, /dev/random, /dev/urandom, /dev/mem, /dev/ptmx, /dev/loop0."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "/dev/sda",
+   "objection": "Web/app developer reading (pseudo-devices only): a real disk node is not a pseudo-device."
+  },
+  {
+   "answer": "/dev/vmmon",
+   "objection": "CS student reading (classic Unix devices): proprietary out-of-tree VMware node, not a classic device."
+  },
+  {
+   "answer": "/dev/nvidiactl",
+   "objection": "CS student reading: proprietary driver node, not a classic Unix device."
+  },
+  {
+   "answer": "/dev/null",
+   "objection": "Hobbyist reading (drives and peripherals): an abstract pseudo-device, not hardware."
+  },
+  {
+   "answer": "/dev/zkshim",
+   "objection": "CS student reading: obscure third-party out-of-tree node, not a textbook device."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players hold narrower readings (pseudo-devices only, hardware only, classic Unix only), so the reveal shows several members they do not consider device nodes, and the numbered-instance rule rejects sensible guesses like /dev/spidev0.0 while accepting /dev/ttyS0 and /dev/i2c-0.",
+ "reword": "Name a Linux device node (any special file under /dev, hardware or pseudo)",
+ "sourcing": "curated",
+ "sourcing_why": "The kernel's devices.txt documents many nodes, but drivers and vendors add others, so the list has to be assembled from several places.",
+ "structure": "fine"
+}

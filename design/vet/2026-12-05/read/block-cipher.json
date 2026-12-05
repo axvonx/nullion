@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a block cipher",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a symmetric encryption algorithm that works on fixed-size blocks, mostly the ones they've seen in crypto libraries and TLS, and they'd start with the most famous.",
+   "answers": [
+    "AES",
+    "DES",
+    "3DES",
+    "Blowfish",
+    "Twofish",
+    "RC5"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a block cipher algorithm, thinking of what is implemented in hardware accelerators, microcontrollers and disk or network encryption, including lightweight ciphers.",
+   "answers": [
+    "AES",
+    "DES",
+    "3DES",
+    "PRESENT",
+    "Blowfish",
+    "Camellia"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a symmetric-key block cipher from the textbook canon, with Feistel and SPN designs both counting, and they would not include modes of operation.",
+   "answers": [
+    "AES",
+    "DES",
+    "Blowfish",
+    "Twofish",
+    "Serpent",
+    "IDEA"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an encryption algorithm they've seen in VPN, Wi-Fi or file encryption settings, and they're unsure of the 'block' part, so they'd mostly type familiar encryption names.",
+   "answers": [
+    "AES",
+    "AES-256",
+    "DES",
+    "Blowfish",
+    "Twofish",
+    "ChaCha20"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Block cipher in the broad sense including modes of operation (CBC, GCM, ECB, CTR) mistakenly given as ciphers",
+  "Classical block-style ciphers such as Playfair, Hill cipher or columnar transposition",
+  "Specific variants and key sizes counted as separate answers (AES-128, AES-256, Triple DES)",
+  "Lightweight or ARX ciphers only (SIMON, SPECK, PRESENT, TEA, XTEA)",
+  "Block ciphers from national standards (SM4, ARIA, Kuznyechik, GOST, SEED, Camellia)",
+  "Tweakable or disk-encryption block constructions (XTS, Adiantum)",
+  "Stream cipher included by mistake because the player misreads or widens to any symmetric cipher (RC4, ChaCha20, Salsa20)",
+  "Wider sense of cipher in general including asymmetric ones (RSA, ECC)",
+  "Block cipher finalists and candidates from AES, NESSIE or CAESAR competitions (Rijndael, MARS, RC6, Serpent, Twofish)"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a terminal emulator",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a software terminal emulator app, like the ones I use daily on my Mac or Linux machine to run a shell, probably ignoring older hardware terminals.",
+   "answers": [
+    "iTerm2",
+    "Terminal",
+    "Windows Terminal",
+    "Hyper",
+    "Alacritty",
+    "Warp"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a program that emulates a serial or text terminal, including ones used for serial console access to devices as well as ordinary desktop terminal programs.",
+   "answers": [
+    "xterm",
+    "PuTTY",
+    "minicom",
+    "screen",
+    "GNOME Terminal",
+    "Konsole"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a program that emulates a classic hardware terminal like the VT100, so I think of the historic ones and the standard ones like xterm.",
+   "answers": [
+    "xterm",
+    "VT100",
+    "PuTTY",
+    "rxvt",
+    "GNOME Terminal",
+    "Terminal.app"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a terminal or command-line window app on my PC or Mac, probably the thing I open to type commands, with Windows options first.",
+   "answers": [
+    "Command Prompt",
+    "PowerShell",
+    "Windows Terminal",
+    "cmd",
+    "Terminal",
+    "PuTTY"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only Unix/Linux desktop terminal emulators (xterm, GNOME Terminal, Konsole, Alacritty, kitty)",
+  "Narrow: only GPU-accelerated modern terminal emulators (Alacritty, kitty, WezTerm, Ghostty)",
+  "Narrow: only SSH/serial client programs (PuTTY, SecureCRT, minicom, Tera Term)",
+  "Wide: includes terminal multiplexers like tmux and screen",
+  "Wide: includes shells like bash, zsh, PowerShell, and cmd.exe, confusing shell with terminal",
+  "Wide: includes the console host or Windows console (conhost)",
+  "Wide: includes web-based or in-browser terminals and SSH apps on mobile (Termux, Termius)",
+  "Wide: includes historic hardware terminals such as the VT100 or ADM-3A, which are being emulated",
+  "Wide: includes IDE-integrated terminals such as the VS Code integrated terminal"
+ ]
+}

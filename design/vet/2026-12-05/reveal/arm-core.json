@@ -1,0 +1,91 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "XScale",
+     "why": "Intel's implementation (from StrongARM lineage), not an ARM-designed core."
+    },
+    {
+     "answer": "Kryo",
+     "why": "Qualcomm's custom or semi-custom core branding, not an ARM design."
+    },
+    {
+     "answer": "Oryon",
+     "why": "Qualcomm's own custom core, not designed by ARM."
+    },
+    {
+     "answer": "Firestorm",
+     "why": "Apple's M1/A14 performance core, a vendor design and not an ARM core."
+    },
+    {
+     "answer": "Carmel",
+     "why": "Nvidia's custom core, not an ARM-designed core."
+    },
+    {
+     "answer": "Feroceon",
+     "why": "Marvell's own ARM-compatible core, not ARM-designed."
+    },
+    {
+     "answer": "StrongARM",
+     "why": "DEC/Intel's implementation, not an ARM-designed core."
+    },
+    {
+     "answer": "STAR-MC1",
+     "why": "Arm China's design, not a core from ARM itself."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "XScale",
+     "why": "Intel's implementation, not an ARM core or architecture generation."
+    },
+    {
+     "answer": "Kryo",
+     "why": "Qualcomm's brand, not a textbook ARM core."
+    },
+    {
+     "answer": "Oryon",
+     "why": "Qualcomm's custom core, not an ARM core or architecture."
+    },
+    {
+     "answer": "Firestorm",
+     "why": "Apple's microarchitecture codename, not an ARM core."
+    },
+    {
+     "answer": "Icestorm",
+     "why": "Apple's efficiency core codename, not an ARM core."
+    },
+    {
+     "answer": "Cyclone",
+     "why": "Apple's microarchitecture, not an ARM core."
+    },
+    {
+     "answer": "Denver",
+     "why": "Nvidia's custom core, not an ARM core."
+    },
+    {
+     "answer": "Carmel",
+     "why": "Nvidia's custom core, not an ARM core."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

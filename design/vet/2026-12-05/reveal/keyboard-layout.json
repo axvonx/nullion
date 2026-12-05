@@ -1,0 +1,97 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "bit-paired keyboard",
+     "why": "A teletype-era hardware encoding scheme, not something in OS keyboard settings."
+    },
+    {
+     "answer": "ECMA-23",
+     "why": "An old standards document, not a selectable typing layout."
+    },
+    {
+     "answer": "Blickensderfer",
+     "why": "A historical typewriter layout nobody can pick in an OS."
+    },
+    {
+     "answer": "Capewell",
+     "why": "A one-handed chorded layout, not a normal typing layout like QWERTY and its alternatives."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "MessagEase",
+     "why": "A touchscreen text-entry system, not a physical keyboard arrangement standard."
+    },
+    {
+     "answer": "KALQ",
+     "why": "A thumb-typing layout for tablets and phones, not a physical keyboard standard."
+    },
+    {
+     "answer": "Swarachakra",
+     "why": "A phone touchscreen input layout, not a physical keyboard standard."
+    },
+    {
+     "answer": "SKY",
+     "why": "A mobile on-screen layout, not a physical keyboard standard."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "MessagEase",
+     "why": "A modern touchscreen input scheme with no historical standing next to QWERTY and Dvorak."
+    },
+    {
+     "answer": "Swarachakra",
+     "why": "A modern phone input layout, not a historically notable key arrangement."
+    },
+    {
+     "answer": "SKY",
+     "why": "A niche mobile layout, not a historical key arrangement."
+    },
+    {
+     "answer": "EurKEY",
+     "why": "A modern hobbyist convenience layout, not historically notable."
+    },
+    {
+     "answer": "Latin International",
+     "why": "An OS-settings variant, not a historically notable arrangement."
+    },
+    {
+     "answer": "Bulgarian Phonetic",
+     "why": "An OS-settings variant, not a historically notable arrangement."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "bit-paired keyboard",
+     "why": "An obscure historical encoding scheme, not a letter or size layout hobbyists use."
+    },
+    {
+     "answer": "ECMA-23",
+     "why": "A standards document, not a letter arrangement or physical size."
+    },
+    {
+     "answer": "Capewell",
+     "why": "A chorded one-handed device, not a letter arrangement or size like 60% or TKL."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

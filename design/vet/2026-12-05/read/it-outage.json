@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a famous IT outage",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a well-known major service outage or incident, mostly cloud or internet services like AWS, Cloudflare or CrowdStrike, that took down lots of sites and apps.",
+   "answers": [
+    "AWS us-east-1 outage",
+    "CrowdStrike",
+    "Cloudflare outage",
+    "Facebook BGP outage",
+    "GitHub outage",
+    "Fastly outage"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a famous large-scale failure of infrastructure or systems, including network, datacenter and software-update incidents, with a technical root cause; they widen it to include historic failures like bugs and blackouts.",
+   "answers": [
+    "CrowdStrike",
+    "Facebook BGP outage",
+    "AWS S3 outage 2017",
+    "Pakistan YouTube BGP hijack",
+    "Knight Capital",
+    "Y2K"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a famous computing failure or incident from textbook case studies, so they widen outage to include software bugs and disasters, not just downtime.",
+   "answers": [
+    "Therac-25",
+    "Ariane 5",
+    "Y2K",
+    "CrowdStrike",
+    "Morris worm",
+    "Northeast blackout 2003"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a well-known time when a big online service went down for lots of people, such as gaming networks or popular websites, and they narrow it to things they personally noticed.",
+   "answers": [
+    "PSN outage",
+    "CrowdStrike",
+    "AWS outage",
+    "Xbox Live outage",
+    "Cloudflare",
+    "Steam outage"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrower: only cloud or internet service outages, such as AWS, Azure or Cloudflare downtime",
+  "Narrower: only outages of consumer or social services, such as Facebook, Twitter, WhatsApp or PSN",
+  "Narrower: only outages caused by a faulty software update or configuration change",
+  "Narrower: only outages in the last few years",
+  "Wider: any famous computing disaster or failure, including software bugs like Therac-25 and Ariane 5, not just downtime",
+  "Wider: includes malware, cyberattacks or DDoS that caused outages, such as Dyn DDoS, NotPetya, WannaCry or the Morris worm",
+  "Wider: includes non-IT-caused outages like power blackouts or telecom failures that affected IT",
+  "Wider: includes financial or trading system failures, such as Knight Capital or the 2010 flash crash",
+  "Different sense: IT outage as an airline, bank or hospital system failure experienced by the public, such as Southwest or British Airways",
+  "Different sense: a specific company's internal IT outage, such as a workplace incident"
+ ]
+}

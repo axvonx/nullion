@@ -1,0 +1,124 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "CUDA",
+     "why": "It's a GPU compute platform, not a graphics rendering API."
+    },
+    {
+     "answer": "OpenCL",
+     "why": "Compute API, not for rendering graphics."
+    },
+    {
+     "answer": "SYCL",
+     "why": "A C++ compute programming model, not a graphics API."
+    },
+    {
+     "answer": "HIP",
+     "why": "AMD's GPU compute layer, not a rendering API."
+    },
+    {
+     "answer": "GDI",
+     "why": "Legacy Windows 2D drawing interface; doesn't feel like a graphics API in my sense."
+    },
+    {
+     "answer": "DispmanX",
+     "why": "Obscure Raspberry Pi display manager API, not a rendering API I'd think of."
+    },
+    {
+     "answer": "SDL_Renderer",
+     "why": "Part of a library (SDL), not a standalone graphics API."
+    },
+    {
+     "answer": "DirectCompute",
+     "why": "Compute shader API, not for rendering."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "CUDA",
+     "why": "GPGPU compute platform, not a rendering API taught in graphics courses."
+    },
+    {
+     "answer": "OpenCL",
+     "why": "Parallel compute framework, not a rendering API."
+    },
+    {
+     "answer": "SYCL",
+     "why": "Compute programming model, not rendering."
+    },
+    {
+     "answer": "HIP",
+     "why": "Compute portability layer, not rendering."
+    },
+    {
+     "answer": "DirectCompute",
+     "why": "Compute-only API, not a rendering API."
+    },
+    {
+     "answer": "GDI",
+     "why": "Windows 2D drawing API, not a standard rendering API from a graphics course."
+    },
+    {
+     "answer": "DispmanX",
+     "why": "Platform display manager, not a standard rendering API."
+    },
+    {
+     "answer": "RenderScript",
+     "why": "Android compute framework, not a rendering API."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "CUDA",
+     "why": "It's a compute platform, not something in game settings menus."
+    },
+    {
+     "answer": "OpenCL",
+     "why": "Compute framework, not a game graphics option."
+    },
+    {
+     "answer": "SYCL",
+     "why": "Compute programming model, not a game graphics API."
+    },
+    {
+     "answer": "HIP",
+     "why": "Compute layer, not a game graphics option."
+    },
+    {
+     "answer": "GDI",
+     "why": "Old Windows drawing API, not something games run on."
+    },
+    {
+     "answer": "WebGL",
+     "why": "Browser graphics API, not seen in game settings or GPU spec sheets."
+    },
+    {
+     "answer": "RenderScript",
+     "why": "Android compute framework, not a game graphics option."
+    },
+    {
+     "answer": "SDL_Renderer",
+     "why": "Library renderer, not a game settings option."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

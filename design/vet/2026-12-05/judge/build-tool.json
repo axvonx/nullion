@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "npm",
+   "verdict": "scope-out",
+   "why": "Web developers commonly treat npm as a build tool because it runs build scripts, but the scope excludes package managers."
+  },
+  {
+   "guess": "gcc",
+   "verdict": "scope-out",
+   "why": "Compilers and toolchains are a sensible reading of 'build tool', but the scope excludes compilers."
+  },
+  {
+   "guess": "visual studio",
+   "verdict": "scope-out",
+   "why": "An IDE with a build button is a plausible reading, but the scope excludes IDEs."
+  },
+  {
+   "guess": "docker",
+   "verdict": "fair",
+   "why": "Docker is a container tool and a stretch for 'build tool'. The scope excludes it, and few readings would include it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes package managers like npm as build tools, though the scope excludes them. The bundler lean matches the scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds a compile/link build-system sense (make, CMake) and also treats gcc as a build tool. Would object to JS task runners and monorepo orchestrators."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a classic build-automation sense. Would object to modern bundlers and monorepo tools."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Unsure of the sense and mixes in IDEs, Docker and npm, which the scope excludes. Also half-reads it as PC or game builds."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Gulp",
+   "objection": "Systems reader: a JS task runner, not a compile/link build system."
+  },
+  {
+   "answer": "Turborepo",
+   "objection": "Systems and CS readers: a monorepo task orchestrator, not a classic build tool."
+  },
+  {
+   "answer": "Nx",
+   "objection": "Systems and CS readers: monorepo tooling, not a classic build automation tool."
+  },
+  {
+   "answer": "EasyBuild",
+   "objection": "Web, systems and CS readers: an HPC software installation framework, closer to a package installer than a build tool."
+  },
+  {
+   "answer": "Libtool",
+   "objection": "Web reader: a library linking helper rather than a build tool."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'build tool' as including compilers, IDEs and package managers like npm, which the scope rejects, and the bank's bundlers, orchestrators and installers bother readers with a narrower classic-build sense.",
+ "reword": "Name a build system or build automation tool (not a compiler or package manager)",
+ "sourcing": "curated",
+ "sourcing_why": "Build tools are real and named, but the list must be assembled from many ecosystems and a judgement is needed on where task runners and installers fall.",
+ "structure": "fine"
+}

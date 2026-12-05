@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "floating point",
+   "verdict": "bank-gap",
+   "why": "The matcher accepts the descriptive aliases vector, compressed and atomic, so a descriptive name for the F/D floating-point extensions is a sensible answer that is missing from the alias list."
+  },
+  {
+   "guess": "SIMD",
+   "verdict": "fair",
+   "why": "It is a generic computing term, not the name of a RISC-V extension. V and P are the extensions that provide SIMD."
+  },
+  {
+   "guess": "crypto",
+   "verdict": "fair",
+   "why": "It is a generic category. The actual extensions are named Zk, Zkn and the like."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as the letter-named standard extensions only. They would object to the Z- and S-prefixed entries, such as Zkr, Zbkb, Svnapot and Smepmp, and to I as the base ISA."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Takes any ratified extension, single-letter or Z/S-prefixed, as it appears in ISA strings."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as the textbook RV32IMAFDC letters. They would object to I and G as base ISA or bundle, and to the Z- and S-prefixed entries."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as optional add-on features. They would object to the plumbing and bundle entries Zicsr, Zifencei, Zmmul, Zkr, Zkt, Zk, Zkn and G."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "G",
+   "objection": "It is shorthand for IMAFD, a bundle rather than an extension, and the scope explicitly excludes it, so it should not be in the bank."
+  },
+  {
+   "answer": "I",
+   "objection": "It is the base integer ISA, not an add-on extension."
+  },
+  {
+   "answer": "Zk",
+   "objection": "It is a bundle of crypto extensions, not a single feature."
+  },
+  {
+   "answer": "Zkr",
+   "objection": "It is an entropy-source interface, not an add-on feature."
+  },
+  {
+   "answer": "Zicsr",
+   "objection": "The control-register instructions are core plumbing, not an optional add-on feature."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt does not signal that Z- and S-prefixed sub-extensions count, and the bank mixes in G, the base I and bundles (Zk, Zkn) that several readers would call non-extensions.",
+ "reword": "Name a RISC-V ISA extension (letter or Z/S-prefixed name)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The RISC-V ISA manual and the ratified-extension lists define the named extensions authoritatively.",
+ "structure": "fine"
+}

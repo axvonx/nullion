@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "cache attack",
+   "verdict": "scope-out",
+   "why": "A sensible reading accepts it, since cache attacks are a core side-channel family. But it is a generic category, not a named attack, and the scope excludes generic phrases. The bank accepts 'timing attack' and 'power analysis', so the player will feel cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Holds a sense limited to branded or well-known CPU bugs and timing attacks. They would object to power analysis, acoustic cryptanalysis, electromagnetic attack, Plundervolt, Rowhammer, PLATYPUS and Collide+Power."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Microarchitectural and power side channels, including cache attacks, match the scope. Their objections (Rowhammer, Plundervolt, Zenbleed) point at bank entries that sit outside the scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Cache, timing and power attacks plus the Spectre family match the scope. Their objections (Rowhammer, Plundervolt, Zenbleed, Load Value Injection) are valid membership points."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as catchy-named CPU flaws that led to vendor patches. They would object to timing attack, power analysis, acoustic cryptanalysis, electromagnetic attack, bounds check bypass, Branch target injection, cross-thread-rsb and Processor MMIO Stale Data."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Rowhammer",
+   "objection": "DRAM fault injection, not a CPU side channel (systems engineer, CS student, web developer). The scope also lists it as Out."
+  },
+  {
+   "answer": "Plundervolt",
+   "objection": "Voltage fault injection, not an information-leaking side channel (several readers). The scope also lists it as Out."
+  },
+  {
+   "answer": "acoustic cryptanalysis",
+   "objection": "A peripheral or physical channel, not a CPU vulnerability (web developer, gamer). The scope also lists it as Out."
+  },
+  {
+   "answer": "electromagnetic attack",
+   "objection": "A generic physical technique, not a named CPU flaw (web developer, gamer). The scope also lists it as Out."
+  },
+  {
+   "answer": "Zenbleed",
+   "objection": "A register-clearing bug that leaks data directly, not a side channel (systems engineer, CS student)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank includes items the scope excludes (Rowhammer, Plundervolt, acoustic and EM attacks) and generic technique names, while rejecting 'cache attack', so readers see inconsistent membership.",
+ "reword": "Name a named microarchitectural attack that leaks secrets from a CPU (e.g. via caches, timing or speculation)",
+ "sourcing": "curated",
+ "sourcing_why": "The names are real and enumerated across Wikipedia categories and the kernel hw-vuln docs, but no single authoritative registry exists, so someone has to assemble and filter them.",
+ "structure": "fine"
+}

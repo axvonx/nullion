@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Gorilla",
+     "why": "It's a time-series compression scheme/in-memory TSDB design, not a storage engine I'd name."
+    },
+    {
+     "answer": "Jet",
+     "why": "Microsoft Jet is a desktop database engine (Access), not a pluggable engine like MySQL's."
+    },
+    {
+     "answer": "Videx",
+     "why": "It's a dummy/testing engine for optimizer experiments, not a real storage engine."
+    },
+    {
+     "answer": "TSM",
+     "why": "It's InfluxDB's file format/engine name, not a general storage engine I'd recognize."
+    },
+    {
+     "answer": "MergeTree",
+     "why": "It's a ClickHouse table engine family, not a general storage engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "CSV",
+     "why": "A plain text format engine in MySQL, not a log-structured or KV library under databases."
+    },
+    {
+     "answer": "BLACKHOLE",
+     "why": "It discards data, so it isn't a real storage engine."
+    },
+    {
+     "answer": "MEMORY",
+     "why": "A volatile heap table engine, not an embedded KV or log-structured library."
+    },
+    {
+     "answer": "Spider",
+     "why": "It's a sharding/federation proxy engine and doesn't store data itself."
+    },
+    {
+     "answer": "Videx",
+     "why": "It's a testing stub for the optimizer, not a real engine."
+    },
+    {
+     "answer": "OQGRAPH",
+     "why": "It's a graph computation engine, not an embedded KV/log-structured store."
+    },
+    {
+     "answer": "Gorilla",
+     "why": "It's a TSDB compression design, not a storage library."
+    },
+    {
+     "answer": "CONNECT",
+     "why": "It accesses external data sources, not an engine under databases."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "BLACKHOLE",
+     "why": "It stores nothing, so it has no B-tree or LSM structure."
+    },
+    {
+     "answer": "CSV",
+     "why": "It's a flat text file with no index data structure."
+    },
+    {
+     "answer": "MEMORY",
+     "why": "A hash/heap in-memory table engine, not a B-tree or LSM layer."
+    },
+    {
+     "answer": "Videx",
+     "why": "A dummy optimizer testing stub, not a data-structure-based store."
+    },
+    {
+     "answer": "Spider",
+     "why": "A federation/sharding proxy engine, not a storage layer with its own structure."
+    },
+    {
+     "answer": "CONNECT",
+     "why": "It wraps external data sources, so no storage structure of its own."
+    },
+    {
+     "answer": "Gorilla",
+     "why": "A compression scheme for time series, not a storage engine structure."
+    },
+    {
+     "answer": "Jet",
+     "why": "It's an Access database engine, not a textbook B-tree or LSM engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "InnoDB",
+     "why": "It's database software, not a drive, file system, or storage tech."
+    },
+    {
+     "answer": "RocksDB",
+     "why": "It's a database library, not a device or storage technology I know."
+    },
+    {
+     "answer": "LevelDB",
+     "why": "It's a code library for databases, not a drive or file system."
+    },
+    {
+     "answer": "BLACKHOLE",
+     "why": "It's a database table type that discards data, not a storage device."
+    },
+    {
+     "answer": "MergeTree",
+     "why": "It's a database table type, not a drive or file system."
+    },
+    {
+     "answer": "Gorilla",
+     "why": "It's a compression algorithm, and sounds unrelated to storage."
+    },
+    {
+     "answer": "Spider",
+     "why": "It's a database proxy, nothing to do with drives or file systems."
+    },
+    {
+     "answer": "Pebble",
+     "why": "It sounds like a game engine or a stone, not a storage device."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

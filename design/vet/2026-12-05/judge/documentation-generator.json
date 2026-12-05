@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Literate programming",
+   "verdict": "fair",
+   "why": "A programming paradigm, not a tool or program; not a named generator."
+  },
+  {
+   "guess": "Read the Docs",
+   "verdict": "scope-out",
+   "why": "A hosting/build platform; a hobbyist or web dev sensibly reads the prompt as including it, yet the scope excludes hosts (though it does build Sphinx/MkDocs docs)."
+  },
+  {
+   "guess": "GitBook",
+   "verdict": "scope-out",
+   "why": "Sensible under the docs-site reading, but the scope excludes hosts and sites like GitBook."
+  },
+  {
+   "guess": "Notion",
+   "verdict": "fair",
+   "why": "General note-taking and workspace app, not a documentation generator from source or a doc tree."
+  },
+  {
+   "guess": "Confluence",
+   "verdict": "scope-out",
+   "why": "A wiki engine for software documentation that hobbyists plausibly try; the scope explicitly excludes wiki engines."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "API/code docs from source plus doc-site builders; the scope covers both."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds only extraction from source comments (C/C++ classic sense); would object to site builders and spec renderers, Docusaurus, VitePress, MkDocs, Docsify, Antora, Swagger, Redoc, Slate, and to man page converters like pod2man, txt2man, xmltoman."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds only classic tools generating reference docs from annotated source; would object to Docusaurus, VitePress, Docsify, Swagger, Imagix 4D, TestDox, pve-doc-generator, help2man."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes docs/wiki hosts and platforms (Read the Docs, GitBook, Notion, Confluence) that the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Docusaurus",
+   "objection": "Systems engineer and CS student read it as extraction from annotated source; a site framework is not that."
+  },
+  {
+   "answer": "Swagger",
+   "objection": "Systems engineer and CS student: API spec tooling, not a source-comment extractor."
+  },
+  {
+   "answer": "TestDox",
+   "objection": "Web developer, CS student and hobbyist: turns test names into sentences, not reference documentation."
+  },
+  {
+   "answer": "Imagix 4D",
+   "objection": "Web developer, CS student and hobbyist: code analysis/visualization tool, not a documentation generator."
+  },
+  {
+   "answer": "pve-doc-generator",
+   "objection": "Web developer, CS student and hobbyist: internal Proxmox man page build script, not a general documentation tool."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt is read as extracting docs from source comments, or as including doc hosts and wikis, so doc-site builders, man-page converters and hosts like Read the Docs, GitBook and Confluence cause mismatches and cheated rejections.",
+ "reword": "Name a tool that generates documentation from source code or a docs source tree (not a hosting site or wiki)",
+ "sourcing": "curated",
+ "sourcing_why": "Real named tools exist across language ecosystems and Wikipedia categories, but they must be assembled from many places with no single registry.",
+ "structure": "fine"
+}

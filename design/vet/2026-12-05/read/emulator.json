@@ -1,0 +1,67 @@
+{
+ "prompt": "Name an emulator",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a software emulator, probably a mobile device emulator/simulator or a dev tool for running another platform, though they might also accept game console emulators.",
+   "answers": [
+    "Android Emulator",
+    "iOS Simulator",
+    "QEMU",
+    "Genymotion",
+    "BlueStacks",
+    "Docker"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a system or CPU/hardware emulator that runs code for another architecture or device, including in-circuit emulators and full-system emulators.",
+   "answers": [
+    "QEMU",
+    "Bochs",
+    "Renode",
+    "DOSBox",
+    "VirtualBox",
+    "JTAG"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a program that emulates one machine or architecture on another, distinguished from a simulator or virtual machine, so they lean toward classic and well-known examples.",
+   "answers": [
+    "QEMU",
+    "DOSBox",
+    "Bochs",
+    "Wine",
+    "VirtualBox",
+    "MAME"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a game console or arcade emulator, the kind you use to play old games on a PC or phone.",
+   "answers": [
+    "Dolphin",
+    "RetroArch",
+    "PCSX2",
+    "MAME",
+    "Yuzu",
+    "Cemu"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Android phone emulator specifically (BlueStacks, NoxPlayer, LDPlayer, Android Studio AVD)",
+  "Game console emulators only (Dolphin, PCSX2, RPCS3, Snes9x, mGBA, Ryujinx)",
+  "Terminal emulator (xterm, iTerm2, Alacritty, PuTTY, Windows Terminal, GNOME Terminal)",
+  "Virtual machine or hypervisor products treated as emulators (VMware, VirtualBox, Parallels, Hyper-V)",
+  "Compatibility layer treated as an emulator (Wine, Proton, Rosetta)",
+  "Hardware in-circuit emulator or debugger probe (ICE, J-Link, ST-Link)",
+  "Retro computer emulators (DOSBox, VICE, FS-UAE, Fuse, ZEsarUX)",
+  "Arcade emulators only (MAME, FinalBurn Neo)",
+  "Mobile device emulator for app testing (Android Emulator, iOS Simulator, Appetize)",
+  "Browser or cloud-based emulators (v86, JSLinux, EmulatorJS)",
+  "Specific emulated hardware, i.e. name a system that gets emulated (NES, Game Boy, PlayStation, C64)"
+ ]
+}

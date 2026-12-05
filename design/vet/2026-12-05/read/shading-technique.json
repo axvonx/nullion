@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a shading technique",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Probably asking for 3D graphics shading models or CSS/WebGL-style shading techniques, leaning toward shader-related terms like Phong and Gouraud, though could also mean UI shadow/gradient effects.",
+   "answers": [
+    "Phong shading",
+    "Gouraud shading",
+    "Flat shading",
+    "Blinn-Phong",
+    "Normal mapping",
+    "Toon shading"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Reads it as computer graphics shading algorithms used in GPU rasterization pipelines, narrowing to classic interpolation-based models.",
+   "answers": [
+    "Gouraud",
+    "Phong",
+    "Flat shading",
+    "Blinn-Phong",
+    "Deferred shading",
+    "Forward shading"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Takes it as the textbook graphics topic of local illumination and polygon shading models from a computer graphics course.",
+   "answers": [
+    "Phong",
+    "Gouraud",
+    "Flat shading",
+    "Blinn-Phong",
+    "Cel shading",
+    "Ray tracing"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Thinks of visual styles and rendering effects seen in game settings menus and graphics mods, widening it to anything that changes how lighting or surfaces look.",
+   "answers": [
+    "Cel shading",
+    "Ray tracing",
+    "Ambient occlusion",
+    "Toon shading",
+    "Phong",
+    "Bump mapping"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Shading as a drawing/art technique (hatching, cross-hatching, stippling, blending) in digital art tools",
+  "Shading in spreadsheets or UI design (cell shading, conditional formatting, gradients, drop shadows)",
+  "Shadow rendering techniques (shadow mapping, shadow volumes, ambient occlusion) as shading",
+  "Rendering pipeline architecture types (forward, deferred, tiled shading)",
+  "Shader types or languages (vertex shader, pixel/fragment shader, GLSL, HLSL)",
+  "Global illumination and lighting algorithms (radiosity, path tracing, ray tracing) counted as shading",
+  "Texture-based surface detail techniques (normal mapping, bump mapping, parallax mapping) counted as shading",
+  "Non-photorealistic rendering styles (cel/toon shading, hatching, outline shading)",
+  "Physically based rendering (PBR) and BRDF models (Cook-Torrance, Lambertian, Oren-Nayar)"
+ ]
+}

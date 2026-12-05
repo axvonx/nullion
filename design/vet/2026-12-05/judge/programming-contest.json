@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Holds it to LeetCode-style algorithm-problem websites, so contests, obfuscation events, AI games and judge software feel out of place."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as classic algorithmic contests and judges, though they were open to fun contests like IOCCC. Objections are mild, and the LeetCode objection is wrong because it is an online judge."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as ICPC-style algorithmic competition only, so the obfuscation, ML, robotics, agent and judge-software answers fall outside it. Their IOI objection misreads the exclusion, since IOI is international."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Wants a coding challenge site or contest, widened to puzzles. Only mild objections, to PC², Multi-Agent Programming Contest and IOI."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "IOCCC",
+   "objection": "Obfuscated-code contest, not algorithmic problem solving (CS student, web developer)."
+  },
+  {
+   "answer": "Kaggle",
+   "objection": "Machine learning and data competitions, not algorithmic programming (CS student, web developer, systems engineer)."
+  },
+  {
+   "answer": "PC²",
+   "objection": "Contest-control software, not a contest or a judge to play on (all four readers)."
+  },
+  {
+   "answer": "Zero Robotics",
+   "objection": "Robotics education competition, not an algorithmic contest or judge (CS student, web developer, systems engineer)."
+  },
+  {
+   "answer": "Multi-Agent Programming Contest",
+   "objection": "Agent-simulation research contest, not classic problem solving (CS student, web developer, gamer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'programming contest or online judge' as algorithmic problem-solving, but the bank also holds obfuscation, ML, robotics, agent-AI and judge-software entries that bother the CS student strongly and several others mildly.",
+ "reword": "Name a coding contest or programming-challenge site (not a national or regional olympiad)",
+ "sourcing": "curated",
+ "sourcing_why": "Contests, judges and platforms are real and named, but they must be assembled from many scattered lists (awesome-cp, wiki categories) with no single registry.",
+ "structure": "fine"
+}

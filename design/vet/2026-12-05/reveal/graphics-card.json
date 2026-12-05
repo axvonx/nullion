@@ -1,0 +1,149 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Video Graphics Array",
+     "why": "A display standard, not a GPU product."
+    },
+    {
+     "answer": "Monochrome Display Adapter",
+     "why": "Ancient display adapter, not a GPU brand/model I'd name."
+    },
+    {
+     "answer": "Cromemco Dazzler",
+     "why": "1970s S-100 hobby board, not a graphics card in my sense."
+    },
+    {
+     "answer": "MOS Technology VIC-II",
+     "why": "Commodore 64 chip, not a graphics card."
+    },
+    {
+     "answer": "virtio-gpu",
+     "why": "Virtual device for VMs, not a real card."
+    },
+    {
+     "answer": "PC Weasel 2000",
+     "why": "Serial-console card emulating video, not a real GPU."
+    },
+    {
+     "answer": "RDNA",
+     "why": "An architecture, not a product I could name as a card."
+    },
+    {
+     "answer": "Adreno",
+     "why": "Mobile SoC GPU, not a graphics card."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Video Graphics Array",
+     "why": "An interface/display standard, not a GPU or family."
+    },
+    {
+     "answer": "Super VGA",
+     "why": "A display standard, not a GPU."
+    },
+    {
+     "answer": "Extended Graphics Array",
+     "why": "A display standard/resolution, not a GPU."
+    },
+    {
+     "answer": "Apple 80-Column Text Card",
+     "why": "Text card with no graphics processing; not a GPU."
+    },
+    {
+     "answer": "PC Weasel 2000",
+     "why": "Serial console redirect card, not a GPU."
+    },
+    {
+     "answer": "Bochs VBE adapter",
+     "why": "Emulated VM display interface, not a GPU."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Video Graphics Array",
+     "why": "A standard, not a GPU model."
+    },
+    {
+     "answer": "Super VGA",
+     "why": "A display standard, not a GPU."
+    },
+    {
+     "answer": "Extended Graphics Array",
+     "why": "A display standard, not a GPU."
+    },
+    {
+     "answer": "Cromemco Dazzler",
+     "why": "Hobby frame-buffer board, hardly a GPU."
+    },
+    {
+     "answer": "PC Weasel 2000",
+     "why": "Not a GPU; serial console card."
+    },
+    {
+     "answer": "Bochs VBE adapter",
+     "why": "Emulated interface, not a real GPU."
+    },
+    {
+     "answer": "virtio-gpu",
+     "why": "Paravirtual device, not a real card."
+    },
+    {
+     "answer": "QXL",
+     "why": "Virtual display device for VMs, not a GPU."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Tesla",
+     "why": "Datacenter/compute line, not a gaming card (and sounds like the car)."
+    },
+    {
+     "answer": "A100",
+     "why": "Datacenter accelerator, can't put in a gaming PC."
+    },
+    {
+     "answer": "H100",
+     "why": "Datacenter AI accelerator, not a gaming card."
+    },
+    {
+     "answer": "B200",
+     "why": "Datacenter AI part, not a gaming card."
+    },
+    {
+     "answer": "Adreno",
+     "why": "Phone GPU, not a card for a PC."
+    },
+    {
+     "answer": "Mali",
+     "why": "Mobile GPU, not a PC card."
+    },
+    {
+     "answer": "Video Graphics Array",
+     "why": "A display standard, not a card model."
+    },
+    {
+     "answer": "RDNA",
+     "why": "An architecture, not a card you can buy."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

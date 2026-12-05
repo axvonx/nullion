@@ -1,0 +1,91 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "EternalBlue",
+     "why": "A Shadow Brokers exploit, not a Snowden-era surveillance program."
+    },
+    {
+     "answer": "DoublePulsar",
+     "why": "A Shadow Brokers hacking implant, not a surveillance program."
+    },
+    {
+     "answer": "FUZZBUNCH",
+     "why": "An exploit framework from the Shadow Brokers leak, not a surveillance program."
+    },
+    {
+     "answer": "COTTONMOUTH",
+     "why": "An ANT catalog hardware implant, not a surveillance program."
+    },
+    {
+     "answer": "IRATEMONK",
+     "why": "An ANT catalog hard-drive firmware implant, not a surveillance program."
+    },
+    {
+     "answer": "RAGEMASTER",
+     "why": "An ANT catalog hardware bug, not a surveillance program."
+    },
+    {
+     "answer": "TOTECHASER",
+     "why": "An ANT catalog implant for a phone, not a surveillance program."
+    },
+    {
+     "answer": "Nitro Zeus",
+     "why": "A cyberwar contingency plan, not a mass surveillance program from the Snowden leaks."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "EternalBlue",
+     "why": "An exploit from the Shadow Brokers leak, not a Snowden mass-surveillance or cryptanalysis program."
+    },
+    {
+     "answer": "DoublePulsar",
+     "why": "A Shadow Brokers implant, not a surveillance or cryptanalysis program."
+    },
+    {
+     "answer": "FUZZBUNCH",
+     "why": "An exploit framework, not a surveillance or cryptanalysis program."
+    },
+    {
+     "answer": "COTTONMOUTH",
+     "why": "An ANT catalog hardware implant, not a mass surveillance program."
+    },
+    {
+     "answer": "DROPOUTJEEP",
+     "why": "An ANT catalog iPhone implant, not a mass surveillance program."
+    },
+    {
+     "answer": "Nitro Zeus",
+     "why": "A cyberattack war plan, not a surveillance or cryptanalysis program."
+    },
+    {
+     "answer": "ThinThread",
+     "why": "A pre-Snowden program that did not come from the Snowden documents."
+    },
+    {
+     "answer": "Trailblazer",
+     "why": "A pre-Snowden program that did not come from the Snowden documents."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

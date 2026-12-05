@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a search engine",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a web search engine like Google or Bing, though they might also think of developer-relevant engines such as Elasticsearch or Solr.",
+   "answers": [
+    "Google",
+    "Bing",
+    "DuckDuckGo",
+    "Elasticsearch",
+    "Yahoo",
+    "Brave Search"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a web search engine, but they might also widen it to any indexing or search software such as Lucene, Elasticsearch or grep-like tools.",
+   "answers": [
+    "Google",
+    "Bing",
+    "DuckDuckGo",
+    "Elasticsearch",
+    "Lucene",
+    "Solr"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an information retrieval system, likely a web search engine, but they may recall historic ones from textbooks such as AltaVista or Archie.",
+   "answers": [
+    "Google",
+    "Bing",
+    "Yahoo",
+    "AltaVista",
+    "Lucene",
+    "DuckDuckGo"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a consumer web search engine they would use in a browser, with a lean toward privacy-focused ones.",
+   "answers": [
+    "Google",
+    "Bing",
+    "DuckDuckGo",
+    "Brave",
+    "Yahoo",
+    "Ecosia"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Specialized search engines such as Shodan, Censys, or Google Scholar",
+  "Enterprise or library search software such as Elasticsearch, Solr, Lucene, Sphinx, or Meilisearch",
+  "Historic web search engines such as AltaVista, Lycos, Excite, Ask Jeeves, or WebCrawler",
+  "Non-English regional engines such as Baidu, Yandex, Naver, or Seznam",
+  "AI-powered answer engines such as Perplexity or ChatGPT search",
+  "Local or desktop search tools such as Spotlight, Everything, or grep",
+  "Meta-search engines such as Startpage, Searx, or Dogpile",
+  "Protocol-era search tools such as Archie, Veronica, or Gopher search"
+ ]
+}

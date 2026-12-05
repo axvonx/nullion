@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Fast Fourier Transform",
+   "verdict": "fair",
+   "why": "Restates the transform itself rather than naming an algorithm; the scope explicitly excludes it."
+  },
+  {
+   "guess": "DFT",
+   "verdict": "fair",
+   "why": "The transform definition, not a fast algorithm; excluded by scope and not a sensible answer to 'FFT algorithm'."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of library-style FFT use (NumPy/FFTW), so integer and number-theoretic transforms and big-number multiplication entries feel off-topic."
+  },
+  {
+   "who": "a systems, hardware or embedder engineer",
+   "relation": "narrower",
+   "note": "Reads it as DSP FFT variants; objects to FFTW as a library, codelets, and the big-integer multiplication entries."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants distinctly named textbook algorithms; radix sizes, generic categories and tricks do not count to them."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Wants things that are literally FFTs; number-theoretic transforms, Goertzel and sliding DFT feel like different transforms."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "FFTW",
+   "objection": "A software library, not an algorithm or variant (systems engineer, CS student)."
+  },
+  {
+   "answer": "FFTW codelets",
+   "objection": "Generated code kernels inside a library, not a named algorithm (several readers)."
+  },
+  {
+   "answer": "Schönhage-Strassen",
+   "objection": "An integer multiplication algorithm, not an FFT algorithm (developer, systems engineer, gamer)."
+  },
+  {
+   "answer": "irrational base discrete weighted transform",
+   "objection": "A big-number multiplication technique that does not read as an FFT (developer, systems engineer, gamer)."
+  },
+  {
+   "answer": "radix-5 FFT",
+   "objection": "Just a radix size, not a named algorithm (CS student)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Several bank entries (FFTW, FFTW codelets, number-theoretic and big-integer multiplication transforms, bare radix sizes) fall outside what most players take as a named FFT algorithm, so reveals bother multiple reader types.",
+ "reword": "Name a named algorithm for computing the fast Fourier transform (e.g. Cooley-Tukey)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named FFT algorithms and variants, but they must be gathered from the literature, wiki categories and library sources, with no single registry.",
+ "structure": "fine"
+}

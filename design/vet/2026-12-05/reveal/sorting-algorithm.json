@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Sorting network",
+     "why": "It's a circuit/network model of fixed comparisons, not a sorting algorithm you'd run on an array."
+    },
+    {
+     "answer": "X + Y sorting",
+     "why": "It's a problem or class of problems, not a sorting algorithm."
+    },
+    {
+     "answer": "Quantum sort",
+     "why": "Not a real practical algorithm for code; vague and not something used on arrays."
+    },
+    {
+     "answer": "pairwise sorting network",
+     "why": "A hardware-style comparator network, not an array algorithm from interviews or built-ins."
+    },
+    {
+     "answer": "Stalin sort",
+     "why": "A joke that removes elements rather than sorting them, so it doesn't truly sort."
+    },
+    {
+     "answer": "spaghetti sort",
+     "why": "A physical analog trick, not code you could run on arrays."
+    },
+    {
+     "answer": "bead sort",
+     "why": "An analog/physical model, not a practical array algorithm."
+    },
+    {
+     "answer": "Kirkpatrick–Reisch sort",
+     "why": "A theoretical integer-sorting result, not a known algorithm in code."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Stalin sort",
+     "why": "It discards elements, so it isn't a real sort."
+    },
+    {
+     "answer": "Quantum sort",
+     "why": "Not a practical algorithm for kernels or constrained devices."
+    },
+    {
+     "answer": "X + Y sorting",
+     "why": "A problem, not an algorithm."
+    },
+    {
+     "answer": "spaghetti sort",
+     "why": "A physical analog gimmick, not an implementable algorithm on devices."
+    },
+    {
+     "answer": "sleep sort",
+     "why": "A joke hack that relies on timers and is not a legitimate sort."
+    },
+    {
+     "answer": "bogosort",
+     "why": "A joke algorithm with no practical use."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Stalin sort",
+     "why": "It deletes elements, so it doesn't produce a sorted permutation and is not a correct sort."
+    },
+    {
+     "answer": "X + Y sorting",
+     "why": "It's a problem, not an algorithm."
+    },
+    {
+     "answer": "Quantum sort",
+     "why": "Not a defined textbook algorithm; vague label."
+    },
+    {
+     "answer": "spaghetti sort",
+     "why": "A physical analog demonstration, not a textbook algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Sorting network",
+     "why": "Sounds like a hardware or networking concept, not a sort I'd know."
+    },
+    {
+     "answer": "X + Y sorting",
+     "why": "Sounds like a math problem, not a named sorting algorithm."
+    },
+    {
+     "answer": "Proxmap sort",
+     "why": "Doesn't look like a sort I'd recognize and the name is unclear."
+    },
+    {
+     "answer": "Kirkpatrick–Reisch sort",
+     "why": "Named after people and reads like a research paper, not a known sort."
+    },
+    {
+     "answer": "Quantum sort",
+     "why": "Sounds like sci-fi rather than a real sorting algorithm."
+    },
+    {
+     "answer": "Cartesian tree sort",
+     "why": "Reads like pure math, not a famous sort."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

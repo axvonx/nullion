@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a distributed hash table",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a distributed hash table system or database that uses DHT-style partitioning; they would widen it to include well-known distributed key-value stores like Dynamo and Cassandra even if not strictly DHTs.",
+   "answers": [
+    "DynamoDB",
+    "Cassandra",
+    "Redis Cluster",
+    "Riak",
+    "Memcached",
+    "Chord"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a DHT protocol or implementation used in peer-to-peer or overlay networking, such as Kademlia-based systems.",
+   "answers": [
+    "Kademlia",
+    "Chord",
+    "Pastry",
+    "BitTorrent DHT",
+    "Mainline DHT",
+    "CAN"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a DHT algorithm or protocol from the academic literature, the classic overlay designs.",
+   "answers": [
+    "Chord",
+    "Kademlia",
+    "Pastry",
+    "CAN",
+    "Tapestry",
+    "Dynamo"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something that uses a DHT, most likely in torrenting or P2P software, with a vague sense it is a torrent thing; they would type apps and protocols they have seen.",
+   "answers": [
+    "BitTorrent",
+    "Kademlia",
+    "uTorrent",
+    "IPFS",
+    "eMule",
+    "Bitcoin"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a distributed database or key-value store that partitions data by consistent hashing (Dynamo, Cassandra, Riak, Voldemort), not necessarily a true DHT",
+  "Name a P2P application or network that relies on a DHT (BitTorrent, IPFS, eMule, Tox, Ethereum discovery)",
+  "Name a specific DHT protocol or algorithm (Chord, Kademlia, Pastry, CAN, Tapestry)",
+  "Name a specific deployed DHT network instance (Mainline DHT, KAD network, IPFS public DHT)",
+  "Name a hash table implementation in the general data-structure sense, ignoring distribution or taking it loosely (HashMap, dict)",
+  "Name a distributed cache or in-memory data grid (Memcached, Hazelcast, Redis Cluster, Apache Ignite)",
+  "Name a cryptocurrency or blockchain system, taking distributed ledger as loosely related (Bitcoin, Ethereum)"
+ ]
+}

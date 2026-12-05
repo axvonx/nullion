@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "encapsulation",
+   "verdict": "scope-out",
+   "why": "Widely taught as a core OOP design principle; a sensible reading includes it, but the scope excludes concepts without a principle name, so players feel cheated."
+  },
+  {
+   "guess": "abstraction",
+   "verdict": "scope-out",
+   "why": "Commonly cited as a fundamental design principle, but the scope rules out bare concepts with no named principle."
+  },
+  {
+   "guess": "modularity",
+   "verdict": "scope-out",
+   "why": "Often called a design principle in textbooks and talks; the scope excludes it as a bare concept (only information hiding or separation of concerns count)."
+  },
+  {
+   "guess": "open source",
+   "verdict": "fair",
+   "why": "A licensing and development model, not a design principle."
+  },
+  {
+   "guess": "user friendly",
+   "verdict": "fair",
+   "why": "A vague quality adjective, not a named principle."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Holds clean-code, code-level design principles; excludes performance laws, org laws, UX heuristics and general slogans.  Would object to Amdahl's law, Gustafson's law, Brooks's law, PACELC, Three-click rule, Occam's razor, Form follows function, Waterbed theory."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds engineering rules for software; excludes UX and general slogans and organisational observations.  Would object to Three-click rule, Form follows function, Occam's razor, Natural mapping, Brooks's law, Conway's law."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds formal textbook software-engineering principles; excludes folk heuristics, essays and performance bounds.  Would object to Three-click rule, Form follows function, Occam's razor, Worse is better, Amdahl's law, Gustafson's law, Mechanical sympathy."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds simple well-known slogans; excludes formal jargon and theorems.  Would object to Liskov substitution principle, Dependency inversion principle, Acyclic dependencies principle, Command–query separation, PACELC, Complete mediation, Kerckhoffs's principle, Amdahl's law."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Three-click rule",
+   "objection": "A web UX folk heuristic, not a software design principle; flagged by three of four readers (web dev, systems engineer, CS student)."
+  },
+  {
+   "answer": "Form follows function",
+   "objection": "An architecture and industrial design slogan, not a software principle; flagged by three readers."
+  },
+  {
+   "answer": "Occam's razor",
+   "objection": "A general philosophical heuristic, not specific to software design; flagged by three readers."
+  },
+  {
+   "answer": "Brooks's law",
+   "objection": "Project-management staffing observation, not a design principle; flagged by three readers."
+  },
+  {
+   "answer": "Amdahl's law",
+   "objection": "A performance speedup bound, not a design principle; flagged by three readers."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players reading it as code-level design principles reject the bank's UX heuristics, general slogans, performance laws and organisational laws, while bare concepts like encapsulation, abstraction and modularity are turned away even though many sources call them design principles.",
+ "reword": "Name a named software design principle or law (like DRY or least privilege)",
+ "sourcing": "open-ended",
+ "sourcing_why": "No authoritative registry defines which rules, laws and maxims count as design principles; membership is a judgement call over many books, papers and docs.",
+ "structure": "Fuzzy boundary: principle vs law vs concept vs pattern, and the bank mixes UX, security, performance and organisational rules under one label."
+}

@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Katherine Johnson",
+     "why": "Mathematician at NASA, not really a computing or tech contributor in my sense."
+    },
+    {
+     "answer": "Dorothy Vaughan",
+     "why": "Human computer and supervisor, not a famous tech founder or inventor."
+    },
+    {
+     "answer": "Mary Jackson",
+     "why": "NASA aerospace engineer, not computing or tech."
+    },
+    {
+     "answer": "Christine Darden",
+     "why": "Aeronautical engineer, not computing."
+    },
+    {
+     "answer": "Evelyn Boyd Granville",
+     "why": "Mathematician; too obscure and not a major tech contribution."
+    },
+    {
+     "answer": "Jelani Nelson",
+     "why": "Theoretical CS professor, not a famous tech figure."
+    },
+    {
+     "answer": "Lester Mackey",
+     "why": "Academic and researcher, not a tech founder or household name."
+    },
+    {
+     "answer": "Rediet Abebe",
+     "why": "Academic researcher, not a major tech contributor."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Timnit Gebru",
+     "why": "AI ethics researcher, not hardware or systems."
+    },
+    {
+     "answer": "Joy Buolamwini",
+     "why": "Algorithmic bias researcher and activist, not hardware or systems."
+    },
+    {
+     "answer": "Kimberly Bryant",
+     "why": "Founder of Black Girls Code, an advocate and not a hardware creator."
+    },
+    {
+     "answer": "Latanya Sweeney",
+     "why": "Data privacy researcher, not hardware or architecture."
+    },
+    {
+     "answer": "Brandeis Marshall",
+     "why": "Data and ethics scholar, not hardware or systems."
+    },
+    {
+     "answer": "Rediet Abebe",
+     "why": "Algorithms and social-good researcher, not hardware."
+    },
+    {
+     "answer": "Chinasa T. Okolo",
+     "why": "AI policy researcher, not hardware or systems."
+    },
+    {
+     "answer": "Tawanna Dillahunt",
+     "why": "HCI researcher, not hardware or foundational systems."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Kimberly Bryant",
+     "why": "Nonprofit founder, not credited in computing history or academia."
+    },
+    {
+     "answer": "Kerrie Holley",
+     "why": "Industry executive and technologist, not a documented historical figure or researcher."
+    },
+    {
+     "answer": "Nashlie Sephus",
+     "why": "Startup founder and engineer, not a well-documented historical figure."
+    },
+    {
+     "answer": "Gerald Lawson",
+     "why": "Game console engineer, not part of the academic computing canon."
+    },
+    {
+     "answer": "Marian Croak",
+     "why": "Industry VoIP engineer and executive, not academic or historical canon."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Jelani Nelson",
+     "why": "Theory professor, no link to games or well-known tech."
+    },
+    {
+     "answer": "Lester Mackey",
+     "why": "Statistical ML researcher, not a known tech figure."
+    },
+    {
+     "answer": "Rediet Abebe",
+     "why": "Academic researcher, not known or game related."
+    },
+    {
+     "answer": "Seny Kamara",
+     "why": "Cryptography professor, not known to me or tied to games."
+    },
+    {
+     "answer": "Evelyn Boyd Granville",
+     "why": "Mathematician, not about computers or games as I understand it."
+    },
+    {
+     "answer": "Melba Roy Mouton",
+     "why": "NASA mathematician, not a computer or game figure."
+    },
+    {
+     "answer": "Carlotta Berry",
+     "why": "Robotics educator, not a famous tech or games figure."
+    },
+    {
+     "answer": "Valerie Taylor",
+     "why": "HPC academic, not a computer or game figure."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

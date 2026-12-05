@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Elasticsearch",
+   "verdict": "scope-out",
+   "why": "Developers and systems engineers sensibly read 'search engine' to include it, but the scope excludes full-text search servers."
+  },
+  {
+   "guess": "Lucene",
+   "verdict": "scope-out",
+   "why": "A search library that is widely called a search engine, but the scope excludes full-text search libraries."
+  },
+  {
+   "guess": "Solr",
+   "verdict": "scope-out",
+   "why": "A search server that is widely called a search engine, but the scope excludes it."
+  },
+  {
+   "guess": "Brave",
+   "verdict": "bank-gap",
+   "why": "People say 'Brave' for Brave Search, which is in scope and in the bank. The matcher misses the short form."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Also counts developer search software such as Elasticsearch and Solr, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Widens to any indexing or search software (Lucene, Solr, grep-like tools), which the scope excludes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Reads 'information retrieval system', so Lucene feels valid, but the scope is public-web search engines only. Historic engines like AltaVista and Archie fit."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds only consumer browser search engines. Would object to Shodan, Sourcegraph, PubMed, Krugle, Koders, CiteSeerX, Skyscanner and Trivago."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Skyscanner",
+   "objection": "Travel price comparison, not a search engine (all four readings)."
+  },
+  {
+   "answer": "Trivago",
+   "objection": "Hotel comparison site, not a search engine (all four readings)."
+  },
+  {
+   "answer": "Technorati",
+   "objection": "Blog directory and ranking service rather than a search engine (developer, systems and CS readings)."
+  },
+  {
+   "answer": "Sourcegraph",
+   "objection": "Code search for developers, not a consumer web search engine (gamer reading)."
+  },
+  {
+   "answer": "Musipedia",
+   "objection": "Melody lookup tool, not a general search engine (developer and systems readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Developer-minded players sensibly try Elasticsearch, Lucene and Solr, which the scope rejects, and the bank includes travel comparison sites (Skyscanner, Trivago, Kayak) that look like search engines to nobody.",
+ "reword": "Name a web search engine (Google, AltaVista, Kagi)",
+ "sourcing": "curated",
+ "sourcing_why": "Engines are real and named, but they must be assembled from wiki categories and listings, and the edges (vertical, metasearch) are a judgement call.",
+ "structure": "fine"
+}

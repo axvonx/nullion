@@ -1,0 +1,137 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Longhorn",
+     "why": "A codename for Vista, not a released Windows version."
+    },
+    {
+     "answer": "Blackcomb",
+     "why": "An unreleased project codename, not a version."
+    },
+    {
+     "answer": "Chicago",
+     "why": "A pre-release codename for Windows 95."
+    },
+    {
+     "answer": "Memphis",
+     "why": "A codename, not a release."
+    },
+    {
+     "answer": "Cairo",
+     "why": "A canceled project codename."
+    },
+    {
+     "answer": "Windows Embedded POSReady",
+     "why": "A niche embedded product, not the desktop OS."
+    },
+    {
+     "answer": "Windows Embedded Automotive",
+     "why": "An embedded car platform, not desktop Windows."
+    },
+    {
+     "answer": "Windows Home Server",
+     "why": "A server product, not the desktop OS I test on."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Longhorn",
+     "why": "A codename, not a shipped release."
+    },
+    {
+     "answer": "Blackcomb",
+     "why": "A codename for a project that never shipped."
+    },
+    {
+     "answer": "Cairo",
+     "why": "A codename for a canceled project, not a release."
+    },
+    {
+     "answer": "Neptune",
+     "why": "An unreleased codename."
+    },
+    {
+     "answer": "Vienna",
+     "why": "An unreleased codename."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Longhorn",
+     "why": "A project codename, not a release."
+    },
+    {
+     "answer": "Blackcomb",
+     "why": "A codename for an unshipped project."
+    },
+    {
+     "answer": "Cairo",
+     "why": "A canceled project, not a version."
+    },
+    {
+     "answer": "Neptune",
+     "why": "An unreleased codename."
+    },
+    {
+     "answer": "Vienna",
+     "why": "An unreleased codename."
+    },
+    {
+     "answer": "Windows Phone 7.5",
+     "why": "A mobile OS, not the desktop lineage I meant."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Windows Server 2008 R2",
+     "why": "A server edition I never played games on."
+    },
+    {
+     "answer": "Windows Server 2019",
+     "why": "A server product, not a consumer release."
+    },
+    {
+     "answer": "Windows Small Business Server",
+     "why": "A business server, not a consumer release."
+    },
+    {
+     "answer": "Windows Embedded POSReady",
+     "why": "A cash-register OS, not something I used."
+    },
+    {
+     "answer": "Windows Embedded Compact 2013",
+     "why": "An embedded OS, not consumer Windows."
+    },
+    {
+     "answer": "Windows NT 3.1",
+     "why": "An early workstation/server OS, not consumer."
+    },
+    {
+     "answer": "Longhorn",
+     "why": "A codename, not an actual release."
+    },
+    {
+     "answer": "Windows Embedded Automotive",
+     "why": "A car OS, not consumer Windows."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

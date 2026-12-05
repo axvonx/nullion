@@ -1,0 +1,113 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "ExtendScript",
+     "why": "Adobe's scripting dialect for Creative Cloud apps, not an engine I'd think of."
+    },
+    {
+     "answer": "QtScript",
+     "why": "A Qt scripting module, not a mainstream JS engine."
+    },
+    {
+     "answer": "River Trail",
+     "why": "An Intel parallel-JS research project, not an engine."
+    },
+    {
+     "answer": "Narcissus",
+     "why": "A Mozilla research metacircular interpreter, not a real engine."
+    },
+    {
+     "answer": "Chakra",
+     "why": "Ambiguous; it's also a UI library, and I'd expect ChakraCore."
+    },
+    {
+     "answer": "Futhark",
+     "why": "Sounds like a GPU language, not a JS engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "River Trail",
+     "why": "A parallel programming API/extension for JS, not an interpreter or VM."
+    },
+    {
+     "answer": "ExtendScript",
+     "why": "A dialect/scripting environment, not an engine implementation."
+    },
+    {
+     "answer": "Narcissus",
+     "why": "A research meta-circular interpreter, not a practical engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "River Trail",
+     "why": "A parallelism extension/API, not an ECMAScript engine."
+    },
+    {
+     "answer": "ExtendScript",
+     "why": "An Adobe dialect and environment, not a distinct engine."
+    },
+    {
+     "answer": "JScript",
+     "why": "Microsoft's ECMAScript dialect, not the engine itself (that's Chakra/JScript9)."
+    },
+    {
+     "answer": "Chakra",
+     "why": "Vague umbrella name covering several Microsoft engines."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Tamarin",
+     "why": "Sounds like an animal, and I'd never think of it as running JavaScript."
+    },
+    {
+     "answer": "Futhark",
+     "why": "Sounds like a runic alphabet, not something that runs JS."
+    },
+    {
+     "answer": "Elk",
+     "why": "An animal, not software I'd recognize as a JS engine."
+    },
+    {
+     "answer": "Nova",
+     "why": "A generic word, not recognizable as an engine."
+    },
+    {
+     "answer": "Otto",
+     "why": "Just a name, not recognizable as a JS engine."
+    },
+    {
+     "answer": "Boa",
+     "why": "A snake name, not obviously a JS engine."
+    },
+    {
+     "answer": "Narcissus",
+     "why": "A mythological name, not obviously a JS engine."
+    },
+    {
+     "answer": "Rhino",
+     "why": "An animal, and I'd not connect it with JS."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

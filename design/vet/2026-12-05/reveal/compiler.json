@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Yosys",
+     "why": "It's a hardware synthesis tool for Verilog, not a compiler for a programming language."
+    },
+    {
+     "answer": "p4c",
+     "why": "A compiler for network packet-processing language P4; far from anything I'd call a compiler."
+    },
+    {
+     "answer": "Nvidia CUDA Compiler",
+     "why": "GPU toolchain, not a language compiler I use daily."
+    },
+    {
+     "answer": "IL2CPP",
+     "why": "A Unity build step that converts IL to C++, not a compiler I'd name."
+    },
+    {
+     "answer": "Go",
+     "why": "This names a language, not the compiler (gc)."
+    },
+    {
+     "answer": "Rust",
+     "why": "This names a language, not the compiler (rustc)."
+    },
+    {
+     "answer": "Swift",
+     "why": "This names a language, not the compiler (swiftc)."
+    },
+    {
+     "answer": "Scala",
+     "why": "This names a language, not the compiler (scalac)."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Babel",
+     "why": "A JS-to-JS transpiler; it doesn't produce machine code."
+    },
+    {
+     "answer": "tsc",
+     "why": "Emits JavaScript, not native machine code."
+    },
+    {
+     "answer": "CoffeeScript",
+     "why": "A transpiler to JavaScript, not a native compiler."
+    },
+    {
+     "answer": "Elm",
+     "why": "Compiles to JavaScript, not native code."
+    },
+    {
+     "answer": "PureScript",
+     "why": "Compiles to JavaScript, not native code."
+    },
+    {
+     "answer": "ClojureScript",
+     "why": "Compiles to JavaScript, not native code."
+    },
+    {
+     "answer": "Jython",
+     "why": "Python on the JVM, targets bytecode, not machine code."
+    },
+    {
+     "answer": "javac",
+     "why": "Compiles to JVM bytecode, not native code."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Go",
+     "why": "A language name, not a named compiler program."
+    },
+    {
+     "answer": "Rust",
+     "why": "A language name, not a named compiler program."
+    },
+    {
+     "answer": "Swift",
+     "why": "A language name, not a named compiler program."
+    },
+    {
+     "answer": "Scala",
+     "why": "A language name, not a named compiler program."
+    },
+    {
+     "answer": "Julia",
+     "why": "A language and runtime, not strictly a named compiler program."
+    },
+    {
+     "answer": "Whitesmiths",
+     "why": "A company or vendor name, not a compiler itself."
+    },
+    {
+     "answer": "LLVM",
+     "why": "A compiler infrastructure/framework rather than a compiler itself."
+    },
+    {
+     "answer": "Yosys",
+     "why": "A hardware synthesis tool, not a language compiler."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Idris 2",
+     "why": "An obscure research language compiler; not a well-known program."
+    },
+    {
+     "answer": "Yosys",
+     "why": "An FPGA synthesis tool, not a code compiler I'd recognize."
+    },
+    {
+     "answer": "Vyper",
+     "why": "A smart-contract language compiler, nothing like a common dev tool."
+    },
+    {
+     "answer": "Pascal P-compiler",
+     "why": "A historical teaching compiler, not a well-known program."
+    },
+    {
+     "answer": "Ark Compiler",
+     "why": "A phone-vendor toolchain, not a well-known compiler to me."
+    },
+    {
+     "answer": "Cfront",
+     "why": "A historical C++ translator that nobody uses now."
+    },
+    {
+     "answer": "Binaryen",
+     "why": "A WebAssembly toolkit, not a compiler in my sense."
+    },
+    {
+     "answer": "MesCC",
+     "why": "A bootstrapping-only C compiler, not well-known."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

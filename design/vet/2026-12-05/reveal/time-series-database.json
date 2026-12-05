@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "ClickHouse",
+     "why": "General-purpose columnar OLAP database, not purpose-built for time-stamped metrics."
+    },
+    {
+     "answer": "Druid",
+     "why": "An OLAP analytics store, not a metrics/monitoring TSDB."
+    },
+    {
+     "answer": "TSM",
+     "why": "This is InfluxDB's internal storage engine, not a database product you'd name."
+    },
+    {
+     "answer": "TsFile",
+     "why": "A file format, not a database."
+    },
+    {
+     "answer": "Whisper",
+     "why": "Graphite's on-disk file format, not a standalone database."
+    },
+    {
+     "answer": "Gorilla",
+     "why": "A Facebook paper/in-memory design, not a product you'd use with Grafana."
+    },
+    {
+     "answer": "FAME",
+     "why": "A legacy econometric/financial system, nothing to do with monitoring metrics."
+    },
+    {
+     "answer": "Wonderware Historian",
+     "why": "An industrial process historian, not a Grafana-style metrics database."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "FAME",
+     "why": "An econometrics/finance system, not for sensor or telemetry data."
+    },
+    {
+     "answer": "Arctic",
+     "why": "A pandas data store on MongoDB aimed at finance, not sensor/IoT data."
+    },
+    {
+     "answer": "ClickHouse",
+     "why": "A general analytics OLAP database, not a sensor/telemetry store."
+    },
+    {
+     "answer": "Druid",
+     "why": "An OLAP analytics engine rather than a telemetry store."
+    },
+    {
+     "answer": "Gorilla",
+     "why": "A research paper and in-memory compression design, not a database you can deploy."
+    },
+    {
+     "answer": "Atlas",
+     "why": "An in-memory dashboard/metrics system, not storage for sensor data."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Whisper",
+     "why": "A file format for Graphite, not a database system."
+    },
+    {
+     "answer": "TsFile",
+     "why": "A file format, not a database system."
+    },
+    {
+     "answer": "TSM",
+     "why": "A storage engine component, not a standalone database system."
+    },
+    {
+     "answer": "Gorilla",
+     "why": "A paper and compression scheme, not a database system."
+    },
+    {
+     "answer": "Ceres",
+     "why": "A deprecated Graphite storage component rather than a database system."
+    },
+    {
+     "answer": "FAME",
+     "why": "A legacy econometric analysis environment, not a textbook TSDB."
+    },
+    {
+     "answer": "Atlas",
+     "why": "A metrics/monitoring service, not a general TSDB system."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "PI System",
+     "why": "Industrial enterprise historian, not something you'd run on a Pi or NAS."
+    },
+    {
+     "answer": "Wonderware Historian",
+     "why": "Industrial plant software, not a home logging tool."
+    },
+    {
+     "answer": "Proficy Historian",
+     "why": "Industrial plant software, not a home logging tool."
+    },
+    {
+     "answer": "Canary Historian",
+     "why": "Industrial plant software, not a home logging tool."
+    },
+    {
+     "answer": "FAME",
+     "why": "A finance/economics system, not a home logging database."
+    },
+    {
+     "answer": "kdb+",
+     "why": "A high-end finance database, not a hobbyist logging tool."
+    },
+    {
+     "answer": "Azure Data Explorer",
+     "why": "A big cloud analytics service, not a home setup tool."
+    },
+    {
+     "answer": "Gorilla",
+     "why": "A research design, not a tool you can install."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

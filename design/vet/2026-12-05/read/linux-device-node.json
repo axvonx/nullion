@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a Linux device node",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a special file under /dev on Linux, probably the famous pseudo-devices they have seen in shell commands and Docker/CI scripts, not caring about real hardware.",
+   "answers": [
+    "/dev/null",
+    "/dev/zero",
+    "/dev/random",
+    "/dev/urandom",
+    "/dev/tty",
+    "/dev/stdout"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name any file in /dev that represents a hardware or kernel-backed device, including block, character, serial, and bus devices, and they would lean toward real hardware nodes rather than just pseudo-devices.",
+   "answers": [
+    "/dev/ttyS0",
+    "/dev/sda",
+    "/dev/mem",
+    "/dev/i2c-0",
+    "/dev/spidev0.0",
+    "/dev/ttyUSB0"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a classic Unix/Linux special file in /dev, the textbook examples of character and block devices and the pseudo-devices from the 'everything is a file' discussion.",
+   "answers": [
+    "/dev/null",
+    "/dev/zero",
+    "/dev/sda",
+    "/dev/tty",
+    "/dev/random",
+    "/dev/urandom"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a device path they have seen in Linux guides and forum posts for disks, drives, USB sticks, GPUs and controllers, so they think of storage and peripherals rather than abstract pseudo-devices.",
+   "answers": [
+    "/dev/sda",
+    "/dev/sdb",
+    "/dev/nvme0n1",
+    "/dev/null",
+    "/dev/input/js0",
+    "/dev/dri/card0"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a kind of device node (character device, block device, pseudo-device, TTY) rather than a specific path",
+  "Name a device class or hardware category that Linux exposes (disk, serial port, sound card, input device), not a file name",
+  "Answer with the bare name without the /dev/ prefix (null, zero, sda, tty)",
+  "Name a device node specifically as in the Linux kernel's documented devices list (major/minor numbers)",
+  "Name a node from sysfs or /proc or a network interface (eth0), loosely treated as a device",
+  "Name a device node from a particular platform such as Android or Raspberry Pi (e.g. /dev/gpiomem, /dev/binder)"
+ ]
+}

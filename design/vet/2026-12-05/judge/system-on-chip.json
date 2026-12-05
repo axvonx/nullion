@@ -1,0 +1,95 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "A15 Bionic",
+   "verdict": "bank-gap",
+   "why": "Apple A15 is in scope and in the bank (Apple A15); the matcher missed the 'Bionic' suffix variant."
+  },
+  {
+   "guess": "Raspberry Pi BCM2711",
+   "verdict": "bank-gap",
+   "why": "The spec explicitly names BCM2711, but the bank only holds BCM2835; a clear gap."
+  },
+  {
+   "guess": "STM32MP1",
+   "verdict": "bank-gap",
+   "why": "An STM32 microcontroller/MPU SoC family; STM32 is in the bank, and this variant is in scope."
+  },
+  {
+   "guess": "i.MX 8",
+   "verdict": "bank-gap",
+   "why": "i.MX and i.MX 8M are in the bank; i.MX 8 is the same family and should match."
+  },
+  {
+   "guess": "Steam Deck APU",
+   "verdict": "scope-out",
+   "why": "A sensible reading (console/handheld chip) but it is a generic product label rather than a named chip; the bank holds Aerith, so the player feels cheated."
+  },
+  {
+   "guess": "Raspberry Pi",
+   "verdict": "scope-out",
+   "why": "Sensible reading of 'a system on a chip' for hobbyists, but it is a board/product, which the scope excludes."
+  },
+  {
+   "guess": "ARM Cortex",
+   "verdict": "fair",
+   "why": "A bare CPU core family, not an SoC; the scope excludes it."
+  },
+  {
+   "guess": "PS5 chip",
+   "verdict": "bank-gap",
+   "why": "Refers to the PS5's SoC (Oberon), which is in the bank; just an alias miss."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as phone and laptop processors from Apple and Qualcomm; would object to Cell Broadband Engine, UltraSPARC T1, Zynq-7000, STM32, Cypress PSoC, OpenTitan, and Caravel."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes embedded, microcontroller and FPGA SoCs, which fits the scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Expects a textbook ARM-based CPU+memory+peripherals design; would object to Cell Broadband Engine, UltraSPARC T1, Hailo-8, Google Edge TPU, OpenTitan, and Fujitsu A64FX."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as a whole computer in one package like phones, consoles and SBCs; would object to Hailo-8, Google Edge TPU, Cypress PSoC, Nordic nRF5340, Qualcomm QCC5100, UltraSPARC T1, and Fujitsu A64FX."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Cell Broadband Engine",
+   "objection": "Seen as a multicore CPU for the PS3 and servers, not a phone or ARM-style SoC (raised by the developer, engineer and student)."
+  },
+  {
+   "answer": "UltraSPARC T1",
+   "objection": "A SPARC server CPU with limited integration, not a whole computer on a chip (raised by all four players)."
+  },
+  {
+   "answer": "Hailo-8",
+   "objection": "An AI accelerator rather than a full computer on a chip (raised by the engineer, student and gamer)."
+  },
+  {
+   "answer": "Google Edge TPU",
+   "objection": "An ML accelerator ASIC, not CPU plus memory plus peripherals (raised by the engineer, student and gamer)."
+  },
+  {
+   "answer": "Cypress PSoC",
+   "objection": "A tiny microcontroller, not a whole computer like in a console or phone (raised by the developer and gamer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players hear a phone/console-class computer on a chip, so the bank's accelerators, server CPUs and microcontrollers surprise them, while product-level guesses like Raspberry Pi and Steam Deck APU are turned away and several in-scope variants miss the matcher.",
+ "reword": "Name a system on a chip (a named chip or family, not a board or device)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named chips, but they have to be assembled from wiki categories, kernel device-tree listings and vendor lines; no single registry defines them.",
+ "structure": "The SoC boundary is fuzzy at the edges (accelerators, high-end server CPUs, microcontrollers), but the head is rich and the category is workable."
+}

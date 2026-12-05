@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "CmRDT",
+     "why": "It's a category (operation-based CRDTs), not a specific type I'd name."
+    },
+    {
+     "answer": "CvRDT",
+     "why": "It's a category (state-based CRDTs), not a specific type I'd name."
+    },
+    {
+     "answer": "set",
+     "why": "Too generic. It names a family, not a particular CRDT."
+    },
+    {
+     "answer": "counter",
+     "why": "Too generic. It names a family, not a particular CRDT."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Peritext",
+     "why": "A rich-text collaborative editing algorithm, not a classic counter or set."
+    },
+    {
+     "answer": "Fugue",
+     "why": "A text-editing sequence CRDT, outside the classic counter/set types."
+    },
+    {
+     "answer": "YATA",
+     "why": "An editor-oriented sequence algorithm (Yjs), not a classic database CRDT."
+    },
+    {
+     "answer": "Chronofold",
+     "why": "A collaborative text-editing structure, not a classic eventual-consistency type."
+    },
+    {
+     "answer": "JSON CRDT",
+     "why": "A generic document model, not a specific classic type."
+    },
+    {
+     "answer": "Kleppmann's replicated tree",
+     "why": "A move-operation tree for file-system or document sync, not a classic counter or set."
+    },
+    {
+     "answer": "CmRDT",
+     "why": "A class of CRDTs, not a concrete design."
+    },
+    {
+     "answer": "CvRDT",
+     "why": "A class of CRDTs, not a concrete design."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "CmRDT",
+     "why": "A classification of CRDTs, not a CRDT in the catalogue."
+    },
+    {
+     "answer": "CvRDT",
+     "why": "A classification of CRDTs, not a CRDT in the catalogue."
+    },
+    {
+     "answer": "Peritext",
+     "why": "A recent rich-text algorithm that isn't in the Shapiro survey."
+    },
+    {
+     "answer": "Fugue",
+     "why": "A recent sequence CRDT that isn't in the Shapiro survey."
+    },
+    {
+     "answer": "YATA",
+     "why": "A Yjs-specific algorithm that isn't in the Shapiro survey."
+    },
+    {
+     "answer": "Chronofold",
+     "why": "A later research design that isn't in the Shapiro survey."
+    },
+    {
+     "answer": "JSON CRDT",
+     "why": "A composite document model, not a catalogued formal type."
+    },
+    {
+     "answer": "Kleppmann's replicated tree",
+     "why": "A later paper that isn't in the Shapiro survey."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "set",
+     "why": "It's just a plain word. Why does it count as a sync tool?"
+    },
+    {
+     "answer": "counter",
+     "why": "It's just a plain word. Why does it count as a sync tool?"
+    },
+    {
+     "answer": "CmRDT",
+     "why": "It's an abbreviation, not a product or app I'd recognise."
+    },
+    {
+     "answer": "CvRDT",
+     "why": "It's an abbreviation, not a product or app I'd recognise."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

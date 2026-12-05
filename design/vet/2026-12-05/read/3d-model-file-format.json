@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a 3D model file format",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asks for file extensions/formats used to store 3D models, likely those used in web 3D (three.js, WebGL) and general interchange, so glTF and OBJ come first.",
+   "answers": [
+    "gltf",
+    "glb",
+    "obj",
+    "fbx",
+    "stl",
+    "usdz"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for 3D model formats in the CAD and 3D-printing sense, so they lean toward STL, STEP and mesh/CAD interchange formats rather than game assets.",
+   "answers": [
+    "stl",
+    "step",
+    "obj",
+    "iges",
+    "3mf",
+    "dxf"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for common mesh/graphics file formats seen in graphics courses, such as OBJ, PLY and STL, plus well-known interchange formats.",
+   "answers": [
+    "obj",
+    "stl",
+    "ply",
+    "fbx",
+    "collada",
+    "gltf"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for file types of 3D models from Blender, game modding and 3D printing, so they type extensions they have met in modding tools and slicers.",
+   "answers": [
+    "fbx",
+    "obj",
+    "blend",
+    "stl",
+    "3ds",
+    "dae"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Native/proprietary formats of specific 3D software only (blend, max, ma/mb, c4d, skp, dwg)",
+  "CAD/engineering solid-model formats only (STEP, IGES, SLDPRT, Parasolid, JT)",
+  "3D printing formats only (STL, 3MF, AMF, OBJ, gcode)",
+  "Game-engine or game-specific model formats (MDL, MD2, MD3, BSP, UAsset, unitypackage)",
+  "Scene/AR/VR interchange formats only (USD, USDZ, glTF, X3D, VRML)",
+  "Point cloud, volumetric or scan formats (PLY, LAS, PCD, E57, VOX)",
+  "Any 3D-related file format including textures or animation (BVH, MTL, DDS)"
+ ]
+}

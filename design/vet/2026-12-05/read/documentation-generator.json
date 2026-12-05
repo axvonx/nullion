@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a documentation generator",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a tool that builds API or code documentation from source code or comments, thinking mainly of JS/Python/web tooling, and also static site generators for docs.",
+   "answers": [
+    "JSDoc",
+    "Swagger",
+    "Sphinx",
+    "Docusaurus",
+    "Javadoc",
+    "MkDocs"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a tool that extracts documentation from C/C++ source comments, which is the classic sense, widened a bit to other languages.",
+   "answers": [
+    "Doxygen",
+    "Sphinx",
+    "Javadoc",
+    "rustdoc",
+    "Natural Docs",
+    "pydoc"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic tool that generates reference documentation from annotated source code, such as the ones taught alongside literate programming and language courses.",
+   "answers": [
+    "Javadoc",
+    "Doxygen",
+    "Sphinx",
+    "pydoc",
+    "Literate programming",
+    "JSDoc"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a program or site that makes docs or wikis for software, narrowed to something they have seen on GitHub projects, and widened to general documentation sites.",
+   "answers": [
+    "Doxygen",
+    "Read the Docs",
+    "GitBook",
+    "Sphinx",
+    "Notion",
+    "Confluence"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Static site generators used for documentation sites (MkDocs, Docusaurus, Hugo, Jekyll, VuePress, GitBook)",
+  "API specification and documentation tools (Swagger, OpenAPI, Redoc, Postman, Slate)",
+  "Hosting or publishing platforms for docs (Read the Docs, GitBook, Confluence)",
+  "Markup or typesetting systems that produce documents (LaTeX, Pandoc, AsciiDoc, DocBook, Markdown)",
+  "Language-specific built-in doc tools (rustdoc, godoc, pydoc, ExDoc, DocFX, YARD, RDoc, phpDocumentor)",
+  "AI-powered or general document-writing tools (Word, Google Docs, Notion, Mintlify)",
+  "Man page generators or help authoring tools (help2man, Help & Manual, RoboHelp, Scribe)"
+ ]
+}

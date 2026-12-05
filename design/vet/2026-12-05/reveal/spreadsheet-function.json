@@ -1,0 +1,121 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "BESSELJ",
+     "why": "Engineering math function, not an everyday spreadsheet formula; feels like filler."
+    },
+    {
+     "answer": "DSTDEVP",
+     "why": "Obscure database function, not what I'd think of as a common formula."
+    },
+    {
+     "answer": "SUMX2MY2",
+     "why": "Esoteric statistical/math function, nowhere near everyday use."
+    },
+    {
+     "answer": "IMPORTRANGE",
+     "why": "Google Sheets only, so not an Excel function."
+    },
+    {
+     "answer": "GOOGLEFINANCE",
+     "why": "Google Sheets only; not a general built-in function."
+    },
+    {
+     "answer": "REGEXEXTRACT",
+     "why": "Google Sheets only; not in Excel."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "GOOGLEFINANCE",
+     "why": "Not an Excel function; it's a Google Sheets data fetch, not arithmetic or logic."
+    },
+    {
+     "answer": "IMPORTRANGE",
+     "why": "Google Sheets-only data import, not arithmetic or logic."
+    },
+    {
+     "answer": "HYPERLINK",
+     "why": "Creates a link, not an arithmetic or logic function."
+    },
+    {
+     "answer": "ENCODEURL",
+     "why": "Text/URL encoding, not arithmetic or logic."
+    },
+    {
+     "answer": "GROUPBY",
+     "why": "Newer table aggregation function; not simple arithmetic or logic."
+    },
+    {
+     "answer": "LAMBDA",
+     "why": "Defines custom functions; a language feature, not a simple function."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "GOOGLEFINANCE",
+     "why": "Fetches live market data; not a standard Excel-style computation."
+    },
+    {
+     "answer": "IMPORTRANGE",
+     "why": "Google Sheets-specific import function, not a core course-taught function."
+    },
+    {
+     "answer": "HYPERLINK",
+     "why": "Just makes a link, not lookup/logical/statistical."
+    },
+    {
+     "answer": "ENCODEURL",
+     "why": "URL string encoding, not a typical intro spreadsheet function."
+    },
+    {
+     "answer": "SHEET",
+     "why": "Returns a sheet number; informational, not a computing function in the lookup/logical/statistical sense."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "BESSELJ",
+     "why": "Never seen it; engineering math, not a budget or stat-tracking formula."
+    },
+    {
+     "answer": "DSTDEVP",
+     "why": "Database stats function I'd never use for budgets or game tracking."
+    },
+    {
+     "answer": "SUMX2MY2",
+     "why": "Obscure math, not something I'd use for budgets or stats."
+    },
+    {
+     "answer": "IMPORTRANGE",
+     "why": "Google Sheets only, not an Excel formula."
+    },
+    {
+     "answer": "GOOGLEFINANCE",
+     "why": "Google Sheets only, not an Excel formula."
+    },
+    {
+     "answer": "REGEXEXTRACT",
+     "why": "Google Sheets only; not in Excel."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

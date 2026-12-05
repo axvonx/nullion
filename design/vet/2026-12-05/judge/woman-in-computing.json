@@ -1,0 +1,95 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Sheryl Sandberg",
+   "verdict": "scope-out",
+   "why": "Wikipedia classes her as a business executive. The developer's loose 'industry leaders' reading includes her, but the scope excludes her."
+  },
+  {
+   "guess": "Reshma Saujani",
+   "verdict": "scope-out",
+   "why": "She is a lawyer and politician who founded Girls Who Code. She is an advocate, not a computing practitioner, so the scope rules her out even though the diversity-advocacy reading is sensible."
+  },
+  {
+   "guess": "Susan Kare",
+   "verdict": "scope-out",
+   "why": "Wikipedia classes her as a graphic designer. Her Mac icons are a well-known computing contribution, but her article does not place her in a computing role."
+  },
+  {
+   "guess": "Katherine Johnson",
+   "verdict": "bank-gap",
+   "why": "She was a mathematician and 'human computer' at NASA who did orbital calculations and worked with electronic computers. The scope's 'mathematician working in computing' covers her, and the bank already has Dorothy Vaughan."
+  },
+  {
+   "guess": "Lisa Su",
+   "verdict": "bank-gap",
+   "why": "Wikipedia calls her an electrical engineer as well as a CEO, and she did semiconductor and chip work at IBM. That falls under hardware engineers. A strict reader could argue she is a business executive."
+  },
+  {
+   "guess": "Susan Wojcicki",
+   "verdict": "scope-out",
+   "why": "She is classed as a business executive (YouTube CEO). The gamer's wide 'tech' reading includes her, but the scope does not."
+  },
+  {
+   "guess": "Carol Shaw",
+   "verdict": "bank-gap",
+   "why": "Wikipedia calls her a video game designer and programmer, which is a clear software role. The bank is just missing her."
+  },
+  {
+   "guess": "Roberta Williams",
+   "verdict": "bank-gap",
+   "why": "She is a video game designer and software author, which is close enough to a computing role to count under the scope. She is a borderline case, but the bank omits her."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes famous tech and industry leaders, such as Sandberg and Saujani, whom the scope excludes."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as hardware, systems and languages only. Would object to Timnit Gebru, Joy Buolamwini, Lucy Suchman, Sue Black, Katie Bouman, Fei-Fei Li and Regina Barzilay."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as canonical computer scientists and pioneers. Would object to Limor Fried, Lucy Suchman and Mary Lou Jepsen."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes CEOs and game industry figures, whom the scope excludes or only partly covers."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Tsong Yueh Chen",
+   "objection": "Every reading: he is a man, so he does not belong in a list of women."
+  },
+  {
+   "answer": "Lucy Suchman",
+   "objection": "Systems engineer and CS student readings: she is an anthropologist of human-computer interaction, not a systems person or computer scientist."
+  },
+  {
+   "answer": "Timnit Gebru",
+   "objection": "Systems engineer reading: her work is AI ethics and advocacy, not hardware, systems or languages."
+  },
+  {
+   "answer": "Joy Buolamwini",
+   "objection": "Systems engineer reading: her work is algorithmic-bias research and activism, not a systems contribution."
+  },
+  {
+   "answer": "Sue Black",
+   "objection": "Systems engineer reading: she is known for advocacy and for preserving Bletchley Park, not for technical work."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'A woman in computing' invites business leaders, game industry figures and advocates, which the scope excludes, while the bank includes a man (Tsong Yueh Chen) and many AI-ethics and HCI figures that narrower readers reject.",
+ "reword": "Name a woman computer scientist, programmer or engineer (past or present)",
+ "sourcing": "open-ended",
+ "sourcing_why": "Membership depends on who counts as notable in computing, and no authoritative registry lists the members.",
+ "structure": "fine"
+}

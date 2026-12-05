@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a Linux kernel config option",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it asks for a CONFIG_ symbol seen in kernel .config files, likely something they've met via Docker, containers, or cloud tooling, and they would widen it to any familiar kernel feature name.",
+   "answers": [
+    "CONFIG_NAMESPACES",
+    "CONFIG_CGROUPS",
+    "CONFIG_BPF",
+    "CONFIG_NET",
+    "CONFIG_MODULES",
+    "CONFIG_DEBUG_KERNEL"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as a Kconfig symbol used in menuconfig or defconfig, and would type exact CONFIG_ names for drivers, architecture, and debugging features.",
+   "answers": [
+    "CONFIG_PREEMPT_RT",
+    "CONFIG_SMP",
+    "CONFIG_MODULES",
+    "CONFIG_DEBUG_INFO",
+    "CONFIG_HZ",
+    "CONFIG_KASAN"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They take it as a kernel build-time option from Kconfig, and would narrow toward core OS concepts like preemption, SMP, and modules, probably typing names from tutorials or textbook examples.",
+   "answers": [
+    "CONFIG_SMP",
+    "CONFIG_PREEMPT",
+    "CONFIG_MODULES",
+    "CONFIG_KALLSYMS",
+    "CONFIG_NUMA",
+    "CONFIG_SWAP"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They think it asks for a kernel setting or feature they've seen when compiling a custom kernel or tweaking Steam Deck/Arch/gaming performance, and would widen it to loosely named features, not necessarily exact CONFIG_ symbols.",
+   "answers": [
+    "preempt",
+    "CONFIG_HZ_1000",
+    "BBR",
+    "zswap",
+    "CONFIG_PREEMPT",
+    "ext4"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A kernel boot parameter (command line option) such as quiet, nomodeset, or isolcpus rather than a build-time config",
+  "A sysctl tunable under /proc/sys such as vm.swappiness or net.ipv4.ip_forward",
+  "A Linux kernel module or driver name (e.g. nvidia, ext4, i915) rather than a config symbol",
+  "A kernel feature or subsystem name without the CONFIG_ prefix (e.g. cgroups, SELinux, KVM)",
+  "A kernel config tool or file (menuconfig, defconfig, .config, Kconfig) rather than an option",
+  "A configuration option for a different layer of the Linux system, such as a kernel-related setting in GRUB or systemd"
+ ]
+}

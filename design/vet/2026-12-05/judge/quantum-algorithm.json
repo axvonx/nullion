@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "quantum annealing",
+   "verdict": "scope-out",
+   "why": "Quantum annealing is a sensible reading of 'quantum algorithm' (a quantum optimisation method, with D-Wave), but the scope limits itself to gate-model algorithms and does not list it, so a player will feel cheated."
+  },
+  {
+   "guess": "quantum teleportation",
+   "verdict": "scope-out",
+   "why": "Players commonly think of teleportation as a quantum 'algorithm', but the scope explicitly excludes communication protocols."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Holds to famous headline algorithms (Shor, Grover); subroutines and techniques feel like not-algorithms. Would object to: quantum signal processing, linear combination of unitaries, qubitization, Trotter-based simulation, quantum sort, quantum Fourier transform, quantum period finding, amplitude amplification."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of end-to-end algorithms for gate-model and near-term hardware; frameworks and primitives feel out. Would object to: quantum signal processing, linear combination of unitaries, qubitization, quantum sort."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "The Nielsen and Chuang canon fits the scope, which also covers named subroutines; the objections are mostly about obscurity or generic labels, which don't count."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Reads it as encryption-news algorithms, and also tries quantum teleportation and quantum annealing, which the scope excludes as protocol and non-gate-model."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "quantum sort",
+   "objection": "Sounds like a generic phrase rather than an established named quantum algorithm; raised by all four readings."
+  },
+  {
+   "answer": "linear combination of unitaries",
+   "objection": "A technique or primitive, not an algorithm (raised by the developer, hardware engineer and gamer readings)."
+  },
+  {
+   "answer": "quantum signal processing",
+   "objection": "A framework or technique, not an algorithm (raised by the developer, hardware engineer and gamer readings)."
+  },
+  {
+   "answer": "qubitization",
+   "objection": "A block-encoding or simulation technique, not a standalone algorithm (raised by the developer, hardware engineer and gamer readings)."
+  },
+  {
+   "answer": "quantum period finding",
+   "objection": "Describes a task or subroutine of Shor's rather than a distinct named algorithm."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players who think of famous end-to-end algorithms are bothered by technique and subroutine entries, and guesses like quantum annealing and teleportation are turned away under a sensible wider reading of 'quantum algorithm'.",
+ "reword": "Name a gate-model quantum algorithm or subroutine (e.g. Shor's)",
+ "sourcing": "curated",
+ "sourcing_why": "Wikipedia's Category:Quantum algorithms gives a real list, but deciding which entries are algorithms rather than techniques, and merging aliases, takes assembly and judgement.",
+ "structure": "fine"
+}

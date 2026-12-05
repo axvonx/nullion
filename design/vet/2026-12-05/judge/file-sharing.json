@@ -1,0 +1,100 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Dropbox",
+   "verdict": "scope-out",
+   "why": "Web/app developers and gamers sensibly read 'file-sharing program' to include cloud sharing, but the scope excludes cloud storage; the Accepts line says so only after two misses."
+  },
+  {
+   "guess": "Google Drive",
+   "verdict": "scope-out",
+   "why": "Same as Dropbox: a common sensible reading counts it as file sharing, but cloud storage is explicitly out."
+  },
+  {
+   "guess": "WeTransfer",
+   "verdict": "scope-out",
+   "why": "One-off transfer service that many would call file sharing; it is client-server and not in the scope, so players feel cheated."
+  },
+  {
+   "guess": "FTP",
+   "verdict": "scope-out",
+   "why": "The prompt says 'network or program', and engineers and students may count FTP as file sharing. Plain client-server transfer protocols are out of scope."
+  },
+  {
+   "guess": "Samba",
+   "verdict": "scope-out",
+   "why": "SMB/Samba is literally called file sharing (Windows file sharing), but local client-server OS sharing is outside the scope."
+  },
+  {
+   "guess": "NFS",
+   "verdict": "scope-out",
+   "why": "A network file system is a sensible 'file sharing' answer for systems engineers, but client-server and out of scope."
+  },
+  {
+   "guess": "SCP",
+   "verdict": "scope-out",
+   "why": "A file-transfer tool under the wide reading, but client-server transfer is excluded."
+  },
+  {
+   "guess": "rsync",
+   "verdict": "scope-out",
+   "why": "A file-transfer/sync tool under the wide reading, but explicitly excluded."
+  },
+  {
+   "guess": "Mega",
+   "verdict": "scope-out",
+   "why": "Cloud storage, which gamers associate with piracy-style file sharing, but cloud storage is out."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes cloud storage sharing like Dropbox, which the scope excludes; objects to IPFS, Freenet, ZeroNet, GNUnet, Kad, Ace Stream, Popcorn Time and Hotline as not file-sharing apps."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Counts FTP-style and other client-server transfer protocols, which the scope excludes."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants classic P2P networks or systems only; would object to Popcorn Time, Ace Stream, Syncthing, Resilio Sync, Warpinator, NitroShare, Hotline and OpenNap."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Wants download programs or sites they know and widens to cloud sharing like Mega and Dropbox; objects to protocol or framework answers such as Kad, IPFS, GNUnet, Bitblinder and Gnutella2."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Popcorn Time",
+   "objection": "A streaming front-end rather than a P2P network or file-sharing client (web developer, systems engineer, CS student)."
+  },
+  {
+   "answer": "Ace Stream",
+   "objection": "A media streaming platform, not a file-sharing tool (web developer, systems engineer, CS student)."
+  },
+  {
+   "answer": "Syncthing",
+   "objection": "A continuous folder sync tool, not a P2P file-sharing network (CS student)."
+  },
+  {
+   "answer": "ZeroNet",
+   "objection": "A decentralized website hosting platform, not file sharing (web developer, systems engineer)."
+  },
+  {
+   "answer": "Hotline",
+   "objection": "A client-server community server suite, not P2P (CS student, web developer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players reasonably read 'file-sharing program' to include cloud storage, FTP/SMB/rsync and send services, which the scope rejects, while the bank includes streaming, sync and web-hosting tools that some readers do not count as file sharing.",
+ "reword": "Name a peer-to-peer file-sharing network, protocol or client (e.g. Napster)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from many wiki categories and historical sources; no single registry defines them.",
+ "structure": "fine"
+}

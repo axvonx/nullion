@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Apple Color Emoji",
+     "why": "an emoji font, not a typeface for text or web design"
+    },
+    {
+     "answer": "Droid Fallback",
+     "why": "a system fallback font, not a design choice"
+    },
+    {
+     "answer": "sketchybar-app-font",
+     "why": "an icon font for a macOS status bar tool, not a typeface"
+    },
+    {
+     "answer": "VGA",
+     "why": "a display standard, not a font family name"
+    },
+    {
+     "answer": "Khmer",
+     "why": "a script name, not a font name"
+    },
+    {
+     "answer": "Austria",
+     "why": "a country name, not a recognizable font"
+    },
+    {
+     "answer": "Noto Sans Linear A",
+     "why": "an ancient script font nobody uses in web design"
+    },
+    {
+     "answer": "Tibetan Machine",
+     "why": "a specialist script font, not web or CSS"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Papyrus",
+     "why": "a decorative display face, not a terminal or bitmap font"
+    },
+    {
+     "answer": "Creepster",
+     "why": "a novelty display font, nothing to do with terminals or embedded displays"
+    },
+    {
+     "answer": "Playfair Display",
+     "why": "an elegant serif display face, not a terminal font"
+    },
+    {
+     "answer": "Bubblegum Sans",
+     "why": "a cutesy display font, not a technical one"
+    },
+    {
+     "answer": "Clicker Script",
+     "why": "a calligraphic script font"
+    },
+    {
+     "answer": "Harlow",
+     "why": "a decorative Office font, not a terminal font"
+    },
+    {
+     "answer": "Cochin",
+     "why": "a classical serif print face"
+    },
+    {
+     "answer": "Homemade Apple",
+     "why": "a handwriting font"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Apple Color Emoji",
+     "why": "an emoji set, not a classic typeface"
+    },
+    {
+     "answer": "sketchybar-app-font",
+     "why": "an icon font for a tool, not a typeface"
+    },
+    {
+     "answer": "VGA",
+     "why": "a graphics standard, not a typeface"
+    },
+    {
+     "answer": "Austria",
+     "why": "a country name, not a known typeface"
+    },
+    {
+     "answer": "Droid Fallback",
+     "why": "a system fallback font, not a classic typeface"
+    },
+    {
+     "answer": "Sour Gummy",
+     "why": "a modern quirky web font, not classic print or academic"
+    },
+    {
+     "answer": "Creepster",
+     "why": "a novelty horror display font, not a classic typeface"
+    },
+    {
+     "answer": "Overused Grotesk",
+     "why": "a recent web font, not a classic typeface"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Noto Sans Linear A",
+     "why": "an ancient script font, not something seen in Word or games"
+    },
+    {
+     "answer": "sketchybar-app-font",
+     "why": "an obscure icon font for a tool, not a famous font"
+    },
+    {
+     "answer": "Droid Fallback",
+     "why": "a technical fallback font, not a font people pick"
+    },
+    {
+     "answer": "VGA",
+     "why": "a display standard, not a font"
+    },
+    {
+     "answer": "Khmer",
+     "why": "a language or script, not a font"
+    },
+    {
+     "answer": "Austria",
+     "why": "a country name, not a font"
+    },
+    {
+     "answer": "Tibetan Machine",
+     "why": "a script-specific technical font"
+    },
+    {
+     "answer": "Noto Sans Medefaidrin",
+     "why": "a script font for an obscure writing system, not a common font"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

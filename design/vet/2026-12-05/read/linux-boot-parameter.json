@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a Linux kernel boot parameter",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Someone asking for options you can pass on the kernel command line at boot, like in GRUB; they know a few from Linux tutorials and Stack Overflow fixes.",
+   "answers": [
+    "quiet",
+    "splash",
+    "nomodeset",
+    "single",
+    "ro",
+    "root"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asking for kernel command-line parameters documented in kernel-parameters.txt, which they use for bring-up and debugging, and they widen to include root, console and init options.",
+   "answers": [
+    "console=ttyS0",
+    "root=",
+    "init=",
+    "earlycon",
+    "maxcpus",
+    "isolcpus"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asking for options passed to the kernel by the bootloader at startup; they remember a few from the man page bootparam and from lab exercises.",
+   "answers": [
+    "root",
+    "init",
+    "quiet",
+    "single",
+    "ro",
+    "debug"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asking for flags you add to the GRUB line when something such as graphics drivers breaks; they narrow it to the few they copied from forum guides.",
+   "answers": [
+    "nomodeset",
+    "quiet splash",
+    "acpi=off",
+    "noapic",
+    "amdgpu.dc=1",
+    "mitigations=off"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Parameters for a loadable kernel module passed through modprobe or modprobe.d, such as options snd-hda-intel model=",
+  "Sysctl parameters in /proc/sys, such as vm.swappiness, treated as kernel runtime parameters",
+  "Bootloader (GRUB) configuration variables, such as GRUB_CMDLINE_LINUX or timeout",
+  "Kernel build-time config options (Kconfig, CONFIG_*)",
+  "Only the parameters without values (flags) or only key=value pairs",
+  "Android or embedded boot parameters (bootargs in U-Boot, androidboot.*)",
+  "Boot parameters for a Linux distribution installer or live image, such as toram or persistent"
+ ]
+}

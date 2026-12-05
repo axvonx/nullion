@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Unity",
+   "verdict": "scope-out",
+   "why": "Players widening to game engines that bundle physics find Unity a sensible answer, but the scope excludes game engines; the prompt doesn't signal that."
+  },
+  {
+   "guess": "Unreal Engine",
+   "verdict": "scope-out",
+   "why": "Same as Unity: a game engine that includes physics, excluded by scope though a plausible reading."
+  },
+  {
+   "guess": "Gazebo",
+   "verdict": "scope-out",
+   "why": "Robotics simulator built on physics engines (ODE, Bullet, DART); a student's sensible widening, but scope excludes simulators built on an engine."
+  },
+  {
+   "guess": "Source",
+   "verdict": "scope-out",
+   "why": "Source is a game engine; the gamer likely meant Source's Havok-based physics, but the bare name is a game engine, which the scope excludes."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of JS/2D/3D game physics libraries; would object to Euphoria, RealFlow, Endorphin, MBDyn, Simulation Open Framework Architecture, PhysBAM, Digital Molecular Matter as non-library or non-game physics."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits to C/C++ middleware; would object to Matter.js, Cannon.js, Planck.js, Brax, Euphoria, Endorphin, Havok Cloth, Chaos Cloth as not C/C++ or not a physics engine."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds rigid-body real-time engines; would object to Euphoria, Endorphin, Havok Cloth, Chaos Cloth, RealFlow, Obi, Digital Molecular Matter as not rigid-body engines."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes game engines and branded game middleware; also narrower on research tools, objecting to Tiny Differentiable Simulator, SPlisHSPlasH, PhysBAM, MBDyn, Mantaflow, RaiSim, Brax."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Euphoria",
+   "objection": "Procedural character animation/behavior synthesis middleware, not a physics simulation library (web dev, systems, CS student)."
+  },
+  {
+   "answer": "Endorphin",
+   "objection": "Animation authoring tool built on Euphoria, not a physics engine (web dev, systems, CS student)."
+  },
+  {
+   "answer": "Havok Cloth",
+   "objection": "A cloth add-on module of Havok, not a standalone engine (systems, CS student)."
+  },
+  {
+   "answer": "Chaos Cloth",
+   "objection": "A cloth subsystem of Unreal's Chaos, not an engine in itself (systems, CS student)."
+  },
+  {
+   "answer": "Simulation Open Framework Architecture",
+   "objection": "Medical simulation framework, not a physics engine (web dev, gamer)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players reasonably offer game engines (Unity, Unreal, Source) and robotics simulators (Gazebo) that the scope rejects, and the bank mixes in animation tools, cloth modules and research solvers that several readers say are not physics engines.",
+ "reword": "Name a physics engine (a library that simulates collisions and motion, not a whole game engine)",
+ "sourcing": "curated",
+ "sourcing_why": "Engines are real and named but must be assembled from wiki categories, repos and press across games, web, robotics and research; no authoritative registry exists.",
+ "structure": "fine"
+}

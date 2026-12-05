@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a lossless compression algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a general-purpose algorithm or format for compressing data without losing information, like what they use for files and HTTP, so they think of gzip, zip and PNG-style tools rather than strictly algorithms.",
+   "answers": [
+    "gzip",
+    "zip",
+    "deflate",
+    "brotli",
+    "zstd",
+    "lz4"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a lossless data compression scheme, widely wording it to include both algorithms and codecs, leaning toward fast, low-memory LZ-family methods and run-length coding used in firmware, filesystems and hardware.",
+   "answers": [
+    "LZ4",
+    "RLE",
+    "deflate",
+    "zstd",
+    "LZO",
+    "huffman"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a textbook lossless compression algorithm, strictly an algorithm rather than a file format or tool, so they think of the classic entropy and dictionary coding methods from an algorithms or information theory course.",
+   "answers": [
+    "huffman coding",
+    "LZW",
+    "LZ77",
+    "run length encoding",
+    "arithmetic coding",
+    "LZ78"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a compression tool or file format that shrinks files without losing quality, mostly thinking of archive programs and formats they have used, and not distinguishing algorithms from software.",
+   "answers": [
+    "zip",
+    "rar",
+    "7z",
+    "png",
+    "flac",
+    "gzip"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Lossless compression restricted to a specific data type, such as audio (FLAC, ALAC), images (PNG, GIF) or video, rather than general-purpose data",
+  "Archive file formats or tools (ZIP, RAR, 7-Zip, tar.gz) rather than the underlying algorithms",
+  "Strictly a named algorithm from computer science theory (Huffman, LZ77, LZW, arithmetic coding), excluding formats and tools",
+  "Any compression method, including lossy ones, with 'lossless' ignored or misread (JPEG, MP3)",
+  "Modern or recently developed compressors only (Zstandard, Brotli, LZ4)",
+  "Burrows-Wheeler transform and bzip2-style block-sorting methods, as a distinct family",
+  "Lossless image codecs and formats (PNG, WebP lossless, TIFF LZW) read as the intended field"
+ ]
+}

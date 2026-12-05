@@ -1,0 +1,117 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "IPC",
+     "why": "It's a derived metric (instructions per cycle) that perf stat prints, not an event you can count."
+    },
+    {
+     "answer": "dummy",
+     "why": "A placeholder event that counts nothing, not a measurable thing."
+    },
+    {
+     "answer": "bpf-output",
+     "why": "It's a plumbing event for BPF programs to emit data, not a stat being measured."
+    },
+    {
+     "answer": "cgroup-switches",
+     "why": "Obscure kernel bookkeeping, not like the CPU or cache stats I had in mind."
+    },
+    {
+     "answer": "armv8_pmuv3/inst_retired/",
+     "why": "ARM-specific PMU name, far from the generic CPU or cache stats I expected."
+    },
+    {
+     "answer": "uncore_imc/cas_count_write/",
+     "why": "Memory-controller DRAM internals, not a CPU or cache stat I'd think of."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "IPC",
+     "why": "Not listed by perf list; it's a derived ratio shown by perf stat, not an event."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "IPC",
+     "why": "It's a derived ratio rather than a counter event."
+    },
+    {
+     "answer": "dummy",
+     "why": "A placeholder that counts nothing; not a real hardware or software event."
+    },
+    {
+     "answer": "bpf-output",
+     "why": "A BPF data-output mechanism, not a hardware or software counter."
+    },
+    {
+     "answer": "syscalls:sys_enter_openat",
+     "why": "A tracepoint for a syscall, beyond the counters or page-fault-style events I had in mind."
+    },
+    {
+     "answer": "kmem:kmalloc",
+     "why": "A kernel tracepoint, not a hardware counter or simple software event."
+    },
+    {
+     "answer": "block:block_rq_issue",
+     "why": "A block-layer tracepoint, not an architecture-course counter."
+    },
+    {
+     "answer": "power/energy-pkg/",
+     "why": "An energy measurement, not an architecture-style event like cache or branch counters."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "dummy",
+     "why": "Doesn't sound like an event at all; it counts nothing."
+    },
+    {
+     "answer": "bpf-output",
+     "why": "Doesn't sound like a performance event or stat."
+    },
+    {
+     "answer": "alignment-faults",
+     "why": "Sounds like a low-level error, not a performance stat."
+    },
+    {
+     "answer": "emulation-faults",
+     "why": "Sounds like an emulator error, not a performance stat."
+    },
+    {
+     "answer": "cgroup-switches",
+     "why": "Container bookkeeping, not what I'd call a performance event."
+    },
+    {
+     "answer": "sched:sched_migrate_task",
+     "why": "Looks like a scheduler internal rather than a performance stat."
+    },
+    {
+     "answer": "tlb:tlb_flush",
+     "why": "Memory internals; I wouldn't call that a performance event."
+    },
+    {
+     "answer": "ex_ret_brn_misp",
+     "why": "A cryptic AMD register-style name, not a performance event I'd recognize."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

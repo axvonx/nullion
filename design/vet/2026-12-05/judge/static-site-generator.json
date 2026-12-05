@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads it as a tool that builds static HTML from templates and Markdown, which is the scope's sense; the Next.js, Nuxt, SvelteKit and Statamic objections are about bank membership, not their reading."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Expects a simple or minimal Markdown-to-HTML tool; would object to Next.js, Nuxt, SvelteKit, Statamic, Jupyter Book and Quarto."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Takes 'static' strictly as ahead-of-time generation with no server rendering; would object to Next.js, Nuxt, SvelteKit, Statamic and GitBook."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Expects a simple blog or site maker needing no server or database; would object to Next.js, Nuxt, SvelteKit, Statamic, Quarto and Jupyter Book."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Next.js",
+   "objection": "A React app framework with server rendering, not primarily a static site generator (all four readers)."
+  },
+  {
+   "answer": "Nuxt",
+   "objection": "A full-stack Vue framework that needs a server, not a static generator."
+  },
+  {
+   "answer": "SvelteKit",
+   "objection": "An app framework that can prerender, but it isn't defined by static generation."
+  },
+  {
+   "answer": "Statamic",
+   "objection": "A CMS with a server, not a static generator."
+  },
+  {
+   "answer": "GitBook",
+   "objection": "A hosted documentation platform rather than a generator tool."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt reads as a pure static HTML generator, but the bank includes hybrid app frameworks and CMSes (Next.js, Nuxt, SvelteKit, Statamic, GitBook) that all four player types object to at the reveal.",
+ "reword": "Name a static site generator (a tool that builds a whole website of HTML files from content and templates)",
+ "sourcing": "curated",
+ "sourcing_why": "Real generators are named in the Jamstack listing, but whether hybrid frameworks and CMSes count is a judgement call that needs curation.",
+ "structure": "fine"
+}

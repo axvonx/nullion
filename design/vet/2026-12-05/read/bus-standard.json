@@ -1,0 +1,70 @@
+{
+ "prompt": "Name a computer bus or peripheral interface standard",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a common hardware connection standard like the ones on my laptop and phone, mostly USB-type ports and wireless links, not worrying much about internal buses.",
+   "answers": [
+    "USB",
+    "HDMI",
+    "Bluetooth",
+    "Thunderbolt",
+    "Ethernet",
+    "PCIe"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a bus or serial/parallel interface used to connect chips, boards or peripherals, including embedded buses like I2C and SPI as well as PCIe and USB.",
+   "answers": [
+    "I2C",
+    "SPI",
+    "PCIe",
+    "UART",
+    "USB",
+    "CAN"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic computer bus or I/O interface standard from architecture courses, wide enough to include both internal buses and external peripheral standards.",
+   "answers": [
+    "PCI",
+    "USB",
+    "SATA",
+    "SCSI",
+    "ISA",
+    "PCIe"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a port or connector standard on a PC, GPU, drive or peripheral, including display and storage connections, not just buses in the strict sense.",
+   "answers": [
+    "USB",
+    "PCIe",
+    "HDMI",
+    "SATA",
+    "DisplayPort",
+    "NVMe"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only internal motherboard/system buses (PCI, ISA, AGP, front-side bus), excluding external ports",
+  "Only external peripheral connections for user devices (USB, FireWire, Bluetooth, PS/2, serial, parallel)",
+  "Display and video interfaces (HDMI, DisplayPort, DVI, VGA) counted as peripheral interfaces",
+  "Storage interfaces only (SATA, SCSI, NVMe, IDE, SAS)",
+  "Embedded and low-level serial buses (I2C, SPI, UART, CAN, 1-Wire, JTAG)",
+  "Wireless peripheral standards (Bluetooth, Wi-Fi, NFC, Zigbee) counted as interfaces",
+  "Legacy and retro interfaces (ISA, PS/2, RS-232, parallel port, ADB, Centronics, VESA Local Bus, EISA)",
+  "Industrial and automotive buses (CAN, Modbus, LIN, Profibus, RS-485)",
+  "Network standards such as Ethernet counted or excluded as peripheral interfaces",
+  "Audio and MIDI interfaces (MIDI, S/PDIF, I2S, ASIO)",
+  "Programming/API interfaces misread as interface standards (e.g. REST, POSIX, ABI)",
+  "Connector form factors versus protocols (USB-C, Lightning, M.2, SO-DIMM) treated as standards",
+  "Memory buses and standards (DDR, SDRAM) treated as computer buses",
+  "Vendor or proprietary buses (NuBus, Apple Lightning, Sun SBus, Micro Channel, Unibus, Qbus)"
+ ]
+}

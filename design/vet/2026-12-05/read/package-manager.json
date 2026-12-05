@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a package manager",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any software package manager for a language or OS, with language ecosystem tools like those used in web and app work coming to mind first.",
+   "answers": [
+    "npm",
+    "yarn",
+    "pip",
+    "pnpm",
+    "homebrew",
+    "cargo"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "An OS-level or system software package manager for installing and managing software on Linux or build environments, with language tools as secondary.",
+   "answers": [
+    "apt",
+    "dpkg",
+    "rpm",
+    "yum",
+    "pacman",
+    "dnf"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "A tool that installs, upgrades and removes software and resolves dependencies, with the common Linux and language examples from coursework coming first.",
+   "answers": [
+    "apt",
+    "pip",
+    "npm",
+    "homebrew",
+    "yum",
+    "maven"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A tool that installs and updates software on a computer, probably the command-line kind on Linux or Mac, and possibly app stores or game launchers too.",
+   "answers": [
+    "apt",
+    "homebrew",
+    "winget",
+    "chocolatey",
+    "pacman",
+    "steam"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only OS-level or system package managers (apt, rpm, pacman), excluding language ecosystem tools like npm or pip",
+  "Only language or library dependency managers (npm, pip, cargo, maven, nuget)",
+  "Wider: any app store or software distribution platform (Steam, Google Play, App Store, Microsoft Store)",
+  "Wider: universal or sandboxed app formats and tools (Flatpak, Snap, AppImage, Nix)",
+  "Narrower: Linux distribution package managers only",
+  "Narrower: Windows package managers only (winget, chocolatey, scoop)",
+  "Low-level package tools versus front-ends (dpkg vs apt, rpm vs dnf) treated as distinct or not",
+  "Wider: mod managers or plugin managers for games and editors (Vortex, Nexus Mod Manager, Vundle)",
+  "Wider: HPC, scientific or container tooling (conda, spack, helm, docker)"
+ ]
+}

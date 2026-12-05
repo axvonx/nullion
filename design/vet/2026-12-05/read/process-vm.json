@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a bytecode virtual machine",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a runtime that executes bytecode, like the engines behind languages they use daily; they think of language VMs, mostly JVM and similar.",
+   "answers": [
+    "JVM",
+    "V8",
+    "Dalvik",
+    "CLR",
+    "Python VM",
+    "WebAssembly"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a bytecode interpreter or VM, widening to include small embedded interpreters and kernel-level VMs, not just big language runtimes.",
+   "answers": [
+    "JVM",
+    "eBPF",
+    "LLVM",
+    "Lua VM",
+    "CPython",
+    "MicroPython"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic bytecode virtual machine from compilers or language-implementation courses, i.e. a process/language VM rather than a system VM.",
+   "answers": [
+    "JVM",
+    "CPython",
+    "Lua",
+    "Smalltalk VM",
+    "CLR",
+    "Erlang BEAM"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something that runs compiled code in a virtual machine; they may blur it with VirtualBox-style virtual machines or game-related VMs, but narrow to Java since Minecraft uses it.",
+   "answers": [
+    "Java",
+    "JVM",
+    "VirtualBox",
+    "Android Runtime",
+    "Python",
+    "VMware"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a hypervisor or full system virtual machine (VirtualBox, VMware, QEMU, KVM), misreading virtual machine as hardware virtualization",
+  "Name a programming language whose implementation uses a bytecode VM (Java, Python, Lua), answering with the language rather than the VM",
+  "Name a bytecode format or instruction set (Java bytecode, WebAssembly, eBPF, LLVM IR) rather than the machine executing it",
+  "Name a JIT-compiling runtime or JavaScript engine (V8, SpiderMonkey, JavaScriptCore) as a bytecode VM",
+  "Name a game or console scripting VM (Z-machine, SCUMM, Lua in games, Minecraft's JVM) or emulator-style VM",
+  "Name a blockchain smart-contract VM (EVM, Solana SVM, Move VM)",
+  "Name a historical or obscure bytecode VM (P-code machine, Parrot, Smalltalk-80 VM, Dis VM, Glulx)"
+ ]
+}

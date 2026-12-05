@@ -1,0 +1,153 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Fermat number transform",
+     "why": "Integer number-theoretic transform, not an FFT algorithm for NumPy/FFTW-style use."
+    },
+    {
+     "answer": "Mersenne number transform",
+     "why": "A modular-arithmetic transform, not a Fourier transform variant I'd see in libraries."
+    },
+    {
+     "answer": "number-theoretic transform",
+     "why": "A different transform over finite rings, not an FFT algorithm."
+    },
+    {
+     "answer": "Schönhage-Strassen",
+     "why": "It's a big-integer multiplication algorithm, not an FFT algorithm."
+    },
+    {
+     "answer": "Schönhage-Strassen transform",
+     "why": "Tied to integer multiplication, not a standard FFT variant."
+    },
+    {
+     "answer": "irrational base discrete weighted transform",
+     "why": "A niche technique for big-number multiplication, not an FFT algorithm."
+    },
+    {
+     "answer": "FFTW codelets",
+     "why": "These are generated code kernels inside a library, not an algorithm."
+    },
+    {
+     "answer": "real-FFT packing trick",
+     "why": "A usage trick, not a named FFT algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedder engineer",
+   "objects_to": [
+    {
+     "answer": "FFTW",
+     "why": "A software library, not an algorithm or variant."
+    },
+    {
+     "answer": "FFTW codelets",
+     "why": "A library's code-generation artifact, not an algorithm."
+    },
+    {
+     "answer": "Schönhage-Strassen",
+     "why": "An integer multiplication algorithm, not an FFT variant."
+    },
+    {
+     "answer": "Schönhage-Strassen transform",
+     "why": "Integer multiplication technique, not DSP FFT."
+    },
+    {
+     "answer": "irrational base discrete weighted transform",
+     "why": "A big-number multiplication method, not a DSP FFT."
+    },
+    {
+     "answer": "Bluestein's algorithm",
+     "why": "Chirp-z convolution method is mildly borderline, but I accept it; low concern."
+    },
+    {
+     "answer": "real-FFT packing trick",
+     "why": "A trick rather than a named FFT algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "FFTW",
+     "why": "A library, not an algorithm from the textbook canon."
+    },
+    {
+     "answer": "FFTW codelets",
+     "why": "Implementation artifacts, not a named algorithm."
+    },
+    {
+     "answer": "radix-16 FFT",
+     "why": "A radix size, not a named algorithm."
+    },
+    {
+     "answer": "radix-5 FFT",
+     "why": "A radix size, not a named algorithm."
+    },
+    {
+     "answer": "radix-7 FFT",
+     "why": "A radix size, not a named algorithm."
+    },
+    {
+     "answer": "real FFT",
+     "why": "Generic description, not a named algorithm."
+    },
+    {
+     "answer": "real-FFT packing trick",
+     "why": "A trick, not a named algorithm."
+    },
+    {
+     "answer": "pruned FFT",
+     "why": "A generic category, not a named algorithm."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Fermat number transform",
+     "why": "Not an FFT, a different transform entirely."
+    },
+    {
+     "answer": "Mersenne number transform",
+     "why": "Not an FFT, a different transform entirely."
+    },
+    {
+     "answer": "number-theoretic transform",
+     "why": "Not an FFT, a different transform."
+    },
+    {
+     "answer": "Schönhage-Strassen",
+     "why": "I know it as multiplication, not an FFT."
+    },
+    {
+     "answer": "Schönhage-Strassen transform",
+     "why": "Not obviously an FFT algorithm."
+    },
+    {
+     "answer": "irrational base discrete weighted transform",
+     "why": "Doesn't sound like an FFT at all."
+    },
+    {
+     "answer": "Goertzel algorithm",
+     "why": "Computes single frequency bins, not the FFT."
+    },
+    {
+     "answer": "sliding DFT",
+     "why": "A DFT, not a fast Fourier transform."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

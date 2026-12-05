@@ -1,0 +1,95 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "eventual consistency",
+   "verdict": "scope-out",
+   "why": "A sensible reading of 'consistency model' includes it, but the scope excludes replicated-store consistency levels."
+  },
+  {
+   "guess": "strong consistency",
+   "verdict": "scope-out",
+   "why": "It is a distributed-store consistency level, which the scope excludes. It is also a vague umbrella term, not a named memory model."
+  },
+  {
+   "guess": "read your writes",
+   "verdict": "scope-out",
+   "why": "It is a session guarantee for replicated services, which the scope excludes explicitly."
+  },
+  {
+   "guess": "relaxed memory",
+   "verdict": "fair",
+   "why": "It names a whole class of weak models (or the C++ memory_order_relaxed), not one specific named model."
+  },
+  {
+   "guess": "acquire-release",
+   "verdict": "bank-gap",
+   "why": "This is an alias of the banked 'release-acquire model'. The matcher missed the word order even though the scope covers the model."
+  },
+  {
+   "guess": "ECC",
+   "verdict": "fair",
+   "why": "It is an error-correcting memory technology, not an ordering model."
+  },
+  {
+   "guess": "cache coherence",
+   "verdict": "scope-out",
+   "why": "A plausible guess for a hobbyist, but coherence protocols are excluded because they govern a single location, not ordering across locations."
+  },
+  {
+   "guess": "DDR",
+   "verdict": "fair",
+   "why": "It is a RAM hardware standard, not a consistency model."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "different",
+   "note": "They read it as database or distributed-store consistency (eventual, strong, read-your-writes), which the scope excludes. They would object to the CPU and GPU ISA models in the bank (Alpha, x86-TSO, SPARC TSO/PSO, AMDGPU, PTX, Itanium, LoongArch)."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "They limit it to CPU and language ordering. They would object to linearizability, lazy caching, causal memory, slow memory, home-based lazy release consistency and automatic update release consistency, which are distributed or DSM models."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "The textbook list (SC, release, strict, causal) fits the scope, and nothing in the bank bothers them."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "They read it as RAM hardware and data consistency, so they guess ECC, DDR and cache coherence. Their reveal objections are mostly about obscurity, though language and API models (Go, C#, Vulkan) do not fit their RAM sense."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "linearizability",
+   "objection": "Systems engineer: it is a concurrent-object and distributed correctness condition, not a CPU or language ordering model."
+  },
+  {
+   "answer": "lazy caching",
+   "objection": "Systems engineer: it is a protocol implementation, not an ordering model."
+  },
+  {
+   "answer": "home-based lazy release consistency",
+   "objection": "Systems engineer: it is a software DSM protocol variant, not a hardware or language model."
+  },
+  {
+   "answer": "x86-TSO",
+   "objection": "Web developer: it is a CPU ordering model, not a data-store consistency level."
+  },
+  {
+   "answer": "Go memory model",
+   "objection": "Hobbyist: a programming language's rule set is not about RAM or memory types."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Consistency model' pulls many players toward database and distributed consistency (eventual, strong, read-your-writes), which the scope excludes, while the bank is mostly CPU, language and GPU memory ordering.",
+ "reword": "Name a memory consistency model (how CPUs or languages order reads and writes across cores)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they come from many places: ISA manuals, language specs and academic papers, and the Wikipedia category only partly covers them.",
+ "structure": "fine"
+}

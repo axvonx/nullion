@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "CTF",
+     "why": "That's a trace file format, not a tool I'd run."
+    },
+    {
+     "answer": "Intel Trace Hub",
+     "why": "Hardware trace block, not a tool for inspecting a process."
+    },
+    {
+     "answer": "CoreSight",
+     "why": "ARM hardware trace architecture, not a utility I'd use."
+    },
+    {
+     "answer": "function",
+     "why": "Just an ftrace tracer name, not a tool."
+    },
+    {
+     "answer": "branch",
+     "why": "An ftrace option/tracer name, not a tool."
+    },
+    {
+     "answer": "loads",
+     "why": "Not a recognizable tool; just a fragment."
+    },
+    {
+     "answer": "deadlock",
+     "why": "A concept, not a tracing tool."
+    },
+    {
+     "answer": "boot-time tracing",
+     "why": "A feature or technique, not a tool."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Valgrind",
+     "why": "Userspace memory-checking instrumentation, not kernel tracing."
+    },
+    {
+     "answer": "gprof",
+     "why": "Userspace compile-time profiler, not kernel tracing."
+    },
+    {
+     "answer": "apitrace",
+     "why": "Traces OpenGL/graphics API calls, not Linux kernel tracing."
+    },
+    {
+     "answer": "OProfile",
+     "why": "A sampling profiler, not a tracing facility."
+    },
+    {
+     "answer": "javacalls",
+     "why": "Java-runtime script, not kernel tracing."
+    },
+    {
+     "answer": "rubystat",
+     "why": "Ruby-runtime stats script, not kernel tracing."
+    },
+    {
+     "answer": "phpflow",
+     "why": "PHP-runtime script, not kernel tracing."
+    },
+    {
+     "answer": "auditd",
+     "why": "Security audit daemon, not a tracing tool."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "CTF",
+     "why": "A file format, not a tracer."
+    },
+    {
+     "answer": "Intel Trace Hub",
+     "why": "Hardware feature, not something taught as a tracer."
+    },
+    {
+     "answer": "CoreSight",
+     "why": "ARM hardware trace IP, not a Linux tracing tool."
+    },
+    {
+     "answer": "function",
+     "why": "A tracer mode name, not a tool."
+    },
+    {
+     "answer": "branch",
+     "why": "Just an ftrace option, not a tool."
+    },
+    {
+     "answer": "loads",
+     "why": "Meaningless as a tracing tool name."
+    },
+    {
+     "answer": "deadlock",
+     "why": "A concept, not a tool."
+    },
+    {
+     "answer": "apitrace",
+     "why": "Graphics API tracer, not a Linux system tracer."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "CTF",
+     "why": "Capture the flag to me; not a tool."
+    },
+    {
+     "answer": "eBPF",
+     "why": "A kernel technology, not a command-line tool I run."
+    },
+    {
+     "answer": "tracepoints",
+     "why": "A kernel concept, not a tool."
+    },
+    {
+     "answer": "boot-time tracing",
+     "why": "A feature, not a named tool."
+    },
+    {
+     "answer": "deadlock",
+     "why": "A programming concept, not a tool."
+    },
+    {
+     "answer": "loads",
+     "why": "Not a tool; just a word."
+    },
+    {
+     "answer": "branch",
+     "why": "Sounds like git, not a tracing tool."
+    },
+    {
+     "answer": "Intel PT",
+     "why": "A CPU feature, not a program I run."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

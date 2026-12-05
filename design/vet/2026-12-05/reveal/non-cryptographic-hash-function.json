@@ -1,0 +1,121 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "SHA-1",
+     "why": "Cryptographic hash (even if broken), not a non-crypto one."
+    },
+    {
+     "answer": "SHA-256",
+     "why": "Textbook crypto hash, the exact thing the prompt excludes."
+    },
+    {
+     "answer": "SHA-3",
+     "why": "A NIST cryptographic hash standard."
+    },
+    {
+     "answer": "RIPEMD",
+     "why": "Cryptographic hash family."
+    },
+    {
+     "answer": "BLAKE2",
+     "why": "Cryptographic hash, merely fast."
+    },
+    {
+     "answer": "SipHash",
+     "why": "A keyed PRF meant for security against hash flooding, so it feels crypto-ish."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "SHA-1",
+     "why": "Cryptographic digest, not a fast non-secure hash."
+    },
+    {
+     "answer": "SHA-256",
+     "why": "Cryptographic hash, outside the sense."
+    },
+    {
+     "answer": "SHA-3",
+     "why": "Cryptographic hash standard."
+    },
+    {
+     "answer": "RIPEMD",
+     "why": "Cryptographic hash family."
+    },
+    {
+     "answer": "BLAKE2",
+     "why": "Cryptographic hash."
+    },
+    {
+     "answer": "MD5",
+     "why": "Designed as a cryptographic hash."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "SHA-1",
+     "why": "Textbooks teach it as a cryptographic hash, not a hash-table function."
+    },
+    {
+     "answer": "SHA-256",
+     "why": "Cryptographic hash, not a hash-table scheme."
+    },
+    {
+     "answer": "SHA-3",
+     "why": "Cryptographic hash."
+    },
+    {
+     "answer": "MD5",
+     "why": "Cryptographic hash in lectures."
+    },
+    {
+     "answer": "RIPEMD",
+     "why": "Cryptographic hash family."
+    },
+    {
+     "answer": "BLAKE2",
+     "why": "Cryptographic hash."
+    },
+    {
+     "answer": "Internet checksum",
+     "why": "A checksum, not a hash-table hash function."
+    },
+    {
+     "answer": "BSD checksum",
+     "why": "A checksum, not a hash-table hash function."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Toeplitz Hash Algorithm",
+     "why": "Unfamiliar and doesn't look like a file-download hash."
+    },
+    {
+     "answer": "Zobrist hashing",
+     "why": "Seems a game-programming technique, not a hash name from downloads."
+    },
+    {
+     "answer": "Longitudinal redundancy check",
+     "why": "Sounds like error checking, not a hash."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

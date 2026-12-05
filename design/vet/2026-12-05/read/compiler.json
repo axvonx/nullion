@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a compiler",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asked for a compiler for a programming language, widened to include transpilers and build tools like Babel or TypeScript's tsc, since that is what they use daily.",
+   "answers": [
+    "gcc",
+    "clang",
+    "javac",
+    "tsc",
+    "rustc",
+    "babel"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asked for a compiler that turns source code into machine code, narrowed to native toolchains, including cross-compilers and vendor embedded toolchains.",
+   "answers": [
+    "gcc",
+    "clang",
+    "llvm",
+    "msvc",
+    "arm-none-eabi-gcc",
+    "iar"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asked for a named compiler program, with textbook and classic examples such as the Dragon Book-era and research compilers welcome.",
+   "answers": [
+    "gcc",
+    "javac",
+    "clang",
+    "llvm",
+    "rustc",
+    "ghc"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asked for any well-known program that compiles code, with a vague sense that it is a developer tool, possibly thinking of shader or game-engine build tools.",
+   "answers": [
+    "gcc",
+    "visual studio",
+    "clang",
+    "java",
+    "python",
+    "mingw"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A compiler as a person or thing that compiles, such as a compiler of an anthology or a data compiler",
+  "Specific compiler products by vendor or IDE (Visual Studio, Xcode, Code::Blocks) rather than the compiler itself",
+  "Compiler infrastructure or frameworks (LLVM, GraalVM, MLIR) rather than a language compiler",
+  "Just-in-time compilers (V8 TurboFan, HotSpot C2) as opposed to ahead-of-time compilers",
+  "Non-programming-language compilers such as shader compilers (glslang, DXC), hardware synthesis tools, or LaTeX and document compilers",
+  "Transpilers and source-to-source compilers (Babel, Emscripten, TypeScript)",
+  "Compilers for a specific language the player expects, like a C compiler or a Java compiler",
+  "Online compilers and playgrounds (Godbolt, Replit, OnlineGDB)"
+ ]
+}

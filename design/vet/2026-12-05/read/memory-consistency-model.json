@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a memory consistency model",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Probably thinks of database or distributed-systems consistency (eventual, strong, causal) since that's the 'consistency' they meet, and may widen 'memory' to cover caches and data stores.",
+   "answers": [
+    "eventual consistency",
+    "strong consistency",
+    "causal consistency",
+    "sequential consistency",
+    "read your writes",
+    "linearizability"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Takes it as CPU/language memory ordering models: the hardware and language-level guarantees about load/store reordering across cores.",
+   "answers": [
+    "sequential consistency",
+    "total store order",
+    "x86-TSO",
+    "relaxed memory",
+    "acquire-release",
+    "weak ordering"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Recalls the architecture/OS textbook list of consistency models from Lamport and Hennessy & Patterson, and may blur it with distributed-systems models.",
+   "answers": [
+    "sequential consistency",
+    "causal consistency",
+    "release consistency",
+    "strict consistency",
+    "linearizability",
+    "eventual consistency"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure what it means; guesses it's about RAM or memory types and how data stays consistent, and may type memory-related terms (DDR, ECC) or just 'consistency'.",
+   "answers": [
+    "sequential consistency",
+    "ECC",
+    "eventual consistency",
+    "cache coherence",
+    "DDR",
+    "strong consistency"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Distributed-systems / database consistency models (eventual, causal, linearizable, serializable), not hardware memory ordering",
+  "Language-level memory models (C++11 memory model, Java Memory Model, Go memory model, Rust)",
+  "Hardware architecture memory models by ISA (x86-TSO, ARM, RISC-V RVWMO, POWER, SPARC TSO/PSO/RMO, Alpha)",
+  "C++ atomic memory orders (relaxed, acquire, release, seq_cst, consume)",
+  "Cache coherence protocols (MESI, MOESI, MSI) taken as consistency models",
+  "Memory management/addressing models (flat, segmented, paged, virtual memory) read as 'memory model'",
+  "Psychology/human memory consistency, a non-computing reading",
+  "Database transaction isolation levels (read committed, snapshot isolation, serializable)"
+ ]
+}

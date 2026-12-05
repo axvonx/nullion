@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "git-daemon",
+     "why": "That's a protocol server program, not a hosting website or platform."
+    },
+    {
+     "answer": "Review Board",
+     "why": "It's a code review tool, not a git hosting service."
+    },
+    {
+     "answer": "Gitolite",
+     "why": "It's an access-control layer on top of git/SSH, not a hosted platform."
+    },
+    {
+     "answer": "Gitosis",
+     "why": "It's an old self-hosting script, not a hosting service."
+    },
+    {
+     "answer": "Gerrit",
+     "why": "It's a code review system, not what I'd call a hosting service."
+    },
+    {
+     "answer": "Phabricator",
+     "why": "It's a dev tools suite, not a repo hosting site."
+    },
+    {
+     "answer": "Perforce Git Fusion",
+     "why": "It's a gateway between Perforce and git, not a hosting service."
+    },
+    {
+     "answer": "Girocco",
+     "why": "It's a hosting software for mirrors, not a platform I'd name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Review Board",
+     "why": "It's a review tool and doesn't host git repos."
+    },
+    {
+     "answer": "Perforce Git Fusion",
+     "why": "It's a bridge between Perforce and git, not hosting."
+    },
+    {
+     "answer": "Google Code",
+     "why": "It's a defunct service, mostly Subversion/Mercurial at first, so it hardly counts as a git host."
+    },
+    {
+     "answer": "CodePlex",
+     "why": "It was a defunct Microsoft host, mainly TFS/SVN/Mercurial, not clearly git hosting."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "git-daemon",
+     "why": "It's a git command/protocol daemon, not a hosted platform."
+    },
+    {
+     "answer": "Gitolite",
+     "why": "It's a tool for managing access, not a hosted platform."
+    },
+    {
+     "answer": "Gitosis",
+     "why": "It's an obscure self-hosting script, not a hosted platform."
+    },
+    {
+     "answer": "Review Board",
+     "why": "It's a code review tool, not a hosted version-control platform."
+    },
+    {
+     "answer": "Gerrit",
+     "why": "It's a code review tool, not a hosted platform."
+    },
+    {
+     "answer": "Phabricator",
+     "why": "It's a software suite, not a hosted git platform."
+    },
+    {
+     "answer": "Perforce Git Fusion",
+     "why": "It's a bridge for Perforce, not a hosted platform."
+    },
+    {
+     "answer": "Gitea",
+     "why": "It's self-hosted software, not a hosted platform as taught."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "git-daemon",
+     "why": "It's a background program, not a site where I download things."
+    },
+    {
+     "answer": "Review Board",
+     "why": "It's not a site to upload or download code or mods."
+    },
+    {
+     "answer": "Gitolite",
+     "why": "It's server plumbing, not a site I'd visit."
+    },
+    {
+     "answer": "Gerrit",
+     "why": "It's a review tool for developers, not a download site."
+    },
+    {
+     "answer": "Perforce Git Fusion",
+     "why": "It's enterprise tooling, not a site I'd grab mods from."
+    },
+    {
+     "answer": "AWS CodeCommit",
+     "why": "It's private cloud storage for companies, not a place to download things."
+    },
+    {
+     "answer": "Azure DevOps Server",
+     "why": "It's an enterprise on-premises server, not a public site."
+    },
+    {
+     "answer": "Bitbucket Server",
+     "why": "It's an enterprise self-hosted server, not a public download site."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

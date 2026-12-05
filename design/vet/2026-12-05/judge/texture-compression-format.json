@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "KTX2",
+   "verdict": "fair",
+   "why": "KTX2 is a container, not a compression format; the scope explicitly excludes it and the prompt says 'compression format', so rejection is defensible."
+  },
+  {
+   "guess": "DDS",
+   "verdict": "fair",
+   "why": "DDS is a container for texture data, not a compression codec. The gamer's uncertainty is understandable, but it is outside the compression-format sense."
+  },
+  {
+   "guess": "PNG",
+   "verdict": "fair",
+   "why": "PNG is a general image file format, not a GPU texture compression format; it is not sampled directly by GPUs."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Drifts toward container and image formats such as KTX2, which the scope excludes, though the core examples match."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits the sense to hardware-decoded block codecs; Basis Universal, BasisLZ, Crunch, Neural Texture Compression, RGB9E5, RGBM, RGBE and Morton-ordered block schemes fall outside it."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as compression algorithms; RGB9E5, RGBM, RGBE, Morton-ordered block schemes and GNF fall outside that reading."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes file formats such as DDS and PNG that the scope excludes; also finds research techniques out of place."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "RGBE",
+   "objection": "Radiance HDR pixel encoding, not compression; raised by all four readers."
+  },
+  {
+   "answer": "RGB9E5",
+   "objection": "Shared-exponent pixel format with no block compression; raised by all four readers."
+  },
+  {
+   "answer": "RGBM",
+   "objection": "HDR encoding convention in an ordinary texture, not a compression format; raised by all four readers."
+  },
+  {
+   "answer": "Morton-ordered block schemes",
+   "objection": "Memory layout or swizzle ordering that compresses nothing; raised by all four readers."
+  },
+  {
+   "answer": "Basis Universal",
+   "objection": "Hardware-minded reader sees a software transcoding layer, not a GPU-native block format; the same applies to BasisLZ, Crunch and Neural Texture Compression."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank includes HDR pixel encodings (RGBE, RGB9E5, RGBM) and layout schemes (Morton ordering) that every reader says are not compression, and the strong-reaction engineer also rejects the software supercompression and neural entries.",
+ "reword": "Name a GPU texture compression format (block codec like BC7 or ASTC)",
+ "sourcing": "curated",
+ "sourcing_why": "Block codecs are defined in Khronos, Microsoft and vendor specs, but the bank mixes in tools, papers and encodings that have to be gathered from many places.",
+ "structure": "fine"
+}

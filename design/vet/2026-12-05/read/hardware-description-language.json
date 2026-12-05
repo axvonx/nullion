@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a hardware description language",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asks for a language used to describe digital hardware (chips/circuits), which they know exists but mostly from hearing the names; they widen it slightly to anything that sounds like a chip-design language.",
+   "answers": [
+    "Verilog",
+    "VHDL",
+    "SystemVerilog",
+    "Chisel",
+    "HTML",
+    "SPICE"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asks for an HDL used to design or model digital/analog circuits for FPGAs and ASICs, and they would include both classic and modern HLS/embedded-DSL styles.",
+   "answers": [
+    "Verilog",
+    "VHDL",
+    "SystemVerilog",
+    "Chisel",
+    "Bluespec",
+    "SystemC"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asks for the standard languages for specifying digital logic from computer architecture courses, narrowing to the two big textbook HDLs before widening to variants.",
+   "answers": [
+    "Verilog",
+    "VHDL",
+    "SystemVerilog",
+    "Chisel",
+    "SystemC",
+    "HDL"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for a language for describing hardware, which they associate with FPGA retro-console projects and CPU-building in games; they are unsure of the details and widen to anything chip-related.",
+   "answers": [
+    "Verilog",
+    "VHDL",
+    "Assembly",
+    "Logisim",
+    "C",
+    "Minecraft redstone"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: any language used in hardware design flows, including high-level synthesis (HLS) languages like C/C++ with Vivado HLS or SystemC",
+  "Wider: hardware verification languages (e.g., e, OpenVera, SystemVerilog) or analog/mixed-signal languages (Verilog-AMS, VHDL-AMS, SPICE netlists)",
+  "Narrower: only the two dominant IEEE-standard HDLs (Verilog and VHDL)",
+  "Wider: modern embedded-DSL/generator HDLs in Scala, Python, Haskell, etc. (Chisel, Amaranth, MyHDL, Clash, SpinalHDL, PyRTL)",
+  "Different sense: 'hardware description' as in describing a PC's hardware specs or device descriptors (e.g., device tree, ACPI ASL, udev)",
+  "Wider: any schematic-capture or logic-design tool/language such as Logisim or CircuitVerse",
+  "Narrower: older/legacy HDLs such as ABEL, PALASM, CUPL, AHDL, or Verilog-A"
+ ]
+}

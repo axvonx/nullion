@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a computing benchmark",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a software or hardware performance test or tool people use to measure speed, likely CPU/GPU or browser/JS performance, though they might also think of load-testing tools.",
+   "answers": [
+    "Geekbench",
+    "Lighthouse",
+    "Cinebench",
+    "JMeter",
+    "Speedometer",
+    "Octane"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a standard benchmark suite for measuring CPU, memory, storage or system performance, thinking of industry-standard suites rather than consumer apps.",
+   "answers": [
+    "SPEC CPU",
+    "Dhrystone",
+    "CoreMark",
+    "LINPACK",
+    "STREAM",
+    "Whetstone"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a classic named benchmark program or suite from architecture and systems textbooks, narrowing to historic CPU/system performance benchmarks.",
+   "answers": [
+    "SPEC",
+    "Dhrystone",
+    "Whetstone",
+    "LINPACK",
+    "TPC-C",
+    "MLPerf"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a program used to test PC or GPU performance and compare scores, such as for gaming rigs, overclocking or phones.",
+   "answers": [
+    "3DMark",
+    "Cinebench",
+    "Geekbench",
+    "Passmark",
+    "Furmark",
+    "Userbenchmark"
+   ]
+  }
+ ],
+ "other_readings": [
+  "AI/ML model benchmarks such as MMLU, ImageNet, HumanEval, SWE-bench, MLPerf (evaluation datasets rather than speed tests)",
+  "Database benchmarks such as TPC-C, TPC-H, YCSB",
+  "Browser/JavaScript benchmarks only such as Speedometer, JetStream, Octane, Kraken",
+  "Game built-in benchmark modes or specific game benchmarks such as Cyberpunk 2077 benchmark, Shadow of the Tomb Raider",
+  "Storage benchmarks only such as CrystalDiskMark, fio, ATTO, IOzone",
+  "Network benchmarks such as iperf, speedtest, Ookla",
+  "Mobile phone benchmarks such as AnTuTu, Geekbench, GFXBench",
+  "Supercomputer rankings such as TOP500, HPL, Green500, HPCG",
+  "Load or web performance testing tools such as JMeter, ab, wrk, k6, Lighthouse",
+  "Benchmark in the general sense of a reference standard or measurement point (not computing-specific)",
+  "Programming language benchmarks such as Benchmarks Game, TechEmpower"
+ ]
+}

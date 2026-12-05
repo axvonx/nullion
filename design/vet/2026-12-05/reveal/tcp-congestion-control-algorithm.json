@@ -1,0 +1,109 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "additive increase/multiplicative decrease",
+     "why": "AIMD is a general principle, not a named TCP algorithm."
+    },
+    {
+     "answer": "binomial congestion control",
+     "why": "A family/framework, not a specific TCP algorithm."
+    },
+    {
+     "answer": "GAIMD",
+     "why": "A generalized AIMD framework, not a well-known named algorithm."
+    },
+    {
+     "answer": "LEDBAT",
+     "why": "A background-transfer algorithm used for torrents/updates, not a TCP variant."
+    },
+    {
+     "answer": "Sprout",
+     "why": "Designed for interactive cellular video, not TCP."
+    },
+    {
+     "answer": "TIMELY",
+     "why": "A datacenter RTT-based scheme, not TCP congestion control as I know it."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "additive increase/multiplicative decrease",
+     "why": "It's a principle, not a selectable algorithm."
+    },
+    {
+     "answer": "binomial congestion control",
+     "why": "A family of algorithms, not a kernel module."
+    },
+    {
+     "answer": "GAIMD",
+     "why": "A theoretical generalization, not an implemented algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Sprout",
+     "why": "Not a TCP algorithm; it is a research protocol for cellular networks."
+    },
+    {
+     "answer": "TIMELY",
+     "why": "A datacenter RTT-based scheme, not a textbook TCP variant."
+    },
+    {
+     "answer": "Swift",
+     "why": "A Google datacenter scheme, not a TCP variant."
+    },
+    {
+     "answer": "PCC",
+     "why": "A learning-based research design, not a classic TCP variant."
+    },
+    {
+     "answer": "Copa",
+     "why": "A research scheme, not a textbook TCP algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "additive increase/multiplicative decrease",
+     "why": "It sounds like a math rule, not an algorithm I'd name."
+    },
+    {
+     "answer": "binomial congestion control",
+     "why": "A theory term, not something I'd see in settings."
+    },
+    {
+     "answer": "GAIMD",
+     "why": "An unfamiliar abstract acronym, not a setting I could pick."
+    },
+    {
+     "answer": "Sprout",
+     "why": "Sounds like a research project, not a router or Linux setting."
+    },
+    {
+     "answer": "TIMELY",
+     "why": "A datacenter research scheme, not something in my settings."
+    },
+    {
+     "answer": "Swift",
+     "why": "It sounds like the programming language and isn't a setting I know."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

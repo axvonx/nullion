@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "global variables",
+   "verdict": "bank-gap",
+   "why": "Global Data is a Fowler smell and is in the bank; 'global variables' is a plain synonym the matcher missed."
+  },
+  {
+   "guess": "goto",
+   "verdict": "fair",
+   "why": "A language construct, not a named smell; 'goto considered harmful' is a practice, and spaghetti code is the smell."
+  },
+  {
+   "guess": "bloat",
+   "verdict": "fair",
+   "why": "A vague label, not a named smell; the specific bloaters (Long Method, Large Class) are accepted."
+  },
+  {
+   "guess": "bad variable names",
+   "verdict": "bank-gap",
+   "why": "Maps to Uncommunicative Name, which is in the bank; this is a informal phrasing of an in-scope smell."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Expects famous Fowler-style smells, which is what the scope covers."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Takes it as a general code-quality warning sign plus standard names; fits the scope, which has no language limit."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds to Fowler's catalogue; would object to bank answers outside it, such as developers not writing tests, frequent debugging, manual intervention, reinvent the wheel, stovepipe system."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Takes it as messy code only; would object to developers not writing tests, frequent debugging, manual intervention, database-as-IPC, continuous obsolescence."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "developers not writing tests",
+   "objection": "A team habit or process problem, not a smell in the code; every reader objects."
+  },
+  {
+   "answer": "frequent debugging",
+   "objection": "A symptom of process trouble, not a named smell in the code; all four readers objected."
+  },
+  {
+   "answer": "manual intervention",
+   "objection": "An operations or process issue, not a code smell."
+  },
+  {
+   "answer": "stovepipe system",
+   "objection": "A system-level architecture anti-pattern, not a smell in code."
+  },
+  {
+   "answer": "database-as-IPC",
+   "objection": "An architecture anti-pattern, not a code smell."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank, harvested from a broad anti-pattern category, includes process, team and architecture anti-patterns that most players do not count as code smells, and some in-scope synonyms are not matched.",
+ "reword": "Name a code smell (a symptom of poor code design, like Long Method)",
+ "sourcing": "curated",
+ "sourcing_why": "Smells are real and named, but must be assembled from Fowler, the Luzkan catalogue, anti-pattern lists and test-smell papers.",
+ "structure": "fine"
+}

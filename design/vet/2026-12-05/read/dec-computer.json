@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a Digital Equipment Corporation computer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any computer made by DEC, which they know mostly as the company behind the PDP and VAX machines, and they would think of the famous ones rather than obscure models.",
+   "answers": [
+    "PDP-11",
+    "VAX",
+    "PDP-1",
+    "Alpha",
+    "VAX-11/780",
+    "PDP-8"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any DEC hardware system or model line, including minicomputers, VAX, Alpha servers and workstations, and they would happily go into specific model numbers.",
+   "answers": [
+    "PDP-11",
+    "VAX-11/780",
+    "PDP-8",
+    "DECstation",
+    "AlphaServer",
+    "MicroVAX"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a historically important DEC machine, narrowing to the PDP and VAX lines that appear in OS and architecture history (Unix, VMS), not to later products.",
+   "answers": [
+    "PDP-11",
+    "VAX",
+    "PDP-7",
+    "PDP-1",
+    "PDP-10",
+    "PDP-8"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a DEC computer, probably an old one tied to early computing or gaming history such as Spacewar on the PDP-1, and they would guess a few PDP names and maybe the Alpha.",
+   "answers": [
+    "PDP-1",
+    "PDP-11",
+    "VAX",
+    "Alpha",
+    "PDP-8",
+    "DEC Rainbow"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a DEC product of any kind, including terminals such as the VT100, peripherals, or chips, not just computers",
+  "Name only a PDP series machine (PDP-n)",
+  "Name only a VAX family system (VAX-11/780, MicroVAX, VAXstation, VAXserver)",
+  "Name a DEC personal computer or workstation specifically (Rainbow 100, Professional 350, DECmate, DECstation)",
+  "Name a DEC machine by its operating system or architecture family (PDP, VAX, Alpha, DECsystem, DECstation)",
+  "Name a DEC computer in the sense of a specific model number, such as PDP-11/70 or VAX 8600",
+  "Name a computer from companies later absorbed DEC, such as Compaq or HP, mistaking DEC's successor",
+  "Name a DEC supercomputer or mainframe-class machine, such as the DECsystem-10 or PDP-10"
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Secure Hash Algorithms",
+     "why": "That's the name of a family, not a specific function I'd name."
+    },
+    {
+     "answer": "SHA-2",
+     "why": "A family name rather than a single algorithm, though I'd mostly let it slide."
+    },
+    {
+     "answer": "SWIFFT",
+     "why": "Academic construction I've never seen used in practice; not what I think of as a hash."
+    },
+    {
+     "answer": "Very smooth hash",
+     "why": "Obscure academic scheme, not something used in passwords, checksums or git."
+    },
+    {
+     "answer": "Fast syndrome-based hash",
+     "why": "Purely theoretical; nothing I'd see in real development work."
+    },
+    {
+     "answer": "Elliptic curve only hash",
+     "why": "Academic proposal, not a hash I'd ever encounter."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Secure Hash Algorithms",
+     "why": "It's a family label, not a primitive I'd put in a firmware signing config."
+    },
+    {
+     "answer": "MD2",
+     "why": "Ancient, slow, and not used in secure boot or firmware integrity."
+    },
+    {
+     "answer": "Snefru",
+     "why": "Obsolete academic hash, never used in firmware or accelerators."
+    },
+    {
+     "answer": "N-Hash",
+     "why": "Obsolete and broken, not used in any hardware or firmware."
+    },
+    {
+     "answer": "SWIFFT",
+     "why": "Lattice-based theoretical construction; no hardware or firmware relevance."
+    },
+    {
+     "answer": "Very smooth hash",
+     "why": "Number-theoretic, far too slow for embedded or accelerators."
+    },
+    {
+     "answer": "Elliptic curve only hash",
+     "why": "Needs big-number elliptic curve math; not a practical primitive for firmware."
+    },
+    {
+     "answer": "Fast syndrome-based hash",
+     "why": "Code-based academic scheme, not found in firmware or accelerators."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Secure Hash Algorithms",
+     "why": "It names a family, not a specific hash function."
+    },
+    {
+     "answer": "SHA-2",
+     "why": "Family name, not a single function."
+    },
+    {
+     "answer": "MD2",
+     "why": "Broken: preimage and collision attacks exist, so it fails the formal properties."
+    },
+    {
+     "answer": "MD4",
+     "why": "Collisions are trivial, so it isn't collision resistant."
+    },
+    {
+     "answer": "SHA-0",
+     "why": "Withdrawn and broken; fails collision resistance."
+    },
+    {
+     "answer": "MD5",
+     "why": "Collision resistance is broken, so it doesn't meet the formal definition."
+    },
+    {
+     "answer": "SHA-1",
+     "why": "Practical collisions exist, so it is no longer collision resistant."
+    },
+    {
+     "answer": "N-Hash",
+     "why": "Broken, and doesn't meet the cryptographic properties."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Secure Hash Algorithms",
+     "why": "That's a family label, not a single hash I'd name."
+    },
+    {
+     "answer": "SWIFFT",
+     "why": "Never seen it anywhere; sounds like a research construct, not a hash people use."
+    },
+    {
+     "answer": "Elliptic curve only hash",
+     "why": "Sounds like a description of a technique rather than a named hash."
+    },
+    {
+     "answer": "Fast syndrome-based hash",
+     "why": "Sounds like a description, not a named hash."
+    },
+    {
+     "answer": "Very smooth hash",
+     "why": "Sounds like a description, not a named hash."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

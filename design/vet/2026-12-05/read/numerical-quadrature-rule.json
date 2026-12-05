@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a numerical quadrature rule",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Vaguely recalls numerical integration from school math and assumes it's asking for a method to approximate integrals, though 'quadrature' is unfamiliar and they might wonder if it's the math or a QAM/signal thing.",
+   "answers": [
+    "Simpson's rule",
+    "trapezoidal rule",
+    "Riemann sum",
+    "midpoint rule",
+    "Monte Carlo integration",
+    "Gaussian quadrature"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Knows 'quadrature' mostly from quadrature encoders and QAM, but recognizes the prompt as asking for numerical integration rules, and might briefly consider the encoder sense before narrowing to integration.",
+   "answers": [
+    "trapezoidal rule",
+    "Simpson's rule",
+    "rectangle rule",
+    "midpoint rule",
+    "Gauss-Legendre",
+    "Romberg"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Reads it directly as numerical integration formulas from a numerical analysis course, including Newton-Cotes and Gaussian families.",
+   "answers": [
+    "Simpson's rule",
+    "trapezoidal rule",
+    "Gaussian quadrature",
+    "Newton-Cotes",
+    "Romberg integration",
+    "midpoint rule"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Half-remembers calculus and guesses it's about approximating area under a curve; unsure of the word 'quadrature' but would try familiar integration method names, and may wonder if it's something to do with rotary encoders.",
+   "answers": [
+    "Simpson's rule",
+    "trapezoid rule",
+    "Riemann sum",
+    "Monte Carlo",
+    "midpoint rule",
+    "Euler method"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Quadrature in signal processing/communications: quadrature amplitude modulation (QAM), quadrature phase signals (I/Q), a quadrature encoder",
+  "Quadrature in the sense of 'squaring' an area (squaring the circle), a historical geometric construction",
+  "Quadrature as ODE solving: rules for numerical integration of differential equations (Euler, Runge-Kutta) treated as quadrature",
+  "Quadrature in astronomy: Sun-Moon-Earth quadrature configuration",
+  "Broad reading that includes any numerical integration algorithm (Monte Carlo, adaptive quadrature, Clenshaw-Curtis, Gauss-Kronrod, tanh-sinh), not just named 'rules'",
+  "Narrow reading limited to classical fixed-node rules (Newton-Cotes: rectangle, trapezoid, Simpson's, Boole's)"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Kali Linux",
+   "verdict": "fair",
+   "why": "A distribution, not a single tool; the scope explicitly excludes distros and the prompt says 'tool'. Players who typed it were reading a different sense, and the Accepts line says 'named software tool'."
+  },
+  {
+   "guess": "Flipper Zero",
+   "verdict": "scope-out",
+   "why": "A hardware pentest device that a sensible reader (embedded engineer, hobbyist) counts as a tool; the scope covers software programs and frameworks only, so a player will feel cheated by the rejection."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Leans toward web-focused proxies and scanners; objects to non-web items in the bank. Objections: Syzkaller, American Fuzzy Lop, OneFuzz, Immunity Debugger, Garak, Gophish, Ophcrack, Kismet."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "different",
+   "note": "Reads it as probing networks, systems or devices, widened to hardware and low-level tools; excludes OSINT, phishing and web scanners. Objections: Gophish, Garak, Maltego, theHarvester, Acunetix, Netsparker, Cobalt Strike, Social-Engineer Toolkit."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Classic textbook scanners, exploit frameworks and crackers only; objects to modern, fuzzing and C2 tools. Objections: Garak, OneFuzz, Syzkaller, American Fuzzy Lop, Immunity Debugger, Gophish, Sliver, Covenant."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes distros and gadgets like Kali Linux and Flipper Zero, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Garak",
+   "objection": "An LLM vulnerability scanner; all four readings (web dev, systems engineer, student, hobbyist) say it is not a classic or network/web pentest tool."
+  },
+  {
+   "answer": "Syzkaller",
+   "objection": "A kernel fuzzer for finding bugs, not a pentest tool; the web dev, student and hobbyist readings object."
+  },
+  {
+   "answer": "OneFuzz",
+   "objection": "A fuzzing orchestration platform for developers, not a pentest tool; the web dev, student and hobbyist readings object."
+  },
+  {
+   "answer": "American Fuzzy Lop",
+   "objection": "A general-purpose coverage-guided fuzzer for crash finding, not a pentest tool; the web dev, student and hobbyist readings object."
+  },
+  {
+   "answer": "Immunity Debugger",
+   "objection": "A debugger, not a scanner or exploit framework; the web dev, student and hobbyist readings object."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank mixes pentest tools with developer fuzzers (AFL, Syzkaller, OneFuzz), an LLM scanner (Garak) and a debugger, while players also reach for distros and hardware gadgets (Kali Linux, Flipper Zero) that the scope rejects.",
+ "reword": "Name a penetration testing software tool (like Nmap or Burp Suite)",
+ "sourcing": "curated",
+ "sourcing_why": "Tools are real and named, but no authoritative registry defines 'pentest tool'; members must be assembled from wiki categories, vendor lists and practitioner lore.",
+ "structure": "Fuzzy boundary: the pentest, fuzzing, red-team and defensive-testing categories overlap, so membership for items like fuzzers and debuggers is a judgement call."
+}

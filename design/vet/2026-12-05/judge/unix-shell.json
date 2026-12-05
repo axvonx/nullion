@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "terminal",
+   "verdict": "fair",
+   "why": "A terminal emulator or generic word, not a shell name. The scope excludes terminal emulators, and no sensible reading of 'shell' accepts the bare word."
+  },
+  {
+   "guess": "cmd",
+   "verdict": "fair",
+   "why": "cmd.exe is a Windows command interpreter, and the prompt says 'Unix'. The scope excludes it. Note that the bank accepts PowerShell, which is inconsistent with rejecting cmd."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as shells used day to day on a Mac or Linux box, so historical and research shells (Thompson, Mashey, v7sh, scsh, psh) feel out of place."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Includes POSIX, minimal and historical shells, which is the scope's own reading."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as the classical lineage (Thompson, Bourne, csh, ksh, bash), so modern and niche shells (nushell, xonsh, hotwire, brush, Hilbish, schemesh, murex) feel out of place."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist",
+   "relation": "wider",
+   "note": "May include Windows shells (PowerShell, cmd) and expects only shells seen on modern devices, so old historical shells seem odd."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "PowerShell",
+   "objection": "Three readers object: it is a Windows/.NET shell, not a Unix shell. The scope also lists it as out, so the bank contradicts its own spec."
+  },
+  {
+   "answer": "Thompson shell",
+   "objection": "The developer and gamer readings treat 1970s shells as relics nobody uses on a current system."
+  },
+  {
+   "answer": "Mashey shell",
+   "objection": "The developer and gamer readings treat it as a historical relic not found on modern machines."
+  },
+  {
+   "answer": "hotwire",
+   "objection": "The textbook reader sees a GUI-ish experimental shell, not a classical Unix shell."
+  },
+  {
+   "answer": "nushell",
+   "objection": "The textbook reader sees a modern structured-data shell outside the classic Unix lineage."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt leaves 'Unix shell' open to current-only or classic-only readings, and the bank wrongly accepts PowerShell, which most players see as not Unix.",
+ "reword": "Name a shell for Unix-like systems (any era)",
+ "sourcing": "curated",
+ "sourcing_why": "Shells are real, named programs, but no authoritative registry lists them; the bank had to be assembled from Wikipedia comparisons and project lists.",
+ "structure": "fine"
+}

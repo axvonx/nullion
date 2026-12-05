@@ -1,0 +1,149 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "MIPS-3D",
+     "why": "Obscure ASE for 3D graphics on old MIPS, not something I'd see in browsers or WebAssembly posts."
+    },
+    {
+     "answer": "XTheadVector",
+     "why": "Vendor-specific RISC-V variant; not a famous extension, feels like a stretch."
+    },
+    {
+     "answer": "iWMMXt",
+     "why": "Old Intel XScale extension, never seen it in web or perf contexts."
+    },
+    {
+     "answer": "IMCI",
+     "why": "Xeon Phi Knights Corner instructions; a dead niche, not a mainstream SIMD extension I know."
+    },
+    {
+     "answer": "Zve32x",
+     "why": "An embedded RISC-V vector subset profile, not a named SIMD extension in my sense."
+    },
+    {
+     "answer": "Zvksh",
+     "why": "A RISC-V vector crypto (SM3) extension, more of a crypto accelerator than general SIMD."
+    },
+    {
+     "answer": "I8MM",
+     "why": "An Arm int8 matrix-multiply feature flag, not a SIMD extension name I'd recognize."
+    },
+    {
+     "answer": "SPE",
+     "why": "PowerPC embedded signal-processing engine; far from the well-known SIMD ones."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "I8MM",
+     "why": "An Arm feature (int8 matrix multiply) that builds on NEON/SVE, not a standalone SIMD extension."
+    },
+    {
+     "answer": "Zvkned",
+     "why": "Vector crypto (AES) extension; a crypto subextension, not a SIMD extension in itself."
+    },
+    {
+     "answer": "Zvksh",
+     "why": "Vector crypto SM3 subextension, not general SIMD."
+    },
+    {
+     "answer": "AVX512-BMM",
+     "why": "A sub-feature of AVX-512 for bit matrix multiply, not a separate SIMD extension."
+    },
+    {
+     "answer": "FMA3",
+     "why": "Fused multiply-add is a scalar/vector arithmetic feature, not a SIMD extension on its own."
+    },
+    {
+     "answer": "MDMX",
+     "why": "Marginal, MIPS digital media extension, but fine; borderline only because it was barely deployed."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Zvkned",
+     "why": "RISC-V vector crypto extension, not a classic textbook SIMD extension."
+    },
+    {
+     "answer": "Zvksh",
+     "why": "Vector crypto SM3; not a textbook SIMD extension."
+    },
+    {
+     "answer": "Zvknha",
+     "why": "Vector crypto SHA-2 extension; not a classic SIMD one."
+    },
+    {
+     "answer": "I8MM",
+     "why": "An Arm int8 matrix feature flag, not a textbook extension."
+    },
+    {
+     "answer": "AVX-VNNI-INT8",
+     "why": "A narrow neural-net dot-product feature, not a classic extension."
+    },
+    {
+     "answer": "AVX512-BMM",
+     "why": "A niche sub-feature of AVX-512, not a textbook name."
+    },
+    {
+     "answer": "XTheadVector",
+     "why": "Vendor-specific nonstandard RISC-V vector variant; not textbook material."
+    },
+    {
+     "answer": "FMA3",
+     "why": "Fused multiply-add is an arithmetic feature, not a SIMD extension in my textbook sense."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Zvkned",
+     "why": "Never on CPU-Z or spec lists; sounds like a crypto thing, not SIMD."
+    },
+    {
+     "answer": "I8MM",
+     "why": "Not a feature flag I'd see on CPU-Z or system requirements."
+    },
+    {
+     "answer": "XTheadVector",
+     "why": "Obscure vendor RISC-V thing; not a spec-list item."
+    },
+    {
+     "answer": "HVX",
+     "why": "Qualcomm DSP vector extension, not on PC spec lists."
+    },
+    {
+     "answer": "Zve64d",
+     "why": "Embedded RISC-V profile name, nothing like what I see on spec lists."
+    },
+    {
+     "answer": "MIPS-3D",
+     "why": "Obscure MIPS extension, never on PC hardware lists."
+    },
+    {
+     "answer": "VIS 2.0",
+     "why": "SPARC extension, not something on consumer PC or emulator requirement lists."
+    },
+    {
+     "answer": "Helium",
+     "why": "Arm M-profile vector extension, sounds like a nickname, not a spec-list flag."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an architectural pattern",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Software architecture patterns used to structure applications, mainly MVC and its relatives, plus service-level patterns like microservices; they widen it to include design-style patterns but lead with app-structure ones.",
+   "answers": [
+    "MVC",
+    "microservices",
+    "MVVM",
+    "monolith",
+    "event-driven",
+    "serverless"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Architectures at the system level, which could mean software structure or hardware/CPU architecture, but they lean to software patterns for layering and communication such as layered, client-server, and pub/sub.",
+   "answers": [
+    "layered",
+    "client-server",
+    "pub/sub",
+    "event-driven",
+    "microkernel",
+    "pipeline"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Textbook architectural patterns from software engineering courses (Bass/Clements, POSA, Fowler), keeping them distinct from GoF design patterns but possibly mixing the two.",
+   "answers": [
+    "layered",
+    "MVC",
+    "client-server",
+    "microservices",
+    "pipe and filter",
+    "broker"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A vague 'how software or systems are built' question; they widen it to anything called an architecture or pattern, including hardware or CPU architectures and design patterns they have heard of.",
+   "answers": [
+    "MVC",
+    "client-server",
+    "microservices",
+    "singleton",
+    "x86",
+    "peer to peer"
+   ]
+  }
+ ],
+ "other_readings": [
+  "CPU/hardware instruction set architectures such as x86, ARM, RISC-V",
+  "GoF design patterns such as singleton, factory, observer (narrower code-level patterns)",
+  "Network topologies or architectures such as star, mesh, peer-to-peer",
+  "Cloud or deployment architectures such as serverless, multi-tier, hub-and-spoke",
+  "Enterprise integration or data patterns such as CQRS, event sourcing, saga",
+  "Game architecture patterns such as entity-component-system or game loop",
+  "Building architecture patterns (literal civil architecture such as Gothic or Brutalist)"
+ ]
+}

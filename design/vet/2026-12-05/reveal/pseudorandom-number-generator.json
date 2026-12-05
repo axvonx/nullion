@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Blum Blum Shub",
+     "why": "A number-theory construction, not something I'd see behind Math.random or a random module."
+    },
+    {
+     "answer": "Micali-Schnorr generator",
+     "why": "Purely theoretical cryptographic construction, not a practical library PRNG."
+    },
+    {
+     "answer": "Blum-Micali",
+     "why": "Theoretical provable-security construction, not a usable library generator."
+    },
+    {
+     "answer": "Dual EC DRBG",
+     "why": "An elliptic-curve NIST standard with a backdoor, not an everyday PRNG."
+    },
+    {
+     "answer": "linear-feedback shift register",
+     "why": "This is a hardware circuit component, not something I'd call a PRNG library function."
+    },
+    {
+     "answer": "Salsa20",
+     "why": "This is a stream cipher, so it feels like encryption rather than a random number generator."
+    },
+    {
+     "answer": "Fortuna",
+     "why": "A CSPRNG design with entropy pools, not what I'd call a PRNG algorithm."
+    },
+    {
+     "answer": "Threefry",
+     "why": "A counter-based cipher for parallel/GPU use, not a typical PRNG algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "middle-square method",
+     "why": "A toy von Neumann method that is historically notable but poor and not used in real systems."
+    },
+    {
+     "answer": "RANDU",
+     "why": "A notoriously flawed legacy generator, so it is odd to see it listed with real ones."
+    },
+    {
+     "answer": "Blum-Micali",
+     "why": "A theoretical construction that is not implemented in systems."
+    },
+    {
+     "answer": "Micali-Schnorr generator",
+     "why": "A theoretical construction that is not implemented in systems."
+    },
+    {
+     "answer": "Borosh-Niederreiter generator",
+     "why": "A multiplier choice for an LCG, not a distinct generator."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Salsa20",
+     "why": "A stream cipher, not a classic PRNG algorithm from Knuth."
+    },
+    {
+     "answer": "ChaCha20",
+     "why": "A stream cipher, not a classic PRNG algorithm from Knuth."
+    },
+    {
+     "answer": "ChaCha12",
+     "why": "A stream cipher variant, not a classic textbook PRNG."
+    },
+    {
+     "answer": "RC4",
+     "why": "A stream cipher, not a classic PRNG from a textbook."
+    },
+    {
+     "answer": "Yarrow",
+     "why": "An OS entropy-pool CSPRNG design, not a classic algorithm family."
+    },
+    {
+     "answer": "Fortuna",
+     "why": "An OS entropy-pool CSPRNG design, not a classic algorithm family."
+    },
+    {
+     "answer": "CTR_DRBG",
+     "why": "A NIST DRBG standard, not a classic textbook generator."
+    },
+    {
+     "answer": "Romu",
+     "why": "A modern, obscure generator that doesn't fit the classic algorithms-course set."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Blum Blum Shub",
+     "why": "A mathematical construction I've never seen called an RNG in games."
+    },
+    {
+     "answer": "Micali-Schnorr generator",
+     "why": "Sounds like a math proof rather than an RNG in software."
+    },
+    {
+     "answer": "Borosh-Niederreiter generator",
+     "why": "It sounds like a mathematician's name, not an RNG anyone uses."
+    },
+    {
+     "answer": "Coveyou generator",
+     "why": "Obscure academic name, not something known as an RNG."
+    },
+    {
+     "answer": "Salsa20",
+     "why": "I know it as encryption, not a random number generator."
+    },
+    {
+     "answer": "linear-feedback shift register",
+     "why": "A hardware circuit, not a software RNG."
+    },
+    {
+     "answer": "Threefry",
+     "why": "Sounds like a cipher, not an RNG I would recognise."
+    },
+    {
+     "answer": "Dual EC DRBG",
+     "why": "A cryptographic standard, not a game RNG."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

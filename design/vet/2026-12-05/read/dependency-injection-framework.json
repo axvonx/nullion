@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a dependency injection framework",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "A library or framework that does dependency injection in a mainstream language like Java, C#, JavaScript/TypeScript or PHP, so they scan for the best-known ones across ecosystems.",
+   "answers": [
+    "Spring",
+    "Angular",
+    "Dagger",
+    "Guice",
+    "NestJS",
+    "Autofac"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "A DI library or container for C++ or similar, or a general-purpose DI tool; they narrow to what they have seen in native or low-level code, then fall back on well-known Java ones.",
+   "answers": [
+    "Boost.DI",
+    "Spring",
+    "Guice",
+    "Dagger",
+    "Hypodermic",
+    "Fruit"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "A well-known framework implementing inversion of control and dependency injection, mostly the classic Java ones taught in courses.",
+   "answers": [
+    "Spring",
+    "Guice",
+    "Dagger",
+    "Spring Framework",
+    "PicoContainer",
+    "CDI"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure what dependency injection means, so they guess at a programming framework they have heard of, possibly something game-related like Unity, or a general framework name.",
+   "answers": [
+    "Spring",
+    "Unity",
+    "Angular",
+    "Zenject",
+    ".NET",
+    "Docker"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any DI container or library, not necessarily a full framework (e.g. Autofac, Ninject, Unity Container, InversifyJS, Koin, Wire).",
+  "Restricted to the Java/JVM ecosystem (Spring, Guice, Dagger, CDI, HK2, Micronaut, Quarkus).",
+  "Restricted to the .NET ecosystem (Microsoft.Extensions.DependencyInjection, Autofac, Ninject, Castle Windsor, Simple Injector).",
+  "Web frameworks with built-in DI (Angular, NestJS, Laravel service container, Symfony) counted as DI frameworks.",
+  "Game-engine DI frameworks (Zenject, Extenject, VContainer) in Unity or similar.",
+  "Mobile-specific DI (Dagger Hilt, Koin, Swinject) for Android or iOS.",
+  "Non-software sense of injection, such as SQL injection or DLL/code injection, misread as a security topic.",
+  "Dependency injection as a pattern, naming related concepts (service locator, IoC container) rather than specific frameworks."
+ ]
+}

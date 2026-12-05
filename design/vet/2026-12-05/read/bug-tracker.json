@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a bug tracker",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name an issue tracking software product used by software teams, such as a ticketing or project tool, not an actual insect bug.",
+   "answers": [
+    "jira",
+    "github issues",
+    "bugzilla",
+    "linear",
+    "gitlab issues",
+    "sentry"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a defect tracking system, probably an open-source or long-standing one used for kernel, distro or firmware projects.",
+   "answers": [
+    "bugzilla",
+    "jira",
+    "gerrit",
+    "mantis",
+    "redmine",
+    "launchpad"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a bug or issue tracking system as covered in software engineering courses, widening to general issue trackers.",
+   "answers": [
+    "jira",
+    "bugzilla",
+    "github",
+    "trello",
+    "redmine",
+    "mantis"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a site or tool where bugs and issues get reported for software or games, widening to any issue or ticket platform.",
+   "answers": [
+    "jira",
+    "github",
+    "trello",
+    "bugzilla",
+    "discord",
+    "steam"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a bug-tracking tool in the narrow sense of dedicated defect trackers only, excluding general project management tools like Trello or Asana",
+  "Name a crash or error monitoring service such as Sentry, Bugsnag, Rollbar or Crashlytics",
+  "Name a hosting platform with an issue tracker (GitHub, GitLab, Bitbucket, SourceForge)",
+  "Name a project or task management tool (Trello, Asana, Monday, ClickUp, Notion)",
+  "Name a game-specific bug reporting channel or tool (Steam forums, Discord bug channels, Feedback Hub)",
+  "Name a specific instance of a tracker for one project (Chromium issue tracker, Launchpad, Debian BTS, Mozilla Bugzilla)",
+  "Name a person, program or device that tracks real insects (literal reading)",
+  "Name a bug or hardware-level tracking tool, such as a debugger, tracer or profiler (gdb, valgrind, strace)"
+ ]
+}

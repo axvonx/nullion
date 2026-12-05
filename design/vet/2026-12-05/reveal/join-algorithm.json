@@ -1,0 +1,97 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Yannakakis algorithm",
+     "why": "It's a query evaluation algorithm for acyclic queries, more theory than a join method I'd know."
+    },
+    {
+     "answer": "R-tree spatial join",
+     "why": "Spatial indexing, not a join algorithm I'd think of for a SQL JOIN."
+    },
+    {
+     "answer": "IEJoin",
+     "why": "Niche research operator for inequality joins, not a standard join algorithm."
+    },
+    {
+     "answer": "NPRR",
+     "why": "It's just an acronym for authors' names, not recognizable as a join algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "NPRR",
+     "why": "An author-initials name; not recognizable as a join algorithm."
+    },
+    {
+     "answer": "Yannakakis algorithm",
+     "why": "Named after a person, it's a theoretical query evaluation algorithm, not an operator."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "product join",
+     "why": "This is a vendor-specific (Teradata) name for a nested-loop style join; it isn't textbook."
+    },
+    {
+     "answer": "adaptive join",
+     "why": "A generic label for a category/vendor feature (SQL Server) rather than a specific textbook algorithm."
+    },
+    {
+     "answer": "batched key access join",
+     "why": "MySQL-specific implementation feature, not in textbooks."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Yannakakis algorithm",
+     "why": "Sounds like a person's name, not a join of any kind I'd recognize."
+    },
+    {
+     "answer": "NPRR",
+     "why": "Just letters; nothing says it's a join."
+    },
+    {
+     "answer": "IEJoin",
+     "why": "Looks like a made-up code name, not an inner/left/outer join."
+    },
+    {
+     "answer": "Triton join",
+     "why": "Sounds like a product name, not a join type."
+    },
+    {
+     "answer": "MJoin",
+     "why": "Cryptic name that doesn't match any join I know."
+    },
+    {
+     "answer": "Groupjoin",
+     "why": "I can't tell how it's different from the SQL joins I know."
+    },
+    {
+     "answer": "hash join",
+     "why": "Not inner/left/right/outer, so it doesn't look like what I think of as a join."
+    },
+    {
+     "answer": "nested-loop join",
+     "why": "Sounds like a programming loop, not an inner/left join."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

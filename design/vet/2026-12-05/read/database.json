@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a database",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a database management system or product used to store application data, likely SQL or NoSQL, not a dataset or a specific stored collection.",
+   "answers": [
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "Redis",
+    "SQLite",
+    "DynamoDB"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a database engine or storage library, including lightweight embedded and key-value stores, not a high-level app service.",
+   "answers": [
+    "SQLite",
+    "LevelDB",
+    "RocksDB",
+    "PostgreSQL",
+    "Berkeley DB",
+    "LMDB"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a database system, probably a classic relational DBMS from coursework, perhaps also a model type like relational or graph.",
+   "answers": [
+    "MySQL",
+    "Oracle",
+    "PostgreSQL",
+    "SQL Server",
+    "MongoDB",
+    "SQLite"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a well-known database software or something that stores data, maybe with a self-hosting or game-server flavour, not worrying about the exact definition.",
+   "answers": [
+    "MySQL",
+    "MongoDB",
+    "SQLite",
+    "MariaDB",
+    "Postgres",
+    "Redis"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A database in the sense of a specific named dataset or data collection (e.g. IMDb, Wikipedia's Wikidata, MusicBrainz, CVE database, WHOIS)",
+  "A database model or type rather than a product (relational, graph, document, key-value, time-series)",
+  "A database query language or interface rather than the engine (SQL, GraphQL, SPARQL)",
+  "A cloud-managed database service specifically (Amazon RDS, Aurora, Firestore, Cosmos DB, BigQuery)",
+  "A legacy or desktop database tool (Microsoft Access, FileMaker, dBase, FoxPro)",
+  "A narrow reading to relational databases only",
+  "A narrow reading to NoSQL databases only",
+  "A database as a game or domain-specific lookup resource (e.g. Steam database, PokéAPI, SteamDB)",
+  "A database in a broader non-software sense (a library catalogue, phone book, spreadsheet)"
+ ]
+}

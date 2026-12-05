@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a data structure",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any common data structure from programming, mostly the everyday ones used in code like collections in JS/Python, with JSON-like and database structures possibly in mind.",
+   "answers": [
+    "array",
+    "hash map",
+    "list",
+    "stack",
+    "queue",
+    "set"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a low-level or in-memory data structure, leaning toward what is used in kernels, memory, and firmware, though standard ones are fine too.",
+   "answers": [
+    "linked list",
+    "array",
+    "ring buffer",
+    "queue",
+    "stack",
+    "hash table"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a classic abstract data type or structure from a data structures and algorithms course, anywhere in the standard curriculum.",
+   "answers": [
+    "binary tree",
+    "linked list",
+    "stack",
+    "queue",
+    "hash table",
+    "heap"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name some basic thing programmers use to store data, widening it to things like files or tables, and unsure of the exact jargon.",
+   "answers": [
+    "array",
+    "database",
+    "list",
+    "table",
+    "tree",
+    "stack"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Database or storage structure: table, index, B-tree, schema, row",
+  "File format or serialization structure: JSON, XML, CSV, YAML",
+  "Language-specific built-in type: dict, tuple, struct, enum, string, vector",
+  "Concurrency or specialized structures: trie, bloom filter, skip list, priority queue, graph",
+  "Struct or record as a programmer-defined composite type (C struct, class, object)",
+  "Broad sense of any way data is organized, including file systems, directories, or network packets"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Creative Commons",
+   "verdict": "fair",
+   "why": "A family/organisation name, not a single license; the bank holds specific CC variants (CC BY, CC0) and the scope excludes Creative Commons as an entity. Players can reach the bank by naming a specific variant."
+  },
+  {
+   "guess": "EULA",
+   "verdict": "fair",
+   "why": "A generic type of agreement, not a named license; proprietary EULAs are also scoped out."
+  },
+  {
+   "guess": "Steam license",
+   "verdict": "scope-out",
+   "why": "A sensible reading (licenses that come with games/software) includes it, but it is a single company's proprietary agreement, which the scope rules out."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of code licenses seen on repos; would object to content, hardware and data licenses in the bank."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of software licenses for kernels and toolchains; would object to content, data, font and art licenses."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of classic taught licenses; would object to data licenses, joke licenses, placeholders and public-domain notices."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes EULAs and Creative Commons, which the scope excludes, and does not recognise obscure bare-word SPDX entries as licenses."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "CC BY-NC-SA",
+   "objection": "Web developer and systems engineer: Creative Commons is a content license, not a software license."
+  },
+  {
+   "answer": "Solderpad Hardware License",
+   "objection": "Web developer: a hardware design license, not a software license."
+  },
+  {
+   "answer": "ODbL-1.0",
+   "objection": "Web developer and CS student: a database license, not a software license."
+  },
+  {
+   "answer": "any-OSI",
+   "objection": "CS student: a placeholder meaning any OSI license, not a specific named license."
+  },
+  {
+   "answer": "Soundex",
+   "objection": "Gamer: sounds like an algorithm name, not a license."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank contains many content, data, hardware and font licenses (CC variants, ODbL, Solderpad, OGL) and bare-word SPDX entries, so players reading 'software license' as code licenses object at the reveal, while others expect EULAs and Creative Commons.",
+ "reword": "Name an open-source software license (SPDX name or identifier)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The SPDX license list is an authoritative registry that defines the members, with a few established extras such as the Commons Clause.",
+ "structure": "fine"
+}

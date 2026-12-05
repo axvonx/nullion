@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Healthcare.gov launch",
+     "why": "A botched launch, not an outage of a running cloud or internet service."
+    },
+    {
+     "answer": "SimCity launch 2013",
+     "why": "Server overload at launch, not a real outage incident."
+    },
+    {
+     "answer": "Pokémon Go launch",
+     "why": "Launch overload, not an outage of an established service."
+    },
+    {
+     "answer": "ARPANET routing collapse",
+     "why": "Historic 1980 network failure, not a modern cloud or internet service outage."
+    },
+    {
+     "answer": "AT&T long-distance crash",
+     "why": "1990 telephone switch bug, not a cloud or web service outage."
+    },
+    {
+     "answer": "Leap second outage 2012",
+     "why": "Vague kernel/time bug affecting many sites, not one named incident."
+    },
+    {
+     "answer": "OVHcloud fire 2021",
+     "why": "A physical fire at a datacenter, not a software or service outage in my sense."
+    },
+    {
+     "answer": "Fail Whale",
+     "why": "A Twitter error mascot, not an incident."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Fail Whale",
+     "why": "A mascot error page, not a failure with a technical root cause."
+    },
+    {
+     "answer": "Healthcare.gov launch",
+     "why": "Poor project management and capacity planning at launch rather than an infrastructure failure."
+    },
+    {
+     "answer": "Pokémon Go launch",
+     "why": "Demand overload at launch, not an infrastructure failure."
+    },
+    {
+     "answer": "SimCity launch 2013",
+     "why": "Launch capacity problem for a game, not an infrastructure failure."
+    },
+    {
+     "answer": "Ticketmaster presale crash 2022",
+     "why": "Demand surge, not a root-cause infrastructure failure."
+    },
+    {
+     "answer": "MobileMe launch 2008",
+     "why": "A botched product launch, not an infrastructure failure."
+    },
+    {
+     "answer": "Strava upload outage (2014)",
+     "why": "A minor app feature outage, not large-scale."
+    },
+    {
+     "answer": "J.Crew Cyber Monday outage 2017",
+     "why": "A retail site hiccup, not a large-scale infrastructure failure."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Strava upload outage (2014)",
+     "why": "A minor, non-case-study incident."
+    },
+    {
+     "answer": "J.Crew Cyber Monday outage 2017",
+     "why": "A retail site hiccup, not a textbook case."
+    },
+    {
+     "answer": "2018 Allegro outage",
+     "why": "A regional e-commerce outage that is not a textbook case."
+    },
+    {
+     "answer": "Basecamp outage (2018)",
+     "why": "A minor SaaS outage, not a textbook case."
+    },
+    {
+     "answer": "Sentry outage (2015)",
+     "why": "A small vendor outage, not a textbook case."
+    },
+    {
+     "answer": "2019 Mozilla add-on outage",
+     "why": "A minor expired-certificate incident, not a textbook case."
+    },
+    {
+     "answer": "Fail Whale",
+     "why": "A Twitter error page, not a failure case study."
+    },
+    {
+     "answer": "Amazon Prime Day outage 2018",
+     "why": "A retail traffic hiccup, not a textbook case."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "ARPANET routing collapse",
+     "why": "A 1980 incident I never noticed, and not an online service going down."
+    },
+    {
+     "answer": "AT&T long-distance crash",
+     "why": "A 1990 phone network crash, not an online service I experienced."
+    },
+    {
+     "answer": "Leap second outage 2012",
+     "why": "A vague technical event I did not notice."
+    },
+    {
+     "answer": "McAfee update outage 2010",
+     "why": "An antivirus update bug, not an online service going down."
+    },
+    {
+     "answer": "Nasdaq halt 2013",
+     "why": "A stock exchange halt, not an online service I would notice."
+    },
+    {
+     "answer": "Tokyo Stock Exchange outage 2020",
+     "why": "A stock exchange failure, not something I noticed."
+    },
+    {
+     "answer": "2012 RBS Group outage",
+     "why": "A bank's batch processing failure, not a service I used."
+    },
+    {
+     "answer": "Sentry outage (2015)",
+     "why": "A developer tool outage I would never notice."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

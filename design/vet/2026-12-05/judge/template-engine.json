@@ -1,0 +1,85 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "m4",
+   "verdict": "scope-out",
+   "why": "A macro processor is a sensible reading of 'template engine' for a systems player, but the scope excludes macro processors unless the project calls itself a template engine."
+  },
+  {
+   "guess": "django",
+   "verdict": "scope-out",
+   "why": "The player means Django's templating, but the bare framework name is out of scope. Only 'Django templates' counts, so this reads as a near-miss rejection."
+  },
+  {
+   "guess": "wordpress",
+   "verdict": "scope-out",
+   "why": "The CMS or theme-system reading is plausible for a non-programmer, but CMSs are excluded."
+  },
+  {
+   "guess": "hugo",
+   "verdict": "scope-out",
+   "why": "The static-site-generator reading is sensible, but the scope counts only the engine (Go templates), not the tool."
+  },
+  {
+   "guess": "html",
+   "verdict": "fair",
+   "why": "It is a markup language, not a template engine."
+  },
+  {
+   "guess": "canva",
+   "verdict": "fair",
+   "why": "It is a design product, not a library that fills templates with data."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Reads it as HTML or text rendering with placeholders, which is the scope; the objections at the reveal are mostly about niche or non-web entries."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants generic string or config templating and rejects web view or markup-shorthand engines: Pug, Haml, Emblem.js, Razor, Blade, Plates."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a classic-engine sense and objects to specs and tech stacks: Template Attribute Language, Jakarta Server Pages, hmpl, Emblem.js."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as a site, theme or document template maker (WordPress, Canva, Hugo) rather than a programming library."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Template Attribute Language",
+   "objection": "Web developer and student: it is a spec or language, not an engine (Chameleon implements it)."
+  },
+  {
+   "answer": "Jakarta Server Pages",
+   "objection": "Student: it is a server-side page technology, not a classic template engine."
+  },
+  {
+   "answer": "Emblem.js",
+   "objection": "Student: it is a markup dialect that compiles to Handlebars, not an engine in its own right."
+  },
+  {
+   "answer": "hmpl",
+   "objection": "Student: it is a tiny niche client-side server-request template language, not a textbook engine."
+  },
+  {
+   "answer": "Pug",
+   "objection": "Systems engineer: it is a frontend HTML shorthand, not a generic string or config templating tool."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt invites the CMS, theme, static-site and macro-processor readings, so guesses like Hugo, WordPress and m4 are turned away, and narrower readers object to web-view and spec entries.",
+ "reword": "Name a template engine (a software library that fills a text or HTML template with data)",
+ "sourcing": "curated",
+ "sourcing_why": "Wikipedia's Category:Template engines gives a starting list, but language-specific engines still have to be assembled from many ecosystems.",
+ "structure": "fine"
+}

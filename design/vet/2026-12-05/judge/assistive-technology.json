@@ -1,0 +1,105 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "ARIA",
+   "verdict": "scope-out",
+   "why": "WAI-ARIA is a markup and API standard, which the scope excludes, but a web developer sensibly reads the prompt to include it."
+  },
+  {
+   "guess": "text to speech",
+   "verdict": "bank-gap",
+   "why": "Reading aids are in scope and generic kinds like 'screen reader' are accepted, so TTS (the technology behind DECtalk and Voice Dream Reader) should be accepted. Two of four readers typed it."
+  },
+  {
+   "guess": "hearing aid",
+   "verdict": "scope-out",
+   "why": "A medical device that is not a computing aid. The prompt allows this reading, but the scope rules it out."
+  },
+  {
+   "guess": "cochlear implant",
+   "verdict": "scope-out",
+   "why": "A medical implant, not a computer accessibility aid. A sensible but out-of-scope reading."
+  },
+  {
+   "guess": "eye tracking",
+   "verdict": "bank-gap",
+   "why": "Eye-gaze control is an explicit sub-kind. Only Windows Eye Control, Tobii Dynavox, EyeWriter and similar named products are in the bank, so the generic term should be added as an alias."
+  },
+  {
+   "guess": "eye tracker",
+   "verdict": "bank-gap",
+   "why": "Same as eye tracking: an eye-gaze aid is in scope but the generic name is missing."
+  },
+  {
+   "guess": "closed captions",
+   "verdict": "bank-gap",
+   "why": "Captioning aids made for deaf and hard-of-hearing users are in scope (Live Caption is in the bank). The generic feature name is missing."
+  },
+  {
+   "guess": "subtitles",
+   "verdict": "bank-gap",
+   "why": "This is the game and media form of captions. It is borderline, but a player would reasonably expect it to count as the same accessibility feature as closed captions."
+  },
+  {
+   "guess": "xbox adaptive controller",
+   "verdict": "bank-gap",
+   "why": "Hardware made as an assistive aid is in scope. The 'general input devices out' rule is about ordinary controllers, and this one is purpose-built for disabled players."
+  },
+  {
+   "guess": "colorblind mode",
+   "verdict": "bank-gap",
+   "why": "Display accommodations are in scope, and the bank has Color Filters. This is the common name for the same kind of feature and should be an alias."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Limits it to web and software content access, so physical aids such as braille hardware and input devices fall outside; also reaches for ARIA, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes medical devices (hearing aids, cochlear implants) that the scope excludes; the software entries they object to are in scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Canonical computer-access aids line up with the scope; their reveal objections are about obscurity only."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of consumer gadgets and settings for devices and games; they would call the historic, braille-printing and signage entries 'not a ...' device or gaming aid."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Perkins Brailler",
+   "objection": "Web developer and gamer: a mechanical braille typewriter is not software, web tech or a device-use aid."
+  },
+  {
+   "answer": "braille embosser",
+   "objection": "Web developer and gamer: a braille printer is not a tool for accessing content or using a device."
+  },
+  {
+   "answer": "remote infrared audible signage",
+   "objection": "Web developer and gamer: building wayfinding infrastructure is not computer or device accessibility."
+  },
+  {
+   "answer": "Optophone",
+   "objection": "Web developer and gamer: a century-old reading machine is not software or a device-use aid."
+  },
+  {
+   "answer": "Brainport",
+   "objection": "Web developer and gamer: a tongue-stimulation sensory aid is not content access or a gaming aid."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players reasonably expect generic and consumer-facing aids (text to speech, eye tracking, closed captions, colorblind mode, Xbox Adaptive Controller) that the bank lacks, while the bank holds physical and historic aids that web and gamer readers do not see as computer assistive tech.",
+ "reword": "Name an assistive technology for using computers (software, OS feature or device)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named products and features, but they must be assembled from wiki categories, driver lists and OS feature menus; no single registry defines them.",
+ "structure": "fine"
+}

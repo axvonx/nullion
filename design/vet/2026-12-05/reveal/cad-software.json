@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "ACIS",
+     "why": "That's a geometric modeling kernel library, not a program you'd use to draw."
+    },
+    {
+     "answer": "Parasolid",
+     "why": "A modeling kernel component, not a CAD program."
+    },
+    {
+     "answer": "OpenCASCADE",
+     "why": "A developer library/kernel, not an end-user CAD program."
+    },
+    {
+     "answer": "C3D Toolkit",
+     "why": "A toolkit/SDK for building CAD apps, not a program."
+    },
+    {
+     "answer": "LTspice",
+     "why": "A circuit simulator, not drafting or 3D modeling."
+    },
+    {
+     "answer": "Advanced Design System",
+     "why": "RF/microwave simulation software, not drafting or modeling."
+    },
+    {
+     "answer": "Russian Geometric Kernel",
+     "why": "A kernel library, not a CAD program."
+    },
+    {
+     "answer": "Digital Geometric Kernel",
+     "why": "A kernel library, not a program."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "LTspice",
+     "why": "A SPICE simulator, not a design/layout CAD tool."
+    },
+    {
+     "answer": "ACIS",
+     "why": "A geometry kernel library, not a CAD application."
+    },
+    {
+     "answer": "Parasolid",
+     "why": "A kernel component, not engineering CAD software itself."
+    },
+    {
+     "answer": "OpenCASCADE",
+     "why": "A kernel library, not an end-user CAD tool."
+    },
+    {
+     "answer": "Sweet Home 3D",
+     "why": "A home interior planning toy, not engineering CAD."
+    },
+    {
+     "answer": "Autodesk 123D",
+     "why": "Hobbyist consumer tool, not engineering CAD."
+    },
+    {
+     "answer": "Sketchpad",
+     "why": "A historic research system, not engineering CAD software one would name."
+    },
+    {
+     "answer": "Magic",
+     "why": "A VLSI layout tool, neither mechanical nor PCB."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "ACIS",
+     "why": "A geometric modeling kernel library, not an application."
+    },
+    {
+     "answer": "Parasolid",
+     "why": "A kernel library, not a drawing application."
+    },
+    {
+     "answer": "OpenCASCADE",
+     "why": "A development library, not an end-user application."
+    },
+    {
+     "answer": "C3D Toolkit",
+     "why": "A toolkit for developers, not an application."
+    },
+    {
+     "answer": "LTspice",
+     "why": "A circuit simulator, not for drawing and modeling things."
+    },
+    {
+     "answer": "Advanced Design System",
+     "why": "Simulation software, not a drafting/modeling application."
+    },
+    {
+     "answer": "Russian Geometric Kernel",
+     "why": "A kernel library, not an application."
+    },
+    {
+     "answer": "Digital Geometric Kernel",
+     "why": "A kernel library, not an application."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "ACIS",
+     "why": "Sounds like a code library, not software for making things."
+    },
+    {
+     "answer": "Parasolid",
+     "why": "A kernel library, not a design program."
+    },
+    {
+     "answer": "LTspice",
+     "why": "A circuit simulator, not for modeling things to make."
+    },
+    {
+     "answer": "Advanced Design System",
+     "why": "Simulation software for RF engineering, not 3D design."
+    },
+    {
+     "answer": "OpenCASCADE",
+     "why": "A developer library, not something you model in."
+    },
+    {
+     "answer": "Magic",
+     "why": "A chip layout tool, not 3D modeling for making things."
+    },
+    {
+     "answer": "Specctra",
+     "why": "A PCB autorouter, not design/modeling software."
+    },
+    {
+     "answer": "Sketchpad",
+     "why": "A 1960s research system, not something you'd use today."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

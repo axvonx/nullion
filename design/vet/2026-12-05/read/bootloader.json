@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a bootloader",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a program that boots a computer or OS, which they know mostly from Linux dual-boot setups, so they think of the common ones people install.",
+   "answers": [
+    "GRUB",
+    "GRUB2",
+    "UEFI",
+    "BIOS",
+    "systemd-boot",
+    "LILO"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a boot loader program (first or second stage firmware/software that loads an OS kernel), including embedded and vendor-specific ones, not just PC ones.",
+   "answers": [
+    "U-Boot",
+    "GRUB",
+    "Das U-Boot",
+    "coreboot",
+    "systemd-boot",
+    "barebox"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic bootloader as described in OS textbooks, the program that loads the kernel into memory after BIOS or firmware hands off control.",
+   "answers": [
+    "GRUB",
+    "LILO",
+    "NTLDR",
+    "Windows Boot Manager",
+    "bootmgr",
+    "SYSLINUX"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a boot manager or tool they have used to dual-boot, install Linux, or boot from USB or a phone, so they think of familiar consumer-facing names.",
+   "answers": [
+    "GRUB",
+    "Windows Boot Manager",
+    "rEFInd",
+    "Clover",
+    "OpenCore",
+    "Ventoy"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrower: only Linux bootloaders (GRUB, LILO, systemd-boot)",
+  "Narrower: only PC or x86 bootloaders",
+  "Wider: any firmware that starts a computer, including BIOS and UEFI, which are firmware rather than bootloaders",
+  "Wider: boot managers and multi-boot menus such as rEFInd, Clover, OpenCore, and Ventoy",
+  "Narrower: mobile and Android bootloaders (fastboot, Qualcomm aboot, Samsung Odin/download mode, Apple iBoot)",
+  "Narrower: embedded or ARM bootloaders such as U-Boot, barebox, and RedBoot",
+  "Narrower: Windows boot components (NTLDR, bootmgr, winload.exe)",
+  "Wider: boot sector or stage-1 loaders like MBR code, or installer and rescue boot media such as SYSLINUX and ISOLINUX"
+ ]
+}

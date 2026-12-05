@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a profiler",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asks for a performance profiling tool, probably for application code such as browser or backend profilers, so they lean toward JS, Python and JVM tools.",
+   "answers": [
+    "Chrome DevTools",
+    "py-spy",
+    "VisualVM",
+    "cProfile",
+    "New Relic",
+    "Xcode Instruments"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for a low-level performance analysis tool for native code, the kernel or hardware, so they think of CPU sampling and tracing tools.",
+   "answers": [
+    "perf",
+    "gprof",
+    "valgrind",
+    "VTune",
+    "strace",
+    "eBPF"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for a program profiler as taught in a systems or software engineering course, so they reach for the classic Unix and language-bundled tools.",
+   "answers": [
+    "gprof",
+    "valgrind",
+    "cProfile",
+    "perf",
+    "callgrind",
+    "JProfiler"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure whether this means software profilers or something game-related like benchmarking and monitoring tools, so they widen it to anything that measures performance or loads settings (and may also think of a user profile).",
+   "answers": [
+    "MSI Afterburner",
+    "HWMonitor",
+    "Task Manager",
+    "Cinebench",
+    "Razer Synapse",
+    "Nvidia Profile Inspector"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A user profile or account profile (for example a gaming, Discord or Steam profile), not a performance tool.",
+  "A hardware or GPU profiler specifically, such as NVIDIA Nsight or RenderDoc.",
+  "A memory profiler or heap analyzer only (Valgrind Massif, heaptrack, tracemalloc).",
+  "A game-engine profiler, such as the Unity Profiler or Unreal Insights.",
+  "A profile-guided optimization (PGO) tool or compiler profile feature.",
+  "A profiler specific to one language or ecosystem (Java, Python, .NET, JS, Go pprof).",
+  "An APM, observability or production tracing tool such as Datadog, New Relic or Jaeger.",
+  "A network or database query profiler, such as Wireshark or SQL Profiler.",
+  "A criminal profiler (non-computing, offender profiling).",
+  "A configuration profile or power/color profile manager (such as AppArmor profiles, ICC profiles or Windows power plans)."
+ ]
+}

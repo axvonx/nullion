@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Prolog",
+     "why": "a programming language, not an AI program"
+    },
+    {
+     "answer": "LISP",
+     "why": "a language, not a program"
+    },
+    {
+     "answer": "Coq",
+     "why": "a proof assistant, not what I'd call an AI"
+    },
+    {
+     "answer": "OpenCV",
+     "why": "a computer vision library, not an AI program"
+    },
+    {
+     "answer": "Weka",
+     "why": "a ML toolkit, not an AI program"
+    },
+    {
+     "answer": "SWI-Prolog",
+     "why": "a language implementation, not an AI"
+    },
+    {
+     "answer": "Apache Mahout",
+     "why": "a library, not an AI program"
+    },
+    {
+     "answer": "Stockfish",
+     "why": "chess engine fine, but many versions are post-2012 neural; borderline"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Google Translate",
+     "why": "a web service, not a classic AI program"
+    },
+    {
+     "answer": "Siri",
+     "why": "a consumer assistant, not classic symbolic AI"
+    },
+    {
+     "answer": "Cleverbot",
+     "why": "a chatbot, not a classic symbolic or expert system"
+    },
+    {
+     "answer": "Kuki",
+     "why": "a modern chatbot, not a historic program"
+    },
+    {
+     "answer": "Akinator",
+     "why": "a guessing game, hardly an AI program"
+    },
+    {
+     "answer": "scikit-learn",
+     "why": "a ML library, not a program"
+    },
+    {
+     "answer": "Kaldi",
+     "why": "a speech toolkit, not an AI program"
+    },
+    {
+     "answer": "Theano",
+     "why": "a numerical library, not an AI program"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Siri",
+     "why": "a commercial assistant, not a landmark research program"
+    },
+    {
+     "answer": "Google Translate",
+     "why": "a product, not a landmark research program"
+    },
+    {
+     "answer": "Akinator",
+     "why": "a game product, not landmark research"
+    },
+    {
+     "answer": "Kuki",
+     "why": "a chatbot product, not landmark research"
+    },
+    {
+     "answer": "SimSimi",
+     "why": "a chatbot product, not landmark research"
+    },
+    {
+     "answer": "Prolog",
+     "why": "a language, not a program"
+    },
+    {
+     "answer": "OpenCV",
+     "why": "a library, not a landmark AI program"
+    },
+    {
+     "answer": "Dlib",
+     "why": "a library, not a landmark AI program"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Prolog",
+     "why": "a programming language, not an AI"
+    },
+    {
+     "answer": "LISP",
+     "why": "a programming language, not an AI"
+    },
+    {
+     "answer": "Coq",
+     "why": "a proof tool, not an AI I know of"
+    },
+    {
+     "answer": "scikit-learn",
+     "why": "a code library, not an AI"
+    },
+    {
+     "answer": "Theano",
+     "why": "a code library, not an AI"
+    },
+    {
+     "answer": "OpenCV",
+     "why": "a library, not an AI"
+    },
+    {
+     "answer": "Weka",
+     "why": "a data-mining toolkit, not an AI"
+    },
+    {
+     "answer": "Apache Mahout",
+     "why": "a library, not an AI"
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

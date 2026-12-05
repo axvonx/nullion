@@ -1,0 +1,117 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Game Boy Color",
+     "why": "A handheld, not a home console."
+    },
+    {
+     "answer": "Game Gear",
+     "why": "Handheld, which I ignore."
+    },
+    {
+     "answer": "Virtual Boy",
+     "why": "Not a home console; a niche portable headset."
+    },
+    {
+     "answer": "WonderSwan",
+     "why": "Obscure Japanese handheld."
+    },
+    {
+     "answer": "Neo Geo Pocket",
+     "why": "Handheld, not a mainstream home console."
+    },
+    {
+     "answer": "TurboExpress",
+     "why": "Handheld."
+    },
+    {
+     "answer": "Tiger Game.com",
+     "why": "Handheld."
+    },
+    {
+     "answer": "Sega Pico",
+     "why": "Educational toy for kids, not a real console to me."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Commodore CDTV",
+     "why": "Multimedia Amiga-based set-top computer, not really a game console."
+    },
+    {
+     "answer": "Commodore 64 Games System",
+     "why": "A repackaged 1982 C64 design, not a new 1990s launch."
+    },
+    {
+     "answer": "Sega Pico",
+     "why": "Edutainment toy computer rather than a game console."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Game Boy Color",
+     "why": "Handheld, not a home console."
+    },
+    {
+     "answer": "Game Gear",
+     "why": "Handheld, not a home console."
+    },
+    {
+     "answer": "Virtual Boy",
+     "why": "Not a home console."
+    },
+    {
+     "answer": "WonderSwan",
+     "why": "Handheld."
+    },
+    {
+     "answer": "Neo Geo Pocket",
+     "why": "Handheld."
+    },
+    {
+     "answer": "TurboExpress",
+     "why": "Handheld."
+    },
+    {
+     "answer": "Tiger Game.com",
+     "why": "Handheld."
+    },
+    {
+     "answer": "Sega Nomad",
+     "why": "Portable handheld, not a home console."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Commodore 64 Games System",
+     "why": "Just a 1982 C64 cost-reduced repackage, not a true 1990s console."
+    },
+    {
+     "answer": "Commodore CDTV",
+     "why": "Multimedia computer appliance, not a game console."
+    },
+    {
+     "answer": "Sega Pico",
+     "why": "Educational toy, questionable as a console."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

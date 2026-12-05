@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a neural network architecture",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a deep learning model type, probably something from ML libraries or the ChatGPT era, so I think of transformers first and widen to the classic CNN/RNN families.",
+   "answers": [
+    "transformer",
+    "CNN",
+    "RNN",
+    "LSTM",
+    "GAN",
+    "diffusion"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a network topology or model type that runs on inference hardware, so I lean toward vision and small-model architectures that matter for edge deployment and accelerators.",
+   "answers": [
+    "CNN",
+    "MLP",
+    "RNN",
+    "transformer",
+    "ResNet",
+    "MobileNet"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a canonical neural network family from an ML course, starting with the textbook basics like the perceptron and feedforward nets before moving to modern ones.",
+   "answers": [
+    "perceptron",
+    "MLP",
+    "CNN",
+    "RNN",
+    "LSTM",
+    "transformer"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a type of AI model like the ones behind chatbots and image generators, so I give the buzzwords I have heard rather than strict architecture names.",
+   "answers": [
+    "transformer",
+    "GPT",
+    "GAN",
+    "diffusion",
+    "CNN",
+    "LLM"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Biological neural network: a brain structure or neural circuit (e.g. cortex, hippocampus), not an artificial one",
+  "Specific named model instances, such as ResNet, BERT, GPT-4, AlexNet, U-Net, rather than general families",
+  "Network topology in the data-networking sense (star, mesh, bus), misreading 'neural network' loosely as a network layout",
+  "Layer or component types within a network (convolutional layer, attention, dropout, pooling) rather than whole architectures",
+  "Learning paradigms or training methods (reinforcement learning, backpropagation, supervised) rather than architectures",
+  "Historical or classic networks only (perceptron, Hopfield network, Boltzmann machine, Kohonen SOM)",
+  "Product or framework names (TensorFlow, PyTorch) treated as architectures"
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Lee distance",
+     "why": "Metric on symbols mod q for coding theory, not something used to compare text strings in search libraries."
+    },
+    {
+     "answer": "Bray-Curtis dissimilarity",
+     "why": "Ecology abundance measure, not a string measure."
+    },
+    {
+     "answer": "Russell-Rao coefficient",
+     "why": "Binary vector coefficient, not a string similarity as I know it."
+    },
+    {
+     "answer": "Hamann coefficient",
+     "why": "Binary vector match coefficient, not a string measure."
+    },
+    {
+     "answer": "Forbes coefficient",
+     "why": "Ecology co-occurrence coefficient, not a string measure."
+    },
+    {
+     "answer": "profile kernel",
+     "why": "Protein sequence classification kernel, not a string similarity measure I'd use."
+    },
+    {
+     "answer": "weighted degree kernel",
+     "why": "Genomics machine-learning kernel, not a string similarity measure."
+    },
+    {
+     "answer": "Chapman mean length",
+     "why": "Compares lengths only, not really a similarity measure of content."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "cosine similarity",
+     "why": "Vector/NLP similarity, not a string distance; it's the NLP-style measure I'd exclude."
+    },
+    {
+     "answer": "soft cosine measure",
+     "why": "NLP vector similarity, not a string or bit-sequence distance."
+    },
+    {
+     "answer": "soft TF-IDF",
+     "why": "Information-retrieval token weighting, NLP-style, not a string distance."
+    },
+    {
+     "answer": "Bray-Curtis dissimilarity",
+     "why": "Ecology abundance measure, not a string metric."
+    },
+    {
+     "answer": "Forbes coefficient",
+     "why": "Ecology co-occurrence coefficient, not a string measure."
+    },
+    {
+     "answer": "Monge-Elkan",
+     "why": "Record-linkage token-level hybrid scheme, NLP-style, not a bit or string distance."
+    },
+    {
+     "answer": "Strike a Match",
+     "why": "Bigram-based text matching heuristic, not a real distance metric."
+    },
+    {
+     "answer": "Chapman mean length",
+     "why": "Compares lengths only, not a distance between strings."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Chapman mean length",
+     "why": "Compares only lengths or length deviations, not a real string similarity measure."
+    },
+    {
+     "answer": "Chapman length deviation",
+     "why": "Compares only lengths or length deviations, not a real string similarity measure."
+    },
+    {
+     "answer": "Bray-Curtis dissimilarity",
+     "why": "Ecology abundance dissimilarity, not a string measure from my courses."
+    },
+    {
+     "answer": "Forbes coefficient",
+     "why": "Ecology co-occurrence coefficient, not a string measure."
+    },
+    {
+     "answer": "Lee distance",
+     "why": "Coding-theory metric on symbols mod q, not a string similarity from algorithms or IR courses."
+    },
+    {
+     "answer": "Strike a Match",
+     "why": "Informal web-article bigram heuristic, not a formal textbook measure."
+    },
+    {
+     "answer": "Sift4",
+     "why": "Ad hoc practical approximation, not a formal textbook measure."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Lee distance",
+     "why": "Sounds unrelated to text closeness; nothing to do with spellcheck or search."
+    },
+    {
+     "answer": "profile kernel",
+     "why": "Sounds like an OS or ML thing, not closeness of text."
+    },
+    {
+     "answer": "weighted degree kernel",
+     "why": "Sounds like graph or ML maths, not text closeness."
+    },
+    {
+     "answer": "mismatch kernel",
+     "why": "Sounds like an OS or ML thing, not text closeness."
+    },
+    {
+     "answer": "Bray-Curtis dissimilarity",
+     "why": "Sounds like ecology, not text."
+    },
+    {
+     "answer": "Forbes coefficient",
+     "why": "Sounds like a business or ecology thing, not text."
+    },
+    {
+     "answer": "Chapman mean length",
+     "why": "Sounds like a length statistic, not text closeness."
+    },
+    {
+     "answer": "Russell-Rao coefficient",
+     "why": "Sounds like a statistics term, not about text."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

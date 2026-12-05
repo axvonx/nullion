@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a programming language designer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it asks for a famous person who created a programming language, probably one they use or have heard of, like JavaScript or Python creators.",
+   "answers": [
+    "Brendan Eich",
+    "Guido van Rossum",
+    "Anders Hejlsberg",
+    "Ryan Dahl",
+    "Rasmus Lerdorf",
+    "Yukihiro Matsumoto"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They think it asks for a person who created a programming language, leaning toward systems languages like C, C++, Rust, and Go.",
+   "answers": [
+    "Dennis Ritchie",
+    "Bjarne Stroustrup",
+    "Ken Thompson",
+    "Graydon Hoare",
+    "Rob Pike",
+    "Niklaus Wirth"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They think it asks for a historically notable language creator, widening to pioneers of early and academic languages like Fortran, Lisp, Pascal, and Smalltalk.",
+   "answers": [
+    "John McCarthy",
+    "Dennis Ritchie",
+    "Niklaus Wirth",
+    "Alan Kay",
+    "John Backus",
+    "Grace Hopper"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They think it asks for a well-known name behind a popular language, narrowing to ones they have heard of like Python, Java, or Lua, and perhaps widening to game scripting.",
+   "answers": [
+    "Guido van Rossum",
+    "James Gosling",
+    "Linus Torvalds",
+    "Bjarne Stroustrup",
+    "Brendan Eich",
+    "Dennis Ritchie"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any person who designed a language, including lesser-known or recent ones (Zig, Nim, Julia, Elixir creators like Andrew Kelley, Andreas Rumpf, Jeff Bezanson, José Valim).",
+  "Designers of non-general-purpose languages such as markup, query, shell, or scripting languages (Tim Berners-Lee, Larry Wall, Donald Chamberlin).",
+  "Designers of esoteric or hobbyist languages (Urban Müller of Brainfuck) or game scripting languages (Roberto Ierusalimschy of Lua).",
+  "Language designers as a role in the sense of a person on a team who designs a language today, such as members of a language committee or steering council, rather than the original creator.",
+  "Interpreting 'programming language designer' as fictional or non-human designers, or as a company or organization (Sun Microsystems, Mozilla, Google) rather than a person.",
+  "Interpreting it as a name of the language itself, mistaking designer for the design product, so a player might type 'Python' or 'Rust'."
+ ]
+}

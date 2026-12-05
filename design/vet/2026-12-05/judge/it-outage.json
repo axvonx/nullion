@@ -1,0 +1,110 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Facebook BGP outage",
+   "verdict": "bank-gap",
+   "why": "The 2021 Facebook outage is the bank's top answer. Only the matcher missed the 'BGP' wording."
+  },
+  {
+   "guess": "GitHub outage",
+   "verdict": "bank-gap",
+   "why": "The bank holds GitHub outage (2018), and the bare name is a natural way to say it. The matcher did not alias it."
+  },
+  {
+   "guess": "AWS S3 outage 2017",
+   "verdict": "bank-gap",
+   "why": "The bank has '2017 AWS S3 outage'. Only the word order differs, so this is a matcher miss."
+  },
+  {
+   "guess": "Pakistan YouTube BGP hijack",
+   "verdict": "bank-gap",
+   "why": "The 2008 incident took YouTube down worldwide through a BGP mistake. It fits the 'operator mistakes / BGP typo' sub-kind but is not in the bank."
+  },
+  {
+   "guess": "Knight Capital",
+   "verdict": "scope-out",
+   "why": "Players who count trading failures will see it as an IT disaster, but the scope explicitly excludes it as a failure that did not take a service down."
+  },
+  {
+   "guess": "Y2K",
+   "verdict": "fair",
+   "why": "It was a feared bug, not a specific outage."
+  },
+  {
+   "guess": "Therac-25",
+   "verdict": "fair",
+   "why": "It was a medical-device software failure, not an outage of a system or service."
+  },
+  {
+   "guess": "Ariane 5",
+   "verdict": "fair",
+   "why": "It was a rocket software failure, not an outage."
+  },
+  {
+   "guess": "Morris worm",
+   "verdict": "scope-out",
+   "why": "It took much of the early internet down, so a wider reading counts it. The scope excludes malware remembered for its spread."
+  },
+  {
+   "guess": "Northeast blackout 2003",
+   "verdict": "scope-out",
+   "why": "The scope excludes power-grid blackouts. A reader who counts infrastructure failures that hit IT will feel cheated, since the alarm-software bug was involved."
+  },
+  {
+   "guess": "Xbox Live outage",
+   "verdict": "bank-gap",
+   "why": "The 2014 Xbox Live/PSN Christmas DDoS is in scope. The bank has only 'Lizard Squad Christmas DDoS (2014)', so the bare Xbox Live name misses."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as cloud and internet service outages. Launch overloads, telephone-era failures and a mascot page fall outside that reading."
+  },
+  {
+   "who": "systems/hardware/embedded engineer",
+   "relation": "wider",
+   "note": "Wants root-caused infrastructure failures, and widens to bugs and blackouts. Launch overloads and minor app outages don't fit their sense."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Treats it as computing failure case studies, including bugs and disasters such as Therac-25 and Ariane 5, rather than downtime."
+  },
+  {
+   "who": "tech-savvy gamer/hobbyist",
+   "relation": "narrower",
+   "note": "Counts only online services they noticed. Historic telecom, stock exchange and antivirus-update incidents fall outside that."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Fail Whale",
+   "objection": "Three readers object: it is a Twitter error-page mascot, not an incident."
+  },
+  {
+   "answer": "Healthcare.gov launch",
+   "objection": "Developer and systems engineer: a botched launch or project-management failure, not an outage of a running service."
+  },
+  {
+   "answer": "AT&T long-distance crash",
+   "objection": "Developer and gamer: a 1990 phone-switch bug, not a cloud or online service going down."
+  },
+  {
+   "answer": "ARPANET routing collapse",
+   "objection": "Developer and gamer: a 1980 network failure, not a modern online service outage."
+  },
+  {
+   "answer": "McAfee update outage 2010",
+   "objection": "Gamer: an antivirus update bug on PCs, not an online service going down."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'IT outage' as a cloud or online-service going down, but the bank also holds launch overloads, historic telecom and exchange halts, while rejecting adjacent failures like Knight Capital and the Morris worm.",
+ "reword": "Name a famous outage of an online service or computer system (a crash or overload that took it down)",
+ "sourcing": "open-ended",
+ "sourcing_why": "Wikipedia outage categories exist, but 'famous' is a judgement call and no registry defines the members.",
+ "structure": "fine"
+}

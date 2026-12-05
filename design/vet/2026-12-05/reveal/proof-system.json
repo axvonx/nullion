@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Natural deduction",
+     "why": "A logic textbook formalism, not proof-of-work/stake or an anti-abuse check."
+    },
+    {
+     "answer": "Hoare logic",
+     "why": "A program-verification logic, nothing like a consensus mechanism."
+    },
+    {
+     "answer": "Agda",
+     "why": "A programming language/proof assistant, not what I'd call a proof system."
+    },
+    {
+     "answer": "Principia Mathematica",
+     "why": "A book on the foundations of mathematics, not a system I'd think of."
+    },
+    {
+     "answer": "Sequent calculus",
+     "why": "Abstract logic calculus, not a consensus or anti-abuse scheme."
+    },
+    {
+     "answer": "Cutting planes",
+     "why": "Sounds like optimization, not a blockchain or CAPTCHA proof."
+    },
+    {
+     "answer": "Separation logic",
+     "why": "Academic verification logic, far from my crypto/anti-abuse sense."
+    },
+    {
+     "answer": "Frege system",
+     "why": "A propositional logic proof system, unrelated to proof-of-work."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Principia Mathematica",
+     "why": "A historical book, not a verification tool or mining scheme."
+    },
+    {
+     "answer": "Lambek calculus",
+     "why": "Linguistics-flavoured categorial logic, irrelevant to verifying kernels or hardware."
+    },
+    {
+     "answer": "Beth tableaux",
+     "why": "Pure textbook logic method, not a practical verification tool."
+    },
+    {
+     "answer": "Frege's Begriffsschrift",
+     "why": "A 19th-century notation, not a verification tool."
+    },
+    {
+     "answer": "Positivstellensatz refutations",
+     "why": "Real algebraic geometry certificates, not formal verification as I know it."
+    },
+    {
+     "answer": "Lovász-Schrijver proof system",
+     "why": "Combinatorial optimization proof complexity, far from my sense."
+    },
+    {
+     "answer": "Cirquent calculus",
+     "why": "Esoteric game-semantics logic, not a verification tool or mining scheme."
+    },
+    {
+     "answer": "Gröbner basis proof certificates",
+     "why": "Computer algebra certificates, not what I'd call a proof system."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Lean kernel",
+     "why": "It's a component of a proof assistant, not a proof system itself."
+    },
+    {
+     "answer": "Sonic",
+     "why": "A zk-SNARK construction/proving scheme, not a clearly named proof system in my sense; borderline."
+    },
+    {
+     "answer": "KeY",
+     "why": "A verification tool for Java, not a proof system per se."
+    },
+    {
+     "answer": "Spartan",
+     "why": "A SNARK implementation/scheme; borderline as a proof system."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Natural deduction",
+     "why": "Logic, not crypto consensus like Bitcoin."
+    },
+    {
+     "answer": "Hoare logic",
+     "why": "Not a blockchain term."
+    },
+    {
+     "answer": "Sequent calculus",
+     "why": "Nothing to do with mining or staking."
+    },
+    {
+     "answer": "Martin-Löf type theory",
+     "why": "Math theory, not a consensus mechanism."
+    },
+    {
+     "answer": "Isabelle/HOL",
+     "why": "A theorem prover, not blockchain."
+    },
+    {
+     "answer": "Principia Mathematica",
+     "why": "A math book, why does that count?"
+    },
+    {
+     "answer": "Agda",
+     "why": "Sounds like a programming tool, not crypto consensus."
+    },
+    {
+     "answer": "Linear logic",
+     "why": "Abstract logic, not Bitcoin or Ethereum."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

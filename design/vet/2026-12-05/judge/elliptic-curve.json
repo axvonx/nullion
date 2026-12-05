@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "ed25519",
+   "verdict": "scope-out",
+   "why": "All four players typed it, and in SSH keys and wallets 'ed25519' is how people name the curve. The scope excludes Ed25519 as a signature function and wants Curve25519 or edwards25519, so a sensible player will feel cheated."
+  },
+  {
+   "guess": "ecdsa",
+   "verdict": "fair",
+   "why": "ECDSA is a signature algorithm, not a curve. The prompt asks for a curve, so rejecting it is correct."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Takes it as curves seen in TLS, JWT and library config; the pairing and ZK curves fall outside that sense, while the binary curves are legitimate former TLS curves."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Takes it as curves in firmware, secure elements and accelerators; the ZK and pairing curves fall outside that sense."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Takes it as standardized textbook curves; the application-specific blockchain and ZK curves fall outside that sense."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Takes it as curves seen in wallets and SSH; the pairing and ZK curves fall outside that sense, and the rest of their objections are about obscurity."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Grumpkin",
+   "objection": "A ZK-specific curve, not a TLS, hardware, textbook or wallet/SSH curve (objected to by all four readings)."
+  },
+  {
+   "answer": "Pallas",
+   "objection": "A proof-system curve, not a web crypto or standardized textbook curve."
+  },
+  {
+   "answer": "BW6-761",
+   "objection": "A pairing-friendly ZK curve, not a crypto-library or wallet/SSH curve."
+  },
+  {
+   "answer": "Baby Jubjub",
+   "objection": "A circuit-oriented curve, not firmware crypto and not a standardized curve."
+  },
+  {
+   "answer": "MNT4-753",
+   "objection": "An academic pairing curve, not found in TLS, JWT or wallet/SSH settings."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read it as a curve from everyday crypto (TLS, SSH, wallets), so they type ed25519 (the signature scheme name), which is rejected, and the ZK and pairing curves in the bank look out of place to them.",
+ "reword": "Name an elliptic curve (the curve itself, not a scheme like ECDSA)",
+ "sourcing": "curated",
+ "sourcing_why": "Curves are real and named across SEC 2, NIST, Brainpool, RFCs, SafeCurves and ZK libraries, but no single registry covers them all, so someone has to assemble the list.",
+ "structure": "fine"
+}

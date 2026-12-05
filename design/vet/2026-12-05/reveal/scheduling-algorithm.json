@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "BFS",
+     "why": "Breadth-first search is a graph traversal, not a scheduling algorithm."
+    },
+    {
+     "answer": "Tetris",
+     "why": "A game, not a scheduling algorithm."
+    },
+    {
+     "answer": "Cilk",
+     "why": "A parallel programming language/runtime, not an algorithm; its scheduler uses work stealing."
+    },
+    {
+     "answer": "Token bucket",
+     "why": "A rate limiter/traffic shaper, not really deciding what runs when."
+    },
+    {
+     "answer": "Max-min fairness",
+     "why": "A fairness criterion, not a scheduling algorithm per se."
+    },
+    {
+     "answer": "Coffman–Graham algorithm",
+     "why": "Obscure theoretical precedence-constrained scheduling; feels academic rather than what I'd name."
+    },
+    {
+     "answer": "Random early detection",
+     "why": "Queue congestion avoidance that drops packets, not scheduling."
+    },
+    {
+     "answer": "CHOKe",
+     "why": "A packet-dropping active queue management scheme, not scheduling."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "BFS",
+     "why": "Graph search, not scheduling."
+    },
+    {
+     "answer": "Tetris",
+     "why": "A game, not a scheduler."
+    },
+    {
+     "answer": "Cilk",
+     "why": "A language/runtime, not an algorithm."
+    },
+    {
+     "answer": "Random early detection",
+     "why": "AQM drop policy, not scheduling."
+    },
+    {
+     "answer": "CHOKe",
+     "why": "AQM drop policy, not a scheduler."
+    },
+    {
+     "answer": "Heavy-Hitter Filter",
+     "why": "A flow classification/filtering mechanism, not a scheduler."
+    },
+    {
+     "answer": "Max-min fairness",
+     "why": "An allocation criterion, not an algorithm that schedules tasks."
+    },
+    {
+     "answer": "ALTQ",
+     "why": "A BSD queueing framework, not an algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "BFS",
+     "why": "Graph traversal, not CPU scheduling."
+    },
+    {
+     "answer": "Tetris",
+     "why": "A video game, not a textbook algorithm."
+    },
+    {
+     "answer": "Token bucket",
+     "why": "A network traffic shaping algorithm, not CPU scheduling."
+    },
+    {
+     "answer": "Random early detection",
+     "why": "Network congestion control, not CPU scheduling."
+    },
+    {
+     "answer": "Cilk",
+     "why": "A programming language, not a scheduling algorithm."
+    },
+    {
+     "answer": "scx_rusty",
+     "why": "A specific sched_ext scheduler implementation, not a textbook algorithm."
+    },
+    {
+     "answer": "Weighted fair queueing",
+     "why": "A network packet scheduler, not in the OS CPU chapter."
+    },
+    {
+     "answer": "Dominant resource fairness",
+     "why": "Cluster resource allocation, not a CPU scheduling algorithm from the textbook."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "BFS",
+     "why": "Sounds like a search algorithm, not a scheduler."
+    },
+    {
+     "answer": "Tetris",
+     "why": "It's a game, so why does it count as a scheduling algorithm?"
+    },
+    {
+     "answer": "Cilk",
+     "why": "Sounds like a programming tool, not a scheduling algorithm."
+    },
+    {
+     "answer": "Token bucket",
+     "why": "Sounds like network rate limiting, not deciding which program runs."
+    },
+    {
+     "answer": "CoDel",
+     "why": "Network queue management, not program scheduling."
+    },
+    {
+     "answer": "Random early detection",
+     "why": "Packet dropping, not about which program runs next."
+    },
+    {
+     "answer": "Heavy-Hitter Filter",
+     "why": "Network traffic filtering, not scheduling programs."
+    },
+    {
+     "answer": "Kyber",
+     "why": "Sounds like post-quantum crypto, and it's a disk I/O scheduler, so it doesn't seem to fit."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

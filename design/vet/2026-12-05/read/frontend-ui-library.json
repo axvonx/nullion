@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a front-end UI library",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They take it as a JavaScript/web framework or component library for building user interfaces in the browser, widening a bit to include component kits like Material UI.",
+   "answers": [
+    "React",
+    "Vue",
+    "Angular",
+    "Svelte",
+    "Bootstrap",
+    "Tailwind"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as a GUI toolkit or widget library for building application or device interfaces, widening beyond the web to native and embedded toolkits.",
+   "answers": [
+    "Qt",
+    "GTK",
+    "React",
+    "LVGL",
+    "wxWidgets",
+    "Dear ImGui"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They take it as a well-known library or framework for building graphical user interfaces, mixing web and desktop toolkits from coursework.",
+   "answers": [
+    "React",
+    "Angular",
+    "Vue",
+    "Qt",
+    "Swing",
+    "JavaFX"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They have a vague sense of it as the web tools that make websites and apps look good, and they name the few famous framework names they have heard.",
+   "answers": [
+    "React",
+    "Bootstrap",
+    "Angular",
+    "Vue",
+    "jQuery",
+    "Unity"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Strictly browser-side JavaScript frameworks or libraries (React, Vue, Angular, Svelte, Solid)",
+  "CSS or styling frameworks and component kits (Bootstrap, Tailwind, Material UI, Bulma)",
+  "Desktop GUI toolkits (Qt, GTK, Swing, WPF, Tkinter)",
+  "Mobile UI frameworks (Flutter, SwiftUI, Jetpack Compose, React Native)",
+  "Game and embedded UI libraries (Dear ImGui, LVGL, Unity UI)",
+  "Front-end as opposed to back-end: any user-facing interface layer, including cross-platform app frameworks (Electron, Flutter)",
+  "Older or utility JavaScript libraries (jQuery, Backbone, Ember)"
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Flexplay",
+     "why": "Time-limited self-expiring disposable DVD, a gimmick, not a storage format I'd name."
+    },
+    {
+     "answer": "Distribution Media Format",
+     "why": "Obscure Sony/Tokyo-based spec, doesn't feel like a plug-in medium I know."
+    },
+    {
+     "answer": "IBM Extended Density Format",
+     "why": "A track layout for floppies, a low-level format rather than a medium."
+    },
+    {
+     "answer": "CD-ROM XA",
+     "why": "An extension/standard of CD-ROM, not a distinct medium."
+    },
+    {
+     "answer": "DVD-VR",
+     "why": "A video recording mode for DVD, not a physical medium."
+    },
+    {
+     "answer": "Blu-spec",
+     "why": "A manufacturing/audio quality spec for CDs, not a format."
+    },
+    {
+     "answer": "Phase-change Dual",
+     "why": "A technology/standard name, not something I'd consider a plug-in medium."
+    },
+    {
+     "answer": "Apple FileWare",
+     "why": "Proprietary drive/disk system for old Apple machines, not a general medium I'd name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Flexplay",
+     "why": "Chemically expiring DVD gimmick; a distribution scheme, not a storage standard."
+    },
+    {
+     "answer": "IBM Extended Density Format",
+     "why": "A floppy track/sector layout, closer to a file system or low-level format than a medium."
+    },
+    {
+     "answer": "DVD-VR",
+     "why": "A logical recording format on DVD, not a media type."
+    },
+    {
+     "answer": "CD-ROM XA",
+     "why": "A sector/data mode extension, not a media type."
+    },
+    {
+     "answer": "Blu-spec",
+     "why": "Marketing label for CD production quality, not a media standard."
+    },
+    {
+     "answer": "Distribution Media Format",
+     "why": "A content packaging concept, not a physical medium."
+    },
+    {
+     "answer": "Enhanced CD",
+     "why": "A multi-session content layout on a CD, not a separate medium."
+    },
+    {
+     "answer": "Total Hi Def",
+     "why": "A proposed hybrid disc concept, never a real standard."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Flexplay",
+     "why": "Not in any textbook taxonomy; a gimmick product."
+    },
+    {
+     "answer": "VideoNow",
+     "why": "Consumer toy video disc, not a classic storage medium."
+    },
+    {
+     "answer": "DIVX",
+     "why": "A rental DVD scheme, not a storage medium."
+    },
+    {
+     "answer": "IBM Extended Density Format",
+     "why": "A low-level floppy format, not a media type."
+    },
+    {
+     "answer": "CD-ROM XA",
+     "why": "A data-mode extension, not a medium."
+    },
+    {
+     "answer": "DVD-VR",
+     "why": "A recording mode/application format, not a media type."
+    },
+    {
+     "answer": "Blu-spec",
+     "why": "A production quality label, not a media type."
+    },
+    {
+     "answer": "Distribution Media Format",
+     "why": "A packaging/distribution concept, not a standard medium."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "IBM Extended Density Format",
+     "why": "Obscure floppy formatting scheme, not a disc or card I'd think of."
+    },
+    {
+     "answer": "DVD-VR",
+     "why": "A recording mode, not a disc type for games or PCs."
+    },
+    {
+     "answer": "CD-ROM XA",
+     "why": "A technical data mode, not a disc I'd name."
+    },
+    {
+     "answer": "Blu-spec",
+     "why": "An audio quality label, not a disc type."
+    },
+    {
+     "answer": "Distribution Media Format",
+     "why": "Not a disc or cartridge I've seen."
+    },
+    {
+     "answer": "Flexplay",
+     "why": "Disposable movie discs have nothing to do with games or PCs."
+    },
+    {
+     "answer": "Bernoulli Box",
+     "why": "Professional cartridge drive, not consumer gaming or console media."
+    },
+    {
+     "answer": "Stacked Volumetric Optical Disc",
+     "why": "Lab concept, not something used in consoles or PCs."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

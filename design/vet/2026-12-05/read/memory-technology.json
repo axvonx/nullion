@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a computer memory technology",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They take it as asking for a type of RAM or storage memory they know from using or specifying computers and servers, leaning toward the common hardware names, and they also think of caching tools like Redis as a loose possibility.",
+   "answers": [
+    "RAM",
+    "DRAM",
+    "SSD",
+    "cache",
+    "flash",
+    "ROM"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They take it as asking for a specific memory technology at the device or circuit level, such as a semiconductor memory type or cell design, and they consider both volatile and non-volatile kinds.",
+   "answers": [
+    "DRAM",
+    "SRAM",
+    "NAND flash",
+    "EEPROM",
+    "NOR flash",
+    "FRAM"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They take it as asking for items from the textbook memory hierarchy and memory taxonomy (registers, cache, main memory, ROM types), so they widen it to include both technologies and levels.",
+   "answers": [
+    "RAM",
+    "ROM",
+    "SRAM",
+    "DRAM",
+    "cache",
+    "EPROM"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They take it as asking for the memory products and standards they buy or see on spec sheets, so they lean toward RAM generations and storage drives, and they ignore obscure chip-level types.",
+   "answers": [
+    "DDR5",
+    "DDR4",
+    "RAM",
+    "SSD",
+    "GDDR6",
+    "NVMe"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only main/working memory (RAM types like DDR, SDRAM, DRAM, SRAM)",
+  "Narrow: only non-volatile memory (flash, ROM, EEPROM, MRAM, Optane)",
+  "Wide: any data storage including hard disk, magnetic tape, floppy, optical disc, and cloud storage",
+  "Historical: old memory technologies such as core memory, delay line memory, drum memory, Williams tube, magnetic bubble memory",
+  "Narrow: physical memory module form factors or standards (DIMM, SO-DIMM, DDR4, HBM)",
+  "Software/memory-management sense: virtual memory, paging, heap, stack, garbage collection, memory-mapped files",
+  "Cache and hierarchy sense: L1/L2/L3 cache, registers, TLB",
+  "Emerging technologies: MRAM, ReRAM, PCM, FeRAM, memristors, 3D XPoint",
+  "Brand or product sense: Optane, Samsung V-NAND, Rambus RDRAM, Memory Stick, SD card"
+ ]
+}

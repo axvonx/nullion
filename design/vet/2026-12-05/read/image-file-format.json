@@ -1,0 +1,66 @@
+{
+ "prompt": "Name an image file format",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Any common raster or vector image format used on the web or in apps, so file extensions like PNG or JPEG come first, then newer web formats like WebP and SVG.",
+   "answers": [
+    "png",
+    "jpg",
+    "gif",
+    "svg",
+    "webp",
+    "avif"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Any image file format, including raw sensor and low-level bitmap formats, not just web ones, so they start with common ones and then drift toward raw and uncompressed formats.",
+   "answers": [
+    "bmp",
+    "jpeg",
+    "png",
+    "tiff",
+    "raw",
+    "ppm"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Any standard image file format as listed in textbooks, covering both lossy and lossless compression and raster versus vector.",
+   "answers": [
+    "jpeg",
+    "png",
+    "gif",
+    "bmp",
+    "tiff",
+    "svg"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Any image file type they see when saving screenshots, art or textures, so familiar extensions plus game-texture and photo-editing formats.",
+   "answers": [
+    "png",
+    "jpg",
+    "gif",
+    "psd",
+    "dds",
+    "tga"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only formats using the dot-extension form, such as .jpg, rather than the format's name, such as JPEG",
+  "Only raster (bitmap) formats, excluding vector formats like SVG",
+  "Only formats for photographs, such as JPEG, RAW, HEIC",
+  "Only web-supported formats, such as PNG, WebP, AVIF",
+  "Disk or virtual-machine image formats, such as ISO, QCOW2, VMDK, IMG, rather than pictures",
+  "Container or OS image formats, such as Docker image, OCI image, WIM",
+  "Proprietary editor or project formats, such as PSD, XCF, AI, and Sketch files",
+  "Camera-specific raw formats, such as CR2, NEF, ARW, DNG",
+  "Icon or cursor formats, such as ICO, ICNS, CUR",
+  "Medical, scientific or GIS image formats, such as DICOM, FITS, GeoTIFF"
+ ]
+}

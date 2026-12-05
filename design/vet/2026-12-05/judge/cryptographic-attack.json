@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "SQL injection",
+   "verdict": "fair",
+   "why": "Not cryptographic; a generic web attack the scope rightly excludes and a sensible crypto reading does not include."
+  },
+  {
+   "guess": "phishing",
+   "verdict": "fair",
+   "why": "Social engineering, not an attack on cryptography; outside the crypto reading even in a wide hacker sense."
+  },
+  {
+   "guess": "ddos",
+   "verdict": "fair",
+   "why": "Availability attack with no cryptographic component; not a sensible answer to a cryptographic attack prompt."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Widens to general web security (injection, XSS, replay), including non-crypto attacks the scope excludes; but narrows back to crypto-flavoured ones."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits to implementation/device attacks (side channel, fault, physical); would object to pure-math, historical and password-guessing answers: Turingery, Banburismus, Kasiski examination, frequency analysis, Håstad's broadcast attack, Wiener's attack, dictionary attack, Fermat's factorization attack."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits to textbook cryptanalysis of ciphers, hashes and protocols; would object to hardware/microarchitectural/physical answers: rubber-hose cryptanalysis, evil maid attack, cold boot attack, Rowhammer, Spectre, Meltdown, VMSCAPE attack, acoustic cryptanalysis."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Reads as any hacking method against passwords or encryption, including phishing and DDoS, which the scope excludes; also finds academic maths answers alien."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Spectre",
+   "objection": "CS student: a CPU speculative-execution flaw named as a vulnerability, not cryptanalysis; also arguably a product-style bug name the scope's Out list excludes."
+  },
+  {
+   "answer": "Meltdown",
+   "objection": "CS student: a CPU vulnerability rather than a cryptanalytic attack; sits near the scope's excluded named-bug category."
+  },
+  {
+   "answer": "VMSCAPE attack",
+   "objection": "CS student: a microarchitectural leak between VMs, not a cryptographic attack; harvested from the kernel hw-vuln docs rather than cryptanalysis sources."
+  },
+  {
+   "answer": "man-in-the-middle",
+   "objection": "Scope excludes generic MITM unless under a crypto-specific name, yet it sits in the easiest tier as a top answer, inconsistent with the scope."
+  },
+  {
+   "answer": "Turingery",
+   "objection": "Web developer, systems engineer and gamer: a WWII Lorenz paper-and-pencil codebreaking method, not an attack they would recognise as one."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank mixes pure cryptanalysis, math algorithms, hardware/CPU side channels and generic threats like MITM, so each reader finds a chunk of the reveal not matching their sense of 'cryptographic attack'.",
+ "reword": "Name a cryptanalytic attack (on a cipher, hash, key exchange or crypto protocol)",
+ "sourcing": "curated",
+ "sourcing_why": "Attacks are real and named but scattered across papers, Wikipedia categories and vuln docs; no single registry defines them.",
+ "structure": "fine"
+}

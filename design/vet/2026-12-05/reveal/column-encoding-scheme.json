@@ -1,0 +1,91 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Gorilla",
+     "why": "That's a time-series float compression scheme, not a column charset or text encoding."
+    },
+    {
+     "answer": "Elias-Fano",
+     "why": "An integer sequence compression method, nothing to do with column charsets."
+    },
+    {
+     "answer": "Bitshuffle",
+     "why": "A bit-level shuffling filter for numeric arrays, not a text or column encoding in my sense."
+    },
+    {
+     "answer": "Sprintz",
+     "why": "A time-series integer compression algorithm, not a column charset or text encoding."
+    },
+    {
+     "answer": "Pco",
+     "why": "A numeric compression codec, not a column charset or text encoding."
+    },
+    {
+     "answer": "FastLanes",
+     "why": "A research compression layout, not a column charset or text encoding."
+    },
+    {
+     "answer": "BitWeaving",
+     "why": "A bit-level layout for fast scans, not a charset or text encoding."
+    },
+    {
+     "answer": "SIMD-BP128",
+     "why": "A SIMD integer packing library technique, not a column charset or text encoding."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "run-length encoding",
+     "why": "I expected UTF-8 or ASCII; this is a compression technique, not a text encoding."
+    },
+    {
+     "answer": "Gorilla",
+     "why": "Sounds like a joke answer; it isn't a text encoding I know."
+    },
+    {
+     "answer": "Bitshuffle",
+     "why": "Not a character encoding, doesn't look like one."
+    },
+    {
+     "answer": "Pco",
+     "why": "Not a text encoding, and I can't see why it counts."
+    },
+    {
+     "answer": "delta encoding",
+     "why": "A compression idea, not a text encoding like UTF-8."
+    },
+    {
+     "answer": "dictionary encoding",
+     "why": "Not a character encoding like ASCII; why does it count?"
+    },
+    {
+     "answer": "frame of reference",
+     "why": "Doesn't sound like an encoding of text at all."
+    },
+    {
+     "answer": "Rice coding",
+     "why": "Not a text encoding like UTF-8 or ASCII."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

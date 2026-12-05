@@ -1,0 +1,153 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "XMPP",
+     "why": "That's a protocol, not an app or service."
+    },
+    {
+     "answer": "IRC",
+     "why": "It's a protocol, not a messaging app."
+    },
+    {
+     "answer": "SIMPLE",
+     "why": "A signalling protocol spec, not an app."
+    },
+    {
+     "answer": "Message Session Relay Protocol",
+     "why": "A protocol spec, not a messaging app."
+    },
+    {
+     "answer": "OMA Instant Messaging and Presence Service",
+     "why": "A standards specification, not an app or service."
+    },
+    {
+     "answer": "OSCAR",
+     "why": "An internal AOL protocol, not an app."
+    },
+    {
+     "answer": "SILC",
+     "why": "A protocol, not an app."
+    },
+    {
+     "answer": "Matrix",
+     "why": "An open protocol/network, not an app I'd name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Slack",
+     "why": "A workplace collaboration platform, not a real-time chat protocol or classic IM."
+    },
+    {
+     "answer": "Microsoft Teams",
+     "why": "A collaboration suite, not a plain IM client or protocol."
+    },
+    {
+     "answer": "Kik",
+     "why": "A phone-number-era mobile app, not a classic IM or open protocol."
+    },
+    {
+     "answer": "Beeper",
+     "why": "An aggregator app, not a protocol or IM client in its own right."
+    },
+    {
+     "answer": "Tango",
+     "why": "A mobile video-call/social app, not a text chat protocol."
+    },
+    {
+     "answer": "Xfire",
+     "why": "A gamer-oriented social overlay rather than a general IM."
+    },
+    {
+     "answer": "Hike Messenger",
+     "why": "A mobile app tied to a regional market, not an open protocol or a classic client."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Beeper",
+     "why": "A modern aggregator, not a classic IM service or protocol."
+    },
+    {
+     "answer": "Kik",
+     "why": "A modern mobile app, not from the history of networking."
+    },
+    {
+     "answer": "Hike Messenger",
+     "why": "A modern mobile app, not a classic IM."
+    },
+    {
+     "answer": "Tango",
+     "why": "A modern mobile video/social app, not classic IM."
+    },
+    {
+     "answer": "Olvid",
+     "why": "A recent app, not part of IM history."
+    },
+    {
+     "answer": "Session",
+     "why": "A recent app, not part of IM history."
+    },
+    {
+     "answer": "Slack",
+     "why": "A workplace tool, not a classic IM."
+    },
+    {
+     "answer": "Microsoft Teams",
+     "why": "A modern collaboration suite, not a classic IM."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Message Session Relay Protocol",
+     "why": "A protocol spec, not a chat app people use."
+    },
+    {
+     "answer": "OMA Instant Messaging and Presence Service",
+     "why": "A telecom spec, not an app people use."
+    },
+    {
+     "answer": "SIMPLE",
+     "why": "A protocol, not an app."
+    },
+    {
+     "answer": "OSCAR",
+     "why": "A protocol under the hood, not an app I'd chat on."
+    },
+    {
+     "answer": "SILC",
+     "why": "A protocol, not an app."
+    },
+    {
+     "answer": "XMPP",
+     "why": "A protocol, not an app to chat with friends."
+    },
+    {
+     "answer": "IBM Sametime",
+     "why": "Enterprise software, not for talking to friends."
+    },
+    {
+     "answer": "Microsoft Lync",
+     "why": "Enterprise software, not for talking to friends."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

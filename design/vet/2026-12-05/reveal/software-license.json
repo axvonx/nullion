@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "CC BY-NC-SA",
+     "why": "Creative Commons is for content, not a code license; not what I'd see governing a repo."
+    },
+    {
+     "answer": "CC BY-SA",
+     "why": "Content license, not software."
+    },
+    {
+     "answer": "Creative Commons Attribution 3.0 Unported",
+     "why": "A content license, not software."
+    },
+    {
+     "answer": "CERN Open Hardware Licence",
+     "why": "Hardware license, not software."
+    },
+    {
+     "answer": "Solderpad Hardware License",
+     "why": "Hardware design license, not software."
+    },
+    {
+     "answer": "ODbL-1.0",
+     "why": "Database license, not a code license."
+    },
+    {
+     "answer": "Community Data License Agreement Permissive 2.0",
+     "why": "Data license, not software."
+    },
+    {
+     "answer": "IEC-Code-Components-EULA",
+     "why": "A EULA for standards code components, not an open-source repo license."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "CC BY-NC-SA",
+     "why": "Content license, not software."
+    },
+    {
+     "answer": "Creative Commons Attribution 2.5 Generic",
+     "why": "Content license, not software."
+    },
+    {
+     "answer": "DL-DE-BY-2.0",
+     "why": "German open data license, not software."
+    },
+    {
+     "answer": "OGL-UK",
+     "why": "Government data/information license, not software."
+    },
+    {
+     "answer": "Ubuntu Font Licence",
+     "why": "Font license, not software terms."
+    },
+    {
+     "answer": "Licence Art Libre",
+     "why": "Art license, not software."
+    },
+    {
+     "answer": "McPhee-slideshow",
+     "why": "Slideshow license, not software."
+    },
+    {
+     "answer": "Hippocratic License",
+     "why": "Ethical-use license, not a standard software licence."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Beerware",
+     "why": "Joke license, not a classic taught license."
+    },
+    {
+     "answer": "WTFNMFPL",
+     "why": "Joke license, not a serious named license."
+    },
+    {
+     "answer": "ODbL-1.0",
+     "why": "Database license, not software."
+    },
+    {
+     "answer": "DL-DE-ZERO-2.0",
+     "why": "Data license, not a software license."
+    },
+    {
+     "answer": "OGL-Canada-2.0",
+     "why": "Government information license, not software."
+    },
+    {
+     "answer": "NIST-PD",
+     "why": "A public domain notice, not a named license."
+    },
+    {
+     "answer": "any-OSI",
+     "why": "A placeholder meaning any OSI license, not a specific license."
+    },
+    {
+     "answer": "cve-tou",
+     "why": "Terms of use for CVE, not a software license."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Adobe-Glyph",
+     "why": "Glyph list notice, not something I'd call a software license."
+    },
+    {
+     "answer": "Soundex",
+     "why": "An algorithm name; why is it a license?"
+    },
+    {
+     "answer": "Glulxe",
+     "why": "An interactive fiction interpreter name, not a license."
+    },
+    {
+     "answer": "Clips",
+     "why": "Sounds like a media clip, not a license."
+    },
+    {
+     "answer": "Buddy",
+     "why": "Just a word, not a license."
+    },
+    {
+     "answer": "Fair",
+     "why": "A bare word, doesn't read as a license."
+    },
+    {
+     "answer": "Jam",
+     "why": "A common word, not a license."
+    },
+    {
+     "answer": "Multics",
+     "why": "An operating system, not a license."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

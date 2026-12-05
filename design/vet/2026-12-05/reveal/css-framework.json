@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Compass",
+     "why": "Sass library/mixins, not a CSS framework per se"
+    },
+    {
+     "answer": "Susy",
+     "why": "Sass grid toolkit, not a full CSS framework"
+    },
+    {
+     "answer": "Neat",
+     "why": "Sass grid library, not a CSS framework"
+    },
+    {
+     "answer": "Absurd",
+     "why": "JS library for generating CSS, not a framework"
+    },
+    {
+     "answer": "Backpack.css",
+     "why": "Obscure and more a small stylesheet than a framework"
+    },
+    {
+     "answer": "Carbon",
+     "why": "IBM design system; broader than a CSS framework"
+    },
+    {
+     "answer": "Spectrum CSS",
+     "why": "Adobe design system CSS, not a general framework"
+    },
+    {
+     "answer": "GOV.UK Frontend",
+     "why": "Government design system, not a general CSS framework"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "nes.css",
+     "why": "Retro NES-styled novelty, not a real framework to me"
+    },
+    {
+     "answer": "Phonon",
+     "why": "Mobile app UI framework with JS, not CSS framework"
+    },
+    {
+     "answer": "Photon",
+     "why": "Electron/Firefox UI kit, not a general web styling framework"
+    },
+    {
+     "answer": "Compass",
+     "why": "Sass tool, not a styling framework"
+    },
+    {
+     "answer": "Absurd",
+     "why": "JS CSS generator, not a framework"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Compass",
+     "why": "Sass mixin library, not a CSS framework"
+    },
+    {
+     "answer": "Susy",
+     "why": "Sass grid authoring tool, not a framework"
+    },
+    {
+     "answer": "Neat",
+     "why": "Sass grid library, not a framework"
+    },
+    {
+     "answer": "Absurd",
+     "why": "JS library that generates CSS, not built on CSS"
+    },
+    {
+     "answer": "Carbon",
+     "why": "Design system rather than a CSS framework"
+    },
+    {
+     "answer": "GOV.UK Frontend",
+     "why": "Design system for one government, not a generic framework"
+    },
+    {
+     "answer": "Spectrum CSS",
+     "why": "Design system components, not a general framework"
+    },
+    {
+     "answer": "Photon",
+     "why": "Desktop app UI toolkit, not web layout framework"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "nes.css",
+     "why": "Just a retro game-styled theme, why does it count?"
+    },
+    {
+     "answer": "Compass",
+     "why": "Sounds like a navigation or Sass tool, not a styling toolkit"
+    },
+    {
+     "answer": "Absurd",
+     "why": "Not a toolkit web designers use for styling"
+    },
+    {
+     "answer": "Phonon",
+     "why": "Mobile app framework, not a site styling toolkit"
+    },
+    {
+     "answer": "Photon",
+     "why": "Desktop app UI kit, not a site styling toolkit"
+    },
+    {
+     "answer": "Carbon",
+     "why": "IBM design system, not a typical site styling toolkit"
+    },
+    {
+     "answer": "Neat",
+     "why": "Sass grid library, not obviously a styling toolkit"
+    },
+    {
+     "answer": "Susy",
+     "why": "Sass grid tool, not a styling toolkit"
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

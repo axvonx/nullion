@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "PAC611",
+     "why": "Itanium package code, not a socket name I'd recognise as a motherboard socket."
+    },
+    {
+     "answer": "PAC418",
+     "why": "Itanium-era interface, not a desktop motherboard socket."
+    },
+    {
+     "answer": "LGA 7529",
+     "why": "Server-only Xeon socket, not a desktop Intel or AMD one."
+    },
+    {
+     "answer": "LGA 4710",
+     "why": "Server-only Xeon socket, not a desktop one."
+    },
+    {
+     "answer": "FT3",
+     "why": "Soldered embedded AMD package, not a socket on a motherboard."
+    },
+    {
+     "answer": "FP3",
+     "why": "Soldered mobile BGA package, not a motherboard socket."
+    },
+    {
+     "answer": "SP5",
+     "why": "Server-only EPYC socket, not a desktop one."
+    },
+    {
+     "answer": "G34",
+     "why": "Opteron server socket, not a desktop one."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "FT1",
+     "why": "BGA soldered package, not a true socket."
+    },
+    {
+     "answer": "FT3",
+     "why": "BGA soldered package, not a true socket."
+    },
+    {
+     "answer": "FP2",
+     "why": "BGA soldered package, not a true socket."
+    },
+    {
+     "answer": "FP3",
+     "why": "BGA soldered package, not a true socket."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "LGA 7529",
+     "why": "Modern server socket I never saw in textbooks."
+    },
+    {
+     "answer": "LGA 4710",
+     "why": "Modern server socket I never saw in textbooks."
+    },
+    {
+     "answer": "sWRX8",
+     "why": "Workstation Threadripper Pro socket, not a classic textbook name."
+    },
+    {
+     "answer": "sTR5",
+     "why": "Modern Threadripper socket, not a classic textbook name."
+    },
+    {
+     "answer": "FT3",
+     "why": "Embedded BGA package, not a socket."
+    },
+    {
+     "answer": "FP3",
+     "why": "Mobile BGA package, not a socket."
+    },
+    {
+     "answer": "PAC611",
+     "why": "Itanium package code, not a socket name."
+    },
+    {
+     "answer": "Socket rPGA988B",
+     "why": "Mobile socket variant, not a classic name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "LGA 4189",
+     "why": "Server Xeon socket, not something I'd buy for a gaming PC."
+    },
+    {
+     "answer": "LGA 4710",
+     "why": "Server Xeon socket, not a consumer one."
+    },
+    {
+     "answer": "LGA 7529",
+     "why": "Server Xeon socket, not a consumer one."
+    },
+    {
+     "answer": "LGA 3647",
+     "why": "Server Xeon socket, not a consumer one."
+    },
+    {
+     "answer": "SP5",
+     "why": "EPYC server socket, not a consumer one."
+    },
+    {
+     "answer": "SP3",
+     "why": "EPYC server socket, not a consumer one."
+    },
+    {
+     "answer": "PAC611",
+     "why": "Itanium server interface, not a consumer socket."
+    },
+    {
+     "answer": "G34",
+     "why": "Opteron server socket, not a consumer one."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

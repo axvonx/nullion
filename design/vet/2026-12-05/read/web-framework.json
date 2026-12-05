@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a web framework",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it means a software framework for building web apps or sites, either backend or frontend, and they would start with the most popular ones in their own stack.",
+   "answers": [
+    "React",
+    "Django",
+    "Express",
+    "Rails",
+    "Angular",
+    "Laravel"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as a software library or framework for building web servers or web apps, and they lean toward lightweight backend frameworks, since that is closest to their own work.",
+   "answers": [
+    "Flask",
+    "Django",
+    "Express",
+    "Spring",
+    "Actix",
+    "Gin"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They take it as a standard server-side or full-stack web application framework taught in courses, and they would type the well-known ones from class and textbooks.",
+   "answers": [
+    "Django",
+    "Flask",
+    "Spring",
+    "Rails",
+    "Express",
+    "React"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They have a vague idea that it means a tool for building websites and would name the well-known brands they have seen mentioned, including some that are really CMSs or libraries.",
+   "answers": [
+    "React",
+    "WordPress",
+    "Django",
+    "Node",
+    "Bootstrap",
+    "Angular"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Frontend or JavaScript frameworks only (React, Vue, Angular, Svelte)",
+  "Backend or server-side frameworks only (Django, Rails, Express, Spring)",
+  "Includes CSS frameworks (Bootstrap, Tailwind)",
+  "Includes CMS platforms (WordPress, Drupal, Joomla) as ways to build websites",
+  "Includes JavaScript runtimes and libraries (Node.js, jQuery) as loosely 'web frameworks'",
+  "Includes meta-frameworks (Next.js, Nuxt, SvelteKit, Remix)",
+  "Includes web browser engines or web platform technologies (WebKit, Blink, WebAssembly)",
+  "Includes web testing frameworks (Selenium, Cypress, Playwright)",
+  "Includes mobile or hybrid web-tech frameworks (Ionic, Cordova, Flutter Web)"
+ ]
+}

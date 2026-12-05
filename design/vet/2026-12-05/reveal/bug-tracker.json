@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Bugs Everywhere",
+     "why": "A niche distributed CLI tool, not a product teams use."
+    },
+    {
+     "answer": "ditz",
+     "why": "A hobby command-line tracker, not a team ticketing product."
+    },
+    {
+     "answer": "TicGit",
+     "why": "An experimental git-based tool, not a real team product."
+    },
+    {
+     "answer": "git-bug",
+     "why": "A small distributed CLI tool rather than a mainstream issue tracking product."
+    },
+    {
+     "answer": "Sun Bug Database",
+     "why": "An internal legacy vendor database, not a tool teams pick."
+    },
+    {
+     "answer": "Savannah",
+     "why": "A hosting forge for GNU projects, not an issue tracking product itself."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Linear",
+     "why": "A modern SaaS project tool, not a long-standing open-source defect tracker."
+    },
+    {
+     "answer": "Shortcut",
+     "why": "A SaaS project management tool, not a defect tracker for kernel or distro work."
+    },
+    {
+     "answer": "Pivotal Tracker",
+     "why": "An agile story tracker, not a defect tracker."
+    },
+    {
+     "answer": "BugHerd",
+     "why": "A website feedback tool for web clients, not a kernel or firmware tracker."
+    },
+    {
+     "answer": "Azure Boards",
+     "why": "A corporate work-item board, not an open-source defect tracker."
+    },
+    {
+     "answer": "Zoho BugTracker",
+     "why": "A commercial SaaS tool, not an open-source or long-standing project tracker."
+    },
+    {
+     "answer": "Lighthouse",
+     "why": "A small hosted SaaS ticket tool, not a systems defect tracker."
+    },
+    {
+     "answer": "Rally",
+     "why": "An agile planning product, not a defect tracker."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Linear",
+     "why": "A modern startup product, not something covered in courses."
+    },
+    {
+     "answer": "Shortcut",
+     "why": "A project management tool rather than a bug tracking system."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "GNATS",
+     "why": "An old Unix defect tool, not a site where users report bugs."
+    },
+    {
+     "answer": "Remedy",
+     "why": "An enterprise IT service desk tool, not a bug reporting site."
+    },
+    {
+     "answer": "Polarion",
+     "why": "Heavyweight enterprise ALM software, not a bug reporting place."
+    },
+    {
+     "answer": "codebeamer",
+     "why": "Enterprise ALM software, not a bug reporting place."
+    },
+    {
+     "answer": "Rational Team Concert",
+     "why": "A corporate development suite, not a bug reporting site."
+    },
+    {
+     "answer": "IBM ClearQuest",
+     "why": "Enterprise change management software, not a reporting site."
+    },
+    {
+     "answer": "Hansoft",
+     "why": "A project planning tool for managers, not a reporting site."
+    },
+    {
+     "answer": "VersionOne",
+     "why": "An agile planning product for enterprises, not a bug reporting site."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

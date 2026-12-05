@@ -1,0 +1,65 @@
+{
+ "prompt": "Name an IDE",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a code editor/IDE for software development, likely a popular modern one like VS Code or JetBrains products, widening to include editors people loosely call IDEs.",
+   "answers": [
+    "vscode",
+    "intellij",
+    "pycharm",
+    "webstorm",
+    "visual studio",
+    "cursor"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a development environment, especially vendor toolchain IDEs for microcontrollers and FPGAs as well as general ones, and they would widen to include things like Eclipse and Keil.",
+   "answers": [
+    "eclipse",
+    "keil",
+    "vscode",
+    "stm32cubeide",
+    "visual studio",
+    "arduino ide"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an Integrated Development Environment in the classic textbook sense, a tool bundling editor, compiler and debugger, so they lean on well-known teaching and classic IDEs.",
+   "answers": [
+    "eclipse",
+    "visual studio",
+    "netbeans",
+    "intellij",
+    "bluej",
+    "code::blocks"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a program where people write code, narrowed to the few names they have heard of from modding, Minecraft, Arduino or game making, and they are not sure what strictly counts as an IDE.",
+   "answers": [
+    "visual studio",
+    "vscode",
+    "unity",
+    "arduino ide",
+    "notepad++",
+    "pycharm"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Include text editors that are loosely treated as IDEs (Vim, Emacs, Sublime Text, Notepad++, Atom)",
+  "Include AI-assisted coding environments (Cursor, Windsurf, GitHub Copilot, Claude Code)",
+  "Include game engine editors as development environments (Unity, Unreal Editor, Godot)",
+  "Include educational or beginner IDEs (Scratch, Thonny, BlueJ, IDLE, Processing)",
+  "Include online or cloud IDEs (Replit, CodeSandbox, GitHub Codespaces, Gitpod)",
+  "Include language- or platform-specific IDEs (Xcode, Android Studio, RStudio, Delphi, Lazarus, MATLAB)",
+  "Include hardware or vendor IDEs (Arduino IDE, Keil, MPLAB X, Code Composer Studio, Vivado, Quartus)",
+  "Include database or data-science tools called IDEs (Jupyter, Spyder, DataGrip, SSMS)",
+  "Read IDE as the hardware interface Integrated Drive Electronics (PATA, ATA) rather than software"
+ ]
+}

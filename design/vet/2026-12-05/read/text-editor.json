@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a text editor",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any program for editing code or plain text, mostly the popular code editors and IDE-like tools they use daily, though they'd also count classic terminal editors.",
+   "answers": [
+    "VS Code",
+    "Vim",
+    "Sublime Text",
+    "Notepad++",
+    "Atom",
+    "Nano"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a text editor in the Unix tradition, meaning terminal editors first, with GUI editors as an afterthought.",
+   "answers": [
+    "vim",
+    "emacs",
+    "nano",
+    "vi",
+    "ed",
+    "sed"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a program for creating and modifying plain text files, including the historic Unix editors they met in coursework.",
+   "answers": [
+    "vim",
+    "emacs",
+    "nano",
+    "notepad",
+    "vi",
+    "ed"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a simple app for opening and writing plain text files, which they'd widen to include anything that edits text such as Notepad or modding tools.",
+   "answers": [
+    "notepad",
+    "notepad++",
+    "vscode",
+    "word",
+    "sublime",
+    "textedit"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: any word processor or document editor that edits text (Microsoft Word, Google Docs, Pages, LibreOffice Writer).",
+  "Narrower: only plain-text editors, excluding IDEs and word processors (so no Word, IntelliJ, or Visual Studio).",
+  "Narrower: only terminal/command-line editors (vim, nano, emacs, ed).",
+  "Narrower: only code editors for programming (VS Code, Sublime Text, Atom).",
+  "Wider: any IDE that includes text editing (IntelliJ IDEA, PyCharm, Eclipse, Visual Studio, Xcode).",
+  "Wider: any program with a text input field, including note apps (Notion, Obsidian, OneNote) and markdown editors (Typora).",
+  "Stream editors and line editors like sed and ed counted as text editors.",
+  "Platform-bundled editors only (Notepad, TextEdit, gedit, Kate)."
+ ]
+}

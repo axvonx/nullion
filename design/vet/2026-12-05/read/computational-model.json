@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a computational model",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Probably asking for a theoretical model of computation or maybe an architecture/programming paradigm; they widen it to include things like client-server or MapReduce but mostly default to the famous Turing-style answers.",
+   "answers": [
+    "turing machine",
+    "finite state machine",
+    "lambda calculus",
+    "von neumann architecture",
+    "mapreduce",
+    "state machine"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asking for a model of how computation is organized or executed, so they widen to hardware and architecture models as well as theory, favoring state machines and architectures.",
+   "answers": [
+    "finite state machine",
+    "turing machine",
+    "von neumann architecture",
+    "harvard architecture",
+    "dataflow",
+    "pram"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asking for a formal model of computation from theory of computation courses, narrowing to automata, machines and calculi.",
+   "answers": [
+    "turing machine",
+    "finite automaton",
+    "pushdown automaton",
+    "lambda calculus",
+    "register machine",
+    "cellular automaton"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure but takes it as a famous abstract machine or a way computers work, narrowing to what they have heard of; may also think of AI models or game-of-life style things.",
+   "answers": [
+    "turing machine",
+    "conway's game of life",
+    "von neumann",
+    "quantum computer",
+    "neural network",
+    "binary"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Machine learning or AI model (e.g. neural network, transformer, LLM) as a 'computational model' in the statistical/predictive sense",
+  "Scientific or simulation model (e.g. climate model, finite element model, agent-based model) as a computational model in science",
+  "Computer architecture model (von Neumann, Harvard, pipeline)",
+  "Programming or execution paradigm/model (actor model, dataflow, event-driven, MapReduce, fork-join)",
+  "Parallel or distributed computing model (PRAM, BSP, LogP, CSP)",
+  "Quantum computing model (quantum circuit, adiabatic, measurement-based)",
+  "Cost or complexity analysis model (RAM model, word RAM, decision tree, external memory model)",
+  "Cognitive or neuroscience computational model (e.g. connectionist models, Hodgkin-Huxley)"
+ ]
+}

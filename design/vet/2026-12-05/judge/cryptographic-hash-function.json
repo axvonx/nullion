@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "bcrypt",
+   "verdict": "scope-out",
+   "why": "Password hashing is a sensible reading of 'hash function' for web devs and hobbyists, but scope excludes it; bcrypt is not a general-purpose cryptographic hash (it is a password hashing scheme), so rejection is defensible but players may feel cheated."
+  },
+  {
+   "guess": "argon2",
+   "verdict": "scope-out",
+   "why": "Password hashing/KDF; a developer reads it as a security hash, but the scope excludes it and it is not a fixed-output collision-resistant hash in the spec's sense."
+  },
+  {
+   "guess": "CRC32",
+   "verdict": "fair",
+   "why": "A checksum, explicitly non-cryptographic; the prompt says 'cryptographic', so rejection is correct."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes password hashes like bcrypt and argon2 as security hashes, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Standard SHA/MD/BLAKE primitives; all typed guesses were in the bank."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads 'cryptographic' as currently meeting the formal properties, so would object to broken functions MD2, MD4, MD5, SHA-0, SHA-1, N-Hash, and likely other broken designs like Snefru, HAVAL, Panama, MDC-2, FORK-256."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes password hashes (bcrypt) and checksums (CRC32) as hash-flavoured things."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "MD5",
+   "objection": "CS student: collision resistance is broken, so it doesn't meet the formal cryptographic definition."
+  },
+  {
+   "answer": "SHA-1",
+   "objection": "CS student: practical collisions exist, so it is no longer collision resistant."
+  },
+  {
+   "answer": "MD2",
+   "objection": "CS student: broken under preimage and collision attacks."
+  },
+  {
+   "answer": "SHA-0",
+   "objection": "CS student: withdrawn and broken, fails collision resistance."
+  },
+  {
+   "answer": "N-Hash",
+   "objection": "CS student: broken, doesn't meet the cryptographic properties."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players commonly read 'hash function' to include password hashes like bcrypt and argon2, which the scope rules out, and textbook readers expect only unbroken functions while the bank includes broken ones like MD5 and SHA-1.",
+ "reword": "Name a cryptographic hash function (broken ones count, not password hashes)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named designs with specs, but must be assembled from Wikipedia categories, competition entries, national standards and kernel/OpenSSL listings rather than one authoritative registry.",
+ "structure": "fine"
+}

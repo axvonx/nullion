@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "license key",
+   "verdict": "scope-out",
+   "why": "A software-licensing reading sensibly includes it, but the scope excludes individual keys and serial numbers because they are not a named scheme."
+  },
+  {
+   "guess": "TPM",
+   "verdict": "fair",
+   "why": "A general trusted-computing and attestation chip, not a named copy-protection scheme. Secure boot and disk encryption are out."
+  },
+  {
+   "guess": "DRM",
+   "verdict": "fair",
+   "why": "It repeats the category name instead of naming a scheme."
+  },
+  {
+   "guess": "Steam",
+   "verdict": "scope-out",
+   "why": "Gamers sensibly count Steam's DRM, but the scope accepts the named scheme (Steam CEG), not the storefront or platform."
+  },
+  {
+   "guess": "Origin",
+   "verdict": "fair",
+   "why": "EA's storefront and launcher is a platform, not a named protection scheme, and it has no scheme name of its own the way Steam CEG does."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as media, app and licence-key DRM. They would object to Lenslok, 10NES, code wheel, Video Encoded Invisible Light, Analog Protection System, Serial Copy Management System and Digimarc as not app or streaming DRM."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans toward low-level hardware and media mechanisms. They would object to Adobe Digital Editions, Windows Genuine Advantage, Office Genuine Advantage, Microsoft Product Activation, Coral Consortium, Project DReaM, Readium LCP and Kindle DRM as software or policy rather than hardware protection."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as canonical, mostly media-focused DRM. They would object to Lenslok, code wheel, Steam CEG, Windows Genuine Advantage, Themida, VMProtect, region lock and Extended Copy Protection as not textbook media DRM."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as PC game and disc copy protection. They would object to HDCP, CSS, FairPlay, Widevine, Conax, VideoGuard, Nagravision and Kindle DRM as not game protection, and these include the top-tier answers."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Content Scramble System",
+   "objection": "Gamer: DVD video encryption is not game copy protection."
+  },
+  {
+   "answer": "Widevine",
+   "objection": "Gamer: browser streaming DRM is not a game protection."
+  },
+  {
+   "answer": "Nagravision",
+   "objection": "Gamer: pay-TV conditional access is not a game protection."
+  },
+  {
+   "answer": "Kindle DRM",
+   "objection": "Gamer: e-book DRM is not a game protection."
+  },
+  {
+   "answer": "Windows Genuine Advantage",
+   "objection": "CS student or systems engineer: an OS validation program, not a media or low-level DRM scheme."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt spans games, media, e-books, broadcast and software licensing, so readers narrow it to one field, and the gamer reading finds the head answers (CSS, HDCP, FairPlay, Widevine) off-topic.",
+ "reword": "Name a DRM or copy-protection scheme (for games, media, books or software)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from Wikipedia categories and many standards and vendors; there is no single registry.",
+ "structure": "fine"
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Cell Broadband Engine",
+     "why": "A PlayStation 3 / IBM CPU, not a phone or laptop chip I build apps for."
+    },
+    {
+     "answer": "UltraSPARC T1",
+     "why": "A server CPU, not a phone or laptop SoC."
+    },
+    {
+     "answer": "Zynq-7000",
+     "why": "An FPGA SoC, nothing like the device chips I target."
+    },
+    {
+     "answer": "STM32",
+     "why": "A microcontroller family, not a phone or laptop processor."
+    },
+    {
+     "answer": "Cypress PSoC",
+     "why": "A microcontroller-class part, not something I'd build apps for."
+    },
+    {
+     "answer": "OpenTitan",
+     "why": "A root-of-trust security chip project, not a device SoC."
+    },
+    {
+     "answer": "Caravel",
+     "why": "An open-source chip test harness, not a known SoC."
+    },
+    {
+     "answer": "AMD APU",
+     "why": "A generic product category rather than a specific chip."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Cell Broadband Engine",
+     "why": "A multi-core processor with PPE and SPEs, not a classic SoC."
+    },
+    {
+     "answer": "UltraSPARC T1",
+     "why": "A server CPU with limited integration; not really an SoC."
+    },
+    {
+     "answer": "Hailo-8",
+     "why": "An AI accelerator, not a full SoC."
+    },
+    {
+     "answer": "Google Edge TPU",
+     "why": "An ML accelerator ASIC, not an SoC."
+    },
+    {
+     "answer": "Apple silicon",
+     "why": "A marketing umbrella, not a specific SoC product or family."
+    },
+    {
+     "answer": "Steam Deck Aerith",
+     "why": "A codename for a product's custom APU, not a chip family name I'd recognise."
+    },
+    {
+     "answer": "Xbox One Durango",
+     "why": "A console platform codename rather than a chip name."
+    },
+    {
+     "answer": "Apple A20 Pro",
+     "why": "Unreleased or speculative; not a real shipping part."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Cell Broadband Engine",
+     "why": "A heterogeneous multicore CPU, not the textbook ARM-based SoC."
+    },
+    {
+     "answer": "UltraSPARC T1",
+     "why": "A SPARC server multicore processor, not a textbook SoC."
+    },
+    {
+     "answer": "Hailo-8",
+     "why": "An accelerator chip rather than an integrated computer on a die."
+    },
+    {
+     "answer": "Google Edge TPU",
+     "why": "An accelerator ASIC, not CPU plus memory plus peripherals."
+    },
+    {
+     "answer": "Zynq-7000",
+     "why": "Mostly an FPGA fabric device, not a typical ARM SoC example."
+    },
+    {
+     "answer": "Apple silicon",
+     "why": "A branding term, not a specific design."
+    },
+    {
+     "answer": "OpenTitan",
+     "why": "A secure element design, not a general SoC."
+    },
+    {
+     "answer": "Fujitsu A64FX",
+     "why": "A supercomputer CPU, not an integrated SoC example."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Hailo-8",
+     "why": "An AI accelerator, not a whole computer in one package."
+    },
+    {
+     "answer": "Google Edge TPU",
+     "why": "An accelerator add-on, not a whole computer."
+    },
+    {
+     "answer": "Cypress PSoC",
+     "why": "A tiny microcontroller, not a whole computer like in a console or phone."
+    },
+    {
+     "answer": "Nordic nRF5340",
+     "why": "A Bluetooth microcontroller, not a computer like in handhelds."
+    },
+    {
+     "answer": "Qualcomm QCC5100",
+     "why": "A Bluetooth audio chip, not a whole computer."
+    },
+    {
+     "answer": "Caravel",
+     "why": "A chip test harness, not a product I'd recognise."
+    },
+    {
+     "answer": "UltraSPARC T1",
+     "why": "A server CPU, not a whole computer in one package."
+    },
+    {
+     "answer": "Fujitsu A64FX",
+     "why": "A supercomputer CPU, not a consumer SoC."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

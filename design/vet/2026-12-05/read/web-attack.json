@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a web attack",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a named vulnerability or exploit class that targets web applications, like the OWASP Top 10 items; they treat 'web attack' as application-layer attacks on websites.",
+   "answers": [
+    "XSS",
+    "SQL injection",
+    "CSRF",
+    "SSRF",
+    "DDoS",
+    "clickjacking"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an attack carried out over the internet or against web-facing services; they widen it to network-level attacks like flooding and spoofing, not just app-layer bugs.",
+   "answers": [
+    "DDoS",
+    "SQL injection",
+    "man in the middle",
+    "XSS",
+    "DNS spoofing",
+    "buffer overflow"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic attack category against web applications and web protocols, as in a security textbook chapter on web security or the OWASP list.",
+   "answers": [
+    "SQL injection",
+    "cross-site scripting",
+    "CSRF",
+    "session hijacking",
+    "man-in-the-middle",
+    "DoS"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a hack or cyberattack that happens online or on websites; they widen it to general internet attacks including phishing and DDoS, not strictly web-app bugs.",
+   "answers": [
+    "DDoS",
+    "phishing",
+    "SQL injection",
+    "XSS",
+    "man in the middle",
+    "brute force"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Web as in the World Wide Web or internet generally: any online attack such as phishing, malware, ransomware, DDoS",
+  "Attack on the HTTP protocol or web server specifically, e.g. slowloris, HTTP request smuggling, HTTP flood",
+  "Attack on a browser or client side, e.g. drive-by download, malicious extension, XSS",
+  "Specific named real-world incidents or malware (e.g. Mirai, WannaCry, Heartbleed)",
+  "Web as in a spider web: a physical or game-related 'web attack' such as a Spider-Man or game move (non-computing)",
+  "Attack tools or techniques rather than vulnerability classes, e.g. credential stuffing, brute force, web scraping, fuzzing"
+ ]
+}

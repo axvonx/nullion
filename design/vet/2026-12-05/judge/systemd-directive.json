@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Holds it to keys in a .service file for running an app, excluding socket, timer, path and mount keys."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as every unit-file key across all unit types, which is the scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds it to the core [Unit], [Service] and [Install] keys, excluding [Socket], [Timer], [Path] and [Mount] keys."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds it to the few options copied into game-server or Pi service files, excluding other unit types and exotic keys."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Accept",
+   "objection": "Web developer, CS student and gamer all say it is a [Socket] key, not a [Service] or core-section key."
+  },
+  {
+   "answer": "OnBootSec",
+   "objection": "Web developer and CS student say it is a [Timer] key, outside service files and the core sections."
+  },
+  {
+   "answer": "PathChanged",
+   "objection": "Web developer and CS student say it is a [Path] unit key, not a service or core-section key."
+  },
+  {
+   "answer": "Service",
+   "objection": "CS student takes it for a section name or a socket key rather than a [Service] directive."
+  },
+  {
+   "answer": "RequiresOverridable",
+   "objection": "Systems engineer says it is a removed legacy key, so it may not count as a currently documented directive."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Three of four player types read 'systemd unit directive' as service-file or core-section keys, so socket, timer, path and mount keys in the bank feel out of place at the reveal.",
+ "reword": "Name a systemd unit-file setting (any unit type: service, socket, timer, mount...)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The systemd.* man pages define the full set of unit-file keys.",
+ "structure": "fine"
+}

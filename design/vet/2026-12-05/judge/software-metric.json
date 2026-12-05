@@ -1,0 +1,115 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "latency",
+   "verdict": "bank-gap",
+   "why": "Latency is a named performance metric in scope (latency percentiles, p99); bank only has p99 latency, so the plain word is turned away though it is a sensible, in-scope answer."
+  },
+  {
+   "guess": "technical debt",
+   "verdict": "fair",
+   "why": "A concept rather than a measure; the measure is technical debt ratio, which is in the bank."
+  },
+  {
+   "guess": "memory usage",
+   "verdict": "bank-gap",
+   "why": "A quantitative runtime measure of software; plausibly in scope under performance, though not a classic named metric, so borderline. Missing from the bank."
+  },
+  {
+   "guess": "cpu utilization",
+   "verdict": "bank-gap",
+   "why": "A standard named performance measure in scope under performance; bank lacks it."
+  },
+  {
+   "guess": "halstead complexity",
+   "verdict": "bank-gap",
+   "why": "Bank has 'Halstead complexity measures' and Halstead volume/difficulty/effort; this is a near-identical name the matcher failed to catch."
+  },
+  {
+   "guess": "coupling",
+   "verdict": "fair",
+   "why": "A general property, not a specific metric; the named measures (CBO, efferent coupling) are in the bank."
+  },
+  {
+   "guess": "cohesion",
+   "verdict": "fair",
+   "why": "A general property, not a specific metric; LCOM and relational cohesion are the named measures."
+  },
+  {
+   "guess": "fps",
+   "verdict": "scope-out",
+   "why": "Frames per second is a software performance measure under a sensible reading, but the scope's performance sub-kind centres on latency and throughput; a gamer will feel cheated. Borderline bank-gap."
+  },
+  {
+   "guess": "ping",
+   "verdict": "scope-out",
+   "why": "A network latency measure; not a software artefact metric in the scope, though a sensible reading of the prompt for a layperson."
+  },
+  {
+   "guess": "frame time",
+   "verdict": "scope-out",
+   "why": "A rendering performance measure; sensible for a gamer but not a software engineering metric named in the scope."
+  },
+  {
+   "guess": "benchmark score",
+   "verdict": "fair",
+   "why": "Generic term for a result, not a specific named metric."
+  },
+  {
+   "guess": "cpu usage",
+   "verdict": "bank-gap",
+   "why": "Same as CPU utilization: an in-scope runtime performance measure missing from the bank."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Engineering metrics across quality, performance and delivery fit the scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits to runtime behaviour and code; would object to story points, burndown, velocity, deployment frequency, lead time, DORA metrics, use case points."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits to formal textbook metrics; would object to p99 latency, requests per second, Apdex, error rate, availability, deployment frequency, burndown."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits to runtime performance numbers like FPS and ping; would object to cyclomatic complexity, lines of code, function points, story points, Halstead volume, Maintainability Index, LCOM."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Weissman score",
+   "objection": "Fictional metric from the TV show Silicon Valley; every reader objects that it is not a real software metric."
+  },
+  {
+   "answer": "story points",
+   "objection": "Systems reader: an agile planning estimate, not a measure of the system's runtime or code."
+  },
+  {
+   "answer": "burndown",
+   "objection": "Systems and CS-student readers: a sprint chart rather than a formal metric or runtime measure."
+  },
+  {
+   "answer": "deployment frequency",
+   "objection": "Systems and CS-student readers: a DevOps delivery practice metric, not a code or runtime measure."
+  },
+  {
+   "answer": "cyclomatic complexity",
+   "objection": "Gamer reader: a code analysis measure, not a number about how well software runs."
+  }
+ ],
+ "clarity": 2,
+ "issue": "\"Software metric\" is read as runtime performance by lay and systems players but the scope is mostly code, quality and process measures, so latency, CPU, FPS guesses are turned away and the reveal bothers them (and Weissman score is fictional).",
+ "reword": "Name a software engineering metric (code, quality or process measure)",
+ "sourcing": "curated",
+ "sourcing_why": "Real named metrics are scattered across Wikipedia's category, textbooks and tool docs; no single authoritative registry defines the full set.",
+ "structure": "Fuzzy boundary between code metrics, process metrics and runtime performance measures; the bank also has a fictional entry (Weissman score)."
+}

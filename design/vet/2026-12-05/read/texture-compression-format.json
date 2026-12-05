@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a texture compression format",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "GPU texture formats used in games and 3D/WebGL, possibly widening to image formats generally, but mostly thinking of the ones they have seen in glTF/WebGL tooling.",
+   "answers": [
+    "ASTC",
+    "ETC2",
+    "S3TC",
+    "DXT5",
+    "Basis Universal",
+    "KTX2"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Block-based lossy GPU texture compression schemes implemented in hardware, such as those in desktop and mobile GPUs.",
+   "answers": [
+    "S3TC",
+    "BC7",
+    "ASTC",
+    "ETC2",
+    "PVRTC",
+    "BC1"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Algorithms for compressing texture images in graphics, likely the classic S3TC/DXT family, and possibly widening to general image compression like JPEG.",
+   "answers": [
+    "S3TC",
+    "DXT1",
+    "ETC1",
+    "PVRTC",
+    "BC7",
+    "ASTC"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "The file or compression formats seen in game settings and modding tools for textures, such as DDS, and not sure whether that counts as a compression format.",
+   "answers": [
+    "DDS",
+    "DXT5",
+    "DXT1",
+    "BC7",
+    "ASTC",
+    "PNG"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Container or file formats for textures (DDS, KTX, KTX2, PVR) rather than the compression codecs themselves",
+  "Any image compression format used for textures, including PNG, JPEG, WebP, TGA",
+  "Supercompressed or transcodable texture formats (Basis Universal, Crunch, UASTC)",
+  "Specific named variants (BC1-BC7, DXT1-5, ETC1/ETC2, EAC) versus family names (S3TC, BCn)",
+  "Vendor- or platform-specific formats (PVRTC on PowerVR/iOS, ATC on Adreno, 3Dc/ATI1/ATI2 on ATI)",
+  "Mesh or video compression readings if 'texture' is understood loosely",
+  "Formats specific to a graphics API (Direct3D BCn, OpenGL, Vulkan, Metal)"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "systemd",
+   "verdict": "fair",
+   "why": "User-space init/daemon (PID 1), not a kernel thread; the scope excludes it and it is outside the kernel-thread reading."
+  },
+  {
+   "guess": "init",
+   "verdict": "fair",
+   "why": "User-space PID 1 process, not a kernel thread; a wrong answer for this prompt."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Thinks of kernel threads seen in top/htop but loosely mixes in generic processes like systemd and init, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as kthreads under kthreadd; per-CPU variants like kswapd0 are accepted by the matcher as the family."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the textbook sense of reclaim, flushing and scheduling threads, so workqueue-name and filesystem-specific entries like events and aio would fall outside it."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Widens to well-known Linux processes and daemons seen in a task manager (systemd, init), which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "events",
+   "objection": "CS student and web developer: a generic workqueue name, not a recognizable thread with a textbook purpose or one seen in top."
+  },
+  {
+   "answer": "aio",
+   "objection": "CS student and web developer: a workqueue name for async I/O, not a thread recalled from textbooks or seen in htop."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Casual players widen to user-space processes like systemd and init, but those guesses are fairly rejected and the reveal only mildly bothers two readers over workqueue-style names (events, aio).",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Kernel thread names are real and documented, but they must be gathered from many subsystems across the source, docs and ps listings rather than one registry.",
+ "structure": "fine"
+}

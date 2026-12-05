@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a build tool",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Software build tools and bundlers that compile or package code, with a JavaScript/frontend lean but widening to Java and general-purpose ones.",
+   "answers": [
+    "webpack",
+    "vite",
+    "gradle",
+    "maven",
+    "npm",
+    "make"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Software build systems that compile and link C/C++ projects, such as make and CMake, widening to other languages' build tools.",
+   "answers": [
+    "make",
+    "cmake",
+    "gcc",
+    "ninja",
+    "bazel",
+    "meson"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Classic software build automation tools that compile source code and manage dependencies, starting with the canonical Unix and Java examples.",
+   "answers": [
+    "make",
+    "maven",
+    "gradle",
+    "ant",
+    "cmake",
+    "bazel"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Software tools that compile or assemble programs, though they may be unsure and also think of game or PC build helpers; they fall back on names they have seen on GitHub.",
+   "answers": [
+    "make",
+    "cmake",
+    "visual studio",
+    "gradle",
+    "npm",
+    "docker"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Construction or physical-building tools such as hammer, drill or saw",
+  "Game build-crafting tools or planners (character builds, Minecraft building tools) rather than software",
+  "PC-building tools such as PCPartPicker or a screwdriver, for assembling computer hardware",
+  "CI/CD and automation systems such as Jenkins, GitHub Actions or Travis CI",
+  "Compilers and toolchains such as gcc, clang or javac, treated as the build tool itself",
+  "Package managers and dependency tools such as npm, pip, cargo or yarn",
+  "IDEs such as Visual Studio, IntelliJ or Xcode that include build functionality",
+  "Hardware design and FPGA build tools such as Vivado, Quartus or Yosys",
+  "Language-specific build tools such as cargo, go build, MSBuild, sbt or Rake",
+  "Containerization and image build tools such as Docker, Buildah or Kaniko"
+ ]
+}

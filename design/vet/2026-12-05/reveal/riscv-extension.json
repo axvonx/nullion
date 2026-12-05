@@ -1,0 +1,76 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "I",
+     "why": "That's the base integer ISA, not an add-on extension."
+    },
+    {
+     "answer": "Zkr",
+     "why": "An entropy source interface, not a feature I'd call an extension in the letter-named sense."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "G",
+     "why": "It's shorthand for IMAFD plus Zicsr/Zifencei, a bundle rather than a single module."
+    },
+    {
+     "answer": "I",
+     "why": "I'm unsure whether it counts: it's the base ISA, not an extension."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "G",
+     "why": "It's a bundle of other extensions, not a feature."
+    },
+    {
+     "answer": "Zkr",
+     "why": "An entropy source interface, not an add-on feature like the ones I know from CPU news."
+    },
+    {
+     "answer": "Zkt",
+     "why": "A data-independent timing constraint, not an add-on feature."
+    },
+    {
+     "answer": "Zmmul",
+     "why": "A subset of M that only multiplies; it doesn't feel like a separate feature."
+    },
+    {
+     "answer": "Zicsr",
+     "why": "Control-register instructions are core plumbing, not an optional add-on feature."
+    },
+    {
+     "answer": "Zifencei",
+     "why": "Instruction-fetch fence is core plumbing, not an optional add-on feature."
+    },
+    {
+     "answer": "Zk",
+     "why": "A bundle of crypto extensions, not a single feature."
+    },
+    {
+     "answer": "Zkn",
+     "why": "A bundle of NIST crypto extensions, not a single feature."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

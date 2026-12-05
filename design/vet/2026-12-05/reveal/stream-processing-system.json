@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Boyer–Moore majority vote algorithm",
+     "why": "That's an algorithm, not a platform or tool you'd run in a pipeline."
+    },
+    {
+     "answer": "Lossy Count Algorithm",
+     "why": "An algorithm, not a streaming system."
+    },
+    {
+     "answer": "Misra–Gries heavy hitters algorithm",
+     "why": "An algorithm, not a system."
+    },
+    {
+     "answer": "asynchronous barrier snapshotting",
+     "why": "A checkpointing technique, not a system."
+    },
+    {
+     "answer": "watermarks",
+     "why": "A concept inside stream processors, not a system."
+    },
+    {
+     "answer": "punctuations",
+     "why": "A theoretical concept, not a system."
+    },
+    {
+     "answer": "Lambda architecture",
+     "why": "An architecture pattern, not a specific system."
+    },
+    {
+     "answer": "Kappa architecture",
+     "why": "An architecture pattern, not a system."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Boyer–Moore majority vote algorithm",
+     "why": "A single algorithm, not a processing system."
+    },
+    {
+     "answer": "Lossy Count Algorithm",
+     "why": "An algorithm, not a system."
+    },
+    {
+     "answer": "Misra–Gries heavy hitters algorithm",
+     "why": "An algorithm, not a system."
+    },
+    {
+     "answer": "watermarks",
+     "why": "A concept, not a system."
+    },
+    {
+     "answer": "punctuations",
+     "why": "A concept, not a system."
+    },
+    {
+     "answer": "Lambda architecture",
+     "why": "A design pattern, not a system."
+    },
+    {
+     "answer": "Kappa architecture",
+     "why": "A design pattern, not a system."
+    },
+    {
+     "answer": "the Dataflow model",
+     "why": "A programming model, not an implemented system."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Boyer–Moore majority vote algorithm",
+     "why": "A streaming algorithm, not a processing system."
+    },
+    {
+     "answer": "Lossy Count Algorithm",
+     "why": "A synopsis algorithm, not a system."
+    },
+    {
+     "answer": "Misra–Gries heavy hitters algorithm",
+     "why": "An algorithm, not a system."
+    },
+    {
+     "answer": "Drools Fusion",
+     "why": "A rules engine module for CEP, not a distributed unbounded-stream dataflow engine."
+    },
+    {
+     "answer": "Project Reactor",
+     "why": "A reactive programming library, not a distributed stream engine."
+    },
+    {
+     "answer": "Akka Streams",
+     "why": "An in-process reactive library, not a distributed stream engine."
+    },
+    {
+     "answer": "Pulsar Functions",
+     "why": "Lightweight serverless functions on a messaging system, not a full engine."
+    },
+    {
+     "answer": "Lambda architecture",
+     "why": "An architecture pattern, not a system."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Boyer–Moore majority vote algorithm",
+     "why": "A math algorithm, nothing like a streaming service or broadcast software."
+    },
+    {
+     "answer": "Lossy Count Algorithm",
+     "why": "An algorithm, not a streaming product."
+    },
+    {
+     "answer": "Misra–Gries heavy hitters algorithm",
+     "why": "An algorithm, not a streaming product."
+    },
+    {
+     "answer": "asynchronous barrier snapshotting",
+     "why": "A technical technique, not a streaming system."
+    },
+    {
+     "answer": "watermarks",
+     "why": "Sounds like image watermarks, not a streaming system."
+    },
+    {
+     "answer": "punctuations",
+     "why": "Sounds like grammar, not a streaming system."
+    },
+    {
+     "answer": "Lambda architecture",
+     "why": "Sounds like an abstract concept, not a streaming service."
+    },
+    {
+     "answer": "Apache Storm",
+     "why": "Sounds like weather or a game, not a streaming service or broadcaster."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

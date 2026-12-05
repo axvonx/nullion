@@ -1,0 +1,109 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Newton's method",
+     "why": "That's classic numerical math, not an optimizer I'd pick in a TensorFlow or PyTorch config."
+    },
+    {
+     "answer": "Gauss-Newton",
+     "why": "A least-squares method, not something in my framework optimizer configs."
+    },
+    {
+     "answer": "Levenberg-Marquardt",
+     "why": "Curve-fitting algorithm, not a neural-network training optimizer I'd choose."
+    },
+    {
+     "answer": "Frank-Wolfe",
+     "why": "A constrained-optimization method from math, not a neural-net optimizer."
+    },
+    {
+     "answer": "Landweber iteration",
+     "why": "An inverse-problems technique, not an ML optimizer."
+    },
+    {
+     "answer": "mirror descent",
+     "why": "Theoretical optimization method, not something I'd select in a config."
+    },
+    {
+     "answer": "coordinate descent",
+     "why": "Classic optimization method, not used to train neural networks."
+    },
+    {
+     "answer": "Barzilai–Borwein method",
+     "why": "A step-size method from numerical optimization, not an ML framework optimizer."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Frank-Wolfe",
+     "why": "It's a projection-free method that is a stretch for 'gradient-based' in my sense."
+    },
+    {
+     "answer": "coordinate descent",
+     "why": "It can use partial derivatives, but it doesn't feel like a gradient method."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Hessian-free optimization",
+     "why": "It's a second-order approach, so I wonder whether it counts as gradient-based."
+    },
+    {
+     "answer": "Landweber iteration",
+     "why": "I know it as an inverse-problems method, though it is gradient descent on least squares."
+    }
+   ],
+   "bothered": "none"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Newton's method",
+     "why": "That's old math, not an AI training algorithm from the news."
+    },
+    {
+     "answer": "Gauss-Newton",
+     "why": "Sounds like a math technique, not AI training."
+    },
+    {
+     "answer": "Levenberg-Marquardt",
+     "why": "Not an AI training algorithm I've heard of."
+    },
+    {
+     "answer": "conjugate gradient",
+     "why": "Textbook numerical math, not an AI optimizer."
+    },
+    {
+     "answer": "Frank-Wolfe",
+     "why": "Math method, not AI training."
+    },
+    {
+     "answer": "Landweber iteration",
+     "why": "An obscure math technique, not an AI training algorithm."
+    },
+    {
+     "answer": "Barzilai–Borwein method",
+     "why": "Numerical analysis, not AI training."
+    },
+    {
+     "answer": "coordinate descent",
+     "why": "Generic math optimization, not an AI optimizer."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

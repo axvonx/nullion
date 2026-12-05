@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as consumer headsets only. Would object to the military, industrial, research and historical entries: Sensorama, Ivan Sutherland's head-mounted 3D display, IVAS, Q-Warrior, Daqri Smart Helmet, VPL EyePhone, EyeTap, Virtuality."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Wide reading covering enterprise, industrial and legacy devices fits the scope. They also think in models, but the matcher accepted those as aliases of the line."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Canonical and historical HMDs fit the scope. Their one sound objection is Sensorama, which is not head-worn."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as gaming VR with AR as an afterthought. Would object to IVAS, Q-Warrior, Daqri Smart Helmet, Epson Moverio, Golden-i, Vuzix, Sensorama and Meta smart glasses."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Sensorama",
+   "objection": "A stationary arcade booth, not head-worn, so it is not a headset. Systems engineer, CS student and gamer all object. It also contradicts the scope's own Out rule on non-head-worn displays."
+  },
+  {
+   "answer": "Meta smart glasses",
+   "objection": "Mostly camera and audio glasses with no spatial display, so not a VR/AR headset. Systems engineer, CS student and gamer object. The scope itself excludes display-less glasses."
+  },
+  {
+   "answer": "IVAS",
+   "objection": "A military AR program, not a gaming or consumer headset. The gamer and web developer readings object."
+  },
+  {
+   "answer": "Daqri Smart Helmet",
+   "objection": "An industrial AR hard hat, not a consumer or gaming headset. The gamer and web developer readings object."
+  },
+  {
+   "answer": "Q-Warrior",
+   "objection": "A military helmet display, not a consumer or gaming headset. The gamer and web developer readings object."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'VR or AR headset' as consumer or gaming products, but the bank includes military, industrial and research items. It also includes entries that are not head-worn displays at all (Sensorama) or have no display (Meta smart glasses), so the reveal bothers several readers.",
+ "reword": "Name a VR or AR headset or smart glasses line (any era, including enterprise and historical)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named products, but they have to be assembled from many wiki categories and driver listings, and no authoritative registry exists.",
+ "structure": "fine"
+}

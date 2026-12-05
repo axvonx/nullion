@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "pathfinding",
+   "verdict": "scope-out",
+   "why": "Pathfinding is the most natural answer to this prompt, but the scope rules out the bare word while accepting A*, Dijkstra and navmesh, so players will feel cheated."
+  },
+  {
+   "guess": "state machine",
+   "verdict": "scope-out",
+   "why": "The scope rejects 'state machine' alone because FSM is the name. Players who type the common name for a listed technique will feel cheated, since 'finite state machine' is accepted."
+  },
+  {
+   "guess": "machine learning",
+   "verdict": "fair",
+   "why": "This is a whole field, not a named technique. It is far too generic, and the bank accepts specific methods such as reinforcement learning."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Thinks of pathfinding and generic AI/ML, which sits inside the scope. Only the bare-word guesses were turned away."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as cheap, deterministic, real-time NPC methods. They would object to AlphaZero, Deep Deterministic Policy Gradient, Soft Actor-Critic, Proximal Policy Optimization, Nash equilibrium solver, PettingZoo, Unity ML-Agents and Behavior Designer."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Textbook search, planning and NPC behaviour are all in scope. Their objections were to libraries and data representations."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as how enemies and NPCs act smart. They would object to bitboard, Zobrist hashing, 0x88 board representation, endgame tablebase, Floyd-Warshall algorithm, Nash equilibrium solver, PettingZoo and Unity ML-Agents."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "bitboard",
+   "objection": "A board data representation, not a technique for how an agent decides. The gamer, web developer and CS student all objected."
+  },
+  {
+   "answer": "Zobrist hashing",
+   "objection": "A hashing scheme for transposition tables, not AI behaviour. The gamer and web developer objected."
+  },
+  {
+   "answer": "0x88 board representation",
+   "objection": "A board indexing trick, not an AI algorithm. The gamer, web developer and CS student objected."
+  },
+  {
+   "answer": "PettingZoo",
+   "objection": "A multi-agent RL software library, not a technique. All four readers objected."
+  },
+  {
+   "answer": "Floyd-Warshall algorithm",
+   "objection": "A general all-pairs shortest-path algorithm that the scope's own out-rule excludes unless a game-AI source names it. The gamer, web developer and CS student objected."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bare answers players type first (pathfinding, state machine) are rejected, and the bank mixes in board-engine plumbing and RL libraries that read as 'not a technique' to gamer and engineer readers.",
+ "reword": "Name a game AI technique (an algorithm or architecture for how a game agent decides, plans or moves)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named techniques, but they must be assembled from game-AI wiki categories, engine docs and research papers, and no single registry defines them.",
+ "structure": "fine"
+}

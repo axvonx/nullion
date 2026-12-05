@@ -1,0 +1,113 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "REP",
+     "why": "It's a prefix that repeats another instruction, not an instruction itself."
+    },
+    {
+     "answer": "XACQUIRE",
+     "why": "It's a hint prefix for lock elision, not something you'd see as an instruction."
+    },
+    {
+     "answer": "EENTER",
+     "why": "It's an SGX leaf function, not an assembly mnemonic."
+    },
+    {
+     "answer": "EBLOCK",
+     "why": "It's an SGX leaf function, not an assembly mnemonic."
+    },
+    {
+     "answer": "WAKEUP",
+     "why": "It's a GETSEC leaf function, not a mnemonic I would ever see."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "REP",
+     "why": "It's a prefix, not an instruction."
+    },
+    {
+     "answer": "XACQUIRE",
+     "why": "It's a prefix, not an instruction."
+    },
+    {
+     "answer": "EBLOCK",
+     "why": "It's an ENCLS leaf function selected by EAX, not a mnemonic."
+    },
+    {
+     "answer": "EDBGWR",
+     "why": "It's an ENCLS leaf function, not a mnemonic."
+    },
+    {
+     "answer": "EENTER",
+     "why": "It's an ENCLU leaf function, not a mnemonic."
+    },
+    {
+     "answer": "SEXIT",
+     "why": "It's a GETSEC leaf function, not a mnemonic."
+    },
+    {
+     "answer": "VENDSCALESH",
+     "why": "It isn't a real mnemonic (VSCALEFSH is)."
+    },
+    {
+     "answer": "VPBROADCAST",
+     "why": "It's a family name; the real mnemonics have size suffixes."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "REP",
+     "why": "It's a prefix, not an instruction in its own right."
+    },
+    {
+     "answer": "XACQUIRE",
+     "why": "It's a prefix, not an instruction."
+    },
+    {
+     "answer": "EENTER",
+     "why": "It's an SGX leaf function, not a mnemonic."
+    },
+    {
+     "answer": "WAKEUP",
+     "why": "It's a GETSEC leaf, not a mnemonic."
+    },
+    {
+     "answer": "VMASKMOV",
+     "why": "It's a generic family name, not a real mnemonic."
+    },
+    {
+     "answer": "PMOVZX",
+     "why": "It's a generic family name; the real mnemonics have size suffixes."
+    },
+    {
+     "answer": "VENDSCALESH",
+     "why": "It isn't a real mnemonic."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "REP",
+     "why": "It doesn't do anything on its own, so it doesn't feel like an instruction."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

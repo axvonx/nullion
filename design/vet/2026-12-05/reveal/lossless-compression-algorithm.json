@@ -1,0 +1,149 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Elias gamma coding",
+     "why": "Integer code from theory, not a file or HTTP compression tool."
+    },
+    {
+     "answer": "Fibonacci coding",
+     "why": "Obscure integer code, not something used for files or the web."
+    },
+    {
+     "answer": "Negafibonacci coding",
+     "why": "Pure math curiosity, nothing like gzip or PNG."
+    },
+    {
+     "answer": "Even–Rodeh coding",
+     "why": "Theoretical universal integer code, not a practical web tool."
+    },
+    {
+     "answer": "Levenshtein coding",
+     "why": "Integer prefix code, not file compression."
+    },
+    {
+     "answer": "package-merge algorithm",
+     "why": "It builds length-limited Huffman codes; it is not a compression scheme itself."
+    },
+    {
+     "answer": "modulo-N code",
+     "why": "Tiny theoretical code, not a compression tool."
+    },
+    {
+     "answer": "Dolby TrueHD",
+     "why": "Cinema/home theater audio format, nowhere near files and HTTP."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Levenshtein coding",
+     "why": "Theoretical integer code with no practical firmware use."
+    },
+    {
+     "answer": "Negafibonacci coding",
+     "why": "Mathematical curiosity, not a practical scheme."
+    },
+    {
+     "answer": "Even–Rodeh coding",
+     "why": "Theory-only universal code."
+    },
+    {
+     "answer": "package-merge algorithm",
+     "why": "Code-length construction method, not a compression scheme."
+    },
+    {
+     "answer": "Algorithm BSTW",
+     "why": "Academic scheme, not a practical low-memory method."
+    },
+    {
+     "answer": "modulo-N code",
+     "why": "Not a real compression scheme in practice."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "FLAC",
+     "why": "A file format/codec, not a textbook algorithm."
+    },
+    {
+     "answer": "Apple Lossless Audio Codec",
+     "why": "A codec product, not an algorithm."
+    },
+    {
+     "answer": "Apple Lossless",
+     "why": "A codec product, not an algorithm."
+    },
+    {
+     "answer": "WavPack",
+     "why": "A tool and format, not an algorithm."
+    },
+    {
+     "answer": "Monkey's Audio",
+     "why": "Software and format, not a textbook algorithm."
+    },
+    {
+     "answer": "Dolby TrueHD",
+     "why": "A commercial audio format, not an algorithm."
+    },
+    {
+     "answer": "DTS-HD Master Audio",
+     "why": "A commercial audio format, not an algorithm."
+    },
+    {
+     "answer": "Huffyuv",
+     "why": "A software video codec, not an algorithm."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "unary coding",
+     "why": "Not a tool or file format I'd ever use to shrink files."
+    },
+    {
+     "answer": "Elias gamma coding",
+     "why": "Abstract math code, not a program or format."
+    },
+    {
+     "answer": "Negafibonacci coding",
+     "why": "Abstract number code, not a compression tool."
+    },
+    {
+     "answer": "package-merge algorithm",
+     "why": "Not a tool or format for shrinking files."
+    },
+    {
+     "answer": "modulo-N code",
+     "why": "Abstract code, not a tool."
+    },
+    {
+     "answer": "Levenshtein coding",
+     "why": "Abstract number code, not a tool."
+    },
+    {
+     "answer": "move-to-front transform",
+     "why": "A transform step that doesn't compress by itself."
+    },
+    {
+     "answer": "delta encoding",
+     "why": "A preprocessing trick, not an archive tool."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

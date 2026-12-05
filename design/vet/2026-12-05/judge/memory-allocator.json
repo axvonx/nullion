@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "garbage collector",
+   "verdict": "scope-out",
+   "why": "Two players typed it, and the prompt's 'memory allocator' sensibly stretches to runtime memory managers. The scope excludes GCs and managed heaps."
+  },
+  {
+   "guess": "new",
+   "verdict": "scope-out",
+   "why": "A keyword that allocates fits a loose reading of the prompt, but the scope excludes allocation calls and interfaces such as operator new."
+  },
+  {
+   "guess": "RAM",
+   "verdict": "fair",
+   "why": "Hardware, not an allocator."
+  },
+  {
+   "guess": "heap",
+   "verdict": "fair",
+   "why": "A memory region or data structure, not a named allocator."
+  },
+  {
+   "guess": "virtual memory",
+   "verdict": "fair",
+   "why": "An OS memory-management concept, not a named allocator."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Expects malloc-style libraries but also admits garbage collectors and runtime memory managers, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants named implementations only, so would object to first-fit allocator, best-fit allocator, next-fit allocator, stack allocator and malloc, even though the scope includes algorithms."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Algorithms plus the malloc family fits the scope, which covers both named algorithms and named implementations."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Unsure what counts, drifts to RAM, virtual memory and 'heap', and falls back on malloc."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Electric Fence",
+   "objection": "All four readers object: it is a debugging tool, which the scope explicitly excludes, so it should not be in the bank."
+  },
+  {
+   "answer": "malloc",
+   "objection": "The generic call is an interface the scope excludes, yet it is in the bank as the top-tier answer. The systems engineer objects."
+  },
+  {
+   "answer": "memblock",
+   "objection": "A kernel boot-time mechanism, not a general allocator. The web developer and the gamer object."
+  },
+  {
+   "answer": "bootmem",
+   "objection": "An early-boot kernel internal, not what players picture as an allocator. The web developer and the gamer object."
+  },
+  {
+   "answer": "Low Fragmentation Heap",
+   "objection": "Reads as a Windows heap mode or setting, not a standalone allocator. The systems engineer and the gamer object."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players reasonably try garbage collectors and 'new', which the scope rejects. The bank also contains out-of-scope entries (malloc, Electric Fence) and generic strategy names that implementation-minded players object to.",
+ "reword": "Name a memory allocator (a malloc implementation or allocation algorithm, not a garbage collector)",
+ "sourcing": "curated",
+ "sourcing_why": "Real, named allocators are spread across libc, kernel, vendor and research projects, and someone has to assemble them with no single registry.",
+ "structure": "fine"
+}

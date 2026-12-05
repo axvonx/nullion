@@ -1,0 +1,69 @@
+{
+ "prompt": "Name a network protocol",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Any common internet/application-layer protocol they use daily, mostly HTTP-family and web-related, widened to TCP/IP basics.",
+   "answers": [
+    "HTTP",
+    "HTTPS",
+    "TCP",
+    "WebSocket",
+    "FTP",
+    "SSH"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Any communication protocol, including low-level wired buses and fieldbus as well as network stack protocols.",
+   "answers": [
+    "TCP",
+    "UDP",
+    "I2C",
+    "SPI",
+    "CAN",
+    "Modbus"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A protocol from the OSI/TCP-IP layered model, as taught in a networking course.",
+   "answers": [
+    "TCP",
+    "IP",
+    "UDP",
+    "HTTP",
+    "ARP",
+    "DNS"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A protocol they have met while setting up home networks, servers, or games, widened to anything that sounds like a networking acronym.",
+   "answers": [
+    "TCP",
+    "UDP",
+    "HTTP",
+    "DHCP",
+    "SSH",
+    "FTP"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wireless/radio standards such as Wi-Fi, Bluetooth, Zigbee, LoRa, or 5G treated as protocols",
+  "Only lower-layer (transport/network/link) protocols such as TCP, IP, Ethernet",
+  "Only application-layer protocols such as HTTP, SMTP, DNS",
+  "Email protocols specifically (SMTP, IMAP, POP3)",
+  "Security/cryptographic protocols such as TLS, SSL, IPsec, WPA2",
+  "Routing protocols such as BGP, OSPF, RIP",
+  "Peer-to-peer or file-sharing protocols such as BitTorrent",
+  "Messaging/IoT protocols such as MQTT, AMQP, CoAP",
+  "Remote access protocols such as RDP, VNC, Telnet",
+  "Any communication protocol including serial/bus protocols such as USB, UART, I2C",
+  "Voice/media/real-time protocols such as SIP, RTP, WebRTC",
+  "Chat/messaging protocols such as XMPP, IRC, Matrix",
+  "Non-computing sense of protocol (diplomatic etiquette), unlikely given the game context"
+ ]
+}

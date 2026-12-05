@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a join algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Database join algorithms, i.e. how a database physically executes a SQL JOIN, though they may first think of SQL join types like inner/left.",
+   "answers": [
+    "hash join",
+    "nested loop join",
+    "merge join",
+    "inner join",
+    "left join",
+    "sort merge join"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Query-execution join algorithms used in databases and data systems, with possible drift to the general idea of joining data or threads.",
+   "answers": [
+    "nested loop",
+    "hash join",
+    "sort-merge join",
+    "merge join",
+    "index nested loop",
+    "grace hash join"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Relational database join algorithms from a database course, the physical operators in query processing.",
+   "answers": [
+    "nested loop join",
+    "block nested loop join",
+    "sort merge join",
+    "hash join",
+    "index nested loop join",
+    "grace hash join"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Probably SQL joins (inner, left, right, outer), which they treat as the algorithms, and possibly thread join or string join.",
+   "answers": [
+    "inner join",
+    "left join",
+    "right join",
+    "outer join",
+    "full join",
+    "hash join"
+   ]
+  }
+ ],
+ "other_readings": [
+  "SQL logical join types (inner, left, right, full outer, cross, natural) treated as 'algorithms'",
+  "Thread/process join (e.g., pthread_join, Thread.join, fork-join)",
+  "String or array join (e.g., Array.join, str.join)",
+  "Distributed join strategies (broadcast join, shuffle hash join, sort-merge in Spark)",
+  "Join in graph or other data structures (union-find union, concatenating linked lists, tree join)",
+  "Join in networking/protocols (joining a multicast group, a network or a Wi-Fi/Zigbee join procedure)",
+  "Join in distributed systems (node join in DHT algorithms like Chord)"
+ ]
+}

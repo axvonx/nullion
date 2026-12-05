@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a game engine",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a video game engine, likely a popular one used to build apps or games, thinking of the big commercial tools like Unity first.",
+   "answers": [
+    "Unity",
+    "Unreal Engine",
+    "Godot",
+    "Phaser",
+    "three.js",
+    "GameMaker"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a game engine as software, leaning toward native C/C++ engines and open-source or id Tech-style codebases, though they might also think of physics or rendering engines.",
+   "answers": [
+    "Unreal Engine",
+    "Unity",
+    "Godot",
+    "id Tech",
+    "Source",
+    "CryEngine"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a game engine as a software framework with rendering, physics and scripting, probably starting with famous ones from courses and textbooks.",
+   "answers": [
+    "Unity",
+    "Unreal",
+    "Godot",
+    "Source",
+    "Frostbite",
+    "OGRE"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an engine behind games they have played, including proprietary studio engines and the engine names shown in game credits or modding communities.",
+   "answers": [
+    "Unreal Engine",
+    "Unity",
+    "Source",
+    "Frostbite",
+    "RE Engine",
+    "Creation Engine"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a physics engine or rendering engine (a component of a game engine) rather than a full game engine",
+  "Name a chess, board game or other game-playing engine such as Stockfish or AlphaZero",
+  "Name a text adventure or interactive fiction engine such as Ren'Py, Twine or Inform",
+  "Name a 2D-only or retro engine or framework such as RPG Maker, Pygame, LÖVE or libGDX",
+  "Name a proprietary in-house engine tied to a specific studio or franchise such as RAGE, Decima or Anvil",
+  "Name a JavaScript or browser game framework or library"
+ ]
+}

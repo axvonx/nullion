@@ -1,0 +1,101 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "SystemRDL",
+     "why": "Sounds like a register description format, not a language for describing chips."
+    },
+    {
+     "answer": "Network Definition Language",
+     "why": "Sounds like networking, not chip design."
+    },
+    {
+     "answer": "CUPL",
+     "why": "Reads like a generic tool or compiler name, not a chip-design language."
+    },
+    {
+     "answer": "MAST",
+     "why": "Sounds like a generic acronym, not a hardware language."
+    },
+    {
+     "answer": "Dahlia",
+     "why": "Sounds like a flower or a name, not a hardware language."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Network Definition Language",
+     "why": "Not a circuit-design HDL; it describes networks or connections."
+    },
+    {
+     "answer": "SystemRDL",
+     "why": "Describes registers and address maps, not hardware behavior or structure."
+    },
+    {
+     "answer": "CHP",
+     "why": "A process-algebra notation for asynchronous circuits, not a full HDL."
+    },
+    {
+     "answer": "Dahlia",
+     "why": "An accelerator-oriented intermediate language, not an HDL for circuits."
+    },
+    {
+     "answer": "Kami",
+     "why": "A Coq framework for verifying hardware, not an HDL."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Network Definition Language",
+     "why": "Not a standard digital-logic specification language from architecture courses."
+    },
+    {
+     "answer": "SystemRDL",
+     "why": "Register description, not a logic-specification language."
+    },
+    {
+     "answer": "CHP",
+     "why": "A concurrent process notation, not a textbook HDL."
+    },
+    {
+     "answer": "Kami",
+     "why": "A proof framework in Coq, not a textbook HDL."
+    },
+    {
+     "answer": "MAST",
+     "why": "An analog and mixed-signal modeling language, not a digital-logic HDL."
+    },
+    {
+     "answer": "Verilog-A",
+     "why": "Analog-only, not a digital-logic HDL."
+    },
+    {
+     "answer": "Dahlia",
+     "why": "A research language for accelerator design, not a textbook HDL."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Network Definition Language",
+     "why": "Sounds like networking, not chip-related."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

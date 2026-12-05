@@ -1,0 +1,74 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Kyber",
+   "verdict": "fair",
+   "why": "Kyber (ML-KEM) is a key encapsulation mechanism and does not sign. The prompt says 'signature scheme', so a player who types it has misread the prompt."
+  },
+  {
+   "guess": "lattice",
+   "verdict": "fair",
+   "why": "This is a family or approach, not a named scheme."
+  },
+  {
+   "guess": "AES-256",
+   "verdict": "fair",
+   "why": "A symmetric cipher, not a signature scheme."
+  },
+  {
+   "guess": "RSA",
+   "verdict": "fair",
+   "why": "A classical signature and encryption scheme that quantum attacks break, so it is not post-quantum."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as current NIST-style PQ signatures from browser and TLS news. Would object to the historical, building-block and broken entries: Lamport signature, Lamport, Winternitz one-time signature, Merkle signature scheme, GGH, Rainbow."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as practical, deployable signatures for secure boot and firmware. Would object to the broken or unusable entries: Rainbow, GGH, RaCoSS."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as schemes from the NIST PQC process. Would object to Lamport, GGH and BLISS, which were never NIST submissions."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Reads it as a quantum-proof signing method, which fits the scope. Their off-scope guesses were fairly rejected."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Lamport",
+   "objection": "A bare surname for a textbook one-time signature, not a NIST-style PQ scheme (web developer, CS student)."
+  },
+  {
+   "answer": "GGH",
+   "objection": "An old lattice scheme that was broken and never a NIST submission, so not a current PQ signature (all three narrower readers)."
+  },
+  {
+   "answer": "Rainbow",
+   "objection": "Broken during the NIST process, so it is unusable and arguably not quantum-resistant (web developer, systems engineer)."
+  },
+  {
+   "answer": "BLISS",
+   "objection": "A lattice scheme that was never a NIST submission (CS student)."
+  },
+  {
+   "answer": "Merkle signature scheme",
+   "objection": "A 1970s-era construction, not one of the new NIST names (web developer)."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Readers expect current, viable NIST-track signatures, but the scope also accepts historical, broken, one-time and non-NIST schemes, which draws mild reveal objections.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named schemes, but they have to be assembled from NIST standards and rounds, liboqs and the wiki category, plus older literature. No single registry defines them all."
+}

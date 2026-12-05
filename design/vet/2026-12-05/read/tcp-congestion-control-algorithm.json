@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a TCP congestion control algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a TCP congestion control algorithm like the ones they vaguely know from networking or HTTP/3 talks, mostly the famous names (Reno, Cubic, BBR); they read it as the standard TCP variants.",
+   "answers": [
+    "BBR",
+    "Cubic",
+    "Reno",
+    "Tahoe",
+    "Vegas",
+    "NewReno"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a congestion control algorithm selectable in the Linux kernel or used in network stacks (net.ipv4.tcp_congestion_control), including less common variants.",
+   "answers": [
+    "cubic",
+    "bbr",
+    "reno",
+    "vegas",
+    "westwood",
+    "htcp"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic TCP congestion control algorithm from the textbook (Kurose/Tanenbaum): Tahoe, Reno, and the later variants, tied to slow start and AIMD.",
+   "answers": [
+    "Tahoe",
+    "Reno",
+    "NewReno",
+    "Vegas",
+    "Cubic",
+    "BBR"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name some network traffic-management algorithm they've seen in router or Linux settings; they only recognize a couple of names (BBR from speed-tuning guides, Cubic) and may widen it to general bufferbloat or QoS algorithms like CAKE.",
+   "answers": [
+    "BBR",
+    "Cubic",
+    "Reno",
+    "CAKE",
+    "fq_codel",
+    "Vegas"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider: any network congestion control or queue management algorithm, not only TCP-specific ones (e.g., CAKE, fq_codel, RED, CoDel, QUIC's congestion controllers)",
+  "Narrower: only algorithms built into the Linux kernel's TCP stack",
+  "Narrower: only the classic loss-based algorithms from textbooks (Tahoe, Reno, NewReno)",
+  "Wider: congestion control mechanisms or phases of TCP (slow start, fast retransmit, fast recovery, AIMD) counted as algorithms",
+  "Name read as a proper-name or brand question: includes vendor-specific algorithms (Compound TCP from Windows, FAST TCP, PCC, Copa)",
+  "Wider: includes the transport-agnostic algorithm families (e.g., delay-based vs loss-based) rather than named algorithms"
+ ]
+}

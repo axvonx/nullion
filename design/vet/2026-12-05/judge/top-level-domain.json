@@ -1,0 +1,50 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of live, registrable website suffixes. Retired codes such as tp and an, and never-delegated codes such as bq, fall outside that sense."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as the DNS root zone, as the scope does. Their objections to retired codes are weak, but never-delegated codes like bq are a sound objection."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as current DNS TLDs. Retired codes (an, tp) and never-delegated ISO codes (bq) are outside that sense."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as the ending of a website address. arpa, retired codes and obscure two-letter codes fall outside that."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "bq",
+   "objection": "An ISO 3166 code that was never delegated in the root zone, so it fails the scope's own test. Systems engineer and CS student reading."
+  },
+  {
+   "answer": "tp",
+   "objection": "Retired East Timor code, replaced by .tl. Web developer reading (live suffixes only)."
+  },
+  {
+   "answer": "an",
+   "objection": "Retired Netherlands Antilles code, no longer in the root. CS student reading (current TLDs only)."
+  },
+  {
+   "answer": "arpa",
+   "objection": "Internet infrastructure, not a website ending. Gamer/hobbyist reading."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt does not say past or present, so most players assume live, website-style TLDs. Retired codes (tp, an, cs, yu, zr) and never-delegated ISO codes (bq, bl, sj) in the bank then feel like they do not belong, and bq/bl/sj also fail the scope itself.",
+ "reword": "Name a top-level domain (current or retired)",
+ "sourcing": "enumerable",
+ "sourcing_why": "IANA's root-zone database and its historical records define every TLD, current and removed.",
+ "structure": "fine"
+}

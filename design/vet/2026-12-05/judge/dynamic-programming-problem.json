@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "fibonacci",
+   "verdict": "scope-out",
+   "why": "Fibonacci is the textbook intro to memoization and DP, and players reasonably call it a DP problem, but it is a computation with trivial recursion rather than a named optimization or counting problem; the scope excludes it implicitly and the Accepts line does not say so."
+  },
+  {
+   "guess": "climbing stairs",
+   "verdict": "scope-out",
+   "why": "A LeetCode problem tagged dynamic programming, which the 'LeetCode-style' reading allows. It is a generic counting problem (a Fibonacci variant) with no standard name, and the scope excludes contest-style instances, so a player who knows it as DP will feel cheated."
+  },
+  {
+   "guess": "shortest path",
+   "verdict": "fair",
+   "why": "Too generic. Shortest path is solved by greedy (Dijkstra), DP (Bellman-Ford, Floyd-Warshall) and others, so it is not a DP problem as such. The DP-specific named algorithms are in the bank."
+  },
+  {
+   "guess": "tower of hanoi",
+   "verdict": "fair",
+   "why": "A recursion puzzle with a closed form, not a standard DP problem."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of interview-style DP problems (Fibonacci, climbing stairs, knapsack); treats research algorithms and graph algorithms as not DP problems."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans toward practical routing and optimization problems; treats puzzles and string/bioinformatics algorithms as outside."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as a CLRS-style DP chapter problem, which closely matches the scope; objections are mostly about obscurity or non-core variants."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as a puzzle-like problem and objects to named algorithms rather than problems."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Baum–Welch algorithm",
+   "objection": "Web developer, student and gamer readers see it as an EM training algorithm for HMMs, not a DP problem."
+  },
+  {
+   "answer": "Knuth–Plass line breaking algorithm",
+   "objection": "Web developer, student and gamer readers see it as a typesetting algorithm, not a DP interview or textbook problem."
+  },
+  {
+   "answer": "BCJR algorithm",
+   "objection": "Web developer, student and gamer readers see it as a communications decoding algorithm, not a DP problem."
+  },
+  {
+   "answer": "Cocke–Younger–Kasami algorithm",
+   "objection": "Web developer and gamer readers see it as a parsing algorithm, not a DP problem or puzzle."
+  },
+  {
+   "answer": "longest palindromic substring",
+   "objection": "Systems engineer and CS student readers say it is an interview puzzle that is usually solved without DP (expand-around-center, Manacher's algorithm)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'dynamic programming problem' as an interview or textbook puzzle (Fibonacci, climbing stairs), while the bank also holds many named algorithms (Baum–Welch, BCJR, CYK, Knuth–Plass) and some problems with non-DP solutions, so several guesses are rejected and the reveal bothers common player types.",
+ "reword": "Name a classic problem solved by dynamic programming (e.g. knapsack)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they have to be assembled from textbooks, algorithm repositories and papers, and the boundary between DP problems and other algorithms is a judgement call.",
+ "structure": "fine"
+}

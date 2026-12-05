@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a social network, current or dead",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any social media platform, mainstream or defunct, so they think of big consumer sites and apps first, widening to dead ones like Vine or Google+.",
+   "answers": [
+    "Facebook",
+    "Twitter",
+    "Instagram",
+    "LinkedIn",
+    "Reddit",
+    "Google+"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any social networking site, and they lean toward older or tech-community ones, treating forums and Usenet-style services as borderline but allowed.",
+   "answers": [
+    "Facebook",
+    "Twitter",
+    "Reddit",
+    "MySpace",
+    "LinkedIn",
+    "Usenet"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name any online social network, where the 'current or dead' hint invites historical examples, and they take 'network' fairly literally as a graph-based social platform.",
+   "answers": [
+    "Facebook",
+    "MySpace",
+    "Friendster",
+    "Twitter",
+    "Google+",
+    "LinkedIn"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any social app or site people use to connect, including chat and community platforms like Discord and Steam, widening beyond classic social networks.",
+   "answers": [
+    "Discord",
+    "Reddit",
+    "Twitter",
+    "Facebook",
+    "Instagram",
+    "TikTok"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only classic profile-and-friends networks (Facebook, MySpace, Friendster, Orkut), excluding microblogging, video and chat apps",
+  "Any social media platform including video sharing and messaging apps (YouTube, WhatsApp, Snapchat, Telegram)",
+  "Includes forums, imageboards and community sites (4chan, Digg, Slashdot, Stack Overflow)",
+  "Includes decentralized or federated networks (Mastodon, Bluesky, Diaspora, Threads)",
+  "Includes gaming or niche-interest networks (Steam Community, Xbox Live, Goodreads, Strava, DeviantArt)",
+  "Includes dead early-internet services (Usenet, BBS, GeoCities, AOL, CompuServe, Six Degrees)",
+  "Only dead networks highlighted, taking 'current or dead' to stress obscure defunct ones (Vine, Orkut, Bebo, Path, Ello)",
+  "Computer-network sense of 'social network', such as social graph or network analysis, rather than a named product"
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "DMX512",
+     "why": "Stage lighting control serial protocol, not a network protocol I use."
+    },
+    {
+     "answer": "I2C",
+     "why": "On-board chip bus, not a network protocol."
+    },
+    {
+     "answer": "SMBus",
+     "why": "Hardware system management bus, not networking."
+    },
+    {
+     "answer": "CANopen",
+     "why": "Industrial/automotive bus protocol, nothing to do with web or internet."
+    },
+    {
+     "answer": "SAE J1939",
+     "why": "Vehicle bus standard, not a network protocol in my sense."
+    },
+    {
+     "answer": "Needham–Schroeder protocol",
+     "why": "A cryptographic authentication protocol in theory, not a network protocol I use."
+    },
+    {
+     "answer": "Bitcoin protocol",
+     "why": "Cryptocurrency rules, not a network protocol in the sense of internet infrastructure."
+    },
+    {
+     "answer": "Z-Wave",
+     "why": "Home automation radio protocol, not web or TCP/IP."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Needham–Schroeder protocol",
+     "why": "Abstract key-exchange protocol, not a deployed communication protocol."
+    },
+    {
+     "answer": "Otway–Rees protocol",
+     "why": "Academic authentication protocol, not a real network stack protocol."
+    },
+    {
+     "answer": "Yahalom",
+     "why": "Academic key-establishment protocol, not a deployed network protocol."
+    },
+    {
+     "answer": "Wide Mouth Frog protocol",
+     "why": "Theoretical authentication protocol, not a real communications protocol."
+    },
+    {
+     "answer": "Bitcoin protocol",
+     "why": "Application-level consensus system, not a communication protocol in my sense."
+    },
+    {
+     "answer": "Banana",
+     "why": "Obscure and unclear; it sounds like a joke, not a real protocol."
+    },
+    {
+     "answer": "Etch",
+     "why": "Unclear protocol name; doesn't read as a communication protocol."
+    },
+    {
+     "answer": "Verse protocol",
+     "why": "Graphics collaboration protocol, application-level and odd."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "DMX512",
+     "why": "Stage lighting serial control, not in the OSI/TCP-IP curriculum."
+    },
+    {
+     "answer": "I2C",
+     "why": "Chip-to-chip bus, not a network layer protocol."
+    },
+    {
+     "answer": "SMBus",
+     "why": "Hardware bus, not a networking-course protocol."
+    },
+    {
+     "answer": "SAE J1939",
+     "why": "Vehicle bus standard, not a layered-model network protocol."
+    },
+    {
+     "answer": "Bitcoin protocol",
+     "why": "Application or consensus system, not an OSI/TCP-IP protocol."
+    },
+    {
+     "answer": "Needham–Schroeder protocol",
+     "why": "Security protocol design in theory, not a network layer protocol."
+    },
+    {
+     "answer": "Wide Mouth Frog protocol",
+     "why": "Theoretical key-distribution protocol, not a layered network protocol."
+    },
+    {
+     "answer": "Yahalom",
+     "why": "Same, an abstract authentication protocol, not a layered network protocol."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Needham–Schroeder protocol",
+     "why": "Academic cryptography, nothing I'd meet at home."
+    },
+    {
+     "answer": "Otway–Rees protocol",
+     "why": "Academic cryptography, not something in home networking."
+    },
+    {
+     "answer": "Yahalom",
+     "why": "Not a home networking thing; sounds like a name."
+    },
+    {
+     "answer": "Wide Mouth Frog protocol",
+     "why": "Silly name, academic protocol I never meet."
+    },
+    {
+     "answer": "SAE J1939",
+     "why": "Truck bus standard, not a network I set up."
+    },
+    {
+     "answer": "CANopen",
+     "why": "Industrial machine bus, not home network."
+    },
+    {
+     "answer": "ARINC 818",
+     "why": "Avionics video interface, not a network protocol I'd meet."
+    },
+    {
+     "answer": "Banana",
+     "why": "Sounds like a joke; not a network protocol to me."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

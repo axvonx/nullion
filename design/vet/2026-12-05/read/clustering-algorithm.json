@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a clustering algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a machine-learning clustering algorithm, the unsupervised grouping kind they have seen in data science tutorials or libraries like scikit-learn, though they might also briefly think of server clusters.",
+   "answers": [
+    "k-means",
+    "dbscan",
+    "hierarchical clustering",
+    "gaussian mixture model",
+    "k-nearest neighbors",
+    "kubernetes"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a data clustering algorithm for grouping points, narrowing to the well-known ML ones, though they could also consider cluster-management or consensus algorithms for compute clusters.",
+   "answers": [
+    "k-means",
+    "dbscan",
+    "hierarchical clustering",
+    "gmm",
+    "mean shift",
+    "paxos"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name an unsupervised learning algorithm that partitions data into clusters, so any textbook method such as partitional, hierarchical, density-based or model-based.",
+   "answers": [
+    "k-means",
+    "dbscan",
+    "agglomerative clustering",
+    "gaussian mixture model",
+    "optics",
+    "spectral clustering"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name some algorithm used to group things into clusters, which they only vaguely know, so they would widen it to anything that sounds like grouping or machine learning.",
+   "answers": [
+    "k-means",
+    "knn",
+    "hierarchical clustering",
+    "dbscan",
+    "random forest",
+    "neural network"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Distributed or compute-cluster algorithms (leader election, consensus, load balancing, e.g. Raft, Paxos, round robin)",
+  "Network or graph community detection algorithms (Louvain, Girvan-Newman, label propagation)",
+  "Any machine-learning algorithm, not specifically clustering (random forest, SVM, linear regression)",
+  "Clustering tools or software rather than algorithms (Kubernetes, Hadoop, scikit-learn)",
+  "Disk or filesystem clusters (allocation units, cluster allocation algorithms)",
+  "Wireless sensor network or ad hoc network clustering protocols (LEACH, HEED)",
+  "Classification algorithms confused with clustering (k-nearest neighbors)"
+ ]
+}

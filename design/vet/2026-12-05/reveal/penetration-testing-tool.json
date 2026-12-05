@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Syzkaller",
+     "why": "Kernel fuzzer for finding bugs, not a web/network pentest tool."
+    },
+    {
+     "answer": "American Fuzzy Lop",
+     "why": "General-purpose fuzzer for crashes, not a pentest tool."
+    },
+    {
+     "answer": "OneFuzz",
+     "why": "Microsoft fuzzing orchestration platform, not a pentest tool."
+    },
+    {
+     "answer": "Immunity Debugger",
+     "why": "A debugger for exploit development, not a scanner or pentest tool."
+    },
+    {
+     "answer": "Garak",
+     "why": "LLM vulnerability scanner, not a web/network pentest tool."
+    },
+    {
+     "answer": "Gophish",
+     "why": "Phishing campaign tool, not testing web apps or networks for vulnerabilities."
+    },
+    {
+     "answer": "Ophcrack",
+     "why": "Offline password cracker, not web-focused testing."
+    },
+    {
+     "answer": "Kismet",
+     "why": "Wireless sniffer/detector, not a vulnerability testing tool."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Gophish",
+     "why": "Phishing simulation is social engineering, not probing systems or devices."
+    },
+    {
+     "answer": "Garak",
+     "why": "LLM red-teaming scanner, not a network, system or device tool."
+    },
+    {
+     "answer": "Maltego",
+     "why": "OSINT link-analysis tool, doesn't probe systems."
+    },
+    {
+     "answer": "theHarvester",
+     "why": "OSINT email/domain gathering, not probing for weaknesses."
+    },
+    {
+     "answer": "Acunetix",
+     "why": "Web app scanner, far from low-level or device probing."
+    },
+    {
+     "answer": "Netsparker",
+     "why": "Web app scanner, not systems/hardware."
+    },
+    {
+     "answer": "Cobalt Strike",
+     "why": "Commercial C2/red-team platform, not a probe for weaknesses."
+    },
+    {
+     "answer": "Social-Engineer Toolkit",
+     "why": "Social engineering framework, not probing systems."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Garak",
+     "why": "LLM probing tool, not a classic security assessment tool."
+    },
+    {
+     "answer": "OneFuzz",
+     "why": "Fuzzing orchestration platform, not a classic pentest tool."
+    },
+    {
+     "answer": "Syzkaller",
+     "why": "Kernel fuzzer, not a classic assessment tool."
+    },
+    {
+     "answer": "American Fuzzy Lop",
+     "why": "Fuzzer for bug finding, not a textbook pentest tool."
+    },
+    {
+     "answer": "Immunity Debugger",
+     "why": "Debugger, not a scanner, exploit framework or cracker."
+    },
+    {
+     "answer": "Gophish",
+     "why": "Phishing toolkit, not a classic assessment tool."
+    },
+    {
+     "answer": "Sliver",
+     "why": "Modern C2 framework, not a classic textbook tool."
+    },
+    {
+     "answer": "Covenant",
+     "why": "Modern .NET C2 framework, not a classic textbook tool."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Syzkaller",
+     "why": "Obscure kernel fuzzer, not a hacker tool I know from Kali."
+    },
+    {
+     "answer": "OneFuzz",
+     "why": "Corporate fuzzing platform, not a hacker tool."
+    },
+    {
+     "answer": "Garak",
+     "why": "AI model scanner, doesn't feel like a hacker tool."
+    },
+    {
+     "answer": "Immunity Debugger",
+     "why": "Plain debugger, not a hacking tool."
+    },
+    {
+     "answer": "American Fuzzy Lop",
+     "why": "Developer fuzzer, not a hacker tool."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a combinatorial optimization heuristic",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Probably asks for algorithms used to approximate hard optimization problems like routing or scheduling; they widen it to any well-known search or optimization algorithm and are unsure what 'combinatorial' excludes.",
+   "answers": [
+    "genetic algorithm",
+    "simulated annealing",
+    "greedy algorithm",
+    "hill climbing",
+    "gradient descent",
+    "A*"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for heuristics or metaheuristics used for hard placement, routing and scheduling problems such as in EDA or chip layout, so they lean toward practical local-search methods.",
+   "answers": [
+    "simulated annealing",
+    "greedy",
+    "genetic algorithm",
+    "tabu search",
+    "hill climbing",
+    "2-opt"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for named heuristics or metaheuristics for NP-hard combinatorial problems like TSP, knapsack and graph coloring, so they list classic approximation and local-search methods.",
+   "answers": [
+    "simulated annealing",
+    "genetic algorithm",
+    "tabu search",
+    "ant colony optimization",
+    "nearest neighbor",
+    "local search"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure of the jargon, they take it as 'name a clever algorithm or trick for solving hard puzzle-like optimization problems such as the traveling salesman problem', and widen it to any optimization or pathfinding method.",
+   "answers": [
+    "genetic algorithm",
+    "traveling salesman",
+    "A*",
+    "brute force",
+    "greedy algorithm",
+    "simulated annealing"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any metaheuristic or nature-inspired algorithm in general, such as particle swarm or ant colony, regardless of the combinatorial aspect",
+  "Specific problem-tailored heuristics like nearest neighbor, 2-opt, Lin-Kernighan, or first-fit decreasing, rather than general metaheuristics",
+  "Names of the combinatorial optimization problems themselves, such as TSP, knapsack, or bin packing, mistaking problems for heuristics",
+  "Exact methods used with heuristics, such as branch and bound, dynamic programming, or integer linear programming",
+  "Pathfinding and graph search algorithms such as A*, Dijkstra, or beam search",
+  "Continuous optimization methods such as gradient descent or Adam, from readers who ignore 'combinatorial'",
+  "Solver software or libraries such as OR-Tools, Gurobi, or CPLEX rather than heuristics"
+ ]
+}

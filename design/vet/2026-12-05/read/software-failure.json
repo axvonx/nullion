@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a software failure",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a famous software bug or outage, likely a production incident or well-known crash, thinking mostly of web/cloud services and notable incidents.",
+   "answers": [
+    "CrowdStrike outage",
+    "Heartbleed",
+    "Log4Shell",
+    "left-pad",
+    "Cloudflare outage",
+    "null pointer exception"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a historic, famous software failure with real-world consequences, especially in safety-critical or embedded systems, widening to include hardware-adjacent bugs.",
+   "answers": [
+    "Therac-25",
+    "Ariane 5",
+    "Mars Climate Orbiter",
+    "Toyota unintended acceleration",
+    "Pentium FDIV bug",
+    "Patriot missile failure"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic case study of software failure from textbooks and software engineering courses, i.e. famous historic bugs.",
+   "answers": [
+    "Therac-25",
+    "Ariane 5",
+    "Y2K",
+    "Mars Climate Orbiter",
+    "Knight Capital",
+    "Patriot missile"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something that crashed or broke in software I've experienced or heard of, such as a blue screen, a bad update, or a broken game launch, narrowing toward consumer-facing failures.",
+   "answers": [
+    "blue screen of death",
+    "CrowdStrike",
+    "Cyberpunk 2077 launch",
+    "Y2K",
+    "crash",
+    "Windows update"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a type of failure or error generically (crash, freeze, memory leak, deadlock, buffer overflow, segfault, race condition, infinite loop)",
+  "Name a specific error message or code (404, BSOD, kernel panic, segmentation fault, stack overflow)",
+  "Name a software bug category or vulnerability class (buffer overflow, SQL injection, race condition, integer overflow)",
+  "Name a failed software project or product (Windows Vista, Healthcare.gov, Duke Nukem Forever, Google Wave)",
+  "Name a failed software project that was cancelled or went massively over budget (FBI Virtual Case File, Denver airport baggage system)",
+  "Name a famous security breach or exploit rather than a bug (Heartbleed, Log4Shell, Stuxnet, WannaCry)",
+  "Name a game-specific failure such as a buggy launch or glitch (Cyberpunk 2077, Fallout 76, E.T. for Atari)",
+  "Name a cause or mode of failure, such as bad input, memory exhaustion, or a bad deploy",
+  "Name a company or product that failed commercially (Windows Phone, Google+)"
+ ]
+}

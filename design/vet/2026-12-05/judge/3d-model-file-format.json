@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of web and interchange 3D (glTF, OBJ) and would reject 2D CAD, point-cloud and compression entries."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits it to CAD and 3D-printing mesh formats and would reject game and animation assets."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits it to mesh formats from graphics courses and would reject drawing, point-cloud and compression entries."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits it to formats met in Blender, modding and slicers and would reject niche CAD and scan formats."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "RAW",
+   "objection": "Generic extension, not a recognizable 3D model format (all four readings)."
+  },
+  {
+   "answer": "Draco",
+   "objection": "A mesh compression library, not a standalone model format (web dev, CS student, gamer)."
+  },
+  {
+   "answer": "E57",
+   "objection": "Point cloud scan data, not a model or mesh (web dev, CS student, gamer)."
+  },
+  {
+   "answer": "DWF",
+   "objection": "A design review and publishing format, not a model or mesh (web dev, CS student, gamer)."
+  },
+  {
+   "answer": "DWG",
+   "objection": "Mainly a 2D CAD drawing format, not a mesh or web model format (web dev, CS student)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Every reader holds a narrower sense (web, CAD/printing, mesh, or hobby tools), and the broad scope plus the assimp-harvested bank brings in 2D CAD, point-cloud, compression and generic entries that several readers see as not 3D model formats.",
+ "reword": "Name a 3D model or scene file format (e.g. OBJ, glTF)",
+ "sourcing": "curated",
+ "sourcing_why": "No single registry defines 3D model formats; members are real but must be assembled from many vendor, standard and engine sources, here largely the assimp format list.",
+ "structure": "fine"
+}

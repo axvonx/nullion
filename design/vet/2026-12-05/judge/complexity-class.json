@@ -1,0 +1,95 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "O(n)",
+   "verdict": "scope-out",
+   "why": "Big-O growth classes are a sensible reading of 'complexity class', but the scope excludes complexity notation."
+  },
+  {
+   "guess": "O(1)",
+   "verdict": "scope-out",
+   "why": "Same: Big-O notation is a common reading, but the scope excludes it."
+  },
+  {
+   "guess": "O(log n)",
+   "verdict": "scope-out",
+   "why": "Same: Big-O notation is a common reading, but the scope excludes it."
+  },
+  {
+   "guess": "O(n^2)",
+   "verdict": "scope-out",
+   "why": "Same: Big-O notation is a common reading, but the scope excludes it."
+  },
+  {
+   "guess": "O(n log n)",
+   "verdict": "scope-out",
+   "why": "Same: Big-O notation is a common reading, but the scope excludes it. DTIME(n log n) would score, which makes the rejection more jarring."
+  },
+  {
+   "guess": "O(2^n)",
+   "verdict": "scope-out",
+   "why": "Same: Big-O notation is a common reading, but the scope excludes it."
+  },
+  {
+   "guess": "NP-complete",
+   "verdict": "scope-out",
+   "why": "Players commonly call it a complexity class, but the scope treats it as a hardness category, not a class defined by a resource bound."
+  },
+  {
+   "guess": "NP-hard",
+   "verdict": "scope-out",
+   "why": "Players commonly call it a complexity class, but it is a hardness category that also covers non-decision problems, so the scope excludes it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "different",
+   "note": "Reads it as Big-O runtime growth classes, so none of their guesses can score."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "different",
+   "note": "Leads with Big-O growth forms and only then falls back to P and NP."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as theory classes like P, NP and PSPACE. Their NP-complete and NP-hard guesses are rejected, but the reading itself matches the scope."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "A vague Big-O or P vs NP idea; they mix class names with notation and hardness labels."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "AH",
+   "objection": "CS student: the arithmetic hierarchy is computability theory with no resource bound, so it is not a complexity class."
+  },
+  {
+   "answer": "RE",
+   "objection": "CS student and systems engineer: recursively enumerable is a computability class, not a resource-bounded one."
+  },
+  {
+   "answer": "PR",
+   "objection": "CS student and systems engineer: primitive recursive is computability theory, not a resource class."
+  },
+  {
+   "answer": "AuxPDA",
+   "objection": "CS student and gamer: the name reads as a machine model, not a class."
+  },
+  {
+   "answer": "#P",
+   "objection": "CS student: #P is a counting/function class, not a class of decision problems, so it conflicts with the scope's own exclusion."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Many players read 'complexity class' as Big-O growth notation, and their guesses are rejected. The reveal also includes computability classes like RE and AH that a textbook reader would not count as complexity classes.",
+ "reword": "Name a computational complexity class from theory (not Big-O notation)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The Complexity Zoo is an authoritative registry that lists the classes, and the bank was harvested from a wiki category.",
+ "structure": "fine"
+}

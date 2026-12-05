@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "minification",
+   "verdict": "scope-out",
+   "why": "A web dev sensibly reads build-tool optimizations as in, but minification is a bundler/minifier transform on source text, not a compiler code transformation; scope excludes it (though tree shaking got accepted, an inconsistency)."
+  },
+  {
+   "guess": "O3",
+   "verdict": "scope-out",
+   "why": "A flag/optimization level; a gamer reading it as a setting is sensible, but the scope explicitly excludes flags and levels."
+  },
+  {
+   "guess": "multithreading",
+   "verdict": "fair",
+   "why": "A runtime/programming concurrency technique, not a transformation a compiler applies to improve generated code."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes bundler/minifier optimizations (minification, tree shaking) that the scope excludes as non-compiler tools, yet the bank contains tree shaking."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits to GCC/LLVM machine-code and backend -O2/-O3 optimizations; would object to tree shaking, partial evaluation, deforestation, escape analysis, compile-time function execution."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits to classic textbook IR/data-flow passes; would object to tree shaking, profile-guided optimization, link-time optimization, automatic parallelization, mem2reg, code layout."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Thinks of flags, settings and tricks like O3; scope excludes flags and levels and the bank is technique names."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "tree shaking",
+   "objection": "Systems engineer and CS student: a JS bundler feature, not a compiler pass."
+  },
+  {
+   "answer": "speculative execution",
+   "objection": "Web dev, systems engineer, student and gamer: a CPU hardware mechanism, not a compiler transformation."
+  },
+  {
+   "answer": "profile-guided optimization",
+   "objection": "CS student: a build workflow, not a textbook pass (scope itself excludes it unless a named transformation)."
+  },
+  {
+   "answer": "loop-closed SSA",
+   "objection": "Several readers: an IR form/property, not an optimization."
+  },
+  {
+   "answer": "register allocation",
+   "objection": "Web dev: backend mechanism rather than an optimization; scope itself excludes it as a plain mechanism."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split between flags/build settings, bundler tricks and classic IR passes, and the bank itself contains out-of-scope items (speculative execution, PGO, register allocation, tree shaking, loop-closed SSA) that bother several readers.",
+ "reword": "Name a compiler optimization (a code transformation, not a flag)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named in textbooks, Wikipedia's category and LLVM/GCC docs, but must be assembled from many places with overlapping names.",
+ "structure": "fine"
+}

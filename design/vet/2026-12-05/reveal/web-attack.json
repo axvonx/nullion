@@ -1,0 +1,125 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "POODLE",
+     "why": "A TLS/SSL protocol-level attack, not an app-layer web vulnerability."
+    },
+    {
+     "answer": "BEAST",
+     "why": "A TLS cipher weakness, not a web app bug."
+    },
+    {
+     "answer": "Sweet32",
+     "why": "A block-cipher birthday attack, crypto rather than web app."
+    },
+    {
+     "answer": "Slowloris",
+     "why": "A connection-exhaustion DoS, not a vulnerability class in the app."
+    },
+    {
+     "answer": "Password spraying",
+     "why": "Credential guessing, not an exploit of a web app flaw."
+    },
+    {
+     "answer": "credential stuffing",
+     "why": "Reuse of leaked credentials, not an app vulnerability."
+    },
+    {
+     "answer": "Drive-by download",
+     "why": "Targets visitors' browsers, not the web application."
+    },
+    {
+     "answer": "LaTeX injection",
+     "why": "Not a standard web-app attack; too niche to sit with the OWASP-style items."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "CSV injection",
+     "why": "Hits spreadsheet software, not an internet or web-facing service."
+    },
+    {
+     "answer": "LaTeX injection",
+     "why": "A document-processing quirk, not a web attack."
+    },
+    {
+     "answer": "tabnabbing",
+     "why": "A browser UI trick, not an attack on services or the network."
+    },
+    {
+     "answer": "cursorjacking",
+     "why": "A UI deception trick, not a network or web-service attack."
+    },
+    {
+     "answer": "likejacking",
+     "why": "Social-media UI trickery, not a real network or service attack."
+    },
+    {
+     "answer": "DOM clobbering",
+     "why": "A quirk of browser-side JavaScript, not a web-facing service attack."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Password spraying",
+     "why": "An authentication guessing attack, not a classic web-application category."
+    },
+    {
+     "answer": "credential stuffing",
+     "why": "Uses leaked credentials, not a web-security textbook category."
+    },
+    {
+     "answer": "Drive-by download",
+     "why": "A client-side malware delivery method, not a web app or protocol attack."
+    },
+    {
+     "answer": "Sweet32",
+     "why": "A cipher attack, not a web-protocol chapter item."
+    },
+    {
+     "answer": "BEAST",
+     "why": "A TLS cipher attack, not a web application attack."
+    },
+    {
+     "answer": "cursorjacking",
+     "why": "Too obscure and UI-level to be a classic category."
+    },
+    {
+     "answer": "likejacking",
+     "why": "A niche social-media variant, not a classic category."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "CSV injection",
+     "why": "Attacks spreadsheets, not websites or online services."
+    },
+    {
+     "answer": "LaTeX injection",
+     "why": "Concerns document typesetting, not something that happens online."
+    },
+    {
+     "answer": "Zip slip",
+     "why": "An archive-extraction flaw, not an online or website attack."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

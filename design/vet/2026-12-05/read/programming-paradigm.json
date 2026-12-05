@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a programming paradigm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asked to name a style of programming like OOP or functional, which they would take as the mainstream paradigms they use day to day.",
+   "answers": [
+    "object oriented",
+    "functional",
+    "procedural",
+    "imperative",
+    "declarative",
+    "event driven"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asked to name a way of structuring programs, which they would narrow toward low-level and systems styles but still start with the classic big names.",
+   "answers": [
+    "procedural",
+    "imperative",
+    "object oriented",
+    "functional",
+    "event driven",
+    "concurrent"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asked to name a formal programming paradigm from the textbook taxonomy, such as imperative, declarative, or logic programming.",
+   "answers": [
+    "imperative",
+    "declarative",
+    "functional",
+    "object-oriented",
+    "logic",
+    "procedural"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asked to name a kind of programming approach, which they only half know and would limit to the few terms they have heard, mainly OOP.",
+   "answers": [
+    "oop",
+    "object oriented",
+    "functional",
+    "procedural",
+    "scripting",
+    "event driven"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrower: only the major top-level families (imperative, declarative, functional, OOP, logic), excluding sub-styles like aspect-oriented or reactive.",
+  "Wider: any named programming style, methodology or architecture, including agile, microservices, test-driven development, or design patterns.",
+  "Wider: concurrency and execution models such as parallel, concurrent, actor model, dataflow, and reactive programming.",
+  "Languages mistaken for paradigms: a player may type a language such as Python, Java, or Haskell, or a language family, as the answer.",
+  "Narrower: a programming paradigm in the hardware or embedded sense, such as interrupt-driven or real-time programming."
+ ]
+}

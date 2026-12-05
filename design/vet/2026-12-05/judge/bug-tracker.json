@@ -1,0 +1,85 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "sentry",
+   "verdict": "scope-out",
+   "why": "Many players read 'bug tracker' as covering error monitoring, but the scope excludes crash and telemetry reporters like Sentry."
+  },
+  {
+   "guess": "gerrit",
+   "verdict": "fair",
+   "why": "Gerrit is a code review tool, not a defect tracker."
+  },
+  {
+   "guess": "github",
+   "verdict": "bank-gap",
+   "why": "Players mean GitHub Issues, which is in scope and in the bank. The bare forge name is just an alias the matcher misses."
+  },
+  {
+   "guess": "trello",
+   "verdict": "scope-out",
+   "why": "Many players treat Trello as an issue or ticket tool, but the scope excludes generic kanban and task boards."
+  },
+  {
+   "guess": "discord",
+   "verdict": "fair",
+   "why": "Discord is a chat platform, not a bug tracking system."
+  },
+  {
+   "guess": "steam",
+   "verdict": "fair",
+   "why": "Steam is a game store and community, not a bug tracking system."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes general ticketing and project tools. Their reveal objections to niche tools are mostly obscurity, though Savannah's forge status has some weight."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds dedicated defect trackers, leaning open-source and long-standing. Objects to agile and SaaS planning tools such as Shortcut, Rally, Pivotal Tracker, Azure Boards and BugHerd."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Widens to general issue trackers, so Trello and GitHub get typed. Their reveal objections are mild."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as a site where users report bugs. Typed GitHub, Trello, Discord and Steam. Objects to enterprise ALM tools like Polarion, codebeamer and ClearQuest."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Shortcut",
+   "objection": "Systems engineer and CS student: a project management tool rather than a defect tracker."
+  },
+  {
+   "answer": "Rally",
+   "objection": "Systems engineer: an agile planning product, not a defect tracker."
+  },
+  {
+   "answer": "Pivotal Tracker",
+   "objection": "Systems engineer: an agile story tracker, not a defect tracker."
+  },
+  {
+   "answer": "Azure Boards",
+   "objection": "Systems engineer: a corporate work-item board, not a dedicated defect tracker."
+  },
+  {
+   "answer": "BugHerd",
+   "objection": "Systems engineer: a website feedback tool for web clients, not a defect tracker."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players blur dedicated defect trackers with crash reporters, kanban boards and hosting platforms. Sentry, Trello and GitHub were turned away, and agile planning tools in the bank bother stricter readers.",
+ "reword": "Name a dedicated bug or issue tracker (not a crash reporter or task board)",
+ "sourcing": "curated",
+ "sourcing_why": "Real, named systems, but they must be assembled from many vendors, forges and historical projects with no single registry.",
+ "structure": "fine"
+}

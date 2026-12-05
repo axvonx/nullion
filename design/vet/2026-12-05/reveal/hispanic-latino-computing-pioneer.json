@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Ellen Ochoa",
+     "why": "She's an astronaut and engineer, not a tech figure or founder."
+    },
+    {
+     "answer": "Manuel Sadosky",
+     "why": "Mid-century Argentine mathematician; not a modern tech figure."
+    },
+    {
+     "answer": "Eric Goles",
+     "why": "Chilean mathematician; not a tech founder or engineer."
+    },
+    {
+     "answer": "Verónica Becher",
+     "why": "Theoretical researcher; not a tech figure."
+    },
+    {
+     "answer": "Leopoldo Bertossi",
+     "why": "Database theory academic, not a known tech person."
+    },
+    {
+     "answer": "Marcelo Arenas",
+     "why": "Database theory academic, not a known tech person."
+    },
+    {
+     "answer": "Héctor Geffner",
+     "why": "AI planning academic, not a founder or engineer."
+    },
+    {
+     "answer": "Eduardo Sontag",
+     "why": "Control theory and math academic, not tech."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Ellen Ochoa",
+     "why": "Astronaut and optical-systems researcher, not a computing pioneer."
+    },
+    {
+     "answer": "César Hidalgo",
+     "why": "Physicist and data/economics researcher, not systems or hardware."
+    },
+    {
+     "answer": "Marina Umaschi Bers",
+     "why": "Child-development and education researcher, not hardware or systems."
+    },
+    {
+     "answer": "Matías Duarte",
+     "why": "UI designer, not hardware or systems engineering."
+    },
+    {
+     "answer": "Guillermo Rauch",
+     "why": "Web entrepreneur (Vercel), not foundational systems work."
+    },
+    {
+     "answer": "Luis von Ahn",
+     "why": "Entrepreneur (Duolingo), not foundational systems or hardware."
+    },
+    {
+     "answer": "Carlos Gershenson",
+     "why": "Complex systems and artificial life researcher, not computing hardware."
+    },
+    {
+     "answer": "Manuel Sadosky",
+     "why": "Mathematician who introduced computing in Argentina; not hardware or systems."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Ellen Ochoa",
+     "why": "Astronaut and engineer, not a CS figure."
+    },
+    {
+     "answer": "Guillermo Rauch",
+     "why": "Startup founder, not a historically significant CS figure."
+    },
+    {
+     "answer": "Matías Duarte",
+     "why": "Android UI designer, not an academic or inventor in textbooks."
+    },
+    {
+     "answer": "Federico Mena Quintero",
+     "why": "GNOME open-source developer, not textbook CS history."
+    },
+    {
+     "answer": "Juan Linietsky",
+     "why": "Godot game engine developer, not textbook CS history."
+    },
+    {
+     "answer": "César Hidalgo",
+     "why": "Physicist and data scientist, not a CS pioneer."
+    },
+    {
+     "answer": "Marina Umaschi Bers",
+     "why": "Education researcher, not a CS pioneer."
+    },
+    {
+     "answer": "Miguel de Icaza",
+     "why": "Open-source developer and entrepreneur, not textbook CS history."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Alberto O. Mendelzon",
+     "why": "Obscure database theorist; not a well-known tech or games person."
+    },
+    {
+     "answer": "Eric Goles",
+     "why": "Mathematician in cellular automata theory, not a well-known tech figure."
+    },
+    {
+     "answer": "Verónica Becher",
+     "why": "Theoretical computer scientist, not a known tech figure."
+    },
+    {
+     "answer": "Leopoldo Bertossi",
+     "why": "Database theory academic, not a known tech figure."
+    },
+    {
+     "answer": "Marcelo Arenas",
+     "why": "Database theory academic, not a known tech figure."
+    },
+    {
+     "answer": "Eduardo Sontag",
+     "why": "Control theory and math academic, not tech or games."
+    },
+    {
+     "answer": "Héctor Geffner",
+     "why": "AI planning academic, not a known tech or games figure."
+    },
+    {
+     "answer": "Sergio Rajsbaum",
+     "why": "Distributed computing theorist, not a known tech figure."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

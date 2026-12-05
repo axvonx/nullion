@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a software license",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asked for an open-source or code license that governs software, so they think of the common licenses seen on GitHub and npm repos.",
+   "answers": [
+    "MIT",
+    "Apache 2.0",
+    "GPL",
+    "BSD",
+    "ISC",
+    "AGPL"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asked for a software licensing terms, mostly open-source and copyleft licenses relevant to kernels, firmware and toolchains, with some interest in permissive ones for embedded use.",
+   "answers": [
+    "GPL",
+    "GPLv2",
+    "LGPL",
+    "BSD",
+    "MIT",
+    "Apache 2.0"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asked for a named software license, probably the classic open-source ones taught in courses, and they widen it to include proprietary and public-domain-style licenses.",
+   "answers": [
+    "GPL",
+    "MIT",
+    "Apache",
+    "BSD",
+    "Creative Commons",
+    "Mozilla Public License"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asked for a license that comes with software or games, so they think of the EULA and well-known open-source licenses they have seen in app credits or mod packs.",
+   "answers": [
+    "EULA",
+    "MIT",
+    "GPL",
+    "Creative Commons",
+    "Apache",
+    "Steam license"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a proprietary or commercial license type (EULA, shareware, freeware, per-seat, subscription) rather than an open-source one",
+  "Name an open-source license only, as approved by the OSI",
+  "Name a copyleft license only (GPL, AGPL, LGPL, MPL)",
+  "Name a permissive license only (MIT, BSD, Apache, ISC)",
+  "Name a license for non-code content such as Creative Commons, treated as a software-adjacent license",
+  "Name a specific licensed software product or licensing scheme (Windows license, Microsoft 365, Adobe Creative Cloud, Steam key)",
+  "Name a licensing model or distribution category (freeware, shareware, trial, OEM, volume license, site license)",
+  "Name a license key or activation system (product key, DRM, FlexNet)",
+  "Name a specific version of a license (GPLv3, Apache 2.0) rather than the family"
+ ]
+}

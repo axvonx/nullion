@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a software testing technique",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asks for a way of testing software, mostly the everyday kinds like unit, integration and end-to-end tests, and maybe TDD; they read 'technique' loosely as any testing type or practice.",
+   "answers": [
+    "unit testing",
+    "integration testing",
+    "end to end testing",
+    "regression testing",
+    "TDD",
+    "smoke testing"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for a method of verifying software, and they lean toward low-level and robustness approaches such as fuzzing, hardware-in-the-loop and static analysis, while also accepting the standard test levels.",
+   "answers": [
+    "fuzzing",
+    "unit testing",
+    "hardware in the loop",
+    "static analysis",
+    "regression testing",
+    "stress testing"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for a named technique from the software engineering textbook taxonomy, such as black-box or white-box testing, and they read it as a classification question.",
+   "answers": [
+    "black box testing",
+    "white box testing",
+    "unit testing",
+    "integration testing",
+    "boundary value analysis",
+    "equivalence partitioning"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for how software gets tested, which they narrow to things they have seen in games and apps, like beta testing, QA playtesting and bug hunting, and they know few formal names.",
+   "answers": [
+    "beta testing",
+    "playtesting",
+    "QA",
+    "alpha testing",
+    "stress testing",
+    "unit testing"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrower: only formal, named techniques from the ISTQB or textbook canon, such as boundary value analysis, equivalence partitioning, decision table testing, state transition testing.",
+  "Wider: any software quality assurance activity, including code review, static analysis, linting, and formal verification, not only running tests.",
+  "Levels read as techniques: unit, integration, system and acceptance testing.",
+  "Types read as techniques: performance, load, security, usability, and accessibility testing.",
+  "Specific tools or frameworks read as techniques, such as Selenium, JUnit, pytest, Jest, Cypress.",
+  "Methodologies and practices: TDD, BDD, continuous integration, A/B testing, canary releases, chaos engineering.",
+  "Security-focused: penetration testing, fuzzing, and red teaming.",
+  "Pass/fail oracles: mutation testing, property-based testing, snapshot testing, and the other approaches for generating or judging tests."
+ ]
+}

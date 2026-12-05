@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a collision detection algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Probably game or graphics collision detection like bounding boxes between objects, though they might also wonder about hash collisions or network collisions, and would settle on the game-physics meaning.",
+   "answers": [
+    "AABB",
+    "bounding box",
+    "SAT",
+    "GJK",
+    "circle collision",
+    "quadtree"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Could mean network collision detection like CSMA/CD on Ethernet, or hash collision handling, but would widen to include the physics sense since the prompt is ambiguous; first instinct is networking.",
+   "answers": [
+    "CSMA/CD",
+    "CSMA/CA",
+    "AABB",
+    "GJK",
+    "SAT",
+    "separating axis theorem"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Computational geometry and graphics collision detection between shapes, with the textbook set being broad-phase and narrow-phase methods, though CSMA/CD from networking class also comes to mind.",
+   "answers": [
+    "GJK",
+    "separating axis theorem",
+    "AABB",
+    "sweep and prune",
+    "BVH",
+    "CSMA/CD"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "How games detect when objects hit each other, such as hitboxes and bounding boxes, without knowing formal algorithm names beyond the common ones.",
+   "answers": [
+    "hitbox",
+    "bounding box",
+    "raycasting",
+    "AABB",
+    "pixel perfect collision",
+    "bounding sphere"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Network medium-access collision detection, such as CSMA/CD on Ethernet or CSMA/CA on Wi-Fi",
+  "Hash table collision handling, such as chaining, open addressing or linear probing",
+  "Cryptographic hash collision-finding attacks, such as birthday attack or Pollard's rho",
+  "Spatial partitioning data structures for broad-phase collision, such as quadtree, octree, BVH, k-d tree or spatial hash",
+  "Continuous collision detection or swept volume methods for fast-moving objects, as opposed to discrete tests",
+  "Ray casting or ray tracing intersection tests, such as Möller-Trumbore ray-triangle",
+  "Collision detection in robotics motion planning, such as FCL or RRT collision checks",
+  "Distributed systems write-conflict or version-collision detection, such as vector clocks"
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Solitaire",
+     "why": "Card-deck cipher from a novel; not something I'd ever see in TLS or software."
+    },
+    {
+     "answer": "Schlüsselgerät 41",
+     "why": "A WWII rotor machine, not a software stream cipher."
+    },
+    {
+     "answer": "Lorenz cipher",
+     "why": "A WWII teleprinter machine; I wouldn't call it an algorithm I'd use."
+    },
+    {
+     "answer": "Content Scramble System",
+     "why": "DVD copy protection, not a general encryption algorithm I'd think of."
+    },
+    {
+     "answer": "Crypto1",
+     "why": "A smartcard (MIFARE) cipher, not a developer-facing algorithm."
+    },
+    {
+     "answer": "Hitag2",
+     "why": "A car-key immobilizer cipher; not something I'd use."
+    },
+    {
+     "answer": "shrinking generator",
+     "why": "A keystream construction, not a named cipher I'd recognize."
+    },
+    {
+     "answer": "alternating step generator",
+     "why": "A keystream construction, not a named cipher I'd recognize."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Solitaire",
+     "why": "A pen-and-paper deck cipher, not a keystream generator in hardware."
+    },
+    {
+     "answer": "one-time pad",
+     "why": "A theoretical scheme with a truly random key, not a keystream generator."
+    },
+    {
+     "answer": "Schlüsselgerät 41",
+     "why": "A mechanical rotor machine, not an LFSR or stream cipher."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Schlüsselgerät 41",
+     "why": "A rotor machine (Hagelin type), not a textbook stream cipher."
+    },
+    {
+     "answer": "Content Scramble System",
+     "why": "A DVD scrambling scheme; I'd not classify it with textbook stream ciphers."
+    },
+    {
+     "answer": "Solitaire",
+     "why": "A manual deck-based cipher, not a standard stream cipher."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Solitaire",
+     "why": "It's a card game, so why does it count as encryption?"
+    },
+    {
+     "answer": "Schlüsselgerät 41",
+     "why": "A WWII machine I'd never connect to streaming or Wi-Fi."
+    },
+    {
+     "answer": "Lorenz cipher",
+     "why": "A WWII machine, nothing to do with streaming or Wi-Fi."
+    },
+    {
+     "answer": "Content Scramble System",
+     "why": "DVD protection; not what I'd call a stream cipher."
+    },
+    {
+     "answer": "Hitag2",
+     "why": "Car key fob cipher; it doesn't protect streams or Wi-Fi."
+    },
+    {
+     "answer": "Crypto1",
+     "why": "Keycard cipher; doesn't relate to streams or Wi-Fi."
+    },
+    {
+     "answer": "FISH",
+     "why": "Sounds like a joke answer, not an encryption name."
+    },
+    {
+     "answer": "Scream",
+     "why": "Sounds like a joke answer, not an encryption name."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "ctemplate",
+     "why": "A C++ library for templating, not something I'd think of as a web framework engine."
+    },
+    {
+     "answer": "Grantlee",
+     "why": "A Qt/C++ library; not a web-framework template engine I know."
+    },
+    {
+     "answer": "Template Attribute Language",
+     "why": "That's a spec (TAL), not an engine itself; Chameleon or Zope implement it."
+    },
+    {
+     "answer": "Jakarta Server Pages",
+     "why": "It's a server page technology, not quite a template engine in my sense."
+    },
+    {
+     "answer": "Closure Templates",
+     "why": "Feels more like a Google compile-to-JS toolkit than a plain template engine."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Pug",
+     "why": "A frontend HTML-shorthand engine, not a generic string or config templating tool."
+    },
+    {
+     "answer": "Haml",
+     "why": "An HTML abstraction markup language, not a generic text templating engine."
+    },
+    {
+     "answer": "Emblem.js",
+     "why": "A frontend HTML shorthand for Ember/Handlebars, not generic templating."
+    },
+    {
+     "answer": "Razor",
+     "why": "ASP.NET view syntax, tied to a web framework rather than generic text templating."
+    },
+    {
+     "answer": "Blade",
+     "why": "A Laravel view engine; framework-specific, not generic string templating."
+    },
+    {
+     "answer": "Plates",
+     "why": "A native PHP view library for web pages, not generic templating."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Template Attribute Language",
+     "why": "A specification/language, not an engine, so it doesn't fit the textbook notion."
+    },
+    {
+     "answer": "Jakarta Server Pages",
+     "why": "A server-side page technology, not a classic template engine."
+    },
+    {
+     "answer": "hmpl",
+     "why": "A tiny, niche client-side server-request template language, not a textbook engine."
+    },
+    {
+     "answer": "Emblem.js",
+     "why": "A markup dialect compiling to Handlebars, not an engine in its own right."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Go templates",
+     "why": "Sounds like a programming-language feature, not a site or document template tool."
+    },
+    {
+     "answer": "Closure Templates",
+     "why": "Sounds like a code feature, not a template maker."
+    },
+    {
+     "answer": "Template Attribute Language",
+     "why": "Sounds like a language spec, not a template tool."
+    },
+    {
+     "answer": "Text::Template",
+     "why": "A Perl module name, not a theme or design tool."
+    },
+    {
+     "answer": "EEx",
+     "why": "Cryptic programmer tool for Elixir, not a template maker for sites or documents."
+    },
+    {
+     "answer": "ctemplate",
+     "why": "A C++ library, not a site theme or design tool."
+    },
+    {
+     "answer": "Grantlee",
+     "why": "A Qt code library, not a design tool."
+    },
+    {
+     "answer": "Jakarta Server Pages",
+     "why": "Enterprise server tech, not a template maker."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

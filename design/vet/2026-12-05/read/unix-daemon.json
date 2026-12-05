@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a Unix daemon",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a background service process on a Linux/Unix server, like the ones they run nginx or cron on, probably the common well-known ones.",
+   "answers": [
+    "sshd",
+    "nginx",
+    "cron",
+    "httpd",
+    "mysqld",
+    "systemd"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a long-running background system process on Unix-like systems, typically ending in d, including low-level ones like udev and init-related services.",
+   "answers": [
+    "udevd",
+    "syslogd",
+    "crond",
+    "sshd",
+    "init",
+    "dhcpcd"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a classic Unix daemon as described in OS textbooks, a background process that is not tied to a terminal, with the traditional d suffix.",
+   "answers": [
+    "inetd",
+    "cron",
+    "syslogd",
+    "sshd",
+    "init",
+    "lpd"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a background service on Linux or Mac that runs by itself, from things seen in Task Manager-like tools or a home server or Raspberry Pi setup.",
+   "answers": [
+    "sshd",
+    "cron",
+    "systemd",
+    "apache",
+    "samba",
+    "pulseaudio"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a daemon in the sense of the BSD mascot (BSD Daemon, Beastie), not a process",
+  "Name a daemon strictly as a process whose name ends in d, excluding services without that suffix like cron or init",
+  "Name a daemon specific to macOS, such as launchd, mDNSResponder, or cfprefsd",
+  "Name a Unix daemon in the original 1960s MIT Project MAC sense, such as early historic ones like lpd or Maxwell's demon reference",
+  "Name a daemon in the mythological or demon sense (Greek daimon, Maxwell's demon), with Unix as a framing",
+  "Name a daemon from fiction or games with Unix in the title, such as Daemon (Suarez novel)",
+  "Name any network server program, such as web or mail servers, rather than a system-level daemon",
+  "Name a daemon included only in a specific Unix flavour, such as BSD (pf, ntpd) or Solaris (SMF, inetd)"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a CPU side-channel attack",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a well-known named CPU vulnerability that leaks data through side channels, mostly the famous branded speculative-execution ones, and probably also timing attacks they know from web security.",
+   "answers": [
+    "Spectre",
+    "Meltdown",
+    "timing attack",
+    "Rowhammer",
+    "Foreshadow",
+    "cache timing attack"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any physical or microarchitectural side-channel technique against a processor, including power analysis and cache attacks, not only the branded transient-execution bugs.",
+   "answers": [
+    "Spectre",
+    "Meltdown",
+    "Prime+Probe",
+    "Flush+Reload",
+    "power analysis",
+    "DPA"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic side-channel attack on a CPU or on crypto running on it, covering cache, timing, and power attacks, plus the well-known Spectre family.",
+   "answers": [
+    "Spectre",
+    "Meltdown",
+    "timing attack",
+    "cache attack",
+    "power analysis",
+    "Flush+Reload"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a famous CPU security flaw with a catchy name, especially ones that caused Intel or AMD performance patches, not worrying whether it is strictly a side channel.",
+   "answers": [
+    "Spectre",
+    "Meltdown",
+    "Downfall",
+    "Zenbleed",
+    "Rowhammer",
+    "Foreshadow"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only named speculative or transient-execution vulnerabilities (Spectre, Meltdown, MDS, Foreshadow, ZombieLoad, Retbleed)",
+  "Only cache-based attacks (Prime+Probe, Flush+Reload, Evict+Time)",
+  "Only physical or hardware-level side channels such as power analysis, EM, acoustic, and fault injection",
+  "Any CPU vulnerability or exploit, including non-side-channel bugs like Zenbleed or Downfall and memory attacks like Rowhammer",
+  "Attack techniques or categories (timing attack, power analysis) rather than named vulnerabilities",
+  "Attacks that target a specific vendor's CPU, such as an Intel-only or AMD-only flaw (e.g., SGAxe, Inception)",
+  "Attacks on cryptographic implementations that exploit CPU behavior (e.g., Lucky Thirteen, key recovery via cache timing)"
+ ]
+}

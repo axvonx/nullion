@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "scipy.integrate.solve_bvp",
+     "why": "That solves boundary value problems, not initial-value ODE problems, so it's not quite an ODE solver."
+    },
+    {
+     "answer": "bvp4c",
+     "why": "It's a MATLAB boundary value problem solver, not a plain ODE solver."
+    },
+    {
+     "answer": "COLNEW",
+     "why": "It's a Fortran boundary value problem code, not what I'd call an ODE solver."
+    },
+    {
+     "answer": "DDASSL",
+     "why": "It targets differential-algebraic systems, not ODEs."
+    },
+    {
+     "answer": "DASPK",
+     "why": "It's a DAE solver, not an ODE solver."
+    },
+    {
+     "answer": "dde23",
+     "why": "It solves delay differential equations, which aren't ODEs."
+    },
+    {
+     "answer": "RADAR5",
+     "why": "It's a solver for delay and DAE systems, not plain ODEs."
+    },
+    {
+     "answer": "ode15i",
+     "why": "It solves fully implicit DAEs, not ODEs in the usual form."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Maple dsolve",
+     "why": "It's a symbolic solver in a CAS, not a numerical integration method for simulation or control."
+    },
+    {
+     "answer": "SymPy dsolve",
+     "why": "It's symbolic algebra, not numerical integration for simulation code."
+    },
+    {
+     "answer": "DSolve",
+     "why": "It's Mathematica's symbolic solver, not a numerical integrator."
+    },
+    {
+     "answer": "Maxima ode2",
+     "why": "It's symbolic closed-form solving, not numerical integration."
+    },
+    {
+     "answer": "shooting method",
+     "why": "It's a technique for boundary value problems, not an integrator."
+    },
+    {
+     "answer": "bvp4c",
+     "why": "It solves boundary value problems, which is not what I'd run in simulation or control loops."
+    },
+    {
+     "answer": "dde23",
+     "why": "It's for delay differential equations, not ODEs."
+    },
+    {
+     "answer": "DASSL",
+     "why": "It's a DAE solver, not an ODE integrator."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Maple dsolve",
+     "why": "It's a software command, not a named numerical method from my courses."
+    },
+    {
+     "answer": "SymPy dsolve",
+     "why": "It's a library function and symbolic, not a numerical method."
+    },
+    {
+     "answer": "DSolve",
+     "why": "It's a Mathematica function, not a numerical algorithm."
+    },
+    {
+     "answer": "Maxima ode2",
+     "why": "It's a software routine for symbolic solving, not a numerical method."
+    },
+    {
+     "answer": "shooting method",
+     "why": "It's a boundary value problem technique, not a method for ODE initial value problems."
+    },
+    {
+     "answer": "scipy.integrate.solve_bvp",
+     "why": "It's a library function for boundary value problems."
+    },
+    {
+     "answer": "bvp4c",
+     "why": "It's a software tool for boundary value problems, not a textbook ODE method."
+    },
+    {
+     "answer": "dde23",
+     "why": "It handles delay differential equations, not ODEs, and is a software tool."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Störmer-Verlet",
+     "why": "It sounds like a physics integration trick, not an equation solver."
+    },
+    {
+     "answer": "Forest-Ruth",
+     "why": "It's an obscure name that doesn't read as a solver to me."
+    },
+    {
+     "answer": "Yoshida method",
+     "why": "It's a name I can't connect to solving equations."
+    },
+    {
+     "answer": "BDF",
+     "why": "It's an acronym that doesn't look like a solver, and I wouldn't guess it counts."
+    },
+    {
+     "answer": "Gear",
+     "why": "It makes me think of equipment, not an equation solver."
+    },
+    {
+     "answer": "IDA",
+     "why": "It's a short name that doesn't look like a solver, and I'd think of a disassembler."
+    },
+    {
+     "answer": "shooting method",
+     "why": "It sounds like a game mechanic, not a math method."
+    },
+    {
+     "answer": "Gill's method",
+     "why": "It's a person's name that doesn't suggest a solver."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

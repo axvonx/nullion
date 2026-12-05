@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "gzip",
+   "verdict": "scope-out",
+   "why": "A sensible reading (compression tool people use for files and HTTP) includes it, but scope excludes programs named by command; DEFLATE is accepted instead, so the player feels cheated."
+  },
+  {
+   "guess": "zip",
+   "verdict": "scope-out",
+   "why": "Common reading counts ZIP as a lossless compression method, but scope excludes archive formats and the command; DEFLATE is the underlying algorithm."
+  },
+  {
+   "guess": "rar",
+   "verdict": "scope-out",
+   "why": "Hobbyist reasonably treats RAR as a lossless compressor, but it is an archive format/program, which scope excludes."
+  },
+  {
+   "guess": "7z",
+   "verdict": "scope-out",
+   "why": "Archive format/program excluded by scope; the underlying algorithm LZMA is in the bank, but a player naming 7z feels cheated."
+  },
+  {
+   "guess": "png",
+   "verdict": "scope-out",
+   "why": "PNG is a lossless image format that a sensible reading includes, but scope judges algorithms not file formats; DEFLATE is what it uses."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes tools and formats (gzip, zip, PNG) that the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Algorithms and codecs, LZ-family and RLE; consistent with scope, though zstd was accepted as Zstandard."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants textbook algorithms only, excluding codecs and products; would object to FLAC, Apple Lossless Audio Codec, Apple Lossless, WavPack, Monkey's Audio, Dolby TrueHD, DTS-HD Master Audio, Huffyuv."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Thinks of tools and file formats (zip, rar, 7z, png), which scope excludes; also objects to abstract codes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "FLAC",
+   "objection": "Textbook-algorithm reader: a file format/codec, not an algorithm."
+  },
+  {
+   "answer": "Dolby TrueHD",
+   "objection": "Textbook-algorithm reader: a commercial audio format, not an algorithm."
+  },
+  {
+   "answer": "WavPack",
+   "objection": "Textbook-algorithm reader: a tool and format, not an algorithm."
+  },
+  {
+   "answer": "Huffyuv",
+   "objection": "Textbook-algorithm reader: a software video codec, not an algorithm."
+  },
+  {
+   "answer": "Apple Lossless Audio Codec",
+   "objection": "Textbook-algorithm reader: a codec product, not an algorithm."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players naturally name tools and formats (gzip, zip, rar, 7z, png), which are turned away, while the bank also holds product codecs that strict-algorithm readers dispute.",
+ "reword": "Name a lossless compression algorithm (not a program or file format)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named algorithms but must be assembled from wiki categories and codec lists; no single registry defines them.",
+ "structure": "fine"
+}

@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "AF_UNSPEC",
+   "verdict": "fair",
+   "why": "It is a sentinel meaning 'unspecified', not a real family; the scope explicitly excludes it and a sensible player would accept that."
+  },
+  {
+   "guess": "MAC",
+   "verdict": "fair",
+   "why": "A MAC address is a generic address word, not a socket address family; the link-layer family is AF_PACKET or AF_LINK."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads it as the AF_ constants passed to socket(); matches, though they would object to AF_ALG, AF_KEY, AF_ROUTE and AF_XDP as not addressing endpoints (mild, and these are in scope)."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as the AF_ domain constants of the BSD/POSIX/Linux API, going to Linux-specific families; exactly the scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the textbook sense of protocol/address families (IPv4, IPv6, Unix, legacy suites); would object to AF_ALG, AF_KEY and AF_XDP as not textbook families."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Takes it as kinds of network address (IP versions, Bluetooth); the scope covers non-network and kernel-service families too."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "AF_ALG",
+   "objection": "Web developer, CS student and hobbyist all say it is a kernel crypto API interface, not an address family for endpoints."
+  },
+  {
+   "answer": "AF_KEY",
+   "objection": "Web developer, CS student and hobbyist say it is IPsec key management, not an address type."
+  },
+  {
+   "answer": "AF_XDP",
+   "objection": "Web developer, CS student and hobbyist say it is a packet-processing mechanism, not an address family."
+  },
+  {
+   "answer": "AF_ROUTE",
+   "objection": "Web developer and hobbyist say it is a routing-table control socket, not something you address or connect to."
+  },
+  {
+   "answer": "AF_UNIX",
+   "objection": "Hobbyist reading kinds of network address says it is local file-path communication, not a network address type like IP."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'socket address family' as kinds of network address, but the bank also holds kernel-service and control families (AF_ALG, AF_KEY, AF_XDP, AF_ROUTE, AF_NETLINK) that several player types see as not addresses at all.",
+ "reword": "Name an AF_ socket domain constant (e.g. AF_INET)",
+ "sourcing": "enumerable",
+ "sourcing_why": "The AF_ constants are listed in the Linux, BSD and other kernel headers, which define the members authoritatively.",
+ "structure": "fine"
+}

@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a programming language feature",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a construct or capability that languages like JavaScript, Python or TypeScript offer, such as async/await or classes, so they think of everyday language features.",
+   "answers": [
+    "async/await",
+    "closures",
+    "classes",
+    "generics",
+    "promises",
+    "destructuring"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a language-level mechanism relevant to low-level languages like C, C++ or Rust, such as pointers or memory management, so they lean toward memory and compile-time features.",
+   "answers": [
+    "pointers",
+    "templates",
+    "inline assembly",
+    "macros",
+    "manual memory management",
+    "volatile"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a general concept from programming language theory or intro courses, such as recursion or polymorphism, so they widen to paradigm-level concepts.",
+   "answers": [
+    "recursion",
+    "polymorphism",
+    "inheritance",
+    "encapsulation",
+    "lambda",
+    "type inference"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name something basic that code has, as they know from scripting, mods or Python tutorials, so they narrow to the simplest familiar terms.",
+   "answers": [
+    "variables",
+    "loops",
+    "functions",
+    "if statements",
+    "classes",
+    "arrays"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a programming language itself (e.g. Python, Rust), misreading 'feature' loosely as 'language'",
+  "Name a paradigm (object-oriented, functional, procedural) rather than a feature",
+  "Name a basic syntax construct or keyword (if, for, while, return)",
+  "Name an IDE or tooling feature (autocomplete, debugger, syntax highlighting)",
+  "Name a type-system feature specifically (static typing, generics, type inference)",
+  "Name a feature specific to one particular language (Rust borrow checker, Python list comprehensions, Go goroutines)",
+  "Name a recent or newly added feature in a modern language version (pattern matching, records)",
+  "Name a memory-management feature (garbage collection, RAII, ownership)",
+  "Name a concurrency feature (threads, async, coroutines)"
+ ]
+}

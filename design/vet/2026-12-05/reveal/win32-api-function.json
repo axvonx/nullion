@@ -1,0 +1,133 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "KeWaitForSingleObject",
+     "why": "Kernel-mode driver routine from the WDK, not a Windows SDK function an app calls."
+    },
+    {
+     "answer": "IoCreateDevice",
+     "why": "Driver-only (WDK) function, not something a normal program can call."
+    },
+    {
+     "answer": "ZwCreateDirectoryObject",
+     "why": "Kernel-mode Zw routine for drivers, not part of the app-facing Windows API."
+    },
+    {
+     "answer": "MmBuildMdlForNonPagedPool",
+     "why": "Memory-manager routine in kernel mode only; far outside the SDK."
+    },
+    {
+     "answer": "PoFxRegisterDevice",
+     "why": "Driver power-management framework call, not an app API."
+    },
+    {
+     "answer": "AddDevice",
+     "why": "A driver callback you implement, not a function you call."
+    },
+    {
+     "answer": "KeBugCheckEx",
+     "why": "Kernel routine that crashes the system; apps cannot call it."
+    },
+    {
+     "answer": "InterlockedCompareExchange",
+     "why": "A compiler intrinsic/macro rather than a normal API function."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "BitBlt",
+     "why": "GDI drawing call from gdi32, not kernel32/user32/ntdll low-level."
+    },
+    {
+     "answer": "TextOut",
+     "why": "GDI text drawing call, not a low-level system call."
+    },
+    {
+     "answer": "CoCreateInstance",
+     "why": "COM call from ole32, not kernel32/user32/ntdll."
+    },
+    {
+     "answer": "WSAStartup",
+     "why": "Winsock from ws2_32, not one of the core DLLs."
+    },
+    {
+     "answer": "getaddrinfo",
+     "why": "Sockets name-resolution call from ws2_32, not a core NT-level function."
+    },
+    {
+     "answer": "ShellExecute",
+     "why": "Shell32 high-level launcher, not a low-level call."
+    },
+    {
+     "answer": "AddDevice",
+     "why": "A driver callback you implement, not an exported function."
+    },
+    {
+     "answer": "InterlockedCompareExchange",
+     "why": "A compiler intrinsic, not an export from the core DLLs."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "KeWaitForSingleObject",
+     "why": "Kernel-mode driver routine, not a Win32 call from textbooks."
+    },
+    {
+     "answer": "IoReportDetectedDevice",
+     "why": "Obscure driver routine, not a process/thread/file example."
+    },
+    {
+     "answer": "ZwCreateDirectoryObject",
+     "why": "Kernel-internal Zw routine, not a classic Win32 call."
+    },
+    {
+     "answer": "MmBuildMdlForNonPagedPool",
+     "why": "Kernel memory-manager internal, not Win32."
+    },
+    {
+     "answer": "PoFxRegisterDevice",
+     "why": "Driver power framework call, not textbook Win32."
+    },
+    {
+     "answer": "WmiFireEvent",
+     "why": "Driver WMI routine, not a classic Win32 call."
+    },
+    {
+     "answer": "AddDevice",
+     "why": "A driver callback you implement, not a Win32 function."
+    },
+    {
+     "answer": "getaddrinfo",
+     "why": "A sockets call, not a classic Win32 process/thread/file example."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "AddDevice",
+     "why": "Looks like a generic driver callback name rather than a Windows API call."
+    },
+    {
+     "answer": "connect",
+     "why": "A generic lowercase socket word, which doesn't read as a Windows API function."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

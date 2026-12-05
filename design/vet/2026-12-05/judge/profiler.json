@@ -1,0 +1,105 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "New Relic",
+   "verdict": "scope-out",
+   "why": "A web developer sensibly reads 'profiler' to include APM tools, but the scope excludes APM products whose main job is request tracing."
+  },
+  {
+   "guess": "Xcode Instruments",
+   "verdict": "bank-gap",
+   "why": "Instruments is in scope and the bank has it as 'Instruments'; the matcher missed the 'Xcode' prefix, so this is an alias gap."
+  },
+  {
+   "guess": "strace",
+   "verdict": "fair",
+   "why": "strace is a syscall tracer, not a profiler, and the scope explicitly excludes it."
+  },
+  {
+   "guess": "eBPF",
+   "verdict": "fair",
+   "why": "eBPF is a kernel technology, not a named profiler. Named eBPF tools such as bpftrace are in the bank."
+  },
+  {
+   "guess": "MSI Afterburner",
+   "verdict": "fair",
+   "why": "It is a GPU overclocking and monitoring utility, not a program profiler."
+  },
+  {
+   "guess": "HWMonitor",
+   "verdict": "fair",
+   "why": "It monitors hardware sensors and does not profile a program."
+  },
+  {
+   "guess": "Task Manager",
+   "verdict": "fair",
+   "why": "It is a system monitor, not a named profiler."
+  },
+  {
+   "guess": "Cinebench",
+   "verdict": "fair",
+   "why": "It is a benchmark, which the scope excludes."
+  },
+  {
+   "guess": "Razer Synapse",
+   "verdict": "fair",
+   "why": "It is a peripheral configuration and profile manager, unrelated to performance profiling."
+  },
+  {
+   "guess": "Nvidia Profile Inspector",
+   "verdict": "fair",
+   "why": "It edits driver settings profiles and does not measure program time or memory."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Holds an application-level sense (JS, Python, JVM). Would object to native memory-error checkers and allocators: AddressSanitizer, LeakSanitizer, Memcheck, Electric Fence, jemalloc, Mudflap, Bootchart, PAPI."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Native and kernel CPU sampling and tracing fits the scope. Their objections are to bank members that are not really profilers (AddressSanitizer, Electric Fence, Mudflap, jemalloc, Purify)."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Classic Unix and language-bundled tools fit the scope. Objects only to error checkers and allocators that the bank includes."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as hardware or game performance monitoring, benchmarks or user profiles. Nearly the whole developer-oriented bank is foreign to them."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "AddressSanitizer",
+   "objection": "A memory error detector, not a performance profiler (objected to by all four readers)."
+  },
+  {
+   "answer": "Electric Fence",
+   "objection": "A debugging malloc that catches buffer overruns and has nothing to do with performance (all four readers)."
+  },
+  {
+   "answer": "Mudflap",
+   "objection": "A compiler pointer and bounds checker, not a profiler (all four readers)."
+  },
+  {
+   "answer": "jemalloc",
+   "objection": "A memory allocator, not a profiler (three readers)."
+  },
+  {
+   "answer": "Pixie",
+   "objection": "A Kubernetes observability platform, not a classic profiler (two readers)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The scope stretches 'profiler' to cover memory-error checkers, allocators and observability tools that most developers do not call profilers, and non-programmers read it as hardware monitoring or a user profile.",
+ "reword": "Name a software profiler (a tool that measures where a program spends its time or memory)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named tools, but they have to be assembled from a wiki category, tool directories and source trees, and there is no single registry.",
+ "structure": "fine"
+}

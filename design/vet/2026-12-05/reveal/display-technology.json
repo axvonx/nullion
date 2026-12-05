@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Skiatron",
+     "why": "Obscure military-era dark-trace CRT variant, not a panel type I'd list."
+    },
+    {
+     "answer": "flying-spot store",
+     "why": "A memory device, not a display I'd think of."
+    },
+    {
+     "answer": "Eidophor",
+     "why": "Projection system for cinemas, not a screen or panel type."
+    },
+    {
+     "answer": "Heliodisplay",
+     "why": "Air projection gimmick, not a real panel technology."
+    },
+    {
+     "answer": "Aiken tube",
+     "why": "Obscure vacuum tube; I'd not call it a display technology."
+    },
+    {
+     "answer": "magic eye tube",
+     "why": "A tuning indicator, not a display for content."
+    },
+    {
+     "answer": "Dekatron",
+     "why": "A counting tube, not a display technology in my sense."
+    },
+    {
+     "answer": "storage tube",
+     "why": "Historical memory-tube tech, not a modern screen type."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "flying-spot store",
+     "why": "This is a memory device, not a display."
+    },
+    {
+     "answer": "magic eye tube",
+     "why": "An analog tuning indicator, borderline as a display."
+    },
+    {
+     "answer": "Dekatron",
+     "why": "A counting/decade tube, though it has glow indication; borderline."
+    },
+    {
+     "answer": "Heliodisplay",
+     "why": "A marketing product rather than a distinct display technology."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Trinitron",
+     "why": "A Sony brand name, not a technology category."
+    },
+    {
+     "answer": "QLED",
+     "why": "A marketing term, not a fundamental technology."
+    },
+    {
+     "answer": "Quintrix",
+     "why": "A brand/product name, not a textbook category."
+    },
+    {
+     "answer": "Panaplex",
+     "why": "A brand name for a gas-discharge display."
+    },
+    {
+     "answer": "Crystal LED",
+     "why": "A Sony brand name."
+    },
+    {
+     "answer": "Heliodisplay",
+     "why": "A branded product, not a textbook category."
+    },
+    {
+     "answer": "flying-spot store",
+     "why": "A memory device, not an output display."
+    },
+    {
+     "answer": "LED video wall",
+     "why": "A deployment format, not a fundamental technology."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "flying-spot store",
+     "why": "A computer memory device, not a display I'd shop for."
+    },
+    {
+     "answer": "Dekatron",
+     "why": "A counting tube, not a screen."
+    },
+    {
+     "answer": "magic eye tube",
+     "why": "A radio tuning indicator, not a monitor or TV."
+    },
+    {
+     "answer": "Aiken tube",
+     "why": "Not a monitor or TV panel."
+    },
+    {
+     "answer": "Nimo tube",
+     "why": "An obscure indicator tube, not a screen type."
+    },
+    {
+     "answer": "scotophor",
+     "why": "A material, not a monitor or TV panel."
+    },
+    {
+     "answer": "Penetron",
+     "why": "An old CRT variant, nothing I'd shop for."
+    },
+    {
+     "answer": "Eidophor",
+     "why": "Cinema projector system, not a monitor or TV panel."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

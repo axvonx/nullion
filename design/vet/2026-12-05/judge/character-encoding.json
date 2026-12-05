@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Binary",
+   "verdict": "fair",
+   "why": "Binary is a number system/representation, not a named scheme mapping characters to numbers or bytes; no sensible reading of a character encoding makes it an answer."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Holds text encodings used on the web/files/APIs; would object to Base32, Base64, Ascii85, quoted-printable, percent-encoding, Baudot code, Chinese telegraph code, Morse code, Punycode, UUencode, and Braille ASCII as not text character encodings."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Character-to-byte/bit mapping including legacy code pages and teleprinter codes fits the scope well."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Character-to-numeric-code standards like ASCII, Unicode and EBCDIC fit the scope."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes Base64 and binary-like formats; also expects letter encodings from file settings, so obscure graphics and telegraph sets seem off."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Base64",
+   "objection": "Web developer, engineer and student readers all say it is binary-to-text, not a character encoding."
+  },
+  {
+   "answer": "percent-encoding",
+   "objection": "Web developer and engineer readers say it is URL escaping, not a character-to-byte mapping."
+  },
+  {
+   "answer": "Baudot code",
+   "objection": "Web developer reading (web/file text encodings) excludes teleprinter codes."
+  },
+  {
+   "answer": "Chinese telegraph code",
+   "objection": "Engineer and hobbyist readings say it is a telegraph numbering code, not a computer byte or letter encoding."
+  },
+  {
+   "answer": "Standard Compression Scheme for Unicode",
+   "objection": "Engineer and student readings treat it as a compression scheme, not a plain character encoding."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'character encoding' as text encodings for computers, but the bank also includes transfer/armoring schemes (Base64, percent-encoding, quoted-printable), telegraph codes and compression schemes, which several common readers reject at the reveal.",
+ "reword": "Name a character encoding (a mapping of text characters to bytes, like UTF-8 or EBCDIC)",
+ "sourcing": "curated",
+ "sourcing_why": "Many registries (IANA, ISO 8859 parts, code page lists, Wikipedia categories) define members, but a full bank has to be assembled across them plus historical and vendor sets with fuzzy edges.",
+ "structure": "fine"
+}

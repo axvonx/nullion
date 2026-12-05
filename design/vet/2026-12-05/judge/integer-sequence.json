@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "auto increment",
+   "verdict": "fair",
+   "why": "A database ID feature, not a named mathematical sequence; the Accepts line excludes generators and library calls."
+  },
+  {
+   "guess": "binary counting",
+   "verdict": "fair",
+   "why": "Just counting in base 2, i.e. the natural numbers; no distinct named sequence (the integers/counting is a generic progression)."
+  },
+  {
+   "guess": "LFSR",
+   "verdict": "scope-out",
+   "why": "The scope lists LFSR outputs as in, but an LFSR is a generator circuit and particular seeds are out. A systems player will feel cheated; the bank has maximum-length sequence but not LFSR output sequence."
+  },
+  {
+   "guess": "pi digits",
+   "verdict": "scope-out",
+   "why": "A sensible reading of 'number pattern' includes digit streams, but the scope explicitly excludes constants and their digit expansions, and the Accepts line says so."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Widens to auto-increment and ID sequences from databases, which the scope excludes as generators."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes hardware counters, binary counting and test patterns; LFSR and Gray code are in scope, but plain counting is not a named sequence."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Named OEIS and textbook sequences are exactly the scope."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Wants famous school or puzzle number patterns; computing-oriented and abstract entries fall outside that sense. Digit streams of constants widen it slightly."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Gray code",
+   "objection": "Gray code is a computing encoding, not a number pattern from school (gamer reading)."
+  },
+  {
+   "answer": "De Bruijn sequence",
+   "objection": "A cyclic symbol sequence from combinatorics, not a number pattern (gamer reading)."
+  },
+  {
+   "answer": "Weyl sequence",
+   "objection": "Terms are fractional parts of reals, not integers, so it contradicts the integer requirement (all four readings)."
+  },
+  {
+   "answer": "Wall–Sun–Sun primes",
+   "objection": "No such primes are known, so no one can list it as a sequence (all four readings)."
+  },
+  {
+   "answer": "Beatty sequence",
+   "objection": "A parametric family from irrational numbers, not a single sequence (web, systems, CS readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players widen 'integer sequence' to counters, IDs, LFSRs and digit streams, while the bank holds mathematical named sequences and also contains non-integer, family-level or empty-set entries (Weyl, Beatty, automatic, Wall–Sun–Sun) that several readers object to.",
+ "reword": "Name a named mathematical integer sequence (like Fibonacci or Catalan)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, with a Wikipedia category and the OEIS as sources, but there is no single authoritative registry and deciding what counts as a named sequence involves judgement; the bank was assembled from category pages.",
+ "structure": "fine"
+}

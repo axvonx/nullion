@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as desktop Windows they test on; Server, embedded, mobile and cancelled codenames fall outside that sense (e.g. Windows Embedded POSReady, Windows Embedded Automotive, Windows Home Server, Chicago, Memphis, Cairo)."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Already widens to NT, Server and embedded; only unreleased codenames (Blackcomb, Neptune, Vienna) bother them mildly."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of the desktop lineage from 3.1 through NT to the modern versions; objects to mobile (Windows Phone 7.5) and unreleased codenames (Cairo, Neptune, Vienna, Blackcomb)."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as consumer Windows only; Server, embedded and NT 3.1 entries and codenames fall outside (Windows Server 2019, Windows Small Business Server, Windows Embedded POSReady, Windows Embedded Automotive, Longhorn)."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Windows Server 2019",
+   "objection": "The gamer reading expects consumer Windows, not a server product."
+  },
+  {
+   "answer": "Windows Embedded POSReady",
+   "objection": "Developer and gamer readings see a niche cash-register OS, not the Windows they use."
+  },
+  {
+   "answer": "Windows Embedded Automotive",
+   "objection": "Developer and gamer readings see a car platform, not desktop or consumer Windows."
+  },
+  {
+   "answer": "Longhorn",
+   "objection": "Several readings call it a codename for Vista that never shipped under that name, not a released version."
+  },
+  {
+   "answer": "Cairo",
+   "objection": "Developer and CS student readings see a cancelled project, not a version."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players mostly read 'Windows version' as desktop or consumer Windows, but the bank also holds Server, embedded and mobile products and unreleased codenames, which strongly bothers the gamer at the reveal.",
+ "reword": "Name a Windows release or codename (desktop, server, mobile or embedded)",
+ "sourcing": "curated",
+ "sourcing_why": "Microsoft's releases and codenames are real and well documented, but no single registry lists them across the desktop, NT, Server, CE, Mobile and cancelled lines, so someone has to assemble them.",
+ "structure": "fine"
+}

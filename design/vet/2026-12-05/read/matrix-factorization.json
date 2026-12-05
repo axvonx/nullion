@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a matrix factorization",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it's a linear algebra or machine-learning term, probably from recommender systems, and would name the common decompositions they've heard of, widening to anything that splits a matrix into factors.",
+   "answers": [
+    "SVD",
+    "LU",
+    "QR",
+    "PCA",
+    "NMF",
+    "Cholesky"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as numerical linear algebra decompositions used in solvers, signal processing and DSP, and would name the classic ones from numerical libraries like LAPACK.",
+   "answers": [
+    "LU",
+    "QR",
+    "Cholesky",
+    "SVD",
+    "eigendecomposition",
+    "LDL"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They take it as a linear algebra textbook question asking for named matrix decompositions, and would list the standard ones from a numerical linear algebra course.",
+   "answers": [
+    "LU decomposition",
+    "SVD",
+    "QR decomposition",
+    "Cholesky decomposition",
+    "eigendecomposition",
+    "Schur decomposition"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They vaguely recall matrix math from graphics, games or a machine-learning video and would type the few names they've heard, narrowing to well-known ones.",
+   "answers": [
+    "SVD",
+    "LU",
+    "QR",
+    "PCA",
+    "Cholesky",
+    "eigen"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Matrix factorization as the recommender-system technique (collaborative filtering), so answers would be algorithms like ALS, FunkSVD, or NMF",
+  "Machine-learning dimensionality-reduction methods (PCA, NMF, ICA, factor analysis) rather than classical numerical decompositions",
+  "Specific algorithms or libraries that compute factorizations (Householder, Gram-Schmidt, Givens, Lanczos, LAPACK routines)",
+  "Polar, Jordan, Hessenberg, Schur or other less common decompositions in pure mathematics",
+  "Tensor or low-rank factorizations (CP, Tucker, CUR, Interpolative) as a wider field"
+ ]
+}

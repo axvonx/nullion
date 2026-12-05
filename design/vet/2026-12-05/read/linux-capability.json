@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a Linux capability",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Probably asking about Linux capabilities as in the fine-grained root privileges, likely from Docker's --cap-add/--cap-drop; might also loosely hear it as 'a thing Linux can do' but would lean on the CAP_ names.",
+   "answers": [
+    "CAP_NET_ADMIN",
+    "CAP_SYS_ADMIN",
+    "CAP_NET_BIND_SERVICE",
+    "CAP_CHOWN",
+    "CAP_KILL",
+    "CAP_SETUID"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Reads it as the kernel capabilities(7) privilege split of root, a CAP_* constant, and would type the exact names including the less common ones.",
+   "answers": [
+    "CAP_SYS_ADMIN",
+    "CAP_NET_ADMIN",
+    "CAP_NET_RAW",
+    "CAP_SYS_RAWIO",
+    "CAP_SYS_PTRACE",
+    "CAP_DAC_OVERRIDE"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Thinks of POSIX capabilities that divide root's powers into distinct units, and would recall the names from the man page or an OS course, perhaps hesitating whether general OS features also count.",
+   "answers": [
+    "CAP_SYS_ADMIN",
+    "CAP_CHOWN",
+    "CAP_KILL",
+    "CAP_SETUID",
+    "CAP_NET_BIND_SERVICE",
+    "CAP_DAC_OVERRIDE"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure; likely reads it widely as 'something Linux can do' (features, uses) rather than a kernel privilege, and would name general abilities like running servers or gaming.",
+   "answers": [
+    "open source",
+    "gaming",
+    "run servers",
+    "customization",
+    "multitasking",
+    "security"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A general ability or feature of the Linux operating system (e.g., multitasking, networking, open source, package management)",
+  "A use case Linux is capable of (running servers, gaming via Proton, embedded devices, supercomputing)",
+  "Linux kernel features or subsystems (cgroups, namespaces, SELinux, eBPF)",
+  "File capabilities set with setcap (e.g., cap_net_bind_service+ep) as opposed to the capability concept in general",
+  "Hardware capabilities or architectures Linux supports (x86, ARM, RISC-V)"
+ ]
+}

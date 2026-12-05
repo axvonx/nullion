@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Power Mac G4",
+   "verdict": "bank-gap",
+   "why": "The scope names \"Power Mac G4\" as an accepted alias of Power Macintosh G4, which was a real Apple model. The bank has only the Cube and no tower entry."
+  },
+  {
+   "guess": "Power Macintosh",
+   "verdict": "fair",
+   "why": "This is a bare line name covering many models, which the scope excludes. A player who reads the prompt as asking for a model should expect a specific machine."
+  },
+  {
+   "guess": "PowerBook G4",
+   "verdict": "bank-gap",
+   "why": "Apple and the press used PowerBook G4 as a model name, and the scope accepts PowerBook G4 Titanium. The bank lacks the plain name and the Aluminum variants, so a sensible guess was turned away."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as current Mac lines only. Would object to the vintage, server and Performa/Quadra entries."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as any era but only computers, not servers. Mostly matches the scope, with mild objection to the server entries."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as the historic classic Macintosh line. Would object to the modern and 2000s entries (Mac Studio, MacBook Air, Mac mini, iMac G4)."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as laptops and desktops only, so objects to the servers (Xserve, Workgroup Server 95, Macintosh Server G4)."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Macintosh 128K",
+   "objection": "Web or app developer reading (current Mac lines): a 1984 machine isn't a current Mac."
+  },
+  {
+   "answer": "Twentieth Anniversary Macintosh",
+   "objection": "Web or app developer reading (current Mac lines): a 1997 collectible isn't a current line."
+  },
+  {
+   "answer": "Workgroup Server 95",
+   "objection": "Developer and gamer readings (laptops and desktops): a 90s server, not a desktop or laptop Mac."
+  },
+  {
+   "answer": "Xserve",
+   "objection": "Gamer and engineer readings (laptops and desktops): a rackmount server, not a Mac computer model in their sense."
+  },
+  {
+   "answer": "MacBook Air",
+   "objection": "CS student reading (historic classic line): a modern machine, not a classic Macintosh."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt does not say which era or kind of Mac is meant, so players split between current lines and classic machines, and some are bothered by servers. Legitimate names such as Power Mac G4 and PowerBook G4 were also turned away.",
+ "reword": "Name a Mac computer model from any era, 1984 to today (Apple's own product name)",
+ "sourcing": "curated",
+ "sourcing_why": "Apple has no single complete registry of Mac models. The list has to be assembled from Apple support documents, Mactracker-style databases and history sources.",
+ "structure": "fine"
+}

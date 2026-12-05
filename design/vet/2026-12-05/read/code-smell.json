@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a code smell",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asks for a named code smell from refactoring lore (Fowler-style), and they'd start with the most famous ones like duplicated code and long method.",
+   "answers": [
+    "duplicate code",
+    "long method",
+    "god object",
+    "spaghetti code",
+    "magic numbers",
+    "dead code"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Reads it as a general code-quality warning sign, likely thinking of things that bite in C or low-level code, while also knowing the standard named smells.",
+   "answers": [
+    "spaghetti code",
+    "magic numbers",
+    "global variables",
+    "copy paste",
+    "goto",
+    "long function"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Wants a canonical smell from Fowler's Refactoring catalog or the software engineering course list, and would use the formal names.",
+   "answers": [
+    "long method",
+    "duplicated code",
+    "large class",
+    "feature envy",
+    "shotgun surgery",
+    "data clumps"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure of the term but guesses it means bad or messy code, so they type informal, intuitive names for sloppy code.",
+   "answers": [
+    "spaghetti code",
+    "copy paste",
+    "hardcoding",
+    "bloat",
+    "god class",
+    "bad variable names"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Wider sense: any anti-pattern or bad practice, including architectural or process ones (big ball of mud, golden hammer, cargo cult, premature optimization)",
+  "Narrower sense: only the exact smell names in Fowler's Refactoring catalog (e.g. feature envy, primitive obsession, refused bequest)",
+  "Narrower sense: only Fowler's smell categories (bloaters, object-orientation abusers, change preventers, dispensables, couplers)",
+  "Literal reading: a smell the programmer can notice in code, such as a specific symptom like commented-out code, long parameter list, or deep nesting",
+  "Wider sense: a smell in non-code artefacts, such as test smells, SQL smells, config smells, or design smells",
+  "Language-specific smells, such as bare except in Python, callback hell in JavaScript, or raw pointers in C++"
+ ]
+}

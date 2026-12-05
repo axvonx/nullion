@@ -1,0 +1,101 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Anderson acceleration",
+     "why": "Sounds like a way to speed up iterations, not a method for finding roots."
+    },
+    {
+     "answer": "Aitken's delta-squared process",
+     "why": "A sequence-speedup trick; it's not obviously a root-finder."
+    },
+    {
+     "answer": "Powell's dogleg method",
+     "why": "Sounds like optimization or trust-region machinery, not a root-finding method."
+    },
+    {
+     "answer": "Newton–Krylov method",
+     "why": "Sounds like large-scale linear algebra, not the zero-finding I had in mind."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Anderson acceleration",
+     "why": "A convergence accelerator for fixed-point iterations, not a root-finder in its own right."
+    },
+    {
+     "answer": "Aitken's delta-squared process",
+     "why": "A sequence-acceleration technique, not a standalone root-finding algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Aitken's delta-squared process",
+     "why": "Sequence acceleration, only used for root-finding when combined with fixed-point iteration (as in Steffensen's method)."
+    },
+    {
+     "answer": "Anderson acceleration",
+     "why": "An accelerator for fixed-point iteration, not a classic root-finding method."
+    },
+    {
+     "answer": "quasi-Newton method",
+     "why": "A family mostly associated with optimization, not a single named root-finding method."
+    },
+    {
+     "answer": "Powell's dogleg method",
+     "why": "A trust-region step strategy for nonlinear least squares, not a scalar root-finder."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Newton's method for systems",
+     "why": "Solves several equations at once, not one equation's root."
+    },
+    {
+     "answer": "Halley's method for systems",
+     "why": "Multi-variable version, beyond the single-equation root I had in mind."
+    },
+    {
+     "answer": "Newton–Krylov method",
+     "why": "Large-system linear algebra, not school-math root finding."
+    },
+    {
+     "answer": "Anderson acceleration",
+     "why": "Sounds like a speedup trick, not a root-finding method."
+    },
+    {
+     "answer": "Aitken's delta-squared process",
+     "why": "Sounds like a series-speedup trick, not a root-finding method."
+    },
+    {
+     "answer": "Powell's dogleg method",
+     "why": "Sounds like optimization, not root finding."
+    },
+    {
+     "answer": "quasi-Newton method",
+     "why": "Sounds like optimization, not root finding."
+    },
+    {
+     "answer": "Broyden's method",
+     "why": "A multi-variable system solver, not single-equation root finding."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

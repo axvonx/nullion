@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "splash",
+   "verdict": "scope-out",
+   "why": "Web dev, gamer and others sensibly type it because 'quiet splash' is the classic GRUB line, but the kernel ignores it and the userspace splash screen reads it, so the scope excludes it."
+  },
+  {
+   "guess": "single",
+   "verdict": "scope-out",
+   "why": "A sensible reading includes it (bootparam and the old single-user boot idiom). The kernel just hands it to init, so it is a userspace option and not in the kernel-parameters list."
+  },
+  {
+   "guess": "console=ttyS0",
+   "verdict": "scope-out",
+   "why": "The keyword 'console' is in the bank, but the typed value makes it an instance, which the scope rules out. The matcher is inconsistent here, since root=, acpi=off and mitigations=off all scored."
+  },
+  {
+   "guess": "quiet splash",
+   "verdict": "fair",
+   "why": "This is two tokens pasted together, not a single parameter name. The 'quiet' half alone would have scored."
+  },
+  {
+   "guess": "amdgpu.dc=1",
+   "verdict": "bank-gap",
+   "why": "amdgpu.dc is a module parameter listed in the kernel's own amdgpu docs, which the scope's 'module.param when kernel docs list them' rule covers. The bank has no amdgpu.* entries, and the Accepts line (admin-guide list only) is narrower than the scope."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Wants GRUB/command-line options from tutorials; this is the scope's sense. Reveal objections are obscurity, or wrong, since disable_ipv6= is in kernel-parameters.txt."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as kernel-parameters.txt entries, exactly the scope. Their objections (disable_ipv6, vmalloc) are wrong or only borderline."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Command-line options passed by the bootloader is the scope's sense. Preferring classic bootparam entries over dotted module params is an obscurity objection."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits it to GRUB flags that fix drivers or hardware. Would object to hardlockup_all_cpu_backtrace, workqueue.watchdog_thresh, rcupdate.rcu_expedited, kfence.sample_interval, dma_debug, kgdboc, tp_printk and reg_file_data_sampling as 'not a ...' fix flag."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "hardlockup_all_cpu_backtrace",
+   "objection": "Gamer: a kernel developer debug option, not a GRUB fix flag."
+  },
+  {
+   "answer": "dma_debug",
+   "objection": "Gamer: a developer debugging option, not a fix for broken drivers."
+  },
+  {
+   "answer": "tp_printk",
+   "objection": "Gamer: a developer tracing option, not a driver-fix flag."
+  },
+  {
+   "answer": "kgdboc",
+   "objection": "Gamer and CS student: a kernel debugger module setup, not a classic boot parameter."
+  },
+  {
+   "answer": "rcupdate.rcu_expedited",
+   "objection": "Gamer and web dev: kernel-internals tuning, not a flag you would add to GRUB."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt invites the popular 'GRUB line' reading, where splash and single feel like valid answers and developer-only parameters feel out of place, but the scope covers only what the kernel itself reads, debug and module parameters included.",
+ "reword": "Name a Linux kernel boot parameter (a keyword the kernel itself reads on its command line)",
+ "sourcing": "enumerable",
+ "sourcing_why": "Documentation/admin-guide/kernel-parameters.txt is an authoritative, published list that defines the members.",
+ "structure": "fine"
+}

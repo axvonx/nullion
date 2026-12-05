@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a Turing Award winner",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any person who has won the ACM Turing Award, and they would reach for the famous names they know from programming and the web, mostly language and internet pioneers.",
+   "answers": [
+    "Alan Kay",
+    "Tim Berners-Lee",
+    "Vint Cerf",
+    "Dennis Ritchie",
+    "Ken Thompson",
+    "Donald Knuth"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name any person who has won the ACM Turing Award, and they lean toward OS, architecture, and chip pioneers they know from systems work.",
+   "answers": [
+    "Dennis Ritchie",
+    "Ken Thompson",
+    "John Hennessy",
+    "David Patterson",
+    "Barbara Liskov",
+    "Butler Lampson"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name any person who has won the ACM Turing Award, and they recall names from algorithms, theory, and AI textbooks and would type full names, widening to the whole field.",
+   "answers": [
+    "Donald Knuth",
+    "Edsger Dijkstra",
+    "Tony Hoare",
+    "Richard Karp",
+    "Leslie Lamport",
+    "Judea Pearl"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any person who has won the ACM Turing Award, but they know few winners and may type famous computing figures, possibly guessing people who never won, such as Alan Turing himself or Bill Gates.",
+   "answers": [
+    "Alan Turing",
+    "Tim Berners-Lee",
+    "Geoffrey Hinton",
+    "Linus Torvalds",
+    "Bill Gates",
+    "Yann LeCun"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a person who won the award in a specific recent decade or era, such as the latest winners",
+  "Name only the very famous winners (a narrower, well-known subset)",
+  "Name a winner in AI or machine learning specifically (Hinton, LeCun, Bengio, Pearl, Minsky, McCarthy)",
+  "Name a winner associated with a programming language or operating system",
+  "Name Alan Turing himself, reading the prompt as about the namesake rather than a winner",
+  "Name a winner from a given country or an organization-affiliated winner such as Bell Labs",
+  "Accept an award-adjacent winner of another computing prize such as the IEEE or Nobel-like honors, widening the meaning of the award"
+ ]
+}

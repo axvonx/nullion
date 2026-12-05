@@ -1,0 +1,97 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Bentley–Ottmann",
+     "why": "It finds line segment crossings in computational geometry, which isn't game collision detection."
+    },
+    {
+     "answer": "Shamos–Hoey",
+     "why": "It only tests whether any line segments intersect, which isn't object-versus-object collision."
+    },
+    {
+     "answer": "Verlet list",
+     "why": "It's a neighbor list from molecular dynamics, not a game collision method."
+    },
+    {
+     "answer": "cell list",
+     "why": "It's a particle-simulation neighbor-search structure, not a game collision algorithm."
+    },
+    {
+     "answer": "interval tree",
+     "why": "It's a general range-query data structure, not collision detection."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Bentley–Ottmann",
+     "why": "It's a line-segment intersection sweep, not collision detection in the networking or hash sense."
+    },
+    {
+     "answer": "Shamos–Hoey",
+     "why": "It's a geometric segment-intersection test, not network or hash collision handling."
+    },
+    {
+     "answer": "interval tree",
+     "why": "It's a generic range-query structure that doesn't detect collisions."
+    },
+    {
+     "answer": "Verlet list",
+     "why": "It's a simulation neighbor list, not a collision-detection algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Bentley–Ottmann",
+     "why": "It's a segment-intersection sweep, which is computational geometry rather than the broad/narrow-phase textbook set."
+    },
+    {
+     "answer": "Shamos–Hoey",
+     "why": "It's a segment-intersection detection test, not a broad-phase or narrow-phase collision method."
+    },
+    {
+     "answer": "Verlet list",
+     "why": "It's a molecular dynamics neighbor list, not a standard collision detection algorithm."
+    },
+    {
+     "answer": "cell list",
+     "why": "It's a molecular dynamics neighbor-search structure, not a textbook collision method."
+    },
+    {
+     "answer": "interval tree",
+     "why": "It's a general range-query structure, not specifically collision detection."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Bentley–Ottmann",
+     "why": "It sounds like a line-crossing math algorithm, not how objects hit each other in games."
+    },
+    {
+     "answer": "Shamos–Hoey",
+     "why": "It sounds like a line-crossing math algorithm, not how objects hit each other in games."
+    },
+    {
+     "answer": "Verlet list",
+     "why": "It sounds like a particle-simulation bookkeeping list, not hit detection."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

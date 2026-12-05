@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a spreadsheet function",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asks for a built-in formula function usable in Excel or Google Sheets, probably the common everyday ones like SUM or VLOOKUP.",
+   "answers": [
+    "SUM",
+    "VLOOKUP",
+    "IF",
+    "COUNT",
+    "AVERAGE",
+    "CONCATENATE"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for a function name from Excel-style spreadsheets, and they take the simple arithmetic and logic ones as the safest fit.",
+   "answers": [
+    "SUM",
+    "AVERAGE",
+    "IF",
+    "MAX",
+    "MIN",
+    "COUNT"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for a built-in function in a spreadsheet application such as Excel, and they lean toward the lookup, logical and statistical ones taught in intro courses.",
+   "answers": [
+    "SUM",
+    "IF",
+    "VLOOKUP",
+    "AVERAGE",
+    "INDEX",
+    "MATCH"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for a formula they have used in Excel or Google Sheets for budgets or game stat tracking, and they type the ones they know best.",
+   "answers": [
+    "SUM",
+    "VLOOKUP",
+    "IF",
+    "AVERAGE",
+    "COUNTIF",
+    "XLOOKUP"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Restricts to Microsoft Excel functions only",
+  "Restricts to Google Sheets functions only, including ones like QUERY, IMPORTRANGE or ARRAYFORMULA",
+  "Includes LibreOffice Calc or other spreadsheet apps",
+  "Wants an Excel function as a formula keyword, not a general operation such as sorting or filtering",
+  "Treats function in the mathematical sense, so something like a linear or exponential trend function",
+  "Includes spreadsheet features like pivot tables, macros or VBA procedures",
+  "Wants only newer dynamic array functions such as FILTER, UNIQUE, LET or LAMBDA"
+ ]
+}

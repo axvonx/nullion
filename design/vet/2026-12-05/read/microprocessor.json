@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a microprocessor",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a CPU chip or chip family, mostly the well-known consumer brands and lines from Intel, AMD and Apple that they run code on.",
+   "answers": [
+    "Intel Core i7",
+    "M1",
+    "Ryzen",
+    "Snapdragon",
+    "Apple M2",
+    "ARM"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a specific microprocessor or core design, widening to embedded and historical parts and ISAs, and treating microcontrollers as a neighboring but distinct category.",
+   "answers": [
+    "Z80",
+    "8086",
+    "ARM Cortex-A53",
+    "6502",
+    "RISC-V",
+    "68000"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic or landmark microprocessor from computing history, the ones taught in architecture courses.",
+   "answers": [
+    "Intel 4004",
+    "8086",
+    "MIPS R2000",
+    "Motorola 68000",
+    "Intel 8080",
+    "Pentium"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a CPU product by brand and model that you could buy, put in a gaming PC, or find in a console or phone.",
+   "answers": [
+    "Ryzen 7 5800X3D",
+    "Intel i9",
+    "Ryzen 5 3600",
+    "Core i5",
+    "Snapdragon 8 Gen 3",
+    "Apple M3"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only the very first or historic microprocessors (4004, 8008, 8080)",
+  "Only a specific model number rather than a brand or family (e.g. i7-12700K)",
+  "Instruction set architectures or families (x86, ARM, RISC-V) counted as microprocessors",
+  "Microcontrollers counted too (ATmega328, PIC16, ESP32, RP2040, Raspberry Pi chips)",
+  "SoCs and mobile chips (Snapdragon, Exynos, Tensor, A-series)",
+  "GPUs or other processors (NVIDIA, Apple Neural Engine) counted as microprocessors",
+  "Manufacturer or company names (Intel, AMD, ARM Holdings) as the answer",
+  "Console or specialty CPUs (Cell, Emotion Engine, Xenon)",
+  "Server and workstation chips (Xeon, EPYC, POWER, SPARC)"
+ ]
+}

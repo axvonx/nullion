@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a complexity class",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Probably Big-O time complexity notation, so they think of the common O(n) style classes rather than formal complexity theory classes like P and NP.",
+   "answers": [
+    "O(n)",
+    "O(1)",
+    "O(log n)",
+    "O(n^2)",
+    "O(n log n)",
+    "O(2^n)"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Likely algorithmic runtime or memory growth classes, so they answer with Big-O forms, with a few formal classes like P and NP once they think about it more.",
+   "answers": [
+    "O(1)",
+    "O(n)",
+    "O(log n)",
+    "O(n log n)",
+    "O(n^2)",
+    "P"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Computational complexity classes from theory, such as P and NP, with Big-O growth classes as a secondary reading.",
+   "answers": [
+    "P",
+    "NP",
+    "NP-complete",
+    "PSPACE",
+    "EXPTIME",
+    "NP-hard"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Vaguely a Big-O or P vs NP thing they have heard of, so they type the few names they recognize and guess at the rest.",
+   "answers": [
+    "NP",
+    "P",
+    "O(n)",
+    "O(1)",
+    "NP-hard",
+    "O(n^2)"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Complexity classes in formal theory only: P, NP, co-NP, PSPACE, EXPTIME, L, BPP, BQP, etc.",
+  "Big-O asymptotic growth classes only: constant, logarithmic, linear, quadratic, exponential",
+  "Named growth classes by word rather than notation: constant, linear, logarithmic, quadratic, factorial",
+  "Space complexity classes such as L, NL, PSPACE",
+  "Quantum or randomized complexity classes like BQP, BPP, RP, ZPP",
+  "Software engineering complexity, such as cyclomatic complexity and cognitive complexity levels",
+  "Hardness classes in the sense of problem categories: NP-complete, NP-hard, undecidable",
+  "Complexity class as a game or programming concept (a class named Complexity)"
+ ]
+}

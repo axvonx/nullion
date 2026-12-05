@@ -1,0 +1,97 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Lighthouse",
+   "verdict": "scope-out",
+   "why": "Lighthouse is a web performance auditing tool and a developer could sensibly read it as a load or web-performance tool, but it audits single page loads rather than benchmarking or load-testing, so the scope leaves it out and the player may feel cheated."
+  },
+  {
+   "guess": "SPEC",
+   "verdict": "bank-gap",
+   "why": "SPEC is the organization behind SPEC CPU, SPECjbb and SPECpower, and a bare 'SPEC' is a reasonable shorthand for SPEC CPU, so the matcher could alias it to SPEC CPU; the bank lacks that alias."
+  },
+  {
+   "guess": "Furmark",
+   "verdict": "bank-gap",
+   "why": "FurMark is a named GPU stress test and benchmark used for burn-in and scoring, which falls under stress tests used as benchmarks (like Prime95), so the scope includes it and the bank is missing it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as speed tests for CPU/GPU, browser/JS or load testing; the bank's AI knowledge benchmarks sit outside that reading.",
+   "objects": [
+    "MMLU",
+    "Humanity's Last Exam",
+    "GLUE",
+    "LFR benchmark"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants industry-standard system performance suites; LLM evaluation sets and consumer or library tools fall outside.",
+   "objects": [
+    "MMLU",
+    "Humanity's Last Exam",
+    "GLUE",
+    "HumanEval",
+    "UserBenchmark"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants classic historic CPU/system benchmarks; modern LLM evals and load-testing tools fall outside.",
+   "objects": [
+    "Humanity's Last Exam",
+    "IFEval",
+    "MMLU-Pro",
+    "Locust",
+    "Geekbench AI"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Wants PC/GPU/phone programs that give scores; AI, database and HPC benchmarks fall outside.",
+   "objects": [
+    "MMLU",
+    "GLUE",
+    "TPC-H",
+    "YCSB",
+    "Humanity's Last Exam"
+   ]
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "MMLU",
+   "objection": "Systems engineer, web developer and gamer all say it is an LLM quiz dataset, not a system performance test."
+  },
+  {
+   "answer": "Humanity's Last Exam",
+   "objection": "Every reader type calls it an AI knowledge exam, not a performance benchmark."
+  },
+  {
+   "answer": "GLUE",
+   "objection": "NLP task benchmark, not something that measures hardware or system speed (systems engineer, gamer, web developer)."
+  },
+  {
+   "answer": "YCSB",
+   "objection": "Gamer reading: a database workload benchmark, not a PC score tool."
+  },
+  {
+   "answer": "Locust",
+   "objection": "CS student reading: a modern load-testing tool, not a classic named benchmark."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'computing benchmark' as a hardware or speed test, but the scope also covers AI model evaluations and load-testing tools, so several readers object strongly at the reveal and Lighthouse, SPEC and Furmark were turned away.",
+ "reword": "Name a computing benchmark (a performance test or suite for hardware, software or AI models)",
+ "sourcing": "curated",
+ "sourcing_why": "Many real named benchmarks across CPU, storage, database, web and AI, but they must be gathered from many sources and there is no single authoritative registry.",
+ "structure": "fine"
+}

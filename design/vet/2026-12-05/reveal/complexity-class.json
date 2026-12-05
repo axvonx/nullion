@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "BQP",
+     "why": "A quantum-computing class, not O(n)-style runtime growth."
+    },
+    {
+     "answer": "MIP*",
+     "why": "Interactive proofs with entangled provers; this is not Big-O complexity."
+    },
+    {
+     "answer": "RE",
+     "why": "This is about computability, not a runtime growth class."
+    },
+    {
+     "answer": "ALL",
+     "why": "The set of all languages isn't a complexity class I'd name."
+    },
+    {
+     "answer": "DTIME",
+     "why": "It's a time-bound template, closer to a definition than a class like O(n)."
+    },
+    {
+     "answer": "AH",
+     "why": "The arithmetic hierarchy is logic, not algorithm complexity."
+    },
+    {
+     "answer": "PPAD",
+     "why": "A class of search problems from game theory, nothing like Big-O."
+    },
+    {
+     "answer": "DynFO",
+     "why": "A logic-based dynamic complexity class, not runtime growth."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "MIP*",
+     "why": "Entangled-prover proof systems have nothing to do with runtime or memory growth."
+    },
+    {
+     "answer": "QMA",
+     "why": "A quantum proof class, far from practical runtime or memory growth."
+    },
+    {
+     "answer": "AH",
+     "why": "The arithmetic hierarchy is about computability, not resource growth."
+    },
+    {
+     "answer": "RE",
+     "why": "Recursively enumerable is computability, not a runtime or memory class."
+    },
+    {
+     "answer": "ALL",
+     "why": "Every language is not a resource-bounded class."
+    },
+    {
+     "answer": "PR",
+     "why": "Primitive recursive is a computability class, not a resource-growth class."
+    },
+    {
+     "answer": "DynFO",
+     "why": "A logic-based dynamic class, not runtime or memory growth."
+    },
+    {
+     "answer": "1NAuxPDA",
+     "why": "It names a machine model, not a growth class."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "AH",
+     "why": "The arithmetic hierarchy is computability theory, not a complexity class."
+    },
+    {
+     "answer": "RE",
+     "why": "Recursively enumerable is a computability class, not a resource-bounded one."
+    },
+    {
+     "answer": "coRE",
+     "why": "Computability class with no resource bound."
+    },
+    {
+     "answer": "R",
+     "why": "Decidable languages have no resource bound, so this is a computability class."
+    },
+    {
+     "answer": "ALL",
+     "why": "All languages is trivial and has no resource bound."
+    },
+    {
+     "answer": "PR",
+     "why": "Primitive recursive functions are computability theory, not a complexity class."
+    },
+    {
+     "answer": "AuxPDA",
+     "why": "It names a machine model, not a class."
+    },
+    {
+     "answer": "DTIME",
+     "why": "It's a family parameterized by a time bound, not one class."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "AH",
+     "why": "It looks like a random acronym, not P vs NP."
+    },
+    {
+     "answer": "ALL",
+     "why": "It reads as a placeholder, not a complexity class."
+    },
+    {
+     "answer": "DTIME",
+     "why": "It sounds like a measurement, not a named class."
+    },
+    {
+     "answer": "NTIME",
+     "why": "It sounds like a measurement, not a named class."
+    },
+    {
+     "answer": "DLOGTIME",
+     "why": "It sounds like a runtime bound, not a class."
+    },
+    {
+     "answer": "AuxPDA",
+     "why": "It sounds like a machine, not a complexity class."
+    },
+    {
+     "answer": "DynFO",
+     "why": "It reads as a logic term, not a complexity class."
+    },
+    {
+     "answer": "PR",
+     "why": "It looks like an abbreviation for something else."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

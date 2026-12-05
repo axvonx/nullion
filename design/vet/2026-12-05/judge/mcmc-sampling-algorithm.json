@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Monte Carlo",
+   "verdict": "fair",
+   "why": "Generic term, not a named MCMC algorithm; scope explicitly excludes it."
+  },
+  {
+   "guess": "Markov chain",
+   "verdict": "fair",
+   "why": "A concept, not a sampling algorithm."
+  },
+  {
+   "guess": "random walk",
+   "verdict": "fair",
+   "why": "Generic proposal type; scope excludes generic Gaussian random walk unless named (random-walk Metropolis is the method)."
+  },
+  {
+   "guess": "MCTS",
+   "verdict": "fair",
+   "why": "Monte Carlo tree search is a search algorithm, not MCMC; the player misread the acronym."
+  },
+  {
+   "guess": "Monte Carlo tree search",
+   "verdict": "fair",
+   "why": "Not a Markov chain sampler targeting a distribution; outside the MCMC sense once the acronym is known."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads MCMC correctly and names known samplers; all real guesses scored."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Knows little but reads it as Markov chain sampling; real answers scored."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a strict sense of exact MCMC with a fixed stationary target and a homogeneous chain; would object to coupling from the past, unadjusted Langevin algorithm, stochastic gradient Langevin dynamics, Wang-Landau algorithm, 1/t Wang-Landau, data augmentation, demon algorithm, stochastic gradient Nose-Hoover thermostat."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Guesses any Monte Carlo method such as MCTS; the acronym is unfamiliar. Their real guesses (Metropolis, Gibbs) still scored."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "coupling from the past",
+   "objection": "Perfect sampling draws exact samples without relying on chain convergence, so several readers say it isn't MCMC (a developer, an engineer and the CS student)."
+  },
+  {
+   "answer": "data augmentation",
+   "objection": "Reads as the ML trick of enlarging training data, not a sampler (a developer, an engineer and the CS student)."
+  },
+  {
+   "answer": "demon algorithm",
+   "objection": "A microcanonical energy-bookkeeping method, not obviously a chain with a target stationary distribution (a developer, an engineer and the CS student)."
+  },
+  {
+   "answer": "stochastic gradient Langevin dynamics",
+   "objection": "The CS student says minibatch noise gives only an approximate stationary distribution, so it isn't strictly MCMC (though the scope lists it)."
+  },
+  {
+   "answer": "Wang-Landau algorithm",
+   "objection": "The CS student says adaptive weights break the fixed-kernel Markov chain (though the scope lists it)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Several bank entries (coupling from the past, data augmentation, demon algorithm, approximate or adaptive samplers) fall outside the strict MCMC sense that common readers hold, so those players will feel they don't belong at the reveal.",
+ "reword": "Name a Markov chain Monte Carlo sampler (e.g. Metropolis-Hastings)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named algorithms, but they are scattered across the statistics, ML and physics literature and software docs, with no single registry.",
+ "structure": "fine"
+}

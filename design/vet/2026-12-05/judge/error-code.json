@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "checksum",
+   "verdict": "fair",
+   "why": "Generic word with no named scheme; the scope excludes it and a named one (Adler-32, Fletcher) is easy to give."
+  },
+  {
+   "guess": "MD5",
+   "verdict": "scope-out",
+   "why": "Developers and hobbyists sensibly read integrity checks as covering hashes, but the scope excludes cryptographic hashes; players may feel cheated."
+  },
+  {
+   "guess": "SHA-256",
+   "verdict": "scope-out",
+   "why": "Same as MD5: a common integrity check that the scope rules out as a cryptographic hash."
+  },
+  {
+   "guess": "ECC",
+   "verdict": "bank-gap",
+   "why": "Generic abbreviation for error-correcting code or ECC memory; the scope excludes generic words and carriers, so it is closer to fair, but players will expect it to count."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Widens to checksums and hashes like MD5 and SHA-256, which the scope excludes."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of bit errors in memory, storage and communications; would object to check-digit schemes: ISBN check digit, Luhn algorithm, Damm algorithm, Verhoeff algorithm, modulus 11."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds formal coding-theory codes only; would object to checksums and check digits: Adler-32, cksum, SYSV checksum, BSD checksum, Luhn algorithm, Damm algorithm, Verhoeff algorithm, ISBN check digit."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Widens to checksums and hashes (MD5) and everyday error-checking tools; the scope excludes hashes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "ISBN check digit",
+   "objection": "Systems engineer and CS student: an identifier typo check, not a bit-error or formal coding-theory code."
+  },
+  {
+   "answer": "Luhn algorithm",
+   "objection": "Systems engineer and CS student: validates human-typed numbers, not a hardware or coding-theory code."
+  },
+  {
+   "answer": "Adler-32",
+   "objection": "CS student: a simple checksum, not a formal code from a coding-theory course."
+  },
+  {
+   "answer": "trellis-coded modulation",
+   "objection": "Web developer and hobbyist: a modulation scheme, not a checksum or error checker."
+  },
+  {
+   "answer": "locally testable code",
+   "objection": "Systems engineer and hobbyist: abstract complexity theory, not a practical data-checking tool."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split on whether 'code' covers checksums, check digits and hashes, so the hash guesses get rejected and many bank answers (check digits, simple checksums) strike narrower readers as not codes.",
+ "reword": "Name an error-detecting or error-correcting code (e.g. a parity, CRC, check-digit or coding-theory scheme, not a cryptographic hash)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named but must be assembled from Wikipedia categories, kernel and library sources and textbooks; there is no single registry.",
+ "structure": "fine"
+}

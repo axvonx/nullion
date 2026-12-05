@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "S3",
+   "verdict": "fair",
+   "why": "An object store with no file hierarchy on disk, flash or RAM; it is not a filesystem in the scope's sense, and most readers would not call it one."
+  },
+  {
+   "guess": "HDFS",
+   "verdict": "scope-out",
+   "why": "A textbook reader sensibly counts a distributed filesystem, but the scope excludes network and distributed ones. The bank is also inconsistent: it accepts Ceph, NFS, Lustre, GlusterFS and AFS, so HDFS being turned away will feel arbitrary."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Includes cloud storage and network mounts (S3, NFS), which the scope excludes, and prefers everyday OS formats. They would object to sockfs, pstore, resctrl and OpenPROM FS only as obscure pseudo-filesystems, which the scope allows."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Matches on on-disk, flash and kernel pseudo filesystems, but would also widen to network filesystems, which the scope excludes."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Counts distributed filesystems such as HDFS, AFS and NFS, which the scope excludes."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds the sense of a consumer disk format they format drives with. They would object to Ceph, OverlayFS, Lustre, VMFS, procfs, tmpfs and ReiserFS as 'that's not a disk format I use'."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Ceph",
+   "objection": "Gamer reading: a datacenter storage system, not a consumer disk format. It is also network or distributed, which the scope excludes."
+  },
+  {
+   "answer": "OverlayFS",
+   "objection": "Gamer reading: a container layering mechanism, not a disk format. It is also a stacking layer, which the scope excludes."
+  },
+  {
+   "answer": "Lustre",
+   "objection": "Gamer reading: a supercomputer cluster filesystem, not a consumer format. It is also distributed, which the scope excludes."
+  },
+  {
+   "answer": "procfs",
+   "objection": "Gamer reading: a virtual kernel filesystem you never format a drive with."
+  },
+  {
+   "answer": "tmpfs",
+   "objection": "Gamer reading: a RAM-based filesystem that is never put on a drive."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split on whether network, distributed and virtual filesystems count: the bank accepts Ceph, NFS, Lustre and OverlayFS though the scope excludes them, HDFS is rejected, and the consumer-format reader is strongly bothered by pseudo and datacenter entries.",
+ "reword": "Name a local or in-memory filesystem (like ext4, NTFS or tmpfs)",
+ "sourcing": "curated",
+ "sourcing_why": "Wikipedia lists, comparison tables and categories define many members, but the scope's boundaries (pseudo, flash, historic, not network) require assembling and filtering across several sources.",
+ "structure": "fine"
+}

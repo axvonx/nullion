@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Any standard status code, number or phrase. The reveal objections to 418 and the WebDAV codes are wrong, since all are IANA-registered."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any status code. Their reveal objections concern how rarely codes appear in logs, which is obscurity, not membership."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as RFC 9110 only. They would object to 102 Processing, 207 Multi-Status, 208 Already Reported, 226 IM Used, 423 Locked, 424 Failed Dependency, 508 Loop Detected and 418 I'm a teapot as outside that RFC, though all are IANA-registered."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as the error numbers seen when a page fails. They would object to 200 OK, 201 Created, 202 Accepted, 204 No Content, 206 Partial Content, 301 Moved Permanently, 302 Found and 101 Switching Protocols as not errors."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "200 OK",
+   "objection": "Gamer: not an error number seen when a page fails."
+  },
+  {
+   "answer": "302 Found",
+   "objection": "Gamer: a redirect, not an error page."
+  },
+  {
+   "answer": "101 Switching Protocols",
+   "objection": "Gamer: informational, never shown in the browser."
+  },
+  {
+   "answer": "226 IM Used",
+   "objection": "CS student: delta-encoding extension (RFC 3229), not in RFC 9110."
+  },
+  {
+   "answer": "508 Loop Detected",
+   "objection": "CS student: WebDAV extension (RFC 5842), not in RFC 9110."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Some players hear 'status code' as browser error pages or as RFC 9110 core only, but the scope covers every IANA-registered code, including success, redirect and extension codes.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "The IANA HTTP Status Code Registry defines the full member list.",
+ "structure": "fine"
+}

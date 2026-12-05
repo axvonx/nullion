@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a storage engine",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a database storage engine, like the pluggable engines in MySQL, or a database/key-value store generally.",
+   "answers": [
+    "InnoDB",
+    "MyISAM",
+    "RocksDB",
+    "SQLite",
+    "Redis",
+    "MongoDB"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an embedded key-value or log-structured storage library or filesystem-level engine used under databases.",
+   "answers": [
+    "RocksDB",
+    "LevelDB",
+    "LMDB",
+    "WiredTiger",
+    "InnoDB",
+    "BerkeleyDB"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a database storage engine or data structure-based storage layer, such as B-tree or LSM-tree based engines.",
+   "answers": [
+    "InnoDB",
+    "LSM tree",
+    "B-tree",
+    "RocksDB",
+    "MyISAM",
+    "WiredTiger"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a storage device or storage technology, like drives or file systems, possibly also game engines mixed in with the word engine.",
+   "answers": [
+    "SSD",
+    "HDD",
+    "NVMe",
+    "NTFS",
+    "ZFS",
+    "RAID"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Physical storage media or devices (SSD, HDD, tape, flash drive)",
+  "File systems (ext4, NTFS, ZFS, Btrfs)",
+  "Cloud storage services (S3, Google Drive, Dropbox, Azure Blob)",
+  "Databases/DBMS products in general (PostgreSQL, MySQL, Oracle)",
+  "Distributed or object storage systems (Ceph, HDFS, MinIO)",
+  "Game engine asset or save-data storage systems",
+  "Storage engines specifically as MySQL/MariaDB pluggable engines (InnoDB, MyISAM, Aria, Memory, CSV)",
+  "Data structures underlying storage (B-tree, LSM tree, hash index)",
+  "Browser storage mechanisms (localStorage, IndexedDB)"
+ ]
+}

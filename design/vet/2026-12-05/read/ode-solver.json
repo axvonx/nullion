@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an ODE solver",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Probably a software library or function that solves ordinary differential equations, likely in Python or JS; they may be unsure of the term and think of scipy first.",
+   "answers": [
+    "scipy odeint",
+    "solve_ivp",
+    "scipy",
+    "matlab ode45",
+    "numpy",
+    "wolfram alpha"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "A numerical integration method or library for differential equations, such as in simulation or control code, and they think of classic algorithms and C/MATLAB tools.",
+   "answers": [
+    "runge-kutta",
+    "rk4",
+    "euler",
+    "ode45",
+    "sundials",
+    "simulink"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "A numerical method or algorithm for solving ordinary differential equations, named from numerical analysis courses.",
+   "answers": [
+    "euler method",
+    "runge-kutta",
+    "rk4",
+    "adams-bashforth",
+    "backward euler",
+    "midpoint method"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure what ODE means, but guesses a math tool or software that solves equations, perhaps a physics engine or calculator.",
+   "answers": [
+    "wolfram alpha",
+    "matlab",
+    "euler",
+    "runge kutta",
+    "python",
+    "mathematica"
+   ]
+  }
+ ],
+ "other_readings": [
+  "ODE as Open Dynamics Engine, the physics engine, so a solver within a physics engine (e.g. quickstep, PGS)",
+  "A named numerical method (Euler, Runge-Kutta, Dormand-Prince) versus a software package or function (ode45, odeint, LSODA, CVODE)",
+  "A symbolic or analytic technique (separation of variables, integrating factor, Laplace transform) rather than numerical",
+  "A computer algebra system or calculator (Wolfram Alpha, Mathematica, Maple, SymPy) that solves ODEs",
+  "Specific programming-language libraries (DifferentialEquations.jl, scipy, Boost odeint, GSL)",
+  "Stiff versus non-stiff solver categories (BDF, implicit methods, Rosenbrock)",
+  "ODE as another acronym, such as Oracle Data Extractor or similar, leading to a different kind of solver"
+ ]
+}

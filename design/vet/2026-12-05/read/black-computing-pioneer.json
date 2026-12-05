@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a Black pioneer in computing",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a famous Black person who made major contributions to computing or tech, widened to include tech founders and executives, not just inventors.",
+   "answers": [
+    "Mark Dean",
+    "Katherine Johnson",
+    "Kimberly Bryant",
+    "Clarence Ellis",
+    "Dorothy Vaughan",
+    "Marc Hannah"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a Black engineer or scientist who created foundational hardware or systems technology, narrowed to hardware and computer architecture people but widened to include early NASA computing.",
+   "answers": [
+    "Mark Dean",
+    "Philip Emeagwali",
+    "Gerald Lawson",
+    "Dorothy Vaughan",
+    "Roy Clay",
+    "Jerry Lawson"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a Black person credited in computing history or academia, narrowed to well-documented historical figures and researchers.",
+   "answers": [
+    "Mark Dean",
+    "Katherine Johnson",
+    "Dorothy Vaughan",
+    "Clarence Ellis",
+    "Philip Emeagwali",
+    "Annie Easley"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a Black person who shaped computers or video games, widened to include game hardware inventors and well-known tech figures even if not strictly computer scientists.",
+   "answers": [
+    "Jerry Lawson",
+    "Mark Dean",
+    "Mark Cerny",
+    "Katherine Johnson",
+    "Roy Clay",
+    "Kimberly Bryant"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Restricted to the historical or early era (NASA human computers, 1940s-1970s)",
+  "Restricted to inventors with patents or hardware breakthroughs (IBM PC, ISA bus, Fairchild F)",
+  "Widened to modern tech leaders, founders and executives (e.g. Kimberly Bryant, Robert F. Smith, Ursula Burns)",
+  "Widened to AI and ethics researchers (e.g. Timnit Gebru, Joy Buolamwini)",
+  "Widened to people in tech broadly, including mathematicians, scientists and engineers not strictly in computing (e.g. Katherine Johnson, Benjamin Banneker)",
+  "Widened to Black figures in video games and games industry (e.g. Jerry Lawson)",
+  "Restricted to Black women pioneers (e.g. Dorothy Vaughan, Annie Easley, Mary Jackson)",
+  "Restricted to African or African-diaspora pioneers outside the US (e.g. Philip Emeagwali)"
+ ]
+}

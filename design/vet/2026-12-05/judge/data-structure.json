@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "database",
+   "verdict": "fair",
+   "why": "A database is a system/product, not a data structure; scope excludes tools and systems, and most readings would not call it one."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of everyday code collections; low-level firmware/kernel tables fall outside their sense."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants low-level in-memory structures; app-level and ML/graphics/probabilistic items fall outside."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the DSA-curriculum sense; hardware/firmware tables and kernel buffers fall outside."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes files, tables and databases; scope excludes systems and file formats, but nothing in the bank bothered them."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "ACPI table",
+   "objection": "Web developer and CS student: firmware description table, not a data structure from code or a DSA course."
+  },
+  {
+   "answer": "interrupt descriptor table",
+   "objection": "Web developer and CS student: CPU/kernel hardware table, not a collection or textbook structure."
+  },
+  {
+   "answer": "global offset table",
+   "objection": "Web developer and CS student: linker/loader mechanism, not a data structure."
+  },
+  {
+   "answer": "decision tree",
+   "objection": "Systems engineer: ML model, not a systems data structure (also alternating decision tree, game tree)."
+  },
+  {
+   "answer": "socket buffer",
+   "objection": "CS student: kernel networking buffer implementation, not an ADT."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank spans textbook structures through kernel/firmware tables and ML trees, so web, systems and student readers each find several answers outside their sense of 'data structure'.",
+ "reword": "Name a data structure (e.g. from a textbook, library or operating system)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but must be assembled from several Wikipedia categories and lists plus kernel and database docs, with no single registry defining them.",
+ "structure": "fine"
+}

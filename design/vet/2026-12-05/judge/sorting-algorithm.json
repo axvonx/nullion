@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of practical array/list sorts used in code and interviews; sorting networks, physical and theoretical sorts fall outside."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans toward practical in-place library sorts, though accepts any classic; joke and physical sorts feel outside."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Full textbook list fair game, which matches the scope's breadth."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Expects famous or funny sorts they've heard of; research-style and hardware-like names feel outside."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Sorting network",
+   "objection": "Web developer and hobbyist: a comparator circuit model, not a sort you run on an array or one they'd recognize."
+  },
+  {
+   "answer": "X + Y sorting",
+   "objection": "Developer, systems engineer, CS student and hobbyist all call it a problem, not an algorithm. This is a sound membership objection, since X + Y sorting names a problem."
+  },
+  {
+   "answer": "Stalin sort",
+   "objection": "Developer, systems engineer and CS student: it deletes elements rather than sorting them, so it doesn't truly sort."
+  },
+  {
+   "answer": "Quantum sort",
+   "objection": "Developer, systems engineer, CS student and hobbyist: a vague label, not a defined practical or textbook algorithm."
+  },
+  {
+   "answer": "spaghetti sort",
+   "objection": "Developer, systems engineer and CS student: a physical analog demonstration, not an algorithm you can implement or run on an array."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Several bank entries (X + Y sorting, Stalin sort, Quantum sort, Sorting network) are problems, models or non-sorting jokes that multiple player types reject as membership errors, even though every guess scored.",
+ "reword": "Name a sorting algorithm (any named method for ordering a list)",
+ "sourcing": "curated",
+ "sourcing_why": "Wikipedia categories and lists contain real named sorts, but they mix algorithms with problems, models and jokes, so someone must assemble and filter them.",
+ "structure": "fine"
+}

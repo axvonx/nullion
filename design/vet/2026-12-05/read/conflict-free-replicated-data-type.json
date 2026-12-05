@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a conflict-free replicated data type",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a CRDT type such as the ones used in collaborative editing or offline-first apps; they may think of libraries like Yjs or Automerge and name those, widening to products instead of the data type itself.",
+   "answers": [
+    "G-Counter",
+    "PN-Counter",
+    "LWW-Register",
+    "G-Set",
+    "OR-Set",
+    "Yjs"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a specific CRDT design from distributed systems, such as counters and sets used for eventual consistency in databases like Riak or Redis; they narrow to the classic state-based and op-based types.",
+   "answers": [
+    "G-Counter",
+    "PN-Counter",
+    "OR-Set",
+    "LWW-Register",
+    "2P-Set",
+    "G-Set"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name one of the CRDTs catalogued in Shapiro et al.'s survey, so a formal type with a merge or commutative operation, and they narrow to the textbook list.",
+   "answers": [
+    "G-Counter",
+    "PN-Counter",
+    "G-Set",
+    "2P-Set",
+    "LWW-Element-Set",
+    "OR-Set"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure what CRDT means; they guess it relates to syncing data across devices or collaborative editing and would type tools they know, widening to apps and products rather than data types.",
+   "answers": [
+    "Google Docs",
+    "Yjs",
+    "Automerge",
+    "Figma",
+    "Redis",
+    "counter"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a CRDT library or framework (Yjs, Automerge, Loro, Diamond Types) rather than a data type",
+  "Name a product or database that uses CRDTs (Riak, Redis Enterprise, Figma, Apple Notes, AntidoteDB)",
+  "Name a sequence/text CRDT specifically (RGA, Logoot, LSEQ, WOOT, Treedoc)",
+  "Name a CRDT by family (state-based/CvRDT vs operation-based/CmRDT)",
+  "Name a general abstract data structure (map, list, set, register, counter, flag) that can be made conflict-free",
+  "Name a CRDT in a specific category such as maps, JSON, or graph CRDTs (e.g., JSON CRDT, Add-Wins Map, 2P2P-Graph)",
+  "Read CRDT as an unrelated acronym (e.g., a cathode ray display tube) and answer something unrelated"
+ ]
+}

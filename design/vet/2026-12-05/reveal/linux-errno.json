@@ -1,0 +1,129 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "ERESTART_RESTARTBLOCK",
+     "why": "Kernel-internal restart code, never seen in Node/Python errors."
+    },
+    {
+     "answer": "ERESTARTSYS",
+     "why": "Kernel-internal, never surfaces to userland programs."
+    },
+    {
+     "answer": "ERESTARTNOHAND",
+     "why": "Kernel-internal restart code, not an error I'd ever see."
+    },
+    {
+     "answer": "ERESTARTNOINTR",
+     "why": "Kernel-internal, not a user-facing error."
+    },
+    {
+     "answer": "EPROBE_DEFER",
+     "why": "Driver-probe internal code, not an app-level error."
+    },
+    {
+     "answer": "EIOCBQUEUED",
+     "why": "Kernel async I/O internal, not a real error."
+    },
+    {
+     "answer": "ENOIOCTLCMD",
+     "why": "Kernel-internal, never returned to apps."
+    },
+    {
+     "answer": "EJUKEBOX",
+     "why": "NFS-internal code, not something I'd ever encounter."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "ERESTART_RESTARTBLOCK",
+     "why": "Kernel-internal, not exposed via errno.h to userspace."
+    },
+    {
+     "answer": "EIOCBQUEUED",
+     "why": "Internal kernel value, not a userspace errno."
+    },
+    {
+     "answer": "ENOIOCTLCMD",
+     "why": "Kernel-internal only, not in userspace errno.h."
+    },
+    {
+     "answer": "EJUKEBOX",
+     "why": "NFS server internal, not in errno.h."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "ERESTART_RESTARTBLOCK",
+     "why": "Not a POSIX constant; kernel-internal."
+    },
+    {
+     "answer": "EPROBE_DEFER",
+     "why": "Not POSIX or in any man page."
+    },
+    {
+     "answer": "EFSCORRUPTED",
+     "why": "Alias for EUCLEAN, not a classic POSIX constant."
+    },
+    {
+     "answer": "ENOTSUPP",
+     "why": "Kernel-internal, easily confused with ENOTSUP/EOPNOTSUPP, not POSIX."
+    },
+    {
+     "answer": "EJUKEBOX",
+     "why": "NFS-internal, not POSIX."
+    },
+    {
+     "answer": "ERESTARTSYS",
+     "why": "Kernel-internal, not in the textbooks."
+    },
+    {
+     "answer": "ENOIOCTLCMD",
+     "why": "Kernel-internal, not POSIX."
+    },
+    {
+     "answer": "ETOOSMALL",
+     "why": "Not a POSIX constant or in the man page."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "ERESTART_RESTARTBLOCK",
+     "why": "Not an error I'd ever see in a terminal."
+    },
+    {
+     "answer": "EIOCBQUEUED",
+     "why": "Sounds like an internal code, not a terminal error."
+    },
+    {
+     "answer": "ENOIOCTLCMD",
+     "why": "Never seen in a terminal."
+    },
+    {
+     "answer": "EJUKEBOX",
+     "why": "Weird internal name, not a terminal error."
+    },
+    {
+     "answer": "ERESTARTNOINTR",
+     "why": "Not a real error message to me."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

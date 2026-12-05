@@ -1,0 +1,124 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "ACPI table",
+     "why": "Firmware/hardware description table, not a data structure I'd use in code."
+    },
+    {
+     "answer": "e820 table",
+     "why": "BIOS memory map, not an everyday programming structure."
+    },
+    {
+     "answer": "interrupt descriptor table",
+     "why": "CPU/kernel hardware table, not a collection I'd name."
+    },
+    {
+     "answer": "global offset table",
+     "why": "Linker/loader detail, not a data structure for app code."
+    },
+    {
+     "answer": "extended page table",
+     "why": "Hardware virtualization mechanism, not a general data structure."
+    },
+    {
+     "answer": "PRD table",
+     "why": "Obscure DMA hardware descriptor table, not a data structure in my sense."
+    },
+    {
+     "answer": "kinetic heater",
+     "why": "Sounds like a physical device, not a data structure."
+    },
+    {
+     "answer": "block translation table",
+     "why": "Storage/firmware mapping layer, not something I'd name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "abstract syntax tree",
+     "why": "Compiler artifact, not a low-level in-memory structure; borderline."
+    },
+    {
+     "answer": "game tree",
+     "why": "Abstract AI concept, not a systems data structure."
+    },
+    {
+     "answer": "decision tree",
+     "why": "ML model, not a systems data structure."
+    },
+    {
+     "answer": "alternating decision tree",
+     "why": "ML classifier, not a data structure in my sense."
+    },
+    {
+     "answer": "scene graph",
+     "why": "Graphics app-level structure, not systems-level."
+    },
+    {
+     "answer": "kinetic heater",
+     "why": "Not a recognizable data structure; sounds like hardware."
+    },
+    {
+     "answer": "MinHash",
+     "why": "Probabilistic similarity technique, not a systems structure."
+    },
+    {
+     "answer": "HyperLogLog",
+     "why": "Probabilistic cardinality estimator, algorithm more than structure."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "ACPI table",
+     "why": "Firmware table, not in any DSA course."
+    },
+    {
+     "answer": "e820 table",
+     "why": "BIOS memory map, not a textbook structure."
+    },
+    {
+     "answer": "interrupt descriptor table",
+     "why": "OS/hardware table, not a DSA topic."
+    },
+    {
+     "answer": "global offset table",
+     "why": "Linker mechanism, not a data structure from the curriculum."
+    },
+    {
+     "answer": "PRD table",
+     "why": "Hardware descriptor table, not a DSA structure."
+    },
+    {
+     "answer": "socket buffer",
+     "why": "Kernel networking buffer implementation, not an ADT."
+    },
+    {
+     "answer": "kinetic heater",
+     "why": "Doesn't sound like a data structure at all."
+    },
+    {
+     "answer": "kvstore",
+     "why": "A system/product, not a textbook structure."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

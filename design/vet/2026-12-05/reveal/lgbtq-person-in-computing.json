@@ -1,0 +1,67 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Tim Cook",
+     "why": "Corporate executive, not a pioneer or engineer."
+    },
+    {
+     "answer": "Peter Thiel",
+     "why": "Investor and businessman, not a technical figure in computing."
+    },
+    {
+     "answer": "Sam Altman",
+     "why": "Executive and investor, not a pioneer or engineer."
+    },
+    {
+     "answer": "Tim Gill",
+     "why": "Software founder turned philanthropist, more business than technical significance."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Tim Cook",
+     "why": "A CEO, not someone with a place in CS history."
+    },
+    {
+     "answer": "Peter Thiel",
+     "why": "Venture capitalist, not part of computer science history."
+    },
+    {
+     "answer": "Sam Altman",
+     "why": "Startup/AI executive, not a computer science historical figure."
+    },
+    {
+     "answer": "Tim Gill",
+     "why": "Businessman and philanthropist, not a CS history figure."
+    },
+    {
+     "answer": "Liz Fong-Jones",
+     "why": "Site reliability advocate, too recent to count as CS history."
+    },
+    {
+     "answer": "Ian Coldwater",
+     "why": "Security/Kubernetes practitioner, not a CS history figure."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

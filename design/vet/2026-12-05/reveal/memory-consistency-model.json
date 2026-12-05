@@ -1,0 +1,116 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Alpha memory model",
+     "why": "That's a CPU architecture's ordering rules, not the database or distributed consistency I meant."
+    },
+    {
+     "answer": "x86-TSO",
+     "why": "It's a CPU ordering model, not a data store consistency level."
+    },
+    {
+     "answer": "SPARC TSO",
+     "why": "It's a hardware ordering mode, not something I'd call a consistency model."
+    },
+    {
+     "answer": "SPARC PSO",
+     "why": "It's a hardware store-ordering mode, not a data store consistency level."
+    },
+    {
+     "answer": "AMDGPU memory model",
+     "why": "This is GPU hardware, not data store or distributed consistency."
+    },
+    {
+     "answer": "PTX memory model",
+     "why": "This is NVIDIA GPU assembly semantics, not a consistency model in my sense."
+    },
+    {
+     "answer": "Itanium memory model",
+     "why": "It's CPU architecture, not anything about databases or caches."
+    },
+    {
+     "answer": "LoongArch memory model",
+     "why": "It's a CPU ISA ordering spec, not a data-store model."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "linearizability",
+     "why": "It's a concurrent-object/distributed correctness condition, not a CPU or language memory ordering model."
+    },
+    {
+     "answer": "lazy caching",
+     "why": "It's a protocol implementation, not an ordering model."
+    },
+    {
+     "answer": "causal memory",
+     "why": "It's a distributed shared-memory model, not a hardware or language ordering model."
+    },
+    {
+     "answer": "slow memory",
+     "why": "It's a theoretical DSM model, not a hardware or language ordering model I'd use."
+    },
+    {
+     "answer": "home-based lazy release consistency",
+     "why": "It's a software DSM protocol, not a hardware or language model."
+    },
+    {
+     "answer": "automatic update release consistency",
+     "why": "It's a DSM protocol variant, not a CPU or language model."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [],
+   "bothered": "none"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Alpha memory model",
+     "why": "It sounds like a type of memory hardware, but it's an obscure CPU ordering rule, so I wouldn't expect it to count."
+    },
+    {
+     "answer": "Vulkan memory model",
+     "why": "Vulkan is a graphics API I know, so I'm surprised it has a memory model that counts."
+    },
+    {
+     "answer": "RC11",
+     "why": "It's cryptic and I can't tell it's a consistency model rather than a code name."
+    },
+    {
+     "answer": "IMM",
+     "why": "It's an opaque acronym and doesn't look like a memory model to me."
+    },
+    {
+     "answer": "Promising semantics",
+     "why": "It sounds like a general phrase, not a memory model."
+    },
+    {
+     "answer": "Go memory model",
+     "why": "Go is a language, and I wouldn't expect a language to have a memory model that counts."
+    },
+    {
+     "answer": "WebAssembly memory model",
+     "why": "It doesn't fit my idea of RAM and data consistency."
+    },
+    {
+     "answer": "C# memory model",
+     "why": "This is a programming-language rule set, not about RAM or memory types."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

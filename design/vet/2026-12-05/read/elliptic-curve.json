@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an elliptic curve",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think of the named curves used in TLS, JWT and crypto libraries, so they take it as 'name an elliptic curve used in cryptography' and list curves by the names they see in config and certificates.",
+   "answers": [
+    "secp256r1",
+    "P-256",
+    "Curve25519",
+    "secp256k1",
+    "ed25519",
+    "P-384"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as a named cryptographic curve from hardware crypto accelerators, secure elements, SSH keys and Bitcoin, and they favor the curve identifiers that appear in firmware and tooling.",
+   "answers": [
+    "secp256k1",
+    "Curve25519",
+    "P-256",
+    "ed25519",
+    "NIST P-256",
+    "brainpoolP256r1"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They take it as a named standardized curve from cryptography courses, and they might also think of the general Weierstrass form, but they mostly type the well-known standard names.",
+   "answers": [
+    "secp256k1",
+    "P-256",
+    "Curve25519",
+    "P-384",
+    "Curve448",
+    "P-521"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They connect it to Bitcoin, crypto wallets and SSH keygen options, so they narrow it to the few curve names they have seen in those settings.",
+   "answers": [
+    "secp256k1",
+    "ed25519",
+    "Curve25519",
+    "P-256",
+    "ecdsa",
+    "NIST P-256"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A mathematical elliptic curve given as an equation (y^2 = x^3 + ax + b), or a famous one such as the curve of conductor 11 or the Fermat/modular curves",
+  "A signature or key-exchange scheme built on a curve (ECDSA, EdDSA, ECDH), confusing the algorithm with the curve",
+  "A curve form or model (Weierstrass, Montgomery, Edwards, Koblitz) rather than a specific named curve",
+  "A specific curve family (NIST, SECG, Brainpool, SafeCurves) rather than a single curve",
+  "A pairing-friendly curve (BN254, BLS12-381, alt_bn128) from zero-knowledge proofs and Ethereum",
+  "An isogeny-based or post-quantum context (SIDH, CSIDH)",
+  "A Koblitz curve or binary-field curve (sect163k1, K-233)",
+  "A national or vendor standard curve (SM2, GOST, FRP256v1, ANSSI)"
+ ]
+}

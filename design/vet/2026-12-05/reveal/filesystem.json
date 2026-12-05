@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "CDDA",
+     "why": "Compact Disc Digital Audio is an audio format, not a filesystem."
+    },
+    {
+     "answer": "Rubberhose",
+     "why": "It's a deniable-encryption tool, not a filesystem I'd name."
+    },
+    {
+     "answer": "resctrl",
+     "why": "A kernel interface for CPU resource control, not a filesystem I'd think of."
+    },
+    {
+     "answer": "pstore",
+     "why": "Crash-log pseudo-filesystem, not a filesystem I'd think of."
+    },
+    {
+     "answer": "sockfs",
+     "why": "Internal kernel socket pseudo-fs, not a real filesystem."
+    },
+    {
+     "answer": "doorfs",
+     "why": "A Solaris internal pseudo-fs for IPC doors, not a file system I'd think of."
+    },
+    {
+     "answer": "OpenPROM FS",
+     "why": "Firmware pseudo-fs for Sun hardware, not an everyday filesystem."
+    },
+    {
+     "answer": "Soup",
+     "why": "Newton object store, not a filesystem in my sense."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "CDDA",
+     "why": "Audio CD format with no filesystem; it's a track layout."
+    },
+    {
+     "answer": "Rubberhose",
+     "why": "Deniable-encryption scheme, not a filesystem implementation."
+    },
+    {
+     "answer": "Soup",
+     "why": "Newton's object store is a data store, not a filesystem."
+    },
+    {
+     "answer": "WinFS",
+     "why": "Never shipped; it was a relational storage layer, not a real filesystem."
+    },
+    {
+     "answer": "websearchfs",
+     "why": "A search-result FUSE novelty, not a real filesystem implementation."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "CDDA",
+     "why": "An audio disc standard, not a filesystem."
+    },
+    {
+     "answer": "resctrl",
+     "why": "A resource-control interface, not a textbook filesystem."
+    },
+    {
+     "answer": "Rubberhose",
+     "why": "An encryption tool rather than a textbook filesystem."
+    },
+    {
+     "answer": "Soup",
+     "why": "An object store, not a classic filesystem."
+    },
+    {
+     "answer": "pstore",
+     "why": "A niche kernel mechanism, not in any OS course."
+    },
+    {
+     "answer": "websearchfs",
+     "why": "A hobby FUSE toy, not academically notable."
+    },
+    {
+     "answer": "Fusion-io NVMFS",
+     "why": "A vendor product, not a textbook or academic filesystem."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "ReiserFS",
+     "why": "I've never formatted anything with it; it's not a consumer format."
+    },
+    {
+     "answer": "Ceph",
+     "why": "A datacenter storage system, not a disk format for drives or sticks."
+    },
+    {
+     "answer": "procfs",
+     "why": "A virtual Linux system filesystem, not something I format drives with."
+    },
+    {
+     "answer": "OverlayFS",
+     "why": "Container layering mechanism, not a disk format."
+    },
+    {
+     "answer": "Lustre",
+     "why": "A supercomputer cluster filesystem, not a consumer disk format."
+    },
+    {
+     "answer": "CDDA",
+     "why": "An audio CD format, not a filesystem I format."
+    },
+    {
+     "answer": "VMFS",
+     "why": "VMware datastore format for servers, not a consumer drive format."
+    },
+    {
+     "answer": "tmpfs",
+     "why": "A RAM-based filesystem that's never formatted onto a drive."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

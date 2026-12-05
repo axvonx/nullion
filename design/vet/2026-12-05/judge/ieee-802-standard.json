@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as everyday Wi-Fi and Ethernet standards. Would object to Token Ring, Resilient Packet Ring, token bus network, Bluetooth, Time-Sensitive Networking, Data center bridging and BroadR-Reach as outside that sense."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as the whole 802 family, numbers and suffixes included. Only objects to umbrella and brand names that are not numbered standards."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as canonical numbered standards. Objects only to vendor and umbrella names in the bank."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as Wi-Fi and Ethernet seen on routers and NICs. Would object to Token Ring, token bus network, Resilient Packet Ring, Link Layer Discovery Protocol, Stream Reservation Protocol, 802.15.4, 802.16 and Bluetooth as not Wi-Fi or Ethernet."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Time-Sensitive Networking",
+   "objection": "Systems engineer, CS student and web developer: it is a task group or umbrella name for many amendments, not one numbered standard."
+  },
+  {
+   "answer": "Data center bridging",
+   "objection": "Web developer, systems engineer and CS student: it is a marketing umbrella over several amendments, not a numbered standard."
+  },
+  {
+   "answer": "Audio Video Bridging",
+   "objection": "Systems engineer and CS student: it is a branding for a set of standards, not a single standard."
+  },
+  {
+   "answer": "BroadR-Reach",
+   "objection": "Web developer, systems engineer and CS student: it is an industry or OPEN Alliance name (later 802.3bw), not an IEEE standard name."
+  },
+  {
+   "answer": "Bluetooth",
+   "objection": "Systems engineer, gamer and web developer: it is a Bluetooth SIG brand, and the IEEE standard is 802.15.1."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt says 'standard', but the bank also accepts umbrella, feature and brand names (Time-Sensitive Networking, Data center bridging, Audio Video Bridging, BroadR-Reach, Bluetooth), and casual players read it as Wi-Fi and Ethernet only.",
+ "reword": "Name an IEEE 802 standard or amendment (e.g. 802.3, 802.1Q)",
+ "sourcing": "enumerable",
+ "sourcing_why": "IEEE 802 publishes an authoritative list of its standards, amendments and working groups, which defines the members.",
+ "structure": "fine"
+}

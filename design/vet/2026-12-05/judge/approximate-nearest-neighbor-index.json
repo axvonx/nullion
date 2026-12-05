@@ -1,0 +1,90 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "pinecone",
+   "verdict": "scope-out",
+   "why": "Vector DB product; a sensible reading of 'index' includes it, but scope excludes vector databases as products."
+  },
+  {
+   "guess": "pgvector",
+   "verdict": "scope-out",
+   "why": "Postgres extension that provides HNSW/IVFFlat indexes and is called by name; scope excludes vector DB products, so a player will feel cheated."
+  },
+  {
+   "guess": "weaviate",
+   "verdict": "scope-out",
+   "why": "Vector database product, excluded by scope though plausible under the wide reading."
+  },
+  {
+   "guess": "milvus",
+   "verdict": "scope-out",
+   "why": "Vector database product, excluded by scope though plausible under the wide reading."
+  },
+  {
+   "guess": "qdrant",
+   "verdict": "scope-out",
+   "why": "Vector database product, excluded by scope though plausible under the wide reading."
+  },
+  {
+   "guess": "chroma",
+   "verdict": "scope-out",
+   "why": "Embedding/vector database product (uses HNSW internally); excluded as a product."
+  },
+  {
+   "guess": "elasticsearch",
+   "verdict": "fair",
+   "why": "General search engine, not an ANN index; only incidentally supports vectors."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Treats it as vector database products in AI/RAG stacks, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Names ANN algorithms and libraries, exactly the scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Names algorithmic families; kd-tree stretch is only an exact-baseline wobble, though it is in the bank."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Guesses at AI-news names, mostly vector DB products the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "product quantization",
+   "objection": "CS student and systems engineer: compression codec, not an index structure."
+  },
+  {
+   "answer": "KD-tree",
+   "objection": "Systems engineer: exact-search structure, not an approximate index."
+  },
+  {
+   "answer": "iterative quantization",
+   "objection": "CS student: binary code learning, not an index."
+  },
+  {
+   "answer": "OPQ",
+   "objection": "Systems engineer and CS student: a rotation for quantization, not an index."
+  },
+  {
+   "answer": "SimHash",
+   "objection": "Systems engineer and CS student: near-duplicate fingerprint hash, not an ANN index."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players reading 'index' as vector database turn up products the scope excludes, and the bank includes quantization codecs and exact trees that index-minded players do not see as ANN indexes.",
+ "reword": "Name an approximate nearest neighbor search algorithm or library (not a vector database)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real, named designs from papers and libraries, but must be assembled from many sources; no single registry defines them.",
+ "structure": "fine"
+}

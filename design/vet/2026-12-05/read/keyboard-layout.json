@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a keyboard layout",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a typing layout like those in OS keyboard settings, mainly QWERTY and its well-known alternatives, possibly also regional variants.",
+   "answers": [
+    "QWERTY",
+    "Dvorak",
+    "AZERTY",
+    "Colemak",
+    "QWERTZ",
+    "Workman"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a key arrangement standard for physical keyboards, possibly including physical form factors like ANSI and ISO as well as the character mappings.",
+   "answers": [
+    "QWERTY",
+    "Dvorak",
+    "ANSI",
+    "ISO",
+    "AZERTY",
+    "Colemak"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a historically notable key arrangement, with the classic QWERTY versus Dvorak comparison in mind.",
+   "answers": [
+    "QWERTY",
+    "Dvorak",
+    "AZERTY",
+    "QWERTZ",
+    "Colemak",
+    "Maltron"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a layout either of letter arrangement or of physical size, since mechanical keyboard hobbyists use both senses, e.g. 60% and TKL as well as QWERTY and Colemak.",
+   "answers": [
+    "QWERTY",
+    "TKL",
+    "60%",
+    "Dvorak",
+    "Colemak",
+    "AZERTY"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Physical form factor or size: full-size, TKL (tenkeyless), 75%, 65%, 60%, 40%",
+  "Physical standard: ANSI, ISO, JIS, ABNT",
+  "National or language variants: US, UK, German, French, Spanish, Japanese, Russian (Cyrillic), Arabic, Hebrew",
+  "Ergonomic or split designs: Kinesis Advantage, Ergodox, Dactyl, Maltron",
+  "Alternative optimized letter layouts only: Colemak-DH, Workman, Norman, Neo, Engram, Halmak, Carpalx",
+  "Chorded or stenography layouts: Plover, Stenotype",
+  "Mobile or on-screen keyboard layouts: Gboard, SwiftKey, T9, phone keypad",
+  "Historic or niche layouts: Blickensderfer, Hammond, Sholes, Alphabetical layout",
+  "Layout in the sense of OS software settings: US International, Dvorak Simplified, Programmer Dvorak",
+  "Non-Latin script layouts: InScript, Pinyin, Hangul 2-set, Kana",
+  "Layout as a layer or keymap, such as QMK or VIA configuration"
+ ]
+}

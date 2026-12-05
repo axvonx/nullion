@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "SoftICE",
+     "why": "Legacy kernel-mode Windows cracking-era tool, not something I'd call a developer's debugger."
+    },
+    {
+     "answer": "OpenOCD",
+     "why": "On-chip hardware debug server/JTAG tool, not a software debugger I'd name."
+    },
+    {
+     "answer": "Lauterbach TRACE32",
+     "why": "Hardware debug and trace probe system, outside my web/app sense."
+    },
+    {
+     "answer": "RenderDoc",
+     "why": "A graphics frame capture/inspection tool, not a debugger in the usual sense."
+    },
+    {
+     "answer": "ADB",
+     "why": "Android Debug Bridge is a device communication tool, not a debugger itself."
+    },
+    {
+     "answer": "SIMMON",
+     "why": "Obscure mainframe-era monitor, not a debugger I'd recognize as one."
+    },
+    {
+     "answer": "Sourcer",
+     "why": "A disassembler, not a debugger."
+    },
+    {
+     "answer": "Ozone",
+     "why": "A J-Link embedded debugger frontend, not what I'd consider mainstream."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Firebug",
+     "why": "Browser web-page debugger, not low-level or native."
+    },
+    {
+     "answer": "Xdebug",
+     "why": "PHP debugging extension, high-level scripting."
+    },
+    {
+     "answer": "Opera Dragonfly",
+     "why": "Browser developer tool, not native."
+    },
+    {
+     "answer": "Venkman",
+     "why": "JavaScript debugger for Mozilla, not low-level."
+    },
+    {
+     "answer": "ipdb",
+     "why": "Python-level debugger, not native/low-level."
+    },
+    {
+     "answer": "byebug",
+     "why": "Ruby script debugger, not native."
+    },
+    {
+     "answer": "Microsoft Script Debugger",
+     "why": "Script debugger for web scripts, not low-level."
+    },
+    {
+     "answer": "RenderDoc",
+     "why": "Graphics frame capture tool, not a debugger of native code."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "ADB",
+     "why": "Android Debug Bridge is a device bridge, not a classic program debugger."
+    },
+    {
+     "answer": "RenderDoc",
+     "why": "Graphics capture tool, not a textbook debugger."
+    },
+    {
+     "answer": "OpenOCD",
+     "why": "Hardware debug server, not a classic program debugger from courses."
+    },
+    {
+     "answer": "Lauterbach TRACE32",
+     "why": "Commercial hardware probe system, not textbook material."
+    },
+    {
+     "answer": "Firebug",
+     "why": "Browser tool, not a command-line C debugger."
+    },
+    {
+     "answer": "Opera Dragonfly",
+     "why": "Browser dev tool, not a classic debugger."
+    },
+    {
+     "answer": "Sourcer",
+     "why": "A disassembler rather than a debugger."
+    },
+    {
+     "answer": "GEF",
+     "why": "A gdb plugin/enhancement, not a debugger itself."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "pdb",
+     "why": "Python's built-in debugger isn't a game cracking or reverse-engineering tool."
+    },
+    {
+     "answer": "jdb",
+     "why": "Java command-line debugger, not for inspecting game executables."
+    },
+    {
+     "answer": "Xdebug",
+     "why": "PHP web debugging, nothing to do with game executables."
+    },
+    {
+     "answer": "Firebug",
+     "why": "Web page inspector, not for cracking executables."
+    },
+    {
+     "answer": "bashdb",
+     "why": "Shell script debugger, unrelated to game executables."
+    },
+    {
+     "answer": "Delve",
+     "why": "Go debugger for developers, not for cracking software."
+    },
+    {
+     "answer": "byebug",
+     "why": "Ruby script debugger, not for executables."
+    },
+    {
+     "answer": "Edebug",
+     "why": "Emacs Lisp debugger, nothing to do with game executables."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

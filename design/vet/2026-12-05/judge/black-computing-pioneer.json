@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Marc Hannah",
+   "verdict": "bank-gap",
+   "why": "Marc Hannah is a Black computer graphics engineer and co-founder of Silicon Graphics, notable for computing work; in scope, just missing from the bank."
+  },
+  {
+   "guess": "Mark Cerny",
+   "verdict": "fair",
+   "why": "Mark Cerny is not Black, so he is not a valid answer."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Widens to tech founders and executives and wants household-name tech figures, while the scope is technical work by notable people."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Narrows to hardware and architecture; would object to Timnit Gebru, Joy Buolamwini, Kimberly Bryant, Latanya Sweeney, Brandeis Marshall, Rediet Abebe, Chinasa T. Okolo and Tawanna Dillahunt as not hardware or systems."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Documented historical figures and researchers fit the scope; the objections (founders, industry engineers) are mostly about canon fame rather than membership."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Widens to game hardware and well-known tech figures, and objects to academics on fame grounds rather than membership."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Timnit Gebru",
+   "objection": "Hardware/systems reader: an AI ethics researcher, not hardware or systems."
+  },
+  {
+   "answer": "Joy Buolamwini",
+   "objection": "Hardware/systems reader: an algorithmic bias researcher, not hardware or systems."
+  },
+  {
+   "answer": "Latanya Sweeney",
+   "objection": "Hardware/systems reader: a data privacy researcher, not hardware or architecture."
+  },
+  {
+   "answer": "Kimberly Bryant",
+   "objection": "Hardware/systems reader: the founder of Black Girls Code, an advocate rather than a technical creator."
+  },
+  {
+   "answer": "Brandeis Marshall",
+   "objection": "Hardware/systems reader: a data and ethics scholar, not hardware or systems."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Pioneer in computing' reads as hardware/systems inventor to some players and as famous tech founder to others, so AI-ethics researchers, academics and advocates bother the hardware reader, and a missing Marc Hannah turns away a valid guess.",
+ "reword": "Name a Black computer scientist, engineer or mathematician (any era, any area of computing)",
+ "sourcing": "open-ended",
+ "sourcing_why": "'Notable' and 'pioneer' are judgement calls; Wikipedia's categories give a large, fuzzy pool that someone must assemble and cut.",
+ "structure": "Prompt invites a loose 'famous person' reading; the head is thin (a few famous names) with a long tail of academics."
+}

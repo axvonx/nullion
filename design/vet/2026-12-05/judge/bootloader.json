@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "UEFI",
+   "verdict": "fair",
+   "why": "Firmware, not a loader. It runs before the bootloader, and the Accepts line says 'program that loads an OS'."
+  },
+  {
+   "guess": "BIOS",
+   "verdict": "fair",
+   "why": "Firmware that hands off to a bootloader. The scope excludes it, and it is not a sensible answer to 'bootloader'."
+  },
+  {
+   "guess": "coreboot",
+   "verdict": "fair",
+   "why": "Open firmware that initialises hardware and then runs a payload. It is firmware, not a loader."
+  },
+  {
+   "guess": "Ventoy",
+   "verdict": "scope-out",
+   "why": "A hobbyist reading 'boot from USB' sensibly includes it, since it provides a boot menu for ISOs. The scope puts installers and rescue media out, and it is a USB-creation tool built on GRUB2, so a player may feel mildly cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Thinks of Linux dual-boot loaders, which sit inside the scope. Their reveal objections (stage components, shim, winload) are about familiarity or are wrong, since named boot stages count."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as the scope does, including embedded and vendor loaders. Their Windows Boot Manager and rEFInd objections are mild and wrong, since boot managers that start the next stage are in scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the textbook sense of a program that loads the kernel. They would object to boot selectors and managers that only chain to another stage: rEFInd, Plop Boot Manager, Smart Boot Manager, BootMagic, OS/2 Boot Manager, BeOS Boot Manager."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Thinks of consumer dual-boot and USB tools. They would object to embedded and vendor loaders: Depthcharge, RouterBOOT, MCUboot, U-Boot SPL, HP-UX ISL, arcload, MILO, RedBoot."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "BootMagic",
+   "objection": "CS student: a commercial boot-selection utility, not a kernel loader."
+  },
+  {
+   "answer": "Plop Boot Manager",
+   "objection": "CS student: a boot manager for choosing devices, not a kernel loader."
+  },
+  {
+   "answer": "OS/2 Boot Manager",
+   "objection": "CS student: a partition-level boot selector, not a kernel loader."
+  },
+  {
+   "answer": "MCUboot",
+   "objection": "Hobbyist: a microcontroller firmware bootloader, nothing to do with PCs or consumer booting."
+  },
+  {
+   "answer": "RouterBOOT",
+   "objection": "Hobbyist: a router bootloader, not something used for dual-boot or USB booting."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Players hold narrower senses (kernel-loading only, or consumer dual-boot tools), so boot selectors and embedded loaders look odd at the reveal, and Ventoy is turned away.",
+ "reword": null,
+ "sourcing": "curated",
+ "sourcing_why": "Loaders are real and named but spread across Linux, BSD, Windows, Apple, embedded and historical projects with no single registry.",
+ "structure": "fine"
+}

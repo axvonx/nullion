@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a Bluetooth profile",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a Bluetooth profile, probably the ones that show up in phone/app work like audio or BLE GATT, widening to any official Bluetooth profile acronym.",
+   "answers": [
+    "A2DP",
+    "HFP",
+    "GATT",
+    "HID",
+    "BLE",
+    "SPP"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any official Bluetooth SIG profile (classic or LE), including the lower-level and service-specific ones, not just consumer audio.",
+   "answers": [
+    "GATT",
+    "A2DP",
+    "HFP",
+    "SPP",
+    "GAP",
+    "AVRCP"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a Bluetooth profile from the spec/textbook lists, treating it as a defined spec item like GAP, SDP, or SPP rather than a consumer feature.",
+   "answers": [
+    "GAP",
+    "SPP",
+    "A2DP",
+    "SDP",
+    "OBEX",
+    "HSP"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a Bluetooth mode or profile I see on headsets, controllers and phones, widening to anything labelled in device settings.",
+   "answers": [
+    "A2DP",
+    "HFP",
+    "HID",
+    "HSP",
+    "BLE",
+    "AVRCP"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Bluetooth version or spec release (4.0, 5.0, 5.3, LE Audio) rather than a profile",
+  "Bluetooth device pairing profile, meaning a saved paired-device entry on a phone or PC",
+  "Bluetooth Low Energy GATT profiles only (heart rate, HRP, proximity, battery service)",
+  "Bluetooth Classic profiles only",
+  "Bluetooth protocol or layer (L2CAP, RFCOMM, SDP, HCI) treated as a profile",
+  "Bluetooth LE Audio profiles (BAP, PBP, TMAP, HAP)",
+  "Bluetooth codec (SBC, AAC, aptX, LDAC, LC3) mistaken for a profile",
+  "Bluetooth device class or type (headset, speaker, keyboard, mouse) rather than a spec profile",
+  "Bluetooth Mesh models or profiles",
+  "Full names instead of acronyms (Advanced Audio Distribution Profile, Hands-Free Profile)"
+ ]
+}

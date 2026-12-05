@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an instruction set architecture",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a CPU architecture family that code gets compiled for, like what shows up in build targets and Docker images, so they lean on x86 and ARM and the ones they've seen in tooling.",
+   "answers": [
+    "x86",
+    "ARM",
+    "x86-64",
+    "arm64",
+    "RISC-V",
+    "WebAssembly"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a real CPU or microcontroller ISA, and they would treat it broadly, covering both big families and embedded or legacy ones, not just desktop chips.",
+   "answers": [
+    "ARM",
+    "x86",
+    "RISC-V",
+    "MIPS",
+    "AVR",
+    "PowerPC"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a formally specified ISA of the kind used in architecture courses, so they think of the textbook examples and the CISC versus RISC split.",
+   "answers": [
+    "MIPS",
+    "x86",
+    "RISC-V",
+    "ARM",
+    "SPARC",
+    "PowerPC"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a type of processor architecture, which they know from consoles, phones and PCs, and they may be unsure whether it means the chip brand or the instruction set.",
+   "answers": [
+    "x86",
+    "ARM",
+    "x64",
+    "RISC-V",
+    "PowerPC",
+    "Apple Silicon"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a specific CPU or processor product or brand (Intel Core, Ryzen, Snapdragon, M1) instead of an ISA",
+  "Name a microarchitecture (Zen, Skylake, Cortex-A76) rather than the instruction set",
+  "Name an ISA extension or instruction subset (SSE, AVX, NEON, MMX, Thumb)",
+  "Name a virtual machine or bytecode instruction set (JVM bytecode, WebAssembly, CIL, eBPF)",
+  "Name a GPU or accelerator ISA (CUDA PTX, AMD GCN, TPU)",
+  "Name a historical or vintage CPU instruction set (6502, Z80, 68000, VAX, PDP-11)",
+  "Name a specific variant or word-size version (x86-64, ARMv8, AArch64, RV32I, MIPS32)",
+  "Name a computer architecture style (RISC, CISC, VLIW, Harvard, von Neumann) rather than a concrete ISA"
+ ]
+}

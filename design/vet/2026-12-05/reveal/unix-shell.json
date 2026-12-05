@@ -1,0 +1,105 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "PowerShell",
+     "why": "It's a Windows/.NET shell, not a Unix shell in the usual sense."
+    },
+    {
+     "answer": "Thompson shell",
+     "why": "Ancient historical shell, not something used on Unix systems today."
+    },
+    {
+     "answer": "Mashey shell",
+     "why": "Historical 1970s shell, not a shell anyone uses on Linux or macOS."
+    },
+    {
+     "answer": "v7sh",
+     "why": "Historical Version 7 shell, not a daily-use terminal shell."
+    },
+    {
+     "answer": "scsh",
+     "why": "A Scheme scripting environment rather than a typical command-line shell."
+    },
+    {
+     "answer": "psh",
+     "why": "Ambiguous and obscure, reads like a Perl or Python experiment rather than a real Unix shell."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "PowerShell",
+     "why": "Not a Unix or POSIX command interpreter, it's a Windows/.NET shell."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "PowerShell",
+     "why": "Not part of the Unix shell lineage; it comes from Windows."
+    },
+    {
+     "answer": "nushell",
+     "why": "A modern structured-data shell outside the classic Unix lineage."
+    },
+    {
+     "answer": "xonsh",
+     "why": "A Python-based shell, not in the textbook lineage."
+    },
+    {
+     "answer": "hotwire",
+     "why": "A GUI-ish experimental shell, not a classical Unix shell."
+    },
+    {
+     "answer": "brush",
+     "why": "A modern Rust bash clone, not a textbook shell."
+    },
+    {
+     "answer": "Hilbish",
+     "why": "A modern Lua-based hobby shell, not part of the classical lineage."
+    },
+    {
+     "answer": "schemesh",
+     "why": "A modern Scheme-based experimental shell, not a textbook shell."
+    },
+    {
+     "answer": "murex",
+     "why": "A modern niche shell, not part of the classical lineage."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Thompson shell",
+     "why": "Ancient 1970s shell nobody sees on Steam Deck or Raspberry Pi."
+    },
+    {
+     "answer": "Mashey shell",
+     "why": "Historical relic I'd never encounter on any modern device."
+    },
+    {
+     "answer": "v7sh",
+     "why": "Old Unix version shell, not something I'd see on a modern machine."
+    },
+    {
+     "answer": "heirloom-sh",
+     "why": "Obscure legacy Bourne shell port, not one I'd ever run into."
+    }
+   ],
+   "bothered": "none"
+  }
+ ]
+}

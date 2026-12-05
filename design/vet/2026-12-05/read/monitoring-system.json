@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a monitoring system",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a software tool for monitoring servers, applications and uptime, like observability or APM tools; they would stay in the DevOps/SRE space and ignore hardware or personal monitors.",
+   "answers": [
+    "Datadog",
+    "Grafana",
+    "Prometheus",
+    "New Relic",
+    "Sentry",
+    "Splunk"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name an infrastructure or system monitoring tool for hosts, networks and hardware, with a lean toward classic sysadmin tools and low-level utilities; they might also consider hardware monitors such as watchdogs or sensors.",
+   "answers": [
+    "Nagios",
+    "Zabbix",
+    "top",
+    "htop",
+    "Prometheus",
+    "Munin"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a system or tool that monitors computing resources or processes, possibly including OS concepts like reference monitor or system monitor, but most likely a well-known named software tool.",
+   "answers": [
+    "Nagios",
+    "Prometheus",
+    "Zabbix",
+    "top",
+    "Task Manager",
+    "Wireshark"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a program that shows the health and performance of a PC, such as temperatures, CPU/GPU usage and FPS, rather than enterprise server monitoring.",
+   "answers": [
+    "MSI Afterburner",
+    "HWMonitor",
+    "Task Manager",
+    "HWiNFO",
+    "Core Temp",
+    "Rainmeter"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A display monitor (screen), i.e. a hardware device brand or model",
+  "A physical or medical monitoring system (heart monitor, baby monitor, home security or CCTV system)",
+  "A network monitoring system specifically (Wireshark, PRTG, SolarWinds, Nagios)",
+  "A log or error monitoring system specifically (Sentry, ELK, Splunk, Loki)",
+  "An OS-level process/resource monitor specifically (top, htop, Task Manager, Activity Monitor, Resource Monitor)",
+  "A hardware sensor or temperature/fan monitor specifically (HWMonitor, HWiNFO, lm-sensors)",
+  "A security monitoring system (SIEM, IDS such as Snort, Suricata, Wazuh, OSSEC)",
+  "An uptime or website monitoring service (UptimeRobot, Pingdom, StatusCake, Uptime Kuma)",
+  "A cloud provider's monitoring service (CloudWatch, Azure Monitor, Google Cloud Monitoring)",
+  "A monitor in the concurrency sense (synchronization construct) or a machine-language monitor program (e.g. Wozmon, early firmware monitors)",
+  "A lizard (monitor lizard) or an employee/hall monitor, as a non-computing reading of 'monitor'"
+ ]
+}

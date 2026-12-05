@@ -1,0 +1,115 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "leap year bug",
+   "verdict": "bank-gap",
+   "why": "Mishandled leap years are in scope (Zune, Excel 1900), but the generic family name was not accepted as an alias."
+  },
+  {
+   "guess": "daylight saving time bug",
+   "verdict": "scope-out",
+   "why": "A sensible reading of 'date or time bug' includes DST errors, but the scope excludes daylight-saving transitions."
+  },
+  {
+   "guess": "daylight savings bug",
+   "verdict": "scope-out",
+   "why": "Same as the other DST guess: a natural reading includes it, but the scope excludes daylight-saving rules."
+  },
+  {
+   "guess": "timezone bug",
+   "verdict": "scope-out",
+   "why": "Time zones are explicitly excluded, though many players read 'timekeeping bug' as covering them."
+  },
+  {
+   "guess": "Unix epoch overflow",
+   "verdict": "bank-gap",
+   "why": "This is the Y2038 problem under another name, so it should be an alias."
+  },
+  {
+   "guess": "clock drift",
+   "verdict": "scope-out",
+   "why": "The systems reader sensibly reads this as hardware or oscillator drift, which is out. Software drift is in scope only as the named Patriot failure."
+  },
+  {
+   "guess": "leap second bug",
+   "verdict": "bank-gap",
+   "why": "It is a family name for the 2012 and 2017 leap-second bugs, which are in scope and in the bank, so it should be accepted."
+  },
+  {
+   "guess": "integer overflow",
+   "verdict": "fair",
+   "why": "It is a generic bug class with no time-specific name, which the scope rules out."
+  },
+  {
+   "guess": "leap second",
+   "verdict": "bank-gap",
+   "why": "It is the family behind the 2012 and Cloudflare 2017 entries and is in scope, so it should be an alias."
+  },
+  {
+   "guess": "Patriot missile bug",
+   "verdict": "bank-gap",
+   "why": "This is the Patriot missile failure at Dhahran under a common short name, so it should be an alias."
+  },
+  {
+   "guess": "GPS rollover",
+   "verdict": "bank-gap",
+   "why": "This is the GPS week number rollover under a common short name, so it should be an alias."
+  },
+  {
+   "guess": "Animal Crossing time travel",
+   "verdict": "scope-out",
+   "why": "The gamer sensibly reads it as a time-related glitch, but it is a clock-change exploit, not a date or time computation bug."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "They also include time zones, which the scope excludes, and they hold app-level date pitfalls as the sense, so they object to counter, firmware and embedded entries."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "They add clock drift and RTC failures, which the scope puts out as hardware."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "They hold only classic overflow and rollover problems, so they object to Cloudflare 2017 leap second, Zune leap-year freeze, Excel 1900 leap year bug and 2012 leap second."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "They hold only glitches that visibly broke consumer gadgets or games, so they object to Year 10,000 problem, NTP era rollover 2036, 2106 problem, Year 2038 problem, Patriot missile failure at Dhahran, Excel 1900 leap year bug and Cloudflare 2017 leap second."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Patriot missile failure at Dhahran",
+   "objection": "A web developer and a gamer both say it is a military or firmware clock fault, not a date or app bug."
+  },
+  {
+   "answer": "Year 10,000 problem",
+   "objection": "A gamer says it is hypothetical and never broke any consumer gadget or game."
+  },
+  {
+   "answer": "Cloudflare 2017 leap second",
+   "objection": "A gamer and a CS student say it is a server incident from one company's code, not a consumer-visible or textbook rollover bug."
+  },
+  {
+   "answer": "NTP era rollover 2036",
+   "objection": "A gamer says it is a future protocol detail that has not yet broken any device."
+  },
+  {
+   "answer": "Excel 1900 leap year bug",
+   "objection": "A gamer and a CS student say it is a spreadsheet compatibility quirk, not an overflow, rollover or visible crash."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'timekeeping bug' as including time zones and daylight saving, which the scope excludes, and many hold a narrower sense (consumer glitches, or classic overflow) that the bank's mix of counters, leap seconds and drift does not fit.",
+ "reword": "Name a date or time software bug (Y2K, leap-year freezes, counter rollovers; not time zones)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real and named but must be assembled from many press and reference accounts, and no single registry lists them.",
+ "structure": "fine"
+}

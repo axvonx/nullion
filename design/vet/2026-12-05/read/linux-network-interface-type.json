@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a Linux network interface type",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Names of network interfaces as seen in ifconfig/ip output on a Linux box, like eth0 or lo, plus the Docker-style virtual ones they run into.",
+   "answers": [
+    "eth0",
+    "lo",
+    "docker0",
+    "wlan0",
+    "bridge",
+    "veth"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Kernel link types as listed by ip link (the type argument), so virtual and physical device types, not just interface names.",
+   "answers": [
+    "bridge",
+    "bond",
+    "vlan",
+    "veth",
+    "tun",
+    "tap"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Generic kinds of network interfaces in Linux, such as loopback and Ethernet, with some tunneling and virtual types they learned in networking class.",
+   "answers": [
+    "loopback",
+    "ethernet",
+    "wifi",
+    "tun",
+    "bridge",
+    "vlan"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Interface names they have seen in terminal output or home-lab and VPN setups, like eth0 and wlan0, and probably WireGuard.",
+   "answers": [
+    "eth0",
+    "wlan0",
+    "lo",
+    "wg0",
+    "tun0",
+    "docker0"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Interface names (eth0, wlp3s0, enp0s3, lo) rather than types, so numbered or predictable-name strings count",
+  "Physical hardware media/connection types (Ethernet, Wi-Fi, Bluetooth, fiber, cellular) rather than kernel device types",
+  "Strictly the type keywords accepted by ip link add (bridge, bond, vlan, veth, vxlan, macvlan, ipvlan, dummy, gre, ipip, sit, vti, geneve, wireguard, vrf, team)",
+  "Tunnel/VPN interfaces only (tun, tap, wireguard, gre, ipip)",
+  "Virtual interfaces only, as opposed to physical NICs",
+  "Network protocol or layer types rather than interfaces (TCP, IP, ARP)",
+  "Any network interface type across OSes, with Linux just flavoring the answers"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a column encoding scheme",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Probably database column encodings or text/character encodings applied to a column, like a column's charset or compression; they'd lean toward SQL column character sets and widen to general encodings like UTF-8.",
+   "answers": [
+    "UTF-8",
+    "ASCII",
+    "Base64",
+    "UTF-16",
+    "Latin1",
+    "dictionary encoding"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Likely means a scheme for encoding data in columnar storage or a bit/line encoding, narrowing to compression-style schemes used in columnar formats like Parquet.",
+   "answers": [
+    "run-length encoding",
+    "dictionary encoding",
+    "delta encoding",
+    "bit packing",
+    "RLE",
+    "Huffman"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Thinks of columnar database storage and the compression/encoding techniques taught for column stores such as C-Store, widening to general encodings.",
+   "answers": [
+    "run-length encoding",
+    "dictionary encoding",
+    "delta encoding",
+    "bit-vector encoding",
+    "frame of reference",
+    "huffman coding"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure what 'column' means here, so they guess it's about spreadsheet or data columns and fall back on familiar text encodings like UTF-8 or ASCII.",
+   "answers": [
+    "UTF-8",
+    "ASCII",
+    "Unicode",
+    "Base64",
+    "binary",
+    "hex"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Columnar storage file format encodings (Parquet, ORC) such as RLE, dictionary, delta, bit-packing",
+  "Character set/collation of a database table column (UTF-8, Latin1, utf8mb4)",
+  "Column-store compression schemes as a general category (LZ4, Snappy, zstd, gzip)",
+  "Column data type encodings in a DBMS (e.g., Redshift column encodings like LZO, ZSTD, AZ64, bytedict)",
+  "Column in a spreadsheet: A, B, ... AA column-letter naming scheme (bijective base-26)",
+  "Column-oriented encodings in punched cards (Hollerith code, EBCDIC, 80-column card encoding)",
+  "Column-position or line coding in hardware, such as row/column scan encoding in keyboard matrices or rotary/gray code encoders",
+  "Positional encoding in machine learning (column/row positional embeddings)",
+  "Encoding of categorical columns in data science (one-hot, label encoding, ordinal, target encoding)"
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "csh",
+     "why": "A shell, not a command I'd name; feels like an interpreter rather than a command."
+    },
+    {
+     "answer": "bsddialog",
+     "why": "BSD-specific obscure tool, not a common terminal command."
+    },
+    {
+     "answer": "kyua",
+     "why": "A BSD testing framework, not a common shell command."
+    },
+    {
+     "answer": "bomtool",
+     "why": "Niche SPDX/BOM tool, not a command I'd consider common."
+    },
+    {
+     "answer": "mididump",
+     "why": "Obscure BSD utility, not an everyday command."
+    },
+    {
+     "answer": "pamtest",
+     "why": "Niche PAM test tool, not an everyday command."
+    },
+    {
+     "answer": "etdump",
+     "why": "Obscure BSD utility, not common."
+    },
+    {
+     "answer": "uucp",
+     "why": "Ancient protocol tool nobody uses today, not a common command."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "curl",
+     "why": "Third-party tool, not a standard Unix or POSIX utility."
+    },
+    {
+     "answer": "sudo",
+     "why": "Not POSIX, a third-party privilege tool."
+    },
+    {
+     "answer": "clang",
+     "why": "LLVM compiler, not a Unix system utility."
+    },
+    {
+     "answer": "fortune",
+     "why": "Game/toy, not a system tool."
+    },
+    {
+     "answer": "enigma",
+     "why": "Toy cipher utility, not a real system tool."
+    },
+    {
+     "answer": "caesar",
+     "why": "Toy cipher game, not a system tool."
+    },
+    {
+     "answer": "wg",
+     "why": "WireGuard tool, third-party, not standard Unix."
+    },
+    {
+     "answer": "cd",
+     "why": "Shell builtin, not a system utility, and too simple."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "curl",
+     "why": "Not in POSIX or the textbooks."
+    },
+    {
+     "answer": "sudo",
+     "why": "Not POSIX, not a classic textbook utility."
+    },
+    {
+     "answer": "clang",
+     "why": "A compiler front-end from LLVM, not a classic Unix utility."
+    },
+    {
+     "answer": "wg",
+     "why": "WireGuard is a modern VPN tool, not classic Unix."
+    },
+    {
+     "answer": "kyua",
+     "why": "Modern BSD test framework, not classic."
+    },
+    {
+     "answer": "coreutils",
+     "why": "A package of utilities, not a command."
+    },
+    {
+     "answer": "bomtool",
+     "why": "Modern SPDX tool, not a Unix textbook command."
+    },
+    {
+     "answer": "fortune",
+     "why": "A game, not a textbook file or process utility."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "coreutils",
+     "why": "A package name, not a command I've typed."
+    },
+    {
+     "answer": "bomtool",
+     "why": "Never typed it, seems like a niche developer tool."
+    },
+    {
+     "answer": "spdxtool",
+     "why": "Niche developer tool, not a command I'd type."
+    },
+    {
+     "answer": "kyua",
+     "why": "Obscure testing framework, not a command I'd recognize."
+    },
+    {
+     "answer": "mididump",
+     "why": "Obscure, not a command I've typed."
+    },
+    {
+     "answer": "etdump",
+     "why": "Obscure, not a command I've typed."
+    },
+    {
+     "answer": "pamtest",
+     "why": "Obscure, not a command I've typed."
+    },
+    {
+     "answer": "bsddialog",
+     "why": "Obscure BSD thing, not a command I've typed."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

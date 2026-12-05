@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Spotify",
+   "verdict": "fair",
+   "why": "A streaming player, not a music-making tool. The player misread 'making' as 'playing', and no sensible reading of the prompt includes it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "matches",
+   "note": "Reads it as DAWs and music apps with a stretch to browser and coding tools, which fits the scope. Their reveal objections to hardware workstations and research languages don't hold, since both are named in scope."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as software that generates or sequences audio, so notation and engraving tools that output only sheet music fall outside it. Objects to Gregorio, MusiXTeX, SCORE, Igor Engraver, Noteflight, Common Music Notation, and Songsmith as a toy."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Broad reading covering DAWs, notation and algorithmic languages. Their reveal objections are mostly to hardware, DJ and tool names that the scope includes or that are obscure."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as DAWs and production apps only. Objects to Csound, SuperCollider, Nyquist, MUSIC-N, Hierarchical Music Specification Language, Music Macro Language, MusiXTeX and Gregorio as languages or typesetting, not production apps."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "MusiXTeX",
+   "objection": "Typesetting macros that produce sheet music, not audio and not a DAW (systems engineer and gamer readings)."
+  },
+  {
+   "answer": "Gregorio",
+   "objection": "Chant notation typesetting, not audio generation or a production app (systems engineer and gamer readings)."
+  },
+  {
+   "answer": "Csound",
+   "objection": "A programming language for sound, not a DAW or production app (gamer reading)."
+  },
+  {
+   "answer": "MUSIC-N",
+   "objection": "A historical family of research languages, not a production app (gamer and web developer readings)."
+  },
+  {
+   "answer": "Synclavier",
+   "objection": "A hardware workstation, not a program (web developer and CS student readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The word 'program' leads casual players to expect DAWs and production apps, but the bank also holds sound languages, engraving and typesetting tools, and historical workstations, which draws strong reveal objections from the gamer reader and mild ones from others.",
+ "reword": "Name a music-making program (DAW, tracker, notation, synth, or music-coding tool)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from many Wikipedia categories and package listings, and there is no single authoritative registry.",
+ "structure": "fine"
+}

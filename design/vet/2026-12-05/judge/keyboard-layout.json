@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "ANSI",
+   "verdict": "scope-out",
+   "why": "A hardware engineer sensibly reads 'layout' as including ANSI and ISO, but the scope excludes key-shape standards."
+  },
+  {
+   "guess": "ISO",
+   "verdict": "scope-out",
+   "why": "Same as ANSI: ISO is a physical key-shape standard, which a hardware reading of 'layout' includes but the scope excludes."
+  },
+  {
+   "guess": "TKL",
+   "verdict": "scope-out",
+   "why": "Hobbyists commonly call TKL a layout, but the scope excludes form factors, so the player will feel cheated."
+  },
+  {
+   "guess": "60%",
+   "verdict": "scope-out",
+   "why": "Hobbyists call 60% a layout, but the scope excludes physical sizes."
+  },
+  {
+   "guess": "Maltron",
+   "verdict": "bank-gap",
+   "why": "The Maltron layout is a named ergonomic letter arrangement that the scope covers (alternative and ergonomic layouts), but the bank lacks it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as layouts selectable in OS keyboard settings; objects to bit-paired keyboard, ECMA-23, Blickensderfer and Capewell."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes physical standards like ANSI and ISO. At the reveal they also read it as physical-keyboard-only, so touchscreen layouts like MessagEase, KALQ, Swarachakra and SKY seem out."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as historically notable arrangements; objects to MessagEase, Swarachakra, SKY, EurKEY, Latin International and Bulgarian Phonetic."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Counts physical sizes like 60% and TKL as layouts, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "bit-paired keyboard",
+   "objection": "Web or app developer: a teletype-era encoding scheme, not a layout you can pick in OS keyboard settings."
+  },
+  {
+   "answer": "MessagEase",
+   "objection": "Systems engineer: a touchscreen text-entry system, not a physical keyboard arrangement."
+  },
+  {
+   "answer": "Swarachakra",
+   "objection": "CS student: a modern phone input layout with no historical standing next to QWERTY and Dvorak."
+  },
+  {
+   "answer": "Capewell",
+   "objection": "Web developer or gamer: a one-handed chorded device, not a normal typing layout or a size."
+  },
+  {
+   "answer": "ECMA-23",
+   "objection": "Gamer or developer: reads as a standards document, not a selectable letter arrangement."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Layout' is ambiguous between character arrangement and physical size or standard (60%, TKL, ANSI, ISO), so several common guesses are rejected, and the bank mixes mobile and chorded layouts that some readers do not count.",
+ "reword": "Name a keyboard layout (a key-to-character arrangement, not a size)",
+ "sourcing": "curated",
+ "sourcing_why": "No single authoritative registry exists; members come from Wikipedia categories plus OS keymap trees and must be assembled and judged.",
+ "structure": "fine"
+}

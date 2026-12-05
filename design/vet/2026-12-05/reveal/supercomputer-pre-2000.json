@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Beowulf",
+     "why": "That's a cluster of commodity PCs, not a famous named supercomputer like Deep Blue or a Cray."
+    },
+    {
+     "answer": "Stone SouperComputer",
+     "why": "A hobbyist cluster of scrap PCs; doesn't feel like a historic supercomputer."
+    },
+    {
+     "answer": "Loki",
+     "why": "A Pentium Pro Beowulf cluster, not a famous machine."
+    },
+    {
+     "answer": "NEC SX-6",
+     "why": "Built in 2001-2002, so it's after 2000."
+    },
+    {
+     "answer": "Hitachi SR8000",
+     "why": "Released in 1998 but is an obscure machine; also seems odd to count as famous historic one."
+    },
+    {
+     "answer": "IBM System/360 Model 91",
+     "why": "A mainframe, not what I'd call a supercomputer."
+    },
+    {
+     "answer": "Teramac",
+     "why": "A custom FPGA experiment, not a supercomputer in the usual sense."
+    },
+    {
+     "answer": "Galaxy",
+     "why": "Vague name; doesn't read as a supercomputer."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Beowulf",
+     "why": "A commodity-PC cluster architecture, not a vector or MPP machine."
+    },
+    {
+     "answer": "Stone SouperComputer",
+     "why": "A cluster of discarded desktop PCs, not a real vector/MPP system."
+    },
+    {
+     "answer": "Loki",
+     "why": "A Pentium Pro commodity cluster, not vector/MPP."
+    },
+    {
+     "answer": "Avalon",
+     "why": "An Alpha workstation cluster, not a purpose-built MPP."
+    },
+    {
+     "answer": "Berkeley NOW",
+     "why": "A network of workstations, not an MPP machine."
+    },
+    {
+     "answer": "IBM System/360 Model 91",
+     "why": "A general-purpose mainframe, not a supercomputer."
+    },
+    {
+     "answer": "NEC SX-6",
+     "why": "Built in 2001-2002, after 2000."
+    },
+    {
+     "answer": "Teramac",
+     "why": "A reconfigurable FPGA experiment, not a vector/MPP supercomputer."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Beowulf",
+     "why": "A cluster design rather than a specific historic supercomputer."
+    },
+    {
+     "answer": "Stone SouperComputer",
+     "why": "A hobbyist cluster, not a historically significant machine."
+    },
+    {
+     "answer": "Loki",
+     "why": "A commodity cluster, not textbook-significant."
+    },
+    {
+     "answer": "NEC SX-6",
+     "why": "Dates from 2001-2002, after 2000."
+    },
+    {
+     "answer": "Teramac",
+     "why": "A custom-logic experiment, not a standard supercomputer."
+    },
+    {
+     "answer": "Galaxy",
+     "why": "Unclear and not a textbook supercomputer."
+    },
+    {
+     "answer": "IBM System/360 Model 91",
+     "why": "A mainframe, a stretch to call a supercomputer."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Beowulf",
+     "why": "Sounds like a cluster of ordinary PCs, not a supercomputer."
+    },
+    {
+     "answer": "Stone SouperComputer",
+     "why": "Built from old office PCs, so why does that count?"
+    },
+    {
+     "answer": "Loki",
+     "why": "A PC cluster, not a real supercomputer."
+    },
+    {
+     "answer": "Avalon",
+     "why": "A cluster of workstations, not a famous supercomputer."
+    },
+    {
+     "answer": "NEC SX-6",
+     "why": "Built after 2000."
+    },
+    {
+     "answer": "IBM System/360 Model 91",
+     "why": "A business mainframe, not a supercomputer."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

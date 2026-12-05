@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "WebAssembly SIMD",
+   "verdict": "scope-out",
+   "why": "Wasm SIMD is a SIMD extension of a virtual ISA, so a sensible reading of the prompt includes it. The scope limits answers to CPU/DSP hardware extensions, so a player would feel cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "The stated reading is a hardware ISA extension, but they also tried WebAssembly SIMD, a software-level SIMD feature the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Any vector ISA extension across architectures, which is exactly the scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Classic, mostly Intel-lineage textbook extensions. They would object to I8MM, FMA3, Zvkned, Zvknha, Zvksh and AVX512-BMM as feature flags or crypto/matrix subfeatures rather than SIMD extensions."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "PC CPU-Z/spec-list feature flags (x86). They would object to non-x86 extensions such as HVX, Helium, VIS 2.0, Zve64d, XTheadVector, MIPS-3D and I8MM."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "I8MM",
+   "objection": "An Arm int8 matrix-multiply feature flag layered on NEON/SVE, not a standalone SIMD extension (the scope excludes matrix units)."
+  },
+  {
+   "answer": "FMA3",
+   "objection": "Fused multiply-add is an arithmetic feature, not a SIMD extension in its own right."
+  },
+  {
+   "answer": "Zvkned",
+   "objection": "A RISC-V vector crypto (AES) subextension, read as a crypto accelerator rather than a SIMD extension."
+  },
+  {
+   "answer": "Zvksh",
+   "objection": "A RISC-V vector crypto (SM3) subextension, not a general SIMD extension."
+  },
+  {
+   "answer": "AVX512-BMM",
+   "objection": "A sub-feature of AVX-512 for bit matrix multiply, not a separate SIMD extension."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt reads as x86 PC feature flags or software SIMD (WebAssembly SIMD) to some players, while the bank holds many non-x86 and niche subfeature entries such as crypto, matrix and FMA flags that readers dispute as SIMD extensions.",
+ "reword": "Name a CPU SIMD instruction-set extension (like AVX or NEON)",
+ "sourcing": "curated",
+ "sourcing_why": "The members are real named extensions, but they are scattered across vendor manuals, compiler feature lists and wikis for many architectures, and there is no single registry.",
+ "structure": "fine"
+}

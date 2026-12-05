@@ -1,0 +1,133 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "d-separation",
+     "why": "That's a concept from Bayesian networks, not an algorithm you'd name for graphs."
+    },
+    {
+     "answer": "Dulmage–Mendelsohn decomposition",
+     "why": "A matrix/bipartite decomposition, not an algorithm I'd call a graph algorithm."
+    },
+    {
+     "answer": "Weisfeiler-Lehman algorithm",
+     "why": "This is graph-isomorphism/ML territory, not the classic traversal or shortest-path kind."
+    },
+    {
+     "answer": "colour refinement algorithm",
+     "why": "Obscure isomorphism heuristic, not what I'd think of as a graph algorithm."
+    },
+    {
+     "answer": "Gomory-Hu tree",
+     "why": "It's a data structure/tree, not a traversal or pathfinding algorithm."
+    },
+    {
+     "answer": "TrustRank",
+     "why": "A web spam-ranking method, not graph traversal or shortest path."
+    },
+    {
+     "answer": "HITS algorithm",
+     "why": "A link-analysis ranking method, not a traversal or pathfinding algorithm."
+    },
+    {
+     "answer": "Cuthill-McKee algorithm",
+     "why": "A sparse-matrix reordering algorithm, not a graph algorithm in my sense."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "d-separation",
+     "why": "A probabilistic-model criterion, not a routing or dependency algorithm."
+    },
+    {
+     "answer": "Weisfeiler-Lehman algorithm",
+     "why": "Graph-isomorphism test with no network or build use I've met."
+    },
+    {
+     "answer": "TrustRank",
+     "why": "A web-ranking method, not a network or dependency algorithm."
+    },
+    {
+     "answer": "HITS algorithm",
+     "why": "A web link-ranking method, not routing or dependency work."
+    },
+    {
+     "answer": "Girvan-Newman algorithm",
+     "why": "Social community detection, far from routing or build ordering."
+    },
+    {
+     "answer": "clique percolation method",
+     "why": "A social-network community-finding method, not systems practice."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "d-separation",
+     "why": "A Bayesian-network concept, not a graph theory algorithm from the course."
+    },
+    {
+     "answer": "TrustRank",
+     "why": "A web-search ranking technique, not in a textbook graph chapter."
+    },
+    {
+     "answer": "HITS algorithm",
+     "why": "A web link-analysis method, not in the graph theory chapters."
+    },
+    {
+     "answer": "Dulmage–Mendelsohn decomposition",
+     "why": "A matrix decomposition rather than a standard graph algorithm."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "PageRank",
+     "why": "That's Google search ranking, not finding paths or connections."
+    },
+    {
+     "answer": "HITS algorithm",
+     "why": "Web page ranking, not pathfinding."
+    },
+    {
+     "answer": "TrustRank",
+     "why": "Web spam ranking, nothing about paths or maps."
+    },
+    {
+     "answer": "Louvain method",
+     "why": "Clustering of communities, not finding paths or connections."
+    },
+    {
+     "answer": "Leiden algorithm",
+     "why": "Community clustering, not pathfinding."
+    },
+    {
+     "answer": "Weisfeiler-Lehman algorithm",
+     "why": "Graph comparison, not paths or connections."
+    },
+    {
+     "answer": "d-separation",
+     "why": "A statistics concept, not a path-finding algorithm."
+    },
+    {
+     "answer": "Coffman–Graham algorithm",
+     "why": "A job scheduling algorithm, not pathfinding."
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a physics engine",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a software library or engine that simulates physics, most likely a JavaScript or 2D/3D game physics library, though they might widen it to general game engines.",
+   "answers": [
+    "Box2D",
+    "Matter.js",
+    "Cannon.js",
+    "Unity",
+    "Havok",
+    "Unreal Engine"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a C/C++ physics simulation library or middleware used in games, robotics or simulation, possibly including robotics simulators and scientific solvers.",
+   "answers": [
+    "Bullet",
+    "PhysX",
+    "Havok",
+    "Box2D",
+    "ODE",
+    "MuJoCo"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known real-time rigid-body physics engine or simulation library, possibly widening to robotics or scientific simulators they met in coursework.",
+   "answers": [
+    "Box2D",
+    "Bullet",
+    "PhysX",
+    "Havok",
+    "ODE",
+    "Gazebo"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a physics engine as branded in game credits or marketing, and they may also widen it to game engines that include physics or well-known physics-based games.",
+   "answers": [
+    "Havok",
+    "PhysX",
+    "Unity",
+    "Unreal Engine",
+    "Source",
+    "Bullet"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a general game engine that bundles a physics system (Unity, Unreal, Godot), not a standalone physics library",
+  "Name a robotics or scientific simulator (Gazebo, MuJoCo, Isaac Sim, Drake) rather than a game physics engine",
+  "Name a 2D-only physics engine (Box2D, Chipmunk, Matter.js)",
+  "Name a GPU-accelerated or ML-oriented differentiable physics engine (Brax, Taichi, Warp, Isaac Gym)",
+  "Name a molecular dynamics or scientific computing simulation package (LAMMPS, GROMACS) as a physics engine in the scientific sense",
+  "Name a physics-based sandbox game or simulation title (Garry's Mod, Algodoo, Besiege) described as a physics engine",
+  "Name a specific engine's built-in physics module (Source engine physics, Unity's built-in physics, Godot Physics, Jolt)"
+ ]
+}

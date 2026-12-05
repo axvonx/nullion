@@ -1,0 +1,82 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "elliptic curve",
+   "verdict": "fair",
+   "why": "A mathematical object, not a named hardness problem; scope excludes it and no sensible reading makes it an assumption."
+  },
+  {
+   "guess": "collision resistance",
+   "verdict": "scope-out",
+   "why": "A sensible reading (symmetric/hash assumptions) includes it, and collision resistance of hash functions is commonly called an assumption, but the scope excludes it as a security goal/notion."
+  },
+  {
+   "guess": "one-way function",
+   "verdict": "scope-out",
+   "why": "Existence of one-way functions is a standard crypto assumption in a broad reading, but the scope has no entry for it and it is not a specific named problem; players will feel cheated."
+  },
+  {
+   "guess": "prime factorization",
+   "verdict": "bank-gap",
+   "why": "Same problem as integer factorization; a plain synonym of the bank's head answer that the matcher missed."
+  },
+  {
+   "guess": "factoring large primes",
+   "verdict": "fair",
+   "why": "Garbled: primes are not factored; the intended factoring of large composites is a loose phrase, though a lenient matcher could accept it."
+  },
+  {
+   "guess": "elliptic curves",
+   "verdict": "fair",
+   "why": "A mathematical object, not an assumption."
+  },
+  {
+   "guess": "lattice",
+   "verdict": "fair",
+   "why": "A mathematical object; the assumptions are SVP, LWE, etc."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Limits to problems behind deployed HTTPS/JWT/SSH crypto (factoring, discrete log, ECDLP); treats RSA the scheme as an answer. Would object to Merkle-Hellman knapsack problem, knowledge of exponent assumption."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes symmetric/hash notions like collision resistance and one-way functions, which scope excludes; also narrower on deployed-only problems, objecting to Merkle-Hellman knapsack problem."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Formal provable-security assumptions (DDH, CDH, LWE) fit the scope."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Treats it as any hard math behind encryption, typing objects like elliptic curves and lattice; the reveal did not bother them."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Merkle-Hellman knapsack problem",
+   "objection": "Broken historical cryptosystem, not a hardness assumption behind anything deployed or in provable security (raised by the web developer, systems engineer, and student readings)."
+  },
+  {
+   "answer": "Hidden number problem",
+   "objection": "Known as a lattice attack framework for leaky implementations, not an assumption that deployed primitives rest on."
+  },
+  {
+   "answer": "knowledge of exponent assumption",
+   "objection": "Niche non-standard assumption, not one behind everyday crypto (web developer reading)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players widen to hash/symmetric notions (collision resistance, one-way functions) and mathematical objects, and several object at the reveal to the historical/attack-flavoured entries like Merkle-Hellman and Hidden number problem.",
+ "reword": "Name a hard math problem that public-key cryptography is built on (e.g. factoring, LWE)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they are spread across Wikipedia categories, papers, and NIST specs with no single authoritative registry.",
+ "structure": "fine"
+}

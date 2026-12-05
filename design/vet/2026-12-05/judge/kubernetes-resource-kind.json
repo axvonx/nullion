@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as kinds you write in an app manifest, so they would object to system-generated or internal kinds such as Binding, Event, ComponentStatus, LeaseCandidate and StorageVersionMigration."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as core API object kinds in the cluster, which is the scope; no objections at the reveal."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as canonical built-in kinds; the only objection is that ComponentStatus is deprecated, which is not a membership objection."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds the sense 'kinds seen in tutorial YAML', so they would object to Binding, Event and ComponentStatus."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Binding",
+   "objection": "Developer and hobbyist readings: an internal scheduler object that nobody writes in a manifest."
+  },
+  {
+   "answer": "Event",
+   "objection": "Developer and hobbyist readings: the system generates it, so it reads as a log entry and not a kind you create."
+  },
+  {
+   "answer": "ComponentStatus",
+   "objection": "Developer, student and hobbyist readings: a deprecated read-only status view, not a deployable kind."
+  },
+  {
+   "answer": "LeaseCandidate",
+   "objection": "Developer reading: internal leader-election plumbing, not an app deployment kind."
+  },
+  {
+   "answer": "StorageVersionMigration",
+   "objection": "Developer reading: a cluster-maintenance object, not an app manifest kind."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Players with an app-manifest sense of 'kind' find system-generated or internal API kinds (Binding, Event, ComponentStatus) odd, though all are served by the API and the objections are mild.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "kubectl api-resources and the Kubernetes API reference define the full list of built-in kinds.",
+ "structure": "fine"
+}

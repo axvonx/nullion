@@ -1,0 +1,94 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "proof of work",
+   "verdict": "scope-out",
+   "why": "A blockchain/developer reading of 'proof system' is sensible, but the scope covers formal proof calculi and not consensus schemes."
+  },
+  {
+   "guess": "proof of stake",
+   "verdict": "scope-out",
+   "why": "Consensus mechanism, a sensible reading of the prompt that the scope excludes."
+  },
+  {
+   "guess": "zero knowledge proof",
+   "verdict": "scope-out",
+   "why": "The Accepts line and the bank's zk-SNARK, STARK and Bulletproofs entries point to zk, but the generic class name is not a named system and the scope spec never mentions zk, so the player is turned away unfairly."
+  },
+  {
+   "guess": "captcha",
+   "verdict": "fair",
+   "why": "A human-verification challenge is not a proof system in any formal sense."
+  },
+  {
+   "guess": "proof of authority",
+   "verdict": "scope-out",
+   "why": "Consensus mechanism, same as proof of work."
+  },
+  {
+   "guess": "proof of space",
+   "verdict": "scope-out",
+   "why": "Consensus mechanism, same as proof of work."
+  },
+  {
+   "guess": "tla+",
+   "verdict": "scope-out",
+   "why": "A specification language and verification tool. A systems engineer reads it as formal methods, but the scope excludes verification tools that are not proof systems."
+  },
+  {
+   "guess": "z3",
+   "verdict": "fair",
+   "why": "An SMT solver, explicitly out of scope and not a proof system."
+  },
+  {
+   "guess": "interactive proof",
+   "verdict": "scope-out",
+   "why": "A sensible reading from complexity theory, and the Accepts line names it, but it is a generic class and the scope spec does not cover it."
+  },
+  {
+   "guess": "bitcoin",
+   "verdict": "fair",
+   "why": "A cryptocurrency, not a proof system."
+  },
+  {
+   "guess": "proof of history",
+   "verdict": "scope-out",
+   "why": "Consensus mechanism, same as proof of work."
+  },
+  {
+   "guess": "proof of burn",
+   "verdict": "scope-out",
+   "why": "Consensus mechanism, same as proof of work."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "different",
+   "note": "Reads it as proof-of-work/stake or an anti-abuse check, which is a different sense from formal proof calculi."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "different",
+   "note": "Reads it as verification tools or mining schemes. Proof assistants overlap with the scope, but tools like TLA+ and Z3 and consensus schemes do not."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Logical calculus, proof assistant, or complexity-theoretic IP/ZK system; this covers the scope and the zk portion of the bank."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it only as crypto consensus mechanisms and would object to nearly the whole logic-heavy bank."
+  }
+ ],
+ "surprises": [],
+ "clarity": 3,
+ "issue": "Most players read 'proof system' as blockchain consensus or verification tooling, while the scope is formal logical calculi and proof assistants, and the Accepts line describes only zk/interactive systems, which contradicts the scope.",
+ "reword": "Name a formal proof system (a logical calculus, type theory, or proof assistant logic)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real, named systems, but they must be assembled from proof theory, proof assistants, proof complexity and zk literature with no single registry.",
+ "structure": "Fuzzy: the bank mixes logical calculi, proof-complexity systems and zk-SNARK schemes under one label, and the Accepts line and scope spec describe different categories."
+}

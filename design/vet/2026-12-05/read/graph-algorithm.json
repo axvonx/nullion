@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a graph algorithm",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name an algorithm that operates on graphs (nodes and edges), the classic pathfinding/traversal ones they remember from interviews; they might also think of social-graph or GraphQL-ish things but would mostly stick to traversal and shortest path.",
+   "answers": [
+    "dijkstra",
+    "bfs",
+    "dfs",
+    "a*",
+    "topological sort",
+    "bellman-ford"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an algorithm that works on graph data structures, leaning toward routing, shortest path and dependency/network problems they have met in practice, such as OSPF or build ordering.",
+   "answers": [
+    "dijkstra",
+    "bellman-ford",
+    "a*",
+    "topological sort",
+    "kruskal",
+    "prim"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic algorithm from the graph theory chapters of an algorithms course, covering traversal, shortest paths, spanning trees and flows.",
+   "answers": [
+    "dijkstra",
+    "breadth-first search",
+    "depth-first search",
+    "kruskal",
+    "floyd-warshall",
+    "bellman-ford"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an algorithm that finds paths or connections, mostly thinking of game pathfinding and maps, and unsure whether 'graph' means charts or node networks.",
+   "answers": [
+    "a*",
+    "dijkstra",
+    "pathfinding",
+    "bfs",
+    "pagerank",
+    "dfs"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Algorithms that draw or lay out graphs/charts (force-directed layout, Fruchterman-Reingold, Sugiyama), i.e. graph drawing rather than graph theory",
+  "Algorithms for plotting data visualisations or graphics (Bresenham line, rasterisation), reading 'graph' as chart or graphics",
+  "Graph algorithms in the narrow sense of shortest-path algorithms only",
+  "Graph algorithms in the wide sense including network flow, matching and community detection (Ford-Fulkerson, Hopcroft-Karp, Louvain)",
+  "Web or social graph ranking algorithms (PageRank, HITS) as graph algorithms",
+  "Graph neural network or graph database algorithms (GCN, node2vec, Cypher traversals)",
+  "Algorithms named for graph problems such as minimum spanning tree or travelling salesman heuristics, typed as problem names rather than algorithm names"
+ ]
+}

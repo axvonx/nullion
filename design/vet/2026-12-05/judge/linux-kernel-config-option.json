@@ -1,0 +1,115 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "CONFIG_NAMESPACES",
+   "verdict": "scope-out",
+   "why": "The feature (namespaces) is in the bank and in scope, but the CONFIG_ spelling is ruled out by the spec. The prompt and the Accepts line both invite CONFIG_ symbols, and CONFIG_MODULES scored, so this feels inconsistent."
+  },
+  {
+   "guess": "CONFIG_CGROUPS",
+   "verdict": "scope-out",
+   "why": "cgroups is in the bank. Only the CONFIG_ spelling failed, while CONFIG_MODULES and CONFIG_SMP were accepted."
+  },
+  {
+   "guess": "CONFIG_BPF",
+   "verdict": "scope-out",
+   "why": "BPF is in the bank. It was turned away only for the CONFIG_ form."
+  },
+  {
+   "guess": "CONFIG_NET",
+   "verdict": "scope-out",
+   "why": "This is the 'Networking support' umbrella, effectively a menu heading, which the spec excludes. It is a real Kconfig symbol the Accepts line permits."
+  },
+  {
+   "guess": "CONFIG_DEBUG_KERNEL",
+   "verdict": "scope-out",
+   "why": "It is a gate that enables the debug menu rather than a named feature. It is a real CONFIG_ symbol the Accepts line permits."
+  },
+  {
+   "guess": "CONFIG_DEBUG_INFO",
+   "verdict": "scope-out",
+   "why": "This is a build option (compiler debug info), not a feature. It is a valid Kconfig symbol under the Accepts line."
+  },
+  {
+   "guess": "CONFIG_HZ",
+   "verdict": "scope-out",
+   "why": "It is a timer-frequency value, which the spec treats as a config value or build option. It is a valid Kconfig symbol under the Accepts line."
+  },
+  {
+   "guess": "CONFIG_KALLSYMS",
+   "verdict": "bank-gap",
+   "why": "Kernel symbol table (kallsyms) is a real named feature with a Kconfig prompt, and the bank lacks it."
+  },
+  {
+   "guess": "CONFIG_NUMA",
+   "verdict": "scope-out",
+   "why": "NUMA is in the bank, but the CONFIG_ spelling was rejected."
+  },
+  {
+   "guess": "CONFIG_HZ_1000",
+   "verdict": "scope-out",
+   "why": "It is a timer-frequency choice value, not a feature. It is a valid Kconfig symbol under the Accepts line."
+  },
+  {
+   "guess": "preempt",
+   "verdict": "bank-gap",
+   "why": "Preemption models are an explicit sub-kind, and CONFIG_PREEMPT scored, but the bare word 'preempt' did not."
+  },
+  {
+   "guess": "BBR",
+   "verdict": "bank-gap",
+   "why": "The bank has 'TCP BBR', so the common short name BBR is a missing alias for an in-scope congestion-control option."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Types CONFIG_ symbols such as NET and DEBUG_KERNEL, including umbrella and build options the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Expects exact Kconfig symbols, including values and build options such as HZ and DEBUG_INFO, which the scope excludes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits it to core OS concepts such as preemption, SMP and modules. Objects to network protocols and stacks: WireGuard, Bluetooth, Open vSwitch, batman-adv, TLS, Phonet, IEEE 802.15.4."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Reads it as a tweakable performance setting, so includes loose names and values such as HZ_1000, which the scope excludes. Their reveal objections are mostly about obscurity."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "WireGuard",
+   "objection": "CS student: a VPN protocol, not a core OS concept like preemption, SMP or modules."
+  },
+  {
+   "answer": "Bluetooth",
+   "objection": "CS student: a device technology, not a core OS concept."
+  },
+  {
+   "answer": "Open vSwitch",
+   "objection": "CS student: networking software, not a core OS option."
+  },
+  {
+   "answer": "batman-adv",
+   "objection": "CS student: a mesh routing protocol, far from core OS concepts."
+  },
+  {
+   "answer": "TLS",
+   "objection": "CS student: a network protocol, not a core kernel config option."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt and Accepts line invite CONFIG_ symbols, but the scope wants feature names and excludes umbrella symbols and values (NET, DEBUG_KERNEL, HZ), and the matcher scores CONFIG_ forms inconsistently.",
+ "reword": "Name a Linux kernel feature you can switch on or off in menuconfig (e.g. a filesystem, protocol or subsystem)",
+ "sourcing": "curated",
+ "sourcing_why": "Kconfig defines the symbols, but the scope counts feature names and excludes menu headings, values and individual drivers, so the members must be assembled and mapped from many places.",
+ "structure": "fine"
+}

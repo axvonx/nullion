@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "TTL",
+   "verdict": "scope-out",
+   "why": "A web or app developer sensibly thinks of TTL as cache eviction, but the scope excludes it as an eviction trigger rather than a rule for choosing which entry to drop."
+  },
+  {
+   "guess": "round robin",
+   "verdict": "bank-gap",
+   "why": "Round-robin (cyclic) replacement is a real named hardware policy, used for example in ARM caches. It is within scope as a named hardware eviction rule but is missing from the bank. It is close to FIFO and could be added as an alias."
+  },
+  {
+   "guess": "Belady's optimal",
+   "verdict": "scope-out",
+   "why": "A textbook reader will name it first, but the scope excludes Belady's MIN/OPT as an offline oracle, ruled out pending owner veto."
+  },
+  {
+   "guess": "oldest first",
+   "verdict": "fair",
+   "why": "A description of FIFO, not a policy name. The Accepts line asks for a named policy."
+  },
+  {
+   "guess": "least used",
+   "verdict": "fair",
+   "why": "A vague description that could mean LFU or LRU, not a name."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as application-level eviction (browser, CDN, Redis) and would object to hardware and kernel policies: tree-PLRU, bit-PLRU, BRRIP, DRRIP, Hawkeye, Mockingjay, MPPPB, MGLRU, SRRIP, SHiP, SDBP."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as CPU or OS line and page replacement and would object to web-cache and admission policies: AdaptSize, GDSF, LRB, SIEVE, TinyLFU, W-TinyLFU, Hyperbolic caching, SIZE."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as any named replacement algorithm from OS or architecture courses, which fits the scope. Only the Belady's optimal guess was turned away."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Reads it as how a cache decides what to throw out and sticks to acronyms. This fits the scope, and the random replacement objection is just unfamiliarity."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "tree-PLRU",
+   "objection": "A web or app developer: a CPU cache set-level approximation, not an application cache policy."
+  },
+  {
+   "answer": "DRRIP",
+   "objection": "A web or app developer: a CPU last-level-cache hardware policy, not an app or CDN policy."
+  },
+  {
+   "answer": "MGLRU",
+   "objection": "A web or app developer: a Linux kernel page-reclaim feature, not a browser, CDN or Redis policy."
+  },
+  {
+   "answer": "AdaptSize",
+   "objection": "A systems or hardware engineer: a CDN admission-tuning scheme, not a hardware or OS replacement policy."
+  },
+  {
+   "answer": "SIZE",
+   "objection": "A systems or hardware engineer: evicts the largest object, a web-proxy policy irrelevant to fixed-size cache lines."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Developers read it as application-level eviction and hardware engineers as CPU/OS line replacement, so each sees the other layer's answers as not belonging, and TTL and Belady's optimal are turned away under sensible readings.",
+ "reword": "Name a cache replacement policy (any layer: CPU, OS or software)",
+ "sourcing": "curated",
+ "sourcing_why": "Policies are real and named, but they have to be assembled from the wiki category, the Caffeine simulator directory, kernel sources and hardware papers, with no single registry.",
+ "structure": "fine"
+}

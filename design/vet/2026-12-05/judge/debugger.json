@@ -1,0 +1,100 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "chrome devtools",
+   "verdict": "bank-gap",
+   "why": "Browser debuggers are in scope under their own name (Firebug and Opera Dragonfly are in the bank), and DevTools is a named suite, not an IDE. The bank is missing it."
+  },
+  {
+   "guess": "visual studio debugger",
+   "verdict": "scope-out",
+   "why": "The scope explicitly says Visual Studio's debugger is not a name. A web or app developer reasonably types it, so they will feel cheated."
+  },
+  {
+   "guess": "xcode debugger",
+   "verdict": "scope-out",
+   "why": "It is an IDE's built-in debugger, which the scope rules out. The underlying lldb is accepted."
+  },
+  {
+   "guess": "firefox developer tools",
+   "verdict": "bank-gap",
+   "why": "This is the successor to Firebug and Venkman, a browser debugger under its own name. It is the same kind as the Dragonfly entry the bank already has."
+  },
+  {
+   "guess": "jtag",
+   "verdict": "fair",
+   "why": "It is a hardware interface and protocol, not a program that runs or inspects code."
+  },
+  {
+   "guess": "valgrind",
+   "verdict": "scope-out",
+   "why": "The scope explicitly excludes memory checkers, but two readers (embedded engineer, CS student) typed it as a debugging tool."
+  },
+  {
+   "guess": "cheat engine",
+   "verdict": "fair",
+   "why": "It is mainly a memory scanner and editor. Its debugger is secondary and it is not known as a debugger."
+  },
+  {
+   "guess": "ida",
+   "verdict": "scope-out",
+   "why": "The scope excludes IDA Pro as a disassembler. A reverse-engineering reader sensibly includes it, since it has a debugger mode."
+  },
+  {
+   "guess": "ghidra",
+   "verdict": "scope-out",
+   "why": "The scope excludes it as a disassembler and decompiler. A reverse-engineering reader sensibly includes it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Reads it as browser or IDE debuggers. Would object to SoftICE, OpenOCD, Lauterbach TRACE32, RenderDoc, ADB, SIMMON, Sourcer and Ozone as not app-developer debuggers."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Reads it as native and low-level debuggers. Would object to Firebug, Xdebug, Opera Dragonfly, Venkman, ipdb, byebug and Microsoft Script Debugger as high-level or script debuggers."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as classic command-line C debuggers. Would object to ADB, RenderDoc, OpenOCD, Lauterbach TRACE32, Firebug, Opera Dragonfly and Sourcer as not classic program debuggers."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Reads it as reverse-engineering debuggers for executables. Would object to pdb, jdb, Xdebug, Firebug, bashdb, Delve, byebug and Edebug as developer or script debuggers."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "ADB",
+   "objection": "Several readers took it as Android Debug Bridge, a device bridge and not a debugger (the scope means Apple's 68k ADB)."
+  },
+  {
+   "answer": "RenderDoc",
+   "objection": "The web or app developer, the embedded engineer and the CS student all call it a graphics frame capture tool, not a debugger."
+  },
+  {
+   "answer": "Sourcer",
+   "objection": "The web or app developer and the CS student call it a disassembler. The scope lists disassemblers as out."
+  },
+  {
+   "answer": "Firebug",
+   "objection": "The embedded engineer, the CS student and the gamer all see a browser page inspector, not a native or classic debugger."
+  },
+  {
+   "answer": "pdb",
+   "objection": "The gamer reads the prompt as a reverse-engineering debugger for game executables, and Python's built-in script debugger is not that."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bare word \"debugger\" lets each reader narrow it to their own field (browser DevTools, native, textbook CLI, reverse engineering), so common guesses like DevTools, the Visual Studio debugger, Valgrind and IDA are turned away or the reveal feels off.",
+ "reword": "Name a standalone debugger program (not an IDE)",
+ "sourcing": "curated",
+ "sourcing_why": "Debuggers are real and named, but there is no single registry. They must be assembled from a wiki category plus many source trees and vendor lists.",
+ "structure": "fine"
+}

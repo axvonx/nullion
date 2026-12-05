@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "i486",
+     "why": "That's a CPU product/chip name, not a codename family I'd call a microarchitecture."
+    },
+    {
+     "answer": "P5",
+     "why": "Sounds like an old internal generation label, not a codename I'd recognize as a microarchitecture."
+    },
+    {
+     "answer": "Larrabee",
+     "why": "A cancelled GPU project, not a CPU architecture I'd associate with Intel chips."
+    },
+    {
+     "answer": "Knights Ferry",
+     "why": "A Xeon Phi coprocessor product, not a consumer CPU architecture."
+    },
+    {
+     "answer": "Merced",
+     "why": "Itanium is a separate non-x86 line, not what I'd think of as Intel's architectures."
+    },
+    {
+     "answer": "Pentium Pro",
+     "why": "A product name rather than a codename."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Pentium Pro",
+     "why": "It's a product name; the microarchitecture is P6."
+    },
+    {
+     "answer": "i486",
+     "why": "A product name, not a microarchitecture codename."
+    },
+    {
+     "answer": "Knights Ferry",
+     "why": "A Xeon Phi product/chip, not a core microarchitecture codename."
+    },
+    {
+     "answer": "Knights Corner",
+     "why": "A Xeon Phi product/chip, not a core microarchitecture codename."
+    },
+    {
+     "answer": "Larrabee",
+     "why": "A GPU/manycore project name, not a core microarchitecture."
+    },
+    {
+     "answer": "Cypress Cove",
+     "why": "A backport variant of Sunny Cove, borderline as a distinct microarchitecture."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Cannon Lake",
+     "why": "It's a processor/product codename, not a core microarchitecture taught in courses."
+    },
+    {
+     "answer": "Coffee Lake",
+     "why": "A product refresh of Skylake, not a distinct microarchitecture."
+    },
+    {
+     "answer": "Comet Lake",
+     "why": "A Skylake refresh, not a distinct microarchitecture."
+    },
+    {
+     "answer": "Whiskey Lake",
+     "why": "A Skylake refresh, not a distinct microarchitecture."
+    },
+    {
+     "answer": "Cascade Lake",
+     "why": "A server refresh of Skylake, not a distinct microarchitecture."
+    },
+    {
+     "answer": "Rocket Lake",
+     "why": "A processor codename, not a distinct core microarchitecture."
+    },
+    {
+     "answer": "Cooper Lake",
+     "why": "A server product codename, not a distinct microarchitecture."
+    },
+    {
+     "answer": "Knights Landing",
+     "why": "A Xeon Phi product, not a textbook microarchitecture."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Pentium Pro",
+     "why": "A product name, not a 'Lake' codename."
+    },
+    {
+     "answer": "i486",
+     "why": "An old chip model, not a codename or generation I know from builds."
+    },
+    {
+     "answer": "P6",
+     "why": "An abstract lineage label, not a codename from reviews."
+    },
+    {
+     "answer": "P5",
+     "why": "An abstract lineage label, not a codename from reviews."
+    },
+    {
+     "answer": "Larrabee",
+     "why": "A cancelled GPU project, not a CPU generation."
+    },
+    {
+     "answer": "Merced",
+     "why": "Itanium, not a desktop CPU generation from gaming builds."
+    },
+    {
+     "answer": "Knights Landing",
+     "why": "A Xeon Phi accelerator, not a gaming CPU generation."
+    },
+    {
+     "answer": "NetBurst",
+     "why": "An old architecture name, not one of the 'Lake' generations."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

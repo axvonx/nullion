@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "hardware in the loop",
+   "verdict": "fair",
+   "why": "HIL is a test environment/rig, not a named technique in the scope's canon; borderline but a sensible reading does not clearly require it as a technique answer."
+  },
+  {
+   "guess": "static analysis",
+   "verdict": "scope-out",
+   "why": "Under the wider reading (any QA activity) it is a sensible answer, but the scope requires finding defects by exercising software, so static analysis is excluded and the player will feel cheated."
+  },
+  {
+   "guess": "playtesting",
+   "verdict": "bank-gap",
+   "why": "The bank holds 'playtest' (a game-testing practice), so 'playtesting' is the same answer in a different form and should match as an alias; the matcher missed it."
+  },
+  {
+   "guess": "QA",
+   "verdict": "fair",
+   "why": "Quality assurance is a function or department, not a testing technique."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Everyday test levels and practices like unit, integration, e2e, TDD are in scope and in the bank."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes static analysis and hardware-in-the-loop, which are verification activities rather than exercising software as a named testing technique; fuzzing and levels are in scope."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants the textbook taxonomy of black-box/white-box and design techniques; objects to process and practice entries."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds a hands-on sense (beta, alpha, playtesting, bug hunting); formal and analytical entries fall outside it."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "A/B testing",
+   "objection": "Systems and CS-student readings see it as a product or marketing experiment, not a verification technique."
+  },
+  {
+   "answer": "think aloud protocol",
+   "objection": "Several readers see it as a UX/HCI research method, not software testing."
+  },
+  {
+   "answer": "change impact analysis",
+   "objection": "Every reader sees it as a planning or maintenance analysis, not a way of testing."
+  },
+  {
+   "answer": "fault tree analysis",
+   "objection": "Readers see it as safety engineering analysis, not a software test."
+  },
+  {
+   "answer": "pseudolocalization",
+   "objection": "Systems and CS-student readings see it as an i18n preparation trick, not a testing technique."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank mixes test levels, formal techniques, process practices and analysis methods, so readers who expect only hands-on or textbook testing object to the analytical and non-testing entries, and static analysis and playtesting guesses are turned away or missed.",
+ "reword": "Name a software testing technique or type (a way of running tests to find bugs)",
+ "sourcing": "curated",
+ "sourcing_why": "ISTQB and Wikipedia's software testing category name many techniques, but there is no single authoritative registry, so members must be assembled from several places and boundaries are judgement calls.",
+ "structure": "fine"
+}

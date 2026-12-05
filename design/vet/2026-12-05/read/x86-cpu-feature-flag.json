@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an x86 CPU feature flag",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Vaguely recalls seeing CPU flags in /proc/cpuinfo or browser/Docker contexts and takes it as a CPU instruction-set extension name like SSE or AVX, widening to any well-known x86 extension.",
+   "answers": [
+    "avx",
+    "sse",
+    "avx2",
+    "sse2",
+    "aes",
+    "mmx"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Reads it as a flag string from /proc/cpuinfo or CPUID feature bits, so any lowercase Linux-style flag name counts, including virtualization, security and mitigation flags.",
+   "answers": [
+    "avx2",
+    "vmx",
+    "sse4_2",
+    "aes",
+    "nx",
+    "pae"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Interprets it as an x86 ISA extension or CPUID feature bit taught in architecture courses, narrowing toward classic extensions, and may also think of EFLAGS bits like ZF/CF.",
+   "answers": [
+    "sse",
+    "mmx",
+    "avx",
+    "pae",
+    "nx",
+    "sse2"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Thinks of CPU features shown in CPU-Z or spec sheets and BIOS options, such as instruction sets and technologies, not necessarily literal flag strings.",
+   "answers": [
+    "avx2",
+    "avx",
+    "sse4",
+    "virtualization",
+    "hyperthreading",
+    "avx512"
+   ]
+  }
+ ],
+ "other_readings": [
+  "The x86 EFLAGS/RFLAGS register bits (ZF, CF, SF, OF, PF, AF, DF, IF, TF)",
+  "CPUID feature bits by official Intel/AMD name (e.g. SSE4.2, FMA3, BMI2) rather than Linux flag strings",
+  "Strictly Linux /proc/cpuinfo flag names (e.g. vmx, svm, pse36, constant_tsc, hypervisor, md_clear)",
+  "Marketing CPU technologies and features (Hyper-Threading, Turbo Boost, VT-x, AMD-V, SGX, Intel 64)",
+  "Compiler or build flags for targeting x86 CPUs (-march=native, -mavx2, -msse4.2)",
+  "Instruction-set extensions only, as a family of opcodes (MMX, 3DNow!, SSE, AVX, AMX)",
+  "Security and mitigation flags in cpuinfo (ibrs, ibpb, stibp, ssbd, md_clear)"
+ ]
+}

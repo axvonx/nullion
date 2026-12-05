@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Steam Deck",
+   "verdict": "scope-out",
+   "why": "A handheld gaming device that many players would call a handheld console, and the prompt says nothing about PCs; the scope excludes it as a PC-based handheld, so the player feels cheated."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Holds home, mainstream, current-gen consoles only; handhelds and obscure toys fall outside."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants programmable gaming platforms; fixed-function toys and hardwired units fall outside, though handhelds and older systems are fine."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants famous, real consoles; toys, drawing gadgets and hobbyist devices fall outside."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes retro, handheld and niche systems, and counts Steam Deck as a console; the scope excludes PC handhelds."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Game Boy",
+   "objection": "Web developer reading (home consoles only): handheld, not a home console."
+  },
+  {
+   "answer": "Merlin",
+   "objection": "Engineer, CS student and hobbyist readings: electronic handheld toy, not a console."
+  },
+  {
+   "answer": "Pixter",
+   "objection": "Engineer, CS student and hobbyist readings: children's drawing toy, not a game console."
+  },
+  {
+   "answer": "Design Master Denshi Mangajuku",
+   "objection": "CS student and hobbyist readings: drawing/manga-education device, not a game console."
+  },
+  {
+   "answer": "Action Max",
+   "objection": "Engineer and hobbyist readings: VHS-based light-gun add-on, not a true console."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split on whether handhelds, single-game toys and dedicated plug-and-play units count, and a Steam Deck guess is rejected though many would call it a handheld console.",
+ "reword": "Name a video game console (home or handheld, any era; not a PC)",
+ "sourcing": "curated",
+ "sourcing_why": "Wikipedia categories list many consoles, but the full set must be assembled from several categories and cleaned of toys, accessories and PC-based devices.",
+ "structure": "fine"
+}

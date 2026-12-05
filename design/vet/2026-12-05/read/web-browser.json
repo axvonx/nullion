@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a web browser",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any web browser, probably a mainstream one they test against, and they might also think of engines like Blink or Gecko but would mostly list browsers.",
+   "answers": [
+    "Chrome",
+    "Firefox",
+    "Safari",
+    "Edge",
+    "Brave",
+    "Opera"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a browser program, and they widen it to include text-mode and lightweight browsers as well as the big graphical ones.",
+   "answers": [
+    "Firefox",
+    "Chrome",
+    "lynx",
+    "w3m",
+    "links",
+    "Chromium"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a historically or academically notable web browser, so they include the early ones from textbooks alongside the common modern ones.",
+   "answers": [
+    "Chrome",
+    "Firefox",
+    "Mosaic",
+    "Netscape",
+    "Internet Explorer",
+    "Safari"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a browser they actually use or have heard of, and they narrow it to popular, privacy-focused or gaming-friendly ones rather than obscure ones.",
+   "answers": [
+    "Chrome",
+    "Firefox",
+    "Brave",
+    "Opera GX",
+    "Edge",
+    "Vivaldi"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a browser engine or rendering engine (Blink, Gecko, WebKit) rather than a browser product",
+  "Name only currently maintained or currently popular browsers, excluding historical ones like Mosaic or Netscape",
+  "Name only browsers on a specific platform such as mobile (Chrome for Android, Samsung Internet) or desktop",
+  "Name text-mode or command-line browsers only (lynx, w3m)",
+  "Name a browser by brand name, where variants and forks (Chromium, Opera GX, Firefox Developer Edition) might be counted as separate answers or not",
+  "Name any web client in a broader sense, including in-app browsers, webviews, or tools like curl",
+  "Name a privacy or anonymity oriented browser such as Tor Browser"
+ ]
+}

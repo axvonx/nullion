@@ -1,0 +1,95 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "AES-CTR",
+   "verdict": "scope-out",
+   "why": "CTR turns a block cipher into a keystream, so a developer sensibly wonders if it counts, but the scope excludes block-cipher modes."
+  },
+  {
+   "guess": "AES-GCM",
+   "verdict": "scope-out",
+   "why": "GCM is a CTR-based AEAD mode, so the same sensible reading applies, but the scope excludes both modes and AEAD."
+  },
+  {
+   "guess": "Poly1305",
+   "verdict": "fair",
+   "why": "It is a MAC, not a cipher; no sensible reading counts it as a stream cipher."
+  },
+  {
+   "guess": "LFSR",
+   "verdict": "fair",
+   "why": "It is a component or primitive, not a named cipher."
+  },
+  {
+   "guess": "AES",
+   "verdict": "fair",
+   "why": "It is a block cipher, the opposite of a stream cipher."
+  },
+  {
+   "guess": "WPA2",
+   "verdict": "fair",
+   "why": "It is a protocol that uses AES-CCMP, not a stream cipher."
+  },
+  {
+   "guess": "SSL",
+   "verdict": "fair",
+   "why": "It is a protocol, not a cipher."
+  },
+  {
+   "guess": "TLS",
+   "verdict": "fair",
+   "why": "It is a protocol, not a cipher."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Holds a software, TLS-facing sense; would object to Solitaire, Schlüsselgerät 41, Lorenz cipher, Content Scramble System, Crypto1, Hitag2, shrinking generator and alternating step generator as 'not a ...'."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Keystream generators XORed with plaintext, including LFSR telecom and RFID ciphers, fits the scope."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Counts the one-time pad as a conceptual stream cipher, which the scope excludes as a method."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Reads it as encryption for streaming or Wi-Fi and would object to Solitaire, Schlüsselgerät 41, Lorenz cipher, Content Scramble System, Hitag2, Crypto1, FISH and Scream as 'not a ...'."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "one-time pad",
+   "objection": "The scope says it is a method, not a named cipher; the engineer reading objects, and it contradicts the spec."
+  },
+  {
+   "answer": "Schlüsselgerät 41",
+   "objection": "A Hagelin-type rotor machine that substitutes rather than XORs a keystream; the scope excludes such machines. Developer, engineer and student readings all object."
+  },
+  {
+   "answer": "shrinking generator",
+   "objection": "A keystream-generator construction, not a named cipher; the scope excludes keystream generators without a cipher built on them."
+  },
+  {
+   "answer": "alternating step generator",
+   "objection": "A keystream-generator construction, not a named cipher; the scope excludes keystream generators without a cipher built on them."
+  },
+  {
+   "answer": "Solitaire",
+   "objection": "A pen-and-paper deck cipher; developer, engineer, student and gamer readings all object that it is not a stream cipher they would recognize."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split between a software or TLS sense, a textbook sense that includes the one-time pad and CTR-style modes, and a streaming/Wi-Fi sense, while the bank mixes in off-scope entries such as one-time pad, keystream generators and a rotor machine.",
+ "reword": "Name a stream cipher (a keystream cipher, not a block cipher mode)",
+ "sourcing": "curated",
+ "sourcing_why": "Wikipedia's Category:Stream ciphers and the eSTREAM portfolio give real, named members, but they must be assembled from several places and filtered for ciphers versus generators and machines.",
+ "structure": "fine"
+}

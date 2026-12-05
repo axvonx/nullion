@@ -1,0 +1,1231 @@
+{
+ "model": "claude-opus-5-5",
+ "clusters": [
+  {
+   "name": "People in computing",
+   "ids": [
+    "aapi-computing-pioneer",
+    "black-computing-pioneer",
+    "hispanic-latino-computing-pioneer",
+    "lgbtq-person-in-computing",
+    "woman-in-computing",
+    "turing-award-winner",
+    "language-designer"
+   ]
+  },
+  {
+   "name": "Linux kernel internals and ABI",
+   "ids": [
+    "linux-boot-parameter",
+    "linux-capability",
+    "linux-device-node",
+    "linux-errno",
+    "linux-kernel-config-option",
+    "linux-kernel-thread",
+    "linux-network-interface-type",
+    "linux-perf-event",
+    "linux-sysctl-key",
+    "linux-system-call",
+    "socket-address-family",
+    "acpi-table",
+    "elf-section"
+   ]
+  },
+  {
+   "name": "Unix userland and desktop",
+   "ids": [
+    "unix-command",
+    "unix-daemon",
+    "unix-shell",
+    "unix-signal",
+    "systemd-directive",
+    "terminal-emulator",
+    "window-manager"
+   ]
+  },
+  {
+   "name": "Operating systems and platform",
+   "ids": [
+    "operating-system",
+    "mobile-operating-system",
+    "windows-version",
+    "win32-api-function",
+    "bootloader",
+    "hypervisor",
+    "filesystem"
+   ]
+  },
+  {
+   "name": "Chips and microarchitecture",
+   "ids": [
+    "arm-core",
+    "intel-microarchitecture",
+    "gpu-microarchitecture",
+    "microprocessor",
+    "system-on-chip",
+    "cpu-socket",
+    "graphics-card"
+   ]
+  },
+  {
+   "name": "Instruction sets",
+   "ids": [
+    "instruction-set-architecture",
+    "riscv-extension",
+    "simd-extension",
+    "x86-cpu-feature-flag",
+    "x86-instruction"
+   ]
+  },
+  {
+   "name": "PC hardware and peripherals",
+   "ids": [
+    "bus-standard",
+    "computer-port",
+    "memory-technology",
+    "removable-storage",
+    "display-technology",
+    "keyboard-layout"
+   ]
+  },
+  {
+   "name": "Vintage computers and companies",
+   "ids": [
+    "apple-macintosh-model",
+    "dec-computer",
+    "home-computer-1980s",
+    "supercomputer-pre-2000",
+    "defunct-computer-company"
+   ]
+  },
+  {
+   "name": "Gaming and consumer gadgets",
+   "ids": [
+    "video-game-console",
+    "video-game-console-1990s",
+    "emulator",
+    "portable-media-player",
+    "xr-headset"
+   ]
+  },
+  {
+   "name": "Cryptographic primitives",
+   "ids": [
+    "block-cipher",
+    "stream-cipher",
+    "cryptographic-hash-function",
+    "non-cryptographic-hash-function",
+    "elliptic-curve",
+    "post-quantum-signature-scheme",
+    "cryptographic-hardness-assumption",
+    "proof-system",
+    "historical-cipher",
+    "pseudorandom-number-generator"
+   ]
+  },
+  {
+   "name": "Security attacks and defence",
+   "ids": [
+    "cryptographic-attack",
+    "cpu-side-channel-attack",
+    "web-attack",
+    "exploit-mitigation",
+    "malware-family",
+    "penetration-testing-tool",
+    "fuzzer",
+    "sigint-codename",
+    "copy-protection",
+    "disassembler"
+   ]
+  },
+  {
+   "name": "Networking and the internet stack",
+   "ids": [
+    "network-protocol",
+    "routing-protocol",
+    "tcp-congestion-control-algorithm",
+    "dns-record-type",
+    "http-status-code",
+    "top-level-domain",
+    "ieee-802-standard",
+    "bluetooth-profile"
+   ]
+  },
+  {
+   "name": "Concurrency and distributed systems",
+   "ids": [
+    "consensus-protocol",
+    "conflict-free-replicated-data-type",
+    "distributed-hash-table",
+    "memory-consistency-model",
+    "lock",
+    "concurrency-control-protocol"
+   ]
+  },
+  {
+   "name": "Databases and data systems",
+   "ids": [
+    "database",
+    "storage-engine",
+    "time-series-database",
+    "join-algorithm",
+    "column-encoding-scheme",
+    "orm",
+    "stream-processing-system"
+   ]
+  },
+  {
+   "name": "Classic algorithms and data structures",
+   "ids": [
+    "sorting-algorithm",
+    "graph-algorithm",
+    "string-matching-algorithm",
+    "string-similarity-measure",
+    "dynamic-programming-problem",
+    "data-structure",
+    "computational-geometry-algorithm"
+   ]
+  },
+  {
+   "name": "Systems resource algorithms",
+   "ids": [
+    "cache-replacement-policy",
+    "scheduling-algorithm",
+    "garbage-collection-algorithm",
+    "memory-allocator"
+   ]
+  },
+  {
+   "name": "Theory and discrete math",
+   "ids": [
+    "complexity-class",
+    "computational-model",
+    "integer-sequence",
+    "named-graph",
+    "quantum-algorithm"
+   ]
+  },
+  {
+   "name": "Numerical methods",
+   "ids": [
+    "numerical-quadrature-rule",
+    "numerical-root-finding-method",
+    "ode-solver",
+    "matrix-factorization",
+    "mcmc-sampling-algorithm",
+    "fft-algorithm",
+    "multiplication-algorithm"
+   ]
+  },
+  {
+   "name": "AI and machine learning",
+   "ids": [
+    "neural-network-architecture",
+    "gradient-based-optimizer",
+    "clustering-algorithm",
+    "approximate-nearest-neighbor-index",
+    "combinatorial-optimization-heuristic",
+    "chatbot",
+    "classic-ai-program"
+   ]
+  },
+  {
+   "name": "Graphics and imaging",
+   "ids": [
+    "shading-technique",
+    "procedural-noise-function",
+    "texture-compression-format",
+    "graphics-api",
+    "color-space",
+    "image-filter",
+    "3d-model-file-format"
+   ]
+  },
+  {
+   "name": "Game development",
+   "ids": [
+    "game-engine",
+    "physics-engine",
+    "collision-detection-algorithm",
+    "game-ai-technique"
+   ]
+  },
+  {
+   "name": "Data formats and encodings",
+   "ids": [
+    "image-file-format",
+    "video-codec",
+    "character-encoding",
+    "serialization-format",
+    "lossless-compression-algorithm",
+    "error-code",
+    "floating-point-format"
+   ]
+  },
+  {
+   "name": "Programming languages",
+   "ids": [
+    "programming-language",
+    "domain-specific-language",
+    "hardware-description-language",
+    "markup-language",
+    "language-feature",
+    "programming-paradigm"
+   ]
+  },
+  {
+   "name": "Compilers and runtimes",
+   "ids": [
+    "compiler",
+    "compiler-optimization",
+    "parser-generator",
+    "parsing-algorithm",
+    "javascript-engine",
+    "process-vm"
+   ]
+  },
+  {
+   "name": "Software design and quality",
+   "ids": [
+    "design-pattern",
+    "architectural-pattern",
+    "design-principle",
+    "code-smell",
+    "refactoring",
+    "software-metric",
+    "bug",
+    "testing-technique"
+   ]
+  },
+  {
+   "name": "Editors and build tooling",
+   "ids": [
+    "ide",
+    "text-editor",
+    "build-tool",
+    "code-formatter",
+    "documentation-generator",
+    "package-manager",
+    "ci-service"
+   ]
+  },
+  {
+   "name": "Debugging, analysis and testing tools",
+   "ids": [
+    "debugger",
+    "profiler",
+    "static-analysis-tool",
+    "linux-tracing-tool",
+    "test-framework"
+   ]
+  },
+  {
+   "name": "Version control and collaboration",
+   "ids": [
+    "version-control-system",
+    "git-hosting-service",
+    "git-subcommand",
+    "bug-tracker"
+   ]
+  },
+  {
+   "name": "Libraries and web frameworks",
+   "ids": [
+    "frontend-ui-library",
+    "state-management-library",
+    "css-framework",
+    "web-framework",
+    "web-server",
+    "template-engine",
+    "static-site-generator",
+    "cms",
+    "dependency-injection-framework",
+    "logging-library",
+    "rust-crate",
+    "python-stdlib-module"
+   ]
+  },
+  {
+   "name": "Ops and infrastructure",
+   "ids": [
+    "kubernetes-resource-kind",
+    "monitoring-system",
+    "computing-benchmark"
+   ]
+  },
+  {
+   "name": "Famous failures",
+   "ids": [
+    "it-outage",
+    "software-failure",
+    "timekeeping-bug"
+   ]
+  },
+  {
+   "name": "Internet services",
+   "ids": [
+    "web-browser",
+    "search-engine",
+    "social-network",
+    "instant-messenger",
+    "file-sharing",
+    "wiki",
+    "payment-system",
+    "map-software"
+   ]
+  },
+  {
+   "name": "Desktop and media software",
+   "ids": [
+    "media-player",
+    "music-software",
+    "cad-software",
+    "spreadsheet-function",
+    "assistive-technology",
+    "typeface"
+   ]
+  },
+  {
+   "name": "Community, events and licensing",
+   "ids": [
+    "tech-conference",
+    "programming-contest",
+    "software-license"
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": "video-game-console",
+   "b": "video-game-console-1990s",
+   "kind": "subset",
+   "why": "1990s consoles are a date-filtered slice of all consoles",
+   "shared_answers": 55,
+   "shared_share": 0.696
+  },
+  {
+   "a": "operating-system",
+   "b": "mobile-operating-system",
+   "kind": "subset",
+   "why": "mobile OSes are a subset of operating systems",
+   "shared_answers": 88,
+   "shared_share": 0.607
+  },
+  {
+   "a": "operating-system",
+   "b": "windows-version",
+   "kind": "subset",
+   "why": "Windows versions are operating systems",
+   "shared_answers": 69,
+   "shared_share": 0.595
+  },
+  {
+   "a": "programming-language",
+   "b": "domain-specific-language",
+   "kind": "subset",
+   "why": "DSLs are programming languages with a domain filter",
+   "shared_answers": 198,
+   "shared_share": 0.338
+  },
+  {
+   "a": "programming-language",
+   "b": "hardware-description-language",
+   "kind": "subset",
+   "why": "HDLs are often counted as programming languages",
+   "shared_answers": 6,
+   "shared_share": 0.064
+  },
+  {
+   "a": "domain-specific-language",
+   "b": "hardware-description-language",
+   "kind": "subset",
+   "why": "an HDL is a hardware DSL",
+   "shared_answers": 26,
+   "shared_share": 0.277
+  },
+  {
+   "a": "domain-specific-language",
+   "b": "markup-language",
+   "kind": "blur",
+   "why": "markup languages read as DSLs to players",
+   "shared_answers": 43,
+   "shared_share": 0.136
+  },
+  {
+   "a": "database",
+   "b": "time-series-database",
+   "kind": "subset",
+   "why": "TSDBs are databases",
+   "shared_answers": 13,
+   "shared_share": 0.155
+  },
+  {
+   "a": "database",
+   "b": "storage-engine",
+   "kind": "blur",
+   "why": "embedded stores like RocksDB or SQLite sit on the boundary",
+   "shared_answers": 11,
+   "shared_share": 0.116
+  },
+  {
+   "a": "network-protocol",
+   "b": "routing-protocol",
+   "kind": "subset",
+   "why": "routing protocols are network protocols",
+   "shared_answers": 80,
+   "shared_share": 0.563
+  },
+  {
+   "a": "network-protocol",
+   "b": "tcp-congestion-control-algorithm",
+   "kind": "blur",
+   "why": "congestion control feels like part of the protocol",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "network-protocol",
+   "b": "ieee-802-standard",
+   "kind": "blur",
+   "why": "802.x standards are commonly named as protocols",
+   "shared_answers": 26,
+   "shared_share": 0.119
+  },
+  {
+   "a": "timekeeping-bug",
+   "b": "software-failure",
+   "kind": "subset",
+   "why": "timekeeping bugs such as the Zune freeze are named software failures",
+   "shared_answers": 6,
+   "shared_share": 0.136
+  },
+  {
+   "a": "software-failure",
+   "b": "it-outage",
+   "kind": "blur",
+   "why": "named crashes and outages are hard to tell apart",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "bug",
+   "b": "software-failure",
+   "kind": "blur",
+   "why": "bug types and named bugs sound alike",
+   "shared_answers": 5,
+   "shared_share": 0.052
+  },
+  {
+   "a": "cryptographic-hash-function",
+   "b": "non-cryptographic-hash-function",
+   "kind": "subset",
+   "why": "the non-crypto prompt's Accepts line also admits cryptographic hashes",
+   "shared_answers": 12,
+   "shared_share": 0.095
+  },
+  {
+   "a": "block-cipher",
+   "b": "stream-cipher",
+   "kind": "twin",
+   "why": "sibling symmetric cipher categories",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "historical-cipher",
+   "b": "block-cipher",
+   "kind": "twin",
+   "why": "both are 'name a cipher'",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "cryptographic-attack",
+   "b": "cpu-side-channel-attack",
+   "kind": "blur",
+   "why": "side channels on crypto implementations fit both",
+   "shared_answers": 17,
+   "shared_share": 0.153
+  },
+  {
+   "a": "web-attack",
+   "b": "cryptographic-attack",
+   "kind": "twin",
+   "why": "same 'name an attack' shape in a sibling domain",
+   "shared_answers": 5,
+   "shared_share": 0.034
+  },
+  {
+   "a": "malware-family",
+   "b": "sigint-codename",
+   "kind": "blur",
+   "why": "leaked tools like EternalBlue sit near malware names",
+   "shared_answers": 3,
+   "shared_share": 0.023
+  },
+  {
+   "a": "woman-in-computing",
+   "b": "lgbtq-person-in-computing",
+   "kind": "twin",
+   "why": "demographic-filtered pioneer prompts",
+   "shared_answers": 2,
+   "shared_share": 0.061
+  },
+  {
+   "a": "black-computing-pioneer",
+   "b": "aapi-computing-pioneer",
+   "kind": "twin",
+   "why": "demographic-filtered pioneer prompts",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "hispanic-latino-computing-pioneer",
+   "b": "black-computing-pioneer",
+   "kind": "twin",
+   "why": "demographic-filtered pioneer prompts",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "turing-award-winner",
+   "b": "language-designer",
+   "kind": "blur",
+   "why": "many laureates designed languages",
+   "shared_answers": 45,
+   "shared_share": 0.188
+  },
+  {
+   "a": "microprocessor",
+   "b": "intel-microarchitecture",
+   "kind": "blur",
+   "why": "chip names and core codenames get mixed up",
+   "shared_answers": 5,
+   "shared_share": 0.056
+  },
+  {
+   "a": "microprocessor",
+   "b": "arm-core",
+   "kind": "blur",
+   "why": "cores and chips are confused",
+   "shared_answers": 5,
+   "shared_share": 0.03
+  },
+  {
+   "a": "microprocessor",
+   "b": "system-on-chip",
+   "kind": "blur",
+   "why": "modern CPUs are SoCs",
+   "shared_answers": 1,
+   "shared_share": 0.005
+  },
+  {
+   "a": "intel-microarchitecture",
+   "b": "arm-core",
+   "kind": "twin",
+   "why": "CPU core designs from sibling vendors",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "gpu-microarchitecture",
+   "b": "graphics-card",
+   "kind": "blur",
+   "why": "GPU codenames and product lines get mixed up",
+   "shared_answers": 18,
+   "shared_share": 0.133
+  },
+  {
+   "a": "intel-microarchitecture",
+   "b": "gpu-microarchitecture",
+   "kind": "twin",
+   "why": "same codename shape for CPU and GPU",
+   "shared_answers": 7,
+   "shared_share": 0.079
+  },
+  {
+   "a": "x86-instruction",
+   "b": "x86-cpu-feature-flag",
+   "kind": "twin",
+   "why": "both are x86 ISA identifiers, and many names coincide",
+   "shared_answers": 17,
+   "shared_share": 0.109
+  },
+  {
+   "a": "simd-extension",
+   "b": "x86-cpu-feature-flag",
+   "kind": "blur",
+   "why": "SSE and AVX are also feature flags",
+   "shared_answers": 27,
+   "shared_share": 0.211
+  },
+  {
+   "a": "riscv-extension",
+   "b": "simd-extension",
+   "kind": "blur",
+   "why": "RVV is both a RISC-V extension and a SIMD extension",
+   "shared_answers": 9,
+   "shared_share": 0.07
+  },
+  {
+   "a": "instruction-set-architecture",
+   "b": "riscv-extension",
+   "kind": "blur",
+   "why": "the ISA and its extensions are hard to separate",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "linux-system-call",
+   "b": "win32-api-function",
+   "kind": "twin",
+   "why": "OS API function names in sibling OSes",
+   "shared_answers": 1,
+   "shared_share": 0.007
+  },
+  {
+   "a": "unix-signal",
+   "b": "linux-errno",
+   "kind": "twin",
+   "why": "same shape: SIG*/E* constants from headers",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "linux-errno",
+   "b": "socket-address-family",
+   "kind": "twin",
+   "why": "same 'prefixed C constant' shape",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "linux-sysctl-key",
+   "b": "linux-boot-parameter",
+   "kind": "twin",
+   "why": "both are kernel tunables",
+   "shared_answers": 2,
+   "shared_share": 0.013
+  },
+  {
+   "a": "linux-kernel-config-option",
+   "b": "linux-boot-parameter",
+   "kind": "blur",
+   "why": "both feel like kernel options",
+   "shared_answers": 19,
+   "shared_share": 0.104
+  },
+  {
+   "a": "socket-address-family",
+   "b": "linux-network-interface-type",
+   "kind": "blur",
+   "why": "both are networking type names in Linux",
+   "shared_answers": 5,
+   "shared_share": 0.036
+  },
+  {
+   "a": "linux-kernel-thread",
+   "b": "unix-daemon",
+   "kind": "blur",
+   "why": "both are named background processes",
+   "shared_answers": 20,
+   "shared_share": 0.26
+  },
+  {
+   "a": "unix-command",
+   "b": "unix-daemon",
+   "kind": "twin",
+   "why": "same 'name a Unix program' shape",
+   "shared_answers": 1,
+   "shared_share": 0.002
+  },
+  {
+   "a": "unix-shell",
+   "b": "unix-command",
+   "kind": "blur",
+   "why": "shells are commands too",
+   "shared_answers": 2,
+   "shared_share": 0.019
+  },
+  {
+   "a": "terminal-emulator",
+   "b": "unix-shell",
+   "kind": "blur",
+   "why": "players conflate terminal and shell",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "linux-perf-event",
+   "b": "linux-tracing-tool",
+   "kind": "blur",
+   "why": "perf is both the tool and the event source",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "profiler",
+   "b": "linux-tracing-tool",
+   "kind": "blur",
+   "why": "perf and eBPF tools fit both",
+   "shared_answers": 13,
+   "shared_share": 0.115
+  },
+  {
+   "a": "debugger",
+   "b": "profiler",
+   "kind": "twin",
+   "why": "sibling runtime-inspection tools",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "debugger",
+   "b": "disassembler",
+   "kind": "blur",
+   "why": "tools like IDA and radare2 do both",
+   "shared_answers": 1,
+   "shared_share": 0.012
+  },
+  {
+   "a": "static-analysis-tool",
+   "b": "code-formatter",
+   "kind": "blur",
+   "why": "linters and formatters overlap",
+   "shared_answers": 1,
+   "shared_share": 0.007
+  },
+  {
+   "a": "profiler",
+   "b": "computing-benchmark",
+   "kind": "blur",
+   "why": "both are 'measure performance' tools",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "ide",
+   "b": "text-editor",
+   "kind": "blur",
+   "why": "VS Code and Emacs straddle the line",
+   "shared_answers": 4,
+   "shared_share": 0.029
+  },
+  {
+   "a": "build-tool",
+   "b": "package-manager",
+   "kind": "blur",
+   "why": "Cargo, Maven and npm do both",
+   "shared_answers": 2,
+   "shared_share": 0.019
+  },
+  {
+   "a": "build-tool",
+   "b": "ci-service",
+   "kind": "blur",
+   "why": "both are about automating builds",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "version-control-system",
+   "b": "git-hosting-service",
+   "kind": "blur",
+   "why": "git and GitHub are conflated",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "git-hosting-service",
+   "b": "bug-tracker",
+   "kind": "blur",
+   "why": "forges include issue trackers",
+   "shared_answers": 16,
+   "shared_share": 0.182
+  },
+  {
+   "a": "test-framework",
+   "b": "testing-technique",
+   "kind": "twin",
+   "why": "testing tools versus testing methods",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "design-pattern",
+   "b": "architectural-pattern",
+   "kind": "twin",
+   "why": "patterns at two scales",
+   "shared_answers": 19,
+   "shared_share": 0.174
+  },
+  {
+   "a": "design-pattern",
+   "b": "design-principle",
+   "kind": "blur",
+   "why": "players mix up patterns and principles",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "code-smell",
+   "b": "refactoring",
+   "kind": "twin",
+   "why": "paired Fowler catalogues",
+   "shared_answers": 1,
+   "shared_share": 0.007
+  },
+  {
+   "a": "code-smell",
+   "b": "software-metric",
+   "kind": "blur",
+   "why": "both are code-quality signals",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "parser-generator",
+   "b": "parsing-algorithm",
+   "kind": "twin",
+   "why": "parsing tools versus parsing algorithms",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "compiler",
+   "b": "process-vm",
+   "kind": "blur",
+   "why": "JITs and runtimes blur with compilers",
+   "shared_answers": 3,
+   "shared_share": 0.018
+  },
+  {
+   "a": "javascript-engine",
+   "b": "process-vm",
+   "kind": "blur",
+   "why": "V8 fits both",
+   "shared_answers": 15,
+   "shared_share": 0.221
+  },
+  {
+   "a": "frontend-ui-library",
+   "b": "state-management-library",
+   "kind": "blur",
+   "why": "both are front-end JS libraries",
+   "shared_answers": 11,
+   "shared_share": 0.133
+  },
+  {
+   "a": "frontend-ui-library",
+   "b": "web-framework",
+   "kind": "blur",
+   "why": "Angular and Next.js fit both",
+   "shared_answers": 29,
+   "shared_share": 0.228
+  },
+  {
+   "a": "frontend-ui-library",
+   "b": "css-framework",
+   "kind": "blur",
+   "why": "component kits span CSS and JS",
+   "shared_answers": 13,
+   "shared_share": 0.12
+  },
+  {
+   "a": "web-framework",
+   "b": "web-server",
+   "kind": "blur",
+   "why": "frameworks often embed servers",
+   "shared_answers": 1,
+   "shared_share": 0.006
+  },
+  {
+   "a": "static-site-generator",
+   "b": "cms",
+   "kind": "blur",
+   "why": "both are website builders",
+   "shared_answers": 2,
+   "shared_share": 0.009
+  },
+  {
+   "a": "template-engine",
+   "b": "static-site-generator",
+   "kind": "blur",
+   "why": "SSGs are built around templates",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "cms",
+   "b": "wiki",
+   "kind": "blur",
+   "why": "wikis are content systems",
+   "shared_answers": 3,
+   "shared_share": 0.023
+  },
+  {
+   "a": "python-stdlib-module",
+   "b": "rust-crate",
+   "kind": "twin",
+   "why": "same 'name a library package' shape",
+   "shared_answers": 19,
+   "shared_share": 0.052
+  },
+  {
+   "a": "image-file-format",
+   "b": "video-codec",
+   "kind": "twin",
+   "why": "sibling media formats",
+   "shared_answers": 1,
+   "shared_share": 0.006
+  },
+  {
+   "a": "image-file-format",
+   "b": "3d-model-file-format",
+   "kind": "twin",
+   "why": "same 'name a file format' shape",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "serialization-format",
+   "b": "markup-language",
+   "kind": "blur",
+   "why": "XML and YAML fit both",
+   "shared_answers": 3,
+   "shared_share": 0.024
+  },
+  {
+   "a": "lossless-compression-algorithm",
+   "b": "column-encoding-scheme",
+   "kind": "blur",
+   "why": "RLE and delta encoding fit both",
+   "shared_answers": 5,
+   "shared_share": 0.069
+  },
+  {
+   "a": "chatbot",
+   "b": "classic-ai-program",
+   "kind": "blur",
+   "why": "ELIZA and other early chatbots fit both",
+   "shared_answers": 18,
+   "shared_share": 0.157
+  },
+  {
+   "a": "emulator",
+   "b": "hypervisor",
+   "kind": "blur",
+   "why": "QEMU fits both",
+   "shared_answers": 3,
+   "shared_share": 0.025
+  },
+  {
+   "a": "removable-storage",
+   "b": "memory-technology",
+   "kind": "blur",
+   "why": "flash and magnetic media straddle the line",
+   "shared_answers": 10,
+   "shared_share": 0.072
+  },
+  {
+   "a": "computer-port",
+   "b": "bus-standard",
+   "kind": "blur",
+   "why": "USB and PCIe are both bus and port",
+   "shared_answers": 26,
+   "shared_share": 0.135
+  },
+  {
+   "a": "game-engine",
+   "b": "physics-engine",
+   "kind": "blur",
+   "why": "engines bundle physics",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "collision-detection-algorithm",
+   "b": "computational-geometry-algorithm",
+   "kind": "blur",
+   "why": "GJK and SAT are geometry algorithms",
+   "shared_answers": 9,
+   "shared_share": 0.102
+  },
+  {
+   "a": "graph-algorithm",
+   "b": "named-graph",
+   "kind": "twin",
+   "why": "same graph domain",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "string-matching-algorithm",
+   "b": "string-similarity-measure",
+   "kind": "twin",
+   "why": "sibling string problems",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "numerical-quadrature-rule",
+   "b": "ode-solver",
+   "kind": "twin",
+   "why": "sibling numerical-method catalogues",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "numerical-root-finding-method",
+   "b": "ode-solver",
+   "kind": "twin",
+   "why": "sibling numerical-method catalogues",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "fft-algorithm",
+   "b": "multiplication-algorithm",
+   "kind": "blur",
+   "why": "FFT multiplication fits both",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "gradient-based-optimizer",
+   "b": "combinatorial-optimization-heuristic",
+   "kind": "twin",
+   "why": "both are 'name an optimizer'",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "clustering-algorithm",
+   "b": "approximate-nearest-neighbor-index",
+   "kind": "blur",
+   "why": "IVF and k-means style methods overlap",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "scheduling-algorithm",
+   "b": "cache-replacement-policy",
+   "kind": "twin",
+   "why": "same OS-policy shape",
+   "shared_answers": 2,
+   "shared_share": 0.02
+  },
+  {
+   "a": "memory-allocator",
+   "b": "garbage-collection-algorithm",
+   "kind": "blur",
+   "why": "both are about heap management",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "lock",
+   "b": "concurrency-control-protocol",
+   "kind": "blur",
+   "why": "two-phase locking fits both",
+   "shared_answers": 5,
+   "shared_share": 0.057
+  },
+  {
+   "a": "lock",
+   "b": "memory-consistency-model",
+   "kind": "blur",
+   "why": "both are about concurrent memory access",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "consensus-protocol",
+   "b": "conflict-free-replicated-data-type",
+   "kind": "twin",
+   "why": "both are replication-agreement designs",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "monitoring-system",
+   "b": "time-series-database",
+   "kind": "blur",
+   "why": "Prometheus fits both",
+   "shared_answers": 2,
+   "shared_share": 0.024
+  },
+  {
+   "a": "defunct-computer-company",
+   "b": "home-computer-1980s",
+   "kind": "blur",
+   "why": "the 1980s makers are mostly defunct",
+   "shared_answers": 2,
+   "shared_share": 0.012
+  },
+  {
+   "a": "dec-computer",
+   "b": "defunct-computer-company",
+   "kind": "blur",
+   "why": "DEC itself is defunct",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "dec-computer",
+   "b": "supercomputer-pre-2000",
+   "kind": "blur",
+   "why": "both are about vintage big iron",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "apple-macintosh-model",
+   "b": "home-computer-1980s",
+   "kind": "blur",
+   "why": "the early Macs are 1980s home computers",
+   "shared_answers": 3,
+   "shared_share": 0.021
+  },
+  {
+   "a": "tech-conference",
+   "b": "programming-contest",
+   "kind": "twin",
+   "why": "both are named recurring community events",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  },
+  {
+   "a": "web-browser",
+   "b": "search-engine",
+   "kind": "blur",
+   "why": "casual players conflate browsers and search engines",
+   "shared_answers": 2,
+   "shared_share": 0.011
+  },
+  {
+   "a": "social-network",
+   "b": "instant-messenger",
+   "kind": "blur",
+   "why": "messaging and social apps overlap",
+   "shared_answers": 1,
+   "shared_share": 0.007
+  },
+  {
+   "a": "media-player",
+   "b": "portable-media-player",
+   "kind": "twin",
+   "why": "software players versus hardware players",
+   "shared_answers": 2,
+   "shared_share": 0.013
+  },
+  {
+   "a": "media-player",
+   "b": "music-software",
+   "kind": "twin",
+   "why": "both are music apps",
+   "shared_answers": 0,
+   "shared_share": 0.0
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Tim Berners-Lee",
+     "why": "He created the web (HTML/HTTP), not a programming language."
+    },
+    {
+     "answer": "Donald Knuth",
+     "why": "Known for TAOCP and TeX, not a language designer in my sense."
+    },
+    {
+     "answer": "Edsger W. Dijkstra",
+     "why": "Famous for algorithms and structured programming, not a language creator."
+    },
+    {
+     "answer": "Hundred Rabbits",
+     "why": "An art collective, not a person."
+    },
+    {
+     "answer": "CODASYL",
+     "why": "A committee, not a person."
+    },
+    {
+     "answer": "Terry A. Davis",
+     "why": "Made HolyC for TempleOS; hardly a language designer I'd name."
+    },
+    {
+     "answer": "Seymour Papert",
+     "why": "An educator; Logo is a teaching language, not one I'd think of."
+    },
+    {
+     "answer": "Herbert A. Simon",
+     "why": "An economist and AI pioneer, not a language designer in my mind."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Tim Berners-Lee",
+     "why": "Invented the web, not a programming language."
+    },
+    {
+     "answer": "Hundred Rabbits",
+     "why": "A collective, not a person."
+    },
+    {
+     "answer": "CODASYL",
+     "why": "A committee, not a person."
+    },
+    {
+     "answer": "Herbert A. Simon",
+     "why": "An economist/AI researcher, not a systems language designer."
+    },
+    {
+     "answer": "Stephen Wolfram",
+     "why": "Mathematica/Wolfram Language is symbolic computation, far from systems languages."
+    },
+    {
+     "answer": "Seymour Papert",
+     "why": "An educator; Logo is a teaching language, not a systems language."
+    },
+    {
+     "answer": "Jeremy Ashkenas",
+     "why": "CoffeeScript is a web transpiler language, not systems."
+    },
+    {
+     "answer": "Why the lucky stiff",
+     "why": "A pseudonymous Ruby author; Ruby isn't a systems language, and it's not a real name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Tim Berners-Lee",
+     "why": "Invented the web, not a programming language."
+    },
+    {
+     "answer": "Hundred Rabbits",
+     "why": "An art collective, not a person."
+    },
+    {
+     "answer": "CODASYL",
+     "why": "A committee, not an individual person."
+    },
+    {
+     "answer": "Terry A. Davis",
+     "why": "Not a historically notable language creator."
+    },
+    {
+     "answer": "Why the lucky stiff",
+     "why": "A pseudonym of an internet-era Rubyist, not a historically notable figure."
+    },
+    {
+     "answer": "Donald Knuth",
+     "why": "Better known for algorithm analysis and TeX; not mainly a language designer."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Tim Berners-Lee",
+     "why": "Known for inventing the web, not a programming language."
+    },
+    {
+     "answer": "Hundred Rabbits",
+     "why": "An art collective, not a person."
+    },
+    {
+     "answer": "CODASYL",
+     "why": "A committee, not a person."
+    },
+    {
+     "answer": "Donald Knuth",
+     "why": "Known as an algorithms author, not a language designer."
+    },
+    {
+     "answer": "Herbert A. Simon",
+     "why": "An economist and scientist, not a language designer."
+    },
+    {
+     "answer": "Seymour Papert",
+     "why": "An educator, not someone behind a popular language."
+    },
+    {
+     "answer": "Konrad Zuse",
+     "why": "A hardware pioneer, with a language (Plankalkül) nobody uses."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Consumer and developer mapping products plus libraries sit inside the scope; GIS is covered as well."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds professional GIS and GPS navigation tooling; consumer apps fall outside that sense. Would object to AllTrails, Citymapper, Moovit, Komoot, Waze, what3words, Ushahidi."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds textbook GIS packages and well-known mapping applications; indexing schemes, standards, datasets and general libraries fall outside. Would object to H3, Geohash, Open Location Code, Natural Earth, Boost Geometry, libpostal."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds end-user phone and PC map apps; libraries, databases and datasets fall outside. Would object to GDAL, PROJ, PostGIS, GEOS, H3, Geohash, Natural Earth, Boost Geometry."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Boost Geometry",
+   "objection": "A generic C++ geometry library, not a mapping app or GIS program (developer, CS student and gamer readings)."
+  },
+  {
+   "answer": "Geohash",
+   "objection": "An encoding scheme, not an application or program (developer, CS student and gamer readings)."
+  },
+  {
+   "answer": "Natural Earth",
+   "objection": "A map dataset, not software (all four readings)."
+  },
+  {
+   "answer": "H3",
+   "objection": "A spatial indexing scheme, not an app (developer, CS student and gamer readings)."
+  },
+  {
+   "answer": "Open Location Code",
+   "objection": "An addressing standard, not a program (developer and CS student readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Prompt says 'app or GIS program' but the bank includes libraries, indexing schemes, datasets and addressing standards that several common readers will reject at the reveal.",
+ "reword": "Name a mapping or GIS software product or project (app, library, server or engine)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from many wiki categories, packages and project lists across consumer, GIS and library kinds.",
+ "structure": "fine"
+}

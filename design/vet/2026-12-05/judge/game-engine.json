@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Phaser",
+   "verdict": "bank-gap",
+   "why": "Phaser is a named HTML5 game framework/engine, commonly called a game engine; it is a sensible answer, though the scope excludes libraries and frameworks, so it sits on the boundary (scope lists LÖVE, Pygame as out). Ruled out by scope while a sensible reading includes it."
+  },
+  {
+   "guess": "three.js",
+   "verdict": "fair",
+   "why": "A 3D rendering library, not a game engine; scope excludes libraries."
+  },
+  {
+   "guess": "OGRE",
+   "verdict": "fair",
+   "why": "A rendering engine/library; scope explicitly excludes Ogre, and it is a graphics component, not a full game engine."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes JS frameworks like Phaser and three.js and app tools, which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of native C/C++ engines; would object to Twine, Ren'Py, Roblox, Buildbox, GameSalad, Visual Pinball, Xconq, Thousand Parsec."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of general rendering/physics/scripting engines; would object to Twine, Visual Pinball, StepMania, Xconq, Thousand Parsec, Hugo, Roblox."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Studio engines named in credits fit the scope; only genre-runtime oddities bother them."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Twine",
+   "objection": "Web developer, systems engineer, CS student and gamer all see it as a story authoring tool, not a game engine."
+  },
+  {
+   "answer": "Xconq",
+   "objection": "Seen as a strategy game itself rather than an engine by all four readers."
+  },
+  {
+   "answer": "Visual Pinball",
+   "objection": "A pinball simulator, not a general engine, per several readers."
+  },
+  {
+   "answer": "Thousand Parsec",
+   "objection": "A genre-specific network game framework, not a rendering/physics engine."
+  },
+  {
+   "answer": "Roblox",
+   "objection": "A hosted platform rather than an engine, per systems engineer, web developer and CS student."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'game engine' as a general-purpose rendering/physics engine, but the bank also holds genre runtimes, story tools and platforms (Twine, Xconq, Visual Pinball, Roblox), and Phaser (a browser game framework) is turned away.",
+ "reword": "Name a video game engine (Unity, Godot, or a studio's in-house engine)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named engines but must be assembled from Wikipedia lists/category and ScummVM engine directories; Wikipedia's list is large but not authoritative.",
+ "structure": "fine"
+}

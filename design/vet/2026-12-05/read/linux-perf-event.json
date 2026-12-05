@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a Linux perf event",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Vaguely recalls 'perf' as a Linux profiling tool and assumes the question wants a measurable thing it counts, like CPU or cache stats, though they're unsure of exact event names.",
+   "answers": [
+    "cpu-cycles",
+    "cache-misses",
+    "instructions",
+    "context-switches",
+    "page-faults",
+    "branch-misses"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Takes it as the event names listed by `perf list`, covering hardware, software, tracepoint and PMU events, and starts with the generic hardware ones.",
+   "answers": [
+    "cycles",
+    "instructions",
+    "cache-misses",
+    "branch-misses",
+    "cpu-clock",
+    "sched:sched_switch"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Thinks of perf_events and the hardware counters from computer architecture courses (cache, branch prediction), and may widen it to software events like page faults.",
+   "answers": [
+    "cache-misses",
+    "cache-references",
+    "branch-misses",
+    "instructions",
+    "page-faults",
+    "cycles"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Isn't sure what a perf event is, guesses it means some performance-related event or stat in Linux, and falls back on generic performance terms and a couple of half-remembered names.",
+   "answers": [
+    "cpu usage",
+    "cache misses",
+    "context switch",
+    "page fault",
+    "cycles",
+    "cpu clock"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any event name in the perf tool's output, including tracepoints such as syscalls:sys_enter_read or block:block_rq_issue",
+  "Only the generic hardware events (cycles, instructions, cache-references, cache-misses, branch-instructions, branch-misses, bus-cycles, stalled-cycles-frontend)",
+  "Only the software events (cpu-clock, task-clock, page-faults, context-switches, cpu-migrations, minor-faults, major-faults, alignment-faults, emulation-faults)",
+  "Kernel tracepoint events, such as sched:sched_switch or kmem:kmalloc",
+  "Vendor-specific raw PMU events, such as Intel's or AMD's (e.g. L1-dcache-load-misses, LLC-load-misses, uops_retired.all)",
+  "Cache events in the perf_hw_cache_id family (L1-dcache-loads, dTLB-load-misses, iTLB-load-misses)",
+  "Subcommands of the perf tool (record, stat, top, report, annotate), mistaken for events",
+  "Other Linux tracing and profiling tools or mechanisms (eBPF, ftrace, strace, kprobes, uprobes, SystemTap), rather than events"
+ ]
+}

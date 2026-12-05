@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Lout",
+     "why": "Typesetting system, not a tag-based markup I'd think of."
+    },
+    {
+     "answer": "PIC",
+     "why": "A diagram-drawing language for troff, not markup."
+    },
+    {
+     "answer": "ANPA-1312",
+     "why": "A news wire text format, not a markup language I'd recognize."
+    },
+    {
+     "answer": "Common Compiler Feedback Format",
+     "why": "A compiler diagnostics format, not markup."
+    },
+    {
+     "answer": "Doxygen markup",
+     "why": "Doc-comment syntax inside code, not a markup language."
+    },
+    {
+     "answer": "Haddock",
+     "why": "A Haskell documentation tool, not a markup language."
+    },
+    {
+     "answer": "GPX",
+     "why": "A GPS data exchange format, not markup in my sense."
+    },
+    {
+     "answer": "Fountain",
+     "why": "A screenwriting plain-text syntax, not web or data markup."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Fountain",
+     "why": "A screenwriting syntax, nothing to do with config or schema formats."
+    },
+    {
+     "answer": "Gemtext",
+     "why": "A tiny Gemini-protocol text format, not a real markup language."
+    },
+    {
+     "answer": "Doxygen markup",
+     "why": "Comment annotation syntax for a doc generator, not a markup language."
+    },
+    {
+     "answer": "Haddock",
+     "why": "A Haskell doc tool, not a markup language."
+    },
+    {
+     "answer": "Common Compiler Feedback Format",
+     "why": "A diagnostics format, not tag-based markup."
+    },
+    {
+     "answer": "PIC",
+     "why": "A diagram-drawing language, not markup."
+    },
+    {
+     "answer": "Lout",
+     "why": "A document formatting system, not a markup language."
+    },
+    {
+     "answer": "ANPA-1312",
+     "why": "A news wire format, not markup."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Markdown",
+     "why": "Lightweight syntax with no SGML ancestry or tags."
+    },
+    {
+     "answer": "reStructuredText",
+     "why": "Not an SGML descendant and has no tags."
+    },
+    {
+     "answer": "Typst",
+     "why": "A modern typesetting system, not SGML-derived."
+    },
+    {
+     "answer": "Org-mode",
+     "why": "An Emacs outline syntax, not a tag-based SGML markup."
+    },
+    {
+     "answer": "PIC",
+     "why": "A drawing language, not text markup."
+    },
+    {
+     "answer": "Lout",
+     "why": "A typesetting system, not an SGML-style markup."
+    },
+    {
+     "answer": "Common Compiler Feedback Format",
+     "why": "A diagnostics format, not a text markup language."
+    },
+    {
+     "answer": "Doxygen markup",
+     "why": "Comment syntax for documentation generation, not formal markup."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "XML",
+     "why": "A data format to me, not for formatting pages or text."
+    },
+    {
+     "answer": "RSS",
+     "why": "A news feed format, not for formatting text."
+    },
+    {
+     "answer": "GPX",
+     "why": "A GPS track data file, not for formatting text."
+    },
+    {
+     "answer": "SBML",
+     "why": "A biology model data format, not text formatting."
+    },
+    {
+     "answer": "Common Compiler Feedback Format",
+     "why": "A compiler diagnostics format, not text formatting."
+    },
+    {
+     "answer": "PIC",
+     "why": "A diagram-drawing language, not text formatting."
+    },
+    {
+     "answer": "OpenDRIVE",
+     "why": "A road network description format, not for formatting text."
+    },
+    {
+     "answer": "KML",
+     "why": "A map data format, not text formatting."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

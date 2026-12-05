@@ -1,0 +1,65 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "IBM PC",
+   "verdict": "scope-out",
+   "why": "The IBM PC was heavily marketed to households in the 1980s, and the bank already holds business-leaning machines (PCjr, Tandy 1000, Osborne 1, Amstrad PC1512). Two readers typed it as a natural 1980s PC, and the scope's 'home-oriented business machines' class leaves it ambiguous."
+  },
+  {
+   "guess": "TRS-80",
+   "verdict": "bank-gap",
+   "why": "TRS-80 is the family name, and the scope accepts family names. The bank has Model I, Model III and Color Computer, so the bare family name should map to them."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Counts any famous 1980s PC, including the IBM PC and business machines the scope excludes or treats ambiguously."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits the prompt to 8-bit and 16-bit consumer micros, so 32-bit and office machines in the bank fall outside it."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Counts landmark machines such as the IBM PC and Macintosh and treats 'home' loosely."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits the prompt to machines people played games on, which excludes business, kit and trainer machines."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Altair 8800",
+   "objection": "A 1975 hobbyist kit, not a 1980s home computer, and it contradicts the Accepts line's 1980-1989 release window (web developer, systems engineer and gamer all object)."
+  },
+  {
+   "answer": "KIM-1",
+   "objection": "A 1976 single-board trainer, not a consumer home computer from the 1980s (web developer, systems engineer and gamer object)."
+  },
+  {
+   "answer": "Osborne 1",
+   "objection": "A portable business CP/M computer, not a home or game machine (web developer, systems engineer and gamer object)."
+  },
+  {
+   "answer": "Acorn Archimedes",
+   "objection": "A 32-bit ARM machine, outside the 8-bit and 16-bit reading (systems engineer)."
+  },
+  {
+   "answer": "Amstrad PC1512",
+   "objection": "A generic office IBM PC clone, not a home microcomputer or game machine (systems engineer and gamer object)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The Accepts line says first released 1980-1989 but the bank holds 1970s machines (Altair, KIM-1, Apple I, Apple II, PET), business portables and office clones sit beside home micros, and the IBM PC and bare 'TRS-80' are rejected.",
+ "reword": "Name a home computer sold in the 1980s (not a console or office PC)",
+ "sourcing": "curated",
+ "sourcing_why": "Many real, named machines exist, but they must be assembled from MAME driver lists, Wikipedia and museum catalogues, with no single authoritative registry.",
+ "structure": "fine"
+}

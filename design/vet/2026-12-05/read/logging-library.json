@@ -1,0 +1,66 @@
+{
+ "prompt": "Name a logging library",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asks for a software library used in code to write log messages, probably in whatever language they work in (Java, JS, Python), so they think of popular app logging frameworks.",
+   "answers": [
+    "log4j",
+    "winston",
+    "logback",
+    "serilog",
+    "pino",
+    "slf4j"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for a library that records log output from programs, likely C/C++ or system-level, so they think of C/C++ loggers and syslog-style tools alongside the famous Java one.",
+   "answers": [
+    "spdlog",
+    "log4j",
+    "syslog",
+    "glog",
+    "log4cxx",
+    "zlog"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for a well-known software logging framework taught in courses, mostly Java or Python standard tooling, so they answer with the canonical names.",
+   "answers": [
+    "log4j",
+    "logging",
+    "java.util.logging",
+    "slf4j",
+    "logback",
+    "log4net"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asks for the name of some logging software or library they have heard about, with the Log4j vulnerability (Minecraft) being the one they surely know; they widen it to any log tool.",
+   "answers": [
+    "log4j",
+    "syslog",
+    "logstash",
+    "splunk",
+    "winston",
+    "python logging"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Logging as in telemetry, monitoring or log management tools/platforms (Splunk, Logstash, Fluentd, Graylog, Datadog) rather than in-code libraries",
+  "Logging as in OS or system logging daemons/services (syslog, journald, rsyslog, syslog-ng, Windows Event Log)",
+  "Logging as in a language's built-in standard logging module (Python logging, java.util.logging, Go log/slog)",
+  "Logging facade or API versus implementation (SLF4J, Commons Logging vs Logback, Log4j)",
+  "Logging as in forestry/timber (a lumber-industry library, unlikely in a computing game)",
+  "Logging as in mathematical logarithm libraries (log functions in math libraries)",
+  "Logging as in data/event logging such as write-ahead logs, journaling or database transaction logs",
+  "Logging as in a language-specific library only (Java, .NET, JavaScript, Python, Rust, Go), with the player assuming their own language",
+  "Logging as in structured, tracing or observability libraries (OpenTelemetry, tracing in Rust, zap, zerolog)",
+  "Logging as in crash and error reporting (Sentry, Crashlytics, Bugsnag)"
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "UEFI",
+     "why": "UEFI is the firmware replacing BIOS, so it doesn't sound like a table in ACPI."
+    },
+    {
+     "answer": "HPET",
+     "why": "It reads as a hardware timer, not a table."
+    },
+    {
+     "answer": "TPM2",
+     "why": "It reads as a security chip or module, not an ACPI table."
+    },
+    {
+     "answer": "BOOT",
+     "why": "It looks like a generic word, not a table name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "RSDP",
+     "why": "It's the root pointer that you use to find the tables. It has an 8-character signature and isn't a table found via RSDP/XSDT."
+    },
+    {
+     "answer": "FACS",
+     "why": "It has no standard description header and has no standard table signature. It's only reached through a pointer in the FADT."
+    },
+    {
+     "answer": "MAT",
+     "why": "It has a 3-letter name, not a 4-letter signature. It's the _MAT method or structure, not a table."
+    },
+    {
+     "answer": "PBT",
+     "why": "It has a 3-letter name, not a 4-letter signature, and I don't know it as a firmware description table."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "MSDM",
+     "why": "It's a Microsoft licensing table, not one of the core ACPI tables in the textbooks."
+    },
+    {
+     "answer": "SLIC",
+     "why": "It's a Microsoft OEM licensing table, not a core ACPI table."
+    },
+    {
+     "answer": "WPBT",
+     "why": "It's a Microsoft platform binary table, not a core ACPI table."
+    },
+    {
+     "answer": "UEFI",
+     "why": "It's a UEFI-defined table, not a core ACPI one."
+    },
+    {
+     "answer": "RSDP",
+     "why": "It's a pointer structure, not a system description table."
+    },
+    {
+     "answer": "VFCT",
+     "why": "It's a vendor-specific AMD table."
+    },
+    {
+     "answer": "HPET",
+     "why": "I know it as a timer spec, not an ACPI table from the textbooks."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "MAT",
+     "why": "It's not a table I've seen in boot logs or in OpenCore patching."
+    },
+    {
+     "answer": "PBT",
+     "why": "It's not a table I've seen in boot logs or in OpenCore patching."
+    },
+    {
+     "answer": "UEFI",
+     "why": "It's the firmware, not a table I'd patch or inject."
+    },
+    {
+     "answer": "BOOT",
+     "why": "It's a generic word, not a table I've seen listed."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

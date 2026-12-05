@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a refactoring",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a named code refactoring technique from Fowler's catalog, such as extracting a method or renaming a variable.",
+   "answers": [
+    "extract method",
+    "rename variable",
+    "extract function",
+    "inline variable",
+    "extract class",
+    "move method"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a code refactoring operation, probably a low-level or structural cleanup like pulling out repeated code, though they might also think of a hardware or firmware restructuring.",
+   "answers": [
+    "extract function",
+    "inline function",
+    "rename",
+    "remove dead code",
+    "split function",
+    "move function"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a formal refactoring from Fowler's Refactoring catalog, using the textbook names.",
+   "answers": [
+    "extract method",
+    "replace conditional with polymorphism",
+    "pull up method",
+    "move method",
+    "introduce parameter object",
+    "replace magic number with constant"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a way of cleaning up or restructuring code without changing what it does; they are vague on specifics and might also wonder if it means a game or hardware overhaul.",
+   "answers": [
+    "rename variable",
+    "extract method",
+    "remove duplicate code",
+    "split function",
+    "rewrite",
+    "clean up code"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a refactoring tool or IDE feature, such as ReSharper, IntelliJ rename, or Rope",
+  "Name a code smell that calls for refactoring, such as long method or god class",
+  "Name a database or schema refactoring, such as split table or rename column",
+  "Name an architecture-level refactoring, such as monolith to microservices or strangler fig",
+  "Name a famous refactoring or rewrite project, such as the Netscape rewrite or the Linux BKL removal",
+  "Name a refactoring in a non-code field, such as restructuring a document or a game's mechanics"
+ ]
+}

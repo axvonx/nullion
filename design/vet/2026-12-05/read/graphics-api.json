@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a graphics API",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a low-level or library API for rendering graphics, most likely 3D/GPU APIs but also web ones like canvas, so WebGL and Canvas come to mind alongside OpenGL.",
+   "answers": [
+    "OpenGL",
+    "WebGL",
+    "Vulkan",
+    "DirectX",
+    "Canvas",
+    "Metal"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a GPU or display programming interface that talks to graphics hardware, including embedded and compute-adjacent ones, not just desktop gaming APIs.",
+   "answers": [
+    "Vulkan",
+    "OpenGL",
+    "DirectX",
+    "OpenGL ES",
+    "Metal",
+    "OpenCL"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a standard rendering API as taught in a computer graphics course, so OpenGL first, then the other major ones.",
+   "answers": [
+    "OpenGL",
+    "DirectX",
+    "Vulkan",
+    "WebGL",
+    "Metal",
+    "Direct3D"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name the graphics API options seen in game settings menus and GPU spec sheets, which are the ones that games run on.",
+   "answers": [
+    "DirectX",
+    "Vulkan",
+    "OpenGL",
+    "Metal",
+    "DirectX 12",
+    "Mantle"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrowed to 3D/GPU rendering APIs only, excluding 2D drawing libraries",
+  "Widened to include 2D graphics libraries and toolkits such as Cairo, Skia, GDI, Qt, SDL, Canvas, SVG",
+  "Widened to include GPU compute APIs such as CUDA, OpenCL, ROCm, SYCL",
+  "Widened to include higher-level engines and frameworks such as Unity, Unreal, Three.js, Godot, bgfx",
+  "Widened to include vendor-specific or legacy APIs such as Glide, Mantle, GDI, QuickDraw, PHIGS, RenderMan",
+  "Includes Direct3D or specific versions (DirectX 12, OpenGL ES) as separate answers",
+  "Includes web-specific graphics APIs such as WebGPU, WebGL, Canvas API, SVG",
+  "Interprets API as a web service API that returns or generates graphics, such as charting or image APIs"
+ ]
+}

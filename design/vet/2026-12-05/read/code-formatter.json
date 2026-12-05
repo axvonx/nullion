@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a code formatter",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it means an automatic source-code formatting tool, mostly for JavaScript/TypeScript and other languages they use day to day, so they list linters/formatters from the web ecosystem first.",
+   "answers": [
+    "prettier",
+    "black",
+    "eslint",
+    "gofmt",
+    "rustfmt",
+    "biome"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They think it means a tool that reformats C/C++ (or similar) source to a style guide, and they would widen to language-specific formatters like gofmt and rustfmt.",
+   "answers": [
+    "clang-format",
+    "astyle",
+    "indent",
+    "rustfmt",
+    "gofmt",
+    "uncrustify"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They read it as a pretty-printer or source beautifier, so they recall classic Unix tools and the most famous modern ones, and might also think of IDE formatters.",
+   "answers": [
+    "indent",
+    "prettier",
+    "black",
+    "clang-format",
+    "gofmt",
+    "autopep8"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They are unsure but guess it is a tool that tidies code, possibly one built into an editor, and may confuse it with disk formatting or text editors, so they type the few names they have heard.",
+   "answers": [
+    "prettier",
+    "black",
+    "vscode",
+    "notepad++",
+    "eslint",
+    "pycharm"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Disk/drive formatter (format, mkfs, diskpart), reading 'formatter' as a storage formatting utility",
+  "Text or document formatter (LaTeX, troff, Markdown formatters, Pandoc, Word)",
+  "Log or output formatter (printf-style, logging formatters, string format functions)",
+  "Data format tools such as JSON/XML/YAML formatters (jq, xmllint, yamlfmt)",
+  "Linter or static analysis tool in general (ESLint, Pylint) treated as a formatter",
+  "IDE or editor with a built-in format feature (VS Code, IntelliJ) rather than a standalone tool",
+  "A language-specific formatter only (e.g. Python: black, yapf, autopep8, isort)",
+  "Code formatter as a concept or style (K&R, Allman, PEP 8) rather than a tool name"
+ ]
+}

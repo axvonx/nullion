@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "backpropagation",
+   "verdict": "fair",
+   "why": "Backpropagation computes gradients; it is not an optimizer that updates parameters, so it is outside every sensible reading."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Limits it to optimizers picked in TensorFlow or PyTorch configs. Would object to Newton's method, Gauss-Newton, Levenberg-Marquardt, Frank-Wolfe, Landweber iteration, mirror descent, coordinate descent and Barzilai–Borwein method as not ML training optimizers."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Includes classic numerical methods such as gradient descent, conjugate gradient and quasi-Newton (L-BFGS), and the scope excludes quasi-Newton."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "wider",
+   "note": "Accepts classic numerical optimization alongside ML optimizers, including Newton-type methods the scope excludes."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits it to AI-training optimizers from the news. Would object to Newton's method, Gauss-Newton, Levenberg-Marquardt, conjugate gradient, Frank-Wolfe, Landweber iteration, Barzilai–Borwein method and coordinate descent as math, not AI."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Newton's method",
+   "objection": "Web developer and gamer: classic numerical math, not an ML training optimizer. The scope also lists Newton methods as out, so the bank contradicts it."
+  },
+  {
+   "answer": "Levenberg-Marquardt",
+   "objection": "Web developer and gamer: a curve-fitting algorithm, not a neural-network training optimizer."
+  },
+  {
+   "answer": "Frank-Wolfe",
+   "objection": "Web developer, gamer and systems engineer: a projection-free constrained method, not an ML optimizer and a stretch for 'gradient-based'."
+  },
+  {
+   "answer": "Landweber iteration",
+   "objection": "Web developer, gamer and CS student: an inverse-problems technique, not an ML optimizer."
+  },
+  {
+   "answer": "coordinate descent",
+   "objection": "Web developer, gamer and systems engineer: generic math optimization that does not feel like a gradient method."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split between ML-framework optimizers and general numerical optimization, and the bank mixes both, including Newton and quasi-Newton methods the scope excludes, so many classic-math answers bother ML-minded players.",
+ "reword": "Name an optimizer used to train neural networks (e.g. Adam)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named algorithms, but they must be assembled from library code and many papers, and no single registry defines them.",
+ "structure": "fine"
+}

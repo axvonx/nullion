@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a display technology",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They read it as a screen/panel type, like what is on a phone or monitor, and would list common panel names; they might also think of rendering tech like CSS but would stay with hardware.",
+   "answers": [
+    "LCD",
+    "OLED",
+    "LED",
+    "IPS",
+    "AMOLED",
+    "CRT"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as a physical display device or panel technology, widening to embedded-friendly types like e-paper and segment displays, and to interfaces they work with.",
+   "answers": [
+    "LCD",
+    "OLED",
+    "TFT",
+    "e-ink",
+    "7-segment",
+    "CRT"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They read it as the classic textbook categories of output display devices, leaning on historical and fundamental technologies rather than brand names.",
+   "answers": [
+    "CRT",
+    "LCD",
+    "LED",
+    "plasma",
+    "OLED",
+    "e-paper"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They read it as monitor/TV panel types they shop for, and would also name marketing terms like QLED or Mini LED.",
+   "answers": [
+    "OLED",
+    "IPS",
+    "QLED",
+    "LCD",
+    "VA",
+    "Mini LED"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Display as in the full device (monitor, TV, projector, smartwatch screen) rather than the underlying panel technology",
+  "Display interfaces or connection standards (HDMI, DisplayPort, VGA, DVI)",
+  "Display features or performance tech (HDR, G-Sync, FreeSync, VRR, OLED burn-in protection)",
+  "Software display and rendering technologies (X11, Wayland, OpenGL, framebuffer, GUI toolkits)",
+  "Backlight or LED sub-technologies (edge-lit, local dimming, FALD, quantum dot)",
+  "Resolution and format labels (1080p, 4K, 8K, Retina)",
+  "Non-screen display types (projector, holographic, VR headset, HUD, e-ink, Nixie tube, VFD, 7-segment)",
+  "Historical display technologies (CRT, vector display, Nixie, plasma, DLP)",
+  "Panel type families narrowly (TN, VA, IPS) as LCD sub-technologies"
+ ]
+}

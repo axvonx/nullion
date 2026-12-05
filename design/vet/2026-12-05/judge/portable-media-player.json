@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "PSP",
+   "verdict": "scope-out",
+   "why": "A gamer reasonably reads 'portable media player' as including handhelds that play music/video; the scope excludes game consoles, so the player may feel cheated, though the Accepts line states the exclusion."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Includes phone-era media apps, which the scope excludes, though all their typed hardware answers scored."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of dedicated hardware devices and brands/models, excluding firmware and general-purpose devices; would object to Rockbox, iPodLinux, Zune software, Portable Media Center, MP3 player, Samsung Galaxy Player, iPod Touch."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits to the classic MP3-player era; would object to Rockbox, iPodLinux, Zune software, Samsung Galaxy Player, PonoPlayer, Yoto, HiBy, Astell&Kern."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes gaming handhelds like the PSP, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Rockbox",
+   "objection": "Firmware software, not a device (hardware engineer, CS student, web developer)."
+  },
+  {
+   "answer": "iPodLinux",
+   "objection": "A hobbyist OS port, not a player product (all three non-gamer readers)."
+  },
+  {
+   "answer": "Zune software",
+   "objection": "Desktop sync software, not a portable player (all four readers)."
+  },
+  {
+   "answer": "Portable Media Center",
+   "objection": "A Microsoft platform/spec, not a specific device (hardware engineer, web developer, gamer)."
+  },
+  {
+   "answer": "Samsung Galaxy Player",
+   "objection": "Essentially an Android phone without cellular, not a dedicated player (hardware engineer, web developer, CS student)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The prompt says 'player' while the bank includes firmware, desktop software, and platform specs, and a game-handheld guess like PSP is rejected.",
+ "reword": "Name a portable media player (pocket music/video device line or its firmware, not a phone or game console)",
+ "sourcing": "curated",
+ "sourcing_why": "Product lines are real and nameable but must be assembled from many wiki categories and brand histories, with no single authoritative registry.",
+ "structure": "fine"
+}

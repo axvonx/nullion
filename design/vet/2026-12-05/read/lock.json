@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a type of lock",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asks for a concurrency/synchronization lock in code, so they think of mutex, read-write lock and similar primitives, though they might also consider database locks.",
+   "answers": [
+    "mutex",
+    "read-write lock",
+    "spinlock",
+    "semaphore",
+    "deadlock",
+    "row lock"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asks for a low-level synchronization or locking primitive, such as spinlocks, atomics and kernel locks, and might also think of file locks or hardware lock bits.",
+   "answers": [
+    "spinlock",
+    "mutex",
+    "seqlock",
+    "rwlock",
+    "futex",
+    "flock"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asks for a concurrency control lock from OS or database textbooks, so they list synchronization primitives and database locking modes, and may stretch to two-phase locking.",
+   "answers": [
+    "mutex",
+    "semaphore",
+    "spinlock",
+    "read-write lock",
+    "shared lock",
+    "exclusive lock"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Unsure whether this means a physical lock, a device security lock or a software lock, so they widen it to anything called a lock, such as a screen lock or a Kensington lock.",
+   "answers": [
+    "Kensington lock",
+    "padlock",
+    "screen lock",
+    "mutex",
+    "caps lock",
+    "bitlocker"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A physical lock (padlock, deadbolt, combination lock) used to secure hardware or devices",
+  "A keyboard toggle key lock (Caps Lock, Num Lock, Scroll Lock)",
+  "A device or screen lock (PIN, pattern lock, Face ID lock, SIM lock, bootloader lock)",
+  "A database lock (row lock, table lock, shared lock, exclusive lock, advisory lock)",
+  "A file lock (flock, lockfile, mandatory lock)",
+  "A lock in version control or package management (lockfile, Git LFS file lock, package-lock.json)",
+  "A lock-free or concurrency algorithm term (CAS, optimistic lock, ticket lock, MCS lock)",
+  "Encryption or security lock (BitLocker, FileVault, ransomware lock)",
+  "Any thing named lock in the game or entertainment sense, such as lockpicking in video games"
+ ]
+}

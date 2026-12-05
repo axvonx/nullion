@@ -1,0 +1,60 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "pathfinding",
+   "verdict": "fair",
+   "why": "A problem or category name, not a named algorithm; the scope excludes problems without a named algorithm."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Holds traversal/shortest-path sense; would object to d-separation, Dulmage–Mendelsohn decomposition, Weisfeiler-Lehman algorithm, colour refinement algorithm, TrustRank, HITS algorithm, Cuthill-McKee algorithm as outside classic traversal/pathfinding."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds routing/dependency/network sense; would object to d-separation, Weisfeiler-Lehman algorithm, TrustRank, HITS algorithm, Girvan-Newman algorithm, clique percolation method as outside that sense."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the textbook chapter sense (traversal, shortest paths, MST, flows); would object to d-separation, TrustRank, HITS algorithm, Dulmage–Mendelsohn decomposition as non-textbook."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds a path/connection-finding sense; would object to PageRank, HITS algorithm, TrustRank, Louvain method, Leiden algorithm, Weisfeiler-Lehman algorithm, d-separation, Coffman–Graham algorithm as not pathfinding."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "d-separation",
+   "objection": "A Bayesian-network criterion/concept rather than a named algorithm; multiple readers (developer, systems, student, gamer) object."
+  },
+  {
+   "answer": "TrustRank",
+   "objection": "Web spam-ranking method that readers of the traversal, routing, textbook and pathfinding senses do not count as a graph algorithm."
+  },
+  {
+   "answer": "HITS algorithm",
+   "objection": "Link-analysis web ranking; all four readers say it is not traversal, routing, textbook graph theory or pathfinding."
+  },
+  {
+   "answer": "Weisfeiler-Lehman algorithm",
+   "objection": "Graph isomorphism/ML territory, outside the classic traversal and shortest-path sense."
+  },
+  {
+   "answer": "PageRank",
+   "objection": "A gamer reads graph algorithms as pathfinding and sees Google search ranking as not belonging, though it sits in the off-by-one tier."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Many players read 'graph algorithm' as traversal/pathfinding, so ranking, community detection, isomorphism and Bayesian-network entries in the bank strike several reader types as not belonging, and the gamer is strongly bothered.",
+ "reword": "Name a graph algorithm (on nodes and edges: paths, trees, flows, ranking, clustering)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named but were assembled from a wiki category plus the NetworkX algorithms directory; no single registry defines them.",
+ "structure": "fine"
+}

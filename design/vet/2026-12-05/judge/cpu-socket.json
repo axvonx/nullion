@@ -1,0 +1,54 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Holds to well-known Intel/AMD desktop sockets, but the scope also includes server, workstation and historical sockets."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Takes the prompt as any socket across vendors and eras, which fits the scope. The BGA bank entries (FT1, FT3, FP2, FP3) contradict the scope's own exclusion of soldered packages."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Limits it to classic textbook sockets, so they would object to modern server and workstation sockets, mobile variants and Itanium package codes: LGA 7529, LGA 4710, sWRX8, sTR5, Socket rPGA988B, PAC611."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Limits it to consumer or buyable sockets, so server and Itanium entries fall outside their reading: LGA 4189, LGA 4710, LGA 7529, LGA 3647, SP3, SP5, G34, PAC611."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "FT3",
+   "objection": "Soldered BGA embedded package with no socket (engineer, CS student and web developer readings). The scope also excludes soldered BGA packages, so the bank contradicts it."
+  },
+  {
+   "answer": "FP3",
+   "objection": "Soldered mobile BGA package, not a socket (engineer, CS student and web developer readings). The scope excludes soldered BGA packages."
+  },
+  {
+   "answer": "LGA 4710",
+   "objection": "Server-only Xeon socket, not a consumer or desktop socket (gamer, web developer and CS student readings)."
+  },
+  {
+   "answer": "SP5",
+   "objection": "EPYC server socket, not a desktop or consumer one (gamer and web developer readings)."
+  },
+  {
+   "answer": "PAC611",
+   "objection": "Itanium server interface that none of the four readers recognise as a motherboard CPU socket (gamer, web developer and CS student readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Readers take 'CPU socket' to mean consumer desktop or classic sockets, while the bank also holds server, workstation and Itanium sockets and soldered BGA packages that the scope itself rules out.",
+ "reword": "Name a CPU socket (any era, desktop or server, e.g. LGA 1700, AM4, SP3)",
+ "sourcing": "curated",
+ "sourcing_why": "Socket names are real and well documented, but there is no single authoritative registry; they must be assembled from Wikipedia lists, vendor datasheets and source trees.",
+ "structure": "fine"
+}

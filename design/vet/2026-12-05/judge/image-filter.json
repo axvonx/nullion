@@ -1,0 +1,100 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "blur",
+   "verdict": "scope-out",
+   "why": "A generic word with no named algorithm. A web or app player reads 'image filter' as including it, and the bank has Gaussian blur, box blur and motion blur."
+  },
+  {
+   "guess": "grayscale",
+   "verdict": "scope-out",
+   "why": "The Out list rules out generic grayscale, but the sub-kinds and the off-by-one examples list 'grayscale luminance', so the spec contradicts itself. Players will feel cheated either way."
+  },
+  {
+   "guess": "brightness",
+   "verdict": "scope-out",
+   "why": "A generic adjustment, excluded by name. It is a very common CSS filter() function, so the web reading includes it."
+  },
+  {
+   "guess": "contrast",
+   "verdict": "scope-out",
+   "why": "A generic adjustment, excluded by name, and also a standard CSS filter function."
+  },
+  {
+   "guess": "invert",
+   "verdict": "scope-out",
+   "why": "A generic effect, excluded by name, and also a standard CSS filter function."
+  },
+  {
+   "guess": "bayer filter",
+   "verdict": "fair",
+   "why": "This is a sensor colour filter array, not a pixel-transforming operation. The in-scope answer is Bayer ordered dithering, and 'Bayer demosaicing' is a different thing."
+  },
+  {
+   "guess": "black and white",
+   "verdict": "scope-out",
+   "why": "A generic everyday term for grayscale with no named algorithm behind it. The gamer reading includes it."
+  },
+  {
+   "guess": "sharpen",
+   "verdict": "scope-out",
+   "why": "The Out list rules out generic sharpen, though the sub-kinds list it as a convolution kernel. The reading is sensible and the bank has unsharp mask but not the plain word."
+  },
+  {
+   "guess": "instagram",
+   "verdict": "scope-out",
+   "why": "A social-app brand, not a filter. The gamer reading includes Instagram-style presets, but the scope excludes them."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Holds a picture-effect sense (CSS, Canvas, Photoshop), so generic effects like blur and grayscale are expected. Would object to Butterworth filter, Gabor filter, Savitzky-Golay filter, Wiener filter, DexiNed, BlurPool, Richardson-Lucy deconvolution and gray world as not picture effects."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Holds a signal-processing and vision-pipeline sense. Would object to sepia, vignette, CRT scanlines, Chromatic aberration, oil paint, feColorMatrix and BlurPool as not signal filtering."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds a classic-textbook sense that fits most of the bank, and their guesses all scored. Would object to sepia, vignette, CRT scanlines, Chromatic aberration, oil paint, feColorMatrix, BlurPool and DexiNed as not classic named filters."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Holds a consumer photo and video effect sense. Would object to Butterworth filter, Savitzky-Golay filter, Wiener filter, Gabor filter, Sobel operator, Laplacian operator, Richardson-Lucy deconvolution and DexiNed as maths or DSP, not effects."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "BlurPool",
+   "objection": "Systems, student and web readers all say it is a neural-network pooling layer, not an image filter."
+  },
+  {
+   "answer": "DexiNed",
+   "objection": "Student, gamer and web readers say it is a deep-learning edge-detection model, not a classic filter or a photo effect."
+  },
+  {
+   "answer": "Savitzky-Golay filter",
+   "objection": "Web, systems and gamer readers say it is 1D signal smoothing, not an image filter."
+  },
+  {
+   "answer": "CRT scanlines",
+   "objection": "Systems and student readers say it is a display or game stylisation, not filtering of image data."
+  },
+  {
+   "answer": "Chromatic aberration",
+   "objection": "Systems and student readers say it is a lens artifact or game post-process effect, not a filter."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The scope spans DSP textbook algorithms and consumer photo effects but excludes generic words like blur, grayscale and brightness, so players holding either narrower reading are turned away or surprised at the reveal.",
+ "reword": "Name a named image-processing algorithm (like an edge detector, resampler or dither)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named algorithms, but they are scattered across textbooks, OpenCV, kornia and editor toolkits with no single registry.",
+ "structure": "fine"
+}

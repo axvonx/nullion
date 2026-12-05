@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "LEACH",
+     "why": "A sensor-network clustering protocol, not something I'd think of as routing."
+    },
+    {
+     "answer": "directed diffusion",
+     "why": "A sensor-network data dissemination paradigm, not a routing protocol I know."
+    },
+    {
+     "answer": "Collection Tree Protocol",
+     "why": "Wireless sensor data collection, far from the routing I know."
+    },
+    {
+     "answer": "DCN Hello",
+     "why": "A obscure timing/hello protocol, doesn't sound like routing."
+    },
+    {
+     "answer": "RTMP",
+     "why": "That's Adobe's streaming protocol, not routing."
+    },
+    {
+     "answer": "Etch",
+     "why": "Doesn't sound like a routing protocol at all."
+    },
+    {
+     "answer": "DREAM",
+     "why": "Sounds like a random name, not a routing protocol."
+    },
+    {
+     "answer": "ExOR",
+     "why": "An opportunistic wireless research scheme, not a routing protocol I know."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "RTMP",
+     "why": "Streaming media protocol, not routing; the name RTMP in AppleTalk is a routing table maintenance protocol, but most think of Adobe's streaming."
+    },
+    {
+     "answer": "DCN Hello",
+     "why": "A time-sync/hello mechanism, not a routing protocol."
+    },
+    {
+     "answer": "Narada",
+     "why": "An application-layer overlay multicast, not network-layer routing."
+    },
+    {
+     "answer": "Etch",
+     "why": "Not recognisable as a routing protocol."
+    },
+    {
+     "answer": "directed diffusion",
+     "why": "A data-centric dissemination paradigm rather than a routing protocol."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "RTMP",
+     "why": "I know it as a streaming protocol, not a routing protocol."
+    },
+    {
+     "answer": "DCN Hello",
+     "why": "Not a routing protocol in any textbook I know."
+    },
+    {
+     "answer": "Narada",
+     "why": "Overlay multicast, application layer, not a textbook routing protocol."
+    },
+    {
+     "answer": "Etch",
+     "why": "Never in a textbook; doesn't seem to be routing."
+    },
+    {
+     "answer": "LEACH",
+     "why": "A clustering/energy protocol for sensors, not distance-vector or link-state routing."
+    },
+    {
+     "answer": "directed diffusion",
+     "why": "A sensor-network paradigm, not a textbook routing protocol."
+    },
+    {
+     "answer": "DREAM",
+     "why": "Obscure location-based ad hoc protocol; not textbook."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "RIP",
+     "why": "Fine as a routing protocol, but I'd think of it as a death acronym; surprising it counts."
+    },
+    {
+     "answer": "Etch",
+     "why": "Sounds like nothing I know networking-wise."
+    },
+    {
+     "answer": "Narada",
+     "why": "Sounds like a name, not a networking protocol."
+    },
+    {
+     "answer": "DREAM",
+     "why": "Doesn't sound like a networking protocol."
+    },
+    {
+     "answer": "LEACH",
+     "why": "Sounds like a word, not a protocol."
+    },
+    {
+     "answer": "directed diffusion",
+     "why": "Sounds like a physics term, not a router protocol."
+    },
+    {
+     "answer": "CBT",
+     "why": "Sounds like therapy, not a protocol."
+    },
+    {
+     "answer": "RTMP",
+     "why": "I know it from streaming, and don't see why it counts as routing."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

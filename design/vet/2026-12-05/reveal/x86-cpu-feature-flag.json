@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "constant_tsc",
+     "why": "Sounds like a Linux internals string, not an instruction-set extension like SSE or AVX."
+    },
+    {
+     "answer": "invariant TSC",
+     "why": "A timestamp counter property, not an instruction set extension."
+    },
+    {
+     "answer": "hypervisor",
+     "why": "A virtualization indicator, not an extension name like SSE or AVX."
+    },
+    {
+     "answer": "1 GB pages",
+     "why": "A memory paging capability, not an instruction set extension."
+    },
+    {
+     "answer": "RDCL_NO",
+     "why": "A vulnerability-status bit, not an instruction set extension."
+    },
+    {
+     "answer": "TSC-deadline timer",
+     "why": "A timer feature, not an instruction set extension."
+    },
+    {
+     "answer": "Hyper-threading",
+     "why": "A marketing technology, not an instruction set extension."
+    },
+    {
+     "answer": "NX bit",
+     "why": "A page-table security bit, not an instruction set extension."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Hyper-threading",
+     "why": "A marketing name; the flag is ht, not a literal flag string."
+    },
+    {
+     "answer": "Extended MMX",
+     "why": "A descriptive name rather than a lowercase flag string like mmxext."
+    },
+    {
+     "answer": "1 GB pages",
+     "why": "The flag is pdpe1gb; this is a descriptive phrase."
+    },
+    {
+     "answer": "SHA extensions",
+     "why": "A descriptive phrase; the flags are sha_ni or sha512."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "constant_tsc",
+     "why": "A Linux-synthesized flag, not a textbook ISA extension or CPUID bit."
+    },
+    {
+     "answer": "RDCL_NO",
+     "why": "A mitigation capability bit from an MSR, not a classic feature."
+    },
+    {
+     "answer": "SSBD",
+     "why": "A speculative-store-bypass mitigation control, not a classic ISA extension."
+    },
+    {
+     "answer": "IBRS",
+     "why": "A mitigation control interface, not a classic ISA extension."
+    },
+    {
+     "answer": "IBPB",
+     "why": "A branch-predictor barrier mitigation control, not a classic extension."
+    },
+    {
+     "answer": "STIBP",
+     "why": "A mitigation control, not a classic extension."
+    },
+    {
+     "answer": "Hyper-threading",
+     "why": "A marketing term for SMT, not a CPUID flag taught as an ISA extension."
+    },
+    {
+     "answer": "invariant TSC",
+     "why": "A Linux or CPUID property of the timestamp counter, not a classic extension."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "constant_tsc",
+     "why": "A raw Linux flag string that never appears in CPU-Z or spec sheets."
+    },
+    {
+     "answer": "RDCL_NO",
+     "why": "An obscure bit for vulnerability status, not a feature on spec sheets."
+    },
+    {
+     "answer": "cx16",
+     "why": "A cryptic flag string, not a spec sheet feature."
+    },
+    {
+     "answer": "sse4a",
+     "why": "A lowercase flag string rather than a spec sheet name."
+    },
+    {
+     "answer": "avx512_bf16",
+     "why": "A literal flag string with underscores, not a spec sheet name."
+    },
+    {
+     "answer": "WRMSRNS",
+     "why": "An obscure instruction, not a CPU-Z feature."
+    },
+    {
+     "answer": "SSBD",
+     "why": "A mitigation control, not a feature a gamer would see."
+    },
+    {
+     "answer": "STIBP",
+     "why": "A mitigation control, not a feature a gamer would see."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

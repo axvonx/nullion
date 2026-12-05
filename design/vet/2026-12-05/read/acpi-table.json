@@ -1,0 +1,62 @@
+{
+ "prompt": "Name an ACPI table",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Probably vaguely recognizes ACPI as a power/hardware thing from BIOS or laptop settings and is asked to name one of its tables, but is unsure; might guess at generic names or widen to any firmware/system table.",
+   "answers": [
+    "DSDT",
+    "FADT",
+    "SSDT",
+    "MADT",
+    "RSDT",
+    "XSDT"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asked to name a firmware-provided ACPI description table (the ones the OS finds via RSDP/XSDT), by its 4-letter signature.",
+   "answers": [
+    "DSDT",
+    "FADT",
+    "MADT",
+    "SSDT",
+    "XSDT",
+    "MCFG"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asked for an ACPI table, recalling from OS textbooks the main ones like the root and system description tables; narrows to the few they learned.",
+   "answers": [
+    "DSDT",
+    "FADT",
+    "RSDT",
+    "XSDT",
+    "SSDT",
+    "MADT"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Has seen ACPI tables in the context of Hackintosh/OpenCore patching or Linux boot logs and thinks of the SSDT/DSDT files they edit or inject.",
+   "answers": [
+    "DSDT",
+    "SSDT",
+    "FADT",
+    "MADT",
+    "HPET",
+    "SSDT-EC"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name an ACPI table by its full descriptive name (e.g. Differentiated System Description Table) rather than its 4-letter signature",
+  "Name an ACPI-defined data structure/object such as the RSDP, FACS or _PRT (treating non-table structures as tables)",
+  "Name an ACPI power state or sleep state (S3, C-state) mistaking 'table' loosely",
+  "Name any firmware table (SMBIOS, UEFI system table, device tree) in the broader BIOS/firmware field",
+  "Name a Linux sysfs/debug ACPI path such as /sys/firmware/acpi/tables entries",
+  "Name an ACPI table in the sense of an ACPI Machine Language (AML) namespace object or ASL definition block"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a static site generator",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They take it as asking for a tool that builds static HTML sites from templates and markdown, such as Jekyll or Hugo, and they would think first of the popular JavaScript and Go ones.",
+   "answers": [
+    "Jekyll",
+    "Hugo",
+    "Gatsby",
+    "Next.js",
+    "Eleventy",
+    "Astro"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They take it as asking for a tool that turns markdown or text into static web pages, probably a simple or minimal one, and they would reach for the ones they've seen used for docs or personal blogs.",
+   "answers": [
+    "Hugo",
+    "Jekyll",
+    "Sphinx",
+    "MkDocs",
+    "Pelican",
+    "Zola"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They take it as asking for a program that generates a website's static HTML files ahead of time instead of serving dynamic pages, and they would name the best-known blog generators they have met in course projects or GitHub Pages.",
+   "answers": [
+    "Jekyll",
+    "Hugo",
+    "Gatsby",
+    "Hexo",
+    "Next.js",
+    "Pelican"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They take it as asking for a tool for making a simple website or blog without a server or database, and they would name the ones they've seen in GitHub Pages, personal site or self-hosting guides.",
+   "answers": [
+    "Jekyll",
+    "Hugo",
+    "Hexo",
+    "Gatsby",
+    "Docusaurus",
+    "Astro"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A generator for documentation sites specifically (Sphinx, MkDocs, Docusaurus, Doxygen)",
+  "A web framework that supports static export or static site generation (Next.js, Nuxt, SvelteKit, Astro)",
+  "A site builder in a particular language (Pelican in Python, Hugo in Go, Zola in Rust, Jekyll in Ruby)",
+  "A hosted no-code website builder that publishes static pages (Wix, Squarespace, Netlify CMS)",
+  "A tool that generates static documentation from source code comments (Doxygen, Javadoc, rustdoc)"
+ ]
+}

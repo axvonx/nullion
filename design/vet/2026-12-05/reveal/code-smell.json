@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "developers not writing tests",
+     "why": "That's a process or team problem, not a smell in the code."
+    },
+    {
+     "answer": "frequent debugging",
+     "why": "It's a symptom of a process problem, not a code smell."
+    },
+    {
+     "answer": "manual intervention",
+     "why": "It describes a deployment or process issue, not something in the code."
+    },
+    {
+     "answer": "database-as-IPC",
+     "why": "It's an architecture anti-pattern, not a code smell."
+    },
+    {
+     "answer": "reinvent the wheel",
+     "why": "It's a general engineering saying, not a named smell."
+    },
+    {
+     "answer": "stovepipe system",
+     "why": "It's a system-level architecture anti-pattern, not a code smell."
+    },
+    {
+     "answer": "continuous obsolescence",
+     "why": "It's an ecosystem or maintenance concern, not a code smell."
+    },
+    {
+     "answer": "insider trading",
+     "why": "It's an odd, obscure label and not a smell I know."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "developers not writing tests",
+     "why": "It's about team habits, not a code smell."
+    },
+    {
+     "answer": "frequent debugging",
+     "why": "It's a symptom of a process problem, not a code smell."
+    },
+    {
+     "answer": "manual intervention",
+     "why": "It's an operations or process issue, not a code smell."
+    },
+    {
+     "answer": "spaghetti query",
+     "why": "It's SQL-specific and doesn't fit what I think of as low-level code."
+    },
+    {
+     "answer": "index shotgun",
+     "why": "It's a database schema smell, far from the code I work in."
+    },
+    {
+     "answer": "Metadata Tribbles",
+     "why": "It's a database design smell, not code."
+    },
+    {
+     "answer": "naive trees",
+     "why": "It's SQL schema anti-pattern territory, not a code smell."
+    },
+    {
+     "answer": "database-as-IPC",
+     "why": "It's an architecture anti-pattern, not a code smell."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "developers not writing tests",
+     "why": "It's not in Fowler's catalog and describes a process issue, not code."
+    },
+    {
+     "answer": "frequent debugging",
+     "why": "It's a symptom of a process problem, not a canonical smell."
+    },
+    {
+     "answer": "manual intervention",
+     "why": "It's a process issue, not a named smell in any course list."
+    },
+    {
+     "answer": "reinvent the wheel",
+     "why": "It's an informal idiom, not a formal smell name."
+    },
+    {
+     "answer": "hard code",
+     "why": "It's a casual phrase for a practice, not a formal smell name like 'magic number'."
+    },
+    {
+     "answer": "insider trading",
+     "why": "It's an obscure name that isn't in the canonical catalogs."
+    },
+    {
+     "answer": "fate over action",
+     "why": "It's not in any textbook list I've seen."
+    },
+    {
+     "answer": "stovepipe system",
+     "why": "It's an architecture anti-pattern, not a Fowler smell."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "developers not writing tests",
+     "why": "That's about people, not messy code."
+    },
+    {
+     "answer": "frequent debugging",
+     "why": "That's something developers do, not a type of messy code."
+    },
+    {
+     "answer": "manual intervention",
+     "why": "It doesn't sound like bad code."
+    },
+    {
+     "answer": "high test maintenance cost",
+     "why": "It's about testing effort, not messy code."
+    },
+    {
+     "answer": "Boolean blindness",
+     "why": "It sounds like a medical or vision term, not messy code."
+    },
+    {
+     "answer": "database-as-IPC",
+     "why": "It's jargon about system design, not sloppy code."
+    },
+    {
+     "answer": "stovepipe system",
+     "why": "It sounds like plumbing, not code."
+    },
+    {
+     "answer": "continuous obsolescence",
+     "why": "It's a vague concept, not a type of messy code."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a concurrency control protocol",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Probably database or transaction concurrency control, like how databases avoid conflicting writes; they would lean toward locking and optimistic vs pessimistic strategies, and might also think of mutexes and semaphores as general concurrency tools.",
+   "answers": [
+    "optimistic locking",
+    "pessimistic locking",
+    "MVCC",
+    "two-phase locking",
+    "mutex",
+    "semaphore"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Mutual exclusion and synchronization at the OS, kernel or hardware level, and they would widen it to include lock-free primitives and bus/cache coherence protocols, not just databases.",
+   "answers": [
+    "mutex",
+    "spinlock",
+    "semaphore",
+    "compare-and-swap",
+    "RCU",
+    "MESI"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "The database-systems textbook meaning: a protocol that ensures serializable transaction schedules, such as locking-based, timestamp-based and optimistic schemes.",
+   "answers": [
+    "two-phase locking",
+    "2PL",
+    "MVCC",
+    "timestamp ordering",
+    "optimistic concurrency control",
+    "strict 2PL"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Vaguely something about how computers handle many things at once or avoid conflicts, and they would not be sure it is about databases; they would guess at familiar-sounding terms like locks and threads.",
+   "answers": [
+    "mutex",
+    "semaphore",
+    "locking",
+    "multithreading",
+    "lock",
+    "deadlock"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Database transaction concurrency control specifically (2PL, MVCC, OCC, timestamp ordering), a narrower reading that excludes OS primitives.",
+  "OS and threading synchronization primitives (mutex, semaphore, monitor, spinlock), treating protocol as mechanism.",
+  "Lock-free or wait-free algorithms and atomic primitives (CAS, RCU, transactional memory).",
+  "Cache coherence protocols in hardware (MESI, MOESI, MSI).",
+  "Distributed consensus or coordination protocols (Paxos, Raft, two-phase commit, distributed locks).",
+  "Network medium access or collision-avoidance protocols (CSMA/CD, token ring), where concurrency means shared-channel access.",
+  "Priority-inversion-avoidance protocols in real-time systems (priority inheritance, priority ceiling protocol).",
+  "Concurrency models rather than control protocols (actor model, CSP, async/await, STM)."
+ ]
+}

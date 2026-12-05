@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a video game console",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any well-known home gaming console, the mainstream brands like PlayStation or Xbox, probably current or recent ones, not handhelds specifically or PC.",
+   "answers": [
+    "PlayStation 5",
+    "Xbox Series X",
+    "Nintendo Switch",
+    "PS4",
+    "Xbox One",
+    "Wii"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any dedicated gaming hardware platform, widening to include older and handheld systems since they think of the architecture (CPU/SoC) rather than just the brand.",
+   "answers": [
+    "NES",
+    "PlayStation",
+    "Nintendo 64",
+    "Sega Genesis",
+    "Xbox 360",
+    "Game Boy"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a well-known game console, likely a famous mainstream one, with maybe a nod to historically significant ones like Atari.",
+   "answers": [
+    "PlayStation",
+    "Xbox",
+    "Nintendo Switch",
+    "Atari 2600",
+    "NES",
+    "Wii"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any dedicated game console of any era, including retro, handheld, and niche systems, and they would try to give rarer ones for more points.",
+   "answers": [
+    "Sega Dreamcast",
+    "SNES",
+    "Steam Deck",
+    "Neo Geo",
+    "TurboGrafx-16",
+    "GameCube"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only current-generation consoles (PS5, Xbox Series X/S, Switch)",
+  "Only home (non-handheld) consoles, excluding Game Boy, Switch Lite, etc.",
+  "Includes handheld consoles and handheld PCs like Game Boy, PSP, Steam Deck",
+  "Brand-level answers (PlayStation, Xbox, Nintendo) versus specific models (PS5, Xbox 360)",
+  "Includes retro/classic consoles such as Atari 2600, Magnavox Odyssey, ColecoVision",
+  "Includes obscure or failed consoles such as 3DO, Virtual Boy, Ouya, Atari Jaguar",
+  "Includes microconsoles and mini/classic re-releases such as NES Classic or Ouya",
+  "Includes PC-as-console or streaming platforms like Steam Machine, Google Stadia, or Amazon Luna",
+  "Includes console variants and revisions such as PS4 Pro, Xbox One S, or Switch OLED"
+ ]
+}

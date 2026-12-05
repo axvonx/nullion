@@ -1,0 +1,110 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "UTF-8",
+   "verdict": "scope-out",
+   "why": "A column's character set is a sensible reading of 'column encoding', but the scope puts UTF-8 and other text encodings out."
+  },
+  {
+   "guess": "ASCII",
+   "verdict": "scope-out",
+   "why": "Same reading as UTF-8: a charset for a column. The scope excludes text encodings."
+  },
+  {
+   "guess": "UTF-16",
+   "verdict": "scope-out",
+   "why": "A column charset under the web-developer reading. The scope excludes text encodings."
+  },
+  {
+   "guess": "Latin1",
+   "verdict": "scope-out",
+   "why": "A real per-column charset in SQL databases, so a very sensible reading, but the scope excludes it."
+  },
+  {
+   "guess": "Base64",
+   "verdict": "fair",
+   "why": "A serialisation format, not a column storage encoding. The scope lists it as out, and few readings of the prompt would include it."
+  },
+  {
+   "guess": "Unicode",
+   "verdict": "fair",
+   "why": "A character set standard, not an encoding scheme for column values. It is a non-programmer's fallback guess."
+  },
+  {
+   "guess": "binary",
+   "verdict": "fair",
+   "why": "A generic non-answer, not a named column encoding."
+  },
+  {
+   "guess": "hex",
+   "verdict": "fair",
+   "why": "A generic text representation of bytes, not a column storage encoding."
+  },
+  {
+   "guess": "Huffman",
+   "verdict": "bank-gap",
+   "why": "Entropy coding appears in the column-store compression literature, and the bank already accepts Rice coding. Huffman is a named scheme that is not a general-purpose byte compressor."
+  },
+  {
+   "guess": "huffman coding",
+   "verdict": "bank-gap",
+   "why": "Same as Huffman. A textbook column-store compression scheme that the bank lacks."
+  },
+  {
+   "guess": "bit-vector encoding",
+   "verdict": "bank-gap",
+   "why": "A named scheme in column-store surveys (Abadi et al.), and the CS student reading matches it. The bank is missing it."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "different",
+   "note": "Reads it as a column charset or text encoding (UTF-8, Latin1), not storage encoding."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Goes straight to columnar-format compression-style encodings like Parquet's."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Thinks of C-Store-style column compression: RLE, dictionary, delta."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Doesn't know 'column' in the storage sense and falls back on text encodings like UTF-8 and ASCII."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Gorilla",
+   "objection": "Web developer and non-programmer readings: a time-series float scheme, not a charset or text encoding."
+  },
+  {
+   "answer": "Bitshuffle",
+   "objection": "Web developer and non-programmer readings: a bit-level filter for numeric arrays, not a text or column encoding."
+  },
+  {
+   "answer": "Pco",
+   "objection": "Web developer and non-programmer readings: a numeric compression codec, not a text encoding."
+  },
+  {
+   "answer": "Sprintz",
+   "objection": "Web developer reading: a time-series integer compression algorithm, not a charset."
+  },
+  {
+   "answer": "run-length encoding",
+   "objection": "Non-programmer reading: a compression technique, not a text encoding like UTF-8."
+  }
+ ],
+ "clarity": 2,
+ "issue": "'Column encoding' invites the column-charset/text-encoding reading (UTF-8, Latin1, ASCII), so web developers and non-programmers have their guesses rejected and then object to the compression-scheme bank.",
+ "reword": "Name a column-store compression encoding (as in Parquet or ORC)",
+ "sourcing": "curated",
+ "sourcing_why": "The schemes are real and named, but they are scattered across papers, Parquet/ORC specs and DuckDB/ClickHouse sources, so someone has to assemble them.",
+ "structure": "fine"
+}

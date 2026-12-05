@@ -1,0 +1,61 @@
+{
+ "prompt": "Name a Python standard library module",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any module that ships with Python's standard library, which they'd narrow to the ones they commonly import in everyday scripts and web backends.",
+   "answers": [
+    "os",
+    "json",
+    "sys",
+    "re",
+    "datetime",
+    "requests"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any built-in module from the Python standard library, which they'd narrow to ones dealing with OS, files, processes, and low-level I/O.",
+   "answers": [
+    "os",
+    "sys",
+    "subprocess",
+    "socket",
+    "struct",
+    "threading"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name any module in the Python standard library, which they'd widen to include math, data-structure and algorithm modules they've met in coursework.",
+   "answers": [
+    "math",
+    "random",
+    "collections",
+    "itertools",
+    "heapq",
+    "functools"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a Python library or module they've heard of from scripting, mods, or tutorials, without knowing exactly which ones are in the standard library versus third-party.",
+   "answers": [
+    "random",
+    "time",
+    "os",
+    "pygame",
+    "numpy",
+    "tkinter"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name any Python library or package, including third-party ones such as numpy, pandas or requests (standard library boundary ignored).",
+  "Name a Python built-in function or type (print, len, list) mistaken for a module.",
+  "Name a module from the 'import this'/Zen-style or well-known stdlib subset only (the most famous ones like os, sys, math).",
+  "Name a submodule or class within a package (os.path, collections.abc, urllib.request) rather than a top-level module.",
+  "Name a Python standard library module specific to a particular domain such as networking, concurrency or testing."
+ ]
+}

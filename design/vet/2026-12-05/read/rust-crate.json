@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a Rust crate",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any popular published Rust library on crates.io, likely a well-known one used in web or general apps.",
+   "answers": [
+    "serde",
+    "tokio",
+    "rand",
+    "reqwest",
+    "actix-web",
+    "axum"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a Rust package from crates.io, leaning toward low-level, no_std or embedded-friendly crates.",
+   "answers": [
+    "libc",
+    "cortex-m",
+    "embedded-hal",
+    "bytes",
+    "tokio",
+    "heapless"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a well-known Rust library/package from the ecosystem, probably the standard foundational ones, possibly counting std-adjacent ones.",
+   "answers": [
+    "serde",
+    "rand",
+    "tokio",
+    "clap",
+    "regex",
+    "std"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Possibly unsure if 'crate' means a Rust library or the game-related Rust (the game); would try to name Rust libraries tied to games or tools they have heard of, like Bevy.",
+   "answers": [
+    "bevy",
+    "serde",
+    "tokio",
+    "rand",
+    "clap",
+    "ggez"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Crate as a shipping/wooden crate in the game Rust (the survival game), i.e. name an in-game crate such as military crate, elite crate, or supply drop",
+  "Crate as a Rust-language library only from the standard library ecosystem (std, core, alloc)",
+  "Crate limited to the most downloaded crates on crates.io",
+  "Crate meaning a binary/executable crate (application) rather than a library, such as ripgrep, bat, or fd",
+  "Crate meaning a compiler-internal crate such as rustc_driver, proc_macro, or core",
+  "Crate as a general-purpose container/crate in other software contexts (e.g. Crate.io database, CrateDB)",
+  "Crate as a Rust crate within a particular domain such as web frameworks, game engines, or embedded"
+ ]
+}

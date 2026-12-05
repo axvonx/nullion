@@ -1,0 +1,68 @@
+{
+ "prompt": "Name a media player",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Software that plays audio/video files on a computer or phone, so they think of desktop apps first and also of the HTML5 video/audio player widgets they embed in web pages.",
+   "answers": [
+    "VLC",
+    "Spotify",
+    "YouTube",
+    "Windows Media Player",
+    "iTunes",
+    "Video.js"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Software that decodes and plays audio/video, and they lean toward lightweight command-line or library-based players and the underlying frameworks, though they might also think of physical devices.",
+   "answers": [
+    "VLC",
+    "mpv",
+    "mplayer",
+    "ffplay",
+    "GStreamer",
+    "Kodi"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "A program that plays multimedia files, the classic desktop application, and they would name the well-known ones without thinking of streaming services or hardware.",
+   "answers": [
+    "VLC",
+    "Windows Media Player",
+    "QuickTime",
+    "Winamp",
+    "iTunes",
+    "RealPlayer"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A program for playing videos or music on a PC, which includes both local file players and music or streaming apps, and they stay with the ones they actually install and use.",
+   "answers": [
+    "VLC",
+    "Spotify",
+    "MPC-HC",
+    "PotPlayer",
+    "foobar2000",
+    "Plex"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A physical hardware device that plays media, such as an iPod, Walkman, CD player, DVD player or Blu-ray player",
+  "Streaming services or platforms such as Netflix, YouTube, Spotify and Twitch rather than local player software",
+  "Audio-only music players such as Winamp, foobar2000 and Rhythmbox, excluding video",
+  "Video-only players",
+  "Embeddable web player components or libraries such as Video.js, Plyr, JW Player and Shaka Player",
+  "Media player frameworks or APIs such as AVFoundation, ExoPlayer, DirectShow and GStreamer",
+  "Media center or home theater software such as Kodi, Plex and Jellyfin",
+  "Command-line or terminal players such as mpv, mplayer, cmus and ffplay",
+  "Mobile-only media player apps",
+  "Media Player as a literal product name, such as Windows Media Player or Apple's Music app",
+  "Someone who plays media, such as a game player or a user in a multiplayer game",
+  "Game-related reading: a player of media within a game or emulator, or a game console used as a media player"
+ ]
+}

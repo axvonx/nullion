@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "aifc",
+     "why": "Obscure legacy audio format module, not something used in scripts or web backends."
+    },
+    {
+     "answer": "ossaudiodev",
+     "why": "OSS audio device access, not an everyday import for web work."
+    },
+    {
+     "answer": "msilib",
+     "why": "Windows installer package tooling, nowhere near web backends."
+    },
+    {
+     "answer": "spwd",
+     "why": "Unix shadow password database, not a normal app/web import."
+    },
+    {
+     "answer": "turtledemo",
+     "why": "Demo scripts for turtle graphics, not a module they'd import."
+    },
+    {
+     "answer": "sitecustomize",
+     "why": "Site hook file, not a module you import for everyday work."
+    },
+    {
+     "answer": "this",
+     "why": "Easter egg that prints the Zen of Python, not a useful module."
+    },
+    {
+     "answer": "test.support.bytecode_helper",
+     "why": "Internal CPython test helper, not a module for everyday scripts."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "tkinter.colorchooser",
+     "why": "GUI color dialog, nothing to do with OS, files, processes or I/O."
+    },
+    {
+     "answer": "colorsys",
+     "why": "Color-space conversion is not OS or low-level I/O."
+    },
+    {
+     "answer": "turtle",
+     "why": "Educational graphics toy, not systems-level."
+    },
+    {
+     "answer": "html.entities",
+     "why": "HTML entity tables, unrelated to OS or low-level I/O."
+    },
+    {
+     "answer": "statistics",
+     "why": "Statistical math functions are not OS, files or I/O."
+    },
+    {
+     "answer": "this",
+     "why": "Zen of Python Easter egg, not an OS or I/O module."
+    },
+    {
+     "answer": "tkinter.fontchooser",
+     "why": "GUI font dialog, not systems-level."
+    },
+    {
+     "answer": "string.templatelib",
+     "why": "Template string processing, nothing to do with OS or I/O."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "tkinter.systray",
+     "why": "GUI system tray widget, not a math, data-structure or algorithm module."
+    },
+    {
+     "answer": "msilib",
+     "why": "Windows installer tooling, not coursework material."
+    },
+    {
+     "answer": "ossaudiodev",
+     "why": "Audio device interface, not math, data structures or algorithms."
+    },
+    {
+     "answer": "turtledemo",
+     "why": "Demo scripts rather than a real module."
+    },
+    {
+     "answer": "sitecustomize",
+     "why": "Site configuration hook, not a real library module."
+    },
+    {
+     "answer": "this",
+     "why": "Easter egg joke module, not a real library."
+    },
+    {
+     "answer": "mailcap",
+     "why": "Mailcap file handling, nothing from coursework."
+    },
+    {
+     "answer": "winsound",
+     "why": "Windows sound beeps, not coursework material."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "xml.sax.utils",
+     "why": "Deep submodule nobody would call a library they've heard of; it also reads as a technical internal."
+    },
+    {
+     "answer": "test.support.warnings_helper",
+     "why": "Internal testing helper, not a library from tutorials or mods."
+    },
+    {
+     "answer": "dbm.ndbm",
+     "why": "Obscure database backend, not a tutorial-style library."
+    },
+    {
+     "answer": "compression.zstd",
+     "why": "Sub-module of a package, not a library they'd name."
+    },
+    {
+     "answer": "__future__",
+     "why": "Looks like a compiler directive, not a library."
+    },
+    {
+     "answer": "copyreg",
+     "why": "Internal pickle registration helper, not a library they know."
+    },
+    {
+     "answer": "sitecustomize",
+     "why": "A config hook file, not a library."
+    },
+    {
+     "answer": "profiling.sampling",
+     "why": "Internal profiling subpackage, not a recognizable library."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

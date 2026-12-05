@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "leader election",
+     "why": "A distributed-systems algorithm, not an application-code design pattern."
+    },
+    {
+     "answer": "write-ahead log",
+     "why": "A database/storage technique, not a pattern I'd use in app code."
+    },
+    {
+     "answer": "load shedding",
+     "why": "An operations resilience tactic rather than a design pattern."
+    },
+    {
+     "answer": "spatial partition",
+     "why": "A game-engine pattern I wouldn't associate with everyday app code."
+    },
+    {
+     "answer": "double buffer",
+     "why": "A graphics/game-loop technique, not an everyday app pattern."
+    },
+    {
+     "answer": "twin",
+     "why": "Obscure and unclear; not a pattern I recognize."
+    },
+    {
+     "answer": "marker interface",
+     "why": "More a language idiom than a design pattern."
+    },
+    {
+     "answer": "Event-Based Asynchronous Pattern",
+     "why": "A .NET-specific API convention, not a general design pattern."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Active Record",
+     "why": "A web ORM pattern with no systems relevance, and I wouldn't count it as a classic pattern."
+    },
+    {
+     "answer": "Single Table Inheritance",
+     "why": "A database ORM mapping scheme, not a systems design pattern."
+    },
+    {
+     "answer": "backends for frontends",
+     "why": "A web architecture deployment pattern, not a software design pattern."
+    },
+    {
+     "answer": "page object",
+     "why": "A web UI test-automation pattern; doesn't belong."
+    },
+    {
+     "answer": "template view",
+     "why": "A web presentation pattern, not systems-relevant."
+    },
+    {
+     "answer": "Flux",
+     "why": "A JavaScript frontend framework architecture, not a design pattern in my sense."
+    },
+    {
+     "answer": "BLoC",
+     "why": "A Flutter state management library convention, not a design pattern."
+    },
+    {
+     "answer": "strangler fig",
+     "why": "A migration strategy, not a design pattern."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "dependency injection",
+     "why": "Not one of the 23 GoF patterns."
+    },
+    {
+     "answer": "model-view-controller",
+     "why": "Architectural pattern, not a GoF pattern."
+    },
+    {
+     "answer": "factory",
+     "why": "Ambiguous; not a canonical GoF name (Factory Method and Abstract Factory are)."
+    },
+    {
+     "answer": "circuit breaker",
+     "why": "A cloud resilience pattern, not GoF."
+    },
+    {
+     "answer": "data transfer object",
+     "why": "Enterprise pattern, not GoF."
+    },
+    {
+     "answer": "game loop",
+     "why": "A game programming pattern, not GoF."
+    },
+    {
+     "answer": "saga",
+     "why": "A distributed transaction pattern, not GoF."
+    },
+    {
+     "answer": "thread pool",
+     "why": "A concurrency pattern, not GoF."
+    }
+   ],
+   "bothered": "strong"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Single Table Inheritance",
+     "why": "Database jargon with no connection to games or modding."
+    },
+    {
+     "answer": "serialized LOB",
+     "why": "Obscure database storage jargon; not a pattern I'd recognize."
+    },
+    {
+     "answer": "transactional outbox",
+     "why": "Backend messaging jargon, not gaming-related."
+    },
+    {
+     "answer": "leader election",
+     "why": "Distributed-systems algorithm, not a design pattern to me."
+    },
+    {
+     "answer": "anti-corruption layer",
+     "why": "Enterprise architecture jargon unrelated to games."
+    },
+    {
+     "answer": "optimistic offline lock",
+     "why": "Database concurrency jargon, not a pattern I'd think of."
+    },
+    {
+     "answer": "write-ahead log",
+     "why": "A database storage mechanism, not a design pattern."
+    },
+    {
+     "answer": "table module",
+     "why": "Enterprise database pattern with no link to games."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

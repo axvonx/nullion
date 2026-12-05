@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a chatbot or AI assistant",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name any modern LLM-based chatbot or AI assistant product, widening to coding assistants like Copilot but mostly thinking of the big consumer names.",
+   "answers": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Copilot",
+    "Siri",
+    "Alexa"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name any chatbot or voice/AI assistant, widening to include classic voice assistants and early chatbots as well as current LLMs.",
+   "answers": [
+    "ChatGPT",
+    "Alexa",
+    "Siri",
+    "Google Assistant",
+    "Cortana",
+    "ELIZA"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name any chatbot or AI assistant, widening to historical chatbots from AI textbooks as well as current LLMs.",
+   "answers": [
+    "ELIZA",
+    "ChatGPT",
+    "Siri",
+    "Alexa",
+    "PARRY",
+    "Watson"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any chatbot or AI assistant they have used or seen, mostly current consumer LLMs and voice assistants, widening to Discord bots and game-related AIs.",
+   "answers": [
+    "ChatGPT",
+    "Siri",
+    "Alexa",
+    "Grok",
+    "Gemini",
+    "Copilot"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only conversational text chatbots (ChatGPT, Claude, ELIZA), excluding voice assistants",
+  "Only voice assistants (Siri, Alexa, Google Assistant, Cortana, Bixby)",
+  "Only modern LLM-based products, excluding historical chatbots like ELIZA, ALICE, Clippy",
+  "Underlying model names rather than products (GPT-4, Llama, Mistral, DeepSeek)",
+  "Wider: any AI system including fictional AIs (HAL 9000, JARVIS, Cortana in Halo)",
+  "Wider: includes customer-service bots, Discord/Slack/Telegram bots, and coding assistants (Copilot, Cursor)",
+  "Wider: includes companion/character bots (Replika, Character.AI) and Microsoft's Tay"
+ ]
+}

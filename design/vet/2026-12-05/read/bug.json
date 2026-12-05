@@ -1,0 +1,67 @@
+{
+ "prompt": "Name a type of bug",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a category of software defect or error, like the kinds you hit in everyday coding and debugging, mostly runtime and logic issues.",
+   "answers": [
+    "null pointer",
+    "race condition",
+    "off by one",
+    "memory leak",
+    "infinite loop",
+    "syntax error"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a class of defect, leaning toward low-level memory, concurrency and hardware-related faults, though they would accept any software bug type.",
+   "answers": [
+    "buffer overflow",
+    "race condition",
+    "use after free",
+    "memory leak",
+    "deadlock",
+    "stack overflow"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name a formally recognized category of software error or defect, as taught in courses on testing and software engineering.",
+   "answers": [
+    "logic error",
+    "syntax error",
+    "runtime error",
+    "off by one",
+    "race condition",
+    "heisenbug"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a kind of glitch or bug as seen in games and apps, widening it to things players experience rather than code-level causes.",
+   "answers": [
+    "glitch",
+    "crash",
+    "memory leak",
+    "lag",
+    "clipping",
+    "infinite loop"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a famous named bug or vulnerability (Heartbleed, Y2K, Pentium FDIV, Shellshock)",
+  "Name a security vulnerability class (SQL injection, XSS, buffer overflow, CSRF)",
+  "Name a named bug nickname by behavior (Heisenbug, Bohrbug, Mandelbug, Schrödinbug)",
+  "Name a bug by symptom or severity (crash, freeze, visual glitch, data corruption, blocker, critical)",
+  "Name a bug by where it occurs (UI bug, compiler bug, hardware bug, firmware bug, network bug)",
+  "Name a bug by development phase or classification (compile-time, runtime, logic, regression, integration bug)",
+  "Name a bug status or report category (duplicate, won't fix, cannot reproduce, regression)",
+  "Name an actual insect or biological bug (moth in Harvard Mark II, beetle, ant), the literal sense of bug",
+  "Name a game-specific bug or exploit (clipping, duplication glitch, wall hack, sequence break)",
+  "Name a hardware bug or CPU flaw (Spectre, Meltdown, Rowhammer, FDIV)",
+  "Name a type of computer virus or malware, reading bug loosely as a malicious program (worm, trojan)"
+ ]
+}

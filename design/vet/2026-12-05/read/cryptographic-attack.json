@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a cryptographic attack",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name an attack on encryption or web security in general, so they widen it to common web attacks like injection and XSS, though they know those are not strictly cryptographic, and narrow back to crypto-flavoured ones like MITM and replay.",
+   "answers": [
+    "man in the middle",
+    "brute force",
+    "replay attack",
+    "rainbow table",
+    "SQL injection",
+    "padding oracle"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name an attack against a cryptographic implementation or device, so they lean toward physical and side-channel attacks on hardware and keys.",
+   "answers": [
+    "side channel",
+    "timing attack",
+    "power analysis",
+    "fault injection",
+    "cold boot attack",
+    "brute force"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a classic cryptanalytic attack from a crypto course, on ciphers, hashes or protocols, using textbook names.",
+   "answers": [
+    "brute force",
+    "birthday attack",
+    "chosen plaintext attack",
+    "known plaintext attack",
+    "man in the middle",
+    "differential cryptanalysis"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a hacking method used to break passwords or encryption, widening to general hacking and malware terms they have heard of.",
+   "answers": [
+    "brute force",
+    "man in the middle",
+    "phishing",
+    "dictionary attack",
+    "rainbow table",
+    "ddos"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Attack on cryptocurrency or blockchain systems (51% attack, double spend, sybil, replay, rug pull)",
+  "Any cybersecurity attack, not necessarily cryptographic (phishing, DDoS, ransomware, XSS)",
+  "Attack on passwords or authentication specifically (credential stuffing, password spraying, dictionary attack)",
+  "Named real-world exploits or vulnerabilities against crypto software or protocols (Heartbleed, POODLE, BEAST, KRACK, DROWN, ROBOT)",
+  "Attacks on a specific primitive, such as hash collision attacks, or on a specific cipher (e.g. attacks on RSA, AES, WEP)",
+  "Quantum attacks on cryptography (Shor's algorithm, Grover's algorithm, harvest now decrypt later)",
+  "Historical codebreaking attacks (frequency analysis, Enigma cribs, Kasiski examination)",
+  "Attack on a cryptographic protocol (downgrade, replay, reflection, key reuse) rather than on a cipher"
+ ]
+}

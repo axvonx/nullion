@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Reddit",
+   "verdict": "scope-out",
+   "why": "Most players count Reddit as a social network or social media site, but the scope excludes it as a forum engine, so it feels like a cheat."
+  },
+  {
+   "guess": "Usenet",
+   "verdict": "fair",
+   "why": "Usenet is a protocol and network of newsgroups with no profile or friend graph, so it is not a social networking service under any sensible reading."
+  },
+  {
+   "guess": "Discord",
+   "verdict": "scope-out",
+   "why": "Discord has profiles, friend lists and servers, so the gamer reading is sensible, but the scope excludes messaging and chat apps."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Reads it as any social media platform, so Reddit feels valid but is rejected."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Treats forums and Usenet-style services as allowed, which the scope excludes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Takes it as a graph-based profile network, which is the scope's sense."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes chat and community platforms such as Discord and Reddit, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Dubsmash",
+   "objection": "A lip-sync video creation app, not a social network (raised by all four readers)."
+  },
+  {
+   "answer": "Moltbook",
+   "objection": "A site for AI agents rather than people, so not a network of people connecting."
+  },
+  {
+   "answer": "GeoCities",
+   "objection": "A web hosting service for homepages, not a social platform or graph."
+  },
+  {
+   "answer": "SoundCloud",
+   "objection": "Mainly audio hosting and streaming, with the social graph secondary."
+  },
+  {
+   "answer": "Doximity",
+   "objection": "A professional directory and tool for doctors, a stretch as a social network."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'social network' as any social media or community site, so Reddit and Discord get rejected under a sensible reading while the bank holds hosting, audio and video-creation apps.",
+ "reword": "Name a social network with user profiles and friend/follow links, current or dead",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, and the Wikipedia social-network categories supply many, but whether a given service counts needs a judgement call.",
+ "structure": "fine"
+}

@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a gradient-based optimizer",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Name a machine-learning optimizer used to train neural networks, like the ones picked in TensorFlow or PyTorch configs.",
+   "answers": [
+    "adam",
+    "sgd",
+    "rmsprop",
+    "adagrad",
+    "adamw",
+    "momentum"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Name a numerical optimization algorithm that uses gradients, widening beyond deep learning to classic methods like gradient descent and quasi-Newton, though ML optimizers still come to mind first.",
+   "answers": [
+    "sgd",
+    "adam",
+    "gradient descent",
+    "l-bfgs",
+    "conjugate gradient",
+    "momentum"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Name an algorithm for minimizing a differentiable objective using gradient information, either classic numerical optimization or ML training optimizers.",
+   "answers": [
+    "gradient descent",
+    "sgd",
+    "adam",
+    "momentum",
+    "adagrad",
+    "rmsprop"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name an AI training algorithm they have heard of from ML news or tutorials, and they are unsure but guess it is something like Adam.",
+   "answers": [
+    "adam",
+    "sgd",
+    "gradient descent",
+    "adamw",
+    "rmsprop",
+    "backpropagation"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Restricted to deep-learning optimizers only (Adam, AdamW, Lion, Adafactor, LAMB, Muon), excluding classic methods",
+  "Restricted to classical numerical optimization (gradient descent, conjugate gradient, BFGS, L-BFGS, Newton's method)",
+  "Variants of gradient descent only (batch, mini-batch, stochastic, with momentum, Nesterov)",
+  "Gradient-based as opposed to gradient-free methods, so a player may name contrasts or any method using derivatives, including second-order methods like Newton's method",
+  "Name a specific library or framework optimizer class (torch.optim.Adam, tf.keras.optimizers.SGD)",
+  "Gradient as in color gradient: an optimizer tool for gradient or image rendering, such as graphics or CSS gradient optimization",
+  "Gradient-boosting libraries treated as optimizers (XGBoost, LightGBM, CatBoost, gradient boosting)",
+  "Optimizer as in compiler or query optimizer, with gradient read loosely"
+ ]
+}

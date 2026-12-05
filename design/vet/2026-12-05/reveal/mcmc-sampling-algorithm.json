@@ -1,0 +1,96 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "coupling from the past",
+     "why": "Sounds like a time-travel trick or an exact-sampling method, not a sampler they'd call MCMC."
+    },
+    {
+     "answer": "data augmentation",
+     "why": "Sounds like the ML trick of enlarging training data, not a sampling algorithm."
+    },
+    {
+     "answer": "demon algorithm",
+     "why": "Doesn't sound like an MCMC sampler at all."
+    },
+    {
+     "answer": "overrelaxation",
+     "why": "Sounds like a generic numerical technique, not a named sampler."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "data augmentation",
+     "why": "Reads as an ML training technique, not a Markov chain sampler."
+    },
+    {
+     "answer": "coupling from the past",
+     "why": "Sounds like perfect sampling, which isn't a Markov chain run to convergence."
+    },
+    {
+     "answer": "overrelaxation",
+     "why": "Seems like a numerical-methods trick, not a sampling algorithm."
+    },
+    {
+     "answer": "heat-bath",
+     "why": "Sounds like a physical thermal model rather than a named sampler."
+    },
+    {
+     "answer": "demon algorithm",
+     "why": "A physics energy-bookkeeping trick, not obviously MCMC."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "unadjusted Langevin algorithm",
+     "why": "With no accept/reject step, its stationary distribution is not the target, so it isn't exact MCMC."
+    },
+    {
+     "answer": "stochastic gradient Langevin dynamics",
+     "why": "Uses minibatch noise and an approximate stationary distribution, so it doesn't strictly target the posterior."
+    },
+    {
+     "answer": "Wang-Landau algorithm",
+     "why": "It adapts weights as it runs, so it isn't a homogeneous Markov chain with a fixed stationary distribution."
+    },
+    {
+     "answer": "1/t Wang-Landau",
+     "why": "The adaptive weight updates break the Markov property, so it doesn't fit the definition."
+    },
+    {
+     "answer": "coupling from the past",
+     "why": "Perfect sampling draws exact samples and does not rely on chain convergence."
+    },
+    {
+     "answer": "data augmentation",
+     "why": "A general latent-variable framework, not a specific sampler; the Gibbs-style form is the sampler."
+    },
+    {
+     "answer": "demon algorithm",
+     "why": "A microcanonical simulation method, not a chain with a target stationary distribution."
+    },
+    {
+     "answer": "stochastic gradient Nose-Hoover thermostat",
+     "why": "Approximate stochastic-gradient dynamics, not a chain with an exact stationary target."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [],
+   "bothered": "none"
+  }
+ ]
+}

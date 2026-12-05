@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Linux Test Project",
+     "why": "It's a kernel test suite collection, not a framework for writing tests."
+    },
+    {
+     "answer": "GCC testsuite",
+     "why": "It's a compiler's own test suite, not a reusable framework."
+    },
+    {
+     "answer": "illumos ctests",
+     "why": "A specific OS's test collection, not a framework."
+    },
+    {
+     "answer": "kselftest",
+     "why": "Kernel selftests are a test collection, not a general framework."
+    },
+    {
+     "answer": "Criterion",
+     "why": "Ambiguous name; they would think of a benchmarking library or a film company."
+    },
+    {
+     "answer": "Unity",
+     "why": "They'd think of the game engine, not a C test framework."
+    },
+    {
+     "answer": "Pester",
+     "why": "A PowerShell tool; they'd not think of it as a general test framework."
+    },
+    {
+     "answer": "Sandwich",
+     "why": "Unknown name that doesn't read as a test framework."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Cucumber",
+     "why": "A BDD tool for acceptance specs, not a unit test framework."
+    },
+    {
+     "answer": "Cypress",
+     "why": "A browser E2E tool, far from their domain."
+    },
+    {
+     "answer": "Playwright Test",
+     "why": "Browser automation, not their kind of testing."
+    },
+    {
+     "answer": "Nightwatch.js",
+     "why": "Web browser E2E tool, not a general framework."
+    },
+    {
+     "answer": "Protractor",
+     "why": "An Angular E2E tool, not a general test framework."
+    },
+    {
+     "answer": "Jest",
+     "why": "A JavaScript web tool; it's not what they mean by a test framework."
+    },
+    {
+     "answer": "Robot Framework",
+     "why": "It's an acceptance and automation tool, not a unit test framework."
+    },
+    {
+     "answer": "Pester",
+     "why": "A PowerShell scripting tool, not a general test framework."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Cucumber",
+     "why": "A BDD acceptance tool, not an xUnit-style unit framework."
+    },
+    {
+     "answer": "Cypress",
+     "why": "A browser E2E tool, not xUnit-style."
+    },
+    {
+     "answer": "Playwright Test",
+     "why": "Browser automation, not a classic unit testing framework."
+    },
+    {
+     "answer": "Robot Framework",
+     "why": "A keyword-driven acceptance tool, not xUnit-style."
+    },
+    {
+     "answer": "Linux Test Project",
+     "why": "A kernel test suite, not a unit testing framework."
+    },
+    {
+     "answer": "GCC testsuite",
+     "why": "A compiler's test suite, not a framework."
+    },
+    {
+     "answer": "Criterion",
+     "why": "Mostly a benchmarking library, not a classic unit tester."
+    },
+    {
+     "answer": "Protractor",
+     "why": "An Angular E2E tool, not a unit testing framework."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Criterion",
+     "why": "Sounds like a film or benchmarking brand, not a software test framework."
+    },
+    {
+     "answer": "Sandwich",
+     "why": "A food word; doesn't read as a test framework."
+    },
+    {
+     "answer": "Check",
+     "why": "A plain word; doesn't read as a name of a framework."
+    },
+    {
+     "answer": "Greatest",
+     "why": "A plain adjective; doesn't read as a test framework."
+    },
+    {
+     "answer": "Chell",
+     "why": "A game character from Portal, not a test tool."
+    },
+    {
+     "answer": "Tasty",
+     "why": "A food word or recipe brand, not a test framework."
+    },
+    {
+     "answer": "Hypothesis",
+     "why": "A generic science word, not a clear framework name."
+    },
+    {
+     "answer": "Unity",
+     "why": "They know it as a game engine, not a test framework."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

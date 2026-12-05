@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "Geohash",
+     "why": "an encoding scheme, not a map app or GIS program"
+    },
+    {
+     "answer": "H3",
+     "why": "a spatial indexing system, not an app"
+    },
+    {
+     "answer": "Open Location Code",
+     "why": "an addressing standard, not a program"
+    },
+    {
+     "answer": "S2 Geometry",
+     "why": "a geometry library, not a map app"
+    },
+    {
+     "answer": "Natural Earth",
+     "why": "a dataset, not software"
+    },
+    {
+     "answer": "Boost Geometry",
+     "why": "a generic C++ geometry library, not mapping"
+    },
+    {
+     "answer": "libpostal",
+     "why": "an address parser, not a map app"
+    },
+    {
+     "answer": "Xerox PARC Map Viewer",
+     "why": "historic demo, not a product anyone uses"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "AllTrails",
+     "why": "consumer hiking app, not professional GIS or GPS navigation tooling"
+    },
+    {
+     "answer": "Citymapper",
+     "why": "consumer transit app, not geospatial tooling"
+    },
+    {
+     "answer": "Moovit",
+     "why": "consumer transit app, not GIS"
+    },
+    {
+     "answer": "Waze",
+     "why": "social phone traffic app, not professional GIS"
+    },
+    {
+     "answer": "what3words",
+     "why": "an addressing service, not GIS software"
+    },
+    {
+     "answer": "Komoot",
+     "why": "consumer route-planning phone app"
+    },
+    {
+     "answer": "Natural Earth",
+     "why": "a dataset, not a program"
+    },
+    {
+     "answer": "Ushahidi",
+     "why": "crisis reporting platform, not mapping tool"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Geohash",
+     "why": "an encoding algorithm, not an application"
+    },
+    {
+     "answer": "H3",
+     "why": "an indexing scheme, not an application"
+    },
+    {
+     "answer": "Open Location Code",
+     "why": "a standard for codes, not software"
+    },
+    {
+     "answer": "Natural Earth",
+     "why": "a map dataset, not a program"
+    },
+    {
+     "answer": "Boost Geometry",
+     "why": "a general geometry library, not a mapping app"
+    },
+    {
+     "answer": "supercluster",
+     "why": "a point clustering library, not a map app or GIS"
+    },
+    {
+     "answer": "libpostal",
+     "why": "an address parsing library, not mapping"
+    },
+    {
+     "answer": "Ushahidi",
+     "why": "crowdsourced reporting tool, not a GIS package"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "ArcObjects",
+     "why": "a developer component library, not an app I'd use"
+    },
+    {
+     "answer": "Geohash",
+     "why": "an encoding scheme, not an app"
+    },
+    {
+     "answer": "H3",
+     "why": "an indexing system, not an app"
+    },
+    {
+     "answer": "GDAL",
+     "why": "a command-line library for geodata, not a map app"
+    },
+    {
+     "answer": "PROJ",
+     "why": "a coordinate transformation library, not an app"
+    },
+    {
+     "answer": "Boost Geometry",
+     "why": "a programming library, nothing to do with maps for users"
+    },
+    {
+     "answer": "Natural Earth",
+     "why": "a dataset, not an app"
+    },
+    {
+     "answer": "PostGIS",
+     "why": "a database extension, not a map app"
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}

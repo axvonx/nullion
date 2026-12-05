@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a historical cipher",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Names any famous old encryption method from history, probably Caesar-style stuff they remember from tutorials and interview questions, widening to anything that sounds like a classic cipher.",
+   "answers": [
+    "Caesar cipher",
+    "Enigma",
+    "ROT13",
+    "Vigenere cipher",
+    "Atbash",
+    "One-time pad"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Names a pre-computer or early-machine cipher used in history, leaning toward mechanical or wartime machines but also accepting simple substitution ciphers, and might also stretch to old-but-real algorithms like DES.",
+   "answers": [
+    "Enigma",
+    "Caesar",
+    "Vigenere",
+    "Lorenz",
+    "One-time pad",
+    "DES"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Names a classical cipher from cryptography textbooks (substitution, transposition, polyalphabetic, or rotor machines) that predates modern computer cryptography.",
+   "answers": [
+    "Caesar cipher",
+    "Vigenere cipher",
+    "Playfair",
+    "Enigma",
+    "Atbash",
+    "Hill cipher"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Names a famous old secret code or cipher they have seen in history, movies, puzzle games or escape rooms, loosely treating codes and ciphers as the same thing.",
+   "answers": [
+    "Caesar cipher",
+    "Enigma",
+    "Morse code",
+    "Pigpen cipher",
+    "Vigenere",
+    "ROT13"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only classical pre-20th-century hand ciphers (Caesar, Vigenere, Atbash, Playfair), excluding machines",
+  "Only WWII-era machine ciphers (Enigma, Lorenz, Purple, SIGABA, Typex)",
+  "Any historical cryptographic system, including codes and early computer ciphers such as DES, Lucifer or Morse code",
+  "Historically notable cipher algorithms of the computing era that have since been broken or retired (DES, RC4, A5/1, Enigma)",
+  "Historical unsolved or famous cipher messages rather than methods (Zodiac Killer cipher, Kryptos, Voynich manuscript, Beale ciphers)",
+  "Ciphers named after specific people (Caesar, Vigenere, Playfair, Hill, Bacon, Polybius)",
+  "Cipher in the broad sense of any historical secret writing or code system (Morse, semaphore, Navajo code talkers)"
+ ]
+}

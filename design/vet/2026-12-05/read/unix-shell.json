@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a Unix shell",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a command-line shell found on Unix-like systems (Linux/macOS), the kind they use daily in a terminal; they think of the common ones and lean on what's on their Mac or Linux box.",
+   "answers": [
+    "bash",
+    "zsh",
+    "sh",
+    "fish",
+    "powershell",
+    "ksh"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name any Unix command interpreter, including the POSIX and minimal ones used on servers and embedded devices, widening to busybox ash and dash and older historical shells.",
+   "answers": [
+    "bash",
+    "sh",
+    "ash",
+    "dash",
+    "ksh",
+    "csh"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a historical or textbook Unix shell, tying it to the lineage from the Thompson shell and Bourne shell through C shell and Korn shell to bash.",
+   "answers": [
+    "bash",
+    "sh",
+    "csh",
+    "ksh",
+    "tcsh",
+    "zsh"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a terminal shell they have seen on Linux, macOS, Steam Deck or Raspberry Pi, possibly widening to Windows command-line tools since they may not distinguish Unix from other shells.",
+   "answers": [
+    "bash",
+    "zsh",
+    "terminal",
+    "powershell",
+    "fish",
+    "cmd"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Unix shell as the original Thompson shell or Bourne shell only, i.e. historical shells",
+  "Shell in the sense of a graphical shell or desktop environment on Unix (GNOME Shell, KDE Plasma)",
+  "Shell in the sense of a terminal emulator program (xterm, GNOME Terminal, iTerm2, Terminal.app)",
+  "Shell as any command interpreter including non-Unix ones (PowerShell, cmd.exe)",
+  "Shell as a POSIX-compliant shell only (sh, dash, ksh, bash in POSIX mode)",
+  "Shell as a shell variant name such as Almquist shell, Z shell, or Friendly Interactive Shell spelled out in full",
+  "Shell as an alternative or modern shell (nushell, elvish, xonsh, oil/ysh)",
+  "Shell as a scripting or REPL environment (Python shell, Tcl shell, Lisp REPL) that runs on Unix"
+ ]
+}

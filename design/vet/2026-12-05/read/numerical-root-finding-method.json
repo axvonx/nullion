@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a numerical root-finding method",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asked for a numerical algorithm that finds zeros of a function, vaguely remembered from school or a library; might wonder if 'root' means something else like root user, but would go with the math sense.",
+   "answers": [
+    "Newton's method",
+    "bisection method",
+    "binary search",
+    "secant method",
+    "Newton-Raphson",
+    "gradient descent"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asked for an iterative numerical algorithm to solve f(x)=0, possibly also square-root computation methods used in hardware or firmware.",
+   "answers": [
+    "Newton-Raphson",
+    "bisection",
+    "secant method",
+    "fixed-point iteration",
+    "Babylonian method",
+    "CORDIC"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asked for a numerical analysis method to find roots of a nonlinear equation f(x)=0, as taught in a numerical methods course.",
+   "answers": [
+    "Newton-Raphson",
+    "bisection method",
+    "secant method",
+    "regula falsi",
+    "Brent's method",
+    "Muller's method"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asked for a math method to find the root of an equation, likely the square root or zeros of a function, remembered from school math.",
+   "answers": [
+    "Newton's method",
+    "bisection",
+    "quadratic formula",
+    "square root",
+    "binary search",
+    "trial and error"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Method for computing square roots specifically (Babylonian/Heron, digit-by-digit, fast inverse square root)",
+  "Method for finding roots of polynomials specifically (Durand-Kerner, Laguerre, Jenkins-Traub, companion matrix eigenvalues)",
+  "Method for finding roots in multi-dimensional or systems of equations (Newton's method for systems, Broyden)",
+  "Root as in root user or root directory (not numerical, so unlikely given 'numerical')",
+  "Root as in tree data structure root or root of unity",
+  "Any iterative numerical optimization or approximation method, including gradient descent, as a loose widening"
+ ]
+}

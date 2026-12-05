@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "kernel marker",
+     "why": "Obscure, removed historical mechanism, not a feature I know as a config option."
+    },
+    {
+     "answer": "lguest",
+     "why": "Removed hypervisor, not something I'd call a current config option."
+    },
+    {
+     "answer": "Xiafs",
+     "why": "Long-removed filesystem, not a config option I'd recognize."
+    },
+    {
+     "answer": "TUX web server",
+     "why": "Removed in-kernel web server, not a config option."
+    },
+    {
+     "answer": "anticipatory scheduling",
+     "why": "Removed I/O scheduler, not a current option."
+    },
+    {
+     "answer": "OpenPROMFS",
+     "why": "Obscure filesystem unrelated to my container/cloud world; feels like a stretch."
+    },
+    {
+     "answer": "transcendent memory",
+     "why": "Obscure removed feature; not a config option I'd name."
+    },
+    {
+     "answer": "Amiga Fast File System",
+     "why": "A filesystem on a dead platform; odd to call a kernel config option."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Linux namespaces",
+     "why": "A general feature name, not a Kconfig symbol; the specific ones are CONFIG_*_NS."
+    },
+    {
+     "answer": "initial ramdisk",
+     "why": "A boot concept, not a config option name."
+    },
+    {
+     "answer": "kernel marker",
+     "why": "Removed mechanism with no current Kconfig symbol."
+    },
+    {
+     "answer": "TUX web server",
+     "why": "Removed out-of-tree-ish feature, not a config option."
+    },
+    {
+     "answer": "Xiafs",
+     "why": "Removed long ago; no Kconfig symbol in current kernels."
+    },
+    {
+     "answer": "lguest",
+     "why": "Removed, no longer configurable."
+    },
+    {
+     "answer": "anticipatory scheduling",
+     "why": "The scheduler was removed; no longer an option."
+    },
+    {
+     "answer": "transcendent memory",
+     "why": "Frontswap/cleancache tmem was removed; not a real symbol name."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "WireGuard",
+     "why": "A VPN protocol/product, not a core OS build option."
+    },
+    {
+     "answer": "Bluetooth",
+     "why": "A device technology, not an OS concept like preemption, SMP, or modules."
+    },
+    {
+     "answer": "TUX web server",
+     "why": "An application server, not a kernel build option I'd think of."
+    },
+    {
+     "answer": "Open vSwitch",
+     "why": "Networking software, not a core OS build option."
+    },
+    {
+     "answer": "batman-adv",
+     "why": "A mesh routing protocol, far from core OS concepts."
+    },
+    {
+     "answer": "TLS",
+     "why": "A network protocol, not a core kernel config option."
+    },
+    {
+     "answer": "Phonet",
+     "why": "A telecom protocol, not a core OS option."
+    },
+    {
+     "answer": "IEEE 802.15.4",
+     "why": "A wireless standard, not a core OS option."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "MCTP",
+     "why": "Obscure management protocol; not a setting I'd tweak."
+    },
+    {
+     "answer": "X.25",
+     "why": "Ancient network protocol, not a setting I'd ever see."
+    },
+    {
+     "answer": "LAPB",
+     "why": "Obscure protocol layer, not a tweakable setting."
+    },
+    {
+     "answer": "RxRPC",
+     "why": "Obscure internal RPC protocol, not a feature I'd tweak."
+    },
+    {
+     "answer": "Xiafs",
+     "why": "A dead filesystem, not something for compiling a kernel."
+    },
+    {
+     "answer": "OMFS",
+     "why": "Obscure filesystem, not a setting."
+    },
+    {
+     "answer": "kernel marker",
+     "why": "Internal debugging mechanism, not a setting I'd tweak."
+    },
+    {
+     "answer": "checkpoint/restore",
+     "why": "Container/internal infrastructure, not a performance setting."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

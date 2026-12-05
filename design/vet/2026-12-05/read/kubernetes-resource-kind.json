@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a Kubernetes resource kind",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Asks for the object types (kinds) you write in a YAML manifest to deploy apps, so they think of everyday workload and networking kinds like Pod, Deployment, Service, Ingress.",
+   "answers": [
+    "Pod",
+    "Deployment",
+    "Service",
+    "Ingress",
+    "ConfigMap",
+    "Secret"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Asks for core API object kinds in the cluster, so they lean toward infrastructure-level objects like Node, Pod, DaemonSet, PersistentVolume and Namespace.",
+   "answers": [
+    "Pod",
+    "Node",
+    "DaemonSet",
+    "PersistentVolume",
+    "Namespace",
+    "StatefulSet"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Asks for the canonical API object kinds from the Kubernetes docs, so they list the well-known built-in ones starting with the basic workload abstractions.",
+   "answers": [
+    "Pod",
+    "ReplicaSet",
+    "Deployment",
+    "Service",
+    "Namespace",
+    "StatefulSet"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Has likely seen Kubernetes through homelab or self-hosting setups and Docker, so they name the few kinds they have seen in tutorials and YAML files, mostly Pod and Deployment.",
+   "answers": [
+    "Pod",
+    "Deployment",
+    "Service",
+    "Node",
+    "Namespace",
+    "Ingress"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only built-in core API kinds, excluding CRD-defined custom resources",
+  "Any kind including custom resources defined by CRDs (e.g. Certificate, Application, VirtualService)",
+  "Kind in the sense of the manifest's `kind:` field specifically, so exact PascalCase spelling matters",
+  "Resource in the kubectl sense, including plural/short names (pods, svc, deploy, cm, pv, pvc)",
+  "Resource meaning compute resources (CPU, memory, storage) rather than API object types",
+  "Kinds as in the kind tool (Kubernetes in Docker) or a type of Kubernetes cluster or distribution",
+  "Kubernetes components or architecture parts (kubelet, etcd, kube-apiserver, scheduler) rather than API kinds"
+ ]
+}

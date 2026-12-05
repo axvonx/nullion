@@ -1,0 +1,129 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "IPFS",
+     "why": "It's a storage/content-addressing protocol, not a file-sharing app or client."
+    },
+    {
+     "answer": "Freenet",
+     "why": "It's an anonymous data store/publishing network, not really a file-sharing program."
+    },
+    {
+     "answer": "ZeroNet",
+     "why": "It's a decentralized website hosting platform, not file sharing."
+    },
+    {
+     "answer": "GNUnet",
+     "why": "It's a general anonymous networking framework rather than a file-sharing program."
+    },
+    {
+     "answer": "Kad",
+     "why": "It's a DHT protocol/lookup network, not a program or service I'd name."
+    },
+    {
+     "answer": "Ace Stream",
+     "why": "It's a streaming media platform, not a file-sharing tool."
+    },
+    {
+     "answer": "Popcorn Time",
+     "why": "It's a streaming app, not a file-sharing client in my sense."
+    },
+    {
+     "answer": "Hotline",
+     "why": "It's an old Mac-era community server suite, not a mainstream file-sharing service."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Popcorn Time",
+     "why": "It's a streaming front-end, not a file-moving protocol or network."
+    },
+    {
+     "answer": "Ace Stream",
+     "why": "It's a media streaming engine, not file transfer."
+    },
+    {
+     "answer": "Bitblinder",
+     "why": "It's an anonymizing proxy layer, not file transfer itself."
+    },
+    {
+     "answer": "ZeroNet",
+     "why": "It's a web hosting platform rather than file transfer."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Popcorn Time",
+     "why": "It's a streaming app, not a P2P network or system from coursework."
+    },
+    {
+     "answer": "Ace Stream",
+     "why": "It's a streaming platform, not a classic P2P file-sharing system."
+    },
+    {
+     "answer": "Syncthing",
+     "why": "It's a continuous folder sync tool, not a P2P file-sharing network."
+    },
+    {
+     "answer": "Resilio Sync",
+     "why": "It's a sync product, not a classic P2P file-sharing network."
+    },
+    {
+     "answer": "Warpinator",
+     "why": "It's a LAN file transfer tool, not a P2P network from a networking course."
+    },
+    {
+     "answer": "NitroShare",
+     "why": "It's a local network file transfer utility, not a P2P file-sharing system."
+    },
+    {
+     "answer": "Hotline",
+     "why": "It's a client-server system, not P2P."
+    },
+    {
+     "answer": "OpenNap",
+     "why": "It's a server-based Napster-style protocol with central index servers, not a pure P2P design."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Kad",
+     "why": "It's a protocol/DHT, not a program or site I've used."
+    },
+    {
+     "answer": "IPFS",
+     "why": "It's a protocol, not a download program or file-sharing site I'd know."
+    },
+    {
+     "answer": "GNUnet",
+     "why": "It's a networking framework, not a download app."
+    },
+    {
+     "answer": "Bitblinder",
+     "why": "It's an anonymity tool, not a download program."
+    },
+    {
+     "answer": "Gnutella2",
+     "why": "It's a protocol spec, not an app I'd name."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

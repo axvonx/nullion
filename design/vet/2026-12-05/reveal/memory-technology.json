@@ -1,0 +1,141 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Williams tube",
+     "why": "Historical curiosity, not something I'd ever use or specify on a computer or server."
+    },
+    {
+     "answer": "mercury delay line",
+     "why": "Ancient tech, not a memory type I know from specifying machines."
+    },
+    {
+     "answer": "twistor",
+     "why": "Obscure historical device, not memory I'd see on servers."
+    },
+    {
+     "answer": "core rope",
+     "why": "Obscure historical device, nothing to do with computers I use or spec."
+    },
+    {
+     "answer": "bubble memory",
+     "why": "Defunct, never encountered in real systems I work with."
+    },
+    {
+     "answer": "drum memory",
+     "why": "Historic technology, not something I'd specify or use."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "DVD",
+     "why": "Optical disc media/format, not a device or circuit-level memory technology."
+    },
+    {
+     "answer": "CD-ROM",
+     "why": "Optical disc format, not a semiconductor or cell-level memory."
+    },
+    {
+     "answer": "floppy disk",
+     "why": "Removable media product, not a memory cell technology."
+    },
+    {
+     "answer": "SD card",
+     "why": "A card form factor/product, not a memory technology; the tech is NAND flash."
+    },
+    {
+     "answer": "USB flash drive",
+     "why": "A product/packaging, not a circuit-level memory technology."
+    },
+    {
+     "answer": "CompactFlash",
+     "why": "A card format/standard, not a memory cell technology."
+    },
+    {
+     "answer": "DDR5",
+     "why": "An interface/module generation standard, not a cell-level technology (DRAM is)."
+    },
+    {
+     "answer": "ECC memory",
+     "why": "An error-correction feature, not a memory technology itself."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "DVD",
+     "why": "Optical media format, not in the memory hierarchy or taxonomy I studied."
+    },
+    {
+     "answer": "SD card",
+     "why": "A consumer product form factor, not a textbook memory type."
+    },
+    {
+     "answer": "CompactFlash",
+     "why": "A product format, not a textbook memory technology or level."
+    },
+    {
+     "answer": "USB flash drive",
+     "why": "A consumer product, not a hierarchy level or taxonomy item."
+    },
+    {
+     "answer": "DataFlash",
+     "why": "Vendor brand of serial flash, not a textbook category."
+    },
+    {
+     "answer": "ECC memory",
+     "why": "An error-correction scheme, not a memory type or level."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Williams tube",
+     "why": "Obscure historical thing, nothing I buy or see on spec sheets."
+    },
+    {
+     "answer": "mercury delay line",
+     "why": "Obscure historical thing, not a product or standard I'd see."
+    },
+    {
+     "answer": "twistor",
+     "why": "Obscure chip-level/historical type, not on spec sheets."
+    },
+    {
+     "answer": "core rope",
+     "why": "Obscure chip-level/historical type I'd ignore."
+    },
+    {
+     "answer": "OTP memory",
+     "why": "Chip-level type, not a product or standard I buy."
+    },
+    {
+     "answer": "PROM",
+     "why": "Obscure chip-level type, not on consumer spec sheets."
+    },
+    {
+     "answer": "FRAM",
+     "why": "Obscure chip-level type, not something I buy."
+    },
+    {
+     "answer": "ReRAM",
+     "why": "Obscure chip-level type, not on spec sheets."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

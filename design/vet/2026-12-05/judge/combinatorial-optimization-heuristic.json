@@ -1,0 +1,75 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "gradient descent",
+   "verdict": "fair",
+   "why": "Continuous optimization method, not combinatorial; outside the scope and the prompt's 'combinatorial' wording."
+  },
+  {
+   "guess": "A*",
+   "verdict": "fair",
+   "why": "Pathfinding/graph search with optimality guarantees under admissible heuristics, not a combinatorial optimization heuristic in the scope's sense."
+  },
+  {
+   "guess": "traveling salesman",
+   "verdict": "fair",
+   "why": "It is a problem, not a method; the scope explicitly excludes problems."
+  },
+  {
+   "guess": "brute force",
+   "verdict": "fair",
+   "why": "Exhaustive search is an exact approach, not a heuristic."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "wider",
+   "note": "Widens to any well-known search or optimization algorithm (gradient descent, A*), unsure what 'combinatorial' excludes."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits to practical placement, routing and scheduling local-search methods (EDA flavour); objects to metaphor-based swarm methods and continuous optimizers."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "matches",
+   "note": "Reads it as named heuristics and metaheuristics for NP-hard combinatorial problems, as the scope intends."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Takes it as any clever optimization or pathfinding trick for puzzle-like problems, and names problems (TSP) and A*."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "consensus based optimization",
+   "objection": "Continuous multi-agent optimizer, not combinatorial (raised by three readers)."
+  },
+  {
+   "answer": "Luus-Jaakola",
+   "objection": "Continuous-variable direct search, not combinatorial (raised by three readers)."
+  },
+  {
+   "answer": "GSAT",
+   "objection": "SAT local-search solver, not a routing or scheduling or classic optimization heuristic (raised by three readers); WalkSAT draws the same objection."
+  },
+  {
+   "answer": "SMPSO",
+   "objection": "Continuous multi-objective particle swarm optimizer, not combinatorial (jMetal harvest also brought in NSGA-III, SPEA2, MOEA/D, IBEA, etc.)."
+  },
+  {
+   "answer": "quantum annealing",
+   "objection": "Quantum hardware/physics approach rather than a heuristic one would name."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank holds many continuous and multi-objective optimizers (jMetal listing, Luus-Jaakola, consensus based optimization, SMPSO) and SAT solvers that several readers rightly see as not combinatorial, while 'heuristic' invites any search algorithm.",
+ "reword": "Name a heuristic or metaheuristic for hard discrete optimization problems (e.g. routing, scheduling)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real named methods, but there is no single authoritative registry; they must be assembled from wiki categories and codebases, and 'metaheuristic' membership is partly a judgement call.",
+ "structure": "fine"
+}

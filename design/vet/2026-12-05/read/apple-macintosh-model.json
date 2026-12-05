@@ -1,0 +1,63 @@
+{
+ "prompt": "Name an Apple Macintosh model",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any current Apple Mac computer line, like a MacBook or iMac, and I'd probably stick to the modern laptops and desktops I actually use or see at work.",
+   "answers": [
+    "MacBook Pro",
+    "MacBook Air",
+    "iMac",
+    "Mac mini",
+    "Mac Studio",
+    "Mac Pro"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a Mac computer model from any era, including the old 68k and PowerPC machines, not just the current Apple silicon lineup.",
+   "answers": [
+    "Macintosh SE",
+    "Mac Plus",
+    "Power Mac G4",
+    "Macintosh II",
+    "Mac mini",
+    "iMac G3"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a historic Macintosh model starting from the original 1984 machine, thinking of the classic line in computing history.",
+   "answers": [
+    "Macintosh 128K",
+    "Macintosh Plus",
+    "Macintosh SE",
+    "Macintosh II",
+    "Power Macintosh",
+    "iMac"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any Mac computer, laptops or desktops, and I'd lean toward ones I've owned or seen like the colorful iMacs and PowerBooks, widening to the classic beige ones.",
+   "answers": [
+    "iMac",
+    "MacBook Pro",
+    "MacBook Air",
+    "Mac mini",
+    "Mac Pro",
+    "PowerBook G4"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only the original-branded 'Macintosh' name line (Macintosh 128K, 512K, Plus, SE, Classic, LC, Performa), excluding the Mac-branded names",
+  "Only current in-production Macs (Apple silicon era lineup)",
+  "Specific model identifiers or years, like 'MacBook Pro 14-inch 2023' or 'Mac Pro (2019)' or 'MacBookPro18,3'",
+  "Any Apple computer including Apple I, Apple II, Lisa, and not just Macintosh",
+  "Chip-based or generation-specific names like 'iMac G3', 'Power Mac G5', 'MacBook Air M2'",
+  "Any Apple product running macOS or the Mac family broadly, including Xserve and Mac Studio Display-adjacent items",
+  "Only the early classic 68k-era Macintosh models (1984-1996)"
+ ]
+}

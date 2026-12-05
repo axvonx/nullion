@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a VR or AR headset",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "reads_as": "Asked for any consumer VR/AR headset product, probably a well-known brand or model; would not think to include enterprise or older devices.",
+   "answers": [
+    "Oculus Quest",
+    "Meta Quest 3",
+    "Apple Vision Pro",
+    "HTC Vive",
+    "HoloLens",
+    "Magic Leap"
+   ]
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "reads_as": "Asked for any head-mounted display device, widening to include enterprise, industrial and legacy hardware as well as consumer products, and thinking in terms of specific models.",
+   "answers": [
+    "HoloLens",
+    "Oculus Rift",
+    "HTC Vive",
+    "Magic Leap 2",
+    "Valve Index",
+    "Varjo"
+   ]
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "reads_as": "Asked for a well-known head-mounted display, including historically notable ones from textbooks, and would pick the canonical examples.",
+   "answers": [
+    "Oculus Rift",
+    "HoloLens",
+    "HTC Vive",
+    "Google Glass",
+    "Meta Quest",
+    "Sword of Damocles"
+   ]
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Asked for a VR gaming headset, mostly consumer models and PC or console VR, with AR only as an afterthought.",
+   "answers": [
+    "Quest 2",
+    "Valve Index",
+    "PSVR2",
+    "Quest 3",
+    "HTC Vive",
+    "Vision Pro"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a headset brand or manufacturer (Meta, HTC, Valve, Sony, Apple) rather than a specific model",
+  "Name a specific model only, with the generation required (Quest 3, not just Quest)",
+  "VR only, excluding AR glasses and mixed-reality devices",
+  "AR only, including smart glasses such as Google Glass, Snap Spectacles, Ray-Ban Meta, Xreal and Nreal",
+  "Name any head-mounted display, including phone-based viewers such as Google Cardboard and Samsung Gear VR",
+  "Name a product line or platform rather than a device (Oculus, SteamVR, Windows Mixed Reality)",
+  "Include historical or research devices such as the Sword of Damocles, Virtual Boy and VPL EyePhone",
+  "Include standalone, PC-tethered and console-tethered headsets alike, with no restriction on form"
+ ]
+}

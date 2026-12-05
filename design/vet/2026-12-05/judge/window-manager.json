@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Quartz Compositor",
+   "verdict": "scope-out",
+   "why": "A reader who counts OS window layers can sensibly type it, but the scope excludes system compositors like Quartz and Windows DWM."
+  },
+  {
+   "guess": "Windows",
+   "verdict": "fair",
+   "why": "It is an operating system, not a window manager program."
+  },
+  {
+   "guess": "KDE",
+   "verdict": "fair",
+   "why": "It is a whole desktop environment; its window manager (KWin) is the answer. Casual players may still type it."
+  },
+  {
+   "guess": "GNOME",
+   "verdict": "fair",
+   "why": "It is a whole desktop environment; Mutter is its window manager."
+  },
+  {
+   "guess": "FancyZones",
+   "verdict": "bank-gap",
+   "why": "Microsoft describes PowerToys FancyZones as a window manager utility, so it fits the scope's third-party Windows tools clause. The bank already holds Rectangle, Amethyst and VirtuaWin, so it is missing."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "matches",
+   "note": "Linux tiling or stacking window manager, with a brief thought of OS layers; consistent with the scope."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Limits to X11 or Wayland and counts compositors; would object to Rectangle, Amethyst, VirtuaWin, DeskSpace, yabai (macOS/Windows tools) and to the DE entries Visual User Environment and Project Looking Glass."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Holds the X-sense of a WM separate from the display server; would object to Rectangle, Amethyst, yabai, VirtuaWin, DeskSpace, and to Visual User Environment and Project Looking Glass."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Includes desktop environments and the OS's own window system, which the scope excludes."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Rectangle",
+   "objection": "A macOS snapping utility, not an X11 or Wayland window manager (systems engineer, CS student, web developer)."
+  },
+  {
+   "answer": "yabai",
+   "objection": "A macOS tiler layered on the system's window server, not an X-style WM (systems engineer, CS student)."
+  },
+  {
+   "answer": "VirtuaWin",
+   "objection": "A Windows virtual-desktop add-on, not an X11 or Wayland WM (web developer, systems engineer, CS student)."
+  },
+  {
+   "answer": "Visual User Environment",
+   "objection": "A desktop environment (CDE's predecessor), not a window manager (all three technical readers)."
+  },
+  {
+   "answer": "Project Looking Glass",
+   "objection": "A 3D desktop environment, not a plain window manager (all three technical readers)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The scope covers macOS and Windows tools (and a few DE-like entries), but the Accepts line and most technical readers hold an X11/Wayland sense, so those bank entries feel wrong, while OS layers (Quartz) and FancyZones are turned away.",
+ "reword": "Name a window manager (a program that places and decorates windows, not a whole desktop)",
+ "sourcing": "curated",
+ "sourcing_why": "Real, named WMs exist across Wikipedia categories and project lists, but nothing authoritative defines the full set, so someone must assemble it.",
+ "structure": "fine"
+}

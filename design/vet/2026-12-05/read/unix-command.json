@@ -1,0 +1,64 @@
+{
+ "prompt": "Name a Unix command",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it means any common shell command typed in a terminal on Linux or macOS, and they would include everyday dev tools like git or curl as well as classic ones.",
+   "answers": [
+    "ls",
+    "cd",
+    "grep",
+    "cat",
+    "curl",
+    "ssh"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as a standard POSIX or Unix utility or system tool, and they would lean toward low-level and system administration commands rather than simple ones.",
+   "answers": [
+    "ls",
+    "grep",
+    "dd",
+    "chmod",
+    "ps",
+    "strace"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They think it means a classic command from the Unix textbooks and course labs, mostly file and process utilities from the POSIX standard.",
+   "answers": [
+    "ls",
+    "cat",
+    "grep",
+    "chmod",
+    "awk",
+    "sed"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They think it means any command they have typed in a Linux or Mac terminal, including ones for installing software or running things as admin, without caring whether it is strictly Unix.",
+   "answers": [
+    "sudo",
+    "ls",
+    "cd",
+    "apt",
+    "rm",
+    "ping"
+   ]
+  }
+ ],
+ "other_readings": [
+  "A command only from original or historical Unix (AT&T/BSD), not Linux-specific tools like apt or systemctl",
+  "A command defined by the POSIX standard specifically",
+  "A command that is a shell builtin (cd, echo, export) rather than an external program",
+  "Any command-line command in general, including Windows cmd or PowerShell ones like dir",
+  "A Unix command in the sense of a single-purpose filter or tool (the Unix philosophy), such as sort, uniq, or wc",
+  "A Unix-like OS command in the macOS terminal specifically, such as open or brew",
+  "A Unix system call or C library function rather than a shell command (fork, exec, read)",
+  "A command with the Unix-style 'rm -rf' kind of famous or dangerous flavor, such as rm -rf or kill"
+ ]
+}

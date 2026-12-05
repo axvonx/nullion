@@ -1,0 +1,64 @@
+{
+ "prompt": "Name an approximate nearest neighbor index",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "They think it means a vector database or search library that does similarity search over embeddings, so they list the vector DB products they've seen in AI/RAG stacks.",
+   "answers": [
+    "pinecone",
+    "faiss",
+    "pgvector",
+    "weaviate",
+    "milvus",
+    "qdrant"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "They read it as an ANN algorithm or library for fast high-dimensional lookup, and they name the well-known algorithms and libraries rather than hosted databases.",
+   "answers": [
+    "faiss",
+    "hnsw",
+    "annoy",
+    "scann",
+    "lsh",
+    "ivf"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "They read it as a data structure or algorithm for approximate nearest neighbor search, so they name the classic algorithmic families, with kd-tree as the exact-search baseline they might stretch to include.",
+   "answers": [
+    "hnsw",
+    "lsh",
+    "kd tree",
+    "ball tree",
+    "product quantization",
+    "annoy"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "They only vaguely recognize it as AI or search tech and are unsure what an index is, so they guess at names they have seen in AI news and open-source tools.",
+   "answers": [
+    "faiss",
+    "pinecone",
+    "chroma",
+    "annoy",
+    "elasticsearch",
+    "milvus"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Narrow: only ANN algorithms or index types (HNSW, IVF, LSH, PQ, NSG, DiskANN), not products",
+  "Narrow: only libraries (FAISS, Annoy, hnswlib, ScaNN, NMSLIB), not databases",
+  "Narrow: only managed or hosted vector databases (Pinecone, Weaviate, Qdrant, Milvus)",
+  "Wide: any vector database or search engine with vector support (pgvector, Elasticsearch, Redis, OpenSearch, Vespa)",
+  "Wide: any nearest-neighbor structure including exact ones (kd-tree, ball tree, brute force flat index, R-tree)",
+  "Sense of 'index': a specific index type inside a library (IndexFlatL2, IVFFlat, IVFPQ, HNSWFlat) rather than the library itself",
+  "Sense of 'neighbor': geometric nearest neighbor in a vector space versus graph or network neighbor, leading to graph-based answers like NSW or Vamana",
+  "Read as a database index in the general sense (B-tree, hash index, GiST) and answers that miss the approximate-nearest-neighbor meaning"
+ ]
+}

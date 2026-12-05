@@ -1,0 +1,65 @@
+{
+ "prompt": "Name a woman in computing",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a famous woman who contributed to computing or tech, mostly historical pioneers plus a few well-known modern tech figures, loosely including industry leaders.",
+   "answers": [
+    "Ada Lovelace",
+    "Grace Hopper",
+    "Margaret Hamilton",
+    "Sheryl Sandberg",
+    "Reshma Saujani",
+    "Susan Kare"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a woman who made a notable technical contribution to computing, leaning toward hardware, systems, languages and early computers rather than business leaders.",
+   "answers": [
+    "Grace Hopper",
+    "Ada Lovelace",
+    "Radia Perlman",
+    "Margaret Hamilton",
+    "Lynn Conway",
+    "Frances Allen"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a notable female computer scientist or pioneer, as would appear in a history of computing chapter or Turing Award list.",
+   "answers": [
+    "Ada Lovelace",
+    "Grace Hopper",
+    "Barbara Liskov",
+    "Shafi Goldwasser",
+    "Frances Allen",
+    "Katherine Johnson"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name any well-known woman in tech or gaming, including CEOs and game industry figures, not strictly a scientist or programmer.",
+   "answers": [
+    "Ada Lovelace",
+    "Lisa Su",
+    "Grace Hopper",
+    "Susan Wojcicki",
+    "Carol Shaw",
+    "Roberta Williams"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Woman who is a famous tech CEO or executive (Lisa Su, Sheryl Sandberg, Marissa Mayer)",
+  "Woman in the early history of computing (ENIAC programmers, human computers, Bletchley Park)",
+  "Woman who is a living or currently active computing professional",
+  "Woman in video games or game development specifically",
+  "Woman who won the Turing Award",
+  "Woman in tech activism or diversity advocacy (Reshma Saujani, Anita Borg)",
+  "Fictional woman in computing (Lisbeth Salander, Chell-style characters, movie hackers)",
+  "Woman in AI or machine learning researchers (Fei-Fei Li, Timnit Gebru)",
+  "Woman in internet or social media company leadership"
+ ]
+}

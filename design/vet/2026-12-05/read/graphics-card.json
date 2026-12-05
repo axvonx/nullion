@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a graphics card",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name a GPU product, most likely a specific consumer model or product line from a well-known brand like Nvidia or AMD, and I'd type the familiar product names or series.",
+   "answers": [
+    "RTX 4090",
+    "RTX 3080",
+    "GTX 1080",
+    "RTX 4070",
+    "Radeon RX 7900 XTX",
+    "RTX 3060"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a GPU, either a discrete card or a GPU family or architecture, and I'd lean toward vendor product lines including workstation and datacenter parts rather than only gaming cards.",
+   "answers": [
+    "RTX 4090",
+    "A100",
+    "H100",
+    "Radeon RX 7900 XTX",
+    "GTX 1080 Ti",
+    "Quadro"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a GPU model or product line, probably an Nvidia or AMD one, and I'd type well-known names, possibly including the older or textbook ones like GeForce or Tesla.",
+   "answers": [
+    "Nvidia GeForce",
+    "AMD Radeon",
+    "RTX 3080",
+    "GTX 1080",
+    "Tesla",
+    "Quadro"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a specific gaming graphics card model that you could buy and put in a PC, and I'd type specific models, and often also the older cards I remember.",
+   "answers": [
+    "RTX 4090",
+    "GTX 1080 Ti",
+    "RX 6800 XT",
+    "RTX 3070",
+    "GTX 970",
+    "RX 580"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Name a graphics card brand or manufacturer (Nvidia, AMD, Intel, or board partners like ASUS, MSI, EVGA, Gigabyte)",
+  "Name a GPU product line or family (GeForce, Radeon, Quadro, Arc) instead of a specific model",
+  "Name a GPU chip architecture or codename (Ampere, Ada Lovelace, RDNA, Pascal, Turing)",
+  "Name an integrated or mobile GPU (Intel Iris, Apple M-series GPU, Adreno, Mali)",
+  "Name a datacenter or AI accelerator card (A100, H100, MI300, Tesla)",
+  "Name a historic or vintage graphics card or adapter (Voodoo, VGA, Riva TNT, S3 ViRGE, Matrox)",
+  "Name a graphics card board partner or vendor model (ASUS ROG Strix, EVGA FTW3, Sapphire Nitro)"
+ ]
+}

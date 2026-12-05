@@ -1,0 +1,63 @@
+{
+ "prompt": "Name a stream cipher",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Cryptography question: name an encryption algorithm that encrypts data byte-by-byte or bit-by-bit as a stream, probably something like what TLS used; they know RC4 and ChaCha20 from TLS and might wonder if AES-CTR counts.",
+   "answers": [
+    "RC4",
+    "ChaCha20",
+    "Salsa20",
+    "AES-CTR",
+    "AES-GCM",
+    "Poly1305"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Cryptography question about keystream generators XORed with plaintext, including hardware LFSR-based ciphers used in wireless and RFID; they widen it to include mobile and Bluetooth ciphers.",
+   "answers": [
+    "RC4",
+    "A5/1",
+    "ChaCha20",
+    "E0",
+    "Trivium",
+    "Grain"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Cryptography question: name a symmetric stream cipher as opposed to a block cipher, as in textbook taxonomies; they would include the classic one-time pad as a conceptual stream cipher and the eSTREAM finalists.",
+   "answers": [
+    "RC4",
+    "One-time pad",
+    "ChaCha20",
+    "Salsa20",
+    "A5/1",
+    "LFSR"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Vaguely a type of encryption used for streaming or Wi-Fi; they are not sure what a stream cipher is and guess at familiar encryption names, narrowing to whatever sounds like it protects streams or Wi-Fi.",
+   "answers": [
+    "AES",
+    "RC4",
+    "WPA2",
+    "ChaCha20",
+    "SSL",
+    "TLS"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Any encryption algorithm in general (including block ciphers like AES, DES), read loosely as a cipher used for streaming data",
+  "Block cipher run in a stream-like mode (CTR, OFB, CFB, GCM) counted as a stream cipher",
+  "Historical or classical ciphers that work character by character (Vigenère, Vernam cipher, autokey, one-time pad)",
+  "Specific protocol or standard names that use stream ciphers (WEP, WPA-TKIP, SSL/TLS, GSM encryption, Bluetooth)",
+  "Authenticated stream constructions like ChaCha20-Poly1305 treated as one cipher",
+  "Components or primitives (LFSR, keystream generator, PRNG) rather than full ciphers",
+  "Non-crypto sense: a cipher or code in a media-streaming context (DRM, e.g. Widevine, FairPlay)"
+ ]
+}

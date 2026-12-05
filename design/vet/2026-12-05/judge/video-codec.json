@@ -1,0 +1,88 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "mpeg-4",
+   "verdict": "bank-gap",
+   "why": "MPEG-4 is a real, widely named video standard family (Part 2 and Part 10/AVC are in the bank). A textbook player typing 'MPEG-4' is plainly naming a video codec; the matcher should accept it (e.g. alias to MPEG-4 Part 2 or accept as umbrella)."
+  },
+  {
+   "guess": "mp4",
+   "verdict": "fair",
+   "why": "MP4 is a container format, not a codec; the Accepts line says codec, so rejecting it is correct."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of codecs used for web delivery/playback; objects to game, capture, conferencing and pixel-format entries.",
+   "objects": [
+    "4X Movie",
+    "Fraps",
+    "GoToMeeting codec",
+    "MDEC",
+    "Alias PIX",
+    "012v",
+    "CRI Video"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Thinks of standards and hardware-decoded formats; objects to product-specific capture codecs and raw pixel formats.",
+   "objects": [
+    "Alias PIX",
+    "012v",
+    "GoToMeeting codec",
+    "Fraps"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Thinks of MPEG/ITU standards; objects to vendor, game and implementation codecs.",
+   "objects": [
+    "Fraps",
+    "Xvid",
+    "DivX",
+    "GoToMeeting codec",
+    "Bink Video",
+    "Alias PIX"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "matches",
+   "note": "Wants codecs seen when recording or ripping; the scope's breadth including proprietary and historical fits, only raw pixel formats are off."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Alias PIX",
+   "objection": "An image format, not a video compression codec (raised by all four readings)."
+  },
+  {
+   "answer": "012v",
+   "objection": "A raw uncompressed pixel layout, not a compression codec (raised by developer, engineer and hobbyist)."
+  },
+  {
+   "answer": "GoToMeeting codec",
+   "objection": "A single product's proprietary screen-sharing codec, not a standard or something you choose."
+  },
+  {
+   "answer": "Fraps",
+   "objection": "A capture tool's codec rather than a standard (raised by developer, engineer and student)."
+  },
+  {
+   "answer": "Xvid",
+   "objection": "An implementation of MPEG-4 Part 2, not a standard itself (CS student reading)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "The bank mixes standards with vendor, game and capture codecs and even raw pixel formats (Alias PIX, 012v), and rejects the common guess 'MPEG-4'; several player types object at the reveal.",
+ "reword": "Name a video compression codec (standard or product, e.g. H.264)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named but were harvested from FFmpeg and VLC source listings and need assembly, with no single authoritative registry of all video codecs.",
+ "structure": "fine"
+}

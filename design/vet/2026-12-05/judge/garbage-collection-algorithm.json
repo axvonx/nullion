@@ -1,0 +1,80 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "stop the world",
+   "verdict": "fair",
+   "why": "A pause/phase of collection, not an algorithm; scope excludes generic events and phases."
+  },
+  {
+   "guess": "ARC",
+   "verdict": "scope-out",
+   "why": "Swift/Objective-C automatic reference counting is a sensible reading as reference counting, but it is compiler-inserted RC and the player will feel cheated since 'reference counting' is accepted; arguably should alias to reference counting."
+  },
+  {
+   "guess": "tri-color",
+   "verdict": "bank-gap",
+   "why": "Tri-color marking is in the bank as 'tri-color marking' and the scope names Go's tri-color collector; the matcher missed the short form (alias gap)."
+  },
+  {
+   "guess": "copying",
+   "verdict": "bank-gap",
+   "why": "Copying collection is explicitly in scope and the bank has 'copying garbage collection'; the bare 'copying' is an alias miss."
+  },
+  {
+   "guess": "Java garbage collector",
+   "verdict": "fair",
+   "why": "Names a runtime's collector generically, not a specific algorithm."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Limits to approaches known from mainstream runtimes (JVM, V8, Python); obscure academic items and internal techniques fall outside."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Wants specific complete collectors; categories, properties and marking invariants/barriers fall outside."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Wants literature algorithms rather than product names; JVM/runtime product collectors fall outside."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Guesses familiar names; technique-sounding or oddly named bank entries read as not garbage collectors."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Brooks forwarding pointer",
+   "objection": "A barrier/indirection technique inside a collector, not a collector (systems engineer, web developer and gamer readings); the scope itself excludes barriers as primitives."
+  },
+  {
+   "answer": "snapshot-at-the-beginning",
+   "objection": "A marking invariant/write-barrier style, not a collector; scope excludes barriers as primitives."
+  },
+  {
+   "answer": "generational garbage collection",
+   "objection": "A broad design category rather than a specific algorithm (systems engineer reading)."
+  },
+  {
+   "answer": "Epsilon GC",
+   "objection": "A no-op JVM collector that reclaims nothing, not an algorithm (textbook reader)."
+  },
+  {
+   "answer": "accurate garbage collection",
+   "objection": "An adjective describing precise pointer scanning, not a named algorithm (systems engineer and gamer readings)."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players split between textbook algorithms, product collectors and broad categories/techniques, so the bank's mix of products, categories and internal techniques bothers several readers and short forms like 'copying' and 'tri-color' are turned away.",
+ "reword": "Name a garbage collector or GC algorithm (e.g. mark-sweep, ZGC)",
+ "sourcing": "curated",
+ "sourcing_why": "Collectors and algorithms are real and named but must be assembled from the GC literature and many runtimes' docs; no single registry defines them.",
+ "structure": "The bank mixes algorithms, products, categories and techniques (e.g. barriers, invariants, adjectives), so the category boundary is fuzzy."
+}

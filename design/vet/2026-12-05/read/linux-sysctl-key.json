@@ -1,0 +1,62 @@
+{
+ "prompt": "Name a Linux sysctl key",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "A kernel parameter name tunable via sysctl on Linux servers, probably something they've set for performance tuning like net or vm settings in Docker/Kubernetes.",
+   "answers": [
+    "vm.swappiness",
+    "net.ipv4.ip_forward",
+    "fs.file-max",
+    "net.core.somaxconn",
+    "vm.max_map_count",
+    "net.ipv4.tcp_tw_reuse"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Any kernel runtime tunable under /proc/sys, written in dotted sysctl form, and they would draw from kernel, vm, net and fs namespaces.",
+   "answers": [
+    "kernel.panic",
+    "vm.swappiness",
+    "net.ipv4.ip_forward",
+    "kernel.shmmax",
+    "vm.overcommit_memory",
+    "kernel.randomize_va_space"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "A kernel parameter that can be read or changed at runtime with sysctl, likely a well-known one from OS or networking course material.",
+   "answers": [
+    "vm.swappiness",
+    "net.ipv4.ip_forward",
+    "kernel.randomize_va_space",
+    "kernel.pid_max",
+    "fs.file-max",
+    "kernel.hostname"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "A setting for tweaking Linux performance, such as for gaming or Steam Deck, that they've seen in guides, and they may be unsure of exact names.",
+   "answers": [
+    "vm.swappiness",
+    "vm.max_map_count",
+    "kernel.sysrq",
+    "net.ipv4.ip_forward",
+    "vm.dirty_ratio",
+    "fs.inotify.max_user_watches"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only a key that is set by default on common distros, rather than any valid key",
+  "Only the namespace prefix (kernel, vm, net, fs, dev, abi, debug, user) rather than a full key",
+  "A sysctl key on BSD or macOS (e.g. kern.maxfiles, hw.ncpu) rather than Linux",
+  "The path form under /proc/sys (e.g. /proc/sys/vm/swappiness) rather than the dotted name",
+  "A security-hardening key from guides (e.g. kernel.kptr_restrict, kernel.dmesg_restrict)",
+  "A key from a container or Kubernetes context (e.g. safe sysctls like net.ipv4.ip_local_port_range)"
+ ]
+}

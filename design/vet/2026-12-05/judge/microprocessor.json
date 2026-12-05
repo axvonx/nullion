@@ -1,0 +1,120 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Intel Core i7",
+   "verdict": "scope-out",
+   "why": "A web developer or gamer sensibly offers this, but Core is a brand/product line and i7 is a tier, so the scope excludes it."
+  },
+  {
+   "guess": "M1",
+   "verdict": "scope-out",
+   "why": "M1 is an SoC marketing name. Its CPU core (Firestorm) is in the bank, so the player cannot tell why M1 fails."
+  },
+  {
+   "guess": "Ryzen",
+   "verdict": "scope-out",
+   "why": "A brand/product line, which the scope explicitly excludes. The underlying designs (Zen) are accepted."
+  },
+  {
+   "guess": "Snapdragon",
+   "verdict": "scope-out",
+   "why": "An SoC marketing name. Many players think of it as a mobile CPU, but the scope excludes it."
+  },
+  {
+   "guess": "Apple M2",
+   "verdict": "scope-out",
+   "why": "An SoC product name, not a core design name."
+  },
+  {
+   "guess": "ARM",
+   "verdict": "fair",
+   "why": "A bare ISA and company name, not a chip. Few sensible readings treat it as a specific processor."
+  },
+  {
+   "guess": "Ryzen 7 5800X3D",
+   "verdict": "scope-out",
+   "why": "A buyable SKU/part number, which the scope excludes. The gamer reading expects exactly this."
+  },
+  {
+   "guess": "Intel i9",
+   "verdict": "scope-out",
+   "why": "A brand tier, not a chip or design name. Fits the 'CPU I can buy' reading."
+  },
+  {
+   "guess": "Ryzen 5 3600",
+   "verdict": "scope-out",
+   "why": "A SKU. The scope accepts the design behind it (Zen 2) but not the model."
+  },
+  {
+   "guess": "Core i5",
+   "verdict": "scope-out",
+   "why": "A brand tier, excluded by the scope."
+  },
+  {
+   "guess": "Snapdragon 8 Gen 3",
+   "verdict": "scope-out",
+   "why": "An SoC product name, excluded by the scope."
+  },
+  {
+   "guess": "Apple M3",
+   "verdict": "scope-out",
+   "why": "An SoC marketing name, excluded by the scope."
+  },
+  {
+   "guess": "Pentium",
+   "verdict": "scope-out",
+   "why": "A product-line brand, which the scope excludes. A textbook reader sensibly offers it as a landmark chip, so the rejection will feel unfair."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Counts consumer brands, lines and SoCs (Core, Ryzen, Snapdragon, M-series), which the scope excludes."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "matches",
+   "note": "Reads it as chip or core design names, with microcontrollers as a neighbouring category. Their guesses scored, although RISC-V, a bare ISA, was matched to a tier."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Expects only classic landmark chips. They would object to Cortex-A53, Skylake, Haswell, Golden Cove, Bulldozer, Firestorm, NEORV32 and Cortex-M3 as 'not a classic landmark'."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "wider",
+   "note": "Expects a buyable brand-and-model product, which the scope excludes. They would object to Skylake, Haswell, Sandy Bridge, Golden Cove, Firestorm, Rocket, VexRiscv and Stanford MIPS as 'not something I can buy'."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Cortex-M3",
+   "objection": "Engineer and student both call it a microcontroller core, and the scope puts microcontrollers out."
+  },
+  {
+   "answer": "TLCS-900",
+   "objection": "Engineer sees a Toshiba microcontroller family, not a microprocessor."
+  },
+  {
+   "answer": "Skylake",
+   "objection": "Student and gamer see a codename for a microarchitecture, not a landmark chip or a buyable product."
+  },
+  {
+   "answer": "Rocket",
+   "objection": "Gamer and web developer see a RISC-V generator or core design, not a chip you can buy or run code on."
+  },
+  {
+   "answer": "Stanford MIPS",
+   "objection": "Gamer sees an academic research chip that was never sold."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Many players read 'microprocessor' as a buyable CPU brand or model (Core i7, Ryzen, M1, Snapdragon), which the scope rejects, while the bank mixes landmark chips, codenames, soft cores and microcontroller-like cores.",
+ "reword": "Name a CPU chip or core design (by chip or design name, not brand or SKU)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named in datasheets, MAME and kernel sources, but no single registry defines them; they must be assembled from many places.",
+ "structure": "fine"
+}

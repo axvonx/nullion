@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "web or app developer",
+   "objects_to": [
+    {
+     "answer": "DWG",
+     "why": "AutoCAD drawing format, mainly 2D CAD, not a web 3D model format."
+    },
+    {
+     "answer": "DXF",
+     "why": "2D CAD drawing exchange format, not a 3D model format."
+    },
+    {
+     "answer": "BVH",
+     "why": "Motion capture skeleton animation data, not a model."
+    },
+    {
+     "answer": "E57",
+     "why": "Point cloud scan data, not a model file."
+    },
+    {
+     "answer": "RAW",
+     "why": "Generic or image extension, not a recognizable 3D model format."
+    },
+    {
+     "answer": "Draco",
+     "why": "A mesh compression library/extension, not a standalone model format."
+    },
+    {
+     "answer": "Q3BSP",
+     "why": "Quake 3 level map format, not a model interchange format."
+    },
+    {
+     "answer": "DWF",
+     "why": "Autodesk design review/viewing format, not a 3D model format."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "BVH",
+     "why": "Motion capture animation data, not a CAD or printing model."
+    },
+    {
+     "answer": "PMX",
+     "why": "MikuMikuDance anime character model, a game/animation asset."
+    },
+    {
+     "answer": "MD2",
+     "why": "Quake 2 game asset format, not CAD or printing."
+    },
+    {
+     "answer": "MD3",
+     "why": "Quake 3 game asset format, not CAD or printing."
+    },
+    {
+     "answer": "GR2",
+     "why": "Granny game engine animation/model format, not CAD."
+    },
+    {
+     "answer": "Q3BSP",
+     "why": "Game level map format, not a CAD model."
+    },
+    {
+     "answer": "SMD",
+     "why": "Source engine game model/animation format."
+    },
+    {
+     "answer": "RAW",
+     "why": "Generic extension, not a CAD or mesh format."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "BVH",
+     "why": "Motion capture hierarchy, not a mesh format."
+    },
+    {
+     "answer": "RAW",
+     "why": "Vague generic extension, not a defined mesh format."
+    },
+    {
+     "answer": "DXF",
+     "why": "2D drawing exchange format, not a mesh format from graphics courses."
+    },
+    {
+     "answer": "DWG",
+     "why": "Proprietary CAD drawing format, not a mesh format."
+    },
+    {
+     "answer": "E57",
+     "why": "Point cloud format, not a mesh."
+    },
+    {
+     "answer": "Draco",
+     "why": "Compression library rather than a file format."
+    },
+    {
+     "answer": "Q3BSP",
+     "why": "Game level map format, not a general model format."
+    },
+    {
+     "answer": "DWF",
+     "why": "Design viewing/publishing format, not a mesh."
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "E57",
+     "why": "Point cloud scan format, not something from modding or slicers."
+    },
+    {
+     "answer": "Draco",
+     "why": "Sounds like a compression library, not a model file type."
+    },
+    {
+     "answer": "DWF",
+     "why": "Design review format, not a 3D model file."
+    },
+    {
+     "answer": "PRC",
+     "why": "Embedded PDF 3D CAD data, not a model file I would open."
+    },
+    {
+     "answer": "VDA-FS",
+     "why": "Automotive CAD surface exchange format, not a common model file."
+    },
+    {
+     "answer": "BVH",
+     "why": "Motion capture data, not a model."
+    },
+    {
+     "answer": "Assjson",
+     "why": "Assimp serialization dump, not a real model format."
+    },
+    {
+     "answer": "RAW",
+     "why": "Generic extension, not a 3D model file."
+    }
+   ],
+   "bothered": "mild"
+  }
+ ]
+}

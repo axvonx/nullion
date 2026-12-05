@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "Monospace",
+   "verdict": "scope-out",
+   "why": "A player who reads the prompt as generic type categories would try it, but it is a CSS generic family keyword, which the scope excludes."
+  }
+ ],
+ "readings": [
+  {
+   "who": "web or app developer",
+   "relation": "narrower",
+   "note": "Thinks of web, CSS and Google Fonts faces. Would object to non-web entries such as Apple Color Emoji, Droid Fallback and VGA."
+  },
+  {
+   "who": "systems, hardware or embedded engineer",
+   "relation": "narrower",
+   "note": "Leans toward terminal and bitmap faces. Would object to decorative or print faces such as Papyrus and Lobster."
+  },
+  {
+   "who": "CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Expects classic print and academic faces. Would object to emoji, fallback and display-standard entries, and to novelty web fonts."
+  },
+  {
+   "who": "tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "narrower",
+   "note": "Expects familiar Word, Windows and game fonts. Would object to technical fallback and script-support fonts such as Droid Fallback, and to bitmap standards such as VGA."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "Papyrus",
+   "objection": "Systems engineer: a decorative display face, not a terminal or bitmap font."
+  },
+  {
+   "answer": "Apple Color Emoji",
+   "objection": "Web developer and CS student: an emoji set, not a text typeface."
+  },
+  {
+   "answer": "Droid Fallback",
+   "objection": "Web developer, CS student and gamer: a system fallback font, not a design anyone picks."
+  },
+  {
+   "answer": "VGA",
+   "objection": "Web developer, CS student and gamer: reads as a display standard, not a font name."
+  }
+ ],
+ "clarity": 1,
+ "issue": "Readers hold narrower senses (web, terminal, classic print), and a generic keyword like Monospace is turned away, but only mild objections to the bank result.",
+ "reword": null,
+ "sourcing": "enumerable",
+ "sourcing_why": "Google Fonts, Homebrew font casks, Debian fonts-* packages and Wikipedia typeface categories define the members.",
+ "structure": "fine"
+}

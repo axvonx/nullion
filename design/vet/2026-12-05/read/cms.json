@@ -1,0 +1,68 @@
+{
+ "prompt": "Name a CMS or website builder",
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "reads_as": "Name any content management system or site-building platform, which I'd read broadly as including headless CMSes and static site generators as well as hosted builders.",
+   "answers": [
+    "WordPress",
+    "Drupal",
+    "Joomla",
+    "Squarespace",
+    "Wix",
+    "Shopify"
+   ]
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "reads_as": "Name a well-known CMS or website builder; I don't follow this area closely, so I'd stick to the few mainstream names I've heard of and maybe add a static site generator.",
+   "answers": [
+    "WordPress",
+    "Wix",
+    "Squarespace",
+    "Drupal",
+    "Joomla",
+    "Jekyll"
+   ]
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "reads_as": "Name a content management system (software for creating and managing web content) or a website builder, narrowing to the big open-source and commercial platforms I've seen in coursework or projects.",
+   "answers": [
+    "WordPress",
+    "Drupal",
+    "Joomla",
+    "Wix",
+    "Squarespace",
+    "Ghost"
+   ]
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "reads_as": "Name a site-building tool I could use to make a blog or small site, so I lean toward consumer drag-and-drop builders and the popular blogging platforms.",
+   "answers": [
+    "WordPress",
+    "Wix",
+    "Squarespace",
+    "Weebly",
+    "Shopify",
+    "Blogger"
+   ]
+  }
+ ],
+ "other_readings": [
+  "Only CMSes (content management systems), excluding drag-and-drop website builders",
+  "Only website builders (Wix, Squarespace style), excluding traditional CMSes",
+  "Wider: includes e-commerce platforms such as Shopify, Magento, WooCommerce",
+  "Wider: includes static site generators such as Jekyll, Hugo, Gatsby",
+  "Wider: includes headless/API-first CMSes such as Contentful, Strapi, Sanity",
+  "Wider: includes blogging platforms such as Blogger, Medium, Tumblr",
+  "Wider: includes wiki software such as MediaWiki, or forum software",
+  "Wider: includes enterprise CMS/DXP products such as Adobe Experience Manager, Sitecore, SharePoint",
+  "Wider: includes HTML/visual editors such as Dreamweaver, FrontPage, Webflow, Framer",
+  "Wider: includes learning management or documentation platforms such as Moodle, Confluence",
+  "Narrower: only open-source CMSes",
+  "Narrower: only PHP-based CMSes"
+ ]
+}

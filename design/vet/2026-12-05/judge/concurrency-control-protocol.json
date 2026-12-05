@@ -1,0 +1,115 @@
+{
+ "model": "claude-sonnet-5-5",
+ "rejected": [
+  {
+   "guess": "optimistic locking",
+   "verdict": "scope-out",
+   "why": "A web dev sensibly means optimistic concurrency, but scope excludes the version-column pattern; the named protocol OCC is in, so they will feel cheated."
+  },
+  {
+   "guess": "pessimistic locking",
+   "verdict": "scope-out",
+   "why": "Sensible database reading, but scope excludes it as a generic phrase; the named protocols (2PL) are in."
+  },
+  {
+   "guess": "mutex",
+   "verdict": "scope-out",
+   "why": "A sensible reading of 'concurrency control' includes mutual exclusion primitives, but scope excludes lock implementations."
+  },
+  {
+   "guess": "semaphore",
+   "verdict": "scope-out",
+   "why": "Same: a classic concurrency control primitive under the wider reading, excluded as a lock/sync mechanism."
+  },
+  {
+   "guess": "spinlock",
+   "verdict": "scope-out",
+   "why": "Lock implementation, excluded; plausible under the OS reading."
+  },
+  {
+   "guess": "compare-and-swap",
+   "verdict": "fair",
+   "why": "An atomic instruction, not a protocol under any sensible reading."
+  },
+  {
+   "guess": "RCU",
+   "verdict": "scope-out",
+   "why": "A synchronization mechanism that systems engineers see as concurrency control; scope excludes read-side mechanisms."
+  },
+  {
+   "guess": "MESI",
+   "verdict": "scope-out",
+   "why": "A cache coherence protocol is a sensible reading of 'concurrency control protocol' but outside the scope."
+  },
+  {
+   "guess": "locking",
+   "verdict": "fair",
+   "why": "A generic phrase, not a named protocol."
+  },
+  {
+   "guess": "multithreading",
+   "verdict": "fair",
+   "why": "A programming model, not a protocol."
+  },
+  {
+   "guess": "lock",
+   "verdict": "fair",
+   "why": "A generic primitive, not a protocol."
+  },
+  {
+   "guess": "deadlock",
+   "verdict": "fair",
+   "why": "A problem, not a protocol."
+  }
+ ],
+ "readings": [
+  {
+   "who": "a web or app developer",
+   "relation": "wider",
+   "note": "Database-leaning but includes mutexes and semaphores and the optimistic/pessimistic locking patterns, which the scope excludes; also objects to STM and hardware TM entries."
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "relation": "wider",
+   "note": "Reads it as OS/hardware synchronization, including lock-free primitives and cache coherence, which the scope excludes."
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "relation": "narrower",
+   "note": "Reads it as textbook serializability protocols, excluding system names and TM designs the scope includes."
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "relation": "different",
+   "note": "Vague idea of computers handling many things at once; does not see it as database-specific."
+  }
+ ],
+ "surprises": [
+  {
+   "answer": "TLRW",
+   "objection": "CS student: a software transactional memory algorithm, not a database transaction protocol."
+  },
+  {
+   "answer": "LogTM",
+   "objection": "CS student: a hardware transactional memory design, not database concurrency control."
+  },
+  {
+   "answer": "TCC",
+   "objection": "CS student: hardware transactional memory architecture, not a textbook database protocol."
+  },
+  {
+   "answer": "Calvin",
+   "objection": "CS student: a database system architecture, not a textbook serializability protocol."
+  },
+  {
+   "answer": "Hekaton",
+   "objection": "CS student: a Microsoft product engine, not a protocol."
+  }
+ ],
+ "clarity": 2,
+ "issue": "Players read 'concurrency control protocol' as general thread synchronization (mutex, semaphore, spinlock) or the optimistic/pessimistic locking patterns, but the scope is limited to transaction-level protocols and excludes those, while the bank includes system and STM names that textbook readers do not see as protocols.",
+ "reword": "Name a transaction concurrency control protocol (database or transactional memory)",
+ "sourcing": "curated",
+ "sourcing_why": "Members are real and named, but they must be assembled from textbooks, papers and system docs across databases, STM and index structures; no single registry defines them.",
+ "structure": "fine"
+}

@@ -1,0 +1,157 @@
+{
+ "model": "claude-sonnet-5-5",
+ "players": [
+  {
+   "who": "a web or app developer",
+   "objects_to": [
+    {
+     "answer": "Mariner 1",
+     "why": "1962 rocket, not a web/cloud production incident"
+    },
+    {
+     "answer": "Phobos 1",
+     "why": "Soviet probe, not a service outage or notable crash in my world"
+    },
+    {
+     "answer": "Clementine",
+     "why": "A 1994 spacecraft, far from web/cloud incidents"
+    },
+    {
+     "answer": "Therac-25",
+     "why": "Medical device from the 1980s, not a production incident in my sense"
+    },
+    {
+     "answer": "Pentium F00F bug",
+     "why": "A CPU hardware flaw, not a software failure"
+    },
+    {
+     "answer": "Cyrix coma bug",
+     "why": "CPU hardware defect, not software"
+    },
+    {
+     "answer": "Intel 386 multiply bug",
+     "why": "Chip defect, not a software bug or outage"
+    },
+    {
+     "answer": "Denver International Airport baggage system",
+     "why": "Old project failure, not a bug or outage"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a systems, hardware or embedded engineer",
+   "objects_to": [
+    {
+     "answer": "Excel gene name bug",
+     "why": "Just an autoformat annoyance, not a real-world failure with consequences"
+    },
+    {
+     "answer": "Zune 30GB leap year bug",
+     "why": "Consumer gadget glitch, not safety-critical"
+    },
+    {
+     "answer": "Bitcoin value overflow incident",
+     "why": "Cryptocurrency bug, not safety-critical or embedded"
+    },
+    {
+     "answer": "Denver International Airport baggage system",
+     "why": "Project management failure more than a software bug"
+    },
+    {
+     "answer": "Windows Metafile vulnerability",
+     "why": "Desktop security hole, not safety-critical"
+    },
+    {
+     "answer": "Cloudbleed",
+     "why": "Web proxy leak, not safety-critical"
+    },
+    {
+     "answer": "Stagefright",
+     "why": "Android media library vuln, not safety-critical or embedded"
+    },
+    {
+     "answer": "Zerologon",
+     "why": "Enterprise authentication flaw, not safety-critical"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a CS student who reads textbooks",
+   "objects_to": [
+    {
+     "answer": "Pentium F00F bug",
+     "why": "Hardware flaw, not a textbook software case"
+    },
+    {
+     "answer": "Cyrix coma bug",
+     "why": "Obscure CPU bug, not a classic software case study"
+    },
+    {
+     "answer": "Zombieload",
+     "why": "Microarchitectural side channel, not a classic software failure"
+    },
+    {
+     "answer": "Downfall",
+     "why": "Recent CPU side channel, not a textbook case"
+    },
+    {
+     "answer": "Retbleed",
+     "why": "Recent CPU side channel, not a textbook case"
+    },
+    {
+     "answer": "Hertzbleed",
+     "why": "Recent CPU side channel, not a textbook case"
+    },
+    {
+     "answer": "Dirty Pipe",
+     "why": "Kernel vuln, not a classic textbook failure"
+    },
+    {
+     "answer": "Excel gene name bug",
+     "why": "Not a classic textbook case study"
+    }
+   ],
+   "bothered": "mild"
+  },
+  {
+   "who": "a tech-savvy gamer and hobbyist who is not a programmer",
+   "objects_to": [
+    {
+     "answer": "Ariane 5 Flight 501",
+     "why": "Rocket failure, not something I experienced as a consumer"
+    },
+    {
+     "answer": "Mars Polar Lander",
+     "why": "Space probe, not consumer software"
+    },
+    {
+     "answer": "Phobos 1",
+     "why": "Soviet space probe, not a consumer failure"
+    },
+    {
+     "answer": "Clementine",
+     "why": "Spacecraft, not a crash or bad update I know of"
+    },
+    {
+     "answer": "Mariner 1",
+     "why": "Old rocket, not consumer software"
+    },
+    {
+     "answer": "Patriot missile Dhahran failure",
+     "why": "Military system, not consumer-facing"
+    },
+    {
+     "answer": "LazyFP",
+     "why": "Obscure CPU vulnerability, not a crash or bad update"
+    },
+    {
+     "answer": "Foreshadow",
+     "why": "CPU side-channel vulnerability, not a crash or broken launch"
+    }
+   ],
+   "bothered": "strong"
+  }
+ ]
+}
