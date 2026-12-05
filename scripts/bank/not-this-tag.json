@@ -393,6 +393,9 @@
   "TOSCA": [
    "tosca"
   ],
+  "Vimscript": [
+   "vim"
+  ],
   "WinBatch": [
    "batch-file"
   ],
@@ -1129,6 +1132,11 @@
   ],
   "PubSub": [
    "publish-subscribe"
+  ]
+ },
+ "serialization-format": {
+  "JSONC": [
+   "json-c"
   ]
  },
  "sigint-codename": {

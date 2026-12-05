@@ -1503,6 +1503,56 @@ class Recency(unittest.TestCase):
         self.assertEqual(S.RECENCY_LIFT, {"heisenbug": "race", "race": "leak", "leak": "npe"})
 
 
+class HnArchive(unittest.TestCase):
+    """hn-archive.py (2026-12-05): a local copy of Hacker News for recency counts. The server reports an error that
+    strikes mid-answer inside the body, so a file is kept only when its lines are what the server itself counts; and
+    a count must mean what the search service's meant: whole words in order, a context word as the start of a word."""
+
+    def setUp(self):
+        self.HN = load("hn_archive_t", "scripts/bank/hn-archive.py")
+
+    def body(self, *lines: str) -> bytes:
+        import gzip
+        return gzip.compress("\n".join(lines).encode())
+
+    def test_a_short_broken_or_disordered_file_is_refused(self):
+        ok = self.body('{"id": 10}', '{"id": 11}')
+        self.HN.checked(ok, 10, 20, 2)
+        with self.assertRaisesRegex(RuntimeError, "the server counts 3"):
+            self.HN.checked(ok, 10, 20, 3)
+        with self.assertRaisesRegex(RuntimeError, "not JSON"):  # the server's error text in place of a row
+            self.HN.checked(self.body('{"id": 10}', "Code: 159. DB::Exception: Timeout exceeded"), 10, 20, 2)
+        with self.assertRaisesRegex(RuntimeError, "out of order or out of range"):
+            self.HN.checked(self.body('{"id": 11}', '{"id": 10}'), 10, 20, 2)
+        with self.assertRaisesRegex(RuntimeError, "out of order or out of range"):
+            self.HN.checked(self.body('{"id": 10}', '{"id": 20}'), 10, 20, 2)
+
+    def test_phrases_are_whole_words_in_order_and_a_context_word_starts_a_word(self):
+        import sqlite3
+        db = sqlite3.connect(":memory:")
+        self.HN.schema(db)
+        post = {"parent": 0, "title": "", "url": "", "deleted": 0, "dead": 0}
+        n = self.HN.add(db, [
+            {**post, "id": 1, "time": 10, "by": "ann", "title": "Ghostty 1.0", "url": "https://ghostty.org/", "text": ""},
+            {**post, "id": 2, "time": 11, "by": "bob", "parent": 1,
+             "text": 'From foot to <i>Ghostty</i>: both terminals do. HTTP&#x2F;402, <a href="https:&#x2F;&#x2F;x402.org" rel="nofollow">x4...</a>, C++'},
+            {**post, "id": 3, "time": 12, "by": "cat", "parent": 1, "text": "ghostty", "dead": 1},
+            {**post, "id": 4, "time": 13, "by": "dee", "parent": 1, "text": "ghostty", "deleted": 1}])
+        self.assertEqual(n, 2)  # dead and deleted posts are not indexed
+        ids = lambda phrase, context=None: [m[2] for m in self.HN.mentions(db, (phrase, context))]  # noqa: E731
+        self.assertEqual(ids("ghostty"), [1, 2])       # title, link and text, any case, tags dropped
+        self.assertEqual(ids("http 402"), [2])         # entities decoded: "HTTP/402" is the words http, 402
+        self.assertEqual(ids("x402"), [2])             # a link's address counts, as it does in the search service
+        self.assertEqual(ids("c++"), [2])
+        self.assertEqual(ids("c"), [])                 # + and # are part of a word: "c" is not "c++"
+        self.assertEqual(ids("ghost"), [])             # a phrase is whole words
+        self.assertEqual(ids("foot", "terminal"), [2])  # the context word may be the start of a word
+        self.assertEqual(ids("foot", "kernel"), [])
+        self.assertEqual(ids("ghostty 1"), [1])
+        self.assertEqual(ids("1 0 https"), [])         # a phrase never runs from the title into the link
+        self.assertEqual(self.HN.mentions(db, ("bob", None)), [(11, "bob", 2, 1)])  # the author is searched too
+
+
 if __name__ == "__main__":
     unittest.main()
 
