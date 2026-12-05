@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nullion · review</title>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <span class="wm">null<i>i</i>on · review</span>
+    <nav class="tabs" id="tabs"></nav>
+    <div class="filters" id="filters"></div>
+    <input id="search" class="search" type="search" placeholder="/ search" autocomplete="off">
+    <div class="prog"><span id="progtxt"></span><span class="bar"><i class="s" id="pbSeen"></i><i id="pbDec"></i></span></div>
+  </header>
+  <div class="split">
+    <nav class="list" id="list"></nav>
+    <main class="det" id="det"><div class="page" id="page"></div></main>
+  </div>
+  <footer class="keys"><span><kbd>J</kbd> <kbd>K</kbd> move</span><span><kbd>X</kbd> tick</span><span><kbd>H</kbd> hold</span><span><kbd>O</kbd> object</span><span><kbd>N</kbd> note</span><span><kbd>/</kbd> search</span><span id="saved" class="saved"></span></footer>
+</div>
+<div id="fault" class="fault" hidden></div>
+<script type="module" src="./main.ts"></script>
+</body>
+</html>

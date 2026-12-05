@@ -10,9 +10,17 @@ decisions are applied). This format is a work in progress; change it when a roun
 - **Priority order, always.** Items go best-first (or most-urgent-first), both across the sheet and within each
   section, and the sheet's header says what the ranking weighs. A sheet is never alphabetical or in harvest order.
   The owner reads from the top and may stop anywhere, so the top must be what matters most.
-- **One decision per item.** Each item is a `- [ ]` line (or `- [x]` for one Claude recommends) that the owner ticks,
-  unticks or annotates. Owner notes go on the lines right under the item and are kept verbatim in later
-  rounds.
+- **One decision per item.** Each item is a `- [ ] **N. Title** · meta · meta` line (or `- [x]` for one Claude
+  recommends) that the owner ticks, unticks or annotates, then its fields as `  - key: value` lines (deeper lines
+  belong to the field above). Any other line starting `- [` is a broken sheet: the review surface refuses it.
+- **The owner's line.** The owner's note and verdict go in one `  - owner: …` line right under the item line,
+  written by the review surface or by hand: `owner: reword ok`, `owner: hold: ask again next round` (don't build it
+  yet; it is also unticked), `owner: object: build it anyway` (disagrees with Claude's call). Applying a sheet reads
+  the tick and this line; later rounds keep it verbatim.
+- **Split by reason (owner, 2026-12-05).** An item goes under "needs you" only when it carries a named reason, as a
+  field: `needs you: <why>` (the general one), `held`, `vet`, or a `recommended fix`. Everything else is Claude's
+  call, which stands unless the owner objects; a confidence rank is not a reason. Keep "needs you" short: it is the
+  part the owner must read.
 - **Reasons and examples with every item.** An item that asks for a yes/no carries why Claude recommends it, the
   risks, and concrete examples, so the decision can be made without opening another file.
 - **Say how to hand it back.** The header says what to do when done ("tick, then tell Claude: it builds the ticked
@@ -28,6 +36,18 @@ decisions are applied). This format is a work in progress; change it when a roun
   versions). At the end of a session, re-read `REVIEW.md` for anything the session made stale. Things to check:
   a sheet whose items are all built; counts that moved (approved categories, duplicates, links); commands or tools
   that were replaced; items blocked on the owner that the work raised (scope questions, failed gates).
+
+## The review surface
+
+`npm run review` (http://127.0.0.1:4871; `review/`, owner-picked 2026-12-05, replacing the old review desk) shows
+any `REVIEW-*.md` in `REVIEW.md`'s order: a list (needs you first, then Claude's calls by section, each section's
+prose as a page) and the item on bond paper, with its reason box, the picks with the game's tier icons, and a
+pencil note. Keys: J/K move, X tick, H hold, O object, N note, / search. Every action writes the sheet itself
+(`review/sheet.ts`, atomic rename) and the page re-reads a sheet when anything else changes it, so an agent can
+edit a sheet the owner has open. Which items the owner has looked at is progress, not a decision: it lives in
+`.review-seen/<sheet>.json` (gitignored). The tokens and binder palette are read from the game's stylesheets,
+never copied. `review/sheet.test.ts` parses every sheet in the checkout: a sheet the surface can't read fails the
+tests.
 
 ## Category proposals: the phases
 

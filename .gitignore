@@ -20,3 +20,6 @@ design/misses/*.llm.log
 design/recall/*.llm.log
 design/discover/*.json
 bank/drafts/
+
+# Review surface: which sheet items the owner has looked at (progress, not decisions)
+.review-seen/

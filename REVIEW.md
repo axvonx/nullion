@@ -1,7 +1,8 @@
 # Owner review queue
 
-Updated 2026-12-05 (0.10.0-alpha). Things only the owner can decide, most important first. Tick or delete items as
-they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
+Updated 2026-12-05 (0.10.0-alpha). Things only the owner can decide, most important first. Read and decide the sheets
+in `npm run review` (http://127.0.0.1:4871: ticks, holds, objections and notes go straight into the sheet), or edit
+them by hand. Tick or delete items as they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
 
