@@ -2070,8 +2070,12 @@ def run_stages(run: Run, stages: list[str], dry: bool, force: bool) -> None:
                     # Never leave the previous run's (maybe passing) report standing: say what failed, and why the
                     # full report is missing. A failure here too propagates (chained to the stage's).
                     why = f"{type(rep).__name__}: {str(rep)[:300]}"
-                    write_pipeline_section(run, ["## Pipeline report", "", f"**INCOMPLETE RUN: stage {stage} failed: "
-                                                 f"{str(e)[:300]}**", "", f"The full report could not be written ({why}).", ""])
+                    try:
+                        write_pipeline_section(run, ["## Pipeline report", "", f"**INCOMPLETE RUN: stage {stage} failed: "
+                                                     f"{str(e)[:300]}**", "", f"The full report could not be written ({why}).", ""])
+                    except Exception as again:  # the report file itself is the trouble: still a PIPELINE FAILED line
+                        raise PipelineError(f"stage {stage} failed ({str(e)[:300]}), and its report could not be written "
+                                            f"({why}; {type(again).__name__}: {str(again)[:200]})") from e
                     entry["report_error"] = why
                     run.save()
                     print(f"[{run.cid}] the failure report could not be written: {why}", file=sys.stderr, flush=True)
