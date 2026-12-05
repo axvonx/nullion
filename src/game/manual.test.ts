@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { openStore } from '../storage';
 import {
   MANUAL_ENTRIES,
   MANUAL_RARITIES,
@@ -38,7 +39,7 @@ describe('Field Manual registry & store', () => {
   });
 
   it('tracks multi-layer sightings, defaults highest layer, manages unread glow, and supports debug unlock-all', () => {
-    const store = new ManualStore(null);
+    const store = new ManualStore(openStore(null, true));
     expect(store.foundCount()).toBe(0);
     expect(store.unreadCount()).toBe(0);
 

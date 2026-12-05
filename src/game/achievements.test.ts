@@ -12,28 +12,10 @@ import {
   type AchievementDef,
   type AchievementRecords,
 } from './achievements';
-import type { SaveStorage } from './daily-save';
+import { openStore } from '../storage';
+import { MemStorage } from '../test-support/mem-storage';
 import type { RunResult } from './endless-save';
 import type { DayResult } from './stats';
-
-class MemStorage implements SaveStorage {
-  readonly m = new Map<string, string>();
-  get length() {
-    return this.m.size;
-  }
-  key(i: number) {
-    return [...this.m.keys()][i] ?? null;
-  }
-  getItem(k: string) {
-    return this.m.get(k) ?? null;
-  }
-  setItem(k: string, v: string) {
-    this.m.set(k, v);
-  }
-  removeItem(k: string) {
-    this.m.delete(k);
-  }
-}
 
 const day = (d: number, t: (TierId | null)[]): DayResult => ({ d, t });
 const run = (at: number, d: number): RunResult => ({ at, s: 1, d, t: {}, m: 0, h: 3 });
@@ -84,22 +66,22 @@ describe('achievements are computed from records', () => {
 });
 
 describe('opened achievements are the one saved piece', () => {
-  it('round-trips, reads missing storage as none, and treats nothing stored as nothing opened', () => {
-    const s = new MemStorage();
-    expect(loadOpened(null)).toEqual({ kind: 'none' });
+  it('round-trips, and reads nothing stored (or no storage) as nothing opened', () => {
+    const s = openStore(new MemStorage(), true);
+    expect(loadOpened(openStore(null, true))).toEqual({ kind: 'ok', opened: new Set() });
     expect(loadOpened(s)).toEqual({ kind: 'ok', opened: new Set() });
     expect(saveOpened(s, new Set(['b', 'a']))).toBe(true);
     expect(loadOpened(s)).toEqual({ kind: 'ok', opened: new Set(['a', 'b']) });
-    expect(saveOpened(null, new Set())).toBe(false);
+    expect(saveOpened(openStore(null, true), new Set())).toBe(false);
   });
 
-  it('removes and reports an unreadable value', () => {
-    const s = new MemStorage();
-    saveOpened(s, new Set(['a']));
-    const key = [...s.m.keys()][0]!;
-    s.setItem(key, '{"not":"a list"}');
+  it('quarantines and reports an unreadable value', () => {
+    const mem = new MemStorage();
+    const s = openStore(mem, true);
+    mem.setItem('nullion.debug.achievements.opened', '{"not":"a list"}');
     const r = loadOpened(s);
     expect(r.kind).toBe('invalid');
-    expect(s.getItem(key)).toBeNull();
+    expect(mem.getItem('nullion.debug.achievements.opened')).toBeNull();
+    expect(mem.getItem('nullion.debug.quarantine.achievements.opened')).toBe('{"not":"a list"}');
   });
 });

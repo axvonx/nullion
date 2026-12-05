@@ -13,6 +13,7 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 - **Two tabs across midnight:** a tab still playing yesterday no longer deletes today's save from another tab.
 - **Unreadable saved data is reported:** settings (sound, motion, autocorrect) and other saved data that can't be read
   are reset with a notice; settings used to reset silently.
+- **The Field Manual opens at its title page once** after this update (where it remembers the last page changed).
 - **The finale is crisp on big screens:** its foreground sprites were stretched (×1.33 at 1440p, ×2 at 4K).
 
 ## 0.8.3-alpha — 2026-12-05

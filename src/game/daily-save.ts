@@ -1,10 +1,9 @@
 import { enforce } from '../core/enforce';
 import type { StackMode } from '../core/layers';
 import { rulesFor } from '../core/modes';
-import { ANY, InvalidRecord, type Codec, type SaveStorage, type Store } from '../storage';
+import { ANY, InvalidRecord, type Codec, type Store } from '../storage';
 import { Game, InvalidSaveError } from './game';
 
-export type { SaveStorage };
 
 /**
  * Only the real daily game persists. Endless and every debug mode (unlimited, a chosen date, no timer, scroll-only,
@@ -59,13 +58,4 @@ export function saveDaily(store: Store, game: Game): void {
 /** Remove today's saved game from storage (used by the debug menu's "Restart day"). */
 export function clearDaily(store: Store, puzzle: number): void {
   store.family('daily.*', ANY).at(String(puzzle)).remove();
-}
-
-/** Browser storage, or null when it is unavailable (private mode, blocked site data). */
-export function browserStorage(): SaveStorage | null {
-  try {
-    return typeof localStorage === 'undefined' ? null : localStorage;
-  } catch {
-    return null;
-  }
 }

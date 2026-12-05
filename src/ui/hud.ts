@@ -37,9 +37,22 @@ import { wordmarkCanvas } from './wordmark';
 import { browserFetchJson, checkOutside } from '../game/outside-check';
 import { mountUiScale, toCss } from './ui-scale';
 import { recordMiss } from '../game/misses';
-import { browserStorage } from '../game/daily-save';
-import { storageKey } from '../keys';
+import { InvalidRecord, store, type Codec } from '../storage';
 import { ENDLESS_SINGULARITY_DEPTH, prepareSingularityScore, SingularityFinale, type SingularityClip } from '../render/singularity';
+
+/** The answer being typed, kept across a reload of the same round (`k` is the round's draftScope). */
+interface Draft {
+  k: string;
+  v: string;
+}
+const DRAFT_CODEC: Codec<Draft> = {
+  decode(j) {
+    const d = j as Partial<Draft> | null;
+    if (d && typeof d.k === 'string' && typeof d.v === 'string') return { k: d.k, v: d.v };
+    throw new InvalidRecord('the saved draft answer was not readable');
+  },
+};
+const draftRecord = () => store.record('draft', DRAFT_CODEC);
 
 /** Below this share of the answer time left, the watchdog goes into its low-time state. */
 export const LOW_TIME = 0.25;
@@ -596,46 +609,22 @@ ${REVEAL_HTML}`;
   }
 
   private saveDraft() {
-    const storage = browserStorage();
-    if (!storage) return;
     const key = this.draftScope(this.game);
     const val = this.input.value;
-    try {
-      if (!key || !val) storage.removeItem(storageKey('draft'));
-      else storage.setItem(storageKey('draft'), JSON.stringify({ k: key, v: val }));
-    } catch {
-      /* unavailable storage is an expected condition */
-    }
+    if (!key || !val) draftRecord().remove();
+    else draftRecord().write({ k: key, v: val }); // unavailable or full: the draft just isn't kept
   }
 
   private clearDraft() {
-    const storage = browserStorage();
-    if (!storage) return;
-    try {
-      storage.removeItem(storageKey('draft'));
-    } catch {
-      /* unavailable storage is an expected condition */
-    }
+    draftRecord().remove();
   }
 
   private restoreDraft(g: Game) {
     const key = this.draftScope(g);
-    const storage = browserStorage();
-    if (!key || !storage) {
-      this.input.value = '';
+    const r = key ? draftRecord().read() : null;
+    if (r?.kind === 'ok' && r.value.k === key) {
+      this.input.value = r.value.v;
       return;
-    }
-    try {
-      const raw = storage.getItem(storageKey('draft'));
-      if (raw) {
-        const parsed = JSON.parse(raw) as { k?: unknown; v?: unknown };
-        if (parsed.k === key && typeof parsed.v === 'string') {
-          this.input.value = parsed.v;
-          return;
-        }
-      }
-    } catch {
-      /* ignore corrupt draft */
     }
     this.input.value = '';
   }
@@ -1061,7 +1050,7 @@ ${REVEAL_HTML}`;
         this.clearDraft();
         this.input.classList.remove('corrected');
         const lk = r!.locked;
-        if (!r!.buzzer.accepted) recordMiss(browserStorage(), { q: r!.question.id, prompt: r!.question.prompt, guess: r!.buzzer.guess, at: this.clock() });
+        if (!r!.buzzer.accepted) recordMiss(store, { q: r!.question.id, prompt: r!.question.prompt, guess: r!.buzzer.guess, at: this.clock() });
         if (r!.buzzer.accepted && lk && this.scene) {
           this.els.feedback!.className = 'feedback ok';
           this.els.feedback!.textContent = lk.corrected ? text('console.corrected', { name: lk.entry.name }) : '';
@@ -1314,7 +1303,7 @@ ${REVEAL_HTML}`;
         replay(this.els.console!, 'reject');
         scene.rejectNudge();
         sound.reject(layerAt(scene.displayDepth, g.mode).id);
-        if (cur) recordMiss(browserStorage(), { q: cur.question.id, prompt: cur.question.prompt, guess: res.guess, at: this.clock() });
+        if (cur) recordMiss(store, { q: cur.question.id, prompt: cur.question.prompt, guess: res.guess, at: this.clock() });
         if (this.outsideTier) this.lookOutside(res.guess, this.outsideTier, scene, g);
         return;
       }

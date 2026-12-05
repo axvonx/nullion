@@ -5,8 +5,8 @@ import { LAYER_ART } from '../layers';
 import { DEBUG } from '../keys';
 import type { ManualEntry, ManualRarity, ManualSighting } from '../data/manual-format';
 import { MANUAL_ENTRIES } from './manual-registry';
-import { browserStorage, type SaveStorage } from './daily-save';
-import { fromV1, InvalidManualSave, MANUAL_V1_KEY, MANUAL_V2_KEY, parseV2, prune, type ManualSaveV2, type Stamp } from './manual-save';
+import { store as appStore, type Store } from '../storage';
+import { MANUAL_V1, MANUAL_V2, prune, type ManualSaveV2, type Stamp } from './manual-save';
 
 /**
  * Field Manual ("MAN(7) · Field Manual") — Volume I character & specimen registry + persistent discovery store.
@@ -129,66 +129,45 @@ export class ManualStore {
   private loadNotice: string | undefined;
 
   constructor(
-    private storage: SaveStorage | null,
+    private store: Store,
     private opts: ManualStoreOptions = { now: Date.now, migrateV1: false },
   ) {
     this.load();
   }
 
-  /** Read v2 (or migrate v1). A corrupt save is removed and reported once via takeLoadNotice(); storage trouble is "no save". */
+  /** Read v2 (or migrate v1). A corrupt save is quarantined and reported once via takeLoadNotice(); unavailable
+   *  storage is "no save". */
   private load() {
-    const s = this.storage;
-    if (!s) return;
-    let raw: string | null;
-    let v1: string | null = null;
-    try {
-      raw = s.getItem(MANUAL_V2_KEY);
-      if (raw === null && this.opts.migrateV1) v1 = s.getItem(MANUAL_V1_KEY);
-    } catch {
+    let r = this.store.record('manual.v2', MANUAL_V2, { callerReports: true }).read();
+    let fromV1 = false;
+    if (r.kind === 'none' && this.opts.migrateV1) {
+      r = this.store.record('manual.v1', MANUAL_V1, { callerReports: true }).read();
+      fromV1 = r.kind === 'ok';
+    }
+    if (r.kind === 'none') return;
+    if (r.kind === 'invalid') {
+      this.loadNotice = text('notices.manual.unreadable', { reason: r.reason });
       return;
     }
-    if (raw === null && v1 === null) return;
-    let save: ManualSaveV2;
-    try {
-      save = raw !== null ? parseV2(raw) : fromV1(v1!);
-    } catch (e) {
-      if (!(e instanceof InvalidManualSave)) throw e; // a bug in the parser, not a bad save
-      this.loadNotice = text('notices.manual.unreadable', { reason: e.message });
-      this.remove(raw !== null ? MANUAL_V2_KEY : MANUAL_V1_KEY);
-      return;
-    }
-    const { save: clean, dropped } = prune(save, (id, layer) => BY_ID.get(id)?.sightings.some((x) => x.layer === layer) ?? false);
+    const { save: clean, dropped } = prune(r.value, (id, layer) => BY_ID.get(id)?.sightings.some((x) => x.layer === layer) ?? false);
     if (dropped.length) this.loadNotice = text('notices.manual.dropped', { pages: dropped.join(', ') });
     for (const [id, layers] of Object.entries(clean.seen)) this.found.set(id, new Map(Object.entries(layers) as [LayerId, Stamp][]));
     for (const w of clean.wet) this.wet.add(w);
     for (const l of clean.reached ?? []) if (LAYER_ORDER.has(l as LayerId)) this.reached.add(l as LayerId);
-    if (v1 !== null || dropped.length) {
+    if (fromV1 || dropped.length) {
       this.save();
-      if (v1 !== null) this.remove(MANUAL_V1_KEY);
-    }
-  }
-
-  private remove(key: string) {
-    try {
-      this.storage?.removeItem(key);
-    } catch {
-      /* unavailable storage */
+      if (fromV1) this.store.record('manual.v1', MANUAL_V1).remove();
     }
   }
 
   private save() {
-    if (!this.storage) return;
     const obj: ManualSaveV2 = {
       v: 2,
       seen: Object.fromEntries([...this.found].map(([id, layers]) => [id, Object.fromEntries(layers)])),
       wet: [...this.wet],
       reached: [...this.reached],
     };
-    try {
-      this.storage.setItem(MANUAL_V2_KEY, JSON.stringify(obj));
-    } catch {
-      /* quota or blocked storage is an expected condition */
-    }
+    this.store.record('manual.v2', MANUAL_V2).write(obj); // unavailable or full: this page still has it
   }
 
   /** The load problem to show the player, once. */
@@ -336,4 +315,4 @@ export class ManualStore {
   }
 }
 
-export const manualStore = new ManualStore(browserStorage(), { now: () => Date.now(), migrateV1: !DEBUG });
+export const manualStore = new ManualStore(appStore, { now: () => Date.now(), migrateV1: !DEBUG });

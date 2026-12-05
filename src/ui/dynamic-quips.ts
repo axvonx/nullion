@@ -1,9 +1,8 @@
 // The live quip controller: binds the pure quip engine (src/game/quip-engine.ts) to the HUD, the DOM
-// and localStorage. The engine decides which line to say; this file watches the game and shows it.
+// and saved state (src/storage.ts). The engine decides which line to say; this file watches the game and shows it.
 import { isSignificantFuzzyMatch } from '../core/match';
 import { layerAt, layerIndexAt, layersFor } from '../core/modes';
-import { storageKey } from '../keys';
-import { store } from '../storage';
+import { InvalidRecord, store, type Codec } from '../storage';
 import { loadBest } from '../game/endless-save';
 import type { Game, Round } from '../game/game';
 import {
@@ -28,13 +27,15 @@ function clamp(v: number, lo: number, hi: number): number {
 // ---------------------------------------------------------------------------
 
 const DEBUG_LOG = import.meta.env.DEV || import.meta.env.VITE_DEBUG === '1';
-const TOGGLE_KEY = storageKey('quips.enabled');
-const RUN_STATE_KEY_DAILY = storageKey('quips.run.daily');
-const RUN_STATE_KEY_ENDLESS = storageKey('quips.run.endless');
-
-function runStateKeyFor(g: Game): string {
-  return g.mode === 'daily' ? RUN_STATE_KEY_DAILY : RUN_STATE_KEY_ENDLESS;
-}
+/** The toggle is stored as 0 or 1 (what earlier builds wrote, as the strings '0' and '1'). */
+const TOGGLE: Codec<boolean> = {
+  decode(j) {
+    if (j === 0 || j === 1) return j === 1;
+    throw new InvalidRecord(`the quips toggle was ${JSON.stringify(j)}, not 0 or 1`);
+  },
+  encode: (on) => (on ? 1 : 0),
+};
+const toggleRecord = () => store.record('quips.enabled', TOGGLE);
 
 function heartsOf(g: Game): number {
   return g.mode === 'endless' ? g.hearts : 3;
@@ -50,6 +51,23 @@ interface PersistedQuipRun {
   prevDepth: number;
   prevBestDepth: number | null;
 }
+
+const isNum = (x: unknown) => typeof x === 'number' && Number.isFinite(x);
+const RUN_CODEC: Codec<PersistedQuipRun> = {
+  decode(j) {
+    const r = j as Partial<PersistedQuipRun> | null;
+    const st = r?.state as Record<string, unknown> | undefined;
+    const lists = ['usedLines', 'oneOffsFired', 'milestonesFired'];
+    if (!r || r.v !== 2 || typeof r.runKey !== 'string' || typeof st !== 'object' || st === null || !Array.isArray(r.history) ||
+      !isNum(r.prevHearts) || !isNum(r.prevDepth) || !(r.prevBestDepth === null || isNum(r.prevBestDepth)) ||
+      lists.some((k) => st[k] !== undefined && !Array.isArray(st[k])))
+      throw new InvalidRecord('the saved quip state was not readable');
+    return r as PersistedQuipRun;
+  },
+};
+/** One saved quip run per mode that has one: `quips.run.daily` and `quips.run.endless`. */
+const runRecord = (mode: 'daily' | 'endless') => store.family('quips.run.*', RUN_CODEC).at(mode);
+const runRecordFor = (g: Game) => runRecord(g.mode === 'daily' ? 'daily' : 'endless');
 
 function runKeyFor(g: Game): string {
   return `${g.mode}:${g.mode === 'daily' ? g.puzzle : g.seed}`;
@@ -71,13 +89,8 @@ export interface DynamicQuipsController {
 }
 
 export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQuipsController {
-  let enabled = true;
-  try {
-    const saved = localStorage.getItem(TOGGLE_KEY);
-    if (saved === '0') enabled = false;
-  } catch {
-    enabled = true;
-  }
+  const savedToggle = toggleRecord().read();
+  let enabled = savedToggle.kind === 'ok' ? savedToggle.value : true;
 
   let runGame: Game | null = null;
   let state: QuipRunState = createRunState('daily', 42);
@@ -130,59 +143,44 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   };
 
   const clearPersistedRun = (g?: Game) => {
-    try {
-      if (g) localStorage.removeItem(runStateKeyFor(g));
-      else {
-        localStorage.removeItem(RUN_STATE_KEY_DAILY);
-        localStorage.removeItem(RUN_STATE_KEY_ENDLESS);
-      }
-    } catch {
-      /* ignore storage errors */
+    if (g) runRecordFor(g).remove();
+    else {
+      runRecord('daily').remove();
+      runRecord('endless').remove();
     }
   };
 
   const savePersistedRun = (g: Game) => {
-    try {
-      const payload: PersistedQuipRun = {
-        v: 2,
-        runKey: runKeyFor(g),
-        state: serializeRunState(state),
-        history: historyList,
-        prevHearts,
-        prevDepth,
-        prevBestDepth: Number.isFinite(prevBestDepth) ? prevBestDepth : null,
-      };
-      localStorage.setItem(runStateKeyFor(g), JSON.stringify(payload));
-    } catch {
-      /* ignore storage errors */
-    }
+    runRecordFor(g).write({
+      v: 2,
+      runKey: runKeyFor(g),
+      state: serializeRunState(state),
+      history: historyList,
+      prevHearts,
+      prevDepth,
+      prevBestDepth: Number.isFinite(prevBestDepth) ? prevBestDepth : null,
+    }); // unavailable or full: quips just start over after a reload
   };
 
   const loadPersistedRun = (g: Game): boolean => {
-    try {
-      const raw = localStorage.getItem(runStateKeyFor(g));
-      if (!raw) return false;
-      const parsed = JSON.parse(raw) as Partial<PersistedQuipRun>;
-      if (parsed.v !== 2 || parsed.runKey !== runKeyFor(g) || !parsed.state || !Array.isArray(parsed.history)) {
-        return false;
-      }
-      const completed = completedRoundsCount(g);
-      // A restarted run has 0 completed rounds (or fewer than the saved history): start clean.
-      if (completed === 0 || parsed.history.length > completed) {
-        clearPersistedRun(g);
-        return false;
-      }
-      state = deserializeRunState(parsed.state);
-      historyList = parsed.history;
-      lastDec = historyList.length > 0 ? historyList[historyList.length - 1]! : null;
-      prevHearts = typeof parsed.prevHearts === 'number' ? parsed.prevHearts : heartsOf(g);
-      prevDepth = typeof parsed.prevDepth === 'number' ? parsed.prevDepth : g.depth;
-      prevBestDepth = typeof parsed.prevBestDepth === 'number' ? parsed.prevBestDepth : Infinity;
-      return true;
-    } catch {
+    const r = runRecordFor(g).read(); // an unreadable one is quarantined; the app's notice says so
+    if (r.kind !== 'ok' || r.value.runKey !== runKeyFor(g)) return false; // another day's or run's: not this one
+    const saved = r.value;
+    const completed = completedRoundsCount(g);
+    // A restarted run has 0 completed rounds (or fewer than the saved history): start clean.
+    if (completed === 0 || saved.history.length > completed) {
+      clearPersistedRun(g);
       return false;
     }
+    state = deserializeRunState(saved.state);
+    historyList = saved.history;
+    lastDec = historyList.length > 0 ? historyList[historyList.length - 1]! : null;
+    prevHearts = saved.prevHearts;
+    prevDepth = saved.prevDepth;
+    prevBestDepth = saved.prevBestDepth ?? Infinity;
+    return true;
   };
+
 
   const ensureRun = (g: Game) => {
     if (runGame === g) return;
@@ -424,11 +422,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     isEnabled: () => enabled,
     setEnabled(on: boolean) {
       enabled = on;
-      try {
-        localStorage.setItem(TOGGLE_KEY, on ? '1' : '0');
-      } catch {
-        /* ignore storage errors */
-      }
+      toggleRecord().write(on); // unavailable or full: applies to this page only
       applyHook();
       emit();
     },

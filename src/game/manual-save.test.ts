@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { MANUAL_V1_KEY, MANUAL_V2_KEY } from './manual-save';
+import { openStore } from '../storage';
 import { ManualStore } from './manual';
 
 /** An in-memory Storage. */
@@ -18,12 +18,16 @@ function mem(init: Record<string, string> = {}) {
 }
 
 const NOW = Date.UTC(2026, 10, 26, 18, 0);
+/** The keys as a production store names them: v1 predates the build prefix and was shared by both builds. */
+const MANUAL_V1_KEY = 'nullion.manual.v1';
+const MANUAL_V2_KEY = 'nullion.manual.v2';
+const prod = (m: ReturnType<typeof mem> | null) => openStore(m, false);
 
 describe('Field Manual save v2', () => {
   it('records first sightings with date, puzzle and prompt; later sightings never overwrite the stamp', () => {
     const s = mem();
     let t = NOW;
-    const store = new ManualStore(s, { now: () => t, migrateV1: false });
+    const store = new ManualStore(prod(s), { now: () => t, migrateV1: false });
     store.setContext(() => ({ puzzle: 12, prompt: 'Name a type of lock' }));
     store.log('lock-ness', 'kernel');
     t += 86_400_000;
@@ -36,7 +40,7 @@ describe('Field Manual save v2', () => {
   });
 
   it('keeps fresh stamps wet until the page is viewed, per appearance', () => {
-    const store = new ManualStore(mem(), { now: () => NOW, migrateV1: false });
+    const store = new ManualStore(prod(mem()), { now: () => NOW, migrateV1: false });
     store.log('lock-ness', 'kernel');
     store.log('lock-ness', 'firmware');
     expect(store.isWet('lock-ness', 'kernel')).toBe(true);
@@ -51,12 +55,12 @@ describe('Field Manual save v2', () => {
 
   it('round-trips through storage', () => {
     const s = mem();
-    const a = new ManualStore(s, { now: () => NOW, migrateV1: false });
+    const a = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
     a.setContext(() => ({ puzzle: 12, prompt: 'Name a type of lock' }));
     a.log('lock-ness', 'kernel');
     a.log('crit-songbird', 'application');
     a.markRead('crit-songbird');
-    const b = new ManualStore(s, { now: () => NOW, migrateV1: false });
+    const b = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
     expect(b.takeLoadNotice()).toBeUndefined();
     expect(b.firstSeen('lock-ness', 'kernel')).toEqual({ at: NOW, puzzle: 12, prompt: 'Name a type of lock' });
     expect(b.isWet('lock-ness', 'kernel')).toBe(true);
@@ -66,7 +70,7 @@ describe('Field Manual save v2', () => {
 
   it('migrates a v1 save once: undated sightings, unread entries wet, v1 key removed', () => {
     const s = mem({ [MANUAL_V1_KEY]: JSON.stringify({ found: { 'lock-ness': ['kernel', 'firmware'], 'crit-songbird': ['application'] }, unread: ['lock-ness'] }) });
-    const store = new ManualStore(s, { now: () => NOW, migrateV1: true });
+    const store = new ManualStore(prod(s), { now: () => NOW, migrateV1: true });
     expect(store.firstSeen('lock-ness', 'firmware')).toEqual({ at: null, puzzle: null });
     expect(store.isWet('lock-ness', 'kernel')).toBe(true);
     expect(store.isUnread('crit-songbird')).toBe(false);
@@ -75,12 +79,13 @@ describe('Field Manual save v2', () => {
     expect(store.takeLoadNotice()).toBeUndefined();
   });
 
-  it('a corrupt save is removed and reported, never silently reset', () => {
+  it('a corrupt save is quarantined and reported, never silently reset', () => {
     for (const bad of ['{not json', JSON.stringify({ v: 2, seen: 'nope', wet: [] }), JSON.stringify({ v: 7 })]) {
       const s = mem({ [MANUAL_V2_KEY]: bad });
-      const store = new ManualStore(s, { now: () => NOW, migrateV1: false });
+      const store = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
       expect(store.foundCount()).toBe(0);
       expect(s.raw.has(MANUAL_V2_KEY)).toBe(false);
+      expect(s.raw.get('nullion.quarantine.manual.v2')).toBe(bad);
       expect(store.takeLoadNotice(), bad).toMatch(/Field Manual/);
       expect(store.takeLoadNotice()).toBeUndefined(); // reported once
     }
@@ -94,27 +99,27 @@ describe('Field Manual save v2', () => {
         wet: ['renamed-thing|kernel'],
       }),
     });
-    const store = new ManualStore(s, { now: () => NOW, migrateV1: false });
+    const store = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
     expect(store.foundLayers('lock-ness')).toEqual(['kernel']);
     expect(store.takeLoadNotice()).toMatch(/renamed-thing/);
     // The cleaned save is written back, so the notice doesn't repeat on the next load.
-    expect(new ManualStore(s, { now: () => NOW, migrateV1: false }).takeLoadNotice()).toBeUndefined();
+    expect(new ManualStore(prod(s), { now: () => NOW, migrateV1: false }).takeLoadNotice()).toBeUndefined();
   });
 
   it('without storage it still works for the session and never throws', () => {
-    const store = new ManualStore(null, { now: () => NOW, migrateV1: false });
+    const store = new ManualStore(prod(null), { now: () => NOW, migrateV1: false });
     expect(store.log('lock-ness', 'kernel').isNewEntry).toBe(true);
     expect(store.isFound('lock-ness')).toBe(true);
   });
 
   it('remembers reached layers (sealed chapters), and logging something in a layer counts as reaching it', () => {
     const s = mem();
-    const a = new ManualStore(s, { now: () => NOW, migrateV1: false });
+    const a = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
     expect(a.hasReached('application')).toBe(true);
     expect(a.hasReached('kernel')).toBe(false);
     a.noteReached('kernel');
     a.log('lock-ness', 'firmware');
-    const b = new ManualStore(s, { now: () => NOW, migrateV1: false });
+    const b = new ManualStore(prod(s), { now: () => NOW, migrateV1: false });
     expect(b.hasReached('kernel')).toBe(true);
     expect(b.hasReached('firmware')).toBe(true);
     expect(b.hasReached('ring-2')).toBe(false);

@@ -20,7 +20,9 @@ export const KEY_NAMES = [
   'endless.runs',
   'misses',
   'manual.v2',
-  'manual.page',
+  'manual.v1', // legacy: read once by production to migrate (its key, nullion.manual.v1, predates the prefix)
+  'manual.page', // legacy raw text (not JSON): only ever removed
+  'manual.spread',
   'achievements.opened',
   'draft',
   'quips.enabled',

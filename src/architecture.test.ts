@@ -56,7 +56,7 @@ describe('architecture', () => {
   // src/storage.ts owns saved data: the key registry, the build prefix, one policy for unreadable records (owner,
   // 2026-12-05). A module that talks to localStorage itself skips all three. Being migrated: this list only shrinks.
   it('only src/storage.ts touches localStorage', () => {
-    const NOT_YET_MIGRATED = new Set(['src/game/daily-save.ts', 'src/ui/binder/binder.ts', 'src/ui/dynamic-quips.ts']);
+    const NOT_YET_MIGRATED = new Set<string>();
     const hits: string[] = [];
     const stale: string[] = [];
     for (const f of readdirSync('src', { recursive: true, encoding: 'utf8' })) {

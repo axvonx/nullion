@@ -1,9 +1,8 @@
 import { enforce } from '../core/enforce';
 import { TIER_IDS, type TierId } from '../core/tiers';
-import type { SaveStorage } from './daily-save';
+import { InvalidRecord, type Codec, type Store } from '../storage';
 import type { RunResult } from './endless-save';
 import type { DayResult } from './stats';
-import { storageKey } from '../keys';
 
 /**
  * Achievements are computed from the records the game already keeps, never stored as events (USER-PROFILE-PLAN.md
@@ -141,47 +140,26 @@ export const dayTier = (d: DayResult, tier: TierId) => d.t.filter((t) => t === t
 
 // --- which earned achievements have been opened (the one piece of saved state)
 
-const OPENED_KEY = storageKey('achievements.opened');
+const OPENED_CODEC: Codec<Set<string>> = {
+  decode(j) {
+    if (Array.isArray(j) && j.every((x) => typeof x === 'string')) return new Set(j as string[]);
+    throw new InvalidRecord(`the stored list of opened achievements was not readable: ${JSON.stringify(j).slice(0, 80)}`);
+  },
+  encode: (opened) => [...opened].sort(),
+};
 
-export type OpenedLoad = { kind: 'none' } | { kind: 'ok'; opened: Set<string> } | { kind: 'invalid'; reason: string };
+export type OpenedLoad = { kind: 'ok'; opened: Set<string> } | { kind: 'invalid'; reason: string };
 
-/**
- * The ids the player has opened. Missing storage (an expected condition) reads as none opened; a stored value
- * that isn't a list of ids is removed and reported, like a bad save.
- */
-export function loadOpened(storage: SaveStorage | null): OpenedLoad {
-  if (!storage) return { kind: 'none' };
-  let raw: string | null;
-  try {
-    raw = storage.getItem(OPENED_KEY);
-  } catch {
-    return { kind: 'none' };
-  }
-  if (raw === null) return { kind: 'ok', opened: new Set() };
-  let j: unknown;
-  try {
-    j = JSON.parse(raw);
-  } catch {
-    j = undefined;
-  }
-  if (Array.isArray(j) && j.every((x) => typeof x === 'string')) return { kind: 'ok', opened: new Set(j as string[]) };
-  try {
-    storage.removeItem(OPENED_KEY);
-  } catch {
-    /* unavailable storage */
-  }
-  return { kind: 'invalid', reason: `the stored list of opened achievements was not readable: ${raw.slice(0, 80)}` };
+/** The ids the player has opened: none when there is no record (or no storage); one that isn't a list of ids is
+ *  quarantined and reported, like a bad save. */
+export function loadOpened(store: Store): OpenedLoad {
+  const r = store.record('achievements.opened', OPENED_CODEC, { callerReports: true }).read();
+  return r.kind === 'ok' ? { kind: 'ok', opened: r.value } : r.kind === 'none' ? { kind: 'ok', opened: new Set() } : r;
 }
 
-/** Save the opened ids. Returns false when storage is unavailable (an expected condition). */
-export function saveOpened(storage: SaveStorage | null, opened: ReadonlySet<string>): boolean {
-  if (!storage) return false;
-  try {
-    storage.setItem(OPENED_KEY, JSON.stringify([...opened].sort()));
-    return true;
-  } catch {
-    return false;
-  }
+/** Save the opened ids. Returns false when storage is unavailable or full (expected conditions). */
+export function saveOpened(store: Store, opened: ReadonlySet<string>): boolean {
+  return store.record('achievements.opened', OPENED_CODEC).write(new Set(opened)) === 'ok';
 }
 
 /** Earned achievements per tier, and how many each tier has in all (the menu's rarity tally). */

@@ -1,6 +1,5 @@
 import { normalize } from '../core/match';
-import { storageKey } from '../keys';
-import type { SaveStorage } from './daily-save';
+import { InvalidRecord, type Codec, type Store } from '../storage';
 
 /**
  * The missed-guesses log: every guess the bank rejected (typed, or submitted by the watchdog), kept on this device
@@ -8,7 +7,6 @@ import type { SaveStorage } from './daily-save';
  * checks each and adds the real ones to that category's Inbox. Repeats of a guess to the same prompt are counted,
  * not stored twice. Nothing leaves the device unless the player copies it.
  */
-const KEY = storageKey('misses');
 /** Most distinct misses kept; past it the oldest go (a log, not a record). */
 export const MAX_MISSES = 5000;
 
@@ -31,31 +29,26 @@ function isMiss(x: unknown): x is Miss {
     typeof m.guess === 'string' && typeof m.n === 'number' && typeof m.at === 'number';
 }
 
-/** The log. Unavailable storage is an empty log; a log that is there but unreadable is removed and reported. */
-export function loadMisses(storage: SaveStorage | null): MissesLoad {
-  if (!storage) return { kind: 'ok', misses: [] };
-  let raw: string | null;
-  try {
-    raw = storage.getItem(KEY);
-  } catch {
-    return { kind: 'ok', misses: [] };
-  }
-  if (raw === null) return { kind: 'ok', misses: [] };
-  try {
-    const v = JSON.parse(raw) as unknown;
-    if (Array.isArray(v) && v.every(isMiss)) return { kind: 'ok', misses: v };
-  } catch {
-    /* reported below */
-  }
-  clearMisses(storage);
-  return { kind: 'invalid', reason: 'the missed-guesses log was not readable and has been cleared' };
+const MISSES_CODEC: Codec<Miss[]> = {
+  decode(j) {
+    if (Array.isArray(j) && j.every(isMiss)) return j;
+    throw new InvalidRecord('the missed-guesses log was not readable and has been cleared');
+  },
+};
+
+/** The log. Unavailable storage is an empty log; a log that is there but unreadable is quarantined and reported. */
+export function loadMisses(store: Store): MissesLoad {
+  const r = store.record('misses', MISSES_CODEC, { callerReports: true }).read();
+  return r.kind === 'ok' ? { kind: 'ok', misses: r.value } : r.kind === 'none' ? { kind: 'ok', misses: [] } : r;
 }
 
-/** Add a rejected guess (counted if this prompt already has it). Storage trouble just means it isn't kept. */
-export function recordMiss(storage: SaveStorage | null, miss: { q: string; prompt: string; guess: string; at: number }): void {
-  if (!storage || !normalize(miss.guess)) return;
-  const loaded = loadMisses(storage);
-  const misses = loaded.kind === 'ok' ? loaded.misses : [];
+/** Add a rejected guess (counted if this prompt already has it). Storage trouble just means it isn't kept. An
+ *  unreadable log is quarantined here and the app's notice says so; this miss starts a fresh one. */
+export function recordMiss(store: Store, miss: { q: string; prompt: string; guess: string; at: number }): void {
+  if (!normalize(miss.guess)) return;
+  const rec = store.record('misses', MISSES_CODEC);
+  const got = rec.read();
+  const misses = got.kind === 'ok' ? got.value : [];
   const key = normalize(miss.guess);
   const same = misses.find((m) => m.q === miss.q && normalize(m.guess) === key);
   if (same) {
@@ -65,20 +58,11 @@ export function recordMiss(storage: SaveStorage | null, miss: { q: string; promp
     misses.push({ ...miss, guess: miss.guess.trim(), n: 1 });
     if (misses.length > MAX_MISSES) misses.splice(0, misses.length - MAX_MISSES);
   }
-  try {
-    storage.setItem(KEY, JSON.stringify(misses));
-  } catch {
-    /* quota or blocked storage is an expected condition */
-  }
+  rec.write(misses);
 }
 
-export function clearMisses(storage: SaveStorage | null): void {
-  if (!storage) return;
-  try {
-    storage.removeItem(KEY);
-  } catch {
-    /* unavailable storage */
-  }
+export function clearMisses(store: Store): void {
+  store.record('misses', MISSES_CODEC).remove();
 }
 
 /**

@@ -4,7 +4,7 @@ import { enforce } from '../core/enforce';
 import { prefs, type Prefs } from '../prefs';
 import { normalizeVolume, sound, type VolumeLevel } from '../audio/sound';
 import { clearMisses, loadMisses, missesMarkdown } from '../game/misses';
-import { browserStorage } from '../game/daily-save';
+import { store } from '../storage';
 import { createModal } from './modal';
 import { SEARCH_ENGINES, SEARCH_ENGINE_IDS, engineOf } from '../search';
 
@@ -362,7 +362,7 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
   mClear.textContent = text('settings.misses.clear');
 
   const readMisses = () => {
-    const l = loadMisses(browserStorage());
+    const l = loadMisses(store);
     if (l.kind === 'invalid') {
       mCount.textContent = `Log reset: ${l.reason}.`;
       mCopy.disabled = mClear.disabled = true;
@@ -391,7 +391,7 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement) {
     window.setTimeout(() => (mCopy.textContent = text('settings.misses.copy')), 1600);
   });
   mClear.addEventListener('click', () => {
-    clearMisses(browserStorage());
+    clearMisses(store);
     readMisses();
   });
 

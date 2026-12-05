@@ -6,7 +6,6 @@ import type { Scene } from '../render/scene';
 import type { Hud } from '../ui/hud';
 import { settings } from '../settings';
 import { puzzleNumber } from '../core/day';
-import { browserStorage } from '../game/daily-save';
 import { store } from '../storage';
 import { loadBest, loadRuns } from '../game/endless-save';
 import { loadOpened, saveOpened } from '../game/achievements';
@@ -100,11 +99,10 @@ function mountPlayerMenu(h: DebugHooks) {
   const icon = mountPlayerIcon(dock, () => h.scene.cursorLook());
   let cosmetics: Cosmetics = { bracket: DEFAULT_BRACKET };
   const realProfile = (today: number): PlayerProfile => {
-    const storage = browserStorage();
     const best = loadBest(store);
     const daily = readStats(store, today);
     const runs = loadRuns(store);
-    const opened = loadOpened(storage);
+    const opened = loadOpened(store);
     // An unreadable record was removed by its loader: the tab says so.
     const unreadable = [runs, opened].flatMap((x) => (x.kind === 'invalid' ? [x.reason] : []));
     return {
@@ -128,9 +126,8 @@ function mountPlayerMenu(h: DebugHooks) {
     },
     openAchievements: (ids) => {
       if (source === 'sample') return openSampleAchievements(ids);
-      const storage = browserStorage();
-      const opened = loadOpened(storage);
-      saveOpened(storage, new Set([...(opened.kind === 'ok' ? opened.opened : []), ...ids]));
+      const opened = loadOpened(store);
+      saveOpened(store, new Set([...(opened.kind === 'ok' ? opened.opened : []), ...ids]));
     },
     cosmetics: () => cosmetics,
     equip: (c) => {

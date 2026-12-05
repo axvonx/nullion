@@ -1,14 +1,11 @@
-import { storageKey } from '../keys';
+import { InvalidRecord, type Codec } from '../storage';
 
 /**
  * Field Manual save, version 2 (docs/field-manual.md): per (entry, layer) appearance, when it was first seen; plus
  * the "wet" stamps, appearances logged but not yet viewed in the binder. Parsing is strict: a save that is present
- * but unreadable is an InvalidManualSave, which the store reports to the player and removes (never a silent reset).
+ * but unreadable is an InvalidManualSave, which the store reports to the player and quarantines (never a silent reset).
+ * v1 wrote `nullion.manual.v1` from both builds (it predates storageKey): the production store's `manual.v1`.
  */
-
-/** v1 wrote this exact key from both production and debug builds (it predates storageKey). */
-export const MANUAL_V1_KEY = 'nullion.manual.v1';
-export const MANUAL_V2_KEY = storageKey('manual.v2');
 
 /** A first sighting. `at` (ms since epoch) and `puzzle` are null for sightings migrated from v1, which kept neither. */
 export interface Stamp {
@@ -28,21 +25,12 @@ export interface ManualSaveV2 {
   reached?: string[];
 }
 
-export class InvalidManualSave extends Error {}
+export class InvalidManualSave extends InvalidRecord {}
 
 const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
 const numOrNull = (x: unknown) => x === null || (typeof x === 'number' && Number.isFinite(x));
 
-function json(raw: string): unknown {
-  try {
-    return JSON.parse(raw);
-  } catch (e) {
-    throw new InvalidManualSave(`not valid JSON (${(e as Error).message})`);
-  }
-}
-
-export function parseV2(raw: string): ManualSaveV2 {
-  const o = json(raw);
+export function parseV2(o: unknown): ManualSaveV2 {
   if (!isObj(o) || o.v !== 2) throw new InvalidManualSave(`not a version 2 save`);
   if (!isObj(o.seen)) throw new InvalidManualSave(`"seen" is not an object`);
   if (!Array.isArray(o.wet) || !o.wet.every((w) => typeof w === 'string')) throw new InvalidManualSave(`"wet" is not a list of strings`);
@@ -62,8 +50,7 @@ export function parseV2(raw: string): ManualSaveV2 {
 }
 
 /** v1 kept only which layers were found and which entries were unread. Unread entries' stamps all start wet. */
-export function fromV1(raw: string): ManualSaveV2 {
-  const o = json(raw);
+export function fromV1(o: unknown): ManualSaveV2 {
   if (!isObj(o) || !isObj(o.found)) throw new InvalidManualSave(`not a version 1 save`);
   const unread = Array.isArray(o.unread) ? new Set(o.unread.filter((x): x is string => typeof x === 'string')) : new Set<string>();
   const seen: ManualSaveV2['seen'] = {};
@@ -79,6 +66,9 @@ export function fromV1(raw: string): ManualSaveV2 {
   }
   return { v: 2, seen, wet };
 }
+
+export const MANUAL_V2: Codec<ManualSaveV2> = { decode: parseV2 };
+export const MANUAL_V1: Codec<ManualSaveV2> = { decode: fromV1 };
 
 /**
  * Drop sightings whose entry or layer no longer exists (an entry was renamed or lost an appearance). Returns the

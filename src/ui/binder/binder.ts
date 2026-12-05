@@ -1,4 +1,5 @@
 import '@fontsource/courier-prime/700.css';
+import { ANY, InvalidRecord, store, type Codec } from '../../storage';
 import '@fontsource/caveat/400.css';
 import './binder.css';
 import { sound } from '../../audio/sound';
@@ -7,7 +8,6 @@ import { DAILY_LAYERS, ENDLESS_LAYERS, LAYERS, TRUE_ENDLESS_LAYERS, type LayerId
 import { BOOK_LAYERS, buildBook, bookChapters, chapterNo, manTag, spreadOf, type Chapter, type Leaf, type Spread } from '../../game/manual-book';
 import { MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { formatRate, shownRate } from '../../game/rarity';
-import { storageKey } from '../../keys';
 import { reducedMotion } from '../../looks';
 import { CritterSystem } from '../../render/critters';
 import { LAYER_ART } from '../../layers';
@@ -116,7 +116,15 @@ function hash01(seed: string): number {
   }
   return ((h >>> 0) % 1000) / 1000;
 }
-const PAGE_KEY = storageKey('manual.page');
+/** The spread last open, by its left folio. Before 2026-12-05 it was raw text under `manual.page`, which the store
+ *  (JSON only) can't read; that key is just deleted: the binder opens at its title once. */
+const FOLIO: Codec<string> = {
+  decode(j) {
+    if (typeof j === 'string') return j;
+    throw new InvalidRecord('the binder page was not a folio');
+  },
+};
+const pageRecord = () => store.record('manual.spread', FOLIO);
 const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 
 /** A rubber date stamp: "26 NOV 2026". */
@@ -359,13 +367,10 @@ export class FieldManualBinder {
     let at = 0;
     if (entryId) at = Math.max(0, spreadOf(this.book, entryId));
     else {
-      try {
-        const saved = localStorage.getItem(PAGE_KEY);
-        const i = this.book.findIndex((s) => s.folios[0] === saved);
-        if (i >= 0) at = i;
-      } catch {
-        /* no storage: start at the title page */
-      }
+      store.record('manual.page', ANY).remove();
+      const saved = pageRecord().read();
+      const i = saved.kind === 'ok' ? this.book.findIndex((s) => s.folios[0] === saved.value) : -1;
+      if (i >= 0) at = i; // a folio no longer in the book (a chapter changed): the title page
     }
     this.at = at;
     this.render();
@@ -452,11 +457,7 @@ export class FieldManualBinder {
 
   private render() {
     const s = this.book[this.at]!;
-    try {
-      localStorage.setItem(PAGE_KEY, s.folios[0]);
-    } catch {
-      /* no storage: the binder just opens at the title next time */
-    }
+    pageRecord().write(s.folios[0]); // unavailable or full: the binder opens at the title next time
     // First view of an entry spread: note its wet stamps, then dry them in the save (they stay glossy here).
     if (s.left.kind === 'plate') {
       const e = s.left.entry;
