@@ -10,11 +10,9 @@ import { enforce } from './core/enforce';
 import { formatLocalDate, parseLocalDate, puzzleNumber } from './core/day';
 import { layerAt, rulesFor } from './core/modes';
 import { BANK_QUESTIONS, loadBankTerms, scheduledQuestions } from './data/bank';
-import { canPersistDaily, clearDaily, loadDaily, saveDaily } from './game/daily-save';
 import { Game } from './game/game';
 import { mountDynamicQuips } from './ui/dynamic-quips';
-import { finishDaily } from './game/stats';
-import { canPersistRun, clearRun, hasRun, loadBest, loadRun, loadRuns, newRunSeed, savedRunSeed, saveRun } from './game/endless-save';
+import { Session } from './game/session';
 import { LOOK_SLOTS, looks, type LookSlot } from './looks';
 import { Scene } from './render/scene';
 import { ENDLESS_SINGULARITY_DEPTH, prepareSingularityScore } from './render/singularity';
@@ -95,23 +93,14 @@ async function boot() {
 
   const hud = new Hud(mount);
   const scene = new Scene(hud.canvasEl);
+  // The game in play and its saves (src/game/session.ts): one per (re)start, set by startDay().
+  let session!: Session;
   let game!: Game;
   // Debug deep link: ?seed=N pins v4's world seed (otherwise it is the day's puzzle number).
   const seedParam = DEBUG ? new URLSearchParams(location.search).get('seed') : null;
   const seedOverride = seedParam === null ? undefined : Number(seedParam);
   if (seedOverride !== undefined) enforce(Number.isInteger(seedOverride), `?seed must be an integer, got ${seedParam}`);
-  // The daily save: whether this game reads and writes it (set per game by startDay()).
-  let persisting = false;
-  let savedRev = 0;
-  // The Endless run save (src/game/endless-save.ts): on for a real Endless run, which also keeps a personal best.
-  let persistingRun = false;
-  let newBest = false;
-  const flushSave = () => {
-    if (game.rev === savedRev) return;
-    if (persisting) saveDaily(store, game);
-    if (persistingRun && saveRun(store, game, clock())) newBest = true;
-    savedRev = game.rev;
-  };
+  const flushSave = () => session.flush();
   // Entering Endless from the end card teleports into the run (no title screen); set until that game is up.
   let teleport = false;
   // The `?endless=` URL param and the inspector's Stack mode name a mode by string: identity, not a rule, so compared here.
@@ -145,65 +134,44 @@ async function boot() {
     if (gen !== restartGen) return;
     // Resume today's game after a reload, unless this is Endless, a debug mode, or an explicit debug restart.
     const depthDeepLink = DEBUG && new URLSearchParams(location.search).has('depth');
-    persistingRun = canPersistRun({ mode, unlimited: s.unlimited, timer: s.timer, scroll: s.mode === 'scroll' || depthDeepLink, outside: s.outsideTier !== 'off' });
-    newBest = false;
-    if (persistingRun && fresh) clearRun(store);
-    game = new Game(set, daySeed, {
+    session = new Session(store, set, {
+      puzzle: daySeed,
+      mode,
       timer: s.timer,
       unlimited: s.unlimited,
       autocorrect: prefs.get().autocorrect,
-      mode,
-      // Each Endless run draws its own prompt order; a saved run brings its seed back.
-      ...(rules.promptSource === 'pool' ? { seed: (persistingRun ? savedRunSeed(store) : null) ?? newRunSeed() } : {}),
-    });
-    persisting = canPersistDaily({ mode, unlimited: s.unlimited, timer: s.timer, date: s.date, scroll: s.mode === 'scroll' || depthDeepLink, outside: s.outsideTier !== 'off' });
+      date: s.date,
+      scroll: s.mode === 'scroll' || depthDeepLink,
+      outside: s.outsideTier !== 'off',
+      fresh,
+    }, clock);
+    game = session.game;
     hud.outsideTier = s.outsideTier === 'off' ? null : s.outsideTier;
-    if (fresh) clearDaily(store, daySeed);
-    let notice: { text: string; kind: 'info' | 'error' } | undefined;
-    if (persisting && !fresh) {
-      const res = loadDaily(store, game);
-      if (res.kind === 'invalid') notice = { text: text('notices.daily.invalid', { reason: res.reason }), kind: 'error' };
-      else if (res.kind === 'resumed' && game.phase.kind !== 'done')
-        notice = { text: text('notices.daily.resumed'), kind: 'info' };
-    }
-    if (persistingRun) {
-      const res = loadRun(store, game);
-      if (res.kind === 'invalid') notice = { text: text('notices.endless.invalid', { reason: res.reason }), kind: 'error' };
-      else if (res.kind === 'resumed') notice = { text: text('notices.endless.resumed'), kind: 'info' };
-      const best = loadBest(store);
-      if (best.kind === 'invalid') notice = { text: text('notices.endless.invalid', { reason: best.reason }), kind: 'error' };
-      const runs = loadRuns(store);
-      if (runs.kind === 'invalid') notice = { text: text('notices.endless.invalid', { reason: runs.reason }), kind: 'error' };
-    }
+    const notice = session.notice;
     // Endless is offered on the end card once the day is done (released 2026-11-27).
-    hud.endless = () => {
-      const best = loadBest(store);
-      return {
-        resume: hasRun(store),
-        best: best.kind === 'best' ? { depth: best.best.depth, isNew: newBest } : null,
-        enter: () => {
-          endlessDebugMode = 'endless';
-          teleport = true;
-          restart();
-        },
-        back: () => {
-          endlessDebugMode = 'off';
-          restart();
-        },
-      };
-    };
-    savedRev = game.rev;
+    const shown = session;
+    hud.endless = () => ({
+      ...shown.endless(),
+      enter: () => {
+        endlessDebugMode = 'endless';
+        teleport = true;
+        restart();
+      },
+      back: () => {
+        endlessDebugMode = 'off';
+        restart();
+      },
+    });
     scene.setStackMode(mode);
     // Everyone sees the same world on a given day: landmarks and scatter are both seeded by the puzzle (or ?seed=N).
     // An Endless run builds its own world from its run seed (a resumed run gets the same one back).
     const worldSeed = seedOverride ?? (rules.promptSource === 'pool' ? game.seed : daySeed);
     scene.setWorldSeed(worldSeed, seedOverride ?? worldSeed * 997);
     // Only a real daily game counts toward stats: the same rule as the save (Endless and every debug mode never do).
-    const counted = game;
-    hud.setGame(game, formatLocalDate(date), persisting
+    hud.setGame(game, formatLocalDate(date), shown.persisting
       ? () => {
           requestPersistentStorage();
-          return finishDaily(store, counted);
+          return shown.finish();
         }
       : undefined);
     hud.setScrollMode(s.mode === 'scroll' || rules.forcesScrollMode);
