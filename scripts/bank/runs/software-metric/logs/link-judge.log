@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1856 chars, stdout 536 chars
-{"1": {"verdict": "own", "about": "Software metric of code control-flow paths"}, "2": {"verdict": "own", "about": "Average time between system failures, reliability metric"}, "3": {"verdict": "own", "about": "Proportion of time a system is operational"}, "4": {"verdict": "parent", "about": "Technical debt metaphor; ratio is a related metric"}, "5": {"verdict": "own", "about": "Open standard measuring application performance user satisfaction"}, "6": {"verdict": "parent", "about": "Mutation testing technique; score is its metric"}}
-stderr: usage: 2041 in, 203 out
---- sonnet call, 1s, exit 0, prompt 1528 chars, stdout 197 chars
-{"1": {"verdict": "parent", "about": "technical debt concept, which the ratio metric derives from"}, "2": {"verdict": "parent", "about": "mutation testing technique; mutation score is its metric"}}
-stderr: usage: 1935 in, 76 out

@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 20s, exit 0, prompt 1910 chars, stdout 3227 chars
-s", "brainpoolP320r1": "https://www.rfc-editor.org/rfc/rfc5639", "MNT6-753": null, "sect409k1": "https://en.wikipedia.org/wiki/NIST_curves", "sect409r1": "https://en.wikipedia.org/wiki/NIST_curves", "sect163r2": "https://en.wikipedia.org/wiki/NIST_curves", "brainpoolP224r1": "https://www.rfc-editor.org/rfc/rfc5639", "brainpoolP512r1": "https://www.rfc-editor.org/rfc/rfc5639", "BLS24-315": null, "BLS24-317": null, "BW6-761": null, "Curve41417": "https://safecurves.cr.yp.to/", "FRP256v1": null, "SM2": null, "Ed448": "https://www.rfc-editor.org/rfc/rfc8032", "c2pnb163v1": "https://www.secg.org/sec2-v2.pdf", "sect193r1": "https://www.secg.org/sec2-v2.pdf", "E-382": "https://safecurves.cr.yp.to/", "M-383": "https://safecurves.cr.yp.to/", "c2tnb191v1": "https://www.secg.org/sec2-v2.pdf", "c2pnb208w1": "https://www.secg.org/sec2-v2.pdf", "c2pnb272w1": "https://www.secg.org/sec2-v2.pdf", "c2tnb431r1": "https://www.secg.org/sec2-v2.pdf", "sect113r1": "https://www.secg.org/sec2-v2.pdf", "sect131r1": "https://www.secg.org/sec2-v2.pdf", "brainpoolP160r1": "https://www.rfc-editor.org/rfc/rfc5639", "brainpoolP192r1": "https://www.rfc-editor.org/rfc/rfc5639", "brainpoolP256t1": "https://www.rfc-editor.org/rfc/rfc5639", "sect239k1": "https://www.secg.org/sec2-v2.pdf", "sect113r2": "https://www.secg.org/sec2-v2.pdf", "sect131r2": "https://www.secg.org/sec2-v2.pdf", "sect193r2": "https://www.secg.org/sec2-v2.pdf", "brainpoolP384t1": "https://www.rfc-editor.org/rfc/rfc5639", "BW6-633": null}}}}
-stderr: usage: 4953 in, 5164 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py elliptic-curve  [1s, exit 0]
-wikipedia 11/11
-15/68 answers linked across 1 categories
-dropped as broken: {'wikipedia missing': 15}
-21 links on other hosts left out → design/links/review.txt
-

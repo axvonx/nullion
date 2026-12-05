@@ -1,3 +1,0 @@
---- haiku call, 19s, exit 0, prompt 7082 chars, stdout 386 chars
-{"aliases": {"Binary space partitioning": ["BSP", "BSP tree"], "Bounding interval hierarchy": ["BIH"], "k-DOP tree": ["DOP tree"], "Cell list": ["linked cell method"], "Linear BVH": ["LBVH"], "MX-CIF quadtree": ["MX-CIF"]}, "merges": [{"keep": "AABB tree", "fold": ["Chipmunk BBTree"], "why": "Chipmunk's BBTree is its AABB tree implementation; the 'BB tree' alias already covers it"}]}
-stderr: usage: 4168 in, 4391 out

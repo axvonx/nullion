@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1994 chars, stdout 445 chars
-{"1": {"verdict": "own", "about": "IEEE 754 64-bit double-precision floating-point format"}, "2": {"verdict": "own", "about": "IEEE 754 32-bit single-precision floating-point format"}, "3": {"verdict": "own", "about": "Google Brain's 16-bit floating-point format"}, "4": {"verdict": "parent", "about": "small floating-point formats, FP8 being one"}, "5": {"verdict": "own", "about": "IEEE 754 128-bit quadruple-precision floating-point format"}}
-stderr: usage: 2130 in, 192 out
---- sonnet call, 1s, exit 0, prompt 1390 chars, stdout 97 chars
-{"1": {"verdict": "parent", "about": "Minifloat: low-bit floating-point formats, including FP8"}}
-stderr: usage: 1892 in, 44 out

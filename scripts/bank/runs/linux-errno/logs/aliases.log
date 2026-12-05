@@ -1,6 +1,0 @@
---- haiku call, 13s, exit 0, prompt 7798 chars, stdout 128 chars
-{"aliases": {}, "merges": [{"keep": "EUCLEAN", "fold": ["EFSCORRUPTED"], "why": "Linux defines EFSCORRUPTED as EUCLEAN (117)"}]}
-stderr: usage: 5934 in, 2658 out
---- haiku call, 6s, exit 0, prompt 6197 chars, stdout 29 chars
-{"aliases": {}, "merges": []}
-stderr: usage: 4615 in, 1026 out

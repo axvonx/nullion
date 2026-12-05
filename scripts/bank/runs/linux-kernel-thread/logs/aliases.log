@@ -1,3 +1,0 @@
---- haiku call, 19s, exit 0, prompt 6042 chars, stdout 462 chars
-{"aliases": {"jbd2": ["journaling block device 2"], "ksmd": ["ksm daemon"], "xfsaild": ["xfs ail thread"], "bdflush": ["buffer dirty flush"], "kupdated": ["update daemon"], "cpuhp": ["cpu hotplug thread"], "idle_inject": ["idle injection thread"], "aio": ["asynchronous io"], "kacpid": ["acpi daemon"], "khelper": ["kernel helper"]}, "merges": [{"keep": "kworker", "fold": ["events"], "why": "events/N generic workqueue threads were renamed kworker in 2.6.36"}]}
-stderr: usage: 3957 in, 4403 out

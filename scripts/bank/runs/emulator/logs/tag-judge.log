@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1712 chars, stdout 223 chars
-{"1": {"verdict": "own", "about": "DOSBox x86 DOS emulator"}, "2": {"verdict": "own", "about": "Microsoft Virtual PC virtualization program"}, "3": {"verdict": "own", "about": "Microsoft Virtual PC virtualization program"}}
-stderr: usage: 2043 in, 106 out
---- sonnet call, 2s, exit 0, prompt 2458 chars, stdout 422 chars
-{"1": {"answer": "DOSBox x86 DOS emulator", "about": "DOSBox, x86 emulator for old DOS applications", "verdict": "own"}, "2": {"answer": "Microsoft Virtual PC virtualization software", "about": "Microsoft Virtual PC virtualization program for Windows", "verdict": "own"}, "3": {"answer": "Microsoft Virtual PC virtualization software", "about": "Microsoft Virtual PC virtualization program for Windows", "verdict": "own"}}
-stderr: usage: 2319 in, 183 out

@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 9s, exit 0, prompt 1918 chars, stdout 3370 chars
-OOT": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_SYS_MODULE": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_SYS_TTY_CONFIG": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_AUDIT_CONTROL": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_BLOCK_SUSPEND": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_IPC_LOCK": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_IPC_OWNER": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_LEASE": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_MAC_ADMIN": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_SYS_PACCT": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_SYS_TIME": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_DAC_READ_SEARCH": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_FOWNER": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_SYS_NICE": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_SYS_RESOURCE": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_WAKE_ALARM": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_CHECKPOINT_RESTORE": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_MAC_OVERRIDE": "https://man7.org/linux/man-pages/man7/capabilities.7.html", "CAP_AUDIT_READ": "https://man7.org/linux/man-pages/man7/capabilities.7.html"}}}}
-stderr: usage: 4236 in, 2328 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py linux-capability  [1s, exit 0]
-wikipedia 1/1
-41/41 answers linked across 1 categories
-dropped as broken: {}
-0 links on other hosts left out → design/links/review.txt
-

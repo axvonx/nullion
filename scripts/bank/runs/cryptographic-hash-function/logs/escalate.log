@@ -1,3 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 7s, exit 0, prompt 4240 chars, stdout 485 chars
-{"files": {"scripts/bank/mined/cryptographic-hash-function/resolved-00-candidates.json": {"cryptographic-hash-function": [{"name": "SHA-3", "aliases": ["SHA3"], "judge": "off-by-one", "why": "FIPS 202 standard named in scope"}, {"name": "SHA-1", "aliases": ["sha1dgst", "SHA1"], "judge": "off-by-one", "why": "SHA family member; sha1dgst abbreviates it"}]}, "scripts/bank/mined/cryptographic-hash-function/resolved-00-aliases.json": {"SHA-3": ["SHA3"], "SHA-1": ["sha1dgst", "SHA1"]}}}
-stderr: usage: 4910 in, 1306 out

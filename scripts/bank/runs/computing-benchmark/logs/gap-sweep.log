@@ -1,6 +1,0 @@
---- haiku call, 3s, exit 0, prompt 3742 chars, stdout 855 chars
-[{"guess": "MemTest86+", "member": true, "name": "MemTest86+", "tier": "leak", "why": "Open-source memory stress/test tool descended from MemTest86, a listed stress and reliability tool."},
-{"guess": "Blender Benchmark", "member": true, "name": "Blender Benchmark", "tier": "leak", "why": "Official Blender Foundation rendering benchmark program for measuring CPU and GPU performance."},
-{"guess": "ImageNet Large Scale Visual Recognition Challenge", "member": true, "name": "ImageNet Large Scale Visual Recognition Challenge", "tier": "race", "why": "ILSVRC is explicitly named in scope as a benchmark, though players rarely give the full name."},
-{"guess": "ARC-AGI", "member": true, "name": "ARC-AGI", "tier": "leak", "why": "Named AI reasoning benchmark (Abstraction and Reasoning Corpus) by François Chollet, called a benchmark by its own project."}]
-stderr: usage: 2914 in, 353 out

@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 28s, exit 0, prompt 1898 chars, stdout 6296 chars
-ction Call": "https://refactoring.com/catalog/replaceInlineCodeWithFunctionCall.html", "Replace Subclass with Delegate": "https://refactoring.com/catalog/replaceSubclassWithDelegate.html", "Replace Type Code with Subclasses": "https://refactoring.com/catalog/replaceTypeCodeWithSubclasses.html", "Return Modified Value": "https://refactoring.com/catalog/returnModifiedValue.html", "Separate Query from Modifier": "https://refactoring.com/catalog/separateQueryFromModifier.html", "Slide Statements": "https://refactoring.com/catalog/slideStatements.html", "Split Phase": "https://refactoring.com/catalog/splitPhase.html", "Change Reference to Value": "https://refactoring.com/catalog/changeReferenceToValue.html", "Change Value to Reference": "https://refactoring.com/catalog/changeValueToReference.html", "Move Statements into Function": "https://refactoring.com/catalog/moveStatementsIntoFunction.html", "Move Statements to Callers": "https://refactoring.com/catalog/moveStatementsToCallers.html", "Branch by Abstraction": "https://martinfowler.com/bliki/BranchByAbstraction.html", "Replace Loop with Pipeline": "https://refactoring.com/catalog/replaceLoopWithPipeline.html", "Decompose Conditional": "https://refactoring.com/catalog/decomposeConditional.html", "Split Loop": "https://refactoring.com/catalog/splitLoop.html", "Parameterize Function": "https://refactoring.com/catalog/parameterizeFunction.html", "Preserve Whole Object": "https://refactoring.com/catalog/preserveWholeObject.html"}}}}
-stderr: usage: 5982 in, 8287 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py refactoring  [0s, exit 0]
-wikipedia 4/4
-4/71 answers linked across 1 categories
-dropped as broken: {}
-67 links on other hosts left out → design/links/review.txt
-

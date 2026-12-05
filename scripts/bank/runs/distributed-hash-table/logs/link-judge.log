@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1520 chars, stdout 382 chars
-{"1": {"verdict": "own", "about": "Hashing technique minimizing remapping when nodes change"}, "2": {"verdict": "own", "about": "BitTorrent's Kademlia-based distributed hash table"}, "3": {"verdict": "parent", "about": "Apache Cassandra distributed database, which uses token ring"}, "4": {"verdict": "own", "about": "Hashing algorithm for distributed agreement on node selection"}}
-stderr: usage: 1966 in, 156 out
---- sonnet call, 1s, exit 0, prompt 1535 chars, stdout 86 chars
-{"1": {"verdict": "parent", "about": "Cassandra database, which uses the token ring"}}
-stderr: usage: 1934 in, 37 out

@@ -1,5 +1,0 @@
---- haiku call, 3s, exit 0, prompt 4170 chars, stdout 543 chars
-[{"guess": "CRC-16-CCITT", "member": true, "name": "CRC-16-CCITT", "tier": "race", "why": "A widely used named CRC-16 variant (polynomial 0x1021) used in X.25, HDLC and Bluetooth."},
-{"guess": "CRC-12", "member": true, "name": "CRC-12", "tier": "race", "why": "A named CRC variant (e.g. 0x80F polynomial) used in telecom, listed in CRC catalogues."},
-{"guess": "CRC-32K", "member": true, "name": "CRC-32K (Koopman)", "tier": "heisenbug", "why": "Koopman's CRC-32K polynomial (0x741B8CD7), a named CRC-32 variant from his published research."}]
-stderr: usage: 2973 in, 266 out

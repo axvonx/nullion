@@ -1,3 +1,0 @@
---- haiku call, 2s, exit 0, prompt 3632 chars, stdout 399 chars
-[{"guess": "AF_MPLS", "member": true, "name": "AF_MPLS", "tier": "heisenbug", "why": "Linux defines AF_MPLS (28) in socket headers for MPLS routing, though it is used mainly in netlink messages rather than for ordinary sockets."}, {"guess": "AF_IB", "member": true, "name": "AF_IB", "tier": "heisenbug", "why": "Linux defines AF_IB (27) for InfiniBand addressing, used by RDMA connection manager."}]
-stderr: usage: 2942 in, 183 out

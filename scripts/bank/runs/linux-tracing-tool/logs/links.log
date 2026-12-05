@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 37s, exit 0, prompt 1926 chars, stdout 9831 chars
-tml", "fprobe": "https://docs.kernel.org/trace/fprobe.html", "user_events": "https://docs.kernel.org/trace/user_events.html", "hwlat": "https://docs.kernel.org/trace/hwlat.html", "osnoise": "https://docs.kernel.org/trace/osnoise-tracer.html", "irqsoff": "https://docs.kernel.org/trace/ftrace.html", "preemptoff": "https://docs.kernel.org/trace/ftrace.html", "preemptirqsoff": "https://docs.kernel.org/trace/ftrace.html", "wakeup_dl": "https://docs.kernel.org/trace/ftrace.html", "wakeup_rt": "https://docs.kernel.org/trace/ftrace.html", "branch": "https://docs.kernel.org/trace/ftrace.html", "reset-trace": "https://docs.kernel.org/trace/ftrace.html", "reset-ftrace": "https://docs.kernel.org/trace/ftrace.html", "loads": null, "profile": null, "deadlock": "https://docs.kernel.org/locking/lockdep-design.html", "function": "https://docs.kernel.org/trace/ftrace.html", "function_graph": "https://docs.kernel.org/trace/ftrace.html", "Intel Trace Hub": "https://docs.kernel.org/trace/intel_th.html", "mmiotrace": "https://docs.kernel.org/trace/mmiotrace.html", "timerlat": "https://docs.kernel.org/trace/timerlat-tracer.html", "blk": "https://docs.kernel.org/trace/ftrace.html", "Trace Compass": "https://eclipse.dev/tracecompass/", "Intel PT": null, "CoreSight": "https://docs.kernel.org/trace/coresight/coresight.html", "rtla": "https://docs.kernel.org/tools/rtla/index.html", "kretprobes": "https://docs.kernel.org/trace/kprobes.html", "criticalstat": "https://docs.kernel.org/trace/ftrace.html"}}}}
-stderr: usage: 10705 in, 10849 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py linux-tracing-tool  [1s, exit 0]
-wikipedia 1/1
-183/205 answers linked across 1 categories
-dropped as broken: {'wikipedia missing': 1, 'http 404': 1}
-7 links on other hosts left out → design/links/review.txt
-

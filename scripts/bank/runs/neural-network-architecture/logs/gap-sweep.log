@@ -1,3 +1,0 @@
---- haiku call, 2s, exit 0, prompt 3639 chars, stdout 409 chars
-[{"guess": "Bidirectional RNN", "member": true, "name": "Bidirectional RNN", "tier": "leak", "why": "BRNN (Schuster & Paliwal, 1997) is a named recurrent variant, also called BiRNN, treated as its own design."}, {"guess": "Jordan network", "member": true, "name": "Jordan network", "tier": "heisenbug", "why": "Jordan's simple recurrent network (1986), the output-feedback counterpart to the Elman network."}]
-stderr: usage: 2643 in, 174 out

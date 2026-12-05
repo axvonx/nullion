@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1587 chars, stdout 292 chars
-{"1": {"verdict": "own", "about": "Meltdown CPU vulnerability"}, "2": {"verdict": "own", "about": "Row hammer DRAM disturbance attack"}, "3": {"verdict": "own", "about": "Timing side-channel attacks on implementations"}, "4": {"verdict": "parent", "about": "Side-channel attacks in general"}}
-stderr: usage: 1990 in, 132 out
---- sonnet call, 1s, exit 0, prompt 1410 chars, stdout 108 chars
-{"1": {"verdict": "parent", "about": "General class of attacks exploiting physical implementation leakage"}}
-stderr: usage: 1903 in, 41 out

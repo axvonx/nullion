@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 17s, exit 0, prompt 1970 chars, stdout 3265 chars
-se quadratic interpolation": "https://en.wikipedia.org/wiki/Inverse_quadratic_interpolation", "Anderson acceleration": "https://en.wikipedia.org/wiki/Anderson_acceleration", "TOMS 748": null, "Pegasus method": "https://en.wikipedia.org/wiki/Regula_falsi", "Chebyshev's method": "https://en.wikipedia.org/wiki/Chebyshev's_method", "Aitken's delta-squared process": "https://en.wikipedia.org/wiki/Aitken's_delta-squared_process", "Ostrowski's method": null, "Anderson–Björck method": null, "Dekker's method": "https://en.wikipedia.org/wiki/Dekker's_method", "Interval Newton method": null, "Halley's method for systems": "https://en.wikipedia.org/wiki/Halley's_method", "Householder's method": "https://en.wikipedia.org/wiki/Householder's_method", "Lehmer–Schur algorithm": "https://en.wikipedia.org/wiki/Lehmer–Schur_algorithm", "Graeffe's method": null, "Bernoulli's method": "https://en.wikipedia.org/wiki/Bernoulli's_method", "Sidi's generalized secant method": null, "ITP method": null, "Wilf's global bisection algorithm": null, "Schröder's method": null, "rtsafe": null, "Kung–Traub method": null, "Jarratt's method": null, "Alefeld–Potra–Shi method": null, "Super-Halley method": null, "Chebyshev–Halley methods": null, "Wegstein's method": null, "King's method": null, "Potra–Pták method": null, "Lehmer's method": null, "Maehly's method": null, "Krawczyk method": null, "Hansen–Sengupta method": null, "Bus–Dekker method": null, "Samanskii's method": null, "Splitting circle method": null}}}}
-stderr: usage: 4909 in, 4605 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py numerical-root-finding-method  [0s, exit 0]
-wikipedia 30/30
-30/57 answers linked across 1 categories
-dropped as broken: {'wikipedia missing': 1}
-0 links on other hosts left out → design/links/review.txt
-

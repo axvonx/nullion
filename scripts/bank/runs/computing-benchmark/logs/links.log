@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 33s, exit 0, prompt 1930 chars, stdout 7191 chars
-ftest", "CoreMark": "https://en.wikipedia.org/wiki/CoreMark", "BIG-Bench Hard": "https://github.com/suzgunmirac/BIG-Bench-Hard", "stress-ng": "https://github.com/ColinIanKing/stress-ng", "Unigine Superposition": "https://en.wikipedia.org/wiki/Unigine", "Byte Sieve": null, "Fhourstones": null, "Creative Computing Benchmark": null, "Commercial Processing Workload": null, "Transaction Processing over XML": null, "HD Tach": null, "Khornerstone": null, "interbench": null, "GpuTest": "https://geeks3d.com/gputest/", "CRUXEval": "https://github.com/facebookresearch/cruxeval", "LongBench": "https://github.com/THUDM/LongBench", "InfiniteBench": "https://github.com/OpenBMB/InfiniteBench", "RULER": "https://github.com/NVIDIA/RULER", "C-Eval": "https://cevalbenchmark.com/", "Windows System Assessment Tool": null, "Rugg/Feldman benchmarks": null, "Webbench": null, "FFSB": null, "blogbench": null, "llcbench": null, "RAMspeed": null, "pmbw": "https://github.com/bingmann/pmbw", "Himeno benchmark": null, "C-Ray": null, "GPMark": null, "lzbench": "https://github.com/inikep/lzbench", "CMMLU": "https://github.com/haonan-li/CMMLU", "JSONSchemaBench": null, "Putnam-AXIOM": null, "LingOly": null, "Metabench": null, "tinymembench": "https://github.com/ssvb/tinymembench", "Unigine Tropics": "https://en.wikipedia.org/wiki/Unigine", "Unigine Sanctuary": "https://en.wikipedia.org/wiki/Unigine", "vkpeak": null, "MMLU-Redux": null, "DAWNBench": null, "HINT": "https://www.scl.ameslab.gov/Projects/HINT/"}}}}
-stderr: usage: 9333 in, 9195 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py computing-benchmark  [8s, exit 0]
-wikipedia 26/26
-76/159 answers linked across 1 categories
-dropped as broken: {'wikipedia missing': 2, 'not https': 3, 'http 451': 1}
-36 links on other hosts left out → design/links/review.txt
-

@@ -1,8 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1773 chars, stdout 450 chars
-{"1": {"verdict": "own", "about": "Round-robin CPU/network scheduling algorithm"}, "2": {"verdict": "parent", "about": "General computing scheduling, including priority scheduling"}, "3": {"verdict": "namesake", "about": "Mathematical notation for algorithm complexity growth"}, "4": {"verdict": "namesake", "about": "Post-quantum lattice-based key encapsulation standard"}, "5": {"verdict": "own", "about": "Token bucket traffic shaping algorithm"}}
-stderr: usage: 2059 in, 187 out
---- sonnet call, 2s, exit 0, prompt 1730 chars, stdout 339 chars
-{"1": {"verdict": "parent", "about": "scheduling in computing generally, including priority scheduling"},
-"2": {"verdict": "namesake", "about": "mathematical notation for asymptotic complexity, not the Linux scheduler"},
-"3": {"verdict": "namesake", "about": "lattice-based key encapsulation cryptography standard, not the I/O scheduler"}}
-stderr: usage: 2029 in, 134 out

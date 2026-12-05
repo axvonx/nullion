@@ -1,6 +1,0 @@
---- haiku call, 6s, exit 0, prompt 4058 chars, stdout 698 chars
-[{"guess": "bluetooth", "member": false, "name": "bluetooth", "tier": "", "why": "Bluetooth HCI devices are not an ip link add type; it is a wireless standard rather than a Linux interface type."},
-{"guess": "ipsec", "member": false, "name": "ipsec", "tier": "", "why": "IPsec is a protocol suite; the related iproute2 link type is xfrm, not ipsec."},
-{"guess": "pppoe", "member": false, "name": "pppoe", "tier": "", "why": "PPPoE is a protocol that runs over ppp devices, not a separate link type in iproute2."},
-{"guess": "hdlc", "member": false, "name": "hdlc", "tier": "", "why": "HDLC WAN devices are configured with sethdlc and are not an ip link add type, so I am not confident it counts."}]
-stderr: usage: 2972 in, 677 out

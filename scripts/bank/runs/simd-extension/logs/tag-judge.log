@@ -1,6 +1,0 @@
---- sonnet call, 1s, exit 0, prompt 1559 chars, stdout 78 chars
-{"1": {"verdict": "own", "about": "AltiVec SIMD instruction set for PowerPC"}}
-stderr: usage: 1986 in, 41 out
---- sonnet call, 2s, exit 0, prompt 2305 chars, stdout 130 chars
-{"1": {"answer": "AltiVec SIMD extension for PowerPC", "about": "AltiVec/VMX SIMD instruction set for PowerPC", "verdict": "own"}}
-stderr: usage: 2262 in, 68 out

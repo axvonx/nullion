@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 8s, exit 0, prompt 13555 chars, stdout 488 chars
-{"files": {"scripts/bank/runs/traffic-takedown/plan.draft.json": {"heads": ["effect", "hug of death", "flash crowd", "launch"], "trees": ["kernel", "src/linux", "src/freebsd"], "context": ["traffic", "visitors"], "covers": {"named referral effects": ["kernel", "src/linux", "src/freebsd"], "flash crowd": ["kernel", "src/linux", "src/freebsd"], "product and service launches": ["kernel", "src/linux", "src/freebsd"], "ticketing and sale rushes": ["kernel", "src/linux", "src/freebsd"]}}}}
-stderr: usage: 7059 in, 1373 out
---- gemini via claude:claude-haiku-5-5 call, 10s, exit 0, prompt 15118 chars, stdout 517 chars
-{"files": {"scripts/bank/runs/traffic-takedown/plan.draft.json": {"heads": ["Slashdot effect", "Digg effect", "Fark effect", "hug of death", "flash crowd"], "trees": ["kernel", "src/linux", "src/freebsd"], "context": ["traffic", "visitors"], "covers": {"named referral effects": ["kernel", "src/linux", "src/freebsd"], "flash crowd": ["kernel", "src/linux", "src/freebsd"], "product and service launches": ["kernel", "src/linux", "src/freebsd"], "ticketing and sale rushes": ["kernel", "src/linux", "src/freebsd"]}}}}
-stderr: usage: 7716 in, 1759 out
---- gemini via claude:claude-sonnet-5-5 call, 8s, exit 0, prompt 14521 chars, stdout 478 chars
-{"files": {"scripts/bank/runs/traffic-takedown/plan.draft.json": {"sparse": [{"repo": "danluu/post-mortems", "dir": "post-mortems", "paths": ["README.md"]}], "extract": [{"tree": "src/post-mortems", "file": "README.md", "regex": "^\\* \\[(.+?)\\]\\([^)]*\\)\\.?\\s*(.*)$"}], "covers": {"named referral effects": ["src/post-mortems"], "flash crowd": ["src/post-mortems"], "product and service launches": ["src/post-mortems"], "ticketing and sale rushes": ["src/post-mortems"]}}}}
-stderr: usage: 7482 in, 905 out

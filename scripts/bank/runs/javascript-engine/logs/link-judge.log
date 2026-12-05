@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1663 chars, stdout 266 chars
-{"1": {"verdict": "own", "about": "Google's open-source JavaScript engine used in Chrome"}, "2": {"verdict": "own", "about": "Mozilla's JavaScript engine used in Firefox"}, "3": {"verdict": "parent", "about": "Microsoft's web browser, which used the Chakra engine"}}
-stderr: usage: 2020 in, 118 out
---- sonnet call, 1s, exit 0, prompt 1536 chars, stdout 92 chars
-{"1": {"verdict": "parent", "about": "Microsoft's web browser that used the Chakra engine"}}
-stderr: usage: 1956 in, 41 out

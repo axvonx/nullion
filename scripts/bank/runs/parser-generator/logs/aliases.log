@@ -1,3 +1,0 @@
---- haiku call, 22s, exit 0, prompt 5581 chars, stdout 515 chars
-{"aliases": {"PLY": ["Python Lex-Yacc"], "Lark": ["Lark parser"], "Spirit Parser Framework": ["Boost Spirit", "Spirit"], "CUP": ["Java CUP"], "SLY": ["Sly Lex-Yacc"], "yecc": ["Erlang yacc"], "Yapps": ["Yet Another Python Parser System"], "BNFC": ["BNF Converter"], "PCCTS": ["Purdue Compiler Construction Tool Set"], "GPPG": ["Gardens Point Parser Generator"], "gocc": ["Go Compiler Compiler"], "Ayacc": ["Ada yacc"]}, "merges": [{"keep": "TatSu", "fold": ["Grako"], "why": "TatSu is Grako under its later name"}]}
-stderr: usage: 3718 in, 5036 out

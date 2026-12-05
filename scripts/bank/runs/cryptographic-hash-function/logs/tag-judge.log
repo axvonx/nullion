@@ -1,9 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1641 chars, stdout 186 chars
-{"1": {"verdict": "namesake", "about": "SIMD vector instruction concept and CPU instruction sets"}, "2": {"verdict": "own", "about": "RIPEMD hash function family, including RIPEMD-160"}}
-stderr: usage: 2030 in, 83 out
---- sonnet call, 1s, exit 0, prompt 1995 chars, stdout 95 chars
-{"1": {"verdict": "own", "about": "SIMD: single instruction, multiple data vector processing"}}
-stderr: usage: 2139 in, 40 out
---- sonnet call, 3s, exit 0, prompt 2387 chars, stdout 265 chars
-{"1": {"answer": "SIMD hash function (SHA-3 candidate)", "about": "Single instruction, multiple data vector processing", "verdict": "namesake"}, "2": {"answer": "RIPEMD-160 hash function", "about": "RIPEMD family of cryptographic hash functions", "verdict": "own"}}
-stderr: usage: 2306 in, 327 out

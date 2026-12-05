@@ -1,8 +1,0 @@
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py cache-replacement-policy  [9s, exit 0]
-cache-replacement-policy: 114 mined lines from 7 sources -> 1 batches in scripts/bank/mined/cache-replacement-policy
-next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
-
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py cache-replacement-policy  [10s, exit 0]
-cache-replacement-policy: 114 mined lines from 7 sources -> 1 batches in scripts/bank/mined/cache-replacement-policy
-next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
-

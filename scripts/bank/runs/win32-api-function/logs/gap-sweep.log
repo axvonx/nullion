@@ -1,3 +1,0 @@
---- haiku call, 3s, exit 0, prompt 3992 chars, stdout 554 chars
-[{"guess": "WriteProcessMemory", "member": true, "name": "WriteProcessMemory", "tier": "npe", "why": "Documented kernel32 Win32 function, well known from debugging and injection work."}, {"guess": "KeBugCheckEx", "member": true, "name": "KeBugCheckEx", "tier": "race", "why": "Documented WDK kernel-mode routine that triggers a bug check (BSOD), known mainly to driver developers."}, {"guess": "closesocket", "member": true, "name": "closesocket", "tier": "leak", "why": "Documented Winsock function for closing a socket, known to network programmers."}]
-stderr: usage: 3029 in, 224 out

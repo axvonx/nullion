@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 2174 chars, stdout 558 chars
-{"1": {"verdict": "own", "about": "Hoare logic for reasoning about program correctness"}, "2": {"verdict": "parent", "about": "Lean proof assistant and language, containing the kernel"}, "3": {"verdict": "parent", "about": "Agda dependently typed language and proof assistant"}, "4": {"verdict": "parent", "about": "Zero-knowledge proofs in general; zk-SNARK is a variant"}, "5": {"verdict": "own", "about": "Whitehead and Russell's foundational mathematics treatise"}, "6": {"verdict": "own", "about": "Type theory calculus of constructions, basis of Coq"}}
-stderr: usage: 2195 in, 231 out
---- sonnet call, 2s, exit 0, prompt 1955 chars, stdout 270 chars
-{"1": {"verdict": "parent", "about": "Lean proof assistant; kernel is one component"}, "2": {"verdict": "own", "about": "Agda dependently typed language and proof assistant"}, "3": {"verdict": "parent", "about": "Zero-knowledge proofs generally; zk-SNARK is a variant"}}
-stderr: usage: 2083 in, 117 out

@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 13s, exit 0, prompt 1938 chars, stdout 3160 chars
-ng": null, "Burroughs B5000 format": null, "posit8": "https://en.wikipedia.org/wiki/Unum_(number_format)", "posit64": "https://en.wikipedia.org/wiki/Unum_(number_format)", "NVFP4": null, "IBM HFP extended": "https://en.wikipedia.org/wiki/Hexadecimal_floating_point", "double-single": null, "quad-double": null, "Microsoft Binary Format": "https://en.wikipedia.org/wiki/Microsoft_Binary_Format", "MXFP6": null, "MXFP8": null, "Type III unum": "https://en.wikipedia.org/wiki/Unum_(number_format)", "R11G11B10F": null, "Radiance RGBE": "https://en.wikipedia.org/wiki/RGBE_image_format", "NVIDIA fp16": null, "ARM alternative half-precision": "https://en.wikipedia.org/wiki/Half-precision_floating-point_format", "IBM Decimal Floating Point": "https://en.wikipedia.org/wiki/Decimal_floating_point", "PDP-11 floating point": null, "UNIVAC 1100 floating point": null, "Motorola 68881 extended precision": null, "VAX H_floating": null, "Zilog Z80 BCD-float": null, "Unum type I": "https://en.wikipedia.org/wiki/Unum_(number_format)", "Unum type II": "https://en.wikipedia.org/wiki/Unum_(number_format)", "PowerPC double-double": "https://en.wikipedia.org/wiki/Double-double_arithmetic", "Turbo Pascal Real48": null, "FP24 (ATI R300)": null, "MIL-STD-1750A floating point": null, "CDC 6600 60-bit floating point": null, "Apple SANE extended": null, "PDP-10 floating point": null, "IBM 7094 floating point": null, "UNIVAC 1108 floating point": null, "Burroughs B6700 floating point": null, "DLFloat": null}}}}
-stderr: usage: 5029 in, 3449 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py floating-point-format  [0s, exit 0]
-wikipedia 18/18
-29/59 answers linked across 1 categories
-dropped as broken: {}
-0 links on other hosts left out → design/links/review.txt
-

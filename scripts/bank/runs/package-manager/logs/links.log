@@ -1,9 +1,0 @@
-$ bash /Users/axvon/nullion/design/links/run.sh package-manager  [26s, exit 0]
-package-manager: 64 / 68 linked
-
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py package-manager  [3s, exit 0]
-wikipedia 38/38
-43/68 answers linked across 1 categories
-dropped as broken: {'wikipedia disambiguation': 1}
-20 links on other hosts left out → design/links/review.txt
-

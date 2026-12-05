@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 17s, exit 0, prompt 1902 chars, stdout 2932 chars
-ax/pycdc", "JD-Core": "https://github.com/java-decompiler/jd-core", "Cutter": "https://cutter.re/", "rellic": "https://github.com/lifting-bits/rellic", "Reko": "https://github.com/uxmal/reko", "Reflector": "https://en.wikipedia.org/wiki/.NET_Reflector", "dotPeek": "https://www.jetbrains.com/decompiler/", "decompyle6": "https://github.com/rocky/decompyle6", "Hopper": "https://www.hopperapp.com/", "Boomerang": "https://github.com/BoomerangDecompiler/boomerang", "rizin": "https://rizin.re/", "Snowman": "https://github.com/yegord/snowman", "r2ghidra": "https://github.com/radareorg/r2ghidra", "diStorm": "https://github.com/gdabah/distorm", "udis86": "https://github.com/vmt/udis86", "Krakatau": "https://github.com/Storyyeller/Krakatau", "Intel XED": "https://intelxed.github.io/", "Miasm": "https://github.com/cea-sec/miasm", "Androguard": "https://github.com/androguard/androguard", "monodis": null, "uncompyle2": null, "xdis": "https://github.com/rocky/python-xdis", "Recaf": "https://github.com/Col-E/Recaf", "JBytecodeViewer": "https://github.com/Konloch/bytecode-viewer", "WDasm": null, "Sourcer": null, "da65": "https://cc65.github.io/doc/da65.html", "DJ Java Decompiler": null, "JODE": null, "llvm-objdump": "https://llvm.org/docs/CommandGuide/llvm-objdump.html", "iced-x86": "https://github.com/icedland/iced", "bddisasm": "https://github.com/bitdefender/bddisasm", "Vineflower": "https://github.com/Vineflower/vineflower", "dissy": null, "Zydis": "https://github.com/zyantific/zydis"}}}}
-stderr: usage: 4622 in, 4236 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py disassembler  [6s, exit 0]
-wikipedia 5/5
-37/61 answers linked across 1 categories
-dropped as broken: {'http 404': 2}
-13 links on other hosts left out → design/links/review.txt
-

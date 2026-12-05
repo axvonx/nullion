@@ -1,7 +1,0 @@
---- haiku call, 3s, exit 0, prompt 2961 chars, stdout 724 chars
-[{"guess": "MPTCP", "member": true, "name": "MPTCP", "tier": "race", "why": "Multipath TCP, specified in RFC 8684, is a transport protocol extension."},
-{"guess": "WebSocket", "member": true, "name": "WebSocket", "tier": "npe", "why": "WebSocket protocol is specified in RFC 6455."},
-{"guess": "RTSP", "member": true, "name": "RTSP", "tier": "leak", "why": "Real Time Streaming Protocol is specified in RFC 2326 and RFC 7826."},
-{"guess": "Token Ring", "member": true, "name": "Token Ring", "tier": "leak", "why": "IEEE 802.5 link-layer protocol, a well-documented historic LAN protocol."},
-{"guess": "RIPng", "member": true, "name": "RIPng", "tier": "race", "why": "RIP next generation for IPv6 is specified in RFC 2080."}]
-stderr: usage: 2478 in, 334 out

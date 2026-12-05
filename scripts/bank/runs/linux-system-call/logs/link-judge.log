@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1947 chars, stdout 511 chars
-{"1": {"verdict": "parent", "about": "Unix chmod command for file permissions"}, "2": {"verdict": "own", "about": "Chroot operation and system call in Unix"}, "3": {"verdict": "parent", "about": "Unix pipelines connecting process output to input"}, "4": {"verdict": "parent", "about": "eBPF, extended Berkeley Packet Filter kernel technology"}, "5": {"verdict": "own", "about": "Linux kernel seccomp syscall filtering feature"}, "6": {"verdict": "parent", "about": "Unix tee command duplicating stream output"}}
-stderr: usage: 2081 in, 214 out
---- sonnet call, 2s, exit 0, prompt 1890 chars, stdout 364 chars
-{"1": {"verdict": "namesake", "about": "chmod shell command for changing file permissions"}, "2": {"verdict": "namesake", "about": "Unix pipelines connecting process output to input"}, "3": {"verdict": "parent", "about": "eBPF, kernel virtual machine; BPF is its predecessor"}, "4": {"verdict": "namesake", "about": "tee shell command duplicating stdin to files"}}
-stderr: usage: 2065 in, 150 out

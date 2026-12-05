@@ -1,3 +1,0 @@
---- haiku call, 3s, exit 0, prompt 3045 chars, stdout 653 chars
-[{"guess":"BREP","member":false,"name":"BREP","tier":"","why":"B-rep is a solid-modelling representation technique, not a named file format."},{"guess":"Parasolid","member":false,"name":"Parasolid","tier":"","why":"Parasolid is a geometric modelling kernel (its XT/X_T files are the format), so the bare name is the kernel, not a file format."},{"guess":"XSI","member":true,"name":"XSI","tier":"race","why":"The scope spec explicitly lists XSI as a proprietary exchange format (Softimage dotXSI)."},{"guess":"GR2","member":true,"name":"GR2","tier":"race","why":"Granny 3D's .gr2 is a real model, skeleton and animation file format used in many games."}]
-stderr: usage: 2489 in, 269 out

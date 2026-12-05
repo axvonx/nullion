@@ -1,3 +1,0 @@
---- haiku call, 2s, exit 0, prompt 4055 chars, stdout 456 chars
-[{"guess": "Schönhage-Strassen", "member": true, "name": "Schönhage-Strassen", "tier": "npe", "why": "Schönhage-Strassen algorithm uses an NTT-style FFT over rings; the scope lists its transform explicitly under number-theoretic forms."}, {"guess": "Nonuniform FFT", "member": false, "name": "Nonuniform FFT", "tier": "", "why": "NUFFT approximates the nonuniform DFT, which is not the standard DFT, and the scope's Out list excludes non-FFT transforms."}]
-stderr: usage: 2947 in, 200 out

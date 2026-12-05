@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 16s, exit 0, prompt 1934 chars, stdout 2731 chars
-uxDB IOx": "https://github.com/influxdata/influxdb", "Riak TS": "https://en.wikipedia.org/wiki/Riak", "Warp 10": "https://www.warp10.io/", "Hawkular Metrics": "https://github.com/hawkular/hawkular-metrics", "TSM": null, "GreptimeDB": "https://github.com/GreptimeTeam/greptimedb", "FiloDB": "https://github.com/filodb/FiloDB", "GridDB": "https://griddb.net/", "Wonderware Historian": null, "IRONdb": null, "QuasarDB": "https://www.quasardb.net/", "DolphinDB": "https://www.dolphindb.com/", "Beringei": "https://github.com/facebookarchive/beringei", "Atlas": "https://github.com/Netflix/atlas", "Gnocchi": "https://gnocchi.xyz/", "Monarch": null, "Cortex": "https://cortexmetrics.io/", "Blueflood": "https://github.com/rackerlabs/blueflood", "PI System": null, "Timely": "https://github.com/NationalSecurityAgency/timely", "Grafana Mimir": "https://grafana.com/oss/mimir/", "pg_timeseries": null, "SiriDB": "https://siridb.net/", "CeresDB": "https://github.com/CeresDB/ceresdb", "openGemini": "https://github.com/openGemini/openGemini", "BTrDB": null, "Chronix": null, "TsFile": "https://github.com/apache/tsfile", "Ceres": null, "Timestream for InfluxDB": "https://aws.amazon.com/timestream/", "Proficy Historian": null, "PHD Historian": null, "ModelarDB": "https://github.com/ModelarData/ModelarDB", "Arctic": "https://github.com/man-group/arctic", "Canary Historian": null, "DalmatinerDB": "https://github.com/dalmatinerdb/dalmatinerdb", "Cyanite": "https://github.com/pyr/cyanite", "FAME": null}}}}
-stderr: usage: 4595 in, 4037 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py time-series-database  [4s, exit 0]
-wikipedia 4/4
-28/58 answers linked across 1 categories
-dropped as broken: {'wikipedia missing': 1}
-15 links on other hosts left out → design/links/review.txt
-

@@ -1,7 +1,0 @@
---- haiku call, 4s, exit 0, prompt 3048 chars, stdout 911 chars
-[{"guess": "Garnet OS", "member": true, "name": "Garnet OS", "tier": "heisenbug", "why": "Garnet OS is PalmSource's name for Palm OS 5, a real PDA and phone operating system."},
-{"guess": "Palm OS Cobalt", "member": true, "name": "Palm OS Cobalt", "tier": "heisenbug", "why": "Palm OS Cobalt (version 6) was a real PalmSource mobile OS release, though it saw few devices."},
-{"guess": "Windows RT", "member": true, "name": "Windows RT", "tier": "race", "why": "Windows RT was Microsoft's ARM tablet OS for devices like Surface RT."},
-{"guess": "LiMo", "member": true, "name": "LiMo", "tier": "heisenbug", "why": "LiMo was a Linux-based mobile OS platform from the LiMo Foundation, used on phones from Samsung and others."},
-{"guess": "Maemo Leste", "member": true, "name": "Maemo Leste", "tier": "heisenbug", "why": "Maemo Leste is a Debian-based mobile OS continuing the Maemo lineage on phones and tablets."}]
-stderr: usage: 2653 in, 415 out

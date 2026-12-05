@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 2441 chars, stdout 516 chars
-{"1": {"verdict": "own", "about": "October 2021 Facebook global outage"}, "2": {"verdict": "own", "about": "July 2024 CrowdStrike update caused global IT outages"}, "3": {"verdict": "parent", "about": "US health insurance website, whose launch failed"}, "4": {"verdict": "own", "about": "2011 PlayStation Network breach and resulting outage"}, "5": {"verdict": "parent", "about": "Hacker group behind the Christmas 2014 attacks"}, "6": {"verdict": "parent", "about": "Leap second timekeeping adjustment in general"}}
-stderr: usage: 2365 in, 217 out
---- sonnet call, 2s, exit 0, prompt 1982 chars, stdout 280 chars
-{"1": {"verdict": "own", "about": "HealthCare.gov website, including its troubled 2013 launch"}, "2": {"verdict": "parent", "about": "Hacker group behind the Christmas 2014 DDoS attacks"}, "3": {"verdict": "parent", "about": "Leap second concept; the 2012 outage was one effect"}}
-stderr: usage: 2131 in, 124 out

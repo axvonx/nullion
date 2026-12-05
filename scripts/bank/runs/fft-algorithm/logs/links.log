@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 15s, exit 0, prompt 1906 chars, stdout 2428 chars
-rithm", "Bruun's FFT algorithm": null, "FFTW": "https://www.fftw.org/", "vector-radix FFT": null, "number-theoretic transform": "https://en.wikipedia.org/wiki/Number-theoretic_transform", "Nussbaumer's transform": null, "Bruun's FFT": null, "six-step FFT": null, "Fermat number transform": null, "Mersenne number transform": null, "Bailey's FFT": null, "Danielson-Lanczos algorithm": null, "radix-8 FFT": null, "real FFT": null, "radix-3 FFT": null, "Yavne's algorithm": null, "pruned FFT": null, "real-FFT packing trick": null, "Korn-Lambiotte FFT": null, "Singleton FFT": null, "Temperton FFT": null, "Sorensen real-valued FFT": null, "radix-2^2 FFT": null, "chirp transform algorithm": "https://en.wikipedia.org/wiki/Chirp_z-transform", "radix-4 Stockham FFT": null, "Bailey's FFT algorithm": null, "Irrational base discrete weighted transform": "https://en.wikipedia.org/wiki/Irrational_base_discrete_weighted_transform", "Sliding DFT": null, "decimation-in-frequency FFT": null, "radix-16 FFT": null, "Duhamel-Hollmann algorithm": null, "Gentleman-Sande FFT": null, "Rader-Brenner algorithm": null, "radix-5 FFT": null, "radix-7 FFT": null, "Good-Thomas index map": null, "conjugate-pair split-radix FFT": null, "modified split-radix FFT": null, "Glassman FFT": null, "Kolba-Parks FFT": null, "Johnson-Burrus FFT": null, "Nussbaumer-Quandalle polynomial transform": null, "FFTW codelets": "https://www.fftw.org/", "Pollard's finite-field FFT": null, "Cyclotomic fast Fourier transform": null}}}}
-stderr: usage: 5043 in, 4049 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py fft-algorithm  [0s, exit 0]
-wikipedia 8/8
-11/57 answers linked across 1 categories
-dropped as broken: {}
-2 links on other hosts left out → design/links/review.txt
-

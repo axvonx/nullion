@@ -1,7 +1,0 @@
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/search-names.py arm-core  [0s, exit 0]
-arm-core: 87 answers, 0 asked, 0 stale dropped
-note: map-projection.json belongs to a retired or missing category
-
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/source-names.py arm-core  [0s, exit 0]
-arm-core: Trusted Firmware-A 37/87, Linux kernel source 17/87, CMSIS 6/87
-

@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1477 chars, stdout 189 chars
-{"1": {"verdict": "own", "about": "seqlock synchronization primitive, sequence lock readers/writers"}, "2": {"verdict": "own", "about": "record locking of file regions, e.g. fcntl, lockf"}}
-stderr: usage: 1949 in, 83 out
---- sonnet call, 2s, exit 0, prompt 2223 chars, stdout 291 chars
-{"1": {"answer": "seqlock, Linux reader-writer sequence counter lock", "about": "seqlock sequence lock synchronization primitive", "verdict": "own"}, "2": {"answer": "record lock, POSIX byte-range file lock", "about": "file record locking (fcntl, lockf byte-range locks)", "verdict": "own"}}
-stderr: usage: 2225 in, 124 out

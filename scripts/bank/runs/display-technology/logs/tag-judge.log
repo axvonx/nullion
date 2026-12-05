@@ -1,9 +1,0 @@
---- sonnet call, 1s, exit 0, prompt 1444 chars, stdout 83 chars
-{"1": {"verdict": "namesake", "about": "UI vertical placement of interface items"}}
-stderr: usage: 1923 in, 35 out
---- sonnet call, 2s, exit 0, prompt 1889 chars, stdout 87 chars
-{"1": {"verdict": "namesake", "about": "vertical placement of UI elements in layouts"}}
-stderr: usage: 2083 in, 116 out
---- sonnet call, 3s, exit 0, prompt 2190 chars, stdout 143 chars
-{"1": {"answer": "VA, vertical-alignment LCD panel technology", "about": "Vertical placement of UI elements, e.g. CSS", "verdict": "namesake"}}
-stderr: usage: 2199 in, 142 out

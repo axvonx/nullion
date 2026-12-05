@@ -1,3 +1,0 @@
---- haiku call, 4s, exit 0, prompt 3755 chars, stdout 216 chars
-[{"guess": "initramfs", "member": false, "name": "initramfs", "tier": "", "why": "It is an early-boot mechanism built on a cpio archive unpacked into rootfs (ramfs/tmpfs), not a distinct filesystem implementation."}]
-stderr: usage: 2882 in, 347 out

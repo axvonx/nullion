@@ -1,6 +1,0 @@
---- haiku call, 6s, exit 0, prompt 2823 chars, stdout 170 chars
-{"womm": ["ENOTTY"], "why": "ENOTTY's message \"Not a typewriter\" is a famous Unix oddity that people retell, unlike the obscure EILSEQ, ENOTRECOVERABLE and EOVERFLOW."}
-stderr: usage: 10942 in, 747 out
---- haiku call, 3s, exit 0, prompt 2823 chars, stdout 146 chars
-{"womm": ["ENOTTY"], "why": "Its message 'Not a typewriter' is a famous oddity, returned when a terminal ioctl is called on a non-terminal file."}
-stderr: usage: 2917 in, 366 out

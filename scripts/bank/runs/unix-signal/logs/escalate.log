@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 31s, exit 0, prompt 4078 chars, stdout 753 chars
-[11:19:42] Kept 2, low 0, dropped 0.
-
-- **SIGPIPE** (`npe`): kept with alias "broken pipe". The scope lists it under pipe and I/O notices and as an npe example. Pass a's evidence checks out in the batch file. Pass b dropped it, which was wrong.
-- **SIGPOLL** (`leak`): kept. The scope lists it under I/O notices and as a leak example. xnu defines it separately from SIGIO. On Linux it is the same number as SIGIO, so the dupes step may merge them later.
-
-Both files are written: `scripts/bank/mined/unix-signal/resolved-candidates.json` and `scripts/bank/mined/unix-signal/resolved-aliases.json` (`{}`). I could not run the `python3 -I` JSON check because I have no shell here. The content is plain JSON, but please run the check before the next stage.
-
-

@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 16s, exit 0, prompt 1898 chars, stdout 3200 chars
-g/wiki/DWARF", ".note.gnu.build-id": "https://man7.org/linux/man-pages/man5/elf.5.html", ".rel.plt": "https://man7.org/linux/man-pages/man5/elf.5.html", ".plt.got": null, ".stab": null, ".debug_abbrev": "https://en.wikipedia.org/wiki/DWARF", ".debug_frame": "https://en.wikipedia.org/wiki/DWARF", ".ctors": null, ".dtors": null, ".shstrtab": "https://man7.org/linux/man-pages/man5/elf.5.html", ".dynstr": "https://man7.org/linux/man-pages/man5/elf.5.html", ".hash": null, ".gnu.version": null, ".gnu.version_r": null, ".eh_frame_hdr": null, ".tdata": "https://man7.org/linux/man-pages/man5/elf.5.html", ".tbss": "https://man7.org/linux/man-pages/man5/elf.5.html", ".note.GNU-stack": null, ".note.gnu.property": null, ".rodata.str1.1": null, ".debug_aranges": "https://en.wikipedia.org/wiki/DWARF", ".debug_ranges": "https://en.wikipedia.org/wiki/DWARF", ".gcc_except_table": null, ".note.ABI-tag": null, ".gnu_debuglink": null, ".gnu.hash": null, ".note.stapsdt": null, ".stapsdt.base": null, ".gnu_debugaltlink": null, ".stack_sizes": null, ".llvm_stackmaps": "https://llvm.org/docs/StackMaps.html", ".llvm.call-graph-profile": null, ".llvm_faultmaps": null, ".ARM.attributes": null, ".linker-options": null, ".init.data": null, ".BTF_ids": "https://docs.kernel.org/bpf/btf.html", ".tm_clone_table": null, "__ksymtab": null, "__param": null, "__ex_table": null, ".modinfo": null, ".init.text": null, ".note.Linux": null, ".data..percpu": null, ".gnu.linkonce.this_module": null, ".deplibs": null}}}}
-stderr: usage: 5032 in, 4192 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py elf-section  [0s, exit 0]
-wikipedia 1/1
-35/72 answers linked across 1 categories
-dropped as broken: {'wikipedia missing': 1}
-1 links on other hosts left out → design/links/review.txt
-

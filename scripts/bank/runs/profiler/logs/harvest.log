@@ -1,4 +1,0 @@
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py profiler  [18s, exit 0]
-profiler: 2316 mined lines from 14 sources -> 3 batches in scripts/bank/mined/profiler
-next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
-

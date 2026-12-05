@@ -1,6 +1,0 @@
---- sonnet call, 1s, exit 0, prompt 1557 chars, stdout 95 chars
-{"1": {"verdict": "own", "about": "Mass assignment of request parameters to model attributes"}}
-stderr: usage: 1960 in, 38 out
---- sonnet call, 2s, exit 0, prompt 2303 chars, stdout 170 chars
-{"1": {"answer": "Mass assignment vulnerability (autobinding attack)", "about": "Web framework feature binding request parameters to model attributes", "verdict": "own"}}
-stderr: usage: 2236 in, 64 out

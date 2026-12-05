@@ -1,6 +1,0 @@
---- haiku call, 3s, exit 0, prompt 4116 chars, stdout 833 chars
-[{"guess": "Vivaldi-coordinate overlays", "member": true, "name": "Vivaldi-coordinate overlays", "tier": "heisenbug", "why": "Listed in the scope spec as a CAN-style coordinate-space DHT sub-kind (heisenbug tier)."},
-{"guess": "ScyllaDB", "member": true, "name": "ScyllaDB", "tier": "race", "why": "Cassandra-compatible store using a hash-based token ring for key placement, a Dynamo-style design."},
-{"guess": "OpenStack Swift ring", "member": true, "name": "OpenStack Swift ring", "tier": "heisenbug", "why": "Swift's ring uses consistent-hashing-style partition mapping to place objects across nodes, a Dynamo-style placement design."},
-{"guess": "Distributed sloppy hash table", "member": true, "name": "Distributed sloppy hash table (DSHT)", "tier": "heisenbug", "why": "The DSHT is the Coral DHT design from the Coral paper."}]
-stderr: usage: 2967 in, 364 out

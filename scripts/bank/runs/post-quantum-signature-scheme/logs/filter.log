@@ -1,6 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 9s, exit 0, prompt 5395 chars, stdout 652 chars
-{"files": {"scripts/bank/mined/post-quantum-signature-scheme/batch-00.a-candidates.json": {"post-quantum-signature-scheme": [{"name": "Falcon", "aliases": ["Falcon (signature scheme)"], "judge": "off-by-one", "src": true}, {"name": "UOV", "aliases": ["Unbalanced oil and vinegar scheme"], "judge": "leak", "src": true}, {"name": "BLISS", "aliases": ["BLISS signature scheme"], "judge": "race", "src": true}, {"name": "NTRUSign", "aliases": [], "judge": "race", "src": true}, {"name": "HFE", "aliases": ["Hidden Field Equations"], "judge": "race", "src": true}, {"name": "GGH", "aliases": ["GGH signature scheme"], "judge": "heisenbug", "src": true}]}}}
-stderr: usage: 3925 in, 1938 out
---- haiku call, 12s, exit 0, prompt 6634 chars, stdout 463 chars
-{"post-quantum-signature-scheme": [{"name": "Falcon", "aliases": ["Falcon (signature scheme)"], "judge": "off-by-one", "src": true}, {"name": "BLISS", "aliases": ["BLISS signature scheme"], "judge": "npe", "src": true}, {"name": "Unbalanced oil and vinegar scheme", "aliases": [], "judge": "leak", "src": true}, {"name": "NTRUSign", "aliases": [], "judge": "race", "src": true}, {"name": "GGH signature scheme", "aliases": [], "judge": "heisenbug", "src": true}]}
-stderr: usage: 3903 in, 2396 out

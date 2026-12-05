@@ -1,6 +1,0 @@
---- sonnet call, 1s, exit 0, prompt 1464 chars, stdout 92 chars
-{"1": {"verdict": "own", "about": "Linux uinput kernel module for userspace input devices"}}
-stderr: usage: 1940 in, 39 out
---- sonnet call, 1s, exit 0, prompt 2210 chars, stdout 158 chars
-{"1": {"answer": "/dev/uinput, the Linux user-level input device node", "about": "Linux uinput kernel module for user-space input devices", "verdict": "own"}}
-stderr: usage: 2216 in, 63 out

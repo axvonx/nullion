@@ -1,6 +1,0 @@
---- haiku call, 3s, exit 0, prompt 3587 chars, stdout 636 chars
-[{"guess": "routed", "member": true, "name": "routed", "tier": "leak", "why": "The RIP routing daemon documented in BSD man pages (routed(8))."},
-{"guess": "cronie", "member": true, "name": "cronie", "tier": "race", "why": "Cronie is a cron daemon implementation (provides crond) used by Fedora/RHEL, known by its project name."},
-{"guess": "udisksd", "member": true, "name": "udisksd", "tier": "race", "why": "The udisks disk-management daemon on Linux desktops, documented in udisksd(8)."},
-{"guess": "mongod", "member": true, "name": "mongod", "tier": "leak", "why": "The MongoDB server daemon, documented as mongod in its manual."}]
-stderr: usage: 2833 in, 264 out

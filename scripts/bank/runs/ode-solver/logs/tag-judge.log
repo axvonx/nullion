@@ -1,9 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1665 chars, stdout 167 chars
-{"1": {"verdict": "parent", "about": "Runge-Kutta family of ODE numerical methods"}, "2": {"verdict": "own", "about": "Julia DifferentialEquations.jl solver package"}}
-stderr: usage: 2026 in, 77 out
---- sonnet call, 1s, exit 0, prompt 1991 chars, stdout 96 chars
-{"1": {"verdict": "parent", "about": "Runge-Kutta family of ODE numerical integration methods"}}
-stderr: usage: 2134 in, 43 out
---- sonnet call, 2s, exit 0, prompt 2411 chars, stdout 314 chars
-{"1": {"answer": "Runge-Kutta 4th-order ODE integration method", "about": "Runge-Kutta family of ODE numerical methods", "verdict": "parent"}, "2": {"answer": "DifferentialEquations.jl Julia ODE solver suite", "about": "Julia DifferentialEquations.jl package for solving differential equations", "verdict": "own"}}
-stderr: usage: 2302 in, 134 out

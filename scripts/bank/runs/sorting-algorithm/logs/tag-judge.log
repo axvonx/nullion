@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1612 chars, stdout 286 chars
-{"1": {"verdict": "own", "about": "Sorting networks: comparator networks for sorting small arrays"}, "2": {"verdict": "own", "about": "Introsort, hybrid quicksort/heapsort sorting algorithm"}, "3": {"verdict": "own", "about": "Cycle sort, in-place sorting algorithm minimizing writes"}}
-stderr: usage: 1993 in, 128 out
---- sonnet call, 2s, exit 0, prompt 2358 chars, stdout 406 chars
-{"1": {"answer": "Sorting network of comparators", "about": "Sorting networks, comparator networks for sorting small arrays", "verdict": "own"}, "2": {"answer": "Introsort, hybrid quicksort/heapsort algorithm", "about": "Introsort (introspective sort) algorithm", "verdict": "own"}, "3": {"answer": "Cycle sort, in-place minimal-write sorting algorithm", "about": "Cycle sort algorithm", "verdict": "own"}}
-stderr: usage: 2269 in, 176 out

@@ -1,4 +1,0 @@
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py ci-service  [3s, exit 0]
-ci-service: 28 mined lines from 7 sources -> 1 batches in scripts/bank/mined/ci-service
-next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
-

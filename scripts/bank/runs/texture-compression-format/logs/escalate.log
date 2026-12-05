@@ -1,3 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 6s, exit 0, prompt 4089 chars, stdout 580 chars
-{"files": {"scripts/bank/mined/texture-compression-format/resolved-candidates.json": {"texture-compression-format": [{"name": "Basis Universal", "aliases": [], "judge": "race", "why": "Supercompressed transcoding texture format named by Basis Universal in scope"}, {"name": "ATC", "aliases": [], "judge": "npe", "why": "Named PowerVR/Adreno legacy block texture format in scope"}, {"name": "DXT1", "aliases": ["BC1"], "judge": "off-by-one", "why": "Direct3D S3TC block format; BC1 is the same format"}]}, "scripts/bank/mined/texture-compression-format/resolved-aliases.json": {}}}
-stderr: usage: 5057 in, 1012 out

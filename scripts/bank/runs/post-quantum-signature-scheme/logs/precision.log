@@ -1,6 +1,0 @@
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py post-quantum-signature-scheme sample 10 --names /Users/axvon/nullion/scripts/bank/runs/post-quantum-signature-scheme/resource-added.json  [0s, exit 0]
-post-quantum-signature-scheme: sampled 2 of 2 unconfirmed answers -> scripts/bank/mined/post-quantum-signature-scheme/sample.json
-
---- haiku call, 6s, exit 0, prompt 5929 chars, stdout 583 chars
-{"GGH": {"member": true, "tier_ok": true, "why": "Names the GGH signature scheme (Goldreich-Goldwasser-Halevi), a lattice-based post-quantum signature scheme. Wikipedia's Post-quantum cryptography category lists 'GGH signature scheme', and the disambiguation page confirms the name. Specialist-only knowledge, so Heisenbug fits."}, "NTRUSign": {"member": true, "tier_ok": true, "why": "Names the NTRUSign lattice-based signature scheme. It appears in the Wikipedia Post-quantum cryptography category and has its own article. Known mainly to cryptography specialists, so Race fits."}}
-stderr: usage: 3528 in, 933 out

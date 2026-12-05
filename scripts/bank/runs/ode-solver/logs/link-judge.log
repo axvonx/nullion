@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1685 chars, stdout 348 chars
-{"1": {"verdict": "own", "about": "Euler method for solving ODEs numerically"}, "2": {"verdict": "parent", "about": "Family of Runge–Kutta methods, including RK4"}, "3": {"verdict": "own", "about": "Backward (implicit) Euler method for ODEs"}, "4": {"verdict": "own", "about": "Verlet integration, including velocity Verlet and leapfrog variants"}}
-stderr: usage: 2027 in, 152 out
---- sonnet call, 1s, exit 0, prompt 1470 chars, stdout 82 chars
-{"1": {"verdict": "parent", "about": "family of Runge–Kutta ODE solving methods"}}
-stderr: usage: 1937 in, 40 out

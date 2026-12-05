@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 16s, exit 0, prompt 1914 chars, stdout 3523 chars
-ge#Basic_coverage_criteria", "Condition coverage": "https://en.wikipedia.org/wiki/Code_coverage#Basic_coverage_criteria", "Mean time to detect": null, "ABC software metric": "https://en.wikipedia.org/wiki/ABC_software_metric", "COSMIC functional size measurement": "https://en.wikipedia.org/wiki/COSMIC_functional_size_measurement", "efferent coupling": null, "cognitive complexity": "https://en.wikipedia.org/wiki/Cognitive_complexity", "Apdex": "https://en.wikipedia.org/wiki/Apdex", "p99 latency": null, "Escaped defects": null, "Defect removal efficiency": null, "Technical debt ratio": "https://en.wikipedia.org/wiki/Technical_debt", "Duplication percentage": null, "Relational cohesion": null, "Coupling Factor": null, "MC/DC coverage": "https://en.wikipedia.org/wiki/Modified_condition/decision_coverage", "Failure intensity": null, "Feature Points": null, "number of arguments": null, "use case points": null, "Weighted Micro Function Points": null, "MK II FPA": null, "SNAP points": null, "domain-to-range ratio": null, "Weissman score": null, "LCSAJ": null, "Martin's instability": null, "Simple Function Point": null, "NPM": null, "NPA": null, "Design complexity": null, "Information flow complexity": null, "Data abstraction coupling": null, "Message passing coupling": null, "Cohesion Among Methods of Class": null, "Method Hiding Factor": null, "Polymorphism Factor": null, "Specialization Index": null, "Attribute Hiding Factor": null, "Mark II function points": null, "DSQI": null}}}}
-stderr: usage: 5692 in, 4506 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py software-metric  [0s, exit 0]
-wikipedia 23/23
-25/75 answers linked across 1 categories
-dropped as broken: {'wikipedia missing': 2}
-0 links on other hosts left out → design/links/review.txt
-

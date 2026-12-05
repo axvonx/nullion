@@ -1,3 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 8s, exit 0, prompt 3237 chars, stdout 530 chars
-{"files": {"scripts/bank/mined/stream-cipher/resolved-00-candidates.json": {"stream-cipher": [{"name": "Grain 128a", "aliases": [], "judge": "leak", "why": "eSTREAM-era hardware-oriented keystream cipher"}, {"name": "Schlüsselgerät 41", "aliases": [], "judge": "heisenbug", "why": "Teleprinter stream cipher machine, WWII German"}, {"name": "TRBDK3 YAEA", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "Unverified name from category listing"}]}, "scripts/bank/mined/stream-cipher/resolved-00-aliases.json": {}}}
-stderr: usage: 4667 in, 1540 out

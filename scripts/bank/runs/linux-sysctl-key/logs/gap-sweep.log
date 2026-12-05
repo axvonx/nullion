@@ -1,3 +1,0 @@
---- haiku call, 3s, exit 0, prompt 4099 chars, stdout 218 chars
-[{"guess": "kernel.ctrl-alt-del", "member": true, "name": "kernel.ctrl-alt-del", "tier": "race", "why": "Real key at /proc/sys/kernel/ctrl-alt-del, documented in admin-guide/sysctl/kernel.rst, but rarely thought of."}]
-stderr: usage: 3127 in, 268 out

@@ -1,3 +1,0 @@
---- haiku call, 7s, exit 0, prompt 4201 chars, stdout 577 chars
-[{"guess": "Block distance", "member": true, "name": "Block distance", "tier": "race", "why": "Named token-count L1 (Manhattan) string metric, e.g. in the SimMetrics library."}, {"guess": "TF-IDF cosine similarity", "member": true, "name": "TF-IDF cosine similarity", "tier": "leak", "why": "Cosine similarity over TF-IDF vectors is explicitly listed in the vector and hybrid sub-kind."}, {"guess": "Trigram similarity", "member": true, "name": "Trigram similarity", "tier": "leak", "why": "Named n-gram overlap measure, as in PostgreSQL pg_trgm, a q-gram set-overlap score."}]
-stderr: usage: 2971 in, 767 out

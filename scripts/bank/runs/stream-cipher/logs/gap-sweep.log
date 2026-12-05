@@ -1,3 +1,0 @@
---- haiku call, 3s, exit 0, prompt 2917 chars, stdout 610 chars
-[{"guess": "GEA-1", "member": true, "name": "GEA-1", "tier": "race", "why": "GPRS Encryption Algorithm 1 is an LFSR-based stream cipher used in GPRS, documented in the 2021 Beierle et al. cryptanalysis paper."}, {"guess": "GEA-2", "member": true, "name": "GEA-2", "tier": "race", "why": "GPRS Encryption Algorithm 2 is a stream cipher used in GPRS, analysed in the same paper as GEA-1."}, {"guess": "DECT Standard Cipher", "member": true, "name": "DECT Standard Cipher", "tier": "race", "why": "DSC is the proprietary stream cipher used to encrypt DECT cordless phone traffic, broken by Nohl et al. in 2010."}]
-stderr: usage: 2534 in, 286 out

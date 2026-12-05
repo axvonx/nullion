@@ -1,4 +1,0 @@
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py logging-library  [4s, exit 0]
-logging-library: 3442 mined lines from 13 sources -> 4 batches in scripts/bank/mined/logging-library
-next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
-

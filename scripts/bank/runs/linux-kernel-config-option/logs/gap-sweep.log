@@ -1,3 +1,0 @@
---- haiku call, 3s, exit 0, prompt 3862 chars, stdout 549 chars
-[{"guess": "TCP BBR", "member": true, "name": "TCP BBR", "tier": "race", "why": "CONFIG_TCP_CONG_BBR is a Kconfig option for the BBR congestion control algorithm, a named networking feature."}, {"guess": "network namespaces", "member": true, "name": "network namespaces", "tier": "npe", "why": "CONFIG_NET_NS is a Kconfig option for network namespaces, a named container feature."}, {"guess": "livepatch", "member": true, "name": "livepatch", "tier": "leak", "why": "CONFIG_LIVEPATCH is a Kconfig option for kernel live patching, a named feature."}]
-stderr: usage: 2898 in, 238 out

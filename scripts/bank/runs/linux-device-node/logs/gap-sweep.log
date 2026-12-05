@@ -1,3 +1,0 @@
---- haiku call, 5s, exit 0, prompt 3358 chars, stdout 512 chars
-[{"guess": "/dev/network_throughput", "member": true, "name": "/dev/network_throughput", "tier": "heisenbug", "why": "Misc char device created by the kernel's PM QoS code and documented in pm_qos_interface; it has since been removed from newer kernels."}, {"guess": "/dev/network_latency", "member": true, "name": "/dev/network_latency", "tier": "heisenbug", "why": "Misc char device created by the kernel's PM QoS code, documented alongside /dev/cpu_dma_latency; it has since been removed from newer kernels."}]
-stderr: usage: 2759 in, 603 out

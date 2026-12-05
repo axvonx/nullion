@@ -1,9 +1,0 @@
---- sonnet call, 4s, exit 0, prompt 1691 chars, stdout 253 chars
-{"1": {"verdict": "namesake", "about": "regex zero-width lookahead/lookbehind assertions"}, "2": {"verdict": "namesake", "about": "Apollo GraphQL client and cache"}, "3": {"verdict": "namesake", "about": "least angle regression (LARS) in R/statistics"}}
-stderr: usage: 2042 in, 365 out
---- sonnet call, 4s, exit 0, prompt 2136 chars, stdout 264 chars
-{"1": {"verdict": "namesake", "about": "regex zero-width lookahead/lookbehind assertions"}, "2": {"verdict": "namesake", "about": "Apollo GraphQL client and cache"}, "3": {"verdict": "namesake", "about": "Least Angle Regression (lars) statistical method/package"}}
-stderr: usage: 2202 in, 386 out
---- sonnet call, 2s, exit 0, prompt 2437 chars, stdout 450 chars
-{"1": {"answer": "Lookahead optimizer (Lookahead, Zhang et al.)", "about": "Regex lookahead/lookbehind zero-width assertions", "verdict": "namesake"}, "2": {"answer": "Apollo optimizer (quasi-Newton adaptive optimizer)", "about": "Apollo GraphQL client and cache", "verdict": "namesake"}, "3": {"answer": "LARS, layer-wise adaptive rate scaling optimizer", "about": "Unclear; likely LARS, e.g. least-angle regression or Lars", "verdict": "namesake"}}
-stderr: usage: 2318 in, 213 out

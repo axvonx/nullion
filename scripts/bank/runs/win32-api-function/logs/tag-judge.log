@@ -1,6 +1,0 @@
---- sonnet call, 1s, exit 0, prompt 1396 chars, stdout 102 chars
-{"1": {"verdict": "own", "about": "getaddrinfo function for network address and service translation"}}
-stderr: usage: 1920 in, 37 out
---- sonnet call, 1s, exit 0, prompt 2142 chars, stdout 169 chars
-{"1": {"answer": "getaddrinfo, Winsock network address translation function", "about": "getaddrinfo network address and service translation function", "verdict": "own"}}
-stderr: usage: 2196 in, 59 out

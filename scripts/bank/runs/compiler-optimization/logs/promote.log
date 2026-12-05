@@ -1,7 +1,0 @@
-compiler-optimization: 16 promoted
-  stays (the filter did not keep it): - Local value numbering (suggested: race)
-  stays (the filter did not keep it): - Induction variable recognition and elimination (suggested: heisenbug)
-  stays (the filter did not keep it): - Constant folding and propagation (suggested: off-by-one)
-  stays (the filter did not keep it): - Chaitin's algorithm (suggested: leak)
-  stays (the filter did not keep it): - Induction variable elimination | Induction variable (suggested: leak)
-16 lines promoted

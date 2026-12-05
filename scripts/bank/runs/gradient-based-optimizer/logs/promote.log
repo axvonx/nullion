@@ -1,9 +1,0 @@
-gradient-based-optimizer: 10 promoted
-  stays (the filter did not keep it): - AdamaxW | optax.adamaxw (suggested: heisenbug)
-  stays (the filter did not keep it): - NAdamW | optax.nadamw (suggested: heisenbug)
-  stays (the filter did not keep it): - Noisy SGD | optax.noisy_sgd (suggested: heisenbug)
-  stays (the filter did not keep it): - Signum | optax.signum (suggested: race)
-  stays (the filter did not keep it): - SM3 | optax.sm3 (suggested: heisenbug)
-  stays (the filter did not keep it): - Polyak SGD (suggested: race)
-  stays (no source names it): - D-Adaptation AdamW | DAdaptAdamW (suggested: heisenbug)
-10 lines promoted

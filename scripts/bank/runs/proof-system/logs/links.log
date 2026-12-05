@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 20s, exit 0, prompt 1902 chars, stdout 4435 chars
-e theory": "https://en.wikipedia.org/wiki/Cubical_type_theory", "Polynomial calculus": null, "Cutting planes": null, "Extensional type theory": null, "Rely-guarantee logic": null, "Extended Frege system": null, "System U": "https://en.wikipedia.org/wiki/System_U", "Lambda-mu calculus": null, "Hypersequent": null, "Model elimination": null, "Automath": "https://en.wikipedia.org/wiki/Automath", "Spartan": null, "Ligero": null, "Aurora": null, "Sonic": null, "Deep inference": null, "Logical framework": "https://en.wikipedia.org/wiki/Logical_framework", "Implicational propositional calculus": null, "Primitive recursive functional": "https://en.wikipedia.org/wiki/System_T", "Łukasiewicz's three-axiom calculus": null, "Prawitz's natural deduction": "https://en.wikipedia.org/wiki/Natural_deduction", "Fitch-style natural deduction": null, "Kleene's G3": null, "Robinson resolution calculus": "https://en.wikipedia.org/wiki/Resolution_(logic)", "Beth tableaux": null, "Smullyan tableaux": null, "Gröbner basis proof certificates": null, "Positivstellensatz refutations": "https://en.wikipedia.org/wiki/Positivstellensatz", "LK without cut": null, "Isabelle/Pure": "https://en.wikipedia.org/wiki/Isabelle_(proof_assistant)", "Incorrectness logic": null, "Connection calculus": null, "Lambda-Pi calculus modulo": null, "Sum-of-squares proof system": null, "Ordered resolution": null, "Lovász-Schrijver proof system": null, "Bunched implications sequent calculus": null, "Cirquent calculus": null}}}}
-stderr: usage: 5884 in, 5757 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py proof-system  [0s, exit 0]
-wikipedia 30/30
-40/83 answers linked across 1 categories
-dropped as broken: {'wikipedia disambiguation': 1}
-2 links on other hosts left out → design/links/review.txt
-

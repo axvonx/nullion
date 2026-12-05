@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1808 chars, stdout 371 chars
-{"1": {"verdict": "own", "about": "CSRF web attack"}, "2": {"verdict": "own", "about": "SSRF web attack"}, "3": {"verdict": "own", "about": "Session hijacking attack"}, "4": {"verdict": "own", "about": "Credential stuffing attack"}, "5": {"verdict": "parent", "about": "Samy, a specific XSS worm on MySpace"}, "6": {"verdict": "own", "about": "DNS rebinding web attack"}}
-stderr: usage: 2037 in, 176 out
---- sonnet call, 5s, exit 0, prompt 1407 chars, stdout 80 chars
-{"1": {"verdict": "own", "about": "Samy, the first major XSS worm, on MySpace"}}
-stderr: usage: 1904 in, 462 out

@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 2008 chars, stdout 479 chars
-{"1": {"verdict": "own", "about": "MurmurHash non-cryptographic hash function family"}, "2": {"verdict": "own", "about": "SHA-1 cryptographic hash function"}, "3": {"verdict": "parent", "about": "SHA-2 family of hash functions including SHA-256"}, "4": {"verdict": "own", "about": "MD5 cryptographic hash function"}, "5": {"verdict": "own", "about": "SHA-3 cryptographic hash function standard"}, "6": {"verdict": "own", "about": "SipHash non-cryptographic keyed hash function"}}
-stderr: usage: 2137 in, 212 out
---- sonnet call, 2s, exit 0, prompt 1536 chars, stdout 89 chars
-{"1": {"verdict": "parent", "about": "SHA-2 family of hash functions including SHA-256"}}
-stderr: usage: 1933 in, 41 out

@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1748 chars, stdout 412 chars
-{"1": {"verdict": "own", "about": "Luhn checksum algorithm for validating identification numbers"}, "2": {"verdict": "parent", "about": "check digits generally, including various algorithms"}, "3": {"verdict": "own", "about": "LDPC error-correcting codes"}, "4": {"verdict": "own", "about": "BCH error-correcting codes over finite fields"}, "5": {"verdict": "own", "about": "binary Golay error-correcting code"}}
-stderr: usage: 2050 in, 167 out
---- sonnet call, 2s, exit 0, prompt 1408 chars, stdout 93 chars
-{"1": {"verdict": "parent", "about": "Check digits generally, including modulus 11 schemes"}}
-stderr: usage: 1895 in, 40 out

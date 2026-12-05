@@ -1,7 +1,0 @@
---- haiku call, 4s, exit 0, prompt 3936 chars, stdout 1429 chars
-[{"guess":"IEEE 754","member":false,"name":"IEEE 754","tier":"","why":"It is the standard that defines formats, not a specific format itself; the specific formats are binary32, binary64, etc."},{"guess":"minifloat","member":false,"name":"minifloat","tier":"","why":"It is a generic term for any tiny floating-point format, not a single named format with a defined layout."},{"guess":"FP8","member":true,"name":"FP8","tier":"leak","why":"FP8 (E4M3 and E5M2) is a named ML floating-point format, explicitly listed in scope."},{"guess":"Java BigDecimal","member":false,"name":"Java BigDecimal","tier":"","why":"It is a library class (arbitrary-precision decimal type), not a named floating-point format, despite being listed in a sub-kind."}]
-
-Wait — the scope lists Java BigDecimal under sub-kinds, so it is binding.
-
-[{"guess":"IEEE 754","member":false,"name":"IEEE 754","tier":"","why":"It is the standard that defines formats, not a specific format itself."},{"guess":"minifloat","member":false,"name":"minifloat","tier":"","why":"It is a generic term for any tiny floating-point format, not a single named format."},{"guess":"FP8","member":true,"name":"FP8","tier":"leak","why":"FP8 (E4M3 and E5M2) is a named ML floating-point format listed in scope."},{"guess":"Java BigDecimal","member":true,"name":"Java BigDecimal","tier":"race","why":"The scope spec explicitly lists Java BigDecimal among decimal formats in libraries."}]
-stderr: usage: 2869 in, 575 out

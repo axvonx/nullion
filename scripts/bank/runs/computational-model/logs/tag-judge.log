@@ -1,9 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1992 chars, stdout 357 chars
-{"1": {"verdict": "own", "about": "sorting networks of comparators for small arrays"},
-"2": {"verdict": "own", "about": "combinatory logic, lambda calculus alternative without abstraction"},
-"3": {"verdict": "own", "about": "WAM, abstract machine for executing Prolog"},
-"4": {"verdict": "own", "about": "typed lambda calculus, lambda calculus with types"}}
-stderr: usage: 2131 in, 147 out
---- sonnet call, 2s, exit 0, prompt 2738 chars, stdout 578 chars
-{"1": {"answer": "Sorting network, comparator-based sorting model", "about": "Sorting networks of comparators for small arrays", "verdict": "own"}, "2": {"answer": "Combinatory logic, variable-free computation model", "about": "Combinatory logic, lambda-calculus-equivalent model without abstraction", "verdict": "own"}, "3": {"answer": "Warren Abstract Machine, Prolog execution model", "about": "Warren Abstract Machine for executing Prolog", "verdict": "own"}, "4": {"answer": "Typed lambda calculus", "about": "Typed lambda calculus and its type systems", "verdict": "own"}}
-stderr: usage: 2407 in, 232 out

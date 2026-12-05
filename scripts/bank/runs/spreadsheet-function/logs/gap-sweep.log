@@ -1,6 +1,0 @@
---- haiku call, 3s, exit 0, prompt 3671 chars, stdout 627 chars
-[{"guess": "MMULT", "member": true, "name": "MMULT", "tier": "race", "why": "Built-in matrix multiplication function in Excel, Calc and Sheets, listed in the math sub-kind."},
-{"guess": "UNICODE", "member": true, "name": "UNICODE", "tier": "heisenbug", "why": "Built-in text function returning a character's Unicode code point in Excel, Calc and Sheets."},
-{"guess": "XOR", "member": true, "name": "XOR", "tier": "leak", "why": "Built-in logical function in Excel, Calc and Sheets."},
-{"guess": "ERF", "member": true, "name": "ERF", "tier": "heisenbug", "why": "Built-in engineering error function in Excel, Calc and Sheets."}]
-stderr: usage: 2924 in, 274 out

@@ -1,9 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1370 chars, stdout 110 chars
-{"1": {"verdict": "namesake", "about": "Expanding ML training datasets via transformations like image flips"}}
-stderr: usage: 1909 in, 132 out
---- sonnet call, 2s, exit 0, prompt 1815 chars, stdout 97 chars
-{"1": {"verdict": "namesake", "about": "augmenting ML training datasets, e.g. image transforms"}}
-stderr: usage: 2069 in, 156 out
---- sonnet call, 2s, exit 0, prompt 2116 chars, stdout 159 chars
-{"1": {"answer": "Data augmentation MCMC algorithm (Tanner-Wong)", "about": "Augmenting training data with transformed samples, in ML", "verdict": "namesake"}}
-stderr: usage: 2185 in, 71 out

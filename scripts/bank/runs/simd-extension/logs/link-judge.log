@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1547 chars, stdout 176 chars
-{"1": {"verdict": "own", "about": "Intel's MMX SIMD instruction set extension"}, "2": {"verdict": "parent", "about": "Qualcomm Hexagon DSP architecture family, including HVX"}}
-stderr: usage: 1958 in, 82 out
---- sonnet call, 2s, exit 0, prompt 1543 chars, stdout 104 chars
-{"1": {"verdict": "parent", "about": "Qualcomm Hexagon DSP architecture, which includes HVX extension"}}
-stderr: usage: 1943 in, 49 out

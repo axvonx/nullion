@@ -1,5 +1,0 @@
---- haiku call, 3s, exit 0, prompt 3343 chars, stdout 598 chars
-[{"guess": "natural merge sort", "member": true, "name": "natural merge sort", "tier": "race", "why": "A named variant of merge sort that exploits existing runs, so it counts as merge sort."},
-{"guess": "postman sort", "member": true, "name": "postman sort", "tier": "heisenbug", "why": "A real radix-style distribution sort listed on Wikipedia's sorting algorithm list, also called the postman's sort."},
-{"guess": "bozosort", "member": true, "name": "bozosort", "tier": "heisenbug", "why": "A joke sort that swaps two random elements and checks whether the list is sorted, a bogosort relative."}]
-stderr: usage: 2589 in, 229 out

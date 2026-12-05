@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 20s, exit 0, prompt 3614 chars, stdout 810 chars
-[20:57:54] Kept 0, low 2, dropped 0.
-
-- **JScript .NET** → low, `heisenbug`. Microsoft's compiled JScript for .NET is a JScript variant, and it's not clear it counts as its own engine. The only evidence is a Wikipedia category title (batch-02 line 1323).
-- **Tamarin** → low, `heisenbug`. Mozilla's ECMAScript VM project is a historical engine that is in scope. The batch names only the bare title "Tamarin (software)" (batch-03 line 1331), which is ambiguous and has no codebase or doc line, so a person should check it.
-
-Both are in `resolved-candidates.json`, and `resolved-aliases.json` is `{}`. I couldn't run the JSON validation step because the Bash tool is disabled in this session. I wrote both files by hand, so run `python3 -I -c "import json;json.load(open(PATH))"` on each before the merge stage.
-
-

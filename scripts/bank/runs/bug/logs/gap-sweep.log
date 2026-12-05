@@ -1,7 +1,0 @@
---- haiku call, 3s, exit 0, prompt 3333 chars, stdout 1060 chars
-[{"guess": "wild pointer", "member": true, "name": "wild pointer", "tier": "leak", "why": "A pointer with an uninitialized or invalid address is a classic named memory-error class."},
-{"guess": "catastrophic cancellation", "member": true, "name": "catastrophic cancellation", "tier": "race", "why": "Named floating-point numeric defect where subtracting near-equal values loses significant digits."},
-{"guess": "silent data corruption", "member": true, "name": "silent data corruption", "tier": "race", "why": "Named failure pattern in hardware and software literature where data is altered without any error being signalled."},
-{"guess": "phase-of-the-moon bug", "member": true, "name": "phase-of-the-moon bug", "tier": "heisenbug", "why": "Folklore bug category from the Jargon File for bugs seemingly dependent on arcane external conditions."},
-{"guess": "thundering herd", "member": true, "name": "thundering herd", "tier": "race", "why": "Named concurrency problem where many waiting processes are woken at once, documented in OS and kernel literature."}]
-stderr: usage: 2543 in, 380 out

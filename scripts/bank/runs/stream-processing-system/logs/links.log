@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 16s, exit 0, prompt 1950 chars, stdout 3000 chars
- Apache Flink": "https://docs.aws.amazon.com/managed-flink/", "Apache Apex": "https://apex.apache.org/", "Project Reactor": "https://projectreactor.io/docs", "Drools Fusion": "https://docs.drools.org/", "Differential Dataflow": "https://github.com/TimelyDataflow/differential-dataflow", "RisingWave": "https://github.com/risingwavelabs/risingwave", "Azure Stream Analytics": "https://learn.microsoft.com/en-us/azure/stream-analytics/", "S4": null, "Discretized Streams": null, "System S": null, "Apache Flink Stateful Functions": "https://nightlies.apache.org/flink/flink-statefun-docs-stable/", "Flink CEP": "https://nightlies.apache.org/flink/flink-docs-stable/docs/libs/cep/", "Medusa": null, "Lossy Count Algorithm": null, "ksqlDB": "https://ksqldb.io/", "Akka Streams": "https://doc.akka.io/docs/akka/current/stream/index.html", "Asynchronous barrier snapshotting": null, "Hazelcast Jet": "https://github.com/hazelcast/hazelcast-jet", "Faust": "https://faust.readthedocs.io/", "IBM InfoSphere Streams": null, "Apache Gearpump": "https://gearpump.apache.org/", "Bytewax": "https://docs.bytewax.io/", "Wallaroo": "https://github.com/WallarooLabs/wallaroo", "STREAM": null, "NiagaraCQ": null, "Muppet": null, "Cayuga": null, "SASE": null, "Punctuations": null, "Google Photon": null, "S-Store": null, "Mantis": null, "Pathway": "https://github.com/pathwaycom/pathway", "Arroyo": "https://github.com/ArroyoSystems/arroyo", "SQLstream": null, "PipelineDB": null, "Striim": null, "Gigascope": null}}}}
-stderr: usage: 4831 in, 4267 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py stream-processing-system  [2s, exit 0]
-wikipedia 5/5
-15/63 answers linked across 1 categories
-dropped as broken: {}
-19 links on other hosts left out → design/links/review.txt
-

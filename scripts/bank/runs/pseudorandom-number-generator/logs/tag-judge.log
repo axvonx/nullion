@@ -1,7 +1,0 @@
---- sonnet call, 1s, exit 0, prompt 1677 chars, stdout 177 chars
-{"1": {"verdict": "own", "about": "Mersenne Twister pseudo-random number generator"}, "2": {"verdict": "own", "about": "Mersenne Twister MT19937 pseudorandom number generator"}}
-stderr: usage: 2034 in, 80 out
---- sonnet call, 2s, exit 0, prompt 2423 chars, stdout 267 chars
-{"1": {"answer": "Mersenne Twister PRNG (MT19937)", "about": "Mersenne Twister pseudorandom number generator", "verdict": "own"},
-"2": {"answer": "Mersenne Twister PRNG (MT19937)", "about": "Mersenne Twister pseudorandom number generator, MT19937", "verdict": "own"}}
-stderr: usage: 2310 in, 128 out

@@ -1,3 +1,0 @@
---- haiku call, 3s, exit 0, prompt 4390 chars, stdout 488 chars
-[{"guess": "random-restart hill climbing", "member": true, "name": "random-restart hill climbing", "tier": "leak", "why": "A standard named multistart variant of hill climbing, described in AI and optimization textbooks (e.g. Russell & Norvig)."}, {"guess": "quantum annealing", "member": true, "name": "quantum annealing", "tier": "race", "why": "A named metaheuristic for combinatorial optimization (Kadowaki & Nishimori), analogous to simulated annealing and run on D-Wave hardware."}]
-stderr: usage: 2918 in, 190 out

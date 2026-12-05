@@ -1,8 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 16s, exit 0, prompt 7077 chars, stdout 13 chars
-[20:52:55] 0
-
-
---- haiku call, 30s, exit 0, prompt 16327 chars, stdout 3924 chars
-": "memory (no source)", "why": "named map design (Riak)"}, {"name": "Bounded counter", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "named counter design"}, {"name": "Kleppmann's replicated tree", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "named tree design with moves"}, {"name": "CmRDT", "aliases": ["op-based CRDT"], "judge": "race", "evidence": "memory (no source)", "why": "named CRDT family"}, {"name": "CvRDT", "aliases": ["state-based CRDT"], "judge": "race", "evidence": "memory (no source)", "why": "named CRDT family"}], "womm_candidates": [{"name": "Treedoc", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "obscure-sounding sequence design players reach for"}, {"name": "Logoot", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "obscure-sounding sequence design players reach for"}, {"name": "Causal Tree", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "sounds niche, widely cited"}], "bitflip_candidates": [{"name": "Kleppmann's replicated tree", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "deep, specialist tree design"}, {"name": "Bounded counter", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "rare counter variant"}, {"name": "Riak DT map", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "product-internal map type"}]}, "aliases": {}}
-
-

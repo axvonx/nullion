@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1275 chars, stdout 206 chars
-{"1": {"verdict": "parent", "about": "CPU component predicting branch outcomes; misses are its metric"}, "2": {"verdict": "parent", "about": "Process state switching; context-switches counts these events"}}
-stderr: usage: 1851 in, 77 out
---- sonnet call, 2s, exit 0, prompt 1513 chars, stdout 178 chars
-{"1": {"verdict": "parent", "about": "Hardware branch prediction, whose misses the event counts"}, "2": {"verdict": "own", "about": "Operating system process context switching"}}
-stderr: usage: 1929 in, 68 out

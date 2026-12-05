@@ -1,3 +1,0 @@
---- haiku call, 3s, exit 0, prompt 3071 chars, stdout 153 chars
-{"womm": ["vsyscall"], "why": "Its fixed, unrrandomized page at a known kernel address is a famous legacy oddity that security people love to bring up."}
-stderr: usage: 2616 in, 320 out

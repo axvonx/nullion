@@ -1,6 +1,0 @@
---- sonnet call, 2s, exit 0, prompt 1589 chars, stdout 183 chars
-{"1": {"verdict": "own", "about": "Boehm-Demers-Weiser conservative garbage collector for C/C++"}, "2": {"verdict": "own", "about": "Shenandoah low-pause garbage collector for Java"}}
-stderr: usage: 2013 in, 85 out
---- sonnet call, 2s, exit 0, prompt 2335 chars, stdout 291 chars
-{"1": {"answer": "Boehm GC, conservative garbage collector library", "about": "Boehm-Demers-Weiser garbage collector for C/C++", "verdict": "own"}, "2": {"answer": "Shenandoah, low-pause Java garbage collector", "about": "Shenandoah low pause-time Java garbage collector", "verdict": "own"}}
-stderr: usage: 2289 in, 128 out

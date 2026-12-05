@@ -1,8 +1,0 @@
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py timekeeping-bug  [22s, exit 0]
-timekeeping-bug: 1049 mined lines from 11 sources -> 1 batches in scripts/bank/mined/timekeeping-bug
-next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
-
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py timekeeping-bug  [13s, exit 0]
-timekeeping-bug: 1072 mined lines from 15 sources -> 1 batches in scripts/bank/mined/timekeeping-bug
-next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
-

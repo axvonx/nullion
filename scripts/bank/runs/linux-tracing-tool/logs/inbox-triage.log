@@ -1,6 +1,0 @@
---- sonnet call, 6s, exit 0, prompt 5064 chars, stdout 344 chars
-{"verdicts":[{"n":0,"v":"accept","why":"CTF (Common Trace Format) is a named trace format listed in scope."},{"n":1,"v":"unsure","why":"Component of Perfetto; unclear whether it counts as its own answer or an alias."},{"n":2,"v":"unsure","why":"Reports file access events via fanotify; file-event tracing may not count as execution tracing."}]}
-stderr: usage: 3246 in, 500 out
---- haiku call, 5s, exit 0, prompt 6844 chars, stdout 476 chars
-{"CTF": {"member": true, "tier_ok": true, "why": "Common Trace Format is a trace format the scope spec names under trace viewers and formats, and it is the format LTTng writes. The only evidence is a Wikipedia disambiguation page, which may be a namesake, but the spec's own listing supports membership. The 'CTF (Common Trace Format)' and 'Common Trace Format' aliases are expansions of the same abbreviation. Leak tier suits a format that systems and tracing people know."}}
-stderr: usage: 3886 in, 799 out

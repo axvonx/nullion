@@ -1,9 +1,0 @@
---- gemini via claude:claude-haiku-5-5 call, 20s, exit 0, prompt 1886 chars, stdout 4219 chars
-hart", "Arm MAP": "https://www.arm.com/products/development-tools/server-and-hpc/forge/map", "llcstat": "https://github.com/iovisor/bcc/blob/master/tools/llcstat.py", "AQtime": "https://www.smartbear.com/aqtime/", "Blackfire Profiler": "https://blackfire.io/docs", "Callgrind": "https://valgrind.org/docs/manual/cl-manual.html", "Massif": "https://valgrind.org/docs/manual/ms-manual.html", "py-spy": "https://github.com/benfred/py-spy", "async-profiler": "https://github.com/async-profiler/async-profiler", "klockstat": "https://github.com/iovisor/bcc/blob/master/tools/klockstat.py", "DynamoRIO": "https://dynamorio.org/", "PAPI": "https://icl.utk.edu/papi/", "likwid": "https://github.com/RRZE-HPC/likwid", "Intel PCM": "https://github.com/intel/pcm", "AMD uProf": "https://www.amd.com/en/developer/uprof.html", "Electric Fence": "https://en.wikipedia.org/wiki/Electric_Fence", "Vampir": "https://en.wikipedia.org/wiki/Vampir", "tprof": null, "DHAT": "https://valgrind.org/docs/manual/dh-manual.html", "Shark": null, "Quantify": null, "Pixie": null, "Sun Studio Performance Analyzer": null, "HPCToolkit": "https://hpctoolkit.org/", "Paraver": "https://tools.bsc.es/paraver", "Hotspot": "https://github.com/KDE/hotspot", "mtrace": "https://man7.org/linux/man-pages/man3/mtrace.3.html", "dmalloc": "https://dmalloc.com/", "Mudflap": null, "Insure++": null, "gprof2dot": "https://github.com/jrfonseca/gprof2dot", "HP Caliper": null, "Extrae": "https://tools.bsc.es/extrae", "AMD CodeAnalyst": null}}}}
-stderr: usage: 5461 in, 5812 out
-$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py profiler  [3s, exit 0]
-wikipedia 15/15
-41/78 answers linked across 1 categories
-dropped as broken: {'wikipedia disambiguation': 1, 'wikipedia missing': 2, 'http 404': 1}
-22 links on other hosts left out → design/links/review.txt
-

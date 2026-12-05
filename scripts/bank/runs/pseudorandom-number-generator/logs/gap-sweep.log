@@ -1,3 +1,0 @@
---- haiku call, 4s, exit 0, prompt 4346 chars, stdout 446 chars
-[{"guess": "Multiplicative congruential generator", "member": true, "name": "Multiplicative congruential generator", "tier": "leak", "why": "The named Lehmer-type LCG with zero increment, covered in Knuth's TAOCP and the basis of Park-Miller MINSTD."}, {"guess": "RC4", "member": true, "name": "RC4", "tier": "leak", "why": "RC4's keystream generator was long used as a CSPRNG (the original arc4random), and it is a named deterministic design."}]
-stderr: usage: 3127 in, 446 out
