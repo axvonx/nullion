@@ -52,4 +52,35 @@ describe('architecture', () => {
     }
     expect(hits, 'move DOM code to src/ui (see src/ui/dynamic-quips.ts for the pattern)').toEqual([]);
   });
+
+  // src/storage.ts owns saved data: the key registry, the build prefix, one policy for unreadable records (owner,
+  // 2026-12-05). A module that talks to localStorage itself skips all three. Being migrated: this list only shrinks.
+  it('only src/storage.ts touches localStorage', () => {
+    const NOT_YET_MIGRATED = new Set(['src/store.ts', 'src/game/daily-save.ts', 'src/ui/binder/binder.ts', 'src/ui/dynamic-quips.ts']);
+    const hits: string[] = [];
+    const stale: string[] = [];
+    for (const f of readdirSync('src', { recursive: true, encoding: 'utf8' })) {
+      const path = `src/${f}`;
+      if (!path.endsWith('.ts') || path.endsWith('.test.ts') || path === 'src/storage.ts' || path.startsWith('src/test-support/')) continue;
+      const code = readFileSync(path, 'utf8')
+        .split('\n')
+        .map((l) => l.replace(/\/\*.*?\*\//g, '').replace(/\/\/.*$/, '').replace(/^\s*\*.*$/, ''))
+        .join('\n');
+      const uses = /\blocalStorage\b/.test(code);
+      if (uses && !NOT_YET_MIGRATED.has(path)) hits.push(path);
+      if (!uses && NOT_YET_MIGRATED.has(path)) stale.push(path);
+    }
+    expect(hits, 'read and write saved data through src/storage.ts (a codec and a KEY_NAMES entry)').toEqual([]);
+    expect(stale, 'migrated: drop it from NOT_YET_MIGRATED').toEqual([]);
+  });
+
+  it('every saved key is registered in KEY_NAMES', async () => {
+    const { KEY_NAMES } = await import('./storage');
+    const used = new Set<string>();
+    for (const f of readdirSync('src', { recursive: true, encoding: 'utf8' })) {
+      if (!f.endsWith('.ts') || f.endsWith('.test.ts')) continue;
+      for (const m of readFileSync(`src/${f}`, 'utf8').matchAll(/\.(?:record|live)\(\s*'([^']+)'|\.family\(\s*'([^']+)'/g)) used.add(m[1] ?? m[2]!);
+    }
+    expect([...used].filter((k) => !(KEY_NAMES as readonly string[]).includes(k))).toEqual([]);
+  });
 });
