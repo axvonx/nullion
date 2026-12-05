@@ -1,7 +1,7 @@
 # Scope: Name a type of lock
 id: lock · by: claude (draft: the owner may veto any line)
 
-A locking or mutual-exclusion primitive, protocol or scheme that controls concurrent access to shared state in operating systems, language runtimes, databases, hardware-backed kernels or distributed systems, current or historical. Named types and named algorithms both count. Lock modes count as types of lock.
+A locking or mutual-exclusion primitive, algorithm or scheme that controls concurrent access to shared state in operating systems, language runtimes, databases, hardware-backed kernels or distributed systems, current or historical. Named types and named algorithms both count. Lock modes count as types of lock.
 
 ## Sub-kinds
 - spin locks: spinlock, ticket lock, MCS lock, CLH lock, Anderson lock, test-and-test-and-set lock, backoff lock, queue lock, qspinlock
@@ -27,6 +27,7 @@ A locking or mutual-exclusion primitive, protocol or scheme that controls concur
 ## Out
 - Lock-free and wait-free data structures and algorithms (Treiber stack, Michael-Scott queue): they avoid locks rather than being locks.
 - Atomic instructions and memory primitives (compare-and-swap, fetch-and-add, load-linked/store-conditional, memory barriers, fences): building blocks, not locks.
+- Priority-inversion protocols (priority inheritance, priority ceiling protocol, immediate ceiling): scheduling rules applied to a lock's holder, not types of lock.
 - Deadlock problems and handling (deadlock, livelock, banker's algorithm, wait-for graph): concern locks but are not types of lock.
 - Lock APIs, system calls and commands (pthread_mutex_lock, flock(2), flock(1), lockfile(1)): these call or use locks.
 - Lock files and on-disk lock state (.lock files, PID lock files, /var/lock).

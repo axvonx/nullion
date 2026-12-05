@@ -231,7 +231,7 @@
 | linux-sysctl-key | Name a Linux sysctl key | os-systems | approved | 81 | 79 | 0 |
 | linux-system-call | Name a Linux system call | os-systems | approved | 499 | 497 | 14 |
 | linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 206 | 196 | 2 |
-| lock | Name a type of lock | os-systems | approved | 119 | 12 | 0 |
+| lock | Name a type of lock | os-systems | approved | 117 | 11 | 0 |
 | macho-load-command | Name a Mach-O load command | os-systems | retired | 0 | 0 | 7 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 54 | 53 | 1 |
 | memory-consistency-model | Name a memory consistency model | os-systems | approved | 61 | 59 | 1 |

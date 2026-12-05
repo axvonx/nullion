@@ -309,8 +309,8 @@ class Pins(unittest.TestCase):
             if model == "opus":  # the Bit Flip judge (2026-12-02): it confirms the proposer's pick and contenders
                 bf = reply.get("bitflip") or {}
                 cons = [bf.get("name")] + [c["name"] for c in (reply.get("contenders") or {}).get("bitflip", [])][:2]
-                r = {"current": {"verdict": "pass", "kind": "feat", "famous_for": "a story", "why": "ok"},
-                     "contenders": [{"name": c, "kind": "feat", "famous_for": f"{c}'s story", "why": "rare"} for c in cons],
+                r = {"current": {"member": True, "member_why": "m", "verdict": "pass", "kind": "feat", "famous_for": "a story", "why": "ok"},
+                     "contenders": [{"name": c, "member": True, "member_why": "m", "kind": "feat", "famous_for": f"{c}'s story", "why": "rare"} for c in cons],
                      "recommended": bf.get("name"), "tricky": False}
                 validate(r)
                 return r
@@ -372,8 +372,8 @@ class Pins(unittest.TestCase):
 
         def fake_call(model, prompt, validate, log=None):
             r = ({"verdicts": [{"name": "B", "keep": True, "why": "ok"}]} if model == "sonnet"
-                 else {"current": {"verdict": "pass", "kind": "feat", "famous_for": "s", "why": "ok"},
-                       "contenders": [{"name": x, "kind": "feat", "famous_for": "s", "why": "r"} for x in "ACD"],
+                 else {"current": {"member": True, "member_why": "m", "verdict": "pass", "kind": "feat", "famous_for": "s", "why": "ok"},
+                       "contenders": [{"name": x, "member": True, "member_why": "m", "kind": "feat", "famous_for": "s", "why": "r"} for x in "ACD"],
                        "recommended": "A", "tricky": False} if model == "opus"
                  else json.loads(json.dumps(self.GOOD)))
             validate(r)
@@ -1209,23 +1209,36 @@ class BitflipJudge(unittest.TestCase):
             return P.bitflip_judge("Name a compiler", "", "mrustc", ["mrustc", "CompCert", "MesCC"], "")
 
     def test_passing_current_stays_recommended(self):
-        good = {"current": {"verdict": "pass", "kind": "feat", "famous_for": "x", "why": "y"},
-                "contenders": [{"name": "mrustc", "kind": "feat", "famous_for": "bootstraps Rust", "why": "rare"},
-                               {"name": "CompCert", "kind": "feat", "famous_for": "verified", "why": "rare"}],
+        good = {"current": {"member": True, "member_why": "a compiler", "verdict": "pass", "kind": "feat", "famous_for": "x", "why": "y"},
+                "contenders": [{"name": "mrustc", "member": True, "member_why": "a compiler", "kind": "feat", "famous_for": "bootstraps Rust", "why": "rare"},
+                               {"name": "CompCert", "member": True, "member_why": "a compiler", "kind": "feat", "famous_for": "verified", "why": "rare"}],
                 "recommended": "mrustc", "tricky": False}
         self.assertEqual(self.run_judge(good)["recommended"], "mrustc")
         with self.assertRaises(ValueError):
             self.run_judge({**good, "recommended": "CompCert"})
 
     def test_contender_needs_a_story_and_a_real_name(self):
-        base = {"current": {"verdict": "fail", "kind": "none", "famous_for": "", "why": "obscure"}, "recommended": "CompCert",
+        base = {"current": {"member": True, "member_why": "a compiler", "verdict": "fail", "kind": "none", "famous_for": "", "why": "obscure"}, "recommended": "CompCert",
                 "tricky": False}
         with self.assertRaises(ValueError):  # no story
-            self.run_judge({**base, "contenders": [{"name": "CompCert", "kind": "feat", "famous_for": " ", "why": ""},
-                                                   {"name": "MesCC", "kind": "feat", "famous_for": "x", "why": ""}]})
+            self.run_judge({**base, "contenders": [{"name": "CompCert", "member": True, "member_why": "c", "kind": "feat", "famous_for": " ", "why": ""},
+                                                   {"name": "MesCC", "member": True, "member_why": "c", "kind": "feat", "famous_for": "x", "why": ""}]})
         with self.assertRaises(ValueError):  # not a candidate
-            self.run_judge({**base, "contenders": [{"name": "CompCert", "kind": "feat", "famous_for": "x", "why": ""},
-                                                   {"name": "Made Up", "kind": "feat", "famous_for": "x", "why": ""}]})
+            self.run_judge({**base, "contenders": [{"name": "CompCert", "member": True, "member_why": "c", "kind": "feat", "famous_for": "x", "why": ""},
+                                                   {"name": "Made Up", "member": True, "member_why": "c", "kind": "feat", "famous_for": "x", "why": ""}]})
+
+    def test_non_member_is_never_the_pick(self):
+        """2026-12-05: the judge pinned priority inheritance as lock's Bit Flip; it is a scheduling protocol, not a lock.
+        A contender must be a member, and a current pick judged a non-member cannot pass."""
+        c = lambda n, m=True: {"name": n, "member": m, "member_why": "kind", "kind": "feat", "famous_for": "x", "why": "rare"}
+        good = {"current": {"member": True, "member_why": "a compiler", "verdict": "pass", "kind": "feat", "famous_for": "x", "why": "y"},
+                "contenders": [c("mrustc"), c("CompCert")], "recommended": "mrustc", "tricky": False}
+        with self.assertRaises(ValueError):  # a non-member contender
+            self.run_judge({**good, "contenders": [c("mrustc"), c("CompCert", False)]})
+        with self.assertRaises(ValueError):  # membership not stated
+            self.run_judge({**good, "contenders": [c("mrustc"), {k: v for k, v in c("CompCert").items() if k != "member"}]})
+        with self.assertRaises(ValueError):  # a non-member current pick passing
+            self.run_judge({**good, "current": {**good["current"], "member": False}})
 
 
 class PicksReviewComplete(unittest.TestCase):

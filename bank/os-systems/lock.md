@@ -1,6 +1,6 @@
 # Name a type of lock
 id: lock · domain: os-systems · status: approved
-> Any locking or mutual-exclusion primitive, protocol or scheme.
+> Any locking or mutual-exclusion primitive, algorithm or scheme.
 
 ## Off-by-one
 - mutex | mutual exclusion lock | std::mutex | pthread mutex | pthread_mutex | struct mutex | unnamed mutex
@@ -76,7 +76,6 @@ id: lock · domain: os-systems · status: approved
 - CNA lock | compact numa-aware lock
 - HMCS lock | hierarchical mcs lock
 - shuffle lock | shfllock
-- Malthusian lock
 - Hemlock
 - reciprocating lock
 - TWA lock | ticket lock with waiting array
@@ -127,7 +126,6 @@ id: lock · domain: os-systems · status: approved
 - Naimi–Trehel algorithm (auto)
 - Szymański's algorithm (auto)
 - Raymond's algorithm (auto)
-- priority ceiling protocol (auto)
 - Lamport's distributed mutual exclusion algorithm (auto)
 - multiple granularity locking (auto)
 - room synchronization (auto)
@@ -135,5 +133,5 @@ id: lock · domain: os-systems · status: approved
   note: Dice & Kogan, 2020: a TAS fast path that fissions into an MCS-like slow path.
 
 ## Bit Flip
-- priority inheritance
-  note: In 1997, priority inversion on a VxWorks mutex kept resetting NASA's Mars Pathfinder lander on Mars. Engineers fixed it remotely by uploading a patch that turned on the mutex's priority-inheritance option.
+- Malthusian lock
+  note: Dave Dice's 2017 lock, named after Thomas Malthus: when too many threads wait, it deliberately puts the surplus to sleep, and the smaller crowd that keeps competing gets more work done.

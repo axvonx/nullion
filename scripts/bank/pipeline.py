@@ -990,7 +990,12 @@ def womm_pick_ok(x, names: set[str]) -> bool:
 
 
 BITFLIP_RULE = """Bit Flip = the one answer per question that almost nobody types AND that has a story: when it is
-revealed, a knowledgeable player thinks "oh, that's a great one", not "what is that?" (owner, 2026-12-02). Both halves:
+revealed, a knowledgeable player thinks "oh, that's a great one", not "what is that?" (owner, 2026-12-02). First a gate,
+then both halves:
+ 0. Member. It IS one of what the prompt asks for, judged against the accepts line and the scope, before rarity or
+    story count: a protocol, technique, problem or tool that only concerns the kind is not a member (priority
+    inheritance is a scheduling protocol applied to a mutex, not a type of lock, though the Mars Pathfinder story is
+    great; owner, 2026-12-05). A non-member fails however good its story.
  1. Rare. Players almost never type it: no obvious, popular or textbook answer, nothing an ordinary tech-literate player
     would reach for (M-209 for historical cipher is famous, so it fails).
  2. Notable. It has a story, of one of these kinds, stated as a checkable fact:
@@ -1018,22 +1023,26 @@ def bitflip_judge(prompt: str, accepts: str, current: str | None, candidates: li
 {scope}
 {BITFLIP_RULE}
 
-{f'The current Bit Flip is "{current}". Judge it first: argue the strongest case that it is merely obscure (no story) or not rare (players type it); then give the verdict.' if current else 'There is no Bit Flip yet.'}
+{f'The current Bit Flip is "{current}". Judge it first: argue the strongest case that it is not a member of the kind, merely obscure (no story) or not rare (players type it); then give the verdict (a non-member fails).' if current else 'There is no Bit Flip yet.'}
 Then choose the 2-3 best Bit Flip contenders from the candidate answers below, best first, and recommend one. When the
 current pick passes, it is the owner's confirmed choice: it is the first contender and the recommendation; if another
 answer is clearly better, list it as a contender and set "tricky" so the owner decides. Each contender's "famous_for" is the story as one checkable sentence of fact;
-"why" says why it is rare. Only real, verifiable stories: if you are unsure a fact is true, do not use that answer.
+"why" says why it is rare. Every contender must be a member ("member": true, with "member_why" naming what kind of thing it is); a candidate in the bank may still be a scope error, so check each. Only real, verifiable stories: if you are unsure a fact is true, do not use that answer.
 Set "tricky" true when no candidate cleanly passes both halves (every story is thin, or every storied answer is too
 well known) or when two contenders are genuinely equal; "tricky_why" then says what the owner must decide.
 Candidate answers (the category's rarer tiers): {json.dumps(sorted(candidates), ensure_ascii=False)}
-Reply with ONLY JSON: {{"current": {{"verdict": "pass|fail", "kind": "{'|'.join(kinds)}|none", "famous_for": "...", "why": "..."}}{' ' if current else ' (null when there is no current pick)'},
-"contenders": [{{"name": "<exact candidate name>", "kind": "{'|'.join(kinds)}", "famous_for": "...", "why": "..."}}],
+Reply with ONLY JSON: {{"current": {{"member": true|false, "member_why": "...", "verdict": "pass|fail", "kind": "{'|'.join(kinds)}|none", "famous_for": "...", "why": "..."}}{' ' if current else ' (null when there is no current pick)'},
+"contenders": [{{"name": "<exact candidate name>", "member": true, "member_why": "...", "kind": "{'|'.join(kinds)}", "famous_for": "...", "why": "..."}}],
 "recommended": "<one contender's name>", "tricky": true|false, "tricky_why": "<only when tricky>"}}"""
 
     def validate(o):
         cur, con = o.get("current"), o.get("contenders")
         if current and not (isinstance(cur, dict) and cur.get("verdict") in ("pass", "fail") and isinstance(cur.get("why"), str)):
             raise ValueError('"current" needs verdict pass|fail and why')
+        if current and not (isinstance(cur.get("member"), bool) and str(cur.get("member_why") or "").strip()):
+            raise ValueError('"current" needs "member" true|false and "member_why"')
+        if current and cur["member"] is False and cur["verdict"] != "fail":
+            raise ValueError(f'the current pick "{current}" is not a member of the kind: its verdict is fail')
         exact = {x.lower(): x for x in names}
         for c in con if isinstance(con, list) else []:  # a case-only difference is the same answer: the bank's spelling
             if isinstance(c, dict) and isinstance(c.get("name"), str) and c["name"] not in names and c["name"].lower() in exact:
@@ -1047,6 +1056,9 @@ Reply with ONLY JSON: {{"current": {{"verdict": "pass|fail", "kind": "{'|'.join(
                 isinstance(c, dict) and c.get("name") in names and c.get("kind") in kinds
                 and isinstance(c.get("famous_for"), str) and c["famous_for"].strip() for c in con)):
             raise ValueError(f'"contenders" needs 2-3 {{name (a candidate, spelled exactly), kind ({"|".join(kinds)}), famous_for, why}}')
+        nonmembers = [c["name"] for c in con if c.get("member") is not True or not str(c.get("member_why") or "").strip()]
+        if nonmembers:
+            raise ValueError(f'every contender is a member of the kind ("member": true, with "member_why"); not: {nonmembers}')
         if len({c["name"] for c in con}) != len(con):
             raise ValueError("contenders must be distinct")
         if o.get("recommended") not in {c["name"] for c in con}:
