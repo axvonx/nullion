@@ -1576,3 +1576,54 @@ class Casing(unittest.TestCase):
             CS.one("thing")
         self.assertIn("Swift", asked)
         self.assertNotIn("Plain", asked)
+
+
+SN = load("search_names", "scripts/bank/search-names.py")
+
+
+class WriteRaces(unittest.TestCase):
+    """Concurrent writers (2026-12-05 architecture review). search-names wrote bank/search from a minutes-old snapshot
+    without the bank lock, undoing a rename made meanwhile; two runs on one category each saved their whole in-memory
+    state.json over the other's; bankedit.write and the state files were written in place, so a stop mid-write left a
+    half file."""
+
+    def test_search_write_keys_to_the_bank_as_it_is_now(self):
+        with Sandbox() as sb, mock.patch.object(SN, "OUT", sb.root / "bank" / "search"):
+            dest = sb.root / "bank" / "search" / "thing.json"
+            dest.write_text(json.dumps({"Swift": "swift query"}))
+            # The query pass reads the bank (Swift), then a rename lands (bankedit re-keys this file under the lock)...
+            BE.edit("thing", lambda b: b.rename("Swift", "Swifty"))
+            self.assertEqual(json.loads(dest.read_text()), {"Swifty": "swift query"})
+            # ...then the pass writes its snapshot's keys: the stale name must not come back, the renamed key must stay.
+            SN.write(dest, sb.bank, {"Swift": "stale", "Flip": "flip query"})
+            self.assertEqual(json.loads(dest.read_text()), {"Swifty": "swift query", "Flip": "flip query"})
+
+    def test_a_second_run_on_a_category_fails_instead_of_dropping_the_first_runs_state(self):
+        with Sandbox():
+            a, b = P.Run("thing"), P.Run("thing")
+            a.state["stages"]["harvest"] = {"status": "done"}
+            a.save()
+            b.state["stages"]["filter"] = {"status": "running"}
+            with self.assertRaisesRegex(P.PipelineError, "another run is working on this category"):
+                b.save()
+            self.assertIn("harvest", json.loads(a.state_path.read_text())["stages"])
+            a.state["stages"]["filter"] = {"status": "done"}
+            a.save()  # the run that wrote last keeps saving
+            self.assertEqual(P.Run("thing").state["stages"]["filter"]["status"], "done")
+
+    def test_atomic_write_never_leaves_half_a_file(self):
+        with tempfile.TemporaryDirectory() as t:
+            f = pathlib.Path(t) / "x.json"
+            f.write_text("old\n")
+            with mock.patch.object(BE.os, "replace", side_effect=OSError("disk full")), self.assertRaises(OSError):
+                BE.atomic_write(f, "new\n")
+            self.assertEqual(f.read_text(), "old\n")
+            self.assertEqual(sorted(p.name for p in pathlib.Path(t).iterdir()), ["x.json"])  # no temp file left
+
+    def test_sigterm_unwinds_instead_of_killing_mid_commit(self):
+        # _commit's mask covers its own thread only; in a thread-pool script the main thread takes SIGTERM.
+        import signal as _s
+        self.assertNotEqual(_s.getsignal(_s.SIGTERM), _s.SIG_DFL)
+        with self.assertRaises(SystemExit) as cm:
+            _s.getsignal(_s.SIGTERM)(_s.SIGTERM, None)
+        self.assertEqual(cm.exception.code, 143)

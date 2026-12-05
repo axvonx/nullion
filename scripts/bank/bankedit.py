@@ -27,7 +27,9 @@ import json
 import os
 import pathlib
 import re
+import signal
 import subprocess
+import sys
 import threading
 from dataclasses import dataclass, field
 
@@ -355,9 +357,54 @@ def bank_file(cid: str) -> pathlib.Path:
     return hits[0]
 
 
+def atomic_write(path: pathlib.Path, text: str) -> None:
+    """Write `path` whole or not at all: a temp file beside it, then os.replace. A reader that doesn't take the bank
+    lock (bank:index, the dev server) never sees half a file, and a crash mid-write leaves the old one."""
+    tmp = path.with_name(f".{path.name}.{os.getpid()}.{threading.get_ident()}.tmp")
+    try:
+        with open(tmp, "w") as f:
+            f.write(text)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, path)
+    except BaseException:
+        tmp.unlink(missing_ok=True)
+        raise
+
+
+def _sigterm_exits() -> None:
+    """Make SIGTERM a SystemExit(143) in the main thread (as pipeline.py does), unless the script chose its own handler.
+    _commit's signal mask covers only its own thread: in a script that edits from a thread pool (alias-pass,
+    inbox-triage, precision-sweep) the kernel hands SIGTERM to the main thread, whose default action would kill the
+    process between two files of one commit. As an exception it unwinds the main thread while the pool's `with` waits
+    for the worker to finish its commit."""
+    if threading.current_thread() is threading.main_thread() and signal.getsignal(signal.SIGTERM) == signal.SIG_DFL:
+        signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))
+
+
+_sigterm_exits()
+
+
+def _commit(texts: dict[pathlib.Path, str]) -> None:
+    """Write several files that must agree (a bank file and the files keyed to its answers) as one step: every text is
+    worked out before this is called, each file is replaced atomically, and Ctrl-C / SIGTERM wait until all are
+    written (a stop between them used to leave the bank renamed and its links, search and deny-lists on old keys)."""
+    stop = {signal.SIGINT, signal.SIGTERM}
+    old = signal.pthread_sigmask(signal.SIG_BLOCK, stop)
+    try:
+        for path, text in texts.items():
+            atomic_write(path, text)
+    finally:
+        signal.pthread_sigmask(signal.SIG_SETMASK, old)
+
+
+def _json_text(obj, like: str) -> str:
+    """JSON in the style the file already has (bank/links escapes non-ASCII, bank/search does not)."""
+    return json.dumps(obj, indent=1, ensure_ascii="\\u" in like) + "\n"
+
+
 def _dump(path: pathlib.Path, obj, like: str) -> None:
-    """Write JSON in the style the file already has (bank/links escapes non-ASCII, bank/search does not)."""
-    path.write_text(json.dumps(obj, indent=1, ensure_ascii="\\u" in like) + "\n")
+    atomic_write(path, _json_text(obj, like))
 
 
 def _style(raw: str) -> dict:
@@ -503,10 +550,7 @@ def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str
             if o not in old or n not in new:
                 raise BankEditError(f"{path.name}: rename {o!r} -> {n!r} does not match the edit")
         cid = path.stem
-        carried = carry_renames(cid, renames)  # read and worked out before anything is written
-        path.write_text(after)
-        for f, text in carried.items():
-            f.write_text(text)
+        texts = {path: after, **carry_renames(cid, renames)}  # every file worked out before anything is written
         for sub in ("links", "search"):
             f = REPO / "bank" / sub / f"{cid}.json"
             if not f.exists():
@@ -519,7 +563,8 @@ def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str
                     tbl[n] = tbl.pop(o)
             for k in [k for k in tbl if k not in new]:
                 tbl.pop(k)
-            _dump(f, d, raw)
+            texts[f] = _json_text(d, raw)
+        _commit(texts)
         if index:
             reindex()
     return sorted(new - old - set(renames.values()))

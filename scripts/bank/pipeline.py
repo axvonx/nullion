@@ -216,14 +216,25 @@ class Run:
         self.mined = MINED / cid
         self.bank = bank_path(cid)
         self.state_path = self.dir / "state.json"
-        self.state = json.loads(self.state_path.read_text()) if self.state_path.exists() else {
+        self._disk = self.state_path.read_text() if self.state_path.exists() else None  # what save() expects to find
+        self.state = json.loads(self._disk) if self._disk is not None else {
             "id": cid, "stages": {}, "gates": {}, "warnings": []}
 
     def save(self) -> None:
+        """Write state.json, only over the version this Run read or last wrote. Two runs on one category (resource.py
+        and inbox-triage --approved, say) each hold the whole state in memory: a blind write would drop the other's
+        stages and gates. The second writer fails loudly instead; code that lets a subprocess rewrite the state
+        builds a new Run afterwards (resource.py after promote-inbox), as it must anyway to see the change."""
         self.dir.mkdir(parents=True, exist_ok=True)
-        tmp = self.state_path.with_suffix(".tmp")
-        tmp.write_text(json.dumps(self.state, indent=1, ensure_ascii=False) + "\n")
-        tmp.replace(self.state_path)
+        text = json.dumps(self.state, indent=1, ensure_ascii=False) + "\n"
+        with open(self.dir / ".state.lock", "w") as f:
+            fcntl.flock(f, fcntl.LOCK_EX)
+            disk = self.state_path.read_text() if self.state_path.exists() else None
+            if disk != self._disk:
+                raise PipelineError(f"{self.cid}: state.json changed since this run read it: another run is working "
+                                    f"on this category. Let it finish, then rerun this one.")
+            BE.atomic_write(self.state_path, text)
+            self._disk = text
 
     def log(self, stage: str) -> pathlib.Path:
         self.logs.mkdir(parents=True, exist_ok=True)

@@ -21,6 +21,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))  # python -I drops the script dir from sys.path
 import llm  # noqa: E402
+import bankedit  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 TIER_HEADINGS = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition",
                  "Heisenbug", "Bit Flip"]
@@ -118,16 +119,24 @@ def run(cid: str, path: pathlib.Path, batch: int, rewrite: bool) -> str:
     todo = [n for n in cat["names"] if n not in keep]
     for i in range(0, len(todo), batch):
         keep.update(ask(cid, cat, todo[i:i + batch]))
-        write(dest, cat["names"], keep)  # progress survives a later batch failing
-    write(dest, cat["names"], keep)
+        write(dest, path, keep)  # progress survives a later batch failing
+    write(dest, path, keep)
     dropped = len(have) - len([n for n in have if n in keep and n in cat["names"]])
     return f"{cid}: {len(cat['names'])} answers, {len(todo)} asked, {dropped} stale dropped"
 
 
-def write(dest: pathlib.Path, order: list[str], got: dict[str, str]) -> None:
+def write(dest: pathlib.Path, path: pathlib.Path, got: dict[str, str]) -> None:
+    """Merge `got` into bank/search/<id>.json under the bank lock, keyed to the bank as it is now. The queries were
+    asked minutes ago from a snapshot; a rename or removal may have landed since (bankedit.write re-keys this file
+    under the lock), and writing the snapshot's keys would undo it. So: a name the bank no longer has is dropped, and
+    a name only the file has (a rename's new key) keeps the file's query. So a --rewrite that fails partway keeps
+    the old queries for the names it had not reached yet (before 2026-12-05 they were dropped)."""
     OUT.mkdir(exist_ok=True)
-    out = {n: got[n] for n in order if n in got}
-    dest.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
+    with bankedit.bank_lock():
+        order = parse(path)["names"]
+        now = json.loads(dest.read_text()) if dest.exists() else {}
+        out = {n: got[n] if n in got else now[n] for n in order if n in got or n in now}
+        bankedit.atomic_write(dest, json.dumps(out, indent=1, ensure_ascii=False) + "\n")
 
 
 def main() -> None:

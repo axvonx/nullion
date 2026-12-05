@@ -105,9 +105,8 @@ class Resource:
 
     def save(self) -> None:
         self.run.dir.mkdir(parents=True, exist_ok=True)
-        tmp = self.path.with_suffix(".tmp")
-        tmp.write_text(json.dumps(self.st, indent=1, ensure_ascii=False) + "\n")
-        tmp.replace(self.path)
+        BE.atomic_write(self.path, json.dumps(self.st, indent=1, ensure_ascii=False) + "\n")  # two re-sources of one
+        # category are refused by Run.save (its state check), so one writer: this only keeps the file whole
 
     def keyed(self) -> list[tuple[pathlib.Path, pathlib.Path]]:
         """The per-answer files the names step rewrites (keys must equal the answers), with their baseline snapshots.

@@ -160,7 +160,7 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
         got = ask(cid, b, asked[i * CHUNK:(i + 1) * CHUNK], qs)
         if qs:
             got_q.update(got["queries"])
-            SN.write(sfile, scat["names"], got_q)  # progress survives a later chunk failing
+            SN.write(sfile, path, got_q)  # progress survives a later chunk failing
         for k, v in got["aliases"].items():
             proposals.setdefault(k, []).extend(v)
 
