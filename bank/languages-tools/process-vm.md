@@ -1,5 +1,5 @@
 # Name a bytecode virtual machine
-id: process-vm · domain: languages-tools · status: draft
+id: process-vm · domain: languages-tools · status: approved
 > Any named program or specification that runs bytecode, such as the JVM, CPython, Lua, BEAM, V8's Ignition, eBPF or the EVM, but not hypervisors, CPU emulators, compilers, languages or individual opcodes.
 
 ## Off-by-one

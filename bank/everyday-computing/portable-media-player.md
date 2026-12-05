@@ -1,5 +1,5 @@
 # Name a portable media player
-id: portable-media-player · domain: everyday-computing · status: draft
+id: portable-media-player · domain: everyday-computing · status: approved
 > Any named product line of pocket-sized devices (iPod, Walkman, Zune, Sansa, Astell&Kern) or player firmware (Rockbox) built mainly to play music or video, but not individual models, phones, game consoles, desktop apps, or accessories.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a CMS or website builder
-id: cms · domain: languages-tools · status: draft
+id: cms · domain: languages-tools · status: approved
 > Any named content management system, website builder or blog engine, past or present, by its product name, but not static site generators, wikis, plugins, themes, hosting services or general web frameworks.
 
 ## Off-by-one

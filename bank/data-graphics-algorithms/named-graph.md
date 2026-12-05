@@ -1,5 +1,5 @@
 # Name a named graph or graph family
-id: named-graph · domain: data-graphics-algorithms · status: draft
+id: named-graph · domain: data-graphics-algorithms · status: approved
 > Any named graph or family of graphs (like Petersen graph, complete graph, tree, DAG, de Bruijn graph, hypercube or Erdős–Rényi graph), but not algorithms, libraries, function names or unnamed one-off graphs.
 
 ## Off-by-one

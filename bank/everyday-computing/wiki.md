@@ -1,5 +1,5 @@
 # Name a wiki
-id: wiki · domain: everyday-computing · status: draft
+id: wiki · domain: everyday-computing · status: approved
 > Any wiki engine, wiki-style tool, wiki host or famous wiki site by its own name (MediaWiki, Confluence, TiddlyWiki, Wikipedia), but not markup, plugins, bots or a single topic wiki on some host.
 
 ## Off-by-one

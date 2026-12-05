@@ -1,5 +1,5 @@
 # Name a graphics card
-id: graphics-card · domain: hardware-security-history · status: draft
+id: graphics-card · domain: hardware-security-history · status: approved
 > Any named graphics hardware product or product line from any vendor or era, from IBM's VGA to an RTX 4090 or a virtual GPU, but not microarchitectures (Pascal, RDNA), companies, APIs, drivers, partner-brand boards or individual cards.
 
 ## Off-by-one

@@ -1,6 +1,6 @@
 # Owner review queue
 
-Updated 2026-12-04 (0.8.0-alpha). Things only the owner can decide, most important first. Tick or delete items as
+Updated 2026-12-05 (0.8.2-alpha). Things only the owner can decide, most important first. Tick or delete items as
 they're done; tell Claude which ones passed and it does the mechanical part (pinning, approving, moving files,
 re-running the pipeline). Claude keeps this file current as part of every task (`docs/review-sheets.md`, "Keep the
 queue current").
@@ -13,9 +13,11 @@ Format: `docs/review-sheets.md` (WIP). Each sheet is ranked inside too: read fro
    passing drafts) judged by Opus: 56 tricky ones first (no clean candidate, or a close call), then 112 picks that fail
    the new rule with a replacement ticked, then 53 that pass. Tick one per category, then tell Claude to pin them (it
    rewrites each `note:` from the story). For the drafts it supersedes the Bit Flip lines in `REVIEW-picks.md`.
-2. **`REVIEW-picks.md`: Works on my machine, and approval, for the round-3 drafts (2026-12-02).** The 19 drafts that
-   passed the calibrated head-recall gate, closest to approval first, each with an approve box; read them in full under
-   `bank/drafts/`. Regenerate with `python3 -I scripts/bank/picks-review.py`.
+2. **`REVIEW-picks.md`: the picks of the 20 categories approved 2026-12-05 are still the pipeline's.** All 20
+   drafts are approved on your word ("approve them"; the bank has 222 approved categories and no draft), each with the
+   Bit Flip and Works on my machine pick the pipeline had pinned (the ticked boxes on the sheet; 9 of the 20 have a
+   Works on my machine). The sheet keeps the contenders: to swap a pick, tick another and tell Claude, it repins as
+   an owner edit. The approve boxes on it no longer mean anything.
 3. **`REVIEW-tiers.md`: answers both probe models call common but banked as Heisenbug (2026-12-02).** 8 ranked cases
    with view evidence (3DO, Neo Geo AES ticked). Tick, then tell Claude: it moves them as owner edits.
 
@@ -63,10 +65,9 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
   Jsonnet ([json.net]), Wolfram Language ([wolfram-mathematica]), FreeDOS ([dos]) and SunOS ([solaris]) to Memory
   leak. A parent's tag with the answer's own name still counts (owner; 280 tags, listed at the foot of the report:
   the Rust crate `numpy` on [numpy]'s Python questions is the weakest kind).
-- **system-on-chip now passes its gates (2026-12-03), still a draft:** laptop chips are in the scope line, the Inbox
-  triage promoted 125 of 146 lines, and head recall went from 69% to 100% (39 of 39). It needs your picks like the
-  round-3 drafts: the Bit Flip is preliminary (Sony Handheld Engine) and there is no Works on my machine. It is not
-  on `REVIEW-picks.md` yet (that sheet has your uncommitted ticks; Claude regenerates it when you say).
+- **system-on-chip approved with the other drafts (2026-12-05); its picks were never on a sheet:** the Bit Flip is
+  the pipeline's preliminary one (Sony Handheld Engine) and there is no Works on my machine. `REVIEW-picks.md` lists
+  the other 19; say if you want it regenerated with this one's contenders.
 - **Notes to vet:** every Bit Flip and Works on my machine pick has a `note:` whisper, written from model memory; a
   skim for anything wrong is worth it (the Bit Flip review rewrites the ones you change).
 - Keep copying Settings → Missed guesses into `design/misses/<date>.md` as you play; `scripts/bank/misses.py` triages it.

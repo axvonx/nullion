@@ -1,5 +1,5 @@
 # Name an AI program from before 2012
-id: classic-ai-program · domain: hardware-security-history · status: draft
+id: classic-ai-program · domain: hardware-security-history · status: approved
 > Any named AI program, system, or toolkit (a chess engine, chatbot, expert system, prover, planner, or learning library) that first appeared before 2012, but not bare techniques, later systems, or fictional AIs.
 
 ## Off-by-one

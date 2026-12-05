@@ -1,5 +1,5 @@
 # Name a DRM or copy-protection scheme
-id: copy-protection · domain: everyday-computing · status: draft
+id: copy-protection · domain: everyday-computing · status: approved
 > Any named technology, standard or product designed to stop unauthorised copying or use of software, media, or hardware, from old floppy and dongle schemes to modern streaming DRM, but not the tools that crack them, one game's one-off protection, or general encryption.
 
 ## Off-by-one

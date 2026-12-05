@@ -1,5 +1,5 @@
 # Name a leaked NSA or GCHQ program codename
-id: sigint-codename · domain: hardware-security-history · status: draft
+id: sigint-codename · domain: hardware-security-history · status: approved
 > Any codename of an NSA or GCHQ surveillance, hacking or code-breaking program or tool that became public through leaked documents, such as PRISM, XKeyscore, Tempora or EternalBlue, but not CIA programs, researcher-named malware, or facility, target and classification names.
 
 ## Off-by-one

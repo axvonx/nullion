@@ -1,5 +1,5 @@
 # Name a programming language designer
-id: language-designer · domain: languages-tools · status: draft
+id: language-designer · domain: languages-tools · status: approved
 > Any person (or named design group) who created or led the design of a programming language, from Fortran to brainfuck, but not someone who only wrote a compiler, framework, library or data format.
 
 ## Off-by-one

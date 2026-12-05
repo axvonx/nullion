@@ -1,5 +1,5 @@
 # Name a map app or GIS program
-id: map-software · domain: everyday-computing · status: draft
+id: map-software · domain: everyday-computing · status: approved
 > Any named map, navigation, GIS, geodata or mapping-library program or project, from Google Maps to GDAL to historical GRASS, but not data files, single maps or apps that merely include a map.
 
 ## Off-by-one

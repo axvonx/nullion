@@ -1,5 +1,5 @@
 # Name a programming contest or online judge (not a national or regional olympiad)
-id: programming-contest · domain: languages-tools · status: draft
+id: programming-contest · domain: languages-tools · status: approved
 > Any named international or worldwide programming contest, contest series, online judge, practice site or contest-judging system, but not national or regional olympiads and regional rounds (USACO, BOI, NERC), a single round, problem, person or non-programming competition.
 
 ## Off-by-one

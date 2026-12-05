@@ -1,5 +1,5 @@
 # Name a music-making program
-id: music-software · domain: everyday-computing · status: draft
+id: music-software · domain: everyday-computing · status: approved
 > Any software you could use to compose, record, sequence, synthesize, notate, or perform music, such as DAWs, trackers, notation programs, live-coding languages, and software synths, but not players, file formats, drivers, effect-only plugins, or hardware.
 
 ## Off-by-one

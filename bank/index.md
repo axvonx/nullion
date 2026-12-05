@@ -2,13 +2,13 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-245 categories: 20 draft, 202 approved, 23 retired.
+245 categories: 0 draft, 222 approved, 23 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
 | 3d-model-file-format | Name a 3D model file format | data-graphics-algorithms | approved | 73 | 72 | 3 |
 | approximate-nearest-neighbor-index | Name an approximate nearest neighbor index | data-graphics-algorithms | approved | 61 | 59 | 1 |
-| cad-software | Name a CAD program | data-graphics-algorithms | draft | 129 | 128 | 51 |
+| cad-software | Name a CAD program | data-graphics-algorithms | approved | 129 | 128 | 51 |
 | clustering-algorithm | Name a clustering algorithm | data-graphics-algorithms | approved | 68 | 67 | 2 |
 | collision-detection-algorithm | Name a collision detection algorithm | data-graphics-algorithms | approved | 47 | 46 | 3 |
 | color-space | Name a color space | data-graphics-algorithms | approved | 74 | 73 | 0 |
@@ -33,7 +33,7 @@
 | graph-algorithm | Name a graph algorithm | data-graphics-algorithms | approved | 80 | 79 | 1 |
 | graphics-api | Name a graphics API | data-graphics-algorithms | approved | 32 | 30 | 0 |
 | image-filter | Name an image filter | data-graphics-algorithms | approved | 77 | 76 | 6 |
-| integer-sequence | Name an integer sequence | data-graphics-algorithms | draft | 258 | 257 | 29 |
+| integer-sequence | Name an integer sequence | data-graphics-algorithms | approved | 258 | 257 | 29 |
 | join-algorithm | Name a join algorithm | data-graphics-algorithms | approved | 53 | 52 | 3 |
 | lossless-compression-algorithm | Name a lossless compression algorithm | data-graphics-algorithms | approved | 107 | 105 | 2 |
 | map-projection | Name a map projection | data-graphics-algorithms | retired | 114 | 112 | 62 |
@@ -41,7 +41,7 @@
 | mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | approved | 67 | 66 | 0 |
 | mesh-simplification-algorithm | Name a mesh simplification algorithm | data-graphics-algorithms | retired | 0 | 0 | 7 |
 | multiplication-algorithm | Name a multiplication algorithm | data-graphics-algorithms | approved | 61 | 59 | 0 |
-| named-graph | Name a named graph or graph family | data-graphics-algorithms | draft | 377 | 375 | 27 |
+| named-graph | Name a named graph or graph family | data-graphics-algorithms | approved | 377 | 375 | 27 |
 | neural-network-architecture | Name a neural network architecture | data-graphics-algorithms | approved | 113 | 112 | 1 |
 | non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 87 | 86 | 2 |
 | numerical-quadrature-rule | Name a numerical quadrature rule | data-graphics-algorithms | approved | 64 | 62 | 0 |
@@ -66,10 +66,10 @@
 | typeface | Name a font or typeface | data-graphics-algorithms | approved | 2738 | 2736 | 4 |
 | video-codec | Name a video codec | data-graphics-algorithms | approved | 110 | 109 | 0 |
 | assistive-technology | Name an assistive or accessibility technology | everyday-computing | approved | 102 | 101 | 1 |
-| character-encoding | Name a character encoding | everyday-computing | draft | 423 | 422 | 17 |
+| character-encoding | Name a character encoding | everyday-computing | approved | 423 | 422 | 17 |
 | chatbot | Name a chatbot or AI assistant | everyday-computing | approved | 61 | 59 | 5 |
 | computer-port | Name a computer port or connector | everyday-computing | approved | 113 | 111 | 5 |
-| copy-protection | Name a DRM or copy-protection scheme | everyday-computing | draft | 91 | 89 | 32 |
+| copy-protection | Name a DRM or copy-protection scheme | everyday-computing | approved | 91 | 89 | 32 |
 | display-technology | Name a display technology | everyday-computing | approved | 76 | 74 | 5 |
 | emulator | Name an emulator | everyday-computing | approved | 89 | 88 | 4 |
 | file-sharing | Name a file-sharing network or program | everyday-computing | approved | 74 | 72 | 2 |
@@ -77,26 +77,26 @@
 | instant-messenger | Name an instant messenger | everyday-computing | approved | 86 | 85 | 3 |
 | it-outage | Name a famous IT outage | everyday-computing | approved | 77 | 76 | 0 |
 | keyboard-layout | Name a keyboard layout | everyday-computing | approved | 58 | 57 | 6 |
-| map-software | Name a map app or GIS program | everyday-computing | draft | 317 | 316 | 35 |
+| map-software | Name a map app or GIS program | everyday-computing | approved | 317 | 316 | 35 |
 | media-player | Name a media player | everyday-computing | approved | 145 | 144 | 0 |
 | mobile-operating-system | Name a smartphone or mobile operating system | everyday-computing | approved | 77 | 75 | 2 |
-| music-software | Name a music-making program | everyday-computing | draft | 187 | 186 | 65 |
-| payment-system | Name a payment system | everyday-computing | draft | 406 | 404 | 64 |
-| portable-media-player | Name a portable media player | everyday-computing | draft | 47 | 45 | 39 |
+| music-software | Name a music-making program | everyday-computing | approved | 187 | 186 | 65 |
+| payment-system | Name a payment system | everyday-computing | approved | 406 | 404 | 64 |
+| portable-media-player | Name a portable media player | everyday-computing | approved | 47 | 45 | 39 |
 | removable-storage | Name an optical disc or removable storage format | everyday-computing | approved | 90 | 88 | 5 |
 | search-engine | Name a search engine | everyday-computing | approved | 123 | 121 | 1 |
 | social-network | Name a social network, current or dead | everyday-computing | approved | 206 | 204 | 2 |
 | software-failure | Name a software failure | everyday-computing | approved | 53 | 51 | 9 |
 | spreadsheet-function | Name a spreadsheet function | everyday-computing | approved | 170 | 168 | 0 |
-| tech-conference | Name a tech conference or trade show | everyday-computing | draft | 480 | 479 | 109 |
+| tech-conference | Name a tech conference or trade show | everyday-computing | approved | 480 | 479 | 109 |
 | timekeeping-bug | Name a timekeeping bug | everyday-computing | approved | 15 | 14 | 2 |
 | top-level-domain | Name a top-level domain | everyday-computing | approved | 381 | 379 | 0 |
 | traffic-takedown | Name a site taken down by its own traffic | everyday-computing | retired | 0 | 0 | 0 |
 | video-game-console | Name a video game console | everyday-computing | approved | 202 | 200 | 21 |
 | web-browser | Name a web browser | everyday-computing | approved | 128 | 126 | 6 |
-| wiki | Name a wiki | everyday-computing | draft | 99 | 97 | 46 |
+| wiki | Name a wiki | everyday-computing | approved | 99 | 97 | 46 |
 | windows-version | Name a Windows version | everyday-computing | approved | 59 | 57 | 10 |
-| xr-headset | Name a VR or AR headset | everyday-computing | draft | 51 | 49 | 42 |
+| xr-headset | Name a VR or AR headset | everyday-computing | approved | 51 | 49 | 42 |
 | aapi-computing-pioneer | Name an Asian American or Pacific Islander computing pioneer | hardware-security-history | approved | 119 | 118 | 14 |
 | acpi-table | Name an ACPI table | hardware-security-history | approved | 61 | 60 | 1 |
 | apple-macintosh-model | Name an Apple Macintosh model | hardware-security-history | approved | 67 | 65 | 2 |
@@ -106,7 +106,7 @@
 | bluetooth-profile | Name a Bluetooth profile | hardware-security-history | approved | 56 | 55 | 0 |
 | bootloader | Name a bootloader | hardware-security-history | approved | 63 | 62 | 2 |
 | bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | approved | 83 | 82 | 0 |
-| classic-ai-program | Name an AI program from before 2012 | hardware-security-history | draft | 175 | 173 | 57 |
+| classic-ai-program | Name an AI program from before 2012 | hardware-security-history | approved | 175 | 173 | 57 |
 | computing-benchmark | Name a computing benchmark | hardware-security-history | approved | 235 | 232 | 1 |
 | cpu-side-channel-attack | Name a CPU side-channel attack | hardware-security-history | approved | 69 | 68 | 5 |
 | cpu-socket | Name a CPU socket | hardware-security-history | approved | 78 | 77 | 1 |
@@ -121,7 +121,7 @@
 | floating-point-format | Name a floating-point format | hardware-security-history | approved | 60 | 58 | 0 |
 | fuzzer | Name a fuzzer | hardware-security-history | approved | 77 | 76 | 1 |
 | gpu-microarchitecture | Name a GPU microarchitecture | hardware-security-history | approved | 73 | 71 | 3 |
-| graphics-card | Name a graphics card | hardware-security-history | draft | 238 | 237 | 84 |
+| graphics-card | Name a graphics card | hardware-security-history | approved | 238 | 237 | 84 |
 | hardware-description-language | Name a hardware description language | hardware-security-history | approved | 60 | 59 | 3 |
 | hispanic-latino-computing-pioneer | Name a Hispanic or Latino computing pioneer | hardware-security-history | approved | 43 | 42 | 4 |
 | historical-cipher | Name a historical cipher | hardware-security-history | approved | 84 | 83 | 5 |
@@ -140,11 +140,11 @@
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 57 | 56 | 6 |
 | public-key-encryption-scheme | Name a public-key encryption scheme | hardware-security-history | retired | 0 | 0 | 7 |
 | riscv-extension | Name a RISC-V extension | hardware-security-history | approved | 78 | 77 | 0 |
-| sigint-codename | Name a leaked NSA or GCHQ program codename | hardware-security-history | draft | 96 | 95 | 81 |
+| sigint-codename | Name a leaked NSA or GCHQ program codename | hardware-security-history | approved | 96 | 95 | 81 |
 | simd-extension | Name a SIMD extension | hardware-security-history | approved | 74 | 72 | 3 |
 | stream-cipher | Name a stream cipher | hardware-security-history | approved | 86 | 84 | 1 |
 | supercomputer-pre-2000 | Name a supercomputer built before 2000 | hardware-security-history | approved | 88 | 86 | 0 |
-| system-on-chip | Name a system on a chip | hardware-security-history | draft | 540 | 539 | 19 |
+| system-on-chip | Name a system on a chip | hardware-security-history | approved | 540 | 539 | 19 |
 | tpm2-command | Name a TPM 2.0 command | hardware-security-history | retired | 0 | 0 | 7 |
 | turing-award-winner | Name a Turing Award winner | hardware-security-history | approved | 81 | 80 | 0 |
 | uefi-protocol | Name a UEFI protocol | hardware-security-history | retired | 0 | 0 | 7 |
@@ -160,7 +160,7 @@
 | bug-tracker | Name a bug tracker | languages-tools | approved | 61 | 60 | 1 |
 | build-tool | Name a build tool | languages-tools | approved | 79 | 78 | 0 |
 | ci-service | Name a continuous integration service | languages-tools | approved | 61 | 60 | 2 |
-| cms | Name a CMS or website builder | languages-tools | draft | 157 | 156 | 47 |
+| cms | Name a CMS or website builder | languages-tools | approved | 157 | 156 | 47 |
 | code-formatter | Name a code formatter | languages-tools | approved | 150 | 149 | 3 |
 | code-smell | Name a code smell | languages-tools | approved | 112 | 111 | 4 |
 | compiler | Name a compiler | languages-tools | approved | 213 | 211 | 21 |
@@ -178,16 +178,16 @@
 | git-subcommand | Name a git subcommand | languages-tools | approved | 159 | 157 | 1 |
 | ide | Name an IDE | languages-tools | approved | 70 | 69 | 1 |
 | javascript-engine | Name a JavaScript engine | languages-tools | approved | 44 | 43 | 1 |
-| language-designer | Name a programming language designer | languages-tools | draft | 139 | 138 | 25 |
+| language-designer | Name a programming language designer | languages-tools | approved | 139 | 138 | 25 |
 | language-feature | Name a programming language feature | languages-tools | approved | 58 | 57 | 0 |
 | logging-library | Name a logging library | languages-tools | approved | 73 | 72 | 1 |
 | markup-language | Name a markup language | languages-tools | approved | 192 | 191 | 1 |
 | orm | Name an ORM | languages-tools | approved | 63 | 62 | 1 |
 | package-manager | Name a package manager | languages-tools | approved | 73 | 72 | 0 |
 | parser-generator | Name a parser generator | languages-tools | approved | 63 | 61 | 6 |
-| process-vm | Name a bytecode virtual machine | languages-tools | draft | 81 | 79 | 33 |
+| process-vm | Name a bytecode virtual machine | languages-tools | approved | 81 | 79 | 33 |
 | profiler | Name a profiler | languages-tools | approved | 80 | 79 | 1 |
-| programming-contest | Name a programming contest or online judge (not a national or regional olympiad) | languages-tools | draft | 33 | 31 | 98 |
+| programming-contest | Name a programming contest or online judge (not a national or regional olympiad) | languages-tools | approved | 33 | 31 | 98 |
 | programming-language | Name a programming language | languages-tools | approved | 1868 | 1847 | 13 |
 | programming-paradigm | Name a programming paradigm | languages-tools | approved | 85 | 83 | 1 |
 | python-stdlib-module | Name a Python standard library module | languages-tools | approved | 321 | 319 | 4 |

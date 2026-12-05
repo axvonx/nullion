@@ -1,5 +1,5 @@
 # Name a tech conference or trade show
-id: tech-conference · domain: everyday-computing · status: draft
+id: tech-conference · domain: everyday-computing · status: approved
 > Any recurring, named computing conference, expo or trade show (current or defunct, by its series name, not a single year's edition) such as PyCon, CES, DEF CON or SIGGRAPH.
 
 ## Off-by-one

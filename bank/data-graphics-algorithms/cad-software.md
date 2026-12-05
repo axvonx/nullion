@@ -1,5 +1,5 @@
 # Name a CAD program
-id: cad-software · domain: data-graphics-algorithms · status: draft
+id: cad-software · domain: data-graphics-algorithms · status: approved
 > Any program, project or geometry kernel used to design precise models or drawings of physical things, from mechanical, architectural and electronic CAD to historical systems, but not file formats, slicers, art tools or individual commands.
 
 ## Off-by-one

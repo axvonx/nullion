@@ -1,5 +1,5 @@
 # Name a character encoding
-id: character-encoding · domain: everyday-computing · status: draft
+id: character-encoding · domain: everyday-computing · status: approved
 > Any named scheme that maps text characters to numbers or bytes, such as UTF-8, ASCII, Latin-1, Shift JIS, EBCDIC or Windows-1252, current or historical, but not fonts, keyboard layouts, normalization forms, ciphers or individual code points.
 
 ## Off-by-one

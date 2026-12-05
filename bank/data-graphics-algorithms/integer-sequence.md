@@ -1,5 +1,5 @@
 # Name an integer sequence
-id: integer-sequence · domain: data-graphics-algorithms · status: draft
+id: integer-sequence · domain: data-graphics-algorithms · status: approved
 > Any named list of integers defined by a rule, like Fibonacci, Catalan, primes, Thue-Morse or Recamán, but not a single number, a constant like pi, a non-integer sequence like Farey fractions, or a function or library call that generates numbers.
 
 ## Off-by-one

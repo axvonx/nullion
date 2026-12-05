@@ -1,5 +1,5 @@
 # Name a VR or AR headset
-id: xr-headset · domain: everyday-computing · status: draft
+id: xr-headset · domain: everyday-computing · status: approved
 > Any named product line of head-worn VR, AR or mixed-reality headsets or glasses (Quest, Vive, HoloLens, Vision Pro), current or historical, but not individual models or versions, controllers, software, or non-head-worn displays.
 
 ## Off-by-one

@@ -1,5 +1,5 @@
 # Name a system on a chip
-id: system-on-chip · domain: hardware-security-history · status: draft
+id: system-on-chip · domain: hardware-security-history · status: approved
 > Any named chip or chip family that puts a CPU together with memory controllers, I/O and other subsystems on one die or package, from a phone or laptop processor or microcontroller to a server or open-source research design, but not bare CPU cores, boards, or the devices that use the chip.
 
 ## Off-by-one

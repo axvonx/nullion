@@ -1,5 +1,5 @@
 # Name a payment system
-id: payment-system · domain: everyday-computing · status: draft
+id: payment-system · domain: everyday-computing · status: approved
 > Any named system, network, scheme, protocol or platform that moves, clears or settles money (a card network, bank rail, wallet, processor, open-source payment software or payment standard), but not banks, currencies, cryptocurrencies, generic methods or API calls.
 
 ## Off-by-one
