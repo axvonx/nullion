@@ -82,6 +82,12 @@ def claude_text(model: str, prompt: str) -> subprocess.CompletedProcess:
     tin = sum(int(u.get(k) or 0) for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens"))
     note = f"usage: {tin} in, {int(u.get('output_tokens') or 0)} out"
     rc = r.returncode if not d.get("is_error") else (r.returncode or 1)
+    if d.get("is_error"):
+        # The envelope carries the CLI's reason (an API error, a rate limit, a spent allowance). Without it a failure read
+        # only "usage: 0 in, 0 out", and build.py could not tell a quota stop from anything else (2026-12-05: 26 drafts
+        # failed in seconds that way).
+        why = {k: d[k] for k in ("subtype", "api_error_status", "terminal_reason", "errors", "result") if d.get(k)}
+        note = f"CLI error {json.dumps(why, ensure_ascii=False)[:600]}; {note}"
     return subprocess.CompletedProcess(r.args, rc, str(d.get("result") or ""), (r.stderr + "\n" + note).strip())
 
 

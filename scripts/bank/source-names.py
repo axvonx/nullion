@@ -247,6 +247,8 @@ TREES: dict[str, tuple[str, str]] = {
     "konsole": S("Konsole", "https://konsole.kde.org"), "microsoft-terminal": S("Windows Terminal", "https://github.com/microsoft/terminal"),
     "pyte": S("pyte", "https://github.com/selectel/pyte"), "vte": S("VTE", "https://gitlab.gnome.org/GNOME/vte"),
     "xtermjs": S("xterm.js", "https://xtermjs.org"),
+    "libxkbcommon": S("libxkbcommon", "https://xkbcommon.org"), "nmap": S("Nmap services", "https://nmap.org"),
+    "postgres-kw": POSTGRES, "vim": S("Vim documentation", "https://www.vim.org"),
     "awesome-javascript": GITHUB_AWESOME, "awesome-react": GITHUB_AWESOME, "awesome-vue": GITHUB_AWESOME,
 }
 

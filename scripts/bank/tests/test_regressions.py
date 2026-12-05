@@ -1552,6 +1552,36 @@ class HnArchive(unittest.TestCase):
         self.assertEqual(ids("1 0 https"), [])         # a phrase never runs from the title into the link
         self.assertEqual(self.HN.mentions(db, ("bob", None)), [(11, "bob", 2, 1)])  # the author is searched too
 
+    def test_possessives_and_names_held_by_a_dot_or_underscore(self):
+        """The first comparison with the search service: it counted "amdahl law" 266 times where a plain split found
+        2, "pure.css" once where the split found 153 posts saying "pure css", and ".comment" 27 against 3,173."""
+        import sqlite3
+        db = sqlite3.connect(":memory:")
+        self.HN.schema(db)
+        post = {"parent": 0, "title": "", "url": "", "text": "", "by": "ann", "time": 1, "deleted": 0, "dead": 0}
+        self.HN.add(db, [
+            {**post, "id": 1, "text": "Amdahl&#x27;s law, again. Humanity’s Last Exam is out."},
+            {**post, "id": 2, "text": "a pure css solution, no email. message me"},
+            {**post, "id": 3, "text": "I use pure.css and email.message with Node.js; see the .comment section."},
+            {**post, "id": 4, "text": "No comment. Section 3 sets vm_swappiness and __init__ then"},
+            {**post, "id": 5, "title": "Next.js 16", "url": "https://nextjs.org/blog/next-16"}])
+        ids = lambda phrase, context=None: [m[2] for m in self.HN.mentions(db, (phrase, context))]  # noqa: E731
+        self.assertEqual(ids("amdahl law"), [1])
+        self.assertEqual(ids("amdahl's law"), [1])
+        self.assertEqual(ids("humanity's last exam"), [1])
+        self.assertEqual(ids("pure css"), [2, 3])        # the words, wherever they stand together
+        self.assertEqual(ids("pure.css"), [3])           # the name
+        self.assertEqual(ids("email.message"), [3])      # not "email. message me"
+        self.assertEqual(ids(".comment", "section"), [3])  # not "No comment. Section 3"
+        self.assertEqual(ids("comment", "section"), [3, 4])
+        self.assertEqual(ids("node.js"), [3])
+        self.assertEqual(ids("node"), [3])               # the split columns still see the parts
+        self.assertEqual(ids("vm_swappiness"), [4])
+        self.assertEqual(ids("init"), [4])               # underscores around a word are not part of it
+        self.assertEqual(ids("next.js 16"), [5])         # a phrase with a held name, inside the title
+        self.assertEqual(ids("16 https"), [])            # ... and never from the title into the link
+        self.assertEqual(ids("nextjs.org"), [5])
+
 
 if __name__ == "__main__":
     unittest.main()
@@ -1758,3 +1788,32 @@ class RepinOnlyDrafts(unittest.TestCase):
             self.assertFalse(P.may_auto_repin(run, {"status": "draft"}, "Other"))  # a pick someone changed by hand
             run.state["repinned"] = {"from": "X", "to": "Flip"}
             self.assertFalse(P.may_auto_repin(run, {"status": "draft"}, "Flip"))  # once only
+
+
+class ClaudeErrorReason(unittest.TestCase):
+    """A failed `claude -p` call kept only "usage: 0 in, 0 out": the envelope's reason was dropped, so build.py could
+    not tell a quota stop from anything else and 26 drafts failed in seconds (2026-12-05)."""
+
+    def test_the_envelope_reason_reaches_stderr(self):
+        import llm  # noqa: E402  # pyright: ignore[reportMissingImports]
+        env = {"is_error": True, "subtype": "error_during_execution", "api_error_status": 429,
+               "result": "API Error: 429 rate_limit_error", "usage": {}}
+        fake = subprocess.CompletedProcess(["claude"], 1, json.dumps(env), "")
+        with mock.patch.object(llm, "run_group", return_value=fake):
+            r = llm.claude_text("m", "p")
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("429", r.stderr)
+        self.assertIn("rate_limit_error", r.stderr)
+        self.assertIn("usage: 0 in, 0 out", r.stderr)
+
+
+class SourceTreesNamed(unittest.TestCase):
+    """Plans for round 2 (2026-12-05) cited trees in ~/nullion-corpora/src that source-names.py did not know, and
+    the run stopped there. Every tree a plan may cite needs a source name."""
+
+    def test_round_two_trees_have_names(self):
+        spec = importlib.util.spec_from_file_location("source_names", ROOT / "scripts" / "bank" / "source-names.py")
+        sn = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(sn)
+        for tree in ("libxkbcommon", "nmap", "postgres-kw", "vim"):
+            self.assertIn(tree, sn.TREES)
