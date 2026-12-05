@@ -595,6 +595,15 @@ class BankEdit(unittest.TestCase):
         b.remove("Echo-ish")
         self.assertNotIn("## Heisenbug", b.render())  # a section the edits emptied is dropped
 
+    def test_refuses_a_name_containing_the_alias_bar(self):
+        """2026-12-05: vim-command harvested "CTRL-W |"; the loader threw on it, so every later category's final
+        check failed (15 in a row). bankedit refuses it at write, failing only the category that has it."""
+        t = BANK.format(cid="thing")
+        bad = t.replace("## Heisenbug\n", "## Heisenbug\n- CTRL-W | (auto)\n", 1)
+        self.assertNotEqual(bad, t)
+        with self.assertRaisesRegex(BE.BankEditError, "alias separator"):
+            BE.check(t, bad, pathlib.Path("thing.md"))
+
     def test_refuses_confirmed_and_owner_lines(self):
         b = self.bank()
         for op in (lambda: b.to_inbox("Alpha"), lambda: b.remove("Alpha"), lambda: b.rename("Alpha", "A"),

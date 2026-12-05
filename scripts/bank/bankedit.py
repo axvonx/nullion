@@ -345,6 +345,9 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
     for s, lst in a.sections.items():
         for e in lst:
             for n in e.names:
+                if "|" in n:  # the alias separator: the game's loader throws on it, failing every later build's check
+                    raise BankEditError(f"{path.name}: {n!r} ({s}) contains '|', the alias separator: spell it out "
+                                        f"(Vim's help says \"bar\": CTRL-W bar)")
                 if norm(n) in seen:
                     raise BankEditError(f"{path.name}: {n!r} ({s}) already appears as {seen[norm(n)]!r}: duplicate key")
                 seen[norm(n)] = f"{e.name} ({s})"
