@@ -1,5 +1,6 @@
 // The live quip controller: binds the pure quip engine (src/game/quip-engine.ts) to the HUD, the DOM
 // and saved state (src/storage.ts). The engine decides which line to say; this file watches the game and shows it.
+import { clamp } from '../core/math';
 import { isSignificantFuzzyMatch } from '../core/match';
 import { layerAt, layerIndexAt, layersFor } from '../core/modes';
 import { InvalidRecord, store, type Codec } from '../storage';
@@ -19,9 +20,6 @@ import {
 } from '../game/quip-engine';
 import type { Hud } from './hud';
 
-function clamp(v: number, lo: number, hi: number): number {
-  return v < lo ? lo : v > hi ? hi : v;
-}
 // ---------------------------------------------------------------------------
 // Live Controller (mounts on Hud + DOM; enabled by default in production)
 // ---------------------------------------------------------------------------

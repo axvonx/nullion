@@ -1,5 +1,6 @@
+import { clamp } from '../core/math';
 import { ENDLESS_LAYERS, ENDLESS_MAX_DEPTH, type LayerId } from '../core/layers';
-import { TIERS, type TierId } from '../core/tiers';
+import { TIER_INK, TIERS, type TierId } from '../core/tiers';
 import { LAYER_ART } from '../layers';
 import { look, reducedMotion } from '../looks';
 import { sound } from '../audio/sound';
@@ -82,15 +83,6 @@ export interface SingularityOpts {
   cardRect: () => DOMRect | null;
 }
 
-const TIER_ACCENT: Record<TierId, string> = {
-  'off-by-one': '#c9c4b4',
-  womm: '#ff9f43',
-  npe: '#8fb7ff',
-  leak: '#5fd3e0',
-  race: '#c58bff',
-  heisenbug: '#ff6ad5',
-  bitflip: '#ffe25a',
-};
 
 const PULL_MS = 5200;
 const BLACKOUT_MS = 1050;
@@ -156,9 +148,6 @@ function mulberry32(seed: number): () => number {
   };
 }
 
-function clamp(v: number, lo: number, hi: number): number {
-  return v < lo ? lo : v > hi ? hi : v;
-}
 
 /** Bake a diverse batch of crisp pixel props from across the Endless layers onto tiny offscreen canvases. */
 function bakeProps(count: number, rng: () => number): { img: HTMLCanvasElement; w: number; h: number }[] {
@@ -1394,7 +1383,7 @@ export class SingularityFinale {
   ) {
     const layerId: LayerId = clip.layer ?? 'kernel';
     const form: FormId = LAYER_ART[layerId].form;
-    const accent = clip.tier ? TIER_ACCENT[clip.tier] : '#ff5f7a';
+    const accent = clip.tier ? TIER_INK[clip.tier] : '#ff5f7a';
 
     // 4.2s loop: 0..2.1s typing, 2.1..3.5s score pop + flash, 3.5..4.2s settle
     const c = ((cycleT % 4.2) + 4.2) % 4.2;

@@ -11,6 +11,7 @@
  * Everything runs in scene pixels (the game's own pixel grid): at p = 0 the frame is the live scene, pixel for pixel.
  * `lensFrame` is the whole timeline as a pure function, so the shader and the HUD-panel infall read the same numbers.
  */
+import { clamp01, easeInOutCubic } from '../core/math';
 
 /** Phase boundaries of the 0..1 pull: zoom out to the whole stack, then mass grows, then the swallow. */
 export const LENS_PHASES = { zoomEnd: 0.3, massEnd: 0.78 } as const;
@@ -56,12 +57,10 @@ export interface LensFrame {
   stackTop: number;
 }
 
-const clamp01 = (v: number) => (v < 0 ? 0 : v > 1 ? 1 : v);
 const smooth = (a: number, b: number, v: number) => {
   const t = clamp01((v - a) / (b - a));
   return t * t * (3 - 2 * t);
 };
-const easeInOut = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 
 export function stackTopOf(g: LensGeom): number {
   return g.hy - LANDAUER_DROP - g.bands * g.bandW;
@@ -70,8 +69,8 @@ export function stackTopOf(g: LensGeom): number {
 export function lensFrame(p: number, g: LensGeom): LensFrame {
   const { zoomEnd, massEnd } = LENS_PHASES;
   const zRaw = clamp01(p / zoomEnd);
-  const z = easeInOut(zRaw);
-  const m = easeInOut(clamp01((p - zoomEnd) / (massEnd - zoomEnd)));
+  const z = easeInOutCubic(zRaw);
+  const m = easeInOutCubic(clamp01((p - zoomEnd) / (massEnd - zoomEnd)));
   const w = clamp01((p - massEnd) / (1 - massEnd));
 
   const stackTop = stackTopOf(g);
@@ -85,7 +84,7 @@ export function lensFrame(p: number, g: LensGeom): LensFrame {
   const scale = Math.exp(z * Math.log(s1) + 0.9 * spiral * spiral) * (1 + 0.2 * m);
 
   const holeYOut = g.hy + (HOLE_Y_OUT * g.sh - g.hy) * z;
-  const center = easeInOut(spiral);
+  const center = easeInOutCubic(spiral);
   const holeX = g.hx + (g.sw / 2 - g.hx) * center;
   const holeY = holeYOut + (g.sh / 2 - holeYOut) * center;
 

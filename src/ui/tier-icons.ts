@@ -1,5 +1,5 @@
 import { enforce } from '../core/enforce';
-import type { TierId } from '../core/tiers';
+import { TIER_INK, type TierId } from '../core/tiers';
 import { reducedMotion } from '../looks';
 
 /**
@@ -18,16 +18,8 @@ import { reducedMotion } from '../looks';
 
 export type IconId = TierId | 'timeout';
 
-/** Tier colours, as in style.css (--t-*). */
-export const TIER_INK: Record<TierId, string> = {
-  'off-by-one': '#c9c4b4',
-  womm: '#ff9f43',
-  npe: '#8fb7ff',
-  leak: '#5fd3e0',
-  race: '#c58bff',
-  heisenbug: '#ff6ad5',
-  bitflip: '#ffe25a',
-};
+/** Tier colours: the one table is core/tiers.ts's. */
+export { TIER_INK };
 
 const TIMEOUT_INK = '#8b8598';
 const N = 32;

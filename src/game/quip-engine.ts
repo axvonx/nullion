@@ -1,3 +1,4 @@
+import { clamp } from '../core/math';
 import type { TierId } from '../core/tiers';
 import { text, variants } from '../text';
 
@@ -249,9 +250,6 @@ export const ONE_OFF_QUIPS: Record<string, readonly string[]> = {
 // Math Core
 // ---------------------------------------------------------------------------
 
-function clamp(v: number, lo: number, hi: number): number {
-  return v < lo ? lo : v > hi ? hi : v;
-}
 
 function seededFloat(seed: number, roundIdx: number, salt: string): number {
   const s = `${seed}:${roundIdx}:${salt}`;

@@ -1,3 +1,4 @@
+import { clamp } from '../core/math';
 /**
  * Layout of the tier reveal, as pure maths (CSS pixels, no DOM), so it can be unit-tested
  * for overlaps at any viewport. The HUD applies exactly these numbers.
@@ -37,7 +38,6 @@ export function consoleBetweenHeight(vw: number): number {
   return vw < DESKTOP_MIN ? 190 : 175;
 }
 
-const clamp = (lo: number, v: number, hi: number) => Math.max(lo, Math.min(hi, v));
 
 /** Lines a text wraps to at a font size and column width (word wrap rounds up, so add a little slack). */
 export function lineCount(text: string, fontPx: number, advanceEm: number, width: number): number {
@@ -94,7 +94,7 @@ export function revealLayout(vw: number, vh: number, mark: Box, t: RevealText, r
   const consoleBox = { top: vh - 16 - consoleBetweenHeight(vw), bottom: vh - 16 };
 
   // The name grows upward from just above the mark; step it down until it clears the header chips.
-  const nameMax = t.lowKey ? clamp(20, vw * 0.05, 30) : clamp(26, vw * 0.07, 52);
+  const nameMax = t.lowKey ? clamp(vw * 0.05, 20, 30) : clamp(vw * 0.07, 26, 52);
   const nameBottom = mark.top - MARK_GAP;
   const nameHeight = (px: number) => lineCount(t.name, px, DISPLAY_ADVANCE, w) * px * NAME_LINE;
   // On a desktop, a name that would wrap first shrinks, down to ONE_LINE_FLOOR of its size, to stay on one line; past
@@ -110,8 +110,8 @@ export function revealLayout(vw: number, vh: number, mark: Box, t: RevealText, r
 
   // The details hang down from just below the mark; step them down until they clear the console card.
   const bodyTop = mark.bottom + MARK_GAP;
-  let answerPx = clamp(22, vw * 0.05, 30);
-  let linePx = clamp(18, vw * 0.04, 22);
+  let answerPx = clamp(vw * 0.05, 22, 30);
+  let linePx = clamp(vw * 0.04, 18, 22);
   const bodyHeight = () =>
     lineCount(t.answer, answerPx, BODY_ADVANCE, w) * answerPx * BODY_LINE + (t.line ? 2 + lineCount(t.line, linePx, BODY_ADVANCE, w) * linePx * BODY_LINE : 0);
   while (answerPx > 16 && bodyTop + bodyHeight() > consoleBox.top - BAND_GAP) {

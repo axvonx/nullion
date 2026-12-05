@@ -1,3 +1,4 @@
+import { clamp01 } from '../core/math';
 import type { TierId } from '../core/tiers';
 
 /**
@@ -53,7 +54,6 @@ export const CASCADE_PAGE_SPEED = 1.5;
 export function pageCovers(t: number, reduced: boolean): number[] {
   const P = PAGE_FAULT;
   if (t < 0 || t >= (reduced ? P.reducedHold : PAGE_FAULT_MS)) return [];
-  const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
   return Array.from({ length: P.pages }, (_, i) => {
     if (reduced) return 1;
     const up = clamp01((t - i * P.appearGap) / P.appearDur);
@@ -156,7 +156,6 @@ export interface ReactionFrame {
 
 export const NO_REACTION: ReactionFrame = { freeze: false, hang: false, jiggle: 0, flip: 'none', blackout: false, pages: [], banner: null, cursor: 'own' };
 
-const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 
 function bannerState(tier: 'bitflip' | 'womm', rel: number, reduced: boolean): NullionBannerState | null {
   const B = NULLION_BANNER;

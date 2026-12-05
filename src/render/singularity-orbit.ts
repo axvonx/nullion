@@ -14,6 +14,7 @@
  * stack's frame counter hides for the finale). The cursor, innermost, holds on longest and falls in last; then the hole
  * swallows the screen (Acts 2–4 take it from there).
  */
+import { clamp01, lerp } from '../core/math';
 import { ENDLESS_LAYERS, type LayerId } from '../core/layers';
 import { LAYER_ART } from '../layers';
 import { look } from '../looks';
@@ -70,12 +71,10 @@ const CARD_RINGS = 2;
 /** Rings that decay before the stack's (entities and cards); the cursor's never decays, it falls at the end. */
 export const INNER_RINGS = ENTITY_RINGS + CARD_RINGS;
 
-const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
 const smooth = (a: number, b: number, x: number) => {
   const t = clamp01((x - a) / (b - a));
   return t * t * (3 - 2 * t);
 };
-const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 
 /** When layer `i` (0 = top of the stack) pops off. The bottom goes first; the rest accelerate. */
 export function popAt(i: number, n: number): number {

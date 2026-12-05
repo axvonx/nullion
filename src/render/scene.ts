@@ -1,6 +1,7 @@
+import { easeOutBack, easeOutCubic } from '../core/math';
 import { ENDLESS_LAYERS, type Layer, type LayerId, type StackMode } from '../core/layers';
 import { MODE_RULES, layersFor, layerIndexAt, maxDepthFor, rulesFor } from '../core/modes';
-import type { TierId } from '../core/tiers';
+import { TIER_INK, type TierId } from '../core/tiers';
 import { look, reducedMotion } from '../looks';
 import { enforce } from '../core/enforce';
 import { FONT, SEAM_H, hash, type Art, type Band } from './art-common';
@@ -102,16 +103,6 @@ interface Reaction {
   start: number;
 }
 
-/** Tier colours, for the "+N frames" pops (snapped to the layer palette like everything drawn in the scene). */
-const TIER_HEX: Record<TierId, string> = {
-  'off-by-one': '#c9c4b4',
-  womm: '#ff9f43',
-  npe: '#8fb7ff',
-  leak: '#5fd3e0',
-  race: '#c58bff',
-  heisenbug: '#ff6ad5',
-  bitflip: '#ffe25a',
-};
 
 /** How long a dive of `frames` takes: bigger tiers dive farther, faster and for longer. */
 export function diveMs(frames: number, fast = false): number {
@@ -170,12 +161,6 @@ const CROSS_FX: Record<string, CrossFx> = {
 for (const l of ENDLESS_LAYERS) if (l.boundary) enforce(CROSS_FX[l.boundary], `no crossing effect for boundary '${l.boundary}'`);
 const CROSS_MS: Record<CrossFx, number> = { tear: 380, mirror: 650, freeze: 420, onebit: 520 };
 
-function easeOutBack(p: number): number {
-  const c1 = 1.25;
-  const c3 = c1 + 1;
-  return 1 + c3 * (p - 1) ** 3 + c1 * (p - 1) ** 2;
-}
-const easeOutCubic = (p: number) => 1 - (1 - p) ** 3;
 
 const VIGNETTE_MS = 260;
 /** Scene px of solid core kept beyond the reveal's content (its text shadows and the hide button's edge). */
@@ -1635,7 +1620,7 @@ export class Scene {
       ctx.globalAlpha = a < 0.7 ? 1 : 1 - (a - 0.7) / 0.3;
       ctx.fillStyle = '#000';
       for (const [dx, dy] of [[-1, 0], [1, 0], [0, -1], [0, 1], [1, 1]] as const) ctx.fillText(p.text, x + dx, y + dy);
-      ctx.fillStyle = perLayer ? snapColor(TIER_HEX[p.tier], LAYER_ART[layerId].palette) : TIER_HEX[p.tier];
+      ctx.fillStyle = perLayer ? snapColor(TIER_INK[p.tier], LAYER_ART[layerId].palette) : TIER_INK[p.tier];
       ctx.fillText(p.text, x, y);
     });
     ctx.globalAlpha = 1;

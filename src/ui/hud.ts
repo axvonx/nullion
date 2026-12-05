@@ -34,7 +34,6 @@ import { missedAnswerUrl } from './issues';
 import { mountVisualViewport } from './viewport';
 import { enforce } from '../core/enforce';
 import { wordmarkCanvas } from './wordmark';
-import { browserFetchJson, checkOutside } from '../game/outside-check';
 import { mountUiScale, toCss } from './ui-scale';
 import { recordMiss } from '../game/misses';
 import { InvalidRecord, store, type Codec } from '../storage';
@@ -1260,7 +1259,8 @@ ${REVEAL_HTML}`;
     pending.replaceChildren(sqSep(), 'checking Wikipedia…');
     requestAnimationFrame(() => fb.append(pending));
     const log = ((window as unknown as { nullionOutside?: object[] }).nullionOutside ??= []);
-    checkOutside(guess, prompt, browserFetchJson).then(
+    // Loaded on first use: only the debug build's outside-answers setting gets here, so production never fetches it.
+    import('../game/outside-check').then(({ checkOutside, browserFetchJson }) => checkOutside(guess, prompt, browserFetchJson)).then(
       (v) => {
         pending.remove();
         log.push({ prompt, guess, ...v });

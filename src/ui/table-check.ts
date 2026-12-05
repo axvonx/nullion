@@ -1,3 +1,4 @@
+import { clamp, clamp01, smoothstep } from '../core/math';
 import { reducedMotion } from '../looks';
 import type { Scene } from '../render/scene';
 import { renderGlitchLine } from './dom';
@@ -418,7 +419,6 @@ export class TableCheck {
     scene?.setTimeScale(still ? 1 : 0.12);
 
     const vw = Math.max(320, window.innerWidth);
-    const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
     // Generous horizontal leeway while walking so stepped frames stay comfortably inside the soft shadow
     const walkHalfW = clamp(152 / vw, 0.13, 0.22);
     const measureBlobTarget = (inMiddle: boolean, showText: boolean): { halfW: number; halfH: number } => {
@@ -448,8 +448,6 @@ export class TableCheck {
     if (!still) {
       const startAt = performance.now();
       let prevAt = startAt;
-      const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
-      const smoothstep = (t: number) => t * t * (3 - 2 * t);
       const fadeOutStart = exitAt + Math.round(walkMs * 0.65);
       const fadeOutDur = Math.max(440, doneAt - fadeOutStart);
       let curCx = 1.06;
