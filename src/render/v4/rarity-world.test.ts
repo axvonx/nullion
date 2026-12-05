@@ -62,6 +62,7 @@ describe('the world honours rarity gates', () => {
       for (const [k, on] of onDays) {
         expect((placedOnDays.get(k) ?? 0) / on, `${k}: placed on ${placedOnDays.get(k) ?? 0} of ${on} on-days`).toBeGreaterThanOrEqual(0.95);
       }
-    });
+      // 200 placed worlds take ~4 s alone and time out at the default 5 s when the machine is busy (owner, 2026-12-05).
+    }, 20_000);
   }
 });
