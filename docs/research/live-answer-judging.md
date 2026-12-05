@@ -133,13 +133,50 @@ another same-category name plus one token ("Neo Geo CD"), so it can only be a si
 
 Pronounceable nonsense ("blorf", "fffox") gets through every text rule; it needs the judge.
 
+## Junk benchmark (VERIFIED, 2026-12-05)
+
+`scripts/research/junk-probe/` (README there) reruns all of the above as one benchmark; the report for the day is
+`design/junk-probe/2026-12-05.md`. Must-pass sets: 4,000 held-out bank names (thresholds from the other 80%), 1,328
+real misses triaged into an Inbox (`design/misses/`, the only labelled real-world strings we have) and the 53 probe
+answers. Junk: one generator per strategy, every approved category.
+
+| | All checks | All but the phrase check |
+|---|---|---|
+| Held-out bank names sent to the batch | 16.2% | 4.9% |
+| Triaged real misses sent to the batch | 18.2% | 10.8% |
+| Honest wrong guesses kept off the model | 38.0% | 27.6% |
+| Word + category noun ("tundra lock") kept off | 94.4% | 1.2% |
+| Recombined real parts kept off | 56.1% | 8.4% |
+| Hand-written inventions kept off | 71.4% | 11.9% |
+| Smashes (5+ letters), answers from another category, puffery, prompt injection | 85 to 100% | same |
+| Plain dictionary words kept off | 5.6% | same |
+| Pronounceable nonsense kept off | 21.6% | same |
+
+- **The phrase check is the trade-off.** It is the only check against invented multi-word names, and it sends 8 to
+  12% of real answers to the batch.
+- **Most of the triaged real misses' remaining cost is "answer elsewhere" (5.6%):** real overlaps such as MD4 in both
+  hash-function categories.
+- **Plain words reach the judge.** A candidate "dictionary word missing from the corpora" check costs 0.1% of real
+  answers, but it only catches obscure words: common ones (banana) are in the corpora. They are cheap for the judge
+  and bounded by the cache.
+- **Circular rows:** first names and puffery are caught by the lists that generated them (README).
+
+Session ideas, from the same run:
+- **Near-repeat probing** (a guess with 2+ earlier unknown guesses within edit distance 2 on the same prompt): 1.1% of
+  honest guesses sent to the batch (sessions of 12 triaged guesses, 15% typed with a typo first), 59% of
+  krillion-style chains (earl, marl, merle…; the first two of each get through). This is the check that covers
+  name-like non-words.
+- **Same string on two prompts of one day:** 0.32% of answers are also answers to another prompt that day (70
+  scheduled days), so batching a repeat costs almost nothing and a universal probe reaches the model once a day.
+- **Per-prompt budget:** no basis for a number. The only human playtest had 17 unknown guesses on one prompt.
+
+The matcher probe (`matcher-probe.test.ts`, opt-in) reproduces the James numbers above: 316 first names land by
+typo correction, 417 hits at Race condition or deeper, 5 Bit Flips.
+
 ## Open
 
 - An attack test of the judge: prompt injection, padding variants, invented names with planted repos, the scope note
   (owner left open 2026-12-05).
 - The matcher fixes above (owner left open 2026-12-05).
 - The 47 missing real answers to the Inboxes through `misses.py` (owner left open 2026-12-05).
-- With no traffic, the barrier can only be tested against synthetic junk. Krillion's floods (names, smashes,
-  padding) are the known strategies; a reusable junk benchmark would keep the numbers above honest as the bank grows.
-
-The probes were throwaway scripts outside the repo; their method is described above.
+- Whether the phrase check is worth its cost (above).

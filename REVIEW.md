@@ -93,11 +93,14 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 
 ## 2. Smaller decisions
 
-- **Live answer judging (2026-12-05), three proposals left open:** the design is decided
+- **Live answer judging (2026-12-05), four proposals left open:** the design is decided
   (`docs/research/live-answer-judging.md`). Still yours to start, each on its own yes: (a) the matcher fixes. Today
   316 of 1,321 first names land on a real answer somewhere by typo correction, 70% of them at Race condition or
   deeper, and "deadlock" scores as shared lock. (b) An attack test of the model judge (prompt injection, padding,
   planted repos). (c) Sending the 47 real answers the probe found missing to their Inboxes through `misses.py`.
+  (d) Whether the junk barrier keeps the phrase check: it keeps 94% of "word + category noun" fakes and 71% of
+  invented names off the model, but sends 8 to 12% of real answers to the nightly batch instead of the live judge
+  (`design/junk-probe/2026-12-05.md`).
 
 - **True Endless's name (2026-12-03):** working names agreed: the Nulland Void, nicknamed Nothing, with
   Nulltopia as its main region. Also agreed: it is a stroll, arrivals have forms,
