@@ -6,7 +6,7 @@ import { snapColor } from '../render/palettes';
 import { TIERS } from './tiers';
 import { CategoryIndex, isNonCanonical, isSignificantFuzzyMatch, normalize } from './match';
 import { bankTestSet } from '../test-support/bank-set';
-import { pickForDay, puzzleNumber, parseLocalDate, msUntilNextDay, formatCountdown } from './day';
+import { puzzleNumber, parseLocalDate, msUntilNextDay, formatCountdown } from './day';
 
 /** The real answer bank's test categories (src/test-support/bank-set.ts). */
 const BANK_SET = await bankTestSet();
@@ -267,13 +267,6 @@ describe('daily selection', () => {
   it('day 1 is the epoch', () => {
     expect(puzzleNumber(parseLocalDate('2026-11-26'))).toBe(1);
     expect(puzzleNumber(parseLocalDate('2027-03-15'))).toBe(110); // crosses a DST change
-  });
-
-  it('is deterministic and distinct', () => {
-    const a = pickForDay(BANK_SET.questions, 5, 7).map((q) => q.id);
-    const b = pickForDay(BANK_SET.questions, 5, 7).map((q) => q.id);
-    expect(a).toEqual(b);
-    expect(new Set(a).size).toBe(7);
   });
 });
 

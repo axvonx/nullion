@@ -1,4 +1,5 @@
 import { text } from './text';
+import { installFatalHandlers, renderFatal } from './fatal';
 import { BANK, VERSION } from './version';
 import '@fontsource/silkscreen/400.css';
 import '@fontsource/vt323/400.css';
@@ -58,9 +59,10 @@ const SETS: Record<string, AnswerSetSource> = {
   },
 };
 
-/** A failure after boot is a bug too: show it on the page, not just in a console nobody has open. */
+installFatalHandlers();
+
 function showFatal(err: unknown): never {
-  document.body.innerHTML = `<pre style="color:#ff5f7a;padding:16px;white-space:pre-wrap">nullion failed:\n${String(err instanceof Error ? (err.stack ?? err.message) : err)}</pre>`;
+  renderFatal(err);
   throw err;
 }
 

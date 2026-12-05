@@ -250,7 +250,7 @@ export class Reveal {
     // Folded away, the reached badges have no on-screen start to fly from: they join the stack directly.
     this.launchReachedFlight(Boolean(isLastRound) || this.stowed);
     sound.stopReactions();
-    sound.unwind(layerAt(this.host.scene()?.displayDepth ?? 0).id);
+    sound.unwind(layerAt(this.host.scene()?.displayDepth ?? 0, g?.mode).id);
     this.hide(!isLastRound);
     if (this.onUnwind) this.onUnwind(now);
     else g?.advance(now);

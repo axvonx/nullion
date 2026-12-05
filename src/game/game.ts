@@ -1,5 +1,5 @@
 import type { AnswerSet } from '../core/answers';
-import { pickForDay, rng } from '../core/day';
+import { rng } from '../core/day';
 import { enforce } from '../core/enforce';
 import { PROMPTS_PER_DAY, type StackMode } from '../core/layers';
 import { rulesFor, type ModeRules } from '../core/modes';
@@ -123,7 +123,12 @@ export class Game {
       enforce(set.questions.length > 0, 'endless mode requires at least one question');
       this.rounds = [this.makeRound(this.drawEndlessQuestion())];
     } else {
-      this.rounds = pickForDay(set.questions, puzzle, PROMPTS_PER_DAY).map((q) => this.makeRound(q));
+      // The day's prompts come pre-ordered from bank/schedule.md (an easy opener, then broad to deep): play them as given.
+      enforce(
+        set.questions.length === PROMPTS_PER_DAY,
+        `a day needs exactly ${PROMPTS_PER_DAY} prompts, got ${set.questions.length}`,
+      );
+      this.rounds = set.questions.map((q) => this.makeRound(q));
     }
   }
 

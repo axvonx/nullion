@@ -49,15 +49,3 @@ export function rng(seed: number): () => number {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
-
-/** Pick `count` distinct items for a puzzle number, deterministically. */
-export function pickForDay<T>(pool: readonly T[], puzzle: number, count: number): T[] {
-  enforce(pool.length >= count, `question pool has ${pool.length}, need ${count}`);
-  const r = rng(puzzle * 2654435761);
-  const a = pool.slice();
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(r() * (i + 1));
-    [a[i], a[j]] = [a[j]!, a[i]!];
-  }
-  return a.slice(0, count);
-}

@@ -13,6 +13,7 @@ import { prefs } from '../prefs';
 import { registerSearchQueries } from '../data/bank';
 import type { Scene } from '../render/scene';
 import { Hud } from './hud';
+import { sound } from '../audio/sound';
 
 /**
  * The HUD's flow against the real Game and answer set, with a recording stand-in for the canvas scene:
@@ -758,6 +759,27 @@ describe('end card', () => {
     endless.tick(now);
     h.hud.update(now, 0);
     expect(h.$('[data-el=secs]').textContent).toBe('7s');
+  });
+
+  it("Endless sounds take Endless's layer, not the Daily layer at the same depth", () => {
+    const h = setup();
+    const endless = new Game(SET, 7, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless' });
+    h.hud.setGame(endless, '2026-11-26');
+    let now = 0;
+    endless.start(now);
+    now += READ_MS + 1;
+    endless.tick(now);
+    h.hud.update(now, 0);
+    expect(endless.phase.kind).toBe('answering');
+    const reject = vi.spyOn(sound, 'reject');
+    try {
+      h.$<HTMLInputElement>('#guess').value = 'not a real answer';
+      h.$<HTMLFormElement>('form').dispatchEvent(new Event('submit', { cancelable: true }));
+      // Depth 0 is Endless's Internet / BGP; the Daily stack would say Application.
+      expect(reject).toHaveBeenCalledWith('internet');
+    } finally {
+      reject.mockRestore();
+    }
   });
 
   it('an info notice fades out by itself; an error stays until it is closed', () => {

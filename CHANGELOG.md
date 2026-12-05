@@ -7,6 +7,18 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.8.3-alpha — 2026-12-05
+
+- **The day's prompts play in their scheduled order:** an easy opener first, then broad to deep. The game had been
+  reshuffling the seven it was given. A day in progress when this lands can't be resumed (its saved order no longer
+  matches) and starts over.
+- **Reduced motion is the player's again:** Motion choices from the debug build (same site) no longer override the
+  player's setting or the system's reduced-motion preference in the real game.
+- **A crash shows on the page:** an error during play used to freeze the game silently; now it replaces the page
+  with the error, like a failure at startup.
+- **Endless sounds use Endless's layers:** the low-time tick, rejected guess, suggestion and unwind sounds had taken
+  the Daily layer's tone at the same depth.
+
 ## 0.8.2-alpha — 2026-12-04
 
 - **Works on my machine's name shows again** on its reveal: it had been placed off the top of the screen.

@@ -1171,7 +1171,7 @@ ${REVEAL_HTML}`;
     const lowSecs = low ? Math.ceil((left * durationMs) / 1000) : -1;
     if (lowSecs > 0 && lowSecs !== this.lastLowSec) {
       this.lastLowSec = lowSecs;
-      sound.lowTimeTick(layerAt(this.scene?.displayDepth ?? 0).id);
+      sound.lowTimeTick(layerAt(this.scene?.displayDepth ?? 0, this.game?.mode).id);
     } else if (!low) {
       this.lastLowSec = -1;
     }
@@ -1312,7 +1312,7 @@ ${REVEAL_HTML}`;
         });
         replay(this.els.console!, 'reject');
         scene.rejectNudge();
-        sound.reject(layerAt(scene.displayDepth).id);
+        sound.reject(layerAt(scene.displayDepth, g.mode).id);
         if (cur) recordMiss(browserStorage(), { q: cur.question.id, prompt: cur.question.prompt, guess: res.guess, at: this.clock() });
         if (this.outsideTier) this.lookOutside(res.guess, this.outsideTier, scene, g);
         return;
@@ -1333,7 +1333,7 @@ ${REVEAL_HTML}`;
         this.input.setSelectionRange(res.entry.name.length, res.entry.name.length);
         fb.className = 'feedback hint';
         fb.textContent = text('console.suggestion', { name: res.entry.name });
-        sound.suggest(layerAt(scene.displayDepth).id);
+        sound.suggest(layerAt(scene.displayDepth, g.mode).id);
         replay(fb, 'settle-in');
         return;
       case 'accepted': {

@@ -11,6 +11,13 @@ function bitflipFor(g: Game, round: number) {
 }
 
 describe('game loop', () => {
+  it("plays the day's prompts in the schedule's order (easy opener first, broad to deep), never reshuffled", () => {
+    for (const puzzle of [1, 5, 10]) {
+      const g = new Game(set, puzzle, { timer: true, unlimited: false, autocorrect: 'confirm' });
+      expect(g.rounds.map((r) => r.question.id)).toEqual(set.questions.map((q) => q.id));
+    }
+  });
+
   it('a perfect day reaches depth 91', () => {
     const g = new Game(set, 1, { timer: true, unlimited: false, autocorrect: 'confirm' });
     let now = 0;
