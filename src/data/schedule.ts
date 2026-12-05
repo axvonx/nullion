@@ -43,8 +43,16 @@ export const DUE_SHARE = 4 / 3;
  *    day then gets at least one prompt at entry <= OPENER_MAX, at most MAX_HARD at entry >= HARD_MIN, and runs broad
  *    to deep, which also matches the descent down the stack. The ratings are a lenient Haiku pass the owner has not
  *    vetted yet (REVIEW.md).
+ *  - clusters: bank/clusters.md groups categories by topic (Linux kernel internals, cryptographic primitives…).
+ *    Two prompts from one cluster within CLUSTER_GAP days are rare, not impossible (owner, 2026-12-05): a seeded
+ *    CLUSTER_SLIP share of draws ignores the rule, and a day that cannot fill drops it before cooldowns or the
+ *    domain cap. Before it, the 13 Linux-internals prompts came within a day of each other 9 times in 70 days.
  */
-export const CURATION = { themes: true, opener: true } as const;
+export const CURATION = { themes: true, opener: true, clusters: true } as const;
+/** A cluster asked on day p is held back through day p + CLUSTER_GAP (0 would mean: only not twice on one day). */
+export const CLUSTER_GAP = 1;
+/** The share of draws that ignore the cluster rule, so a near-repeat stays possible (rare, not impossible). */
+export const CLUSTER_SLIP = 0.05;
 /** The opener rule's "everyone can enter" bound. */
 export const OPENER_MAX = 2;
 /** Entry levels from here up are specialist prompts; a day gets at most MAX_HARD of them. */
@@ -147,6 +155,21 @@ export function themesOn(themes: Themes, d: Date): { pins: string[]; boosts: str
   return { pins: pins.slice(0, PROMPTS_PER_DAY), boosts };
 }
 
+/** bank/clusters.md: `| id | cluster |`, the topic cluster of each category (kebab-case key). */
+export function parseClusters(text: string): ReadonlyMap<string, string> {
+  const out = new Map<string, string>();
+  for (const [n, line] of text.split('\n').entries()) {
+    if (!line.startsWith('| ') || line.startsWith('| id ') || line.startsWith('|---')) continue;
+    const cells = line.slice(2, -2).split(' | ').map((c) => c.trim());
+    enforce(cells.length === 2, `bank/clusters.md:${n + 1}: expected 2 cells (id, cluster), got ${cells.length}`);
+    const [id, cluster] = cells as [string, string];
+    enforce(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(cluster), `bank/clusters.md:${n + 1}: cluster must be a kebab-case key, got ${cluster}`);
+    enforce(!out.has(id), `bank/clusters.md:${n + 1}: ${id} appears twice`);
+    out.set(id, cluster);
+  }
+  return out;
+}
+
 /** bank/entry.md: `| id | entry |`, entry 1 (anyone) to 5 (deep internals only). */
 export function parseEntry(text: string): ReadonlyMap<string, number> {
   const out = new Map<string, number>();
@@ -171,13 +194,21 @@ export interface CurationOptions {
   reserved?: ReadonlySet<string>;
   /** Entry level per category id (bank/entry.md); a category without one counts as 3 (the tests allow that for drafts only). */
   entry?: ReadonlyMap<string, number>;
+  /** Topic cluster per category id (bank/clusters.md); a category without one is never held back by the rule. */
+  clusters?: ReadonlyMap<string, string>;
   /** Override CURATION (the tests switch rules off with this; the live schedule never sets it). */
   enabled?: Partial<Record<keyof typeof CURATION, boolean>>;
 }
 
 /** The live schedule's curation: bank/themes.md and bank/entry.md against the approved pool. A theme row may name a
  * category that is not approved yet (planned ahead, or retired since): it pins and boosts nothing until it is. */
-export function liveCuration(themesText: string, entryText: string, approved: ReadonlySet<string>, dateOf: (puzzle: number) => Date): CurationOptions {
+export function liveCuration(
+  themesText: string,
+  entryText: string,
+  clustersText: string,
+  approved: ReadonlySet<string>,
+  dateOf: (puzzle: number) => Date,
+): CurationOptions {
   const themes = parseThemes(themesText);
   const live = (ids: readonly string[]) => ids.filter((id) => approved.has(id));
   return {
@@ -185,6 +216,7 @@ export function liveCuration(themesText: string, entryText: string, approved: Re
     boosts: (p) => live(themesOn(themes, dateOf(p)).boosts),
     reserved: parseReserved(themesText),
     entry: parseEntry(entryText),
+    clusters: parseClusters(clustersText),
   };
 }
 
@@ -235,7 +267,8 @@ export function formatSchedule(s: Schedule, dateOf: (puzzle: number) => string):
  * Each day: the themed pins, then each first-class domain's prompts (FIRST_CLASS), an opener if none is in yet, and
  * the other domains for the rest. Within a lane, categories never asked or due (DUE_SHARE) go first, oldest first;
  * the others are drawn at random from those past their cooldown. No domain gets more than
- * MAX_PER_DOMAIN a day. A pool too small for these rules still fills its days (the last pass ignores them).
+ * MAX_PER_DOMAIN a day. Each pass runs at three levels: every rule, every rule but the cluster rule (the softest),
+ * then none. A pool too small for these rules still fills its days (the last level ignores them).
  */
 export function extendSchedule(
   current: Schedule,
@@ -251,6 +284,7 @@ export function extendSchedule(
   const entry = on.opener ? curation.entry : undefined;
   const entryOf = (id: string) => entry?.get(id) ?? 3;
   const hard = (id: string) => entry !== undefined && entryOf(id) >= HARD_MIN;
+  const clusterOf = on.clusters ? curation.clusters : undefined;
   const domainOf = new Map(pool.map((c) => [c.id, c.domain]));
   const drawn = pool.filter((c) => !reserved.has(c.id)); // the general rotation
   enforce(drawn.length >= PROMPTS_PER_DAY, `schedule: need at least ${PROMPTS_PER_DAY} approved categories in rotation, have ${drawn.length}`);
@@ -268,15 +302,22 @@ export function extendSchedule(
 
   const out = new Map<number, readonly string[]>();
   const lastAsked = new Map<string, number>();
+  const clusterLast = new Map<string, number>();
+  const asked = (id: string, p: number) => {
+    lastAsked.set(id, p);
+    const cl = clusterOf?.get(id);
+    if (cl !== undefined) clusterLast.set(cl, p);
+  };
   for (let p = 1; p <= Math.min(frozenThrough, through); p++) {
     const row = current.get(p);
     if (!row) break; // the frozen prefix is only what exists
     out.set(p, row);
-    for (const id of row) lastAsked.set(id, p);
+    for (const id of row) asked(id, p);
   }
 
   for (let p = out.size + 1; p <= through; p++) {
     const r = rng(p * 7919 + 17);
+    const rs = rng(p * 7919 + 101); // the cluster rule's slips: their own stream, so the rule off leaves the draw as it was
     // A boosted category ages MONTH_BOOST times as fast, so it is rested and due that many times as soon.
     const boosted = new Set(boosts?.(p) ?? []);
     const order = drawn
@@ -284,7 +325,7 @@ export function extendSchedule(
         const { cooldown, due } = rot.get(laneOf(c.id))!;
         const last = lastAsked.get(c.id) ?? -Infinity;
         const age = (p - last) * (boosted.has(c.id) ? MONTH_BOOST : 1);
-        return { id: c.id, lane: laneOf(c.id), last, rested: age > cooldown, due: age > due, tie: r() };
+        return { id: c.id, lane: laneOf(c.id), last, rested: age > cooldown, due: age > due, tie: r(), slip: rs() < CLUSTER_SLIP };
       })
       // Due (never asked, or past DUE_SHARE of the cycle) first, oldest first; the others in a seeded shuffle.
       .sort((a, b) => Number(b.due) - Number(a.due) || (a.due && a.last !== b.last ? a.last - b.last : a.tie - b.tie));
@@ -303,39 +344,51 @@ export function extendSchedule(
       perLane.set(laneOf(id), (perLane.get(laneOf(id)) ?? 0) + 1);
       if (hard(id)) hards++;
     };
-    const fits = (c: (typeof order)[number], strict: boolean) =>
+    /** The cluster rule: this category's cluster is already in the day, or was asked within CLUSTER_GAP days. */
+    const crowded = (id: string) => {
+      const cl = clusterOf?.get(id);
+      if (cl === undefined) return false;
+      const last = clusterLast.get(cl);
+      return day.some((d) => clusterOf!.get(d) === cl) || (last !== undefined && p - last <= CLUSTER_GAP);
+    };
+    /** Rule levels: 2 every rule, 1 every rule but the cluster rule, 0 none. */
+    const fits = (c: (typeof order)[number], level: 0 | 1 | 2) =>
       !day.includes(c.id) &&
-      (!strict || (c.rested && !soon.has(c.id) && (perDomain.get(domainOf.get(c.id)!) ?? 0) < MAX_PER_DOMAIN && !(hard(c.id) && hards >= MAX_HARD)));
+      (level === 0 ||
+        (c.rested && !soon.has(c.id) && (perDomain.get(domainOf.get(c.id)!) ?? 0) < MAX_PER_DOMAIN && !(hard(c.id) && hards >= MAX_HARD) &&
+          (level === 1 || c.slip || !crowded(c.id))));
     /** Fill `lane` (or any lane) up to `until` prompts in the day, counting that lane's own picks against `cap`. */
-    const take = (lane: string | undefined, strict: boolean, until: number, cap = Infinity) => {
+    const take = (lane: string | undefined, level: 0 | 1 | 2, until: number, cap = Infinity) => {
       for (const c of order) {
         if (day.length >= until || (lane !== undefined && (perLane.get(lane) ?? 0) >= cap)) return;
-        if ((lane === undefined || c.lane === lane) && fits(c, strict)) add(c.id);
+        if ((lane === undefined || c.lane === lane) && fits(c, level)) add(c.id);
       }
     };
+    const levels = [2, 1] as const;
 
     for (const id of todays) {
       enforce(domainOf.has(id), `schedule: puzzle ${p} is themed with ${id}, which is not in the approved pool`);
       if (!day.includes(id)) add(id);
     }
     for (const lane of firstClass) {
-      take(lane, true, PROMPTS_PER_DAY, quota.get(lane)!);
-      take(lane, false, PROMPTS_PER_DAY, quota.get(lane)!); // a small lane cannot always honour its cooldown
+      for (const level of levels) take(lane, level, PROMPTS_PER_DAY, quota.get(lane)!);
+      take(lane, 0, PROMPTS_PER_DAY, quota.get(lane)!); // a small lane cannot always honour its cooldown
     }
     if (entry && !day.some((id) => entryOf(id) <= OPENER_MAX) && day.length < PROMPTS_PER_DAY) {
       const easy = order.filter((c) => entryOf(c.id) <= OPENER_MAX);
-      const opener = easy.find((c) => c.lane === REST && fits(c, true)) ?? easy.find((c) => fits(c, true)) ?? easy.find((c) => fits(c, false));
+      const opener =
+        easy.find((c) => c.lane === REST && fits(c, 2)) ?? easy.find((c) => fits(c, 2)) ?? easy.find((c) => fits(c, 1)) ?? easy.find((c) => fits(c, 0));
       enforce(opener, `schedule: no category at entry <= ${OPENER_MAX} for puzzle ${p}'s opener`);
       add(opener.id);
     }
-    take(REST, true, PROMPTS_PER_DAY);
-    take(undefined, true, PROMPTS_PER_DAY); // rest ran short (a tiny pool): any lane, rules kept
-    take(undefined, false, PROMPTS_PER_DAY); // a small pool can't honour the rules every day; fill the rest anyway
+    for (const level of levels) take(REST, level, PROMPTS_PER_DAY);
+    for (const level of levels) take(undefined, level, PROMPTS_PER_DAY); // rest ran short (a tiny pool): any lane, rules kept
+    take(undefined, 0, PROMPTS_PER_DAY); // a small pool can't honour the rules every day; fill the rest anyway
     enforce(day.length >= PROMPTS_PER_DAY, `schedule: could not fill puzzle ${p}`);
     const picked = day.slice(0, PROMPTS_PER_DAY); // more pins than prompts never happens: parseThemes caps a row, themesOn the day
     if (entry) picked.sort((a, b) => entryOf(a) - entryOf(b)); // broad to deep (stable: ties keep pick order)
     out.set(p, picked);
-    for (const id of picked) lastAsked.set(id, p);
+    for (const id of picked) asked(id, p);
   }
   return out;
 }

@@ -3,8 +3,8 @@ import { describe, expect, it } from 'vitest';
 import { formatLocalDate, puzzleNumber, EPOCH } from '../core/day';
 import { parseIndex } from './bank-format';
 import {
-  CURATION, FIRST_CLASS, HARD_MIN, MAX_HARD, MAX_PER_DOMAIN, MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, extendSchedule, formatSchedule,
-  liveCuration, parseEntry, parseReserved, parseSchedule, parseThemes, rotation, themesOn, eventsOn,
+  CLUSTER_GAP, CURATION, FIRST_CLASS, HARD_MIN, MAX_HARD, MAX_PER_DOMAIN, MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, extendSchedule,
+  formatSchedule, liveCuration, parseClusters, parseEntry, parseReserved, parseSchedule, parseThemes, rotation, themesOn, eventsOn,
 } from './schedule';
 
 const indexPath = new URL('../../bank/index.md', import.meta.url);
@@ -13,6 +13,7 @@ const bankDir = new URL('../../bank/', import.meta.url);
 const dayOf = (p: number) => new Date(EPOCH.y, EPOCH.m - 1, EPOCH.d + p - 1);
 const dateOf = (p: number) => formatLocalDate(dayOf(p));
 const themesText = () => readFileSync(new URL('themes.md', bankDir), 'utf8');
+const clustersText = () => readFileSync(new URL('clusters.md', bankDir), 'utf8');
 const [FIRST] = Object.keys(FIRST_CLASS) as [string];
 
 /** A pool shaped like the real one (2026-12-03): 180 categories over four domains and 22 in the first-class one. */
@@ -28,7 +29,7 @@ describe('daily schedule', () => {
     if (process.env.UPDATE_SCHEDULE === '1') {
       // Regenerate: today and earlier stay frozen, the future is rescheduled from the current approved pool.
       const current = parseSchedule(readFileSync(schedulePath, 'utf8'));
-      const curation = liveCuration(themesText(), readFileSync(new URL('entry.md', bankDir), 'utf8'), new Set(approved.map((r) => r.id)), dayOf);
+      const curation = liveCuration(themesText(), readFileSync(new URL('entry.md', bankDir), 'utf8'), clustersText(), new Set(approved.map((r) => r.id)), dayOf);
       const next = extendSchedule(current, approved, today, today + SCHEDULE_DAYS_AHEAD, curation);
       writeFileSync(schedulePath, formatSchedule(next, dateOf));
     }
@@ -111,9 +112,54 @@ describe('daily schedule', () => {
     expect(() => parseSchedule('| 1 | d | a, a, c, d, e, f, g |\n')).toThrow(/repeats/);
   });
 
-  describe('curation (themes, opener)', () => {
+  describe('curation (themes, opener, clusters)', () => {
     it('is live', () => {
-      expect(CURATION).toEqual({ themes: true, opener: true });
+      expect(CURATION).toEqual({ themes: true, opener: true, clusters: true });
+    });
+
+    it('bank/clusters.md parses, names only categories that exist, and covers every approved one', () => {
+      const index = parseIndex(readFileSync(indexPath, 'utf8'));
+      const ids = new Set(index.map((r) => r.id));
+      const clusters = parseClusters(clustersText());
+      for (const id of clusters.keys()) expect(ids.has(id), `bank/clusters.md names ${id}, which has no bank file`).toBe(true);
+      const missing = index.filter((r) => r.status === 'approved' && !clusters.has(r.id)).map((r) => r.id);
+      expect(missing, 'approved without a topic cluster: add a line to bank/clusters.md (the nearest neighbour\'s cluster)').toEqual([]);
+      expect(() => parseClusters('| a | Linux Stuff |\n')).toThrow(/kebab-case/);
+      expect(() => parseClusters('| a | x |\n| a | y |\n')).toThrow(/twice/);
+    });
+
+    it('on the real pool, near-repeats of a topic cluster are rare but not impossible, and rests still hold', () => {
+      const approved = parseIndex(readFileSync(indexPath, 'utf8')).filter((r) => r.status === 'approved');
+      const entry = parseEntry(readFileSync(new URL('entry.md', bankDir), 'utf8'));
+      const clusters = parseClusters(clustersText());
+      const days = 400;
+      const near = (s: Map<number, readonly string[]>) => {
+        let n = 0;
+        for (let p = 1; p <= days; p++)
+          for (let q = p; q <= Math.min(days, p + CLUSTER_GAP); q++) {
+            const a = s.get(p)!.map((id) => clusters.get(id));
+            const b = s.get(q)!.map((id) => clusters.get(id));
+            for (const [i, x] of a.entries()) for (const [j, y] of b.entries()) if (x === y && (q > p || i < j)) n++;
+          }
+        return n;
+      };
+      const off = extendSchedule(new Map(), approved, 0, days, { entry, clusters, enabled: { clusters: false } });
+      const on = extendSchedule(new Map(), approved, 0, days, { entry, clusters });
+      const [before, after] = [near(off), near(on)];
+      console.log(`cluster near-repeats within ${CLUSTER_GAP} day(s) over ${days} days: ${before} without the rule, ${after} with it`);
+      expect(after, 'the cluster rule barely changed anything').toBeLessThanOrEqual(before / 4);
+      expect(after, 'near-repeats should stay possible (owner: rare, not impossible)').toBeGreaterThan(0);
+      // The rule is the softest: it never costs a category its rest.
+      const lastSeen = new Map<string, number>();
+      for (let p = 1; p <= days; p++)
+        for (const id of on.get(p)!) {
+          const prev = lastSeen.get(id);
+          const lane = approved.find((r) => r.id === id)!.domain === FIRST
+            ? rotation(approved.filter((r) => r.domain === FIRST).length, FIRST_CLASS[FIRST]!)
+            : rotation(approved.filter((r) => r.domain !== FIRST).length, 7 - FIRST_CLASS[FIRST]!);
+          if (prev !== undefined) expect(p - prev, `${id} came back on day ${p} before its rest was over`).toBeGreaterThan(lane.cooldown);
+          lastSeen.set(id, p);
+        }
     });
 
     it('bank/themes.md and bank/entry.md parse, and name only categories that exist', () => {

@@ -7,6 +7,10 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Dailies spread topics out:** two prompts from one topic (Linux kernel internals, cryptographic primitives…) on
+  the same day or back to back are now rare (about one day in nine, was about two a day); `bank/clusters.md` holds
+  the topics.
+
 ## 0.9.0-alpha — 2026-12-05
 
 - **Hiding the tab while the game first loads** no longer fails (it now shows the crash page since 0.8.3).
