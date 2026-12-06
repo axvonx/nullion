@@ -76,6 +76,15 @@ class Entry:
         return f"- {body}" + (" (auto)" if self.auto else "")
 
 
+def game_key(s: str) -> str:
+    """Exactly the game's normalize() (src/core/match.ts; src/core/normalize-scripts.test.ts keeps them equal): the
+    game's CategoryIndex throws on an empty key or a key two entries share, so check() refuses both at write."""
+    import unicodedata
+    s = "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.category(c).startswith("M"))
+    s = s.lower().replace("+", "plus").replace("#", "sharp").replace("*", "star")
+    return "".join(c for c in s if unicodedata.category(c)[0] in "LN")
+
+
 def norm(n: str) -> str:
     """The loader's duplicate rule: names compare case-insensitively."""
     return n.strip().lower()
@@ -342,6 +351,10 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
     if re.search(r"·\s*status:\s*approved\b", "\n".join(a.head)) and len(a.sections.get("Bit Flip", [])) != 1:
         raise BankEditError(f"{path.name}: an approved category needs exactly one Bit Flip answer")
     seen: dict[str, str] = {}
+    game: dict[str, tuple[str, str]] = {}  # played lines only: the Inbox is never loaded by the game
+    for s, e in a.tiered():
+        for n in e.names:
+            game.setdefault(game_key(n), (e.name, f"{n} ({s})"))
     for s, lst in a.sections.items():
         for e in lst:
             for n in e.names:
@@ -351,6 +364,15 @@ def check(before: str, after: str, path: pathlib.Path, owner: bool = False, appr
                 if norm(n) in seen:
                     raise BankEditError(f"{path.name}: {n!r} ({s}) already appears as {seen[norm(n)]!r}: duplicate key")
                 seen[norm(n)] = f"{e.name} ({s})"
+                k = game_key(n)
+                if s not in TIERS:
+                    continue
+                if not k:
+                    raise BankEditError(f"{path.name}: {n!r} ({s}) has no letters or digits: the game's matcher keys it "
+                                        f"as empty and throws at load")
+                if game[k][0] != e.name:  # aliases of one entry may share a key; two entries may not
+                    raise BankEditError(f"{path.name}: {n!r} ({s}) and {game[k][1]!r} are the same answer to the game's "
+                                        f"matcher (key {k!r}): it throws at load")
 
 
 def bank_file(cid: str) -> pathlib.Path:

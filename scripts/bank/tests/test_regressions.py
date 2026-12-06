@@ -604,6 +604,17 @@ class BankEdit(unittest.TestCase):
         with self.assertRaisesRegex(BE.BankEditError, "alias separator"):
             BE.check(t, bad, pathlib.Path("thing.md"))
 
+    def test_refuses_what_the_game_cannot_key(self):
+        """2026-12-05: vim-command's "$" keys as empty and ":x"/"x" share a key in the game's matcher, which throws at
+        load; bankedit only compared lowercased names, so the drafts passed. check() now uses the game's key."""
+        t = BANK.format(cid="thing")
+        add = lambda line: t.replace("## Heisenbug\n", f"## Heisenbug\n{line}\n", 1)
+        with self.assertRaisesRegex(BE.BankEditError, "no letters or digits"):
+            BE.check(t, add("- $ (auto)"), pathlib.Path("thing.md"))
+        with self.assertRaisesRegex(BE.BankEditError, "same answer to the game"):
+            BE.check(t, add("- :x (auto)\n- x (auto)"), pathlib.Path("thing.md"))
+        BE.check(t, add("- :x | x (auto)"), pathlib.Path("thing.md"))  # one entry's aliases may share a key
+
     def test_refuses_confirmed_and_owner_lines(self):
         b = self.bank()
         for op in (lambda: b.to_inbox("Alpha"), lambda: b.remove("Alpha"), lambda: b.rename("Alpha", "A"),

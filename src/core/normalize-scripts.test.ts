@@ -6,6 +6,7 @@ import { normalize } from './match';
 const SCRIPTS = [
   ['scripts/wikidata-merge.py', 'key'],
   ['scripts/bank-dupes.py', 'norm'],
+  ['scripts/bank/bankedit.py', 'game_key'],
 ] as const;
 const CASES = ['C++', 'C#', 'F#', 'A*', 'MIP*', 'SQL*Plus', 'Pro*C', 'Café Noir', 'ext4', 'Mutex-Lock'];
 
