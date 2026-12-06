@@ -21,9 +21,11 @@ Stages (see STAGES below for the code):
   plan       draft scripts/bank/plans/<id>.json with Gemini when missing (an LLM-drafted plan is flagged for review);
              needs the scope spec, and every sub-kind must be covered by a source
   harvest    scripts/harvest.py
-  filter     two independent passes per batch with scripts/bank/prompts/filter.md: A = Gemini, B = Claude Haiku
+  filter     two independent passes per batch with scripts/bank/prompts/filter.md: A = Gemini, B = Claude Haiku;
+             each accounts for every batch line (kept, or dropped with a reason: batch-NN.<a|b>-dropped.json)
   compare    scripts/compare-passes.py
-  escalate   disputes via escalate.md (Gemini); "confidence": "low" goes to the Inbox
+  escalate   disputes via escalate.md (Gemini); "confidence": "low" goes to the Inbox; drops with reasons in
+             resolved-dropped.json
   merge      merge-mined.py, samename.py (Jev + a Haiku vet: new look-alikes vs each other and the tiers), score-candidates.py, npm run bank:index
   aliases    alias-pass.py --bare-only --with-search: other names players type, for entries the filter gave none, and
              every answer's web-search query in the same calls (bank/search/<id>.json)
@@ -722,6 +724,7 @@ Write ONLY the plan JSON to the file {out.relative_to(REPO)}. Reply with only "d
 
 # ---------------------------------------------------------------- stage: harvest
 
+# The drop files (batch-NN.<a|b>-dropped.json, resolved-[NN-]dropped.json) fall under "*.a-*.json" etc. and "resolved-*.json".
 DERIVED = ("*.in.txt", "*.a-*.json", "*.b-*.json", "agreed-*.json", "disputed*.json", "resolved-*.json", "picks.json", "pins.json", "final.json",
            "sample*.json")
 
@@ -758,13 +761,14 @@ This category has no tiered answers yet, so also propose:
 LEADING_COUNT = re.compile(r"^\s*\d+\s+")
 
 
-def filter_input(run: Run, batch: pathlib.Path) -> tuple[pathlib.Path, list[tuple[str, str]], int]:
+def filter_input(run: Run, batch: pathlib.Path) -> tuple[pathlib.Path, list[tuple[str, str]], list[str]]:
     """Write batch-NN.in.txt: the batch minus lines whose whole text (or the phrase after a file count) is already a
-    tier key, so the filter never needs the bank. Returns the file, its (source heading, line) pairs, and how many
-    lines were pruned."""
+    tier key, so the filter never needs the bank. Every remaining line is numbered from 1 ("541: Marching cubes"), the
+    numbers the reply must account for. Returns the file, its (source heading, line) pairs in number order, and the
+    pruned lines."""
     misses = load_module("misses", HERE / "misses.py")  # norm = the game's normalize
     tier_keys = {misses.norm(n) for e in sum(parse_bank(run.bank)["tiers"].values(), []) for n in [e["name"], *e["aliases"]]}
-    out, lines, pruned, head = [], [], 0, "?"
+    out, lines, pruned, head = [], [], [], "?"
     for line in batch.read_text().splitlines():
         if line.startswith("## "):
             out.append(line)
@@ -774,10 +778,10 @@ def filter_input(run: Run, batch: pathlib.Path) -> tuple[pathlib.Path, list[tupl
         if not s:
             continue
         if misses.norm(s) in tier_keys or misses.norm(LEADING_COUNT.sub("", s)) in tier_keys:
-            pruned += 1
+            pruned.append(s)
             continue
         lines.append((head, s))
-        out.append(s)
+        out.append(f"{len(lines)}: {s}")
     f = batch.with_name(f"{batch.stem}.in.txt")
     f.write_text("\n".join(out) + "\n")
     return f, lines, pruned
@@ -816,36 +820,117 @@ def source_of(lines: list[tuple[str, str]], names: list[str]) -> str | None:
     return None
 
 
-def resolve_sources(d, cid: str, lines: list[tuple[str, str]]) -> dict:
-    """Check the filter's reply and turn each entry's "src" flag into "evidence" (the shape compare, escalate and
-    precision read): the batch line a script finds for it, "memory (no source)", or, when the model says it came
-    from the batch but no line names it, a marked unverified claim."""
+PRUNED_REASON = "already in the bank (script)"
+
+
+def line_numbers(refs, n: int, where: str) -> list[int]:
+    """A reply's line references (ints and "9-40" ranges) as line numbers, each within 1..n."""
+    if not isinstance(refs, list):
+        raise ValueError(f"{where}: expected a list of line numbers and \"a-b\" ranges, got {refs!r}")
+    out: list[int] = []
+    for r in refs:
+        m = re.fullmatch(r"\s*(\d+)\s*-\s*(\d+)\s*", r) if isinstance(r, str) else None
+        if isinstance(r, int) and not isinstance(r, bool):
+            lo = hi = r
+        elif m and int(m[1]) <= int(m[2]):
+            lo, hi = int(m[1]), int(m[2])
+        else:
+            raise ValueError(f"{where}: {r!r} is not a line number or an \"a-b\" range")
+        if lo < 1 or hi > n:
+            raise ValueError(f"{where}: {r!r} is outside lines 1..{n}")
+        out += range(lo, hi + 1)
+    return out
+
+
+def spans(ns) -> str:
+    """Line numbers as short ranges, for error messages ("3-5, 9")."""
+    ns, out = sorted(set(ns)), []
+    for x in ns:
+        if out and out[-1][1] == x - 1:
+            out[-1][1] = x
+        else:
+            out.append([x, x])
+    return ", ".join(f"{a}-{b}" if a != b else str(a) for a, b in out)
+
+
+def check_coverage(kept_refs: dict[str, list[int]], drop: dict[str, list[int]], n: int, unit: str = "line") -> None:
+    """Conservation (inbox-triage.py's contract): every input 1..n is kept or dropped, none is both, none is dropped
+    twice, none is missing. A line naming two kept entries may be cited by both (filter only; escalate passes no such
+    case: one dispute is one name). Raises ValueError naming the offending numbers."""
+    kept = {x for refs in kept_refs.values() for x in refs}
+    seen: dict[int, str] = {}
+    twice = []
+    for why, ns in drop.items():
+        for x in ns:
+            if x in seen:
+                twice.append(x)
+            seen[x] = why
+    both = kept & set(seen)
+    missing = set(range(1, n + 1)) - kept - set(seen)
+    errs = []
+    if missing:
+        errs.append(f"{len(missing)} {unit}s neither kept nor dropped: {spans(missing)}")
+    if twice:
+        errs.append(f"{unit}s dropped twice: {spans(twice)}")
+    if both:
+        errs.append(f"{unit}s both kept and dropped: {spans(both)}")
+    if errs:
+        raise ValueError(f"every {unit} 1..{n} must be accounted for exactly once; " + "; ".join(errs))
+
+
+def resolve_sources(d, cid: str, lines: list[tuple[str, str]]) -> tuple[dict, dict[str, list[int]]]:
+    """Check the filter's reply and turn each entry's "lines" (the batch lines it came from; [] = kept from memory)
+    into "evidence" (the shape compare, escalate and precision read): the batch line a script finds for it, "memory
+    (no source)", or, when no line names it, the line the model cited, marked unverified. The reply must account for
+    every numbered line (check_coverage). Returns the candidates (without "drop") and the drops, reason -> numbers."""
     check_candidates(d, cid)
+    n = len(lines)
+    if not isinstance(d.get("drop"), dict) or not all(isinstance(k, str) and k.strip() for k in d["drop"]):
+        raise ValueError('needs "drop": {"<short reason>": [line numbers or "a-b" ranges], ...} ({} when every line is kept)')
+    drop = {why.strip(): line_numbers(ns, n, f"drop {why!r}") for why, ns in d.pop("drop").items()}
+    refs = {}
     for c in d[cid]:
-        src = c.pop("src", None)
-        if not isinstance(src, bool):
-            raise ValueError(f"{c['name']!r}: needs \"src\": true (from a batch line) or false (kept from memory)")
-        c["evidence"] = ("memory (no source)" if not src else
-                         source_of(lines, [c["name"], *c["aliases"]]) or "unverified: the filter says batch, no line names it")
+        if "src" in c:
+            raise ValueError(f'{c["name"]!r}: "src" is gone; give "lines": [the batch line numbers it comes from], [] if from memory')
+        refs[c["name"]] = line_numbers(c.pop("lines", None), n, f'{c["name"]!r} "lines"')
+    check_coverage(refs, drop, n)
+    for c in d[cid]:
+        cited = refs[c["name"]]
+        c["evidence"] = ("memory (no source)" if not cited else source_of(lines, [c["name"], *c["aliases"]])
+                         or "unverified: no line names it; the filter cites {} ({})".format(*reversed(lines[cited[0] - 1])))
+    return d, drop
+
+
+def check_dropped_file(d) -> dict:
+    if not (isinstance(d, dict) and all(isinstance(k, str) and isinstance(v, list) and all(isinstance(x, str) for x in v)
+                                        for k, v in d.items())):
+        raise ValueError("a dropped file is {reason: [batch lines]}")
     return d
 
 
 def filter_task(run: Run, batch: pathlib.Path, side: str) -> str:
     cand = run.mined / f"{batch.stem}.{side}-candidates.json"
     ali = run.mined / f"{batch.stem}.{side}-aliases.json"  # always {} now: existing answers are merge-mined's and samename's job
-    both_ok = lambda: valid_file(cand, lambda d: check_candidates(d, run.cid)) and valid_file(ali, check_aliases)  # noqa: E731
-    if both_ok():
+    drops = run.mined / f"{batch.stem}.{side}-dropped.json"  # every other batch line, by reason (2026-12-06)
+    reusable = lambda: (valid_file(cand, lambda d: check_candidates(d, run.cid)) and valid_file(ali, check_aliases)  # noqa: E731
+                        and valid_file(drops, check_dropped_file))
+    if reusable():
         return f"{batch.stem}.{side}: reused"
     batch_in, lines, pruned = filter_input(run, batch)
     log = run.log("filter")
     validate = lambda obj: resolve_sources(obj, run.cid, lines)  # noqa: E731
     if side == "a":  # Gemini writes the file itself
-        obj = llm.call("gemini", filter_prompt(run, batch_in, "a", "gemini"), validate, out_path=cand, log=log)
+        obj, drop = llm.call("gemini", filter_prompt(run, batch_in, "a", "gemini"), validate, out_path=cand, log=log)
     else:  # Haiku prints the object
-        obj = llm.call("haiku", filter_prompt(run, batch_in, "b", "haiku"), validate, log=log)
+        obj, drop = llm.call("haiku", filter_prompt(run, batch_in, "b", "haiku"), validate, log=log)
+    by_reason = {why: [lines[x - 1][1] for x in ns] for why, ns in drop.items()}
+    if pruned:
+        by_reason.setdefault(PRUNED_REASON, []).extend(pruned)
     write_json(cand, obj)
     write_json(ali, {})
-    return f"{batch.stem}.{side}: {len(obj[run.cid])} kept" + (f" ({pruned} batch lines already in the bank)" if pruned else "")
+    write_json(drops, by_reason)  # last: reuse needs it, so a pass that died mid-write is redone
+    return (f"{batch.stem}.{side}: {len(obj[run.cid])} kept, {sum(map(len, drop.values()))} dropped"
+            + (f" ({len(pruned)} batch lines already in the bank)" if pruned else ""))
 
 
 def stage_filter(run: Run) -> None:
@@ -895,57 +980,96 @@ def stage_compare(run: Run) -> None:
 ESCALATE_CHUNK = 40  # disputes per call: typeface's 145 in one reply (~21k tokens of JSON) broke twice in a row
 
 
+def check_resolution(d, cid: str, chunk: list[dict]) -> list[dict]:
+    """An escalate chunk's reply must account for every dispute 1..len(chunk) exactly once: each kept entry names the
+    disputes it resolves ("n": [numbers]), and "dropped" lists the rest with a reason. Returns the drops."""
+    check_candidates(d, cid)
+    k = len(chunk)
+    dropped = d.get("dropped")
+    if not isinstance(dropped, list) or not all(isinstance(x, dict) and isinstance(x.get("n"), int) and isinstance(x.get("why"), str)
+                                                and x["why"].strip() for x in dropped):
+        raise ValueError('needs "dropped": [{"n": <dispute number>, "why": "<reason>"}, ...] ([] when every dispute is kept)')
+    refs = {}
+    for c in d[cid]:
+        refs[c["name"]] = line_numbers(c.get("n"), k, f'{c["name"]!r} "n"')
+        if not refs[c["name"]]:
+            raise ValueError(f'{c["name"]!r}: "n" must list the dispute numbers it resolves')
+    cited = [x for ns in refs.values() for x in ns]
+    if len(cited) != len(set(cited)):
+        raise ValueError(f"disputes resolved by two kept entries: {spans(x for x in cited if cited.count(x) > 1)}")
+    drop: dict[str, list[int]] = {}
+    for x in dropped:
+        line_numbers([x["n"]], k, "dropped")
+        drop.setdefault(f"#{len(drop)}", []).append(x["n"])  # one key per drop, so a dispute dropped twice shows as twice
+    check_coverage(refs, drop, k, unit="dispute")
+    return dropped
+
+
 def stage_escalate(run: Run) -> None:
     """Resolve the passes' disputes in chunks of ESCALATE_CHUNK (disputed-NN.json -> resolved-NN-*.json, reused when
-    valid), then join them into resolved-candidates.json and resolved-aliases.json. A chunk's reply stays small, and a
-    retry repeats one chunk, not every dispute."""
+    valid), then join them into resolved-candidates.json, resolved-aliases.json and resolved-dropped.json (each dropped
+    dispute with its reason). A chunk's reply stays small, and a retry repeats one chunk, not every dispute."""
     disputed = json.loads((run.mined / "disputed.json").read_text())
-    rc, ra = run.mined / "resolved-candidates.json", run.mined / "resolved-aliases.json"
+    rc, ra, rd = run.mined / "resolved-candidates.json", run.mined / "resolved-aliases.json", run.mined / "resolved-dropped.json"
     if not disputed:
         write_json(rc, {run.cid: []})
         write_json(ra, {})
+        write_json(rd, [])
         run.state["escalate"] = "no disputes"
         return
     b = parse_bank(run.bank)
-    rc.unlink(missing_ok=True)
-    ra.unlink(missing_ok=True)
+    for f in (rc, ra, rd):
+        f.unlink(missing_ok=True)
     text = (PROMPTS / "escalate.md").read_text()
     template = text.split("\n---\n")[-1] if "\n---\n" in text else text
     base = f"scripts/bank/mined/{run.cid}"
     kept_all: list[dict] = []
     aliases_all: dict[str, list[str]] = {}
+    dropped_all: list[dict] = []
     for k in range(0, len(disputed), ESCALATE_CHUNK):
         n = k // ESCALATE_CHUNK
-        chunk = disputed[k:k + ESCALATE_CHUNK]
+        chunk = [{"n": j + 1, **x} for j, x in enumerate(disputed[k:k + ESCALATE_CHUNK])]
         dp = run.mined / f"disputed-{n:02d}.json"
         crc, cra = run.mined / f"resolved-{n:02d}-candidates.json", run.mined / f"resolved-{n:02d}-aliases.json"
+        crd = run.mined / f"resolved-{n:02d}-dropped.json"
         write_json(dp, chunk)
-        if not (valid_file(crc, lambda d: check_candidates(d, run.cid)) and valid_file(cra, check_aliases)):
-            crc.unlink(missing_ok=True)
-            cra.unlink(missing_ok=True)
+
+        def resolved(d, chunk=chunk, crd=crd):
+            return check_resolution({**d, "dropped": json.loads(crd.read_text())}, run.cid, chunk)
+        if not (valid_file(crc, resolved) and valid_file(cra, check_aliases)):
+            for f in (crc, cra, crd):
+                f.unlink(missing_ok=True)
             prompt = (template.replace("{PROMPT}", b["prompt"]).replace("{ID}", run.cid)
                       .replace(f"{base}/disputed.json", str(dp.relative_to(REPO)))
                       .replace(f"{base}/resolved-candidates.json", str(crc.relative_to(REPO)))
                       .replace(f"{base}/resolved-aliases.json", str(cra.relative_to(REPO)))) + scope_block(run.cid)
             prompt += (f"\n\nWrite the two files to exactly these paths: {crc.relative_to(REPO)} and {cra.relative_to(REPO)}. "
-                       f"There are {len(chunk)} disputes: decide every one (keep, keep with confidence low, or drop). "
-                       f"Keep \"why\" at most 6 words.")
+                       f"There are {len(chunk)} disputes, numbered 1..{len(chunk)}: decide every one (keep, keep with confidence "
+                       f"low, or drop), each exactly once. Keep \"why\" at most 6 words.")
 
-            def validate(obj, cra=cra):
-                check_candidates(obj, run.cid)
+            def validate(obj, cra=cra, chunk=chunk):
+                dropped = check_resolution(obj, run.cid, chunk)
                 if not cra.exists():
                     raise ValueError(f"{cra.relative_to(REPO)} was not written (write {{}} if there are no aliases)")
                 check_aliases(json.loads(cra.read_text()))
+                return obj, dropped
 
-            llm.call("gemini", prompt, validate, out_path=crc, log=run.log("escalate"), also_out=[cra])
-        kept_all += json.loads(crc.read_text())[run.cid]
+            obj, dropped = llm.call("gemini", prompt, validate, out_path=crc, log=run.log("escalate"), also_out=[cra])
+            write_json(crc, {key: v for key, v in obj.items() if key != "dropped"})
+            write_json(crd, dropped)  # last: reuse needs it
+        by_n = {x["n"]: x for x in chunk}
+        kept_all += [{key: v for key, v in c.items() if key != "n"} for c in json.loads(crc.read_text())[run.cid]]
+        dropped_all += [{"name": by_n[x["n"]]["name"], "why": x["why"], "batch": by_n[x["n"]]["batch"],
+                         "a": (by_n[x["n"]]["a"] or {}).get("judge"), "b": (by_n[x["n"]]["b"] or {}).get("judge")}
+                        for x in json.loads(crd.read_text())]
         for name, als in json.loads(cra.read_text()).items():
             aliases_all.setdefault(name, []).extend(a for a in als if a not in aliases_all.get(name, []))
     write_json(rc, {run.cid: kept_all})
     write_json(ra, aliases_all)
+    write_json(rd, dropped_all)
     low = sum(1 for c in kept_all if c.get("confidence") == "low")
     run.state["escalate"] = (f"{len(disputed)} disputes in {-(-len(disputed) // ESCALATE_CHUNK)} calls -> {len(kept_all)} kept "
-                             f"({low} low-confidence -> Inbox), {len(disputed) - len(kept_all)} dropped")
+                             f"({low} low-confidence -> Inbox), {len(dropped_all)} dropped (resolved-dropped.json)")
 
 
 # ---------------------------------------------------------------- stage: merge (+ score + index)
