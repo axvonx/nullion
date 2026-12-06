@@ -8,5 +8,9 @@ Patiently counts down in the dark — if software forgets to pet it, it barks an
 
 ## Sightings
 - kernel · kr-watchdog · Wall-mounted brass hourglass counting down to the kernel watchdog trip.
+- kernel-entry · ke-kr-watchdog
+- kernel-mm · km-kr-watchdog
+- kernel-block · kb-kr-watchdog
+- kernel-sched · ks-kr-watchdog
 - kernel-arch · ka-kr-watchdog
 - drivers · dr-watchdog · Spring-wound driver watchdog timer with its hammer cocked over the bell.

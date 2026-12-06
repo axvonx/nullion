@@ -1,4 +1,5 @@
 import { playSingularityBloom, playSingularityScore, renderScoreBed, type ScoreBed, type ScoreCues } from './singularity-score';
+import { enforce } from '../core/enforce';
 import { ALL_LAYER_IDS, type LayerId } from '../core/layers';
 import { hzOf, type NoteName } from './tonal';
 import { LAYER_ART } from '../layers';
@@ -162,6 +163,8 @@ export interface SoundProfile {
   critterCall?: SoundRecipe;
   /** Event-driven micro-foley; none: this layer has none. */
   artifact?: SoundRecipe;
+  /** The sound of one of the setpiece's visible events (`setpiece.event`); none: the setpiece is silent. */
+  setpiece?: SoundRecipe;
   /** The boundary-crossing sound; none: the engine's default layered blip. */
   cross?: (k: SoundKit, t: number) => void;
 }
@@ -344,12 +347,26 @@ export class SoundEngine {
 
   /** Event-driven micro-foley triggered by visible on-screen activity (rate-limited so it stays sparse & musical). */
   playAmbientEvent(layer: LayerId) {
-    if (!this.ambienceEnabled || !this.enabled || this.ambienceFrozen || isSilent(layer)) return;
-    if (!this.ctx || !('state' in this.ctx) || (this.ctx as AudioContext).state !== 'running') return;
+    const ctx = this.worldEventSlot(layer);
+    if (ctx) this.playAmbienceArtifact(ctx, layer);
+  }
+
+  /** The layer's setpiece event sound (`sound.setpiece`), under the same rate limit as the other world sounds. */
+  playSetpieceEvent(layer: LayerId) {
+    const recipe = LAYER_ART[layer].sound.setpiece;
+    enforce(recipe, `sound: layer ${layer} has a setpiece event but no sound.setpiece`);
+    const ctx = this.worldEventSlot(layer);
+    if (ctx) recipe(this.kit(ctx), ctx.currentTime, (Math.random() - 0.5) * 0.8);
+  }
+
+  /** The audio context when a world sound may play now (one every 1.8 s at most), else null. */
+  private worldEventSlot(layer: LayerId): BaseAudioContext | null {
+    if (!this.ambienceEnabled || !this.enabled || this.ambienceFrozen || isSilent(layer)) return null;
+    if (!this.ctx || !('state' in this.ctx) || (this.ctx as AudioContext).state !== 'running') return null;
     const nowMs = performance.now();
-    if (nowMs - this.lastEventAt < 1800) return;
+    if (nowMs - this.lastEventAt < 1800) return null;
     this.lastEventAt = nowMs;
-    this.playAmbienceArtifact(this.ctx, layer);
+    return this.ctx;
   }
 
   /** Subtle exit micro-sound when a critter reaches the end of its lifespan (e.g. "GC'd!", "paged out!"). */

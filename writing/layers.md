@@ -173,6 +173,74 @@ status: draft
 - EACCES
 - trapped
 
+## layers.kernel-vfs.blurb
+where: the line under the layer's name in the right-hand stack tooltip, and shown as the player enters the layer
+when: the player reaches the layer, or hovers or clicks its badge
+max: 100
+status: draft
+
+Paths walked to inodes, mounts and the one interface every filesystem speaks
+
+## layers.kernel-vfs.exit
+where: a tiny tag over a critter of this layer as it despawns
+when: a critter of this layer leaves the screen; one variant is picked at random
+max: 14
+status: draft
+
+- ENOENT
+- unlinked
+
+## layers.kernel-mm.blurb
+where: the line under the layer's name in the right-hand stack tooltip, and shown as the player enters the layer
+when: the player reaches the layer, or hovers or clicks its badge
+max: 100
+status: draft
+
+Page tables, the page cache and the reclaim that frees memory nobody touched
+
+## layers.kernel-mm.exit
+where: a tiny tag over a critter of this layer as it despawns
+when: a critter of this layer leaves the screen; one variant is picked at random
+max: 14
+status: draft
+
+- paged out!
+- reclaimed
+
+## layers.kernel-block.blurb
+where: the line under the layer's name in the right-hand stack tooltip, and shown as the player enters the layer
+when: the player reaches the layer, or hovers or clicks its badge
+max: 100
+status: draft
+
+Bios merged into requests, queued and sent down to the disk
+
+## layers.kernel-block.exit
+where: a tiny tag over a critter of this layer as it despawns
+when: a critter of this layer leaves the screen; one variant is picked at random
+max: 14
+status: draft
+
+- EIO
+- merged
+
+## layers.kernel-sched.blurb
+where: the line under the layer's name in the right-hand stack tooltip, and shown as the player enters the layer
+when: the player reaches the layer, or hovers or clicks its badge
+max: 100
+status: draft
+
+Run queues and time slices: who gets the CPU next, and who sleeps
+
+## layers.kernel-sched.exit
+where: a tiny tag over a critter of this layer as it despawns
+when: a critter of this layer leaves the screen; one variant is picked at random
+max: 14
+status: draft
+
+- preempted
+- yielded
+
 ## layers.kernel.blurb
 where: the line under the layer's name in the right-hand stack tooltip, and shown as the player enters the layer
 when: the player reaches the layer, or hovers or clicks its badge
@@ -384,6 +452,23 @@ status: draft
 
 - SENDREC
 - blocked
+
+## layers.microcode.blurb
+where: the line under the layer's name in the right-hand stack tooltip, and shown as the player enters the layer
+when: the player reaches the layer, or hovers or clicks its badge
+max: 100
+status: draft
+
+ROM sequences behind complex instructions, and the signed patches loaded over them
+
+## layers.microcode.exit
+where: a tiny tag over a critter of this layer as it despawns
+when: a critter of this layer leaves the screen; one variant is picked at random
+max: 14
+status: draft
+
+- patched
+- #UD
 
 ## layers.uarch.blurb
 where: the line under the layer's name in the right-hand stack tooltip, and shown as the player enters the layer

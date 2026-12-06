@@ -8,4 +8,4 @@ File descriptor table (fdtable). A wall-mounted curved metal ticket dispenser wi
 > Stands for per-process file descriptor table (fdtable).
 
 ## Sightings
-- kernel-entry · ke-fdtable · A grey-bordered black slate displaying four horizontal bright-green bars of increasing length stacked vertically.
+- kernel-vfs · ke-fdtable · A grey-bordered black slate displaying four horizontal bright-green bars of increasing length stacked vertically.

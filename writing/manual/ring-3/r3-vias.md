@@ -9,6 +9,7 @@ A small 10x10 cluster of vertical copper-plated holes connecting different layer
 
 ## Sightings
 - ring-3 · r3-vias · A small 10x10 cluster of vertical copper-plated holes connecting different layers of a circuit board or die.
+- microcode · mc-r3-vias
 - uarch · ua-r3-vias · A 3x3 grid of pale-blue squares separated by dark channels.
 - rtl · rtl-r3-vias · A small square array of inter-layer metal vias in the RTL layer palette.
 - cmos · cm-r3-vias · A three-by-three grid of cream-white square vias on a black background.

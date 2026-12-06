@@ -1,6 +1,6 @@
 import { text } from '../text';
 import { enforce } from '../core/enforce';
-import { ENDLESS_LAYERS, type LayerId } from '../core/layers';
+import { STACK_ORDER, type LayerId } from '../core/layers';
 import { LAYER_ART } from '../layers';
 import { DEBUG } from '../keys';
 import type { ManualEntry, ManualRarity, ManualSighting } from '../data/manual-format';
@@ -37,7 +37,7 @@ export const MANUAL_RARITIES: Record<ManualRarity, RarityMeta> = {
 
 export { MANUAL_ENTRIES };
 
-const LAYER_ORDER = new Map<LayerId, number>(ENDLESS_LAYERS.map((l, i) => [l.id, i]));
+const LAYER_ORDER = new Map<LayerId, number>(STACK_ORDER.map((id, i) => [id, i]));
 export function layerRank(id: LayerId): number {
   return LAYER_ORDER.get(id) ?? 999;
 }

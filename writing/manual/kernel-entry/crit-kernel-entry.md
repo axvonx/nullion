@@ -9,3 +9,5 @@ A small black-bezelled cyan monitor screen with a rightward-facing black notch, 
 
 ## Sightings
 - kernel-entry · critter · A small black-bezelled cyan monitor screen with a rightward-facing black notch, perched on a compact grey pedestal foot.
+- kernel-vfs · critter
+- kernel-block · critter

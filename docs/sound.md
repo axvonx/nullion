@@ -12,6 +12,10 @@ so everything else points toward it. Read this before adding or changing any sou
   - Endless runs down the C minor scale through its extra layers and holds a C1 pedal from Ring −3 to the Landauer
     limit. That C1 is the note the finale resolves to.
   - The deep layers differ by their upper "colour" voice, not their root.
+  - The Endless kernel has six layers and only four scale notes between C3 and Eb2, so they pair up (owner,
+    2026-12-06): System call entry Bb2 · Virtual file system Ab2 · Memory management G2 and Block layer G2 (the two
+    "data" layers; colour D, then Bb) · Scheduler F2 and Interrupts F2 (the two "time" layers; colour C, then Ab).
+    Microcode holds the C1 pedal with an Ab colour (a minor sixth, between the ME and Microarchitecture).
 - **True Endless (the machine's dreams) is in C major,** the key of the finale's pop-out bloom: Slab Spa C4,
   Kthread Kabin G3.
 - Notes and scales live in `src/audio/tonal.ts`. A bed voice is `interval` semitones above its layer's root.
@@ -26,8 +30,12 @@ so everything else points toward it. Read this before adding or changing any sou
    makes a sound, short and dry. It is feedback, so it never waits and never swells.
 2. **The game answers** (a tier reveal, a dive, landing, crossing a layer boundary, the end of the day): these are
    the music moments. Their weight scales with the tier, from a tick for Off-by-one up to an event for Bit Flip.
-3. **The world is alive** (critter calls and exits, ambient micro-foley): these come only from something visible
-   on screen, are rate-limited (`playAmbientEvent`, 1.8 s), and never come from a timer.
+3. **The world is alive** (critter calls and exits, ambient micro-foley, setpiece events): these come only from
+   something visible on screen, are rate-limited (`playAmbientEvent`, 1.8 s), and never come from a timer.
+   - A setpiece with discrete events (a capsule arriving, a wagon coupling, a car passing) gives `setpiece.event(t)`,
+     a count of them on the clock its drawing uses, and `sound.setpiece`; when the count ticks on the player's layer
+     the scene plays it through the same rate limit (`playSetpieceEvent`). The two come together (`src/layers/index.ts`
+     enforces it). First used by the Endless kernel split (owner, 2026-12-06).
 - Anything else needs a reason written here. A sound with no visible cause reads as a bug, the same as a flicker.
 
 ## Background noise: what is acceptable

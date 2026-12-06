@@ -57,16 +57,6 @@ const PROPS: EntityDef[] = [
       p.r(x + 1, 12, 1, 1, k.m);
     }
   }),
-  cga('ke-fdtable', [10, 14], (p, k) => {
-    sl(p, 1, 0, 8, 9, k.d, k.m, k.i);
-    p.r(1, 0, 1, 1, k.i);
-    p.r(8, 0, 1, 1, k.i);
-    p.r(2, 8, 6, 1, k.i);
-    // ticket stub sticking out of the bottom slot
-    p.r(3, 8, 4, 6, k.c);
-    p.r(3, 8, 4, 1, k.m);
-    p.r(4, 11, 2, 1, k.r);
-  }),
   cga('ke-vdso', [24, 12], (p, k) => {
     // curved brass pneumatic tube on two brackets, glass chamber in the middle
     p.r(0, 5, 1, 3, k.w);
@@ -78,15 +68,6 @@ const PROPS: EntityDef[] = [
     p.r(10, 4, 4, 4, k.wl);
     p.r(4, 9, 2, 3, k.d);
     p.r(19, 9, 2, 3, k.d);
-  }),
-  cga('ke-vfs-mount', [14, 14], (p, k) => {
-    p.r(6, 1, 2, 11, k.d);
-    p.r(6, 1, 1, 11, k.m);
-    sl(p, 3, 12, 8, 2, k.m, k.l, k.d);
-    sl(p, 7, 2, 7, 3, k.m, k.l, k.d);
-    p.p(8, 3, k.i);
-    sl(p, 0, 6, 7, 3, k.m, k.l, k.d);
-    p.p(5, 7, k.i);
   }),
   cga('ke-ioctl', [14, 10], (p, k) => {
     sl(p, 0, 5, 14, 4, k.d, k.m, k.i);

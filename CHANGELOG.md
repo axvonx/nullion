@@ -10,6 +10,10 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 - **Endless layer names are plain:** one noun phrase each, no `&` or `/` (Kernel Entry & VFS Gate → System call
   entry, VMX Root Core → Hypervisor, Photolithography & Lattice → Silicon lattice, and 19 more), in the stack and the
   Field Manual.
+- **Endless's kernel follows one read() down:** Kernel Core is now five layers (Virtual file system, Memory
+  management, Block layer, Scheduler, then Interrupts), each with its own setpiece, props, bed and crossing, and a
+  Microcode layer sits between the MINIX 3 microkernel and Microarchitecture. Some setpieces now make a sound when
+  something happens in them.
 
 ## 0.10.0-alpha — 2026-12-05
 

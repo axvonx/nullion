@@ -8,6 +8,10 @@ NUMA node interconnect. Two low socketed iron pedestals standing on the floor, l
 > Part of the Kernel Core scenery.
 
 ## Sightings
-- kernel-entry · ke-kr-numabridge
 - kernel · kr-numabridge
+- kernel-entry · ke-kr-numabridge
+- kernel-vfs · kv-kr-numabridge
+- kernel-mm · km-kr-numabridge
+- kernel-block · kb-kr-numabridge
+- kernel-sched · ks-kr-numabridge
 - kernel-arch · ka-kr-numabridge

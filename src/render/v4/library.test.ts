@@ -34,6 +34,15 @@ describe('buildLibraries', () => {
     expect(ids.slice(12)).toEqual(Array.from({ length: 8 }, (_, i) => `net-application-${i}`));
   });
 
+  it('takes picked donor props first, then fills in donor order without repeating them', () => {
+    const borrow = { from: 'application' as const, prefix: 'net', upTo: 20, pick: ['application-7', 'application-2'] };
+    const libs = buildLibraries(specs({ internet: { own: stubs('net', 16), borrow } }), LAYER_TOPIC_TAGS);
+    expect(libs.internet.near.map((d) => d.id).slice(16)).toEqual(['net-application-7', 'net-application-2', 'net-application-0', 'net-application-1']);
+    const run = (pick: string[]) => () => buildLibraries(specs({ internet: { own: stubs('net', 19), borrow: { ...borrow, pick } } }), LAYER_TOPIC_TAGS);
+    expect(run(['application-99'])).toThrow(/picks 'application-99', which application does not have/);
+    expect(run(['application-1', 'application-2'])).toThrow(/picks 2 props from application but needs only 1/);
+  });
+
   it('borrowed copies drop the donor floor flag', () => {
     const donorOwn = stubs('application', 20, { floor: true });
     const libs = buildLibraries(specs({ application: { own: donorOwn, floorOffset: 3 }, internet: { own: stubs('net', 15), borrow: { from: 'application', prefix: 'net', upTo: 20 } } }), LAYER_TOPIC_TAGS);

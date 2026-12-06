@@ -17,6 +17,12 @@ const KNOWN_UNPAGED: Partial<Record<LayerId, readonly string[]>> = {
   'application': ['app-mail', 'app-printer', 'ev-503', 'ev-cart-error', 'ev-throbber'],
   'drivers': ['dr-hotplug', 'dr-knifeswitch'],
   'kernel': ['kr-dentry', 'kr-elevator', 'kr-sysrq'],
+  // The Endless kernel split and Microcode (2026-12-06): picked on the layer-split sheet, not yet named in the desk.
+  'kernel-vfs': ['kv-inode-rack', 'kv-pathwalk', 'kv-fileops', 'kv-eloop', 'kv-dentry-drawer', 'kv-kr-dentry', 'kv-superblock'],
+  'kernel-mm': ['km-pagecache', 'km-readahead', 'km-reclaim', 'km-writeback', 'km-swaptank'],
+  'kernel-block': ['kb-bio', 'kb-plug', 'kb-tagboard', 'kb-split', 'kb-wbt', 'kb-kr-elevator', 'kb-pallet'],
+  'kernel-sched': ['ks-vruntime', 'ks-nice', 'ks-balance', 'ks-idle', 'ks-switchto', 'ks-rrwheel'],
+  'microcode': ['mc-cartridge', 'mc-fdiv', 'mc-patchram', 'mc-seal', 'mc-fuse', 'mc-camshaft'],
   'kthread-kabin': ['kabin-antlers', 'kabin-hearth-anchor', 'kabin-kettle', 'kabin-lantern', 'kabin-pine', 'kabin-rocker', 'kabin-stump', 'kabin-woodpile', 'critter'],
   'libraries': ['lib-bookdrop'],
   'ring-1': ['r1-vmxon'],

@@ -49,8 +49,8 @@ reviews with the recommendations you've set, I agree on them"):
   `design/inbox-rejected/`, the rest left in the Inboxes. Sheet: `design/recall/inbox-review-2026-12-04.md`.
 - Casing: 1,466 renames applied, 36 names keep their capitals (`scripts/bank/casing-keep.json`). Sheet:
   `design/casing/review-2026-12-05.md`.
-- Layers: A1 (five kernel layers), B1 (Microcode) and the 22 renames decided; nothing built yet
-  (`pins/endless-layer-split.md`). Sheet: `design/layers/review-2026-12-03.md`.
+- Layers: A1 (five kernel layers), B1 (Microcode) and the 22 renames built 2026-12-06. Sheet (with what was settled
+  while building): `design/layers/review-2026-12-03.md`.
 
 Archived (decided): round 3's category sheet at `design/discover/round-3-sheet-2026-12-02.md` (20 ticked, all built),
 round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `design/womm/picks-round2-2026-11-30.md`.

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ALL_LAYER_IDS, ENDLESS_LAYERS, ENDLESS_MAX_DEPTH, LAYERS, MAX_DEPTH } from './layers';
+import { ALL_LAYER_IDS, ENDLESS_LAYERS, ENDLESS_MAX_DEPTH, LAYERS, MAX_DEPTH, type LayerId } from './layers';
 import { layerAt } from './modes';
 import { LAYER_ART } from '../layers';
 import { snapColor } from '../render/palettes';
@@ -38,15 +38,37 @@ describe('depth and layers', () => {
     expect(ENDLESS_LAYERS[0]!.from).toBe(0);
   });
 
-  it('endless stack spans 29 unique layers up to the Landauer Limit (2,500 frames)', () => {
-    expect(ENDLESS_LAYERS).toHaveLength(29);
-    expect(new Set(ENDLESS_LAYERS.map((l) => l.id)).size).toBe(29);
+  it('endless stack spans 33 unique layers up to the Landauer Limit (2,500 frames)', () => {
+    expect(ENDLESS_LAYERS).toHaveLength(33);
+    expect(new Set(ENDLESS_LAYERS.map((l) => l.id)).size).toBe(33);
     expect(layerAt(0, 'endless').id).toBe('internet');
     expect(layerAt(ENDLESS_MAX_DEPTH, 'endless').id).toBe('landauer');
     expect(layerAt(ENDLESS_MAX_DEPTH - 1, 'endless').id).toBe('bandgap');
     for (const id of ALL_LAYER_IDS) {
       expect(snapColor('#88aa44', LAYER_ART[id].palette)).toMatch(/^#[0-9a-f]{6}$/);
     }
+  });
+});
+
+describe('the Endless kernel and silicon order', () => {
+  // design/layers/review-2026-12-03.md A1 and B1: the kernel in the order one read() that waits for the disk meets it
+  // (a backtrace, 2026-12-06), and Microcode between the ME's MINIX kernel and Microarchitecture.
+  const ids = ENDLESS_LAYERS.map((l) => l.id);
+  const run = (from: string, n: number) => ids.slice(ids.indexOf(from as LayerId), ids.indexOf(from as LayerId) + n);
+
+  it('splits the kernel into six layers, each with its boundary', () => {
+    expect(run('userspace', 7)).toEqual(['userspace', 'kernel-entry', 'kernel-vfs', 'kernel-mm', 'kernel-block', 'kernel-sched', 'kernel-arch']);
+    expect(run('kernel-entry', 6).map((id) => ENDLESS_LAYERS.find((l) => l.id === id)!.boundary)).toEqual(['syscall', 'vfs_read', 'filemap_read', 'submit_bio', 'schedule()', 'IRQ']);
+    expect(ids).not.toContain('kernel');
+  });
+
+  it('puts Microcode between the MINIX kernel and Microarchitecture', () => {
+    expect(run('me-minix-kern', 3)).toEqual(['me-minix-kern', 'microcode', 'uarch']);
+  });
+
+  it('leaves the Daily stack as it was', () => {
+    expect(LAYERS.map((l) => l.id)).toEqual(['application', 'runtime', 'libraries', 'userspace', 'kernel', 'drivers', 'firmware', 'ring-1', 'ring-2', 'ring-3']);
+    expect(LAYERS.find((l) => l.id === 'kernel')!.name).toBe('Kernel');
   });
 });
 

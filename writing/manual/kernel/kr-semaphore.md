@@ -8,6 +8,10 @@ A narrow vertical dark grey signal housing on a post with three square lenses, t
 > Stands for counting semaphore synchronization.
 
 ## Sightings
-- kernel-entry · ke-kr-semaphore
 - kernel · kr-semaphore · A narrow vertical dark grey signal housing on a post with three square lenses, the top red lens lit and the lower two dark.
+- kernel-entry · ke-kr-semaphore
+- kernel-vfs · kv-kr-semaphore
+- kernel-mm · km-kr-semaphore
+- kernel-block · kb-kr-semaphore
+- kernel-sched · ks-kr-semaphore
 - kernel-arch · ka-kr-semaphore

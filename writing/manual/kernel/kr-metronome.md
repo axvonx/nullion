@@ -8,6 +8,10 @@ Kernel timer tick (jiffies). A tapered iron-and-brass mechanical metronome stand
 > Part of the Kernel Core scenery.
 
 ## Sightings
-- kernel-entry · ke-kr-metronome
 - kernel · kr-metronome
+- kernel-entry · ke-kr-metronome
+- kernel-vfs · kv-kr-metronome
+- kernel-mm · km-kr-metronome
+- kernel-block · kb-kr-metronome
+- kernel-sched · ks-kr-metronome
 - kernel-arch · ka-kr-metronome

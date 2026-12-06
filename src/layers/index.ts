@@ -1,3 +1,4 @@
+import { enforce } from '../core/enforce';
 import type { LayerId } from '../core/layers';
 import type { LayerArt } from './types';
 import { internet } from './internet';
@@ -10,6 +11,10 @@ import { libraries } from './libraries';
 import { linker } from './linker';
 import { userspace } from './userspace';
 import { kernelEntry } from './kernel-entry';
+import { kernelVfs } from './kernel-vfs';
+import { kernelMm } from './kernel-mm';
+import { kernelBlock } from './kernel-block';
+import { kernelSched } from './kernel-sched';
 import { kernel } from './kernel';
 import { kernelArch } from './kernel-arch';
 import { drivers } from './drivers';
@@ -23,6 +28,7 @@ import { smram } from './smram';
 import { ringMinus3 } from './ring-3';
 import { meMinixUser } from './me-minix-user';
 import { meMinixKern } from './me-minix-kern';
+import { microcode } from './microcode';
 import { uarch } from './uarch';
 import { rtl } from './rtl';
 import { cmos } from './cmos';
@@ -44,6 +50,10 @@ export const LAYER_ART: Record<LayerId, LayerArt> = {
   linker,
   userspace,
   'kernel-entry': kernelEntry,
+  'kernel-vfs': kernelVfs,
+  'kernel-mm': kernelMm,
+  'kernel-block': kernelBlock,
+  'kernel-sched': kernelSched,
   kernel,
   'kernel-arch': kernelArch,
   drivers,
@@ -57,6 +67,7 @@ export const LAYER_ART: Record<LayerId, LayerArt> = {
   'ring-3': ringMinus3,
   'me-minix-user': meMinixUser,
   'me-minix-kern': meMinixKern,
+  microcode,
   uarch,
   rtl,
   cmos,
@@ -66,3 +77,7 @@ export const LAYER_ART: Record<LayerId, LayerArt> = {
   'slab-spa': slabSpa,
   'kthread-kabin': kthreadKabin,
 };
+
+for (const [id, art] of Object.entries(LAYER_ART)) {
+  enforce(!art.setpiece.event === !art.sound.setpiece, `layer ${id}: setpiece.event and sound.setpiece come together`);
+}

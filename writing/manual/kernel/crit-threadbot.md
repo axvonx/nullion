@@ -9,3 +9,5 @@ Zips in short bursts, yields politely on a gear, then sprints off on its next ti
 
 ## Sightings
 - kernel · critter · Steel-shelled robot with a glowing colored visor.
+- kernel-mm · critter
+- kernel-sched · critter

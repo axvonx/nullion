@@ -11,7 +11,7 @@ Updated 2026-12-03 (the bank line and the Endless chain; the rest is from 2026-1
 - **Answer matching: fixed 2026-11-27** (phrasings, four-letter swaps, sure corrections; `docs/answer-bank.md`). Guesses outside the bank: a debug-only Wikipedia check is being evaluated (`src/game/outside-check.ts`).
 - **Field Manual: built, mostly unwritten.** The binder ships; 38 approved pages, 347 LLM-drafted pages (debug only) from the naming desk, about 220 new entities still unnamed there.
 - **Recall is measurable now:** `scripts/bank/recall.py` (Wikipedia categories as references, members judged) and the missed-guesses log (`scripts/bank/misses.py`) feed the Inbox. The database showed the gap: 13+ well-known systems missing from a two-listing plan.
-- **The Endless world has an order (2026-12-03):** the kernel split and added layers (`REVIEW-layers.md`) → prop pools per family → naming and the Field Manual gaps → the Field Manual's Endless edition → written pages; machines (other stacks, `docs/decisions.md`) come after all of it. Achievements are the next design session: five pins wait on them.
+- **The Endless world has an order (2026-12-03):** the kernel split and added layers (built 2026-12-06) → prop pools per family → naming and the Field Manual gaps → the Field Manual's Endless edition → written pages; machines (other stacks, `docs/decisions.md`) come after all of it. Achievements are the next design session: five pins wait on them.
 - **Content is the bottleneck**, then matching. Further art passes have little value until there are enough questions to play the world through.
 
 ## Milestone 1: question and answer generation (next)

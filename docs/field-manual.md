@@ -188,15 +188,16 @@ page shows only its own volume's habitat strip with a spine mark for the others.
 - **Already in debug builds (2026-12-03):** `bookChapters` in `src/game/manual-book.ts` lays out the Endless edition's
   chapters (numbers in `ENDLESS_CHAPTER_NO`, in stack order), so every page, drafts included, can be opened. The
   production book stays Daily-only until the rest of this section ships (ROADMAP.md, Milestone 3).
-- **Toggle.** "Show Endless creatures" expands the binder to all 29 layers. The toggle stays hidden until Endless
+- **Toggle.** "Show Endless creatures" expands the binder to all 33 layers. The toggle stays hidden until Endless
   ships, or until the player's first Endless run.
 - **Chapters.**
   - Endless-only chapters are lettered supplements filed beside their Daily neighbour: `0a`, `0b` above
-    Application; `2a`, `2b`, `3a`, `5a`, `5b`, `6a`, `8a`, `8b`, `9a`, `10a`, `10b`.
-  - The silicon and physics layers below Ring −3 are `11`–`16`.
+    Application; `2a`, `2b`, `3a`, `5a`–`5f` (the Endless kernel; Daily's Kernel, which it splits, keeps chapter `5`
+    in the Endless edition, `STACK_ORDER`), `6a`, `8a`, `8b`, `9a`, `10a`, `10b`.
+  - The silicon and physics layers below Ring −3 are `11`–`17` (Microcode is `11`).
   - Daily numbers and man tags never change between views.
 - **Written pages:**
-  - all 40 species (a core species on each of the 29 layers, plus 11 alternates);
+  - all 40 species (a core species on each of the 29 layers (the five split layers of 2026-12-06 share their family's), plus 11 alternates);
   - the 38 anchors;
   - about 2 signature props per layer;
   

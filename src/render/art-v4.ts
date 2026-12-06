@@ -188,6 +188,7 @@ const NAME_INK: Record<PaletteMode, [string, NamePattern]> = {
   wafer: ['#24989c', 'dots'],
   euv: ['#3a1876', 'checker'],
   abyss: ['#101c40', 'checker'],
+  rose: ['#4e1440', 'checker'],
 };
 /** World y of the Application lettering (that band is open-ended upward; the cursor starts at world y 40). */
 const FIRST_NAME_Y = 100;

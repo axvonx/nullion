@@ -9,6 +9,7 @@ Hardware Clock Pulse Generator. A small standing pulse-generator box on four fee
 
 ## Sightings
 - ring-3 · r3-pulser
+- microcode · mc-r3-pulser
 - uarch · ua-r3-pulser
 - rtl · rtl-r3-pulser
 - cmos · cm-r3-pulser

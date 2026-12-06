@@ -9,6 +9,7 @@ A 7x15 sharp microprobe needle touching down on a die.
 
 ## Sightings
 - ring-3 · r3-probe · A 7x15 sharp microprobe needle touching down on a die.
+- microcode · mc-r3-probe
 - uarch · ua-r3-probe
 - rtl · rtl-r3-probe
 - cmos · cm-r3-probe

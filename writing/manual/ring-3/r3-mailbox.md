@@ -9,4 +9,5 @@ HECI (Host Embedded Controller Interface) Mailbox. An armored pneumatic-tube dis
 
 ## Sightings
 - ring-3 · r3-mailbox
+- microcode · mc-r3-mailbox
 - litho · li-r3-mailbox

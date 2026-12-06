@@ -141,6 +141,10 @@ const CROSS_FX: Record<string, CrossFx> = {
   parse: 'tear',
   compile: 'tear',
   dlopen: 'tear',
+  vfs_read: 'tear',
+  filemap_read: 'tear',
+  submit_bio: 'tear',
+  'schedule()': 'tear',
   IRQ: 'tear',
   DMA: 'tear',
   ACPI: 'tear',
@@ -152,6 +156,8 @@ const CROSS_FX: Record<string, CrossFx> = {
   EPT: 'mirror',
   TSEG: 'freeze',
   AMT: 'onebit',
+  HECI: 'onebit',
+  MSROM: 'onebit',
   'μop': 'onebit',
   posedge: 'onebit',
   'kT ln 2': 'onebit',
@@ -340,6 +346,8 @@ export class Scene {
   private readonly collectibles = new Collectibles();
   /** Cursor morph flash when crossing into a layer with a different cursor form. */
   private lastForm: CursorForm | undefined;
+  /** The setpiece event count last frame, on which layer (`setpieceEvents`). */
+  private lastSetpieceEvent: { layer: LayerId; n: number } | null = null;
   private morphStart = -Infinity;
   /** Brief vertical landing thud after a big dive (>= 5 frames). */
   private landThudStart = -Infinity;
@@ -1363,6 +1371,7 @@ export class Scene {
     const { now, dt, reduced, surf, layer, dv, worldFrozen, act } = f;
     // 3a. Subtle per-layer ambient particles (on artTime, so frozen states hold them still; off under reduced motion).
     this.drawAmbience(layer.id, reduced);
+    this.setpieceEvents(layer.id, reduced || worldFrozen);
 
     // 3b. Speedlines on big dives (>= 5 frames: Race, Heisenbug, Bit Flip).
     if (dv && dv.moving && dv.to - dv.from >= 5 && !reduced && !worldFrozen) {
@@ -1578,6 +1587,19 @@ export class Scene {
       ambient?.({ ctx, W, H, t, col, i, s1, s2, s3, pulse });
     }
     ctx.restore();
+  }
+
+  /** Play the player's layer's setpiece sound when its event counter ticks (`setpiece.event`); a new layer starts fresh. */
+  private setpieceEvents(layerId: LayerId, still: boolean) {
+    const event = LAYER_ART[layerId].setpiece.event;
+    if (!event || still) {
+      this.lastSetpieceEvent = null;
+      return;
+    }
+    const n = event(this.artTime);
+    const last = this.lastSetpieceEvent;
+    this.lastSetpieceEvent = { layer: layerId, n };
+    if (last && last.layer === layerId && n !== last.n) sound.playSetpieceEvent(layerId);
   }
 
   /** Vertical 1px pixel speed-streaks rushing upward along the outer margins during big dives (>= 5 frames). */

@@ -151,7 +151,17 @@ export interface LayerArt {
   /** Paint the band's background; calls `env.entities()` at the point its props belong. */
   background(ctx: Ctx, b: Band, env: BackgroundEnv): void;
   /** The full-bleed landmark behind everything: a base pass, then ambient animated detail. */
-  setpiece: { base(e: SetpieceEnv): void; detail?(e: DetailEnv): void };
+  setpiece: {
+    base(e: SetpieceEnv): void;
+    detail?(e: DetailEnv): void;
+    /**
+     * How many of the setpiece's visible events (a capsule arriving, a wagon coupling, a car passing) have happened by
+     * art time `t`, from the same clock its drawing uses. When it ticks on the player's layer the scene plays
+     * `sound.setpiece` through the ambient-event rate limit (docs/sound.md: a world sound needs a visible cause).
+     * Set exactly when `sound.setpiece` is.
+     */
+    event?(t: number): number;
+  };
   /** The structure drawn over the seam at the boundary into this layer. */
   seam?: Seam;
   /** Layer-specific ambient dust (see AmbientEnv); none: no dust. */

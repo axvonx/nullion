@@ -9,4 +9,5 @@ Out-of-Band Management (Intel AMT). A rack-mounted sidecar transceiver on a heav
 
 ## Sightings
 - ring-3 · r3-amt-nic
+- microcode · mc-r3-amt-nic
 - litho · li-r3-amt-nic

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ENDLESS_LAYERS, LAYERS } from '../core/layers';
+import { ENDLESS_LAYERS, LAYERS, STACK_ORDER } from '../core/layers';
 import { MANUAL_ENTRIES } from './manual';
 import { buildBook, bookChapters, kwicRows, manTag } from './manual-book';
 
@@ -26,7 +26,9 @@ describe('Field Manual book structure', () => {
 
   it('the Endless edition (debug builds) gives every page a home, in a chapter of every Endless layer', () => {
     const endless = bookChapters(MANUAL_ENTRIES, 'endless');
-    expect(endless.map((c) => c.layer)).toEqual(ENDLESS_LAYERS.map((l) => l.id));
+    // Endless's layers, and Daily's Kernel (which Endless splits) filed before System call entry.
+    expect(endless.map((c) => c.layer)).toEqual(STACK_ORDER);
+    expect(STACK_ORDER.filter((id) => !ENDLESS_LAYERS.some((l) => l.id === id))).toEqual(['kernel']);
     expect(endless.filter((c) => LAYERS.some((l) => l.id === c.layer)).map((c) => c.no)).toEqual(chapters.map((c) => c.no));
     expect(new Set(endless.map((c) => c.no)).size).toBe(endless.length);
     for (const e of MANUAL_ENTRIES) {

@@ -8,6 +8,10 @@ Kernel ring buffer log (dmesg). A boxy cast-iron teletype tape puncher on four s
 > Part of the Kernel Core scenery.
 
 ## Sightings
-- kernel-entry · ke-kr-teletype
 - kernel · kr-teletype
+- kernel-entry · ke-kr-teletype
+- kernel-vfs · kv-kr-teletype
+- kernel-mm · km-kr-teletype
+- kernel-block · kb-kr-teletype
+- kernel-sched · ks-kr-teletype
 - kernel-arch · ka-kr-teletype

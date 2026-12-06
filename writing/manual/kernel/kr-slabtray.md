@@ -8,6 +8,10 @@ Slab allocator. A flat steel parts tray on four stubby feet, divided into four b
 > Part of the Kernel Core scenery.
 
 ## Sightings
-- kernel-entry · ke-kr-slabtray
 - kernel · kr-slabtray
+- kernel-entry · ke-kr-slabtray
+- kernel-vfs · kv-kr-slabtray
+- kernel-mm · km-kr-slabtray
+- kernel-block · kb-kr-slabtray
+- kernel-sched · ks-kr-slabtray
 - kernel-arch · ka-kr-slabtray

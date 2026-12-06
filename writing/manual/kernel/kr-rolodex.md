@@ -8,6 +8,9 @@ Translation Lookaside Buffer (TLB). A desktop rotary card file on a metal stand 
 > Part of the Kernel Core scenery.
 
 ## Sightings
-- kernel-entry · ke-kr-rolodex
 - kernel · kr-rolodex
+- kernel-entry · ke-kr-rolodex
+- kernel-mm · km-kr-rolodex
+- kernel-block · kb-kr-rolodex
+- kernel-sched · ks-kr-rolodex
 - kernel-arch · ka-kr-rolodex

@@ -9,6 +9,7 @@ A 9x9 optical alignment target used during photolithography.
 
 ## Sightings
 - ring-3 · r3-align · A 9x9 optical alignment target used during photolithography.
+- microcode · mc-r3-align
 - uarch · ua-r3-align
 - rtl · rtl-r3-align
 - cmos · cm-r3-align

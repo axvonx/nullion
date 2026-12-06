@@ -113,6 +113,10 @@ code for Userspace only; check the other layers in motion before reworking them.
 | JIT | concentric target and cross | diagram | S1 | a machine, e.g. a forge or furnace |
 | Dynamic linker | grey pillars and rails | almost nothing | S4: thin | a switchyard or patch bay |
 | Kernel entry | gate hall, portcullis | place | – | keep |
+| Virtual file system | mount junction: a trunk main branching to four filesystems | machine | – | new (2026-12-06) |
+| Memory management | Kernel's interlocking gears | machine | as Kernel | shares Kernel's machine room |
+| Block layer | coupling yard: wagons couple behind a locomotive | machine | – | new (2026-12-06) |
+| Scheduler | paternoster with a time-slice clock | machine | – | new (2026-12-06) |
 | Arch & interrupt | red rails, central conduit | almost nothing | S1, S4 | an interrupt controller machine |
 | PCI Express | chip and traces | machine | S2: bright traces | dim |
 | VMM | wireframe room, monitor | place | S5: green | new hue |
@@ -120,6 +124,7 @@ code for Userspace only; check the other layers in motion before reworking them.
 | SMRAM | vault padlock | machine | – | keep |
 | ME MINIX userspace | frame with a bar chart | diagram | S1 | racks or a small city |
 | MINIX microkernel | hub with spokes | diagram | S1: star topology | a machine |
+| Microcode | patch loader: ROM chip fed by a tape reader | machine | – | new (2026-12-06), palette `rose` |
 | Microarchitecture | multiplexer trapezoid | diagram | S1 | a die or pipeline machinery |
 | RTL & gates | wire and a gate glyph | diagram | S1, S4 | a breadboard of gates |
 | CMOS & metal | metal-layer stripes | place | S2: saturated stripes | dim |

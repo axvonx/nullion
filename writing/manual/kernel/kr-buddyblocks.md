@@ -9,3 +9,4 @@ Buddy memory allocator. A tiered steel workbench rack on feet holding a full-wid
 
 ## Sightings
 - kernel · kr-buddyblocks
+- kernel-mm · km-kr-buddyblocks

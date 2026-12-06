@@ -9,6 +9,7 @@ A 7x13 vertical thermal diode or temperature sensor on the die.
 
 ## Sightings
 - ring-3 · r3-thermal · A 7x13 vertical thermal diode or temperature sensor on the die.
+- microcode · mc-r3-thermal
 - uarch · ua-r3-thermal · A vertical pale-blue thermometer-like column with a dark mercury bar at the top and two side ticks.
 - rtl · rtl-r3-thermal · A tall narrow on-die thermal sensor diode column in RTL colours.
 - cmos · cm-r3-thermal · A narrow vertical cream-white thermometer shape with a wide base, a dark upper slit, and two scale ticks on the right.

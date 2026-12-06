@@ -20,6 +20,8 @@ export interface Borrow {
   prefix: string;
   /** Total near types to reach, own plus borrowed. At least MIN_NEAR_TYPES. */
   upTo: number;
+  /** Donor ids taken first, in this order (the props that belong to this layer); the rest fill in donor order. */
+  pick?: readonly string[];
 }
 
 export interface LayerSpec {
@@ -60,7 +62,14 @@ export function buildLibraries(specs: Record<LayerId, LayerSpec>, layerTags: Rec
       const donor = specs[from].own;
       const need = Math.max(0, upTo - near.length);
       enforce(donor.length >= need, `v4: layer ${id} needs ${need} props from ${from}, which has ${donor.length}`);
-      for (const d of donor.slice(0, need)) {
+      const picked = (spec.borrow.pick ?? []).map((pid) => {
+        const d = donor.find((x) => x.id === pid);
+        enforce(d, `v4: layer ${id} picks '${pid}', which ${from} does not have`);
+        return d;
+      });
+      enforce(picked.length <= need, `v4: layer ${id} picks ${picked.length} props from ${from} but needs only ${need}`);
+      const order = [...picked, ...donor.filter((d) => !picked.includes(d))];
+      for (const d of order.slice(0, need)) {
         const { floor: _floor, ...rest } = d;
         near.push(tagged({ ...rest, id: `${prefix}-${d.id}`, copyOf: { layer: from, id: d.id } }));
       }

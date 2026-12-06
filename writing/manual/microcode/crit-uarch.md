@@ -8,4 +8,5 @@ A small grey-bordered black rectangle on a 26x22 canvas.
 > Stands for micro-op.
 
 ## Sightings
+- microcode · critter
 - uarch · critter · A small grey-bordered black rectangle on a 26x22 canvas.

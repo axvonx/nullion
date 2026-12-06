@@ -9,3 +9,4 @@ Glows red-hot beneath the giant cogs, turning raw clock ticks into scheduled wor
 
 ## Sightings
 - kernel · kr-furnace
+- kernel-sched · ks-kr-furnace

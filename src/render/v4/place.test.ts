@@ -43,7 +43,7 @@ describe('v4 world', () => {
     }
   });
 
-  it('places a valid 29-layer endless world across all zones', () => {
+  it('places a valid 33-layer endless world across all zones', () => {
     const W = 427;
     const cx = Math.round(W / 2);
     let y = 28;
@@ -63,7 +63,7 @@ describe('v4 world', () => {
       panelLanes: [[cx - 88, cx + 88]],
     };
     const placed = placeForSpec(s);
-    expect(placed).toHaveLength(29);
+    expect(placed).toHaveLength(33);
     for (let i = 0; i < placed.length; i++) {
       expect(placed[i]!.near.some((e) => e.anchor)).toBe(true);
       expect(placed[i]!.near.length).toBeGreaterThanOrEqual(4);

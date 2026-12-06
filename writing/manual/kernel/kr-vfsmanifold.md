@@ -9,3 +9,8 @@ Virtual File System (VFS). A heavy cast-iron pipe junction standing on a bolted 
 
 ## Sightings
 - kernel · kr-vfsmanifold
+- kernel-entry · ke-kr-vfsmanifold
+- kernel-vfs · kv-kr-vfsmanifold
+- kernel-mm · km-kr-vfsmanifold
+- kernel-block · kb-kr-vfsmanifold
+- kernel-sched · ks-kr-vfsmanifold

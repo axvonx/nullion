@@ -9,6 +9,7 @@ Immutable Mask-Programmed Boot ROM. A sealed ceramic DIP chip with gold-plated l
 
 ## Sightings
 - ring-3 · r3-bootrom
+- microcode · mc-r3-bootrom
 - uarch · ua-r3-bootrom
 - rtl · rtl-r3-bootrom
 - cmos · cm-r3-bootrom

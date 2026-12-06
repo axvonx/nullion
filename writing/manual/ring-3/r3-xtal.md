@@ -9,6 +9,7 @@ A 15x9 animated quartz crystal oscillator.
 
 ## Sightings
 - ring-3 · r3-xtal · A 15x9 animated quartz crystal oscillator.
+- microcode · mc-r3-xtal
 - uarch · ua-r3-xtal · A dark rectangular crystal package with a stepped pale-blue waveform inside, flanked by two dark vertical bars.
 - rtl · rtl-r3-xtal · An animated quartz crystal oscillator package in RTL blue tones.
 - cmos · cm-r3-xtal · A cream-white crystal package with vertical end electrodes flanking a dark cavity containing a stepped oscillation wave.

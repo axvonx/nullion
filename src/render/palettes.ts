@@ -18,7 +18,8 @@ export type PaletteMode =
   | 'blueprint'
   | 'wafer'
   | 'euv'
-  | 'abyss';
+  | 'abyss'
+  | 'rose';
 
 type RGB = readonly [number, number, number];
 
@@ -47,6 +48,8 @@ const WAFER: RGB[] = [[8, 6, 14], [36, 152, 156], [148, 72, 212], [232, 132, 56]
 const EUV: RGB[] = [[8, 4, 18], [58, 24, 118], [142, 78, 232], [244, 236, 255]];
 /** Abyssal indigo & pale cyan quantum/Landauer dark-field. */
 const ABYSS: RGB[] = [[3, 4, 10], [16, 28, 64], [76, 168, 214], [230, 248, 255]];
+/** Mask-ROM rose for Microcode, between ME/MINIX amber and Microarchitecture blueprint (docs/art-style.md S5). */
+const ROSE: RGB[] = [[14, 4, 12], [78, 20, 64], [170, 64, 140], [250, 196, 236]];
 
 const BAYER4 = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16 - 0.5);
 
@@ -165,6 +168,7 @@ const RAMP_MAP = {
   blueprint: makeRamp(BLUEPRINT),
   euv: makeRamp(EUV),
   abyss: makeRamp(ABYSS),
+  rose: makeRamp(ROSE),
 } as const;
 
 const EXACT_LUM_EPS = 1.5 / 255;

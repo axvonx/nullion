@@ -9,6 +9,7 @@ A key-lock that only opens for signed firmware in Firmware and reappears as bare
 ## Sightings
 - firmware · fw-secureboot · Green-phosphor secure-boot key-lock that only opens for signed firmware.
 - ring-3 · r3-pad · Razor-sharp 1-bit hardware key silhouette.
+- microcode · mc-r3-pad
 - uarch · ua-r3-pad
 - rtl · rtl-r3-pad
 - cmos · cm-r3-pad

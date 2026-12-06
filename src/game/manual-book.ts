@@ -1,5 +1,5 @@
 import { enforce } from '../core/enforce';
-import { ENDLESS_LAYERS, LAYERS, type LayerId } from '../core/layers';
+import { ENDLESS_LAYERS, LAYERS, STACK_ORDER, type LayerId } from '../core/layers';
 import { DEBUG } from '../keys';
 import { MANUAL_ENTRIES, type ManualEntry } from './manual';
 
@@ -27,19 +27,24 @@ export const ENDLESS_CHAPTER_NO: Readonly<Partial<Record<LayerId, string>>> = {
   jit: '2b',
   linker: '3a',
   'kernel-entry': '5a',
-  'kernel-arch': '5b',
+  'kernel-vfs': '5b',
+  'kernel-mm': '5c',
+  'kernel-block': '5d',
+  'kernel-sched': '5e',
+  'kernel-arch': '5f',
   'bus-fabric': '6a',
   vmm: '8a',
   ept: '8b',
   smram: '9a',
   'me-minix-user': '10a',
   'me-minix-kern': '10b',
-  uarch: '11',
-  rtl: '12',
-  cmos: '13',
-  litho: '14',
-  bandgap: '15',
-  landauer: '16',
+  microcode: '11',
+  uarch: '12',
+  rtl: '13',
+  cmos: '14',
+  litho: '15',
+  bandgap: '16',
+  landauer: '17',
 };
 
 export interface Chapter {
@@ -73,9 +78,18 @@ export interface Spread {
   chapter?: string;
 }
 
+/** The Endless edition's layers: STACK_ORDER, so a Daily layer Endless splits (Kernel) keeps its chapter and man tags. */
+function endlessBookLayers(): readonly { id: LayerId; name: string }[] {
+  return STACK_ORDER.map((id) => {
+    const l = [...ENDLESS_LAYERS, ...LAYERS].find((x) => x.id === id);
+    enforce(l, `manual-book: no layer ${id}`);
+    return l;
+  });
+}
+
 export function bookChapters(entries: readonly ManualEntry[] = MANUAL_ENTRIES, edition: Edition = EDITION): Chapter[] {
   const dailyNo = new Map(LAYERS.map((l, i) => [l.id, String(i + 1)]));
-  const layers = edition === 'daily' ? LAYERS : ENDLESS_LAYERS;
+  const layers = edition === 'daily' ? LAYERS : endlessBookLayers();
   const chapters: Chapter[] = layers.map((l) => {
     const no = dailyNo.get(l.id) ?? ENDLESS_CHAPTER_NO[l.id];
     enforce(no, `manual-book: Endless layer ${l.id} has no chapter number in ENDLESS_CHAPTER_NO`);
