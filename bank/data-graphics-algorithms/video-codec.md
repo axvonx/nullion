@@ -106,7 +106,6 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - MagicYUV (auto)
 - APV | Advanced Professional Video (auto)
 - DNxUC | Avid DNxUncompressed (auto)
-- Sorenson Spark | FLV1 (auto)
 - VC-1 | SMPTE 421M (auto)
 - ASV (auto)
 - Aura (auto)
@@ -120,7 +119,9 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - Lagarith | LAGS (auto)
 - EVC | Essential Video Coding | MPEG-5 Part 1 | MPEG-5 EVC | MPEG-5 | ISO/IEC 23094-1 (auto)
 - Escape 130 (auto)
+- MDEC | PlayStation Motion Decoder (auto)
+  note: The original Sony PlayStation had a dedicated hardware chip, the MDEC (Motion Decoder), whose only job was decompressing the console's intra-frame, JPEG-like FMV video so cutscenes could play on a 33 MHz CPU.
 
 ## Bit Flip
-- MDEC | PlayStation Motion Decoder
-  note: The original Sony PlayStation had a dedicated hardware chip, the MDEC (Motion Decoder), whose only job was decompressing the console's intra-frame, JPEG-like FMV video so cutscenes could play on a 33 MHz CPU.
+- Sorenson Spark | FLV1
+  note: Sorenson Spark, an H.263 variant licensed into Flash Player 6, was the codec inside the FLV files that early YouTube streamed to everyone from 2005.

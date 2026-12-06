@@ -32,7 +32,6 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Blender Original (auto)
 - multifractal (auto)
 - Gabor noise | Gabor | Lagae Gabor noise (auto)
-- curl noise (auto)
 - spot noise (auto)
 - heterogeneous multifractal (auto)
 - Voronoise (auto)
@@ -46,10 +45,12 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Jenkins hash noise (auto)
 - spectral noise synthesis (auto)
 - psrdnoise | psrdnoise2D (auto)
+- Weierstrass–Mandelbrot function | Weierstrass-Mandelbrot (auto)
+  note: It descends from Weierstrass's 1872 function, the first published example of a function continuous everywhere but differentiable nowhere, which Hermite greeted with 'fright and horror'.
 
 ## Bit Flip
-- Weierstrass–Mandelbrot function | Weierstrass-Mandelbrot
-  note: It descends from Weierstrass's 1872 function, the first published example of a function continuous everywhere but differentiable nowhere, which Hermite greeted with 'fright and horror'.
+- curl noise
+  note: Bridson, Hourihan and Nordenstam (SIGGRAPH 2007) take the curl of a noise potential to get divergence-free, fluid-like velocity fields without running a fluid simulation.
 
 ## Inbox
 - Simplex noise (Gustavson) | Gustavson simplex noise (suggested: race)

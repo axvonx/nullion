@@ -46,7 +46,6 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - six-step FFT (auto)
 - Fermat number transform | FNT (auto)
 - Mersenne number transform | MNT (auto)
-- Danielson-Lanczos algorithm | Danielson-Lanczos FFT (auto)
 - radix-8 FFT (auto)
 - real FFT | RFFT (auto)
 - radix-3 FFT (auto)
@@ -66,7 +65,9 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - split-radix FFT | Split-radix FFT algorithm (auto)
 - Schönhage-Strassen transform (auto)
 - cyclotomic fast Fourier transform (auto)
+- irrational base discrete weighted transform | IBDWT (auto)
+  note: Crandall and Fagin's 1994 IBDWT does multiplication modulo a Mersenne number without zero-padding, and it is the FFT at the heart of GIMPS's Prime95, which has found every record Mersenne prime since 1996.
 
 ## Bit Flip
-- irrational base discrete weighted transform | IBDWT
-  note: Crandall and Fagin's 1994 IBDWT does multiplication modulo a Mersenne number without zero-padding, and it is the FFT at the heart of GIMPS's Prime95, which has found every record Mersenne prime since 1996.
+- Danielson-Lanczos algorithm | Danielson-Lanczos FFT
+  note: Danielson and Lanczos published a recursive halving FFT in 1942 for X-ray crystallography computations, 23 years before Cooley and Tukey's 1965 paper.

@@ -25,6 +25,7 @@
   "amd-microarchitecture": "prompt vet 2026-12-05: reads differently from its proposal; owner decides the reword (REVIEW-categories.md vet: line)",
   "identity-provider": "prompt vet 2026-12-05: reads differently from its proposal; owner decides the reword (REVIEW-categories.md vet: line)",
   "cdn": "prompt vet 2026-12-05: reads differently from its proposal; owner decides the reword (REVIEW-categories.md vet: line)",
-  "open-source-developer": "prompt vet 2026-12-05: reads differently from its proposal; owner decides the reword (REVIEW-categories.md vet: line)"
+  "open-source-developer": "prompt vet 2026-12-05: reads differently from its proposal; owner decides the reword (REVIEW-categories.md vet: line)",
+  "vim-command": "owner, 2026-12-05: the game's matcher drops punctuation, so 32 answers ($ % . / ~ @) have no key and 24 collide (:x/x, D/:d); held until a category can match symbols (design/symbol-matching.md)"
  }
 }
