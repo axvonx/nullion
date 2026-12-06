@@ -1,6 +1,7 @@
 # Symbol matching: categories whose answers are punctuation (draft, 2026-12-05)
 
-Owner's yes (2026-12-05) to designing this before building. Nothing here is built.
+Owner's yes (2026-12-05) to designing this before building. Nothing here is built: it waits until this round's
+category builds are done (owner, 2026-12-05); vim-command stays held until then.
 
 ## The problem
 
@@ -48,7 +49,7 @@ almost every category ("Mutex-Lock" = "mutex lock"), but not one whose answers a
 
 ## Open questions (for the owner, when this is picked up)
 
-- Is case kept in Vim's mode? `D`/`d`, `J`/`j` and `G`/`g` are different commands, so keeping case is the only way to
-  have both; a player who types `g` meaning `G` would then be shown "already said" or rejected.
+- ~~Is case kept in Vim's mode?~~ **Decided (owner, 2026-12-05): yes.** `match: symbols` keeps case (`D` and `d` are
+  different answers); `match: symbols-nocase` folds it.
 - Does emoticon need this at all, or is it a "name the emoticon by meaning" category (wink, shrug)? The prompt vet has
   already held it for a reword.
