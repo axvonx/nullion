@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+   "why": "Microsoft's official Windows API index, grouped by feature area, with links to each area's function reference pages"
+  },
+  {
+   "url": "https://learn.microsoft.com/uwp/win32-and-com/win32-apis",
+   "why": "Official Microsoft list of every Win32 API in WindowsApp.lib, grouped by module (DLL or API set), with function names in tables"
+  },
+  {
+   "url": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+   "why": "Master table of over 2,500 NTDLL exports (Nt/Zw native API, Rtl, Ldr and others) across x86, x64 and WOW64 builds, marked by documentation status"
+  },
+  {
+   "url": "https://geoffchappell.com/studies/windows/win32/kernel32/api/index.htm",
+   "why": "Every function found in the export directory of any known KERNEL32.DLL version"
+  },
+  {
+   "url": "https://geoffchappell.com/studies/windows/win32/advapi32/api/index.htm",
+   "why": "Master list of ADVAPI32.DLL exported functions"
+  },
+  {
+   "url": "https://willus.com/mingw/colinp/win32/fn2lib/index.html",
+   "why": "Alphabetical index of Win32 function names, each mapped to its import library (Windows 98-era but broad)"
+  }
+ ]
+}

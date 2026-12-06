@@ -1,0 +1,12 @@
+# Authority discovery: win32-api-function (Name a Windows API function)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://learn.microsoft.com/uwp/win32-and-com/win32-apis: head 46/67, bank 48/122, 3235 list items. Official Microsoft list of every Win32 API in WindowsApp.lib, grouped by module (DLL or API set), with function names in tables
+  - new to the bank (examples): Light, Dark, Blog, Contribute, Privacy, Trademarks, CLSIDFromString, CoCreateFreeThreadedMarshaler, CoCreateGuid, CoCreateInstanceFromApp, CoDisconnectObject, CoFreeUnusedLibraries, CoFreeUnusedLibrariesEx, CoGetApartmentType, CoGetContextToken, CoGetCurrentLogicalThreadId, CoGetInterfaceAndReleaseStream, CoGetMarshalSizeMax, CoGetObjectContext, CoGetStandardMarshal
+- ★ candidate https://geoffchappell.com/studies/windows/win32/kernel32/api/index.htm: head 44/67, bank 47/122, 1952 list items. Every function found in the export directory of any known KERNEL32.DLL version
+  - new to the bank (examples): Home, Feedback, Consult, Function, AcquireSRWLockExclusive, AcquireSRWLockShared, AcquireStateLock, ActivateActCtx, ActivateActCtxWorker, AddAtomA, AddAtomW, AddConsoleAliasA, AddConsoleAliasW, AddDllDirectory, AddIntegrityLabelToBoundaryDescriptor, AddLocalAlternateComputerNameA, AddLocalAlternateComputerNameW, AddRefActCtx, AddRefActCtxWorker, AddResourceAttributeAce
+- · https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm: head 28/67, bank 44/122, 2733 list items. Master table of over 2,500 NTDLL exports (Nt/Zw native API, Rtl, Ldr and others) across x86, x64 and WOW64 builds, marked by documentation status
+- · https://geoffchappell.com/studies/windows/win32/advapi32/api/index.htm: head 10/67, bank 11/122, 924 list items. Master list of ADVAPI32.DLL exported functions
+- · https://willus.com/mingw/colinp/win32/fn2lib/index.html: head 3/67, bank 3/122, 25 list items. Alphabetical index of Win32 function names, each mapped to its import library (Windows 98-era but broad)
+- · https://learn.microsoft.com/windows/win32/apiindex/windows-api-list: head 1/67, bank 1/122, 313 list items. Microsoft's official Windows API index, grouped by feature area, with links to each area's function reference pages

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Software_metric",
+   "why": "Wikipedia's main software metric article. Its 'Common software metrics' section lists named metrics such as cyclomatic complexity, SLOC, function points, Halstead, cohesion, coupling, DIT, NOC and code coverage."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Software_measurement",
+   "why": "Related Wikipedia article covering more detailed metrics in groups: complexity, Halstead, cohesion and coupling."
+  },
+  {
+   "url": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "why": "SonarQube's official metrics reference, with a key for each metric. It covers size, complexity (cyclomatic, cognitive), duplication, coverage, maintainability, reliability and security. Some of these are tool-specific rather than from the literature."
+  },
+  {
+   "url": "https://nvlpubs.nist.gov/nistpubs/ir/2020/NIST.IR.8289.pdf",
+   "why": "NIST report with sections on individual named metrics, including cyclomatic complexity, Halstead, functional size and Card and Glass complexity. Seen only in search snippets."
+  },
+  {
+   "url": "https://www.imagix.com/links/software-metrics.html",
+   "why": "Imagix's software metrics page, which lists named metrics (McCabe, Halstead, CK OO metrics, etc.) with links to their definitions."
+  },
+  {
+   "url": "https://hackmd.io/@rust-code-analysis/HkktwftvY",
+   "why": "rust-code-analysis notes listing the metrics the tool computes: CC, SLOC/PLOC/LLOC/CLOC, Halstead, MI, ABC, NOM, NARGS, NEXITS, WMC, NPM/NPA, cognitive complexity."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_typefaces",
+   "why": "Wikipedia's main list of typefaces, grouped into serif, sans-serif, monospace, script, display, dingbat and other kinds; the broadest single list"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_monospaced_typefaces",
+   "why": "Wikipedia list of monospaced and programming typefaces (e.g. Fira Code, Source Code Pro, Menlo, Consolas, Terminus)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_macOS",
+   "why": "Table of the font families bundled with macOS (e.g. Monaco, Menlo, SF Mono, Chicago-era system fonts)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_typefaces_included_with_Microsoft_Windows",
+   "why": "Table of the font families bundled with Windows versions (e.g. Arial, Segoe UI, Wingdings, Consolas, Lucida Console)"
+  },
+  {
+   "url": "https://github.com/google/fonts",
+   "why": "Official Google Fonts source repo: one directory per family, each with a METADATA.pb giving the family name. A source-code registry of about 1,700 families"
+  },
+  {
+   "url": "https://developers.google.com/fonts/docs/developer_api",
+   "why": "Official Google Fonts Developer API: returns every served family as JSON, with name and category (needs an API key)"
+  }
+ ]
+}

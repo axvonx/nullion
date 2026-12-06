@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "why": "The official kernel docs for /proc/sys/kernel/, with one section for each kernel.* tunable (e.g. kernel.panic, kernel.pid_max, kernel.randomize_va_space)"
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "why": "The official kernel docs for /proc/sys/vm/, with one section for each vm.* tunable (e.g. vm.swappiness, vm.dirty_ratio, vm.overcommit_memory)"
+  },
+  {
+   "url": "https://docs.kernel.org/networking/ip-sysctl.html",
+   "why": "The official IP sysctl reference, listing the net.ipv4.*, net.ipv6.* and conf/neigh tunables (ip_forward, tcp_*, ipfrag_*, etc.)"
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+   "why": "The official kernel docs for /proc/sys/fs/, listing the fs.* tunables (file-max, inode-nr, protected_*, etc.)"
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+   "why": "The official kernel docs for /proc/sys/net/, listing the net.core.*, net.unix.* and other non-IP net tunables"
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+   "why": "The index of all /proc/sys subdirectory docs (abi, crypto, debug, dev, fs, kernel, net, sunrpc, user, vm, xen), linking to each page of tunables"
+  }
+ ]
+}

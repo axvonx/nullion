@@ -31,5 +31,82 @@
   },
   "candidates": 2,
   "status": "approved"
+ },
+ "linux-sysctl-key": {
+  "best": {
+   "bank": 13,
+   "bank_total": 81,
+   "head": 11,
+   "head_total": 40,
+   "url": "https://docs.kernel.org/admin-guide/sysctl/vm.html"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "logging-library": {
+  "best": {
+   "bank": 10,
+   "bank_total": 73,
+   "head": 12,
+   "head_total": 42,
+   "url": "https://awesome-go.com/logging/"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "shading-technique": {
+  "best": {
+   "bank": 15,
+   "bank_total": 99,
+   "head": 21,
+   "head_total": 48,
+   "url": "https://en.wikipedia.org/wiki/Shading"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "software-metric": {
+  "best": {
+   "bank": 9,
+   "bank_total": 80,
+   "head": 11,
+   "head_total": 51,
+   "url": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "typeface": {
+  "best": {
+   "bank": 336,
+   "bank_total": 2730,
+   "head": 118,
+   "head_total": 174,
+   "url": "https://en.wikipedia.org/wiki/List_of_typefaces"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "video-game-console-1990s": {
+  "best": {
+   "bank": 21,
+   "bank_total": 35,
+   "head": 19,
+   "head_total": 23,
+   "url": "https://en.wikipedia.org/wiki/Fifth_generation_of_video_game_consoles"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "win32-api-function": {
+  "best": {
+   "bank": 48,
+   "bank_total": 122,
+   "head": 46,
+   "head_total": 67,
+   "url": "https://learn.microsoft.com/uwp/win32-and-com/win32-apis"
+  },
+  "candidates": 2,
+  "status": "approved"
  }
 }

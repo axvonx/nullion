@@ -85,6 +85,14 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   measuring writer's head share stops rising, never at a fixed bar. Why: the writers' gaps barely overlap
   (`design/recall/calibration/compare.md`: nearly every missing well-known answer was found by one writer only), so a
   writer measured against its own patches converges on its own blind spots.
+- **Which model searches for sources (2026-12-05, `scripts/research/searcher-compare.py`):** `NULLION_AUTHORITY_MODEL`
+  runs `scripts/bank/discover-authorities.py` (web search for pages that list a category) on another model, into
+  `design/authority/discovery/<model>/`. On the 10 categories of the recall writer comparison, the new items on each
+  model's candidate pages were judged once by `misses.judge`: Opus's pages held 540 real answers the bank lacks, Haiku's
+  316 and Sonnet's 150, and every real answer the smaller models found was also on Opus's pages (216 only on Opus's,
+  206 of them win32 functions). Small sample: two categories carry the difference, and four (sysctl keys, logging
+  libraries, shading techniques, software metrics) got no list page from any model, so a stronger searcher does not
+  help a category with no list to find. Report: `design/authority/discovery/compare.md`.
 - **List pages and venues as sources (2026-12-02):** a plan's `"wikilist"` names Wikipedia list or catalog pages
   (`harvest.py` `wikilist_lines`: every bullet, table row's first cell and heading; fetched once into
   `~/nullion-corpora/wikipedia/lists/`), for members with no article or category of their own: GPU and SoC models, ANT
